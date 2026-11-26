@@ -417,3 +417,15 @@ html.disleksija.meni-otvoren { overflow: hidden; }
 .meni-dugme[aria-expanded="true"] .crte::after { top: 0; transform: rotate(-45deg); }
 .meni-dugme .crte::before, .meni-dugme .crte::after { transition: transform .15s ease, top .15s ease; }
 .citaj-napomena { font-size: .85rem; color: var(--tekst-2); margin: 6px 0 0; max-width: 40rem; }
+
+/* Uske tabele u vodičima: bez horizontalnog skrolovanja, naslov tabele levo */
+.tabela-omot table.uska { min-width: 0; }
+.tabela-omot caption { caption-side: top; text-align: left; padding: 12px 16px 8px; font-weight: var(--base-text-weight-semibold, 600); }
+@media (max-width: 560px) {
+  .tabela-omot table.slozena thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .tabela-omot table.slozena tr { display: block; padding: 10px 0; border-top: 1px solid var(--borderColor-muted); }
+  .tabela-omot table.slozena td { display: block; border: 0; padding: 2px 16px; }
+  .tabela-omot table.slozena td::before { content: attr(data-label) ":\00a0"; font-weight: var(--base-text-weight-semibold, 600); }
+  .tabela-omot table.slozena td:first-child { font-weight: var(--base-text-weight-semibold, 600); color: var(--fgColor-accent, inherit); }
+  .tabela-omot table.slozena td:first-child::before { content: none; }
+}

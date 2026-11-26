@@ -10,7 +10,7 @@ import html, json, os, re
 LIST = "p|li|h1|h2|h3|h4|h5|h6|td|th|summary|dt|dd|label|button|figcaption|title|option"
 BLOK = LIST + "|time|ul|ol|div|table|tbody|thead|tr|section|article|nav|aside|header|footer|details|blockquote|form|main|figure|dl"
 LIST_RE = re.compile(r"<(%s)(\s[^>]*)?>((?:(?!<(?:%s)[\s>/]).)*?)</\1>" % (LIST, BLOK), re.S)
-ATR_PREVOD = ("alt", "title", "aria-label", "placeholder")
+ATR_PREVOD = ("alt", "title", "aria-label", "placeholder", "data-label")
 SLOVO = re.compile(r"[A-Za-zČčĆćŽžŠšĐđ]")
 MESECI_GEN = ["januara", "februara", "marta", "aprila", "maja", "juna", "jula", "avgusta", "septembra", "oktobra", "novembra", "decembra"]
 MESECI_NOM = ["Januar", "Februar", "Mart", "April", "Maj", "Jun", "Jul", "Avgust", "Septembar", "Oktobar", "Novembar", "Decembar"]
@@ -119,7 +119,7 @@ class PrevodilacEn:
             ime_a, v = m.group(1), m.group(2)
             t, _ = self._prevedi(html.unescape(v), ime)
             return ' %s="%s"' % (ime_a, html.escape(t, quote=True))
-        s = re.sub(r'\s(alt|title|aria-label|placeholder|data-gotovo)="([^"]+)"', atr, s)
+        s = re.sub(r'\s(alt|title|aria-label|placeholder|data-gotovo|data-label)="([^"]+)"', atr, s)
         s = re.sub(r'(<meta (?:name="description"|property="og:(?:title|description)") content=")([^"]*)"',
                    lambda m: m.group(1) + html.escape(self._prevedi(html.unescape(m.group(2)), ime)[0], quote=True) + '"', s)
         s = re.sub(r"\x00(\d+)\x00", lambda m: zasticeno[int(m.group(1))], s)

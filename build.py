@@ -91,7 +91,7 @@ def u_cirilicu(t):
 
 class Prevodilac(HTMLParser):
     """Prevodi tekst HTML dokumenta u ćirilicu, ne dirajući kod, linkove i elemente sa data-notr."""
-    ATR = {"alt", "title", "aria-label", "placeholder", "data-gotovo"}
+    ATR = {"alt", "title", "aria-label", "placeholder", "data-gotovo", "data-label"}
     PRAZNI = {"img", "br", "hr", "meta", "link", "input", "source", "area", "base", "col", "wbr", "path", "circle", "rect"}
 
     def __init__(self):
