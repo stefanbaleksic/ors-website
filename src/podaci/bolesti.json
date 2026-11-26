@@ -181,6 +181,12 @@
   "lecenje": "<p>Najviše pomažu redovna, postepeno pojačana fizička aktivnost, edukacija o bolesti, psihološka podrška i dobra higijena spavanja. Lekari po potrebi propisuju lekove protiv bola ili za bolji san.</p>",
   "zivot": "<p>Planirajte dan sa pauzama, birajte aktivnosti koje vam prijaju i razgovarajte sa drugima koji imaju isto iskustvo.</p>",
   "ors": "<ul><li>Grupa za fibromijalgiju, kontakt: Marija Bučić, 060 33 66 840, mbucic@ors.rs</li><li>Psihološki kutak i kurs samopomoći</li></ul>",
+  "materijali": [
+   [
+    "Letak grupe za podršku obolelima od fibromijalgije (PDF)",
+    "https://www.ors.rs/storage/files/fibro-letak.pdf"
+   ]
+  ],
   "kratko_en": "Fibromyalgia",
   "ukratko3": [
    "Fibromijalgija je hronično stanje u kome je nervni sistem preosetljiv na bol, pa i blagi dodir ili napor mogu jako da bole. Nije zapaljenska bolest i ne oštećuje zglobove ni organe, ali je bol stvaran i utiče na rad i svakodnevni život. Najviše pomažu redovna umerena aktivnost, dobar san i razumevanje bolesti, uz lekove kada su potrebni.",
@@ -249,6 +255,10 @@
    [
     "Osteoartroza (PDF)",
     "https://www.ors.rs/storage/files/Osteoartroza.pdf"
+   ],
+   [
+    "Osteoartroza: vodič za pacijente (čitajte na sajtu)",
+    "vodic-osteoartroza.html"
    ]
   ],
   "kratko_ime": "Osteoartroza",
