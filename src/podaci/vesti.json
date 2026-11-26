@@ -4,7 +4,7 @@
     "kratko": "Godišnja konferencija saveza udruženja pacijenata južne Evrope biće održana u Beogradu, a ORS je domaćin.",
     "tema": "Međunarodna saradnja",
     "datum": "Novembar 2026",
-    "slika": "posts/November2026/bSfYqUf0P1LfN1mkxRE0.jpg",
+    "slika": "/static/ors-slike/posts/November2026/bSfYqUf0P1LfN1mkxRE0.webp",
     "link": "https://www.ors.rs/vesti/832/konferencija-agora-2027-u-beogradu"
   },
   {
@@ -13,7 +13,7 @@
     "tema": "Kongres",
     "boja": "roze",
     "datum": "Novembar 2026",
-    "slika": "posts/October2025/PwyfbelOq8u6SaMkPijf.jpg",
+    "slika": "/static/ors-slike/posts/October2025/PwyfbelOq8u6SaMkPijf.webp",
     "link": "https://www.ors.rs/vesti/831/kongres-ures-ors-2026-u-vrnjačkoj-banji"
   },
   {
@@ -30,7 +30,7 @@
     "tema": "Podružnice",
     "boja": "roze",
     "datum": "Novembar 2026",
-    "slika": "posts/March2020/zoXahmlSdCsPCyd25sUl.jpg",
+    "slika": "/static/ors-slike/posts/March2020/zoXahmlSdCsPCyd25sUl.webp",
     "link": "https://www.ors.rs/vesti/829/projekat-eular-a-ostvari-svoje-snove-koji-su-uspešno-realizovali-aktivisti-ors-a-iz-podružnice-niš"
   },
   {
@@ -47,7 +47,7 @@
     "tema": "Dani svesti",
     "boja": "roze",
     "datum": "Oktobar 2026",
-    "slika": "images/novi-sad.jpg",
+    "slika": "/static/ors-slike/images/novi-sad.webp",
     "link": "https://www.ors.rs/vesti/824"
   },
   {
@@ -55,7 +55,7 @@
     "kratko": "Sistemska skleroza i Šegrenov sindrom u fokusu razgovora pacijenata, lekara i institucija.",
     "tema": "Sistemska skleroza",
     "datum": "Jun 2026",
-    "slika": "posts/June2026/uS9cmoEaLD5OrB2uLlPH.jpg",
+    "slika": "/static/ors-slike/posts/June2026/uS9cmoEaLD5OrB2uLlPH.webp",
     "link": "https://www.ors.rs/vesti/812"
   },
   {
@@ -64,7 +64,7 @@
     "tema": "EULAR",
     "boja": "roze",
     "datum": "Jul 2025",
-    "slika": "posts/July2025/8e75QSHlandY4rx8GuO5.jpg",
+    "slika": "/static/ors-slike/posts/July2025/8e75QSHlandY4rx8GuO5.webp",
     "link": "https://www.ors.rs/vesti/782"
   },
   {
@@ -72,7 +72,7 @@
     "kratko": "Izveštaj sa foruma o dostupnosti terapija, održanog od 17. do 19. juna 2026.",
     "tema": "Pristup lečenju",
     "datum": "Jul 2026",
-    "slika": "posts/July2026/kyAPppPEJEwkxz5YiebF.png",
+    "slika": "/static/ors-slike/posts/July2026/kyAPppPEJEwkxz5YiebF.webp",
     "link": "https://www.ors.rs/vesti/816"
   }
 ]

@@ -3,8 +3,8 @@
 media:
   - name: slike
     label: Slike za vesti
-    input: static/ors-slike/posts/cms
-    output: posts/cms
+    input: static/ors-slike
+    output: /static/ors-slike
     rename: safe
     categories: [image]
 

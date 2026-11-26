@@ -456,7 +456,15 @@ def _bez_sudara(p):
     return v if st != st.lower() and os.path.exists(os.path.join(STATIC, "ors-slike", unquote(v))) else p
 
 
+def _cms_put(put):
+    """Pages CMS čuva putanju kao /static/ors-slike/...; generator radi sa putanjom unutar ors-slike/."""
+    if put and not put.startswith("http"):
+        put = re.sub(r"^/?static/ors-slike/", "", put)
+    return put
+
+
 def slika(put):
+    put = _cms_put(put)
     if not put:
         return ""
     if put.startswith("/") and not put.startswith("//"):
@@ -473,6 +481,7 @@ def slika(put):
 
 def mala_slika(put, sirina=800):
     """Umanjena WebP kopija (static/ors-slike/_male/) za kartice; pravi se pri prvom build-u ako postoji Pillow."""
+    put = _cms_put(put)
     if not put or put.startswith("http") or not LOKALNE_SLIKE:
         return slika(put)
     izvor = None
