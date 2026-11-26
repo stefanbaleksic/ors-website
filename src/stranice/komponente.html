@@ -1,0 +1,68 @@
+<!--meta {"naslov": "Komponente sajta", "meni": "", "noindex": true, "opis": "Interni pregled komponenti sajta ORS na GitHub Primer dizajn sistemu: boje, tipografija, dugmad, polja, obaveštenja, oznake, kartice i ikonice.", "uvod": "Interna stranica za održavanje: sve komponente sajta na jednom mestu, izgrađene na GitHub Primer dizajn sistemu. Kad dodajete novu stranicu ili sadržaj u CMS-u, koristite samo ove delove."} -->
+<div class="wrap sadrzaj-raspored">
+  <article class="tekst komponente">
+    <h2 id="boje">Boje</h2>
+    <p>Brend boje sa logotipa su jedine naše boje. Sve ostalo dolazi iz Primer tokena i samo se menja u tamnom režimu i u visokom kontrastu.</p>
+    <ul class="uzorci">
+      <li><span class="uzorak" style="background:var(--roze)"></span><code>--roze</code> primarno dugme, istaknuto</li>
+      <li><span class="uzorak" style="background:var(--roze-tamna)"></span><code>--roze-tamna</code> linkovi, fokus</li>
+      <li><span class="uzorak" style="background:var(--roze-svetla)"></span><code>--roze-svetla</code> roze površine</li>
+      <li><span class="uzorak" style="background:var(--rezeda)"></span><code>--rezeda</code> ilustracije, logotip</li>
+      <li><span class="uzorak" style="background:var(--rezeda-tamna)"></span><code>--rezeda-tamna</code> helper dugme</li>
+      <li><span class="uzorak" style="background:var(--rezeda-svetla)"></span><code>--rezeda-svetla</code> površine za pomoć</li>
+      <li><span class="uzorak" style="background:var(--bgColor-muted)"></span><code>--bgColor-muted</code> pozadina sekcija (Primer)</li>
+      <li><span class="uzorak" style="background:var(--fgColor-default)"></span><code>--fgColor-default</code> tekst (Primer)</li>
+    </ul>
+
+    <h2 id="tipografija">Tipografija</h2>
+    <p>Sistemski font (Primer <code>fontStack-sansSerif</code>), osnovni tekst 16 px sa proredom 1,5. Dugme „Veći tekst“ povećava sve za oko 19 %.</p>
+    <h3>Naslov trećeg nivoa</h3>
+    <p class="uvod">Uvodni pasus stranice je malo veći i prigušene boje.</p>
+    <p class="pomoc">Pomoćni tekst ispod polja, 14 px.</p>
+
+    <h2 id="dugmad">Dugmad</h2>
+    <p class="red-komponenti"><a class="dugme dugme-roze" href="#dugmad">Primarno</a> <a class="dugme" href="#dugmad">Osnovno</a> <a class="dugme dugme-rezeda" href="#dugmad">Helper</a> <a class="dugme dugme-roze dugme-mali" href="#dugmad">Malo</a> <button type="button" class="kopiraj">Kopiraj</button></p>
+    <p>Na stranici koristite najviše jedno primarno dugme po celini. Natpis kaže šta se dešava („Učlani se“, „Pripremi poruku“), a ne „Klikni ovde“.</p>
+
+    <h2 id="polja">Polja</h2>
+    <form class="obrazac" action="#polja" onsubmit="return false">
+      <div class="polje-red"><label for="k-ime">Tekstualno polje</label><input class="polje" id="k-ime" aria-describedby="k-ime-pomoc"><p class="pomoc" id="k-ime-pomoc">Pomoćni tekst je povezan sa poljem.</p></div>
+      <div class="polje-red"><label for="k-grad">Izbor</label><select class="polje" id="k-grad"><option>Beograd</option><option>Novi Sad</option></select></div>
+      <div class="polje-red"><label for="k-greska">Polje sa greškom</label><input class="polje" id="k-greska" aria-invalid="true" aria-describedby="k-greska-tekst"><p class="greska" id="k-greska-tekst">Greška kaže šta da se ispravi.</p></div>
+      <div class="polje-red polje-potvrda"><input type="checkbox" id="k-potvrda"><label for="k-potvrda">Polje za potvrdu</label></div>
+    </form>
+
+    <h2 id="obavestenja">Obaveštenja</h2>
+    <div class="napomena"><p><strong>Napomena:</strong> opšta obaveštenja i odricanja odgovornosti.</p></div>
+    <div class="napomena napomena-upozorenje"><p><strong>Upozorenje:</strong> važno za bezbednost, na primer kod lekova.</p></div>
+
+    <h2 id="oznake">Oznake</h2>
+    <p class="red-komponenti"><span class="oznaka">Za pacijente</span> <span class="oznaka">Iz udruženja</span> <span class="oznaka">Evropa i svet</span></p>
+
+    <h2 id="povrsine">Kartice i okviri</h2>
+    <div class="mreza mreza-2">
+      <div class="okvir"><h3>Okvir</h3><p>Sadržaj sa strane ili grupisane informacije.</p></div>
+      <div class="okvir okvir-rezeda"><h3>Okvir za pomoć</h3><p>Helper, kontakt i podrška.</p></div>
+    </div>
+
+    <h2 id="ikonice">Ikonice</h2>
+    <p>Sve ikonice su iz Primer Octicons seta (<code>octicons.py</code>). Ikonica uz tekst je ukrasna i skrivena od čitača ekrana. Ikonica bez teksta mora da ima opis u <code>aria-label</code>.</p>
+    <p class="red-komponenti ikonice-red"><span>{{IKONA:knjiga}} knjiga</span> <span>{{IKONA:razgovor}} razgovor</span> <span>{{IKONA:kalendar}} kalendar</span> <span>{{IKONA:porodica}} porodica</span> <span>{{IKONA:srce}} srce</span></p>
+
+    <h2 id="pristupacnost">Pravila pristupačnosti (Primer)</h2>
+    <ul>
+      <li>Fokus je uvek vidljiv: prsten od 2 px u boji akcenta.</li>
+      <li>Kontrole su visoke najmanje 32 px mišem i 44 px na ekranu osetljivom na dodir.</li>
+      <li>Linkovi u tekstu su podvučeni, ne razlikuju se samo bojom.</li>
+      <li>Svako polje ima vidljivu labelu, a greška se prikazuje tekstom uz polje i u spisku na vrhu obrasca.</li>
+      <li>Boje teksta prolaze WCAG 2.2 AA u svetloj, tamnoj i temi visokog kontrasta.</li>
+      <li>Animacije se gase kada je u sistemu uključeno smanjenje pokreta.</li>
+    </ul>
+  </article>
+  <aside class="bocno sidebar">
+    <div class="okvir"><h2>Na ovoj stranici</h2><ul class="sadrzaj-stranice">
+      <li><a href="#boje">Boje</a></li><li><a href="#tipografija">Tipografija</a></li><li><a href="#dugmad">Dugmad</a></li><li><a href="#polja">Polja</a></li>
+      <li><a href="#obavestenja">Obaveštenja</a></li><li><a href="#oznake">Oznake</a></li><li><a href="#povrsine">Kartice i okviri</a></li><li><a href="#ikonice">Ikonice</a></li><li><a href="#pristupacnost">Pravila pristupačnosti</a></li>
+    </ul></div>
+  </aside>
+</div>

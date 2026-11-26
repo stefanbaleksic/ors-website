@@ -1,0 +1,68 @@
+[
+  {
+    "dan": "Pon",
+    "mesec": "Sre · Pet",
+    "naslov": "Helper na Institutu za reumatologiju",
+    "opis": "Od 8 do 12 h, ordinacija za klinička merenja, 1. sprat, Resavska 69, Beograd. Dođite ili pozovite 060 33 44 692.",
+    "ics": {
+      "ime": "helper-institut",
+      "dani": "MO,WE,FR",
+      "od": "0800",
+      "do": "1200",
+      "naslov": "Helper ORS-a na Institutu za reumatologiju",
+      "mesto": "Institut za reumatologiju, Resavska 69, Beograd",
+      "opis": "Dežurstvo helpera ORS-a. Telefon: 060 33 44 692."
+    }
+  },
+  {
+    "dan": "Uto",
+    "mesec": "Čet",
+    "naslov": "Tai-Chi za članove",
+    "opis": "Od 18 do 19 h na Institutu za reumatologiju. Joga ponedeljkom i sredom od 18.30 do 19.30 h. Prijava kod helpera, uz overenu člansku kartu.",
+    "ics": {
+      "ime": "tai-chi",
+      "dani": "TU,TH",
+      "od": "1800",
+      "do": "1900",
+      "naslov": "Tai-Chi za članove ORS-a",
+      "mesto": "Institut za reumatologiju, Resavska 69, Beograd",
+      "opis": "Prijava kod helpera, uz overenu člansku kartu."
+    }
+  },
+  {
+    "dan": "2027",
+    "mesec": "Beograd",
+    "naslov": "AGORA godišnja konferencija",
+    "opis": "ORS je domaćin konferencije saveza udruženja pacijenata južne Evrope. Datum i program objavljujemo uskoro."
+  },
+  {
+    "dan": "2027",
+    "mesec": "Beograd",
+    "naslov": "Konferencija <span data-notr>Lupus Europe</span>",
+    "opis": "Evropski skup udruženja obolelih od lupusa. Detalje objavljujemo čim budu potvrđeni."
+  },
+  {
+    "dan": "12",
+    "mesec": "Okt",
+    "naslov": "Svetski dan borbe protiv artritisa",
+    "opis": "Svake godine obeležavamo predavanjima i akcijama u Beogradu i podružnicama."
+  },
+  {
+    "dan": "29",
+    "mesec": "Jun",
+    "naslov": "Svetski dan sklerodermije",
+    "opis": "Dan posvećen podizanju svesti o sistemskoj sklerozi. Grupa za sistemsku sklerozu u okviru ORS-a organizuje aktivnosti."
+  },
+  {
+    "dan": "12",
+    "mesec": "Maj",
+    "naslov": "Svetski dan fibromijalgije",
+    "opis": "Grupa za fibromijalgiju ORS-a priprema susrete i informativne materijale."
+  },
+  {
+    "dan": "20",
+    "mesec": "Okt",
+    "naslov": "Svetski dan osteoporoze",
+    "opis": "Prilika da se podsetimo koliko su važni pregled gustine kostiju, kretanje i ishrana."
+  }
+]

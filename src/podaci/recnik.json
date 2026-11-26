@@ -1,0 +1,634 @@
+{
+ "slug": "recnik",
+ "naslov": [
+  "Rečnik pojmova",
+  "Glossary"
+ ],
+ "opis": [
+  "Kratko objašnjenje pojmova iz reumatologije: biološki lek, biosimilar, DMARD, CRP, sedimentacija, remisija, ANA, HLA-B27 i drugi.",
+  "Short explanations of rheumatology terms: biologic medicine, biosimilar, DMARD, CRP, ESR, remission, ANA, HLA-B27 and more."
+ ],
+ "uvod": [
+  "Pojmovi koje ćete čuti kod lekara ili pročitati u nalazu, objašnjeni jednostavnim rečima. Podvučene reči u tekstovima o bolestima i lekovima vode ovde.",
+  "Terms you will hear from your doctor or read in your test results, explained in plain words. Underlined words in the texts about diseases and medicines lead here."
+ ],
+ "meni": "bolesti",
+ "pojmovi": [
+  {
+   "id": "ana",
+   "termin": [
+    "ANA (antinuklearna antitela)",
+    "ANA (antinuclear antibodies)"
+   ],
+   "opis": [
+    "Antitela usmerena na delove jedra sopstvenih ćelija. Nalaze se kod većine osoba sa lupusom i kod nekih drugih autoimunskih bolesti, ali i kod dela zdravih ljudi, pa sam nalaz nije dijagnoza.",
+    "Antibodies directed against parts of the body's own cell nuclei. They are found in most people with lupus and in some other autoimmune diseases, but also in some healthy people, so the result alone is not a diagnosis."
+   ],
+   "osnove": [
+    [
+     "ANA\\b"
+    ],
+    [
+     "ANA\\b"
+    ]
+   ]
+  },
+  {
+   "id": "anti-ccp",
+   "termin": [
+    "Anti-CCP antitela",
+    "Anti-CCP antibodies"
+   ],
+   "opis": [
+    "Antitela na ciklične citrulinisane peptide. Pozitivan nalaz govori u prilog reumatoidnog artritisa i može se pojaviti godinama pre prvih simptoma.",
+    "Antibodies to cyclic citrullinated peptides. A positive result supports a diagnosis of rheumatoid arthritis and can appear years before the first symptoms."
+   ],
+   "osnove": [
+    [
+     "anti-CCP"
+    ],
+    [
+     "anti-CCP"
+    ]
+   ]
+  },
+  {
+   "id": "autoimunska-bolest",
+   "termin": [
+    "Autoimunska bolest",
+    "Autoimmune disease"
+   ],
+   "opis": [
+    "Bolest u kojoj imunski sistem greškom napada sopstvena tkiva, na primer zglobove, kožu ili krvne sudove. Većina zapaljenskih reumatskih bolesti spada u ovu grupu.",
+    "A disease in which the immune system mistakenly attacks the body's own tissues, such as joints, skin or blood vessels. Most inflammatory rheumatic diseases belong to this group."
+   ],
+   "osnove": [
+    [
+     "autoimun\\w*"
+    ],
+    [
+     "autoimmun\\w*"
+    ]
+   ]
+  },
+  {
+   "id": "bioloski-lek",
+   "termin": [
+    "Biološki lek",
+    "Biologic medicine"
+   ],
+   "opis": [
+    "Lek proizveden u živim ćelijama koji ciljano blokira jedan deo zapaljenskog procesa, na primer TNF ili interleukin. Daje se injekcijom ili infuzijom.",
+    "A medicine made in living cells that blocks one specific part of the inflammatory process, such as TNF or an interleukin. It is given by injection or infusion."
+   ],
+   "osnove": [
+    [
+     "biološk\\w* lek\\w*"
+    ],
+    [
+     "biologic\\w*(?: medicines?| drugs?| therapy)?"
+    ]
+   ]
+  },
+  {
+   "id": "biosimilar",
+   "termin": [
+    "Biosimilar (biološki sličan lek)",
+    "Biosimilar"
+   ],
+   "opis": [
+    "Biološki lek koji je po kvalitetu, delovanju i bezbednosti dokazano veoma sličan već odobrenom originalnom biološkom leku. Obično je jeftiniji, pa više pacijenata može da dobije terapiju.",
+    "A biologic medicine proven to be highly similar in quality, effect and safety to an already approved original biologic. It is usually cheaper, so more patients can be treated."
+   ],
+   "osnove": [
+    [
+     "biosimilar\\w*"
+    ],
+    [
+     "biosimilar\\w*"
+    ]
+   ]
+  },
+  {
+   "id": "crp",
+   "termin": [
+    "CRP (C-reaktivni protein)",
+    "CRP (C-reactive protein)"
+   ],
+   "opis": [
+    "Belančevina u krvi koja raste kod zapaljenja. Lekar je prati da bi video koliko je bolest aktivna i kako deluje terapija.",
+    "A protein in the blood that rises with inflammation. Doctors track it to see how active the disease is and how well treatment works."
+   ],
+   "osnove": [
+    [
+     "CRP\\b"
+    ],
+    [
+     "CRP\\b"
+    ]
+   ]
+  },
+  {
+   "id": "das28",
+   "termin": [
+    "DAS28",
+    "DAS28"
+   ],
+   "opis": [
+    "Skor aktivnosti reumatoidnog artritisa koji se računa iz broja bolnih i otečenih zglobova (od 28), nalaza SE ili CRP i vaše procene stanja. Koristi se za praćenje cilja lečenja.",
+    "A score of rheumatoid arthritis activity calculated from the number of tender and swollen joints (out of 28), ESR or CRP and your own rating of how you feel. It is used to track the treatment target."
+   ],
+   "osnove": [
+    [
+     "DAS28"
+    ],
+    [
+     "DAS28"
+    ]
+   ]
+  },
+  {
+   "id": "daktilitis",
+   "termin": [
+    "Daktilitis",
+    "Dactylitis"
+   ],
+   "opis": [
+    "Otok celog prsta na ruci ili nozi („prst kao kobasica“). Čest je kod psorijaznog artritisa.",
+    "Swelling of a whole finger or toe (a “sausage digit”). It is common in psoriatic arthritis."
+   ],
+   "osnove": [
+    [
+     "daktilit\\w*"
+    ],
+    [
+     "dactylit\\w*"
+    ]
+   ]
+  },
+  {
+   "id": "dmard",
+   "termin": [
+    "DMARD (lekovi koji menjaju tok bolesti)",
+    "DMARD (disease-modifying antirheumatic drugs)"
+   ],
+   "opis": [
+    "Lekovi koji ne ublažavaju samo bol, već usporavaju ili zaustavljaju samu bolest i oštećenje zglobova. U ovu grupu spadaju klasični lekovi, na primer metotreksat, ali i biološki i ciljani lekovi.",
+    "Medicines that do not only ease pain but slow or stop the disease itself and joint damage. The group includes classic medicines such as methotrexate as well as biologic and targeted medicines."
+   ],
+   "osnove": [
+    [
+     "DMARD\\w*"
+    ],
+    [
+     "DMARD\\w*"
+    ]
+   ]
+  },
+  {
+   "id": "entezitis",
+   "termin": [
+    "Entezitis",
+    "Enthesitis"
+   ],
+   "opis": [
+    "Zapaljenje mesta na kome se tetiva ili ligament pripaja za kost, na primer kod Ahilove tetive. Tipično je za spondiloartritise.",
+    "Inflammation where a tendon or ligament attaches to bone, for example at the Achilles tendon. It is typical of spondyloarthritis."
+   ],
+   "osnove": [
+    [
+     "entezit\\w*"
+    ],
+    [
+     "enthesit\\w*"
+    ]
+   ]
+  },
+  {
+   "id": "hla-b27",
+   "termin": [
+    "HLA-B27",
+    "HLA-B27"
+   ],
+   "opis": [
+    "Nasledni genski marker koji je čest kod osoba sa ankilozirajućim spondilitisom. Ima ga i deo zdravih ljudi, pa sam po sebi ne znači bolest.",
+    "An inherited genetic marker that is common in people with ankylosing spondylitis. Some healthy people have it too, so on its own it does not mean disease."
+   ],
+   "osnove": [
+    [
+     "HLA-B27"
+    ],
+    [
+     "HLA-B27"
+    ]
+   ]
+  },
+  {
+   "id": "imunosupresiv",
+   "termin": [
+    "Imunosupresivi",
+    "Immunosuppressants"
+   ],
+   "opis": [
+    "Lekovi koji smanjuju aktivnost imunskog sistema. Smiruju zapaljenje, ali povećavaju sklonost infekcijama, pa su potrebne redovne kontrole i dogovor sa lekarom o vakcinama.",
+    "Medicines that reduce the activity of the immune system. They calm inflammation but make infections more likely, so regular check-ups and a plan with your doctor about vaccines are needed."
+   ],
+   "osnove": [
+    [
+     "imunosupres\\w*"
+    ],
+    [
+     "immunosuppress\\w*"
+    ]
+   ]
+  },
+  {
+   "id": "jak-inhibitor",
+   "termin": [
+    "JAK inhibitori",
+    "JAK inhibitors"
+   ],
+   "opis": [
+    "Ciljani lekovi u tabletama koji blokiraju enzime Janus kinaze unutar ćelija i tako smiruju zapaljenje. Primeri su tofacitinib, baricitinib i upadacitinib.",
+    "Targeted medicines in tablet form that block Janus kinase enzymes inside cells and so calm inflammation. Examples are tofacitinib, baricitinib and upadacitinib."
+   ],
+   "osnove": [
+    [
+     "JAK inhibitor\\w*"
+    ],
+    [
+     "JAK inhibitor\\w*"
+    ]
+   ]
+  },
+  {
+   "id": "kortikosteroidi",
+   "termin": [
+    "Kortikosteroidi",
+    "Corticosteroids"
+   ],
+   "opis": [
+    "Lekovi sa jakim protivzapaljenskim dejstvom, na primer prednizon ili metilprednizolon. Brzo deluju, ali se zbog neželjenih dejstava daju u što manjoj dozi i što kraće.",
+    "Medicines with a strong anti-inflammatory effect, such as prednisone or methylprednisolone. They work quickly, but because of side effects they are given at the lowest dose for the shortest time."
+   ],
+   "osnove": [
+    [
+     "kortikosteroid\\w*"
+    ],
+    [
+     "corticosteroid\\w*"
+    ]
+   ]
+  },
+  {
+   "id": "nsail",
+   "termin": [
+    "NSAIL (nesteroidni antiinflamatorni lekovi)",
+    "NSAIDs (non-steroidal anti-inflammatory drugs)"
+   ],
+   "opis": [
+    "Lekovi protiv bola i zapaljenja, na primer ibuprofen, diklofenak ili naproksen. Ublažavaju simptome, ali ne menjaju tok bolesti.",
+    "Medicines for pain and inflammation, such as ibuprofen, diclofenac or naproxen. They ease symptoms but do not change the course of the disease."
+   ],
+   "osnove": [
+    [
+     "NSAIL"
+    ],
+    [
+     "NSAIDs?"
+    ]
+   ]
+  },
+  {
+   "id": "pogorsanje",
+   "termin": [
+    "Pogoršanje (relaps, „flare“)",
+    "Flare (relapse)"
+   ],
+   "opis": [
+    "Period kada se simptomi bolesti pojačaju posle mirnijeg perioda. Javite se lekaru ako pogoršanje traje duže od nekoliko dana.",
+    "A period when symptoms get worse after a calmer time. Contact your doctor if a flare lasts more than a few days."
+   ],
+   "osnove": [
+    [],
+    []
+   ]
+  },
+  {
+   "id": "remisija",
+   "termin": [
+    "Remisija",
+    "Remission"
+   ],
+   "opis": [
+    "Stanje u kome bolest miruje: nema ili gotovo nema znakova zapaljenja. Remisija je glavni cilj savremenog lečenja.",
+    "A state in which the disease is quiet: there are no or almost no signs of inflammation. Remission is the main goal of modern treatment."
+   ],
+   "osnove": [
+    [
+     "remisij\\w*"
+    ],
+    [
+     "remission\\w*"
+    ]
+   ]
+  },
+  {
+   "id": "reumatoidni-faktor",
+   "termin": [
+    "Reumatoidni faktor (RF)",
+    "Rheumatoid factor (RF)"
+   ],
+   "opis": [
+    "Antitelo koje se često nalazi kod reumatoidnog artritisa, ali i kod drugih bolesti i kod dela zdravih starijih osoba.",
+    "An antibody often found in rheumatoid arthritis, but also in other diseases and in some healthy older people."
+   ],
+   "osnove": [
+    [
+     "reumatoidn\\w* faktor\\w*"
+    ],
+    [
+     "rheumatoid factor"
+    ]
+   ]
+  },
+  {
+   "id": "se",
+   "termin": [
+    "SE (sedimentacija eritrocita)",
+    "ESR (erythrocyte sedimentation rate)"
+   ],
+   "opis": [
+    "Jednostavna analiza krvi koja pokazuje da li u telu postoji zapaljenje. Nije specifična za jednu bolest.",
+    "A simple blood test that shows whether there is inflammation in the body. It is not specific to one disease."
+   ],
+   "osnove": [
+    [
+     "sedimentacij\\w*"
+    ],
+    [
+     "ESR\\b"
+    ]
+   ]
+  },
+  {
+   "id": "sinovitis",
+   "termin": [
+    "Sinovitis",
+    "Synovitis"
+   ],
+   "opis": [
+    "Zapaljenje sinovijalne opne koja oblaže zglob. Izaziva otok, toplotu i bol u zglobu.",
+    "Inflammation of the synovial membrane that lines a joint. It causes swelling, warmth and pain in the joint."
+   ],
+   "osnove": [
+    [
+     "sinovit\\w*"
+    ],
+    [
+     "synovit\\w*"
+    ]
+   ]
+  },
+  {
+   "id": "t2t",
+   "termin": [
+    "Lečenje do cilja (T2T)",
+    "Treat to target (T2T)"
+   ],
+   "opis": [
+    "Pristup u kome lekar i pacijent dogovore cilj, najčešće remisiju ili nisku aktivnost bolesti, i menjaju terapiju dok se cilj ne postigne.",
+    "An approach in which doctor and patient agree on a target, usually remission or low disease activity, and adjust treatment until the target is reached."
+   ],
+   "osnove": [
+    [
+     "T2T"
+    ],
+    [
+     "T2T"
+    ]
+   ]
+  },
+  {
+   "id": "artralgija",
+   "termin": [
+    "Artralgija",
+    "Arthralgia"
+   ],
+   "opis": [
+    "Bol u zglobu bez vidljivog otoka. Može da prati mnoge bolesti, ali sama po sebi ne znači da postoji zapaljenje zgloba.",
+    "Pain in a joint without visible swelling. It can come with many conditions, but on its own it does not mean the joint is inflamed."
+   ],
+   "osnove": [
+    [
+     "artralgij\\w*"
+    ],
+    [
+     "arthralgi\\w*"
+    ]
+   ],
+   "provera": "nacrt 26.11.2026"
+  },
+  {
+   "id": "jutarnja-ukocenost",
+   "termin": [
+    "Jutarnja ukočenost",
+    "Morning stiffness"
+   ],
+   "opis": [
+    "Osećaj da su zglobovi kruti posle buđenja. Ako traje duže od pola sata, to je čest znak zapaljenske reumatske bolesti i treba ga reći lekaru.",
+    "A feeling that the joints are stiff after waking up. If it lasts longer than half an hour, it is a common sign of an inflammatory rheumatic disease and you should tell your doctor."
+   ],
+   "osnove": [
+    [
+     "jutarnj\\w* ukočenost\\w*"
+    ],
+    [
+     "morning stiffness"
+    ]
+   ],
+   "provera": "nacrt 26.11.2026"
+  },
+  {
+   "id": "erozije",
+   "termin": [
+    "Erozije",
+    "Erosions"
+   ],
+   "opis": [
+    "Oštećenja kosti na ivicama zgloba koja se vide na rendgenu, ultrazvuku ili magnetnoj rezonanci. Nastaju kad zapaljenje dugo traje, a pravovremeno lečenje može da ih spreči.",
+    "Damage to the bone at the edge of a joint, seen on X-ray, ultrasound or MRI. They develop when inflammation lasts a long time, and timely treatment can prevent them."
+   ],
+   "osnove": [
+    [
+     "erozij\\w*"
+    ],
+    [
+     "erosions?"
+    ]
+   ],
+   "provera": "nacrt 26.11.2026"
+  },
+  {
+   "id": "vaskulitis",
+   "termin": [
+    "Vaskulitis",
+    "Vasculitis"
+   ],
+   "opis": [
+    "Zapaljenje krvnih sudova. Može da bude posebna bolest ili deo druge reumatske bolesti, na primer lupusa.",
+    "Inflammation of the blood vessels. It can be a disease of its own or part of another rheumatic disease, such as lupus."
+   ],
+   "osnove": [
+    [
+     "vaskulit\\w*"
+    ],
+    [
+     "vasculit\\w*"
+    ]
+   ],
+   "provera": "nacrt 26.11.2026"
+  },
+  {
+   "id": "uveitis",
+   "termin": [
+    "Uveitis",
+    "Uveitis"
+   ],
+   "opis": [
+    "Zapaljenje srednjeg sloja oka. Javlja se kod nekih osoba sa spondiloartritisom i juvenilnim artritisom. Crveno, bolno oko ili zamućen vid traže hitan pregled kod oftalmologa.",
+    "Inflammation of the middle layer of the eye. It occurs in some people with spondyloarthritis and juvenile arthritis. A red, painful eye or blurred vision needs an urgent visit to an eye doctor."
+   ],
+   "osnove": [
+    [
+     "uveit\\w*"
+    ],
+    [
+     "uveit\\w*"
+    ]
+   ],
+   "provera": "nacrt 26.11.2026"
+  },
+  {
+   "id": "anti-dsdna",
+   "termin": [
+    "Anti-dsDNK antitela",
+    "Anti-dsDNA antibodies"
+   ],
+   "opis": [
+    "Antitela na dvolančanu DNK. Pomažu u postavljanju dijagnoze lupusa, a njihov nivo ponekad prati aktivnost bolesti.",
+    "Antibodies to double-stranded DNA. They help diagnose lupus, and their level sometimes follows how active the disease is."
+   ],
+   "osnove": [
+    [
+     "anti-dsDNK",
+     "anti-dsDNA"
+    ],
+    [
+     "anti-dsDNA"
+    ]
+   ],
+   "provera": "nacrt 26.11.2026"
+  },
+  {
+   "id": "komplement",
+   "termin": [
+    "Komplement (C3, C4)",
+    "Complement (C3, C4)"
+   ],
+   "opis": [
+    "Grupa belančevina u krvi koje učestvuju u odbrani organizma. Kod aktivnog lupusa njihov nivo često pada, pa lekar prati C3 i C4 u nalazima.",
+    "A group of proteins in the blood that take part in the body's defence. In active lupus their level often drops, so the doctor follows C3 and C4 in your results."
+   ],
+   "osnove": [
+    [
+     "komplement(?:a|u|om)?\\b"
+    ],
+    []
+   ],
+   "provera": "nacrt 26.11.2026"
+  },
+  {
+   "id": "infuzija",
+   "termin": [
+    "Infuzija",
+    "Infusion"
+   ],
+   "opis": [
+    "Davanje leka kap po kap u venu, u bolnici ili dnevnoj bolnici. Neki biološki lekovi se daju na ovaj način na nekoliko nedelja ili meseci.",
+    "Giving a medicine drop by drop into a vein, in hospital or a day clinic. Some biologic medicines are given this way every few weeks or months."
+   ],
+   "osnove": [
+    [
+     "infuzij\\w*"
+    ],
+    [
+     "infusions?"
+    ]
+   ],
+   "provera": "nacrt 26.11.2026"
+  },
+  {
+   "id": "supkutano",
+   "termin": [
+    "Potkožna primena (supkutano)",
+    "Subcutaneous injection"
+   ],
+   "opis": [
+    "Lek se ubrizgava tankom iglom pod kožu, najčešće u stomak ili butinu. Mnogi biološki lekovi i metotreksat mogu da se daju ovako, i pacijent posle obuke to može da radi sam.",
+    "The medicine is injected with a thin needle under the skin, usually in the belly or thigh. Many biologic medicines and methotrexate can be given this way, and after training patients can do it themselves."
+   ],
+   "osnove": [
+    [
+     "supkutan\\w*",
+     "potkožn\\w*"
+    ],
+    [
+     "subcutaneous\\w*"
+    ]
+   ],
+   "provera": "nacrt 26.11.2026"
+  },
+  {
+   "id": "fizikalna-terapija",
+   "termin": [
+    "Fizikalna terapija",
+    "Physiotherapy"
+   ],
+   "opis": [
+    "Lečenje vežbama, toplotom, strujom i drugim fizičkim postupcima, pod vođstvom fizijatra i fizioterapeuta. Dopunjuje lekove i pomaže da zglobovi ostanu pokretni.",
+    "Treatment with exercise, heat, electrical stimulation and other physical methods, guided by a rehabilitation doctor and a physiotherapist. It adds to medicines and helps keep joints moving."
+   ],
+   "osnove": [
+    [
+     "fizikaln\\w* terapij\\w*",
+     "fizioterap\\w*"
+    ],
+    [
+     "physiotherap\\w*"
+    ]
+   ],
+   "provera": "nacrt 26.11.2026"
+  },
+  {
+   "id": "lista-lekova",
+   "termin": [
+    "Lista lekova RFZO",
+    "RFZO list of medicines"
+   ],
+   "opis": [
+    "Spisak lekova koje plaća obavezno zdravstveno osiguranje, sa uslovima pod kojima se propisuju. Neki skupi lekovi, među njima i biološki, dobijaju se tek uz odobrenje stručne komisije.",
+    "The list of medicines paid for by compulsory health insurance, with the conditions for prescribing them. Some expensive medicines, including biologics, are given only with the approval of an expert committee."
+   ],
+   "osnove": [
+    [
+     "List\\w* lekova"
+    ],
+    [
+     "list of medicines"
+    ]
+   ],
+   "provera": "nacrt 26.11.2026"
+  }
+ ]
+}

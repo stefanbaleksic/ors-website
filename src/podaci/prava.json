@@ -1,0 +1,377 @@
+{
+ "slug": "prava-pacijenata",
+ "naslov": [
+  "Prava pacijenata",
+  "Patients' rights"
+ ],
+ "opis": [
+  "Prava osoba sa reumatskom bolešću u Srbiji: zdravstveno osiguranje i lekovi, bolovanje, invalidnost, banjsko lečenje i prava pacijenata.",
+  "Rights of people with a rheumatic disease in Serbia: health insurance and medicines, sick leave, disability, spa rehabilitation and patients' rights."
+ ],
+ "uvod": [
+  "Pregled prava koja najčešće koriste osobe sa reumatskom bolešću. Tekst je vodič, a ne pravni savet: propisi se menjaju, pa pre podnošenja zahteva proverite aktuelna pravila kod nadležne ustanove ili helpera.",
+  "An overview of the rights people with a rheumatic disease use most often. This is a guide, not legal advice: regulations change, so check the current rules with the responsible institution or a helper before you apply."
+ ],
+ "meni": "podrska",
+ "mrvice": [
+  [
+   "Podrška",
+   "Support",
+   "podrska.html"
+  ]
+ ],
+ "sekcije": [
+  {
+   "id": "prava",
+   "naslov": [
+    "Prava iz Zakona o pravima pacijenata",
+    "Rights under the Law on Patients' Rights"
+   ],
+   "blokovi": [
+    [
+     "p",
+     "Zakon o pravima pacijenata važi za sve koji koriste zdravstvenu zaštitu u Srbiji. Za osobe sa hroničnom bolešću najvažnija su ova prava:",
+     "The Law on Patients' Rights applies to everyone who uses health care in Serbia. For people with a chronic disease these rights matter most:"
+    ],
+    [
+     "li",
+     "pravo na obaveštenje: lekar treba da vam razumljivo objasni dijagnozu, predloženo lečenje, rizike i druge mogućnosti",
+     "the right to information: your doctor should explain the diagnosis, the proposed treatment, its risks and the alternatives in a way you understand"
+    ],
+    [
+     "li",
+     "pravo na pristanak: bez vašeg pristanka ne može se sprovesti medicinska mera, osim u hitnim slučajevima",
+     "the right to consent: no medical procedure can be done without your consent, except in emergencies"
+    ],
+    [
+     "li",
+     "pravo na drugo stručno mišljenje lekara iste specijalnosti",
+     "the right to a second opinion from a doctor of the same speciality"
+    ],
+    [
+     "li",
+     "pravo na uvid u medicinsku dokumentaciju i kopiju dokumentacije",
+     "the right to see your medical records and get a copy"
+    ],
+    [
+     "li",
+     "pravo na poverljivost podataka o zdravstvenom stanju",
+     "the right to confidentiality of information about your health"
+    ],
+    [
+     "li",
+     "pravo na prigovor ako smatrate da vam je neko pravo uskraćeno",
+     "the right to complain if you think one of your rights was denied"
+    ],
+    [
+     "p",
+     "Prigovor se podnosi savetniku pacijenata, koji radi pri jedinici lokalne samouprave (opštini ili gradu). Kontakt savetnika pacijenata potražite na sajtu svoje opštine ili u zdravstvenoj ustanovi, gde mora biti istaknut.",
+     "A complaint is submitted to the patients' adviser, who works for the local government (municipality or city). Find the patients' adviser's contact on your municipality's website or at the health institution, where it must be displayed."
+    ]
+   ]
+  },
+  {
+   "id": "osiguranje",
+   "naslov": [
+    "Zdravstveno osiguranje i lekovi",
+    "Health insurance and medicines"
+   ],
+   "blokovi": [
+    [
+     "p",
+     "Lekovi koji se izdaju na teret obaveznog zdravstvenog osiguranja nalaze se na <a href=\"https://www.rfzo.rs/index.php/osiguranalica/lekovi-info\" rel=\"noopener\">Listi lekova RFZO</a>. Uz neke lekove stoje posebni uslovi: za koje bolesti se propisuju, ko ih propisuje i da li je potrebna odluka komisije.",
+     "Medicines covered by compulsory health insurance are on the <a href=\"https://www.rfzo.rs/index.php/osiguranalica/lekovi-info\" rel=\"noopener\">RFZO list of medicines</a>. Some medicines have special conditions: which diseases they are prescribed for, who prescribes them and whether a committee must approve them."
+    ],
+    [
+     "li",
+     "Klasične lekove, na primer metotreksat ili sulfasalazin, uvodi reumatolog, a dalje ih na recept propisuje izabrani lekar.",
+     "Classic medicines such as methotrexate or sulfasalazine are started by a rheumatologist and then prescribed by your chosen doctor."
+    ],
+    [
+     "li",
+     "Biološke i ciljane lekove odobrava stručna komisija na predlog reumatologa, kada su ispunjeni uslovi propisani uz Listu lekova.",
+     "Biologic and targeted medicines are approved by an expert committee on your rheumatologist's proposal, when the conditions set with the list of medicines are met."
+    ],
+    [
+     "li",
+     "Za neke usluge i lekove plaća se participacija. Koje grupe osiguranika su oslobođene participacije, proverite na sajtu RFZO-a ili kod izabranog lekara.",
+     "For some services and medicines there is a co-payment. Check on the RFZO website or with your chosen doctor which groups of insured people are exempt."
+    ],
+    [
+     "p",
+     "Ortopedska pomagala, na primer ortoze, uloške ili štap, propisuje lekar specijalista prema Pravilniku o medicinsko-tehničkim pomagalima RFZO-a.",
+     "Orthopaedic aids such as braces, insoles or a walking stick are prescribed by a specialist under the RFZO rulebook on medical and technical aids."
+    ]
+   ]
+  },
+  {
+   "id": "bolovanje",
+   "naslov": [
+    "Bolovanje",
+    "Sick leave"
+   ],
+   "blokovi": [
+    [
+     "p",
+     "Privremenu sprečenost za rad (bolovanje) utvrđuje izabrani lekar. Kada bolovanje traje duže od roka propisanog Zakonom o zdravstvenom osiguranju, o produženju odlučuje lekarska komisija RFZO-a. Rok se poslednjih godina menjao, a za neke bolesti i stanja važi duži rok, pa ga proverite kod lekara ili u filijali RFZO-a.",
+     "Temporary inability to work (sick leave) is decided by your chosen doctor. When sick leave lasts longer than the period set by the Law on Health Insurance, an RFZO medical committee decides on an extension. The period has changed in recent years and a longer period applies to some diseases and conditions, so check it with your doctor or at an RFZO branch."
+    ],
+    [
+     "p",
+     "Ako se bolest često pogoršava, sačuvajte izveštaje reumatologa i otpusne liste. Oni su potrebni i komisiji RFZO-a i kasnije PIO fondu.",
+     "If your disease flares often, keep your rheumatologist's reports and discharge letters. Both the RFZO committee and later the PIO fund will need them."
+    ]
+   ]
+  },
+  {
+   "id": "invalidnost",
+   "naslov": [
+    "Invalidnost i telesno oštećenje",
+    "Disability and physical impairment"
+   ],
+   "blokovi": [
+    [
+     "p",
+     "O invalidnosti (gubitku radne sposobnosti) i telesnom oštećenju odlučuje <a href=\"https://www.pio.rs/\" rel=\"noopener\">Republički fond za penzijsko i invalidsko osiguranje (PIO)</a>. Postupak u glavnim koracima:",
+     "Disability (loss of work capacity) and physical impairment are decided by the <a href=\"https://www.pio.rs/\" rel=\"noopener\">Pension and Disability Insurance Fund (PIO)</a>. The main steps are:"
+    ],
+    [
+     "li",
+     "Zahtev se podnosi filijali PIO fonda, uz medicinsku dokumentaciju.",
+     "You submit an application at a PIO branch office, with your medical records."
+    ],
+    [
+     "li",
+     "Lekari veštaci PIO fonda ocenjuju radnu sposobnost ili procenat telesnog oštećenja.",
+     "The PIO fund's medical assessors evaluate your work capacity or the percentage of physical impairment."
+    ],
+    [
+     "li",
+     "Na rešenje se možete žaliti u roku navedenom u samom rešenju.",
+     "You can appeal the decision within the deadline stated in the decision itself."
+    ],
+    [
+     "p",
+     "Telesno oštećenje ne znači gubitak radne sposobnosti: može da se prizna i osobi koja i dalje radi. Pre podnošenja zahteva razgovarajte sa helperom, koji zna koja dokumentacija se obično traži.",
+     "Physical impairment does not mean you have lost your capacity to work: it can be recognised for someone who is still working. Before you apply, talk to a helper, who knows which records are usually asked for."
+    ]
+   ]
+  },
+  {
+   "id": "banje",
+   "naslov": [
+    "Banjsko lečenje (produžena rehabilitacija)",
+    "Spa treatment (extended rehabilitation)"
+   ],
+   "blokovi": [
+    [
+     "p",
+     "RFZO pokriva produženu rehabilitaciju u specijalizovanim bolnicama za rehabilitaciju, za stanja sa propisane <a href=\"https://www.rfzo.rs/download/pravilnici/banje/Lista_indikacija.pdf\" rel=\"noopener\">liste indikacija</a>. Za reumatske bolesti to su najčešće Niška banja, Jodna banja u Novom Sadu i druge specijalne bolnice.",
+     "RFZO covers extended rehabilitation in specialised rehabilitation hospitals for conditions on the set <a href=\"https://www.rfzo.rs/download/pravilnici/banje/Lista_indikacija.pdf\" rel=\"noopener\">list of indications</a>. For rheumatic diseases these are most often Niška Banja, the Jodna Banja hospital in Novi Sad and other special hospitals."
+    ],
+    [
+     "li",
+     "Predlog za rehabilitaciju daje lekar specijalista, najčešće reumatolog ili fizijatar.",
+     "The proposal for rehabilitation is made by a specialist, usually a rheumatologist or a physiatrist."
+    ],
+    [
+     "li",
+     "Odluku donosi lekarska komisija RFZO-a, prema Pravilniku o medicinskoj rehabilitaciji.",
+     "The decision is made by an RFZO medical committee, under the rulebook on medical rehabilitation."
+    ],
+    [
+     "li",
+     "Trajanje i ponavljanje rehabilitacije zavise od indikacije i propisani su pravilnikom.",
+     "How long rehabilitation lasts and how often it can be repeated depend on the indication and are set by the rulebook."
+    ],
+    [
+     "p",
+     "U Niškoj banji i Jodnoj banji rade helperi ORS-a, koji mogu da vam pomognu na licu mesta. Kontakti su na stranici <a href=\"kontakt.html#podruznice\">Kontakt</a>.",
+     "ORS helpers work at Niška Banja and Jodna Banja and can help you in person. Contacts are on the <a href=\"kontakt.html#podruznice\">Contact</a> page."
+    ]
+   ]
+  },
+  {
+   "id": "korak-po-korak",
+   "naslov": [
+    "Korak po korak: kako ostvariti pravo",
+    "Step by step: how to claim a right"
+   ],
+   "blokovi": [
+    [
+     "napomena",
+     "<strong>Nacrt za proveru:</strong> korake ispod napisali smo prema opštim pravilima i treba da ih proveri helper ili pravnik pre konačne objave. Obrasci, rokovi i nadležnosti se menjaju; važeći tekst propisa je u <a href=\"https://www.pravno-informacioni-sistem.rs/\" rel=\"noopener\">Pravno-informacioni sistem</a>.",
+     "<strong>Draft for review:</strong> the steps below follow the general rules and should be checked by a helper or lawyer before final publication. Forms, deadlines and responsibilities change; the current text of regulations is in the <a href=\"https://www.pravno-informacioni-sistem.rs/\" rel=\"noopener\">Legal Information System</a>."
+    ],
+    [
+     "h3",
+     "Banjsko lečenje (produžena rehabilitacija)",
+     "Spa treatment (extended rehabilitation)"
+    ],
+    [
+     "ol",
+     "Razgovarajte sa reumatologom ili fizijatrom da li vaše stanje spada u indikacije za produženu rehabilitaciju.",
+     "Ask your rheumatologist or physiatrist whether your condition is on the list of indications for extended rehabilitation."
+    ],
+    [
+     "ol",
+     "Lekar specijalista piše predlog za rehabilitaciju i prilaže medicinsku dokumentaciju (izveštaje, nalaze).",
+     "The specialist writes a rehabilitation proposal and attaches your medical records (reports, test results)."
+    ],
+    [
+     "ol",
+     "Predlog razmatra lekarska komisija filijale <a href=\"https://www.rfzo.rs/\" rel=\"noopener\">RFZO</a> i donosi ocenu.",
+     "The medical board of your <a href=\"https://www.rfzo.rs/\" rel=\"noopener\">RFZO</a> branch reviews the proposal and issues an assessment."
+    ],
+    [
+     "ol",
+     "Sa odobrenjem se javljate specijalizovanoj bolnici za rehabilitaciju (banji) i dogovarate termin.",
+     "With the approval, contact the specialised rehabilitation hospital (spa) and book a date."
+    ],
+    [
+     "ol",
+     "Ako je zahtev odbijen, pitajte za pouku o pravnom leku u rešenju i javite se helperu.",
+     "If the request is refused, check the instructions on how to appeal in the decision and contact a helper."
+    ],
+    [
+     "p",
+     "Propis: Pravilnik o medicinskoj rehabilitaciji u stacionarnim zdravstvenim ustanovama specijalizovanim za rehabilitaciju.",
+     "Regulation: Rulebook on medical rehabilitation in inpatient health institutions specialised in rehabilitation."
+    ],
+    [
+     "h3",
+     "Ortopedska i druga pomagala",
+     "Orthopaedic and other aids"
+    ],
+    [
+     "ol",
+     "Lekar specijalista (najčešće fizijatar ili ortoped) utvrđuje da vam je pomagalo potrebno i propisuje ga na propisanom obrascu.",
+     "A specialist (usually a physiatrist or orthopaedist) confirms you need the aid and prescribes it on the official form."
+    ],
+    [
+     "ol",
+     "Za neka pomagala potrebna je i overa lekarske komisije RFZO-a. Pitajte lekara ili filijalu da li to važi za vaše pomagalo.",
+     "Some aids also need approval from the RFZO medical board. Ask your doctor or the branch whether this applies to yours."
+    ],
+    [
+     "ol",
+     "Pomagalo preuzimate kod isporučioca koji ima ugovor sa RFZO-om (ortopedska kuća ili apoteka).",
+     "You collect the aid from a supplier that has a contract with the RFZO (an orthopaedic workshop or pharmacy)."
+    ],
+    [
+     "ol",
+     "Pravilnik određuje i rok trajanja pomagala, posle kog možete dobiti novo.",
+     "The rulebook also sets how long each aid must last before you can get a new one."
+    ],
+    [
+     "p",
+     "Propis: Pravilnik o medicinsko-tehničkim pomagalima koja se obezbeđuju iz sredstava obaveznog zdravstvenog osiguranja.",
+     "Regulation: Rulebook on medical-technical aids provided from compulsory health insurance."
+    ],
+    [
+     "h3",
+     "Invalidnost i telesno oštećenje",
+     "Disability and physical impairment"
+    ],
+    [
+     "ol",
+     "Sakupite medicinsku dokumentaciju: izveštaje reumatologa, otpusne liste, nalaze, mišljenje o radnoj sposobnosti.",
+     "Gather your medical records: rheumatologist reports, discharge letters, test results, opinions on your capacity to work."
+    ],
+    [
+     "ol",
+     "Zahtev se podnosi filijali <a href=\"https://www.pio.rs/\" rel=\"noopener\">PIO fonda</a>. Kod gubitka radne sposobnosti postupak često pokreće izabrani lekar, pa pitajte njega kako se kod vas podnosi.",
+     "The application goes to your branch of the <a href=\"https://www.pio.rs/\" rel=\"noopener\">PIO Fund</a>. For loss of work capacity the process is often started by your chosen doctor, so ask how it works in your case."
+    ],
+    [
+     "ol",
+     "Lekari veštaci PIO fonda pregledaju vas i dokumentaciju i daju nalaz.",
+     "The PIO Fund's medical assessors examine you and your records and issue a finding."
+    ],
+    [
+     "ol",
+     "Na osnovu nalaza PIO fond donosi rešenje.",
+     "The PIO Fund issues a decision based on that finding."
+    ],
+    [
+     "ol",
+     "Ako se ne slažete, uložite žalbu u roku koji piše u rešenju.",
+     "If you disagree, appeal within the deadline stated in the decision."
+    ],
+    [
+     "p",
+     "Propis: Zakon o penzijskom i invalidskom osiguranju.",
+     "Regulation: Law on Pension and Disability Insurance."
+    ],
+    [
+     "h3",
+     "Pomoć i nega drugog lica",
+     "Allowance for care and assistance"
+    ],
+    [
+     "ol",
+     "Ako vam je zbog bolesti potrebna tuđa pomoć u svakodnevnim poslovima, pitajte izabranog lekara za mišljenje i dokumentaciju.",
+     "If your illness means you need help from another person with everyday tasks, ask your chosen doctor for an opinion and records."
+    ],
+    [
+     "ol",
+     "Penzioneri i osiguranici podnose zahtev za novčanu naknadu PIO fondu; osobe koje nisu osigurane podnose zahtev centru za socijalni rad.",
+     "Pensioners and insured people apply to the PIO Fund for the allowance; people without insurance apply to the social welfare centre."
+    ],
+    [
+     "ol",
+     "Sledi veštačenje i rešenje, na koje se možete žaliti u roku navedenom u rešenju.",
+     "An assessment and a decision follow, and you can appeal within the deadline in the decision."
+    ],
+    [
+     "p",
+     "Propisi: Zakon o penzijskom i invalidskom osiguranju; Zakon o socijalnoj zaštiti.",
+     "Regulations: Law on Pension and Disability Insurance; Law on Social Protection."
+    ]
+   ]
+  },
+  {
+   "id": "propisi",
+   "naslov": [
+    "Propisi i korisni linkovi",
+    "Regulations and useful links"
+   ],
+   "blokovi": [
+    [
+     "li",
+     "<a href=\"https://www.rfzo.rs/\" rel=\"noopener\">Republički fond za zdravstveno osiguranje (RFZO)</a>: Lista lekova, pravilnici, filijale",
+     "<a href=\"https://www.rfzo.rs/\" rel=\"noopener\">Republic Health Insurance Fund (RFZO)</a>: list of medicines, rulebooks, branch offices"
+    ],
+    [
+     "li",
+     "<a href=\"https://www.rfzo.rs/download/brosure/Brosura-Rehabilitacija.pdf\" rel=\"noopener\">Brošura RFZO-a o rehabilitaciji</a> (PDF)",
+     "<a href=\"https://www.rfzo.rs/download/brosure/Brosura-Rehabilitacija.pdf\" rel=\"noopener\">RFZO brochure on rehabilitation</a> (PDF, in Serbian)"
+    ],
+    [
+     "li",
+     "<a href=\"https://www.pio.rs/\" rel=\"noopener\">Republički fond za penzijsko i invalidsko osiguranje (PIO)</a>",
+     "<a href=\"https://www.pio.rs/\" rel=\"noopener\">Pension and Disability Insurance Fund (PIO)</a>"
+    ],
+    [
+     "li",
+     "<a href=\"https://www.pravno-informacioni-sistem.rs/\" rel=\"noopener\">Pravno-informacioni sistem Republike Srbije</a>: važeći tekst Zakona o pravima pacijenata, Zakona o zdravstvenom osiguranju i Zakona o PIO",
+     "<a href=\"https://www.pravno-informacioni-sistem.rs/\" rel=\"noopener\">Legal Information System of the Republic of Serbia</a>: current text of the Law on Patients' Rights, the Law on Health Insurance and the Law on Pension and Disability Insurance"
+    ],
+    [
+     "li",
+     "<a href=\"https://www.zdravlje.gov.rs/\" rel=\"noopener\">Ministarstvo zdravlja</a>",
+     "<a href=\"https://www.zdravlje.gov.rs/\" rel=\"noopener\">Ministry of Health</a>"
+    ],
+    [
+     "napomena",
+     "<strong>Važno:</strong> ovaj tekst je vodič, a ne pravni savet. Poslednja provera: novembar 2026. Ako primetite da je neko pravilo promenjeno, javite nam na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.",
+     "<strong>Important:</strong> this text is a guide, not legal advice. Last reviewed: November 2026. If you notice that a rule has changed, let us know at <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>."
+    ]
+   ]
+  }
+ ],
+ "ukratko3": [
+  "Kao pacijent imate pravo na informacije, drugo mišljenje i uvid u svoju dokumentaciju. Zdravstveno osiguranje pokriva preglede, lekove sa Liste lekova, bolovanje i, pod propisanim uslovima, banjsko lečenje. O invalidnosti i telesnom oštećenju odlučuju posebne komisije, a helper vam može pomoći da pripremite papire.",
+  "As a patient you have the right to information, a second opinion and access to your medical records. Health insurance covers check-ups, medicines on the list of medicines, sick leave and, under set conditions, spa rehabilitation. Disability and physical impairment are decided by special committees, and a helper can help you prepare the paperwork."
+ ]
+}

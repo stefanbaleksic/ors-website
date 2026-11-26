@@ -1,0 +1,35 @@
+<!--meta {"naslov": "Stranica nije pronađena", "meni": "", "opis": "Tražena stranica ne postoji ili je premeštena. Pretražite sajt ORS-a ili izaberite neku od najtraženijih stranica.", "uvod": "Možda je stranica premeštena kada smo pravili novi sajt, ili je adresa pogrešno upisana. Pomoći ćemo vam da nađete ono što tražite."} -->
+<section class="pocetna-pretraga" aria-label="Pretraga sajta" data-pocetna="1">
+  <div class="wrap">
+    <form role="search" action="arhiva.html">
+      <label for="pocetna-trazi">Šta tražite?</label>
+      <div class="red"><input id="pocetna-trazi" type="search" autocomplete="off" data-indeks="pretraga.json" placeholder="npr. lupus, biološki lekovi, banja, helper" aria-describedby="pocetna-pomoc" aria-controls="pocetna-rezultati"><button type="submit" class="dugme dugme-roze">Traži</button></div>
+      <p class="pomoc" id="pocetna-pomoc">Pretražuje bolesti, lekove, savete i vesti na sajtu.</p>
+      <p id="pocetna-status" class="vidljivo-samo-citacu" aria-live="polite"></p>
+      <ul id="pocetna-rezultati" hidden></ul>
+    </form>
+  </div>
+</section>
+<div class="wrap sadrzaj-raspored">
+  <article class="tekst">
+    <h2>Najtraženije stranice</h2>
+    <ul>
+      <li><a href="index.html">Početna strana</a></li>
+      <li><a href="bolesti.html">Reumatske bolesti A–Ž</a></li>
+      <li><a href="lekovi.html">Lekovi i terapije</a></li>
+      <li><a href="cesta-pitanja.html">Najčešća pitanja</a></li>
+      <li><a href="podrska.html#helperi">Razgovarajte sa helperom</a></li>
+      <li><a href="arhiva.html">Arhiva vesti od 2015.</a></li>
+      <li><a href="materijali.html">Brošure i materijali</a></li>
+      <li><a href="clanstvo.html">Postanite član</a></li>
+    </ul>
+    <p>Ako ste stigli preko linka sa drugog sajta, javite nam na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a> koji link ne radi, pa ćemo ga popraviti.</p>
+  </article>
+  <aside class="bocno">
+    <div class="okvir okvir-rezeda">
+      <h2>Radije biste da pitate?</h2>
+      <p>Helper će vam rado pomoći.</p>
+      <a class="tel" href="tel:+381603344692" data-notr>060 33 44 692</a>
+    </div>
+  </aside>
+</div>

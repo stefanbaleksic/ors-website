@@ -1,0 +1,330 @@
+== aksijalni-spondiloartritis
+## sta-je | Šta je aksijalni spondiloartritis? | What is axial spondyloarthritis?
+p: Aksijalni spondiloartritis (aksSpA) je hronična zapaljenska bolest kičme i krsno-bedrenih (sakroilijačnih) zglobova, koji povezuju kičmu sa karlicom. Ranije se nazivao ankilozirajući spondilitis ili Behterevljeva bolest.
+= Axial spondyloarthritis (axSpA) is a chronic inflammatory disease of the spine and the sacroiliac joints, which connect the spine to the pelvis. It used to be called ankylosing spondylitis or Bechterew's disease.
+p: Postoje 2 oblika. Kod radiografskog oblika promene na krsno-bedrenim zglobovima vide se na rendgenu. Kod neradiografskog oblika rendgen je uredan, a zapaljenje se vidi na magnetnoj rezonanci. Oba oblika mogu da izazovu jednako jake tegobe.
+= There are 2 forms. In the radiographic form, changes in the sacroiliac joints are visible on X-ray. In the non-radiographic form the X-ray is normal and the inflammation shows on MRI. Both forms can cause equally severe symptoms.
+p: Kod dela obolelih zapaljenje vremenom dovodi do stvaranja nove kosti između pršljenova, pa kičma gubi pokretljivost. Savremeno lečenje i redovne vežbe mogu da uspore ili spreče taj proces.
+= In some people the inflammation eventually leads to new bone forming between the vertebrae, so the spine loses mobility. Modern treatment and regular exercise can slow or prevent this process.
+p: Bolest skoro uvek počinje pre 45. godine, najčešće u 20-im godinama. Muškarci i žene obolevaju približno jednako često, ali se kod žena dijagnoza češće postavlja kasnije.
+= The disease almost always begins before 45, most often in the 20s. Men and women are affected about equally, but women are more often diagnosed later.
+
+## uzroci | Uzroci i faktori rizika | Causes and risk factors
+p: Uzrok nije sasvim poznat. Najvažniji nasledni faktor je gen HLA-B27, koji ima većina obolelih. Ipak, većina ljudi sa HLA-B27 nikada ne dobije ovu bolest.
+= The cause is not fully known. The most important inherited factor is the HLA-B27 gene, which most patients carry. Still, most people with HLA-B27 never develop the disease.
+li: bolest je češća kod srodnika obolelih
+= the disease is more common in relatives of people who have it
+li: zapaljenske bolesti creva (Kronova bolest, ulcerozni kolitis) i psorijaza povezane su sa spondiloartritisom
+= inflammatory bowel diseases (Crohn's disease, ulcerative colitis) and psoriasis are linked to spondyloarthritis
+li: pušenje ubrzava oštećenje kičme i smanjuje dejstvo lekova
+= smoking speeds up spinal damage and reduces the effect of medicines
+li: neke crevne i urinarne infekcije mogu da budu okidač kod osoba sa sklonošću
+= some gut and urinary infections may act as a trigger in people with a tendency
+
+## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+p: Glavni simptom je zapaljenski bol u leđima. On se razlikuje od uobičajenog, mehaničkog bola koji nastaje od opterećenja.
+= The main symptom is inflammatory back pain. It differs from ordinary, mechanical back pain caused by strain.
+li: bol u krstima i zadnjici koji traje duže od 3 meseca i počinje postepeno
+= pain in the lower back and buttocks that lasts longer than 3 months and starts gradually
+li: bol koji budi u drugoj polovini noći i tera vas da ustanete i prošetate
+= pain that wakes you in the second half of the night and makes you get up and walk around
+li: jutarnja ukočenost duža od pola sata, koja se smanjuje uz kretanje, a ne uz odmor
+= morning stiffness lasting more than half an hour, which improves with movement, not rest
+li: dobar odgovor na nesteroidne antiinflamatorne lekove u roku od 1 do 2 dana
+= a good response to non-steroidal anti-inflammatory drugs within 1 to 2 days
+li: bol u petama ili na mestima gde se tetive pripajaju za kost
+= pain in the heels or where tendons attach to bone
+li: otok kolena ili skočnog zgloba, otok celog prsta
+= swelling of a knee or ankle, swelling of a whole finger or toe
+li: crveno i bolno oko sa zamagljenim vidom (uveitis)
+= a red, painful eye with blurred vision (uveitis)
+li: umor i otežano duboko disanje zbog ukočenosti grudnog koša
+= fatigue and difficulty taking a deep breath because of a stiff chest
+p: Ako ste mlađi od 45 godina i bol u krstima ima ove osobine, tražite uput za reumatologa. Od prvih tegoba do dijagnoze u proseku prođe i više od 5 godina, a lečenje je uspešnije što ranije počne.
+= If you are under 45 and your back pain has these features, ask for a referral to a rheumatologist. On average more than 5 years pass between the first symptoms and diagnosis, and treatment works better the earlier it starts.
+
+## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+li: razgovor o osobinama bola i pregled pokretljivosti kičme i grudnog koša
+= a talk about the features of the pain and an examination of spine and chest mobility
+li: rendgen karlice za krsno-bedrene zglobove
+= pelvic X-ray of the sacroiliac joints
+li: magnetna rezonanca (MR) krsno-bedrenih zglobova, koja otkriva rano zapaljenje
+= MRI of the sacroiliac joints, which shows early inflammation
+li: analiza na HLA-B27 i nalazi zapaljenja (SE, CRP), koji mogu biti i uredni
+= HLA-B27 test and inflammation markers (ESR, CRP), which may also be normal
+p: Aktivnost bolesti se prati upitnicima BASDAI i ASDAS, koje pacijent popunjava pri kontrolama.
+= Disease activity is followed with the BASDAI and ASDAS questionnaires, which patients fill in at check-ups.
+
+## lecenje | Kako se leči | How it is treated
+p: Cilj lečenja je da se smanje bol i ukočenost, očuva pokretljivost kičme i spreči oštećenje. Lečenje se sastoji od vežbi i lekova i jedno bez drugog ne daje pun efekat.
+= The goal of treatment is to reduce pain and stiffness, keep the spine mobile and prevent damage. Treatment combines exercise and medicines, and neither gives the full effect without the other.
+li: svakodnevne vežbe istezanja, jačanja i disanja, uz fizioterapeuta na početku
+= daily stretching, strengthening and breathing exercises, with a physiotherapist at first
+li: nesteroidni antiinflamatorni lekovi (NSAIL) kao prva linija lečenja, u punoj dozi i redovno dok je bolest aktivna
+= non-steroidal anti-inflammatory drugs (NSAIDs) as first-line treatment, at full dose and regularly while the disease is active
+li: biološki lekovi (blokatori TNF-a i blokatori IL-17) kada NSAIL nisu dovoljni
+= biologic medicines (TNF blockers and IL-17 blockers) when NSAIDs are not enough
+li: ciljani lekovi u obliku tableta (JAK inhibitori)
+= targeted medicines in tablet form (JAK inhibitors)
+li: sulfasalazin i metotreksat pomažu samo kod zahvatanja perifernih zglobova, ne kičme
+= sulfasalazine and methotrexate help only when peripheral joints are affected, not the spine
+li: injekcije kortikosteroida u zglob ili oko tetive, ali ne dugotrajno u tabletama
+= corticosteroid injections into a joint or around a tendon, but not long-term tablets
+p: Pregled lekova, uključujući biološke lekove kao što je etanercept (<span data-notr>Enbrel</span>), nalazi se na stranici <a href="lekovi.html">Lekovi i terapije</a>.
+= An overview of medicines, including biologics such as etanercept (<span data-notr>Enbrel</span>), is on the <a href="lekovi.html">Medicines and treatments</a> page.
+
+## zivot | Život sa bolešću | Living with the disease
+li: vežbajte svaki dan po 20 do 30 minuta; plivanje, nordijsko hodanje i joga su posebno pogodni
+= exercise every day for 20 to 30 minutes; swimming, Nordic walking and yoga are especially suitable
+li: pazite na držanje tela tokom rada za računarom i vožnje; spavajte na čvrstom dušeku sa niskim jastukom
+= mind your posture when working at a computer and driving; sleep on a firm mattress with a low pillow
+li: prestanite da pušite, jer pušenje ubrzava ukočenje kičme i oštećuje pluća
+= stop smoking, because it speeds up spinal stiffening and damages the lungs
+li: izbegavajte sportove sa jakim udarcima i padovima ako je kičma već ukočena, jer je sklonija prelomu
+= avoid contact sports and falls if your spine is already stiff, because it is more prone to fracture
+li: redovno kontrolišite gustinu kostiju i zdravlje srca
+= have your bone density and heart health checked regularly
+li: većina obolelih može da radi; razgovarajte sa poslodavcem o prilagođenom radnom mestu i pauzama za kretanje
+= most people can work; talk to your employer about an adjusted workplace and breaks for movement
+
+## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
+li: crveno, bolno oko sa zamagljenim vidom i osetljivošću na svetlo (javite se oftalmologu isti dan)
+= a red, painful eye with blurred vision and sensitivity to light (see an eye doctor the same day)
+li: nov, jak bol u leđima ili vratu posle pada, čak i manjeg
+= new, severe back or neck pain after a fall, even a minor one
+li: trnjenje, slabost nogu ili problemi sa mokrenjem i stolicom
+= numbness, weakness in the legs or problems with bladder or bowel control
+li: visoka temperatura ili znaci infekcije dok uzimate biološke lekove
+= high fever or signs of infection while taking biologic medicines
+
+## pitanja | Česta pitanja | Frequently asked questions
+q: Da li ću završiti pogrbljen i ukočen?
+= Will I end up hunched and stiff?
+a: Danas je to mnogo ređe nego ranije. Uz rano lečenje, redovne vežbe i nepušenje većina obolelih zadržava dobru pokretljivost i normalan život.
+= This is much rarer today than in the past. With early treatment, regular exercise and not smoking, most people keep good mobility and a normal life.
+q: Ako imam HLA-B27, da li imam i bolest?
+= If I have HLA-B27, do I have the disease?
+a: Ne. HLA-B27 ima oko 8 odsto ljudi u Evropi, a samo mali deo njih dobije spondiloartritis. Nalaz ima smisla samo uz odgovarajuće tegobe.
+= No. About 8 percent of people in Europe carry HLA-B27, and only a small share of them develop spondyloarthritis. The result only matters together with matching symptoms.
+
+link: https://www.nhs.uk/conditions/ankylosing-spondylitis/ | NHS: Ankilozirajući spondilitis | NHS: Ankylosing spondylitis | Simptomi, vežbe i lečenje (na engleskom) | Symptoms, exercise and treatment
+link: https://medlineplus.gov/ankylosingspondylitis.html | MedlinePlus: Ankilozirajući spondilitis | MedlinePlus: Ankylosing spondylitis | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
+link: https://asif.info/ | ASIF | ASIF | Međunarodna federacija udruženja obolelih od aksijalnog spondiloartritisa (na engleskom) | International federation of axial spondyloarthritis patient groups
+link: https://www.versusarthritis.org/ | Versus Arthritis | Versus Arthritis | Vežbe i saveti za svakodnevni život (na engleskom) | Exercises and advice for daily life
+link: lekovi.html | Lekovi i terapije | Medicines and treatments | NSAIL, biološki i ciljani lekovi | NSAIDs, biologic and targeted medicines
+
+== psorijazni-artritis
+## sta-je | Šta je psorijazni artritis? | What is psoriatic arthritis?
+p: Psorijazni artritis (PsA) je hronična zapaljenska bolest zglobova, tetiva i mesta gde se tetive pripajaju za kost. Javlja se kod osoba koje imaju psorijazu kože ili noktiju, ili kod kojih psorijazu ima neko u porodici.
+= Psoriatic arthritis (PsA) is a chronic inflammatory disease of the joints, tendons and the places where tendons attach to bone. It occurs in people who have psoriasis of the skin or nails, or who have a family member with psoriasis.
+p: Oko 1 od 4 osobe sa psorijazom vremenom razvije i psorijazni artritis. Kod većine se promene na koži javljaju godinama pre bolova u zglobovima, ali kod dela obolelih je redosled obrnut.
+= About 1 in 4 people with psoriasis eventually develop psoriatic arthritis. In most, skin changes appear years before joint pain, but in some the order is reversed.
+p: Bolest ima više oblika: zahvatanje nekoliko velikih zglobova, simetrično zahvatanje malih zglobova slično reumatoidnom artritisu, zahvatanje krajnjih zglobova prstiju, zahvatanje kičme i, retko, težak destruktivni oblik.
+= The disease has several patterns: a few large joints, symmetrical small joints similar to rheumatoid arthritis, the end joints of the fingers, the spine and, rarely, a severe destructive form.
+p: Najčešće počinje između 30. i 50. godine i podjednako pogađa muškarce i žene.
+= It most often starts between 30 and 50 and affects men and women equally.
+
+## uzroci | Uzroci i faktori rizika | Causes and risk factors
+p: PsA nastaje kombinacijom nasledne sklonosti i okidača iz okoline koji pokreću zapaljenje. Nije zarazan.
+= PsA develops from a combination of inherited tendency and environmental triggers that set off inflammation. It is not contagious.
+li: teža psorijaza, psorijaza vlasišta, pregiba i noktiju nosi veći rizik
+= more severe psoriasis, and psoriasis of the scalp, skin folds and nails carry a higher risk
+li: gojaznost povećava rizik i slabi dejstvo lekova
+= obesity increases the risk and weakens the effect of medicines
+li: povrede zgloba ili tetive ponekad prethode početku bolesti
+= a joint or tendon injury sometimes comes before the disease starts
+li: psorijazni artritis kod roditelja ili braće i sestara
+= psoriatic arthritis in a parent, brother or sister
+
+## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+li: bol, otok i ukočenost zglobova, često nesimetrično, na primer samo jedno koleno i nekoliko prstiju
+= pain, swelling and stiffness in joints, often asymmetrical, for example just one knee and a few fingers
+li: otok celog prsta na ruci ili nozi („prst kao kobasica“, daktilitis)
+= swelling of a whole finger or toe ("sausage digit", dactylitis)
+li: bol u petama, tabanima i laktovima, na mestima gde se tetive pripajaju za kost (entezitis)
+= pain in the heels, soles and elbows, where tendons attach to bone (enthesitis)
+li: promene na noktima: tačkasta udubljenja, zadebljanje i odvajanje nokta od ležišta
+= nail changes: pitting, thickening and the nail lifting from its bed
+li: zapaljenski bol u leđima i jutarnja ukočenost
+= inflammatory back pain and morning stiffness
+li: umor, ponekad crvenilo i bol oka
+= fatigue, sometimes a red and painful eye
+p: Ako imate psorijazu i bol ili otok zglobova, recite to dermatologu i tražite uput za reumatologa. Dermatolog i reumatolog treba da sarađuju, jer neki lekovi leče i kožu i zglobove.
+= If you have psoriasis and joint pain or swelling, tell your dermatologist and ask for a referral to a rheumatologist. The dermatologist and rheumatologist should work together, because some medicines treat both skin and joints.
+
+## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+p: Dijagnozu postavlja reumatolog na osnovu pregleda zglobova, kože i noktiju. Ne postoji test krvi koji potvrđuje PsA.
+= A rheumatologist makes the diagnosis by examining the joints, skin and nails. No blood test confirms PsA.
+li: reumatoidni faktor i anti-CCP antitela su obično negativni, što pomaže u razlikovanju od reumatoidnog artritisa
+= rheumatoid factor and anti-CCP antibodies are usually negative, which helps tell it apart from rheumatoid arthritis
+li: nalazi zapaljenja (SE, CRP), koji kod dela pacijenata ostaju normalni
+= inflammation markers (ESR, CRP), which stay normal in some patients
+li: rendgen šaka i stopala, ultrazvuk zglobova i tetiva, po potrebi magnetna rezonanca
+= X-rays of the hands and feet, ultrasound of joints and tendons, and MRI when needed
+li: mokraćna kiselina, da bi se isključio giht
+= uric acid, to rule out gout
+
+## lecenje | Kako se leči | How it is treated
+p: Cilj lečenja je remisija ili minimalna aktivnost bolesti u zglobovima, tetivama, koži i noktima. Izbor leka zavisi od toga koji su delovi tela najviše zahvaćeni.
+= The goal of treatment is remission or minimal disease activity in the joints, tendons, skin and nails. The choice of medicine depends on which parts of the body are most affected.
+li: nesteroidni antiinflamatorni lekovi i injekcije kortikosteroida u zglob za ublažavanje tegoba
+= non-steroidal anti-inflammatory drugs and corticosteroid joint injections to ease symptoms
+li: lekovi koji menjaju tok bolesti: metotreksat, sulfasalazin i leflunomid
+= disease-modifying drugs: methotrexate, sulfasalazine and leflunomide
+li: biološki lekovi: blokatori TNF-a, blokatori IL-17 i IL-23, koji deluju i na kožu
+= biologic medicines: TNF blockers and IL-17 and IL-23 blockers, which also work on the skin
+li: ciljani lekovi u obliku tableta: JAK inhibitori i apremilast
+= targeted tablet medicines: JAK inhibitors and apremilast
+li: fizikalna terapija, uložci za cipele kod bola u petama
+= physiotherapy, and shoe insoles for heel pain
+li: lečenje kože kremama i svetlosnom terapijom u saradnji sa dermatologom
+= skin treatment with creams and light therapy together with a dermatologist
+p: Pregled lekova, uključujući biološke lekove kao što je etanercept (<span data-notr>Enbrel</span>), nalazi se na stranici <a href="lekovi.html">Lekovi i terapije</a>.
+= An overview of medicines, including biologics such as etanercept (<span data-notr>Enbrel</span>), is on the <a href="lekovi.html">Medicines and treatments</a> page.
+
+## zivot | Život sa bolešću | Living with the disease
+li: održavajte zdravu telesnu težinu; čak i umereno mršavljenje smanjuje aktivnost bolesti i poboljšava odgovor na lekove
+= keep a healthy weight; even moderate weight loss reduces disease activity and improves the response to medicines
+li: krećite se svakog dana; plivanje i vožnja bicikla manje opterećuju bolne pete i kolena
+= move every day; swimming and cycling put less strain on painful heels and knees
+li: ne pušite i ograničite alkohol, naročito uz metotreksat
+= do not smoke and limit alcohol, especially with methotrexate
+li: kod psorijaze je povećan rizik od bolesti srca, dijabetesa i masne jetre, pa redovno kontrolišite pritisak, šećer i masnoće
+= psoriasis raises the risk of heart disease, diabetes and fatty liver, so have blood pressure, sugar and lipids checked regularly
+li: negujte kožu i nokte i izbegavajte povrede kože, koje mogu da izazovu nove promene
+= look after your skin and nails and avoid skin injuries, which can cause new patches
+li: stres može da pogorša i kožu i zglobove; tehnike opuštanja i podrška drugih pomažu
+= stress can worsen both skin and joints; relaxation techniques and support from others help
+
+## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
+li: crveno, bolno oko sa zamagljenim vidom
+= a red, painful eye with blurred vision
+li: naglo otečen, vreo zglob uz povišenu temperaturu
+= a suddenly swollen, hot joint with a fever
+li: znaci infekcije dok uzimate biološke lekove ili imunosupresive
+= signs of infection while taking biologic medicines or immunosuppressants
+li: naglo i rašireno pogoršanje psorijaze po celom telu
+= a sudden, widespread worsening of psoriasis over the whole body
+
+## pitanja | Česta pitanja | Frequently asked questions
+q: Mogu li da imam psorijazni artritis bez psorijaze?
+= Can I have psoriatic arthritis without psoriasis?
+a: Da. Kod oko 15 odsto obolelih artritis se javi pre promena na koži. Tada pomažu promene na noktima i psorijaza u porodici.
+= Yes. In about 15 percent of patients the arthritis appears before skin changes. Nail changes and psoriasis in the family then help with the diagnosis.
+q: Da li je potrebno da idem i kod dermatologa i kod reumatologa?
+= Do I need to see both a dermatologist and a rheumatologist?
+a: Najbolje je da oba lekara znaju za vašu terapiju. Neki lekovi za kožu ne deluju na zglobove, i obrnuto, pa se izbor dogovara zajedno.
+= It is best if both doctors know about your treatment. Some skin medicines do not work on the joints, and vice versa, so the choice should be agreed together.
+
+link: https://www.nhs.uk/conditions/psoriatic-arthritis/ | NHS: Psorijazni artritis | NHS: Psoriatic arthritis | Simptomi i lečenje (na engleskom) | Symptoms and treatment
+link: https://medlineplus.gov/psoriaticarthritis.html | MedlinePlus: Psorijazni artritis | MedlinePlus: Psoriatic arthritis | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
+link: https://ifpa-pso.com/ | IFPA | IFPA | Međunarodna federacija udruženja obolelih od psorijaze (na engleskom) | International Federation of Psoriasis Associations
+link: https://www.eular.org/ | EULAR | EULAR | Evropske preporuke za lečenje psorijaznog artritisa (na engleskom) | European recommendations for psoriatic arthritis treatment
+link: lekovi.html | Lekovi i terapije | Medicines and treatments | Lekovi koji leče i kožu i zglobove | Medicines that treat both skin and joints
+
+== fibromijalgija
+## sta-je | Šta je fibromijalgija? | What is fibromyalgia?
+p: Fibromijalgija je hronično stanje u kome je nervni sistem preosetljiv na bol. Mozak i kičmena moždina pojačavaju signale bola, pa i blagi dodir ili napor mogu da bole jače nego inače. To se naziva centralna senzitizacija.
+= Fibromyalgia is a chronic condition in which the nervous system is oversensitive to pain. The brain and spinal cord amplify pain signals, so even a light touch or effort can hurt more than usual. This is called central sensitisation.
+p: Fibromijalgija nije zapaljenska bolest i ne oštećuje zglobove, mišiće ni unutrašnje organe. Ipak, bol je stvaran i značajno utiče na rad, porodični život i raspoloženje.
+= Fibromyalgia is not an inflammatory disease and does not damage joints, muscles or internal organs. Even so, the pain is real and significantly affects work, family life and mood.
+p: Javlja se kod 2 do 4 odsto ljudi, mnogo češće kod žena, najčešće između 30. i 60. godine. Može da postoji samostalno ili uz druge reumatske bolesti, kao što su reumatoidni artritis i lupus.
+= It affects 2 to 4 percent of people, much more often women, most often between 30 and 60. It can occur on its own or together with other rheumatic diseases, such as rheumatoid arthritis and lupus.
+
+## uzroci | Uzroci i faktori rizika | Causes and risk factors
+p: Tačan uzrok nije poznat. Smatra se da fibromijalgija nastaje kada se kod osobe sa sklonošću poklopi više okolnosti koje menjaju način na koji nervni sistem obrađuje bol.
+= The exact cause is not known. Fibromyalgia is thought to develop when several circumstances that change how the nervous system processes pain coincide in a susceptible person.
+li: nasledna sklonost: fibromijalgija je češća kod srodnika
+= inherited tendency: fibromyalgia is more common among relatives
+li: dugotrajan stres, emocionalne ili fizičke traume
+= long-term stress, emotional or physical trauma
+li: poremećaj sna, koji pojačava osetljivost na bol
+= disturbed sleep, which increases sensitivity to pain
+li: infekcije, povrede ili operacije posle kojih bol ne prolazi
+= infections, injuries or operations after which the pain does not go away
+li: druge hronične bolne bolesti, uključujući zapaljenske reumatske bolesti
+= other chronic pain conditions, including inflammatory rheumatic diseases
+
+## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+li: rasprostranjen bol u mišićima i telu, sa obe strane tela, iznad i ispod struka, koji traje duže od 3 meseca
+= widespread pain in muscles and the body, on both sides, above and below the waist, lasting more than 3 months
+li: izražen umor i san posle koga se ne budite odmorni
+= marked fatigue and sleep that does not leave you refreshed
+li: teškoće sa pamćenjem i koncentracijom („fibro magla“)
+= problems with memory and concentration ("fibro fog")
+li: ukočenost, osećaj otečenosti ili trnjenja šaka i stopala
+= stiffness, a feeling of swelling or tingling in the hands and feet
+li: glavobolje, bol u vilici, osetljiva creva i bešika
+= headaches, jaw pain, an irritable bowel and bladder
+li: pojačana osetljivost na hladnoću, buku, svetlo i mirise
+= increased sensitivity to cold, noise, light and smells
+li: anksioznost i potištenost, koje su često posledica stalnog bola
+= anxiety and low mood, which are often a result of constant pain
+p: Simptomi se pojačavaju pri stresu, promeni vremena, nedostatku sna i prevelikom naporu, a mogu da se smire u mirnijim periodima.
+= Symptoms get worse with stress, weather changes, lack of sleep and overexertion, and can settle in calmer periods.
+
+## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+p: Dijagnoza se postavlja na osnovu tegoba i pregleda. Laboratorijske analize i snimci su kod fibromijalgije uredni, ali su potrebni da bi se isključile druge bolesti sa sličnim simptomima.
+= The diagnosis is based on symptoms and examination. Laboratory tests and scans are normal in fibromyalgia, but they are needed to rule out other diseases with similar symptoms.
+li: krvna slika, sedimentacija i CRP, da bi se isključilo zapaljenje
+= blood count, ESR and CRP, to rule out inflammation
+li: hormoni štitaste žlezde, vitamin D, gvožđe i vitamin B12
+= thyroid hormones, vitamin D, iron and vitamin B12
+li: po potrebi antitela, ako postoji sumnja na zapaljensku reumatsku bolest
+= antibodies when needed, if an inflammatory rheumatic disease is suspected
+p: Lekari danas koriste upitnik o raširenosti bola i težini simptoma. Pritisak na tačno određene „bolne tačke“ više nije uslov za dijagnozu.
+= Doctors today use a questionnaire on how widespread the pain is and how severe the symptoms are. Pressing specific "tender points" is no longer required for diagnosis.
+
+## lecenje | Kako se leči | How it is treated
+p: Ne postoji jedan lek koji leči fibromijalgiju. Najbolje rezultate daje kombinacija više mera, koje pacijent uz podršku lekara postepeno uvodi u svakodnevni život. Evropske preporuke na prvo mesto stavljaju lečenje bez lekova.
+= There is no single medicine that cures fibromyalgia. The best results come from combining several measures, which the patient gradually brings into daily life with the doctor's support. European recommendations put treatment without medicines first.
+li: edukacija: razumevanje da bol ne znači oštećenje tela smanjuje strah i pomaže da se ponovo krećete
+= education: understanding that pain does not mean damage to the body reduces fear and helps you move again
+li: redovna fizička aktivnost koja se postepeno pojačava: šetnja, plivanje, vežbe u toploj vodi, joga i tai-či
+= regular physical activity that is increased gradually: walking, swimming, warm-water exercise, yoga and tai chi
+li: kognitivno-bihejvioralna terapija i druge psihološke metode za upravljanje bolom i stresom
+= cognitive behavioural therapy and other psychological methods for managing pain and stress
+li: higijena spavanja: isto vreme odlaska u krevet i buđenja, bez ekrana pre spavanja
+= sleep hygiene: the same bedtime and waking time, no screens before sleep
+li: lekovi po proceni lekara: niske doze amitriptilina, duloksetin ili pregabalin; obični lekovi protiv bolova i opioidi slabo pomažu
+= medicines as the doctor decides: low-dose amitriptyline, duloxetine or pregabalin; ordinary painkillers and opioids help little
+li: masaža, akupunktura i toplota mogu kod nekih da ublaže tegobe
+= massage, acupuncture and heat can ease symptoms for some people
+
+## zivot | Život sa bolešću | Living with the disease
+li: planirajte dan sa pauzama i ne radite sve odjednom u „dobrim“ danima, jer posle sledi pogoršanje
+= plan your day with breaks and do not do everything at once on "good" days, because a flare follows
+li: počnite sa kratkim vežbama od 5 do 10 minuta i polako produžavajte
+= start with short exercise sessions of 5 to 10 minutes and slowly make them longer
+li: birajte aktivnosti koje vam prijaju i koje vas raduju
+= choose activities that feel good and bring you joy
+li: objasnite porodici i kolegama šta je fibromijalgija; razumevanje okoline smanjuje stres
+= explain fibromyalgia to your family and colleagues; understanding from those around you reduces stress
+li: vodite dnevnik simptoma, sna i aktivnosti da biste prepoznali šta vam pogoršava tegobe
+= keep a diary of symptoms, sleep and activity to find out what makes things worse
+li: razgovarajte sa drugima koji imaju isto iskustvo, na primer u Grupi za fibromijalgiju ORS-a
+= talk to others with the same experience, for example in the ORS Fibromyalgia Group
+
+## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
+li: nov bol uz povišenu temperaturu, otok zglobova ili gubitak telesne težine
+= new pain with fever, swollen joints or weight loss
+li: slabost mišića, a ne samo bol
+= muscle weakness, not just pain
+li: misli o samopovređivanju ili osećaj da više ne možete da izdržite: pozovite 194 ili se odmah obratite lekaru
+= thoughts of self-harm or a feeling that you cannot cope any more: call 194 or contact a doctor straight away
+
+## pitanja | Česta pitanja | Frequently asked questions
+q: Da li je fibromijalgija „samo u glavi“?
+= Is fibromyalgia "all in the head"?
+a: Nije. Istraživanja pokazuju stvarne promene u obradi bola u nervnom sistemu. Psihološke metode pomažu zato što utiču na taj sistem, a ne zato što bol nije stvaran.
+= No. Research shows real changes in how the nervous system processes pain. Psychological methods help because they act on that system, not because the pain is not real.
+q: Da li će se pogoršavati sa godinama?
+= Will it get worse with age?
+a: Fibromijalgija ne oštećuje telo i obično ne napreduje. Kod mnogih se tegobe vremenom smanje uz redovnu aktivnost i dobar san.
+= Fibromyalgia does not damage the body and usually does not progress. For many people symptoms ease over time with regular activity and good sleep.
+
+link: https://www.nhs.uk/conditions/fibromyalgia/ | NHS: Fibromijalgija | NHS: Fibromyalgia | Simptomi, lečenje i samopomoć (na engleskom) | Symptoms, treatment and self-help
+link: https://medlineplus.gov/fibromyalgia.html | MedlinePlus: Fibromijalgija | MedlinePlus: Fibromyalgia | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
+link: https://www.versusarthritis.org/ | Versus Arthritis | Versus Arthritis | Saveti za vežbe i upravljanje umorom (na engleskom) | Advice on exercise and managing fatigue
+link: tema-enfa.html | ENFA i fibromijalgija u Evropi | ENFA and fibromyalgia in Europe | Vesti evropske mreže udruženja za fibromijalgiju | News from the European fibromyalgia network
+link: tema-psiholoski-kutak.html | Psihološki kutak | Psychology corner | Tekstovi o stresu, emocijama i podršci | Articles on stress, emotions and support

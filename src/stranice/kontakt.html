@@ -1,0 +1,84 @@
+<!--meta {"naslov": "Kontakt i podružnice", "meni": "o-nama", "mrvice": [["O nama", "o-nama.html"]], "opis": "Kontakti ORS-a: centrala u Beogradu, helperi i podružnice u Novom Sadu, Nišu, Užicu, Kragujevcu i Zrenjaninu.", "uvod": "Najbrže ćete dobiti odgovor ako pozovete helpera u svom gradu. Za opšta pitanja pišite centrali."} -->
+<div class="wrap" style="padding-top:36px;padding-bottom:64px">
+  <section class="izbor-grada" data-izbor-grada hidden aria-labelledby="izbor-grada-naslov">
+    <h2 id="izbor-grada-naslov">Pronađite helpera u svom gradu</h2>
+    <div class="izbor-grada-red">
+      <label for="grad">Vaš grad</label>
+      <select id="grad" class="polje">
+        <option value="">Izaberite grad</option>
+        <option value="beograd">Beograd</option>
+        <option value="novi-sad">Novi Sad</option>
+        <option value="nis">Niš</option>
+        <option value="kragujevac">Kragujevac</option>
+        <option value="uzice">Užice</option>
+        <option value="zrenjanin">Zrenjanin</option>
+        <option value="drugi">Drugi grad</option>
+      </select>
+    </div>
+    <div class="izbor-grada-rezultat" aria-live="polite"></div>
+    <template id="grad-drugi"><div class="kontakt-kartica"><h3>Još nemamo podružnicu u vašem gradu</h3><p class="uloga">Pozovite helpera u Beogradu ili u najbližem gradu sa spiska. Rado će vam pomoći i telefonom.</p><a class="tel" href="tel:+381603344692" data-notr>060 33 44 692</a><a class="mejl" href="mailto:helper.bg@ors.rs">helper.bg@ors.rs</a></div></template>
+  </section>
+  <h2>Centrala, Beograd</h2>
+  <div class="mreza mreza-3">
+    <div class="kontakt-kartica">
+      <h3>Kancelarija udruženja</h3>
+      <p class="uloga">Opšta pitanja, saradnja, mediji</p>
+      <a class="mejl" href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>
+    </div>
+    <div class="kontakt-kartica" data-grad="beograd">
+      <h3>Helper Beograd</h3>
+      <p class="uloga">Tijana Bojanić, Institut za reumatologiju, Resavska 69, ordinacija za klinička merenja, 1. sprat</p>
+      <span class="termin">Ponedeljak, sreda i petak, 8–12 h</span>
+      <a class="tel" href="tel:+381603344692" data-notr>060 33 44 692</a>
+      <a class="mejl" href="mailto:helper.bg@ors.rs">helper.bg@ors.rs</a>
+    </div>
+    <div class="kontakt-kartica">
+      <h3>Predsednica</h3>
+      <p class="uloga">Prim. dr Mirjana Lapčević</p>
+      <a class="mejl" href="mailto:mlapcevic@ors.rs">mlapcevic@ors.rs</a>
+    </div>
+  </div>
+
+  <h2 class="mt" id="podruznice">Podružnice</h2>
+  <div class="mreza mreza-3">
+    <div class="kontakt-kartica" data-grad="novi-sad">
+      <h3>Novi Sad</h3>
+      <p class="uloga">Tanja Radujković, predsednica podružnice. Kancelarija u Specijalnoj bolnici za reumatske bolesti (Jodna banja).</p>
+      <a class="tel" href="tel:+381603355629" data-notr>060 33 55 629</a>
+      <a class="mejl" href="mailto:novisad@ors.rs">novisad@ors.rs</a>
+      <p class="uloga">Helper u Jodnoj banji: <a href="tel:+381603344672" data-notr>060 33 44 672</a></p>
+    </div>
+    <div class="kontakt-kartica" data-grad="nis">
+      <h3>Niš</h3>
+      <p class="uloga">Danijela Janković, predsednica podružnice i helper u Niškoj banji</p>
+      <a class="tel" href="tel:+381603344638" data-notr>060 33 44 638</a>
+      <a class="mejl" href="mailto:ors.nis@ors.rs">ors.nis@ors.rs</a>
+      <p class="uloga">Helper Niška banja: <a href="tel:+381603366842" data-notr>060 33 66 842</a></p>
+    </div>
+    <div class="kontakt-kartica" data-grad="uzice">
+      <h3>Užice</h3>
+      <p class="uloga">Dr Danica Bešević, predsednica podružnice</p>
+      <span class="termin">Pozivi ponedeljkom, 9–11 h</span>
+      <a class="tel" href="tel:+381603344629" data-notr>060 33 44 629</a>
+      <a class="mejl" href="mailto:dbesevic@ors.rs">dbesevic@ors.rs</a>
+    </div>
+    <div class="kontakt-kartica" data-grad="kragujevac">
+      <h3>Kragujevac</h3>
+      <p class="uloga">Gordana Matić, predsednica podružnice i helper</p>
+      <a class="tel" href="tel:+381603344628" data-notr>060 33 44 628</a>
+      <a class="mejl" href="mailto:gmatic@ors.rs">gmatic@ors.rs</a>
+    </div>
+    <div class="kontakt-kartica" data-grad="zrenjanin">
+      <h3>Zrenjanin (ogranak)</h3>
+      <p class="uloga">Verica Stamatović. Dežurstva četvrtkom pre podne u Opštoj bolnici Zrenjanin, za vreme rada reumatologa.</p>
+      <span class="termin">Četvrtak, pre podne</span>
+      <a class="tel" href="tel:+381629609324" data-notr>062 960 93 24</a>
+    </div>
+  </div>
+
+  <h2 class="mt">Grupe po bolestima</h2>
+  <div class="mreza mreza-3">
+    <div class="kontakt-kartica"><h3>Sistemska skleroza</h3><p class="uloga">Tijana Bojanić</p><a class="tel" href="tel:+381603344692" data-notr>060 33 44 692</a></div>
+    <div class="kontakt-kartica"><h3>Fibromijalgija</h3><p class="uloga">Marija Bučić</p><a class="tel" href="tel:+381603366840" data-notr>060 33 66 840</a><a class="mejl" href="mailto:mbucic@ors.rs">mbucic@ors.rs</a></div>
+  </div>
+</div>

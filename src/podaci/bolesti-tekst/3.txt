@@ -1,0 +1,322 @@
+== osteoporoza
+## sta-je | Šta je osteoporoza? | What is osteoporosis?
+p: Osteoporoza je bolest kostiju u kojoj kosti gube masu i čvrstinu, a njihova unutrašnja građa postaje porozna. Zbog toga se lakše lome, čak i pri padu sa visine sopstvenog tela ili pri podizanju tereta.
+= Osteoporosis is a bone disease in which bones lose mass and strength and their inner structure becomes porous. As a result they break more easily, even in a fall from standing height or when lifting something.
+p: Kost je živo tkivo koje se stalno razgrađuje i obnavlja. Do oko 30. godine stvara se više kosti nego što se razgradi, a posle toga gubitak polako prevladava. Kod žena se gubitak ubrzava u prvim godinama posle menopauze.
+= Bone is living tissue that is constantly broken down and rebuilt. Until about age 30 more bone is formed than broken down, and after that loss slowly takes over. In women, loss speeds up in the first years after menopause.
+p: Posle 50. godine prelom zbog osteoporoze doživi približno 1 od 3 žene i 1 od 5 muškaraca. Najčešći su prelomi pršljenova, ručja i kuka, a prelom kuka je najozbiljniji.
+= After 50, about 1 in 3 women and 1 in 5 men will have a fracture due to osteoporosis. The most common are fractures of the spine, wrist and hip, and a hip fracture is the most serious.
+p: Osteoporoza je važna i za ljude sa reumatskim bolestima. Zapaljenje, dugotrajna upotreba kortikosteroida i manje kretanja dodatno slabe kosti.
+= Osteoporosis also matters for people with rheumatic diseases. Inflammation, long-term corticosteroid use and less movement weaken bones further.
+
+## uzroci | Uzroci i faktori rizika | Causes and risk factors
+li: ženski pol, menopauza, naročito rana menopauza pre 45. godine
+= female sex, menopause, especially early menopause before 45
+li: starija životna dob i osteoporoza ili prelom kuka kod roditelja
+= older age and osteoporosis or a hip fracture in a parent
+li: dugotrajna upotreba kortikosteroida, duže od 3 meseca
+= long-term corticosteroid use, for more than 3 months
+li: reumatoidni artritis, lupus, spondiloartritis i druge zapaljenske bolesti
+= rheumatoid arthritis, lupus, spondyloarthritis and other inflammatory diseases
+li: niska telesna težina, malo kretanja, nedostatak kalcijuma i vitamina D
+= low body weight, little physical activity, lack of calcium and vitamin D
+li: pušenje i više od 2 alkoholna pića dnevno
+= smoking and more than 2 alcoholic drinks a day
+li: bolesti štitaste i paraštitaste žlezde, celijakija, neki lekovi za epilepsiju i rak dojke
+= thyroid and parathyroid disease, coeliac disease, some medicines for epilepsy and breast cancer
+
+## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+p: Osteoporoza se naziva „tiha bolest“ jer ne boli i nema nikakve tegobe sve dok ne dođe do preloma.
+= Osteoporosis is called a "silent disease" because it causes no pain or symptoms until a fracture happens.
+li: prelom posle manjeg pada, naročito ručja, kuka, nadlaktice ili pršljena
+= a fracture after a minor fall, especially of the wrist, hip, upper arm or spine
+li: iznenadan bol u leđima posle podizanja ili saginjanja, kao znak preloma pršljena
+= sudden back pain after lifting or bending, as a sign of a vertebral fracture
+li: smanjenje telesne visine za više od 3 centimetra
+= loss of height of more than 3 centimetres
+li: pogrbljenost i izbočenje gornjeg dela leđa
+= a stoop and curving of the upper back
+p: Mnogi prelomi pršljenova prođu neprimećeno. Ako ste se smanjili ili vas leđa iznenada zabole, recite to lekaru.
+= Many vertebral fractures go unnoticed. If you have become shorter or your back suddenly hurts, tell your doctor.
+
+## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+li: DXA pregled (osteodenzitometrija): bezbolno merenje gustine kostiju kuka i kičme, sa malom dozom zračenja
+= DXA scan (bone densitometry): a painless measurement of hip and spine bone density, with a low radiation dose
+li: T-skor -2,5 ili niži znači osteoporozu, a između -1 i -2,5 smanjenu gustinu (osteopeniju)
+= a T-score of -2.5 or lower means osteoporosis, and between -1 and -2.5 low bone density (osteopenia)
+li: FRAX kalkulator procenjuje rizik od preloma u narednih 10 godina
+= the FRAX calculator estimates the risk of fracture over the next 10 years
+li: rendgen kičme, ako se sumnja na prelom pršljena
+= spine X-ray, if a vertebral fracture is suspected
+li: analize krvi: kalcijum, vitamin D, funkcija bubrega i štitaste žlezde
+= blood tests: calcium, vitamin D, kidney and thyroid function
+p: DXA pregled se preporučuje ženama posle 65. godine, muškarcima posle 70. godine i ranije ako postoje faktori rizika, na primer duže lečenje kortikosteroidima.
+= A DXA scan is recommended for women over 65, men over 70 and earlier if there are risk factors, such as long-term corticosteroid treatment.
+
+## lecenje | Kako se leči | How it is treated
+p: Cilj lečenja je sprečavanje preloma. Lečenje uključuje opšte mere za sve i lekove za osobe sa visokim rizikom.
+= The goal of treatment is to prevent fractures. It includes general measures for everyone and medicines for people at high risk.
+li: dovoljan unos kalcijuma, oko 1000 do 1200 mg dnevno, najbolje iz hrane
+= enough calcium, about 1000 to 1200 mg a day, preferably from food
+li: vitamin D, prema nalazu i savetu lekara
+= vitamin D, according to test results and your doctor's advice
+li: vežbe sa opterećenjem, jačanje mišića i vežbe ravnoteže
+= weight-bearing exercise, muscle strengthening and balance exercises
+li: bisfosfonati (alendronat, risedronat, zoledronska kiselina): najčešće korišćeni lekovi koji usporavaju razgradnju kosti
+= bisphosphonates (alendronate, risedronate, zoledronic acid): the most widely used medicines that slow bone loss
+li: denosumab, injekcija na svakih 6 meseci, koja se ne sme prekidati bez plana lekara
+= denosumab, an injection every 6 months, which must not be stopped without the doctor's plan
+li: lekovi koji grade kost (teriparatid, romosozumab) kod veoma visokog rizika
+= bone-building medicines (teriparatide, romosozumab) for very high risk
+p: Bisfosfonati u tabletama uzimaju se ujutru našte, sa čašom obične vode, uz uspravno držanje najmanje 30 minuta. Pre lečenja je korisno posetiti stomatologa.
+= Bisphosphonate tablets are taken in the morning on an empty stomach with a glass of plain water, staying upright for at least 30 minutes. A dental check before treatment is a good idea.
+
+## zivot | Život sa bolešću | Living with the disease
+li: jedite namirnice bogate kalcijumom: mleko, jogurt, sir, sardine, bademe, zeleno lisnato povrće
+= eat calcium-rich foods: milk, yoghurt, cheese, sardines, almonds and green leafy vegetables
+li: provodite kratko vreme na suncu kada je to bezbedno za vašu bolest, zbog vitamina D
+= spend short periods in the sun when it is safe for your condition, for vitamin D
+li: hodajte svakog dana i vežbajte ravnotežu, na primer tai-či
+= walk every day and practise balance, for example tai chi
+li: uklonite tepihe o koje se možete saplesti, dobro osvetlite stan noću i postavite rukohvate u kupatilu
+= remove rugs you could trip over, light your home well at night and fit grab rails in the bathroom
+li: nosite stabilnu obuću i proverite vid i lekove koji izazivaju vrtoglavicu
+= wear stable shoes and have your eyesight and any medicines that cause dizziness checked
+li: ne pušite i ograničite alkohol
+= do not smoke and limit alcohol
+li: pri podizanju tereta savijte kolena, a ne leđa
+= when lifting, bend your knees, not your back
+
+## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
+li: jak bol u kuku ili preponi posle pada i nemogućnost da stanete na nogu
+= severe pain in the hip or groin after a fall and being unable to stand on the leg
+li: iznenadan jak bol u leđima posle saginjanja ili kašlja
+= sudden severe back pain after bending or coughing
+li: bol u vilici, otok ili rana koja ne zarasta dok uzimate lekove za osteoporozu
+= jaw pain, swelling or a wound that does not heal while taking osteoporosis medicines
+li: nov bol u butini ili preponi tokom dugotrajnog lečenja bisfosfonatima
+= new pain in the thigh or groin during long-term bisphosphonate treatment
+
+## pitanja | Česta pitanja | Frequently asked questions
+q: Da li je dovoljno da pijem kalcijum?
+= Is it enough to take calcium?
+a: Kod osoba sa visokim rizikom nije. Kalcijum i vitamin D su osnova, ali lekovi za osteoporozu značajno smanjuju broj preloma.
+= Not for people at high risk. Calcium and vitamin D are the foundation, but osteoporosis medicines significantly reduce the number of fractures.
+q: Koliko dugo se pije lek?
+= How long is the medicine taken?
+a: Bisfosfonati se obično uzimaju 3 do 5 godina, posle čega lekar procenjuje da li je potrebna pauza. Denosumab se ne prekida naglo, već se prelazi na drugi lek.
+= Bisphosphonates are usually taken for 3 to 5 years, after which the doctor assesses whether a break is needed. Denosumab is not stopped abruptly; instead you switch to another medicine.
+
+link: https://www.nhs.uk/conditions/osteoporosis/ | NHS: Osteoporoza | NHS: Osteoporosis | Uzroci, dijagnoza i lečenje (na engleskom) | Causes, diagnosis and treatment
+link: https://medlineplus.gov/osteoporosis.html | MedlinePlus: Osteoporoza | MedlinePlus: Osteoporosis | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
+link: https://www.osteoporosis.foundation/ | Međunarodna fondacija za osteoporozu (IOF) | International Osteoporosis Foundation (IOF) | Ishrana, vežbe i provera rizika (na engleskom) | Nutrition, exercise and risk checks
+link: https://www.versusarthritis.org/ | Versus Arthritis | Versus Arthritis | Saveti za jačanje kostiju i sprečavanje padova (na engleskom) | Advice on stronger bones and preventing falls
+link: tema-saveti.html | Saveti ORS-a | ORS advice | Praktični saveti za ishranu i kretanje | Practical tips on diet and exercise
+
+== osteoartroza
+## sta-je | Šta je osteoartroza? | What is osteoarthritis?
+p: Osteoartroza (artroza) je najčešća bolest zglobova. To je bolest celog zgloba: hrskavica koja oblaže krajeve kostiju postepeno se stanjuje, kost ispod nje se zadebljava i stvara izraštaje (osteofite), a zglobna opna, ligamenti i mišići oko zgloba takođe se menjaju.
+= Osteoarthritis is the most common joint disease. It affects the whole joint: the cartilage covering the ends of the bones gradually thins, the bone underneath thickens and forms bony spurs (osteophytes), and the joint lining, ligaments and muscles around the joint also change.
+p: Najčešće su zahvaćeni kolena, kukovi, zglobovi prstiju šaka, koren palca, kičma i palac stopala.
+= The knees, hips, finger joints, the base of the thumb, the spine and the big toe are most often affected.
+p: Artroza je češća posle 50. godine, ali nije neizbežna posledica starenja. Kod mnogih ljudi tegobe ostaju blage ili se ne menjaju godinama.
+= Osteoarthritis is more common after 50, but it is not an inevitable part of ageing. For many people symptoms stay mild or do not change for years.
+
+## uzroci | Uzroci i faktori rizika | Causes and risk factors
+li: starenje i ženski pol, naročito za artrozu šaka i kolena
+= ageing and female sex, especially for hand and knee osteoarthritis
+li: prekomerna telesna težina, koja opterećuje kolena i kukove i podstiče zapaljenje
+= excess body weight, which loads the knees and hips and promotes inflammation
+li: ranije povrede zgloba, meniskusa ili ligamenata i operacije
+= previous injuries to the joint, meniscus or ligaments, and operations
+li: teški fizički poslovi sa čestim klečanjem, čučanjem i podizanjem tereta
+= heavy physical work with frequent kneeling, squatting and lifting
+li: nasledna sklonost i urođene nepravilnosti zgloba
+= inherited tendency and congenital joint abnormalities
+li: slabost mišića oko zgloba, naročito prednje lože buta
+= weakness of the muscles around the joint, especially the front of the thigh
+
+## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+li: bol pri opterećenju i kretanju, koji se smanjuje u mirovanju
+= pain on loading and movement, which eases at rest
+li: kratka ukočenost posle sedenja ili ujutru, kraća od pola sata
+= brief stiffness after sitting or in the morning, lasting less than half an hour
+li: krckanje i škripanje u zglobu
+= creaking and grinding in the joint
+li: smanjena pokretljivost, na primer teškoće pri obuvanju čarapa ili penjanju uz stepenice
+= reduced movement, for example difficulty putting on socks or climbing stairs
+li: koščati izraštaji na zglobovima prstiju (Heberdenovi i Bušarovi čvorići)
+= bony lumps on the finger joints (Heberden's and Bouchard's nodes)
+li: povremen otok zgloba, naročito kolena
+= occasional swelling of a joint, especially the knee
+p: Tegobe se obično smenjuju: periodi pojačanog bola traju danima ili nedeljama, pa se smire.
+= Symptoms usually come and go: periods of increased pain last days or weeks and then settle.
+
+## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+p: Kod osoba starijih od 45 godina sa tipičnim tegobama dijagnoza se najčešće postavlja na osnovu razgovora i pregleda.
+= In people over 45 with typical symptoms, the diagnosis is usually made from history and examination.
+li: rendgen pokazuje suženje zglobnog prostora i osteofite, ali izgled snimka ne odgovara uvek jačini bola
+= X-rays show narrowing of the joint space and osteophytes, but how the image looks does not always match how bad the pain is
+li: analize krvi su uredne i služe da se isključe zapaljenske bolesti i giht
+= blood tests are normal and are used to rule out inflammatory diseases and gout
+li: ultrazvuk ili punkcija zgloba kada je zglob otečen
+= ultrasound or joint aspiration when the joint is swollen
+li: magnetna rezonanca obično nije potrebna
+= an MRI is usually not needed
+
+## lecenje | Kako se leči | How it is treated
+p: Artroza se ne može izlečiti, ali se bol i funkcija mogu značajno poboljšati. Osnova lečenja je ono što osoba sama radi svakog dana.
+= Osteoarthritis cannot be cured, but pain and function can improve significantly. The foundation of treatment is what the person does themselves every day.
+li: vežbe za jačanje mišića oko zgloba i za pokretljivost: najdelotvornija mera kod artroze kolena i kuka
+= exercises to strengthen the muscles around the joint and improve movement: the most effective measure for knee and hip osteoarthritis
+li: smanjenje telesne težine: gubitak od 5 do 10 odsto težine primetno smanjuje bol u kolenu
+= weight loss: losing 5 to 10 percent of body weight noticeably reduces knee pain
+li: lekovi protiv bolova: nesteroidni antiinflamatorni lekovi u gelu, kratko u tabletama, uz oprez kod bolesti želuca, srca i bubrega
+= painkillers: non-steroidal anti-inflammatory gels, short courses of tablets, with care for stomach, heart and kidney problems
+li: injekcija kortikosteroida u zglob kod jačeg pogoršanja
+= a corticosteroid joint injection for a bad flare
+li: pomagala: štap u suprotnoj ruci, udobna obuća, ortoze za palac
+= aids: a walking stick in the opposite hand, comfortable shoes, thumb splints
+li: fizikalna terapija, toplota ili hladne obloge
+= physiotherapy, heat or cold packs
+li: ugradnja veštačkog zgloba kuka ili kolena kada bol i ograničenje i dalje jako ometaju život
+= hip or knee replacement when pain and limitation still severely affect daily life
+p: Dodaci ishrani kao što su glukozamin i hondroitin kod većine ljudi ne daju jasnu korist. Ako ih koristite, recite to lekaru.
+= Supplements such as glucosamine and chondroitin do not give a clear benefit for most people. If you use them, tell your doctor.
+
+## zivot | Život sa bolešću | Living with the disease
+li: krećite se svakog dana; hodanje, plivanje, vožnja bicikla i vežbe u vodi čuvaju zglobove
+= move every day; walking, swimming, cycling and water exercise protect the joints
+li: bol posle vežbanja koji prođe za dan-dva je očekivan i ne znači oštećenje
+= pain after exercise that settles within a day or two is expected and does not mean damage
+li: rasporedite aktivnosti tokom dana i pravite kratke pauze
+= spread activities through the day and take short breaks
+li: koristite stolicu sa naslonima za ruke i povišenu WC dasku kod artroze kuka
+= use a chair with armrests and a raised toilet seat for hip osteoarthritis
+li: za artrozu šaka koristite pomagala za otvaranje tegli i deblje drške pribora
+= for hand osteoarthritis use jar openers and utensils with thicker handles
+li: održavajte zdravu telesnu težinu i jedite raznovrsno
+= keep a healthy weight and eat a varied diet
+
+## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
+li: naglo otečen, crven i vreo zglob, naročito uz povišenu temperaturu
+= a suddenly swollen, red and hot joint, especially with a fever
+li: nemogućnost da se stane na nogu posle pada
+= being unable to bear weight on the leg after a fall
+li: noćni bol koji ne popušta ni u mirovanju i gubitak težine
+= night pain that does not ease even at rest, and weight loss
+
+## pitanja | Česta pitanja | Frequently asked questions
+q: Da li treba da štedim bolan zglob?
+= Should I rest a painful joint?
+a: Ne dugo. Mirovanje slabi mišiće i pogoršava artrozu. Prilagodite aktivnost, ali nastavite da se krećete.
+= Not for long. Rest weakens the muscles and makes osteoarthritis worse. Adjust your activity, but keep moving.
+q: Da li hladno i vlažno vreme pogoršava artrozu?
+= Does cold, damp weather make osteoarthritis worse?
+a: Mnogi ljudi primećuju jači bol pri promeni vremena. Vreme ne oštećuje zglob, ali toplota i kretanje pomažu u takvim danima.
+= Many people notice more pain when the weather changes. Weather does not damage the joint, but warmth and movement help on such days.
+
+link: https://www.nhs.uk/conditions/osteoarthritis/ | NHS: Osteoartroza | NHS: Osteoarthritis | Simptomi, vežbe i lečenje (na engleskom) | Symptoms, exercise and treatment
+link: https://medlineplus.gov/osteoarthritis.html | MedlinePlus: Osteoartroza | MedlinePlus: Osteoarthritis | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
+link: https://www.versusarthritis.org/ | Versus Arthritis | Versus Arthritis | Programi vežbi za kolena, kukove i šake (na engleskom) | Exercise programmes for knees, hips and hands
+link: https://www.eular.org/ | EULAR | EULAR | Evropske preporuke za fizičku aktivnost kod artroze (na engleskom) | European recommendations on physical activity in osteoarthritis
+link: tema-saveti.html | Saveti ORS-a | ORS advice | Praktični saveti za ishranu i kretanje | Practical tips on diet and exercise
+
+== juvenilni-artritis
+## sta-je | Šta je juvenilni idiopatski artritis? | What is juvenile idiopathic arthritis?
+p: Juvenilni idiopatski artritis (JIA) je naziv za grupu hroničnih zapaljenskih bolesti zglobova koje počinju pre 16. godine i traju duže od 6 nedelja, a za koje nije pronađen drugi uzrok. „Idiopatski“ znači da uzrok nije poznat.
+= Juvenile idiopathic arthritis (JIA) is the name for a group of chronic inflammatory joint diseases that start before age 16, last longer than 6 weeks and have no other identifiable cause. "Idiopathic" means the cause is unknown.
+p: JIA je najčešća hronična reumatska bolest dece. Javlja se kod približno 1 od 1000 dece.
+= JIA is the most common chronic rheumatic disease of childhood. It affects about 1 in 1000 children.
+p: Postoji više oblika. Oligoartikularni oblik zahvata do 4 zgloba i najčešći je kod devojčica u predškolskom uzrastu. Poliartikularni oblik zahvata 5 ili više zglobova. Sistemski oblik prate visoka temperatura i osip, a postoje i oblici povezani sa psorijazom i sa zapaljenjem pripoja tetiva.
+= There are several forms. The oligoarticular form affects up to 4 joints and is most common in pre-school girls. The polyarticular form affects 5 or more joints. The systemic form comes with high fever and rash, and there are also forms linked to psoriasis and to inflammation where tendons attach.
+
+## uzroci | Uzroci i faktori rizika | Causes and risk factors
+p: Uzrok JIA nije poznat. Smatra se da kod deteta sa naslednom sklonošću neki okidač, na primer infekcija, pokreće poremećaj imunskog sistema. JIA nije zarazan i roditelji nisu krivi za bolest deteta.
+= The cause of JIA is not known. It is thought that in a child with an inherited tendency, a trigger such as an infection sets off an immune system disturbance. JIA is not contagious and parents are not to blame for their child's illness.
+
+## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+li: otok, toplota i ukočenost zgloba, naročito ujutru ili posle odmora
+= swelling, warmth and stiffness of a joint, especially in the morning or after rest
+li: šepanje ujutru, bez povrede, koje se tokom dana smanjuje
+= limping in the morning, without injury, which improves during the day
+li: dete izbegava igru, traži da ga nose ili se vraća ranijim navikama
+= the child avoids play, asks to be carried or goes back to earlier habits
+li: kod sistemskog oblika visoka temperatura jednom ili dvaput dnevno, bledoružičast osip i umor
+= in the systemic form, high fever once or twice a day, a pale pink rash and tiredness
+li: kod mlađe dece bol često nije izražen, pa roditelji primete samo otok ili ukočenost
+= younger children often do not show much pain, so parents notice only swelling or stiffness
+p: Uveitis, zapaljenje unutrašnjeg dela oka, može da se javi bez crvenila i bola. Bez redovnih pregleda može da ošteti vid, pa deca sa JIA idu kod oftalmologa i kada nemaju nikakve tegobe sa očima.
+= Uveitis, inflammation inside the eye, can occur without redness or pain. Without regular checks it can damage sight, so children with JIA see an eye doctor even when they have no eye symptoms.
+
+## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+p: Dijagnozu postavlja dečji reumatolog, posle isključivanja drugih uzroka otoka zgloba, kao što su infekcije, povrede i bolesti krvi.
+= A paediatric rheumatologist makes the diagnosis after ruling out other causes of joint swelling, such as infections, injuries and blood disorders.
+li: pregled svih zglobova i praćenje kako dete hoda i igra se
+= examination of all joints and watching how the child walks and plays
+li: analize krvi: nalazi zapaljenja, krvna slika, ANA, reumatoidni faktor i HLA-B27
+= blood tests: inflammation markers, blood count, ANA, rheumatoid factor and HLA-B27
+li: ultrazvuk zgloba, po potrebi magnetna rezonanca
+= joint ultrasound, and MRI when needed
+li: pregled oka procepnom lampom kod oftalmologa
+= slit-lamp eye examination by an eye doctor
+p: Pozitivna ANA ukazuje na veći rizik od uveitisa, pa se tada oči pregledaju češće, na svakih 3 meseca.
+= A positive ANA points to a higher risk of uveitis, so the eyes are then checked more often, every 3 months.
+
+## lecenje | Kako se leči | How it is treated
+p: Cilj lečenja je da se zapaljenje smiri, spreče oštećenja zglobova i očiju i omogući normalan rast, školovanje i igra. Lečenje vodi tim: dečji reumatolog, fizioterapeut, oftalmolog i medicinska sestra, uz porodicu.
+= The goal of treatment is to calm inflammation, prevent damage to joints and eyes and allow normal growth, school and play. Treatment is led by a team: a paediatric rheumatologist, physiotherapist, eye doctor and nurse, together with the family.
+li: nesteroidni antiinflamatorni lekovi za ublažavanje bola i ukočenosti
+= non-steroidal anti-inflammatory drugs to ease pain and stiffness
+li: injekcije kortikosteroida u zglob, posebno kod oligoartikularnog oblika
+= corticosteroid joint injections, especially in the oligoarticular form
+li: metotreksat jednom nedeljno, u tableti ili injekciji
+= methotrexate once a week, as a tablet or injection
+li: biološki lekovi, kao što su etanercept, adalimumab, tocilizumab i blokatori IL-1, kada osnovna terapija nije dovoljna
+= biologic medicines, such as etanercept, adalimumab, tocilizumab and IL-1 blockers, when standard treatment is not enough
+li: fizikalna terapija i vežbe koje čuvaju pokretljivost i snagu mišića
+= physiotherapy and exercises that keep joints mobile and muscles strong
+p: Pregled lekova, uključujući biološke lekove kao što je etanercept (<span data-notr>Enbrel</span>), nalazi se na stranici <a href="lekovi.html">Lekovi i terapije</a>.
+= An overview of medicines, including biologics such as etanercept (<span data-notr>Enbrel</span>), is on the <a href="lekovi.html">Medicines and treatments</a> page.
+
+## zivot | Život sa bolešću | Living with the disease
+li: podstičite dete da se kreće, igra i bavi sportom; plivanje i vožnja bicikla su odlični izbori
+= encourage your child to move, play and do sport; swimming and cycling are great choices
+li: obavestite školu o bolesti i dogovorite prilagođavanja, na primer duže vreme za pisanje ili lift
+= tell the school about the illness and agree on adjustments, such as extra time for writing or use of a lift
+li: držite se rasporeda vakcinacije u dogovoru sa lekarom; žive vakcine se ne daju uz neke lekove
+= keep to the vaccination schedule as agreed with the doctor; live vaccines are not given with some medicines
+li: obezbedite raznovrsnu ishranu sa dovoljno kalcijuma i vitamina D za zdrav rast kostiju
+= provide a varied diet with enough calcium and vitamin D for healthy bone growth
+li: pomozite detetu da razume svoju bolest i postepeno preuzima brigu o lekovima
+= help your child understand their illness and gradually take over looking after their medicines
+li: u adolescenciji planirajte prelazak kod reumatologa za odrasle
+= in adolescence, plan the move to an adult rheumatologist
+li: ne zaboravite na sebe i ostalu decu; razgovor sa drugim roditeljima i helperima pomaže
+= do not forget yourself and your other children; talking to other parents and helpers helps
+
+## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
+li: visoka temperatura uz biološke lekove ili metotreksat
+= high fever while on biologic medicines or methotrexate
+li: dete sa sistemskim oblikom koje je jako malaksalo, pospano ili ima stalnu temperaturu
+= a child with the systemic form who is very weak, drowsy or has a constant fever
+li: crveno ili bolno oko, zamagljen vid ili osetljivost na svetlo
+= a red or painful eye, blurred vision or sensitivity to light
+li: kontakt sa ovčijim boginjama kod deteta koje nije preležalo boginje i uzima imunosupresive
+= contact with chickenpox in a child who has not had it and takes immunosuppressants
+
+## pitanja | Česta pitanja | Frequently asked questions
+q: Da li će dete preboleti artritis?
+= Will my child grow out of arthritis?
+a: Kod mnoge dece bolest uz lečenje uđe u dugotrajnu remisiju, a kod dela se u odraslom dobu više ne javlja. Kod nekih bolest traje i u odraslom dobu, ali se i tada dobro kontroliše.
+= In many children the disease goes into long-term remission with treatment, and in some it does not return in adulthood. In others it continues into adulthood, but it can still be well controlled.
+q: Može li dete da se bavi sportom?
+= Can my child do sport?
+a: Da, i to se preporučuje. U periodima pogoršanja birajte lakše aktivnosti, a o kontaktnim sportovima se posavetujte sa lekarom.
+= Yes, and it is recommended. During flares choose lighter activities, and ask the doctor about contact sports.
+
+link: https://www.printo.it/pediatric-rheumatology/ | PRINTO: Dečja reumatologija | PRINTO: Paediatric rheumatology | Informacije za porodice, dostupne i na srpskom | Information for families, also available in Serbian
+link: https://medlineplus.gov/juvenilearthritis.html | MedlinePlus: Juvenilni artritis | MedlinePlus: Juvenile arthritis | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
+link: https://www.versusarthritis.org/ | Versus Arthritis | Versus Arthritis | Saveti za decu, mlade i roditelje (na engleskom) | Advice for children, young people and parents
+link: https://www.eular.org/ | EULAR | EULAR | Evropska mreža za reumatske bolesti, uključujući dečju reumatologiju (na engleskom) | European network for rheumatic diseases, including paediatric rheumatology
+link: podrska.html | Helperi i podrška ORS-a | ORS helpers and support | Razgovor sa ljudima koji znaju kako je | Talk to people who know how it feels

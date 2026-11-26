@@ -1,0 +1,87 @@
+# Pages CMS (https://pagescms.org): uređivanje vesti i događaja iz pregledača, bez programiranja.
+# Radi kada je sajt u GitHub repozitorijumu. Uputstvo: CMS.md
+media:
+  - name: slike
+    label: Slike za vesti
+    input: static/ors-slike/posts/cms
+    output: posts/cms
+    rename: safe
+    categories: [image]
+
+content:
+  - name: vesti
+    label: Vesti (početna i stranica Vesti)
+    type: file
+    path: src/podaci/vesti.json
+    format: json
+    list: true
+    fields:
+      - name: naslov
+        label: Naslov
+        type: string
+        required: true
+      - name: kratko
+        label: Kratak opis (jedna do dve rečenice)
+        type: text
+        required: true
+      - name: tema
+        label: Tema (npr. Za pacijente, Iz udruženja, Međunarodna saradnja)
+        type: string
+      - name: datum
+        label: Datum kako se prikazuje (npr. Novembar 2026)
+        type: string
+      - name: slika
+        label: Slika
+        type: image
+        options:
+          media: slike
+      - name: link
+        label: Link (ceo tekst vesti, npr. vest-832.html ili adresa drugog sajta)
+        type: string
+
+  - name: dogadjaji
+    label: Događaji i dežurstva
+    type: file
+    path: src/podaci/dogadjaji.json
+    format: json
+    list: true
+    fields:
+      - name: dan
+        label: Dan ili datum (krupno, npr. 12 ili Pon)
+        type: string
+        required: true
+      - name: mesec
+        label: Mesec ili dodatni dani (npr. Dec ili Sre · Pet)
+        type: string
+      - name: naslov
+        label: Naslov
+        type: string
+        required: true
+      - name: opis
+        label: Opis (vreme, mesto, kontakt)
+        type: text
+      - name: ics
+        label: Dodaj u kalendar (samo za događaje koji se ponavljaju svake nedelje)
+        type: object
+        fields:
+          - name: ime
+            label: Kratko ime fajla, bez razmaka (npr. tai-chi)
+            type: string
+          - name: dani
+            label: Dani (MO, TU, WE, TH, FR, SA, SU, odvojeni zarezom)
+            type: string
+          - name: od
+            label: Početak (npr. 0800)
+            type: string
+          - name: do
+            label: Kraj (npr. 1200)
+            type: string
+          - name: naslov
+            label: Naslov u kalendaru
+            type: string
+          - name: mesto
+            label: Mesto
+            type: string
+          - name: opis
+            label: Opis u kalendaru
+            type: string

@@ -1,0 +1,255 @@
+{
+ "slug": "cesta-pitanja",
+ "naslov": [
+  "Najčešća pitanja",
+  "Frequently asked questions"
+ ],
+ "opis": [
+  "Odgovori na pitanja koja pacijenti najčešće postavljaju ORS-u: reumatolog, biološki lek, banjsko lečenje, bolovanje, invalidnost i članstvo.",
+  "Answers to the questions patients ask ORS most often: rheumatologist, biologic medicines, spa rehabilitation, sick leave, disability and membership."
+ ],
+ "uvod": [
+  "Kratki odgovori na pitanja koja helperi dobijaju svaki dan. Pravila se ponekad menjaju, pa za vaš slučaj uvek proverite sa lekarom, RFZO-om ili helperom.",
+  "Short answers to the questions our helpers hear every day. Rules sometimes change, so for your own case always check with your doctor, RFZO or a helper."
+ ],
+ "meni": "podrska",
+ "sekcije": [
+  {
+   "id": "lecenje",
+   "naslov": [
+    "Pregledi i lečenje",
+    "Check-ups and treatment"
+   ],
+   "blokovi": [
+    [
+     "q",
+     "Kako da dođem do reumatologa?",
+     "How do I get to see a rheumatologist?"
+    ],
+    [
+     "a",
+     "Pregled kod reumatologa zakazuje se uz uput izabranog lekara iz doma zdravlja. Recite lekaru jasno ako imate otok zglobova, jutarnju ukočenost dužu od pola sata ili bol koji ne prolazi, jer je rano lečenje važno. Helper vam može reći kako zakazivanje ide u vašem gradu.",
+     "An appointment with a rheumatologist is made with a referral from your chosen doctor at the health centre. Tell your doctor clearly if you have swollen joints, morning stiffness lasting more than half an hour or pain that does not go away, because early treatment matters. A helper can tell you how booking works in your town."
+    ],
+    [
+     "q",
+     "Kako se dobija biološki lek?",
+     "How do I get a biologic medicine?"
+    ],
+    [
+     "a",
+     "Biološki ili ciljani lek predlaže reumatolog, najčešće kada klasična terapija, na primer metotreksat, nije dovoljno pomogla ili se ne podnosi. Da bi lek bio na teret zdravstvenog osiguranja, potrebna je odluka stručne komisije, a uslovi su propisani uz <a href=\"https://www.rfzo.rs/index.php/osiguranalica/lekovi-info\" rel=\"noopener\">Listu lekova RFZO</a>. Dokumentaciju priprema vaš reumatolog. Više o pojedinačnim lekovima pročitajte na stranici <a href=\"lekovi.html\">Lekovi i terapije</a>.",
+     "A biologic or targeted medicine is proposed by your rheumatologist, usually when classic treatment such as methotrexate has not helped enough or is not tolerated. For the medicine to be covered by health insurance, an expert committee must approve it, and the conditions are set out with the <a href=\"https://www.rfzo.rs/index.php/osiguranalica/lekovi-info\" rel=\"noopener\">RFZO list of medicines</a>. Your rheumatologist prepares the paperwork. Read more about each medicine on the <a href=\"lekovi.html\">Medicines and treatments</a> page."
+    ],
+    [
+     "q",
+     "Šta da radim ako lek ne deluje ili imam neželjeno dejstvo?",
+     "What should I do if a medicine does not work or I have a side effect?"
+    ],
+    [
+     "a",
+     "Javite se reumatologu i ne prekidajte lek na svoju ruku. Neželjeno dejstvo možete i sami da prijavite <a href=\"https://www.alims.gov.rs/farmakovigilanca/prijava-nezeljenih-reakcija-na-lek/\" rel=\"noopener\">Agenciji za lekove (ALIMS)</a>. U hitnim slučajevima pozovite 194.",
+     "Contact your rheumatologist and do not stop the medicine on your own. You can also report a side effect yourself to the <a href=\"https://www.alims.gov.rs/farmakovigilanca/prijava-nezeljenih-reakcija-na-lek/\" rel=\"noopener\">Medicines Agency (ALIMS)</a>. In an emergency, call 194."
+    ],
+    [
+     "q",
+     "Da li mogu da tražim drugo mišljenje?",
+     "Can I ask for a second opinion?"
+    ],
+    [
+     "a",
+     "Da. Zakon o pravima pacijenata daje vam pravo na mišljenje drugog lekara iste specijalnosti. Više o tome na stranici <a href=\"prava-pacijenata.html#prava\">Prava pacijenata</a>.",
+     "Yes. The Law on Patients' Rights gives you the right to the opinion of another doctor of the same speciality. Read more on the <a href=\"prava-pacijenata.html#prava\">Patients' rights</a> page."
+    ]
+   ]
+  },
+  {
+   "id": "prava",
+   "naslov": [
+    "Prava iz osiguranja",
+    "Insurance rights"
+   ],
+   "blokovi": [
+    [
+     "q",
+     "Kako ide banjsko lečenje?",
+     "How does spa rehabilitation work?"
+    ],
+    [
+     "a",
+     "Banjsko lečenje na teret RFZO-a zove se produžena rehabilitacija. Odobrava se za stanja sa propisane liste indikacija, na primer posle pogoršanja bolesti ili operacije. Predlog daje lekar specijalista, a odluku donosi lekarska komisija RFZO-a. Detalji su na stranici <a href=\"prava-pacijenata.html#banje\">Prava pacijenata</a>.",
+     "Spa treatment covered by RFZO is called extended rehabilitation. It is approved for conditions on a set list of indications, for example after a flare or surgery. A specialist doctor makes the proposal and an RFZO medical committee decides. Details are on the <a href=\"prava-pacijenata.html#banje\">Patients' rights</a> page."
+    ],
+    [
+     "q",
+     "Ko mi otvara bolovanje i koliko dugo?",
+     "Who puts me on sick leave and for how long?"
+    ],
+    [
+     "a",
+     "Bolovanje otvara izabrani lekar. Posle roka koji propisuje zakon, o daljem bolovanju odlučuje lekarska komisija RFZO-a. Taj rok se menjao poslednjih godina, pa ga proverite kod svog lekara ili na sajtu RFZO-a.",
+     "Your chosen doctor puts you on sick leave. After the period set by law, an RFZO medical committee decides on further sick leave. That period has changed in recent years, so check it with your doctor or on the RFZO website."
+    ],
+    [
+     "q",
+     "Kako se ostvaruje invalidnost?",
+     "How do I apply for disability?"
+    ],
+    [
+     "a",
+     "Procenu radne sposobnosti i telesnog oštećenja radi <a href=\"https://www.pio.rs/\" rel=\"noopener\">Republički fond za penzijsko i invalidsko osiguranje (PIO)</a>. Zahtev se podnosi filijali PIO fonda, uz medicinsku dokumentaciju, a ocenu daju lekari veštaci fonda. Postupak je opisan na stranici <a href=\"prava-pacijenata.html#invalidnost\">Prava pacijenata</a>.",
+     "Work capacity and physical impairment are assessed by the <a href=\"https://www.pio.rs/\" rel=\"noopener\">Pension and Disability Insurance Fund (PIO)</a>. You apply at a PIO branch office with your medical records, and the fund's medical assessors give their opinion. The process is described on the <a href=\"prava-pacijenata.html#invalidnost\">Patients' rights</a> page."
+    ],
+    [
+     "q",
+     "Da li mogu da nastavim da radim?",
+     "Can I keep working?"
+    ],
+    [
+     "a",
+     "Većina ljudi sa reumatskom bolešću nastavlja da radi, ponekad uz prilagođavanje posla. ORS je kroz projekat „Ne odlaži: vreme je za rad“ izdao priručnike za zaposlene i za one koji traže posao. Pogledajte <a href=\"materijali.html#posao\">materijale o radu</a>.",
+     "Most people with a rheumatic disease keep working, sometimes with adjustments at work. Through the project “Don't delay: it's time for work”, ORS published guides for employees and for job seekers. See the <a href=\"materijali.html#posao\">materials about work</a>."
+    ]
+   ]
+  },
+  {
+   "id": "zivot",
+   "naslov": [
+    "Svakodnevni život sa bolešću",
+    "Everyday life with the disease"
+   ],
+   "provera": "nacrt 26.11.2026",
+   "blokovi": [
+    [
+     "q",
+     "Kako da se pripremim za pregled kod reumatologa?",
+     "How do I prepare for a visit to the rheumatologist?"
+    ],
+    [
+     "a",
+     "Zapišite ukratko kada su tegobe počele, koji zglobovi bole ili otiču i koliko dugo traje jutarnja ukočenost. Ponesite spisak svih lekova koje pijete, stare nalaze i snimke, i dva ili tri pitanja koja su vam najvažnija.",
+     "Write down briefly when the symptoms started, which joints hurt or swell and how long morning stiffness lasts. Bring a list of all the medicines you take, earlier test results and scans, and the two or three questions that matter most to you."
+    ],
+    [
+     "q",
+     "Šta da radim kada dođe do pogoršanja?",
+     "What should I do when the disease flares?"
+    ],
+    [
+     "a",
+     "Javite se reumatologu ili izabranom lekaru i recite šta se promenilo. Ne menjajte dozu leka i ne uzimajte nove lekove na svoju ruku. Odmor, hladne obloge na otečene zglobove i lagano kretanje mogu da olakšaju tegobe dok čekate pregled.",
+     "Contact your rheumatologist or chosen doctor and say what has changed. Do not change the dose of your medicine or start new medicines on your own. Rest, cold packs on swollen joints and gentle movement can ease the symptoms while you wait for the appointment."
+    ],
+    [
+     "q",
+     "Da li treba da vežbam kada me bole zglobovi?",
+     "Should I exercise when my joints hurt?"
+    ],
+    [
+     "a",
+     "Redovna umerena aktivnost, na primer šetnja, plivanje ili vežbe koje pokaže fizioterapeut, pomaže zglobovima i raspoloženju. Za vreme jakog pogoršanja odmorite zglob koji je otečen, a sa vežbama nastavite kada se smiri.",
+     "Regular moderate activity, such as walking, swimming or exercises shown by a physiotherapist, helps your joints and your mood. During a bad flare, rest the swollen joint and continue exercising once it settles."
+    ],
+    [
+     "q",
+     "Da li ishrana može da izleči reumatsku bolest?",
+     "Can diet cure a rheumatic disease?"
+    ],
+    [
+     "a",
+     "Nijedna dijeta ne leči reumatske bolesti i ne zamenjuje lekove. Raznovrsna ishrana sa dosta povrća, ribe i maslinovog ulja, uz normalnu telesnu težinu, olakšava zglobovima i čuva srce. Savete pročitajte u <a href=\"materijali.html\">priručnicima o ishrani</a>.",
+     "No diet cures rheumatic diseases or replaces medicines. A varied diet with plenty of vegetables, fish and olive oil, together with a healthy weight, eases the load on your joints and protects your heart. Read our advice in the <a href=\"materijali.html\">nutrition guides</a>."
+    ],
+    [
+     "q",
+     "Da li smem da primim vakcinu dok sam na terapiji?",
+     "Can I get vaccinated while on treatment?"
+    ],
+    [
+     "a",
+     "Većina vakcina, na primer protiv gripa i pneumokoka, preporučuje se osobama sa reumatskim bolestima. Žive vakcine se uglavnom ne daju uz biološke lekove i jaču imunosupresivnu terapiju. Pre svake vakcine pitajte reumatologa.",
+     "Most vaccines, such as those against flu and pneumococcus, are recommended for people with rheumatic diseases. Live vaccines are usually not given with biologic medicines or stronger immunosuppressive treatment. Ask your rheumatologist before any vaccine."
+    ],
+    [
+     "q",
+     "Da li biološki lek povećava rizik od infekcija?",
+     "Do biologic medicines increase the risk of infection?"
+    ],
+    [
+     "a",
+     "Donekle, jer ovi lekovi smiruju deo imunskog sistema. Zato se pre početka lečenja proverava tuberkuloza i hepatitis. Ako dobijete temperaturu ili znake infekcije, javite se lekaru i recite da primate biološki lek.",
+     "Somewhat, because these medicines calm part of the immune system. That is why tuberculosis and hepatitis are checked before treatment starts. If you get a fever or signs of infection, see your doctor and say that you are on a biologic medicine."
+    ],
+    [
+     "q",
+     "Mogu li da zatrudnim ako imam reumatsku bolest?",
+     "Can I get pregnant if I have a rheumatic disease?"
+    ],
+    [
+     "a",
+     "Većina žena sa reumatskom bolešću može da ima zdravu trudnoću, ali je treba planirati sa reumatologom. Neki lekovi, na primer metotreksat i leflunomid, moraju se prekinuti mnogo pre začeća, a bolest je najbolje da bude mirna pre trudnoće.",
+     "Most women with a rheumatic disease can have a healthy pregnancy, but it should be planned with the rheumatologist. Some medicines, such as methotrexate and leflunomide, must be stopped well before conception, and it is best if the disease is calm before pregnancy."
+    ]
+   ]
+  },
+  {
+   "id": "clanstvo",
+   "naslov": [
+    "Članstvo i pomoć ORS-a",
+    "Membership and help from ORS"
+   ],
+   "blokovi": [
+    [
+     "q",
+     "Koliko košta članarina?",
+     "How much is the membership fee?"
+    ],
+    [
+     "a",
+     "Članarina je 1000 dinara godišnje. Podaci za uplatu i QR kod za plaćanje iz aplikacije banke nalaze se na stranici <a href=\"clanstvo.html#uplata\">Članstvo</a>.",
+     "The membership fee is 1000 dinars a year. Payment details and a QR code for paying from your banking app are on the <a href=\"clanstvo.html#uplata\">Membership</a> page."
+    ],
+    [
+     "q",
+     "Šta dobijam kao član?",
+     "What do I get as a member?"
+    ],
+    [
+     "a",
+     "Informacije o lečenju, radionice i predavanja, brošure, izlete, vežbe po sniženim cenama, učešće na kongresu i popuste kod partnera. Spisak je na stranici <a href=\"clanstvo.html\">Postanite član</a>.",
+     "Information about treatment, workshops and talks, brochures, trips, exercise classes at reduced prices, a place at the congress and discounts with partners. The full list is on the <a href=\"clanstvo.html\">Become a member</a> page."
+    ],
+    [
+     "q",
+     "Da li moram da budem član da bih pozvao helpera?",
+     "Do I need to be a member to call a helper?"
+    ],
+    [
+     "a",
+     "Ne. Helperi su tu i za ljude koji se tek susreću sa reumatskom bolešću. Brojevi su na stranici <a href=\"podrska.html#helperi\">Podrška</a> i u izboru grada na stranici <a href=\"kontakt.html#podruznice\">Kontakt</a>.",
+     "No. Helpers are also there for people who are just facing a rheumatic disease. The numbers are on the <a href=\"podrska.html#helperi\">Support</a> page and in the town picker on the <a href=\"kontakt.html#podruznice\">Contact</a> page."
+    ],
+    [
+     "q",
+     "Da li ORS daje medicinske savete?",
+     "Does ORS give medical advice?"
+    ],
+    [
+     "a",
+     "Ne. ORS je udruženje pacijenata. Pomažemo informacijama, podrškom i upućivanjem, a dijagnozu i terapiju određuje lekar. U hitnim slučajevima pozovite 194.",
+     "No. ORS is a patients' association. We help with information, support and guidance, but diagnosis and treatment are decided by a doctor. In an emergency, call 194."
+    ],
+    [
+     "q",
+     "Kako mogu da pomognem udruženju?",
+     "How can I help the association?"
+    ],
+    [
+     "a",
+     "Učlanite se, podržite rad udruženja <a href=\"donacije.html\">donacijom</a> ili se javite podružnici u svom gradu ako želite da pomognete na događajima. Pomaže i kada drugima koji su tek saznali dijagnozu kažete za ORS.",
+     "Become a member, support our work with a <a href=\"donacije.html\">donation</a>, or contact the branch in your town if you would like to help at events. It also helps when you tell people who have just been diagnosed about ORS."
+    ]
+   ]
+  }
+ ]
+}

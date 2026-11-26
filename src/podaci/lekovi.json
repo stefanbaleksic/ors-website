@@ -1,0 +1,4151 @@
+[
+ {
+  "slug": "etanercept",
+  "naziv": "etanercept",
+  "naziv_en": "etanercept",
+  "brendovi": [
+   "Enbrel"
+  ],
+  "grupa": [
+   "Blokator TNF-a",
+   "TNF blocker"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Injekcija pod kožu",
+   "Injection under the skin"
+  ],
+  "ucestalost": [
+   "Obično jednom nedeljno",
+   "Usually once a week"
+  ],
+  "ukratko": [
+   "Biološki lek koji blokira TNF-alfa, jedan od glavnih pokretača zapaljenja.",
+   "A biologic that blocks TNF-alpha, one of the main drivers of inflammation."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je etanercept i kako deluje",
+     "What etanercept is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Etanercept je biološki lek, protein napravljen tako da „hvata“ TNF-alfa, signalnu materiju koju imunski sistem stvara u višku kod zapaljenskih reumatskih bolesti. Kada je TNF-alfa vezan, zapaljenje se smiruje, bol i otok se smanjuju, a oštećenje zglobova se usporava.",
+      "Etanercept is a biologic, a protein designed to “catch” TNF-alpha, a signalling substance the immune system overproduces in inflammatory rheumatic diseases. Once TNF-alpha is bound, inflammation settles, pain and swelling decrease and joint damage slows down."
+     ],
+     [
+      "p",
+      "Prvo poboljšanje mnogi primete posle 2 do 4 nedelje, a pun efekat se procenjuje posle oko 3 meseca.",
+      "Many people notice the first improvement after 2 to 4 weeks, and the full effect is assessed after about 3 months."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa, najčešće uz metotreksat",
+      "rheumatoid arthritis, usually together with methotrexate"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "li",
+      "aksijalnog spondiloartritisa (ankilozirajući spondilitis i neradiografski oblik)",
+      "axial spondyloarthritis (ankylosing spondylitis and the non-radiographic form)"
+     ],
+     [
+      "li",
+      "juvenilnog idiopatskog artritisa kod dece",
+      "juvenile idiopathic arthritis in children"
+     ],
+     [
+      "p",
+      "Koristi se i kod psorijaze kože.",
+      "It is also used for plaque psoriasis."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Daje se kao injekcija pod kožu, najčešće 50 mg jednom nedeljno, napunjenim špricem ili penom. Medicinska sestra vas nauči kako da sami date injekciju, obično u stomak ili butinu. Mesto uboda menjajte svaki put.",
+      "It is given as an injection under the skin, usually 50 mg once a week, using a pre-filled syringe or pen. A nurse teaches you how to inject yourself, usually into the abdomen or thigh. Change the injection site each time."
+     ],
+     [
+      "p",
+      "Ako propustite dozu, dajte je čim se setite, osim ako je sledeća doza već sutra. Ne dajte dve doze odjednom.",
+      "If you miss a dose, inject it as soon as you remember, unless the next dose is due the following day. Do not inject two doses at once."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "p",
+      "Retko se javljaju ozbiljne infekcije (uključujući tuberkulozu), pogoršanje srčane slabosti, bolesti nervnog sistema slične multiploj sklerozi, promene na koži nalik psorijazi i povećan rizik za neke vrste raka kože. Zato su redovne kontrole važne.",
+      "Rarely, serious infections (including tuberculosis), worsening heart failure, nervous system disorders resembling multiple sclerosis, psoriasis-like skin changes and an increased risk of some skin cancers can occur. This is why regular check-ups matter."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Neki blokatori TNF-a mogu da se koriste u trudnoći, prema proceni reumatologa. Trudnoću planirajte zajedno sa lekarom. Ako ste primali lek u trudnoći, recite pedijatru, jer beba prvih meseci ne sme da primi žive vakcine.",
+      "<strong>Pregnancy.</strong> Some TNF blockers can be used in pregnancy, as judged by your rheumatologist. Plan pregnancy together with your doctor. If you received the medicine during pregnancy, tell the paediatrician, because the baby must not receive live vaccines in the first months."
+     ]
+    ]
+   },
+   {
+    "id": "cuvanje",
+    "naslov": [
+     "Čuvanje",
+     "Storage"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Injekcije se čuvaju u frižideru, na 2 do 8 °C, u originalnom pakovanju, zaštićene od svetlosti. Lek ne sme da se zamrzne. Izvadite injekciju 15 do 30 minuta pre davanja da dostigne sobnu temperaturu, jer je tako davanje manje neprijatno. Koliko dugo lek sme da stoji van frižidera piše u uputstvu za vaš lek.",
+      "Injections are kept in the fridge at 2 to 8 °C, in the original pack, protected from light. Do not freeze. Take the injection out 15 to 30 minutes before use so it reaches room temperature, which makes the injection more comfortable. How long the medicine may stay out of the fridge is stated in the leaflet of your product."
+     ]
+    ]
+   },
+   {
+    "id": "biosimilari",
+    "naslov": [
+     "Biosimilari",
+     "Biosimilars"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Za etanercept postoje biosimilari, na primer Benepali, Erelzi i Nepexto. Biosimilar je po kvalitetu, delotvornosti i bezbednosti suštinski isti kao originalni lek. Koji je lek registrovan i na listi lekova u Srbiji, i da li je moguć prelazak sa jednog na drugi, odlučuje reumatolog.",
+      "Biosimilars of etanercept exist, for example Benepali, Erelzi i Nepexto. A biosimilar is essentially the same as the original medicine in quality, effectiveness and safety. Your rheumatologist decides which product is registered and reimbursed in Serbia and whether switching is possible."
+     ]
+    ]
+   }
+  ],
+  "epar": "Enbrel",
+  "ukratko3": [
+   "Etanercept je biološki lek koji blokira TNF-alfa i tako smiruje zapaljenje kod reumatoidnog artritisa, spondiloartritisa i psorijaznog artritisa. Daje se injekcijom pod kožu, obično jednom nedeljno, a pun efekat se procenjuje posle oko 3 meseca. Pre početka se proverava tuberkuloza i hepatitis, a za vreme lečenja se brzo javite lekaru ako imate temperaturu ili infekciju.",
+   "Etanercept is a biologic that blocks TNF-alpha and so calms inflammation in rheumatoid arthritis, spondyloarthritis and psoriatic arthritis. It is given as an injection under the skin, usually once a week, and the full effect is assessed after about 3 months. Before starting you are checked for tuberculosis and hepatitis, and during treatment contact your doctor quickly if you have a fever or an infection."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "adalimumab",
+  "naziv": "adalimumab",
+  "naziv_en": "adalimumab",
+  "brendovi": [
+   "Humira"
+  ],
+  "grupa": [
+   "Blokator TNF-a",
+   "TNF blocker"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Injekcija pod kožu",
+   "Injection under the skin"
+  ],
+  "ucestalost": [
+   "Obično na 2 nedelje",
+   "Usually every 2 weeks"
+  ],
+  "ukratko": [
+   "Monoklonsko antitelo koje blokira TNF-alfa.",
+   "A monoclonal antibody that blocks TNF-alpha."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je adalimumab i kako deluje",
+     "What adalimumab is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Adalimumab je monoklonsko antitelo, protein koji se precizno vezuje za TNF-alfa i blokira ga. TNF-alfa je signalna materija koja kod zapaljenskih reumatskih bolesti održava zapaljenje. Kada se blokira, smanjuju se bol, otok i ukočenost, a oštećenje zglobova se usporava.",
+      "Adalimumab is a monoclonal antibody, a protein that binds precisely to TNF-alpha and blocks it. TNF-alpha is a signalling substance that keeps inflammation going in inflammatory rheumatic diseases. Blocking it reduces pain, swelling and stiffness and slows joint damage."
+     ],
+     [
+      "p",
+      "Efekat se obično vidi za nekoliko nedelja, a procenjuje se posle oko 3 meseca.",
+      "The effect usually shows within a few weeks and is assessed after about 3 months."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa, najčešće uz metotreksat",
+      "rheumatoid arthritis, usually together with methotrexate"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "li",
+      "aksijalnog spondiloartritisa",
+      "axial spondyloarthritis"
+     ],
+     [
+      "li",
+      "juvenilnog idiopatskog artritisa i artritisa povezanog sa entezitisom",
+      "juvenile idiopathic arthritis and enthesitis-related arthritis"
+     ],
+     [
+      "li",
+      "neinfektivnog uveitisa (zapaljenja oka)",
+      "non-infectious uveitis (eye inflammation)"
+     ],
+     [
+      "p",
+      "Koristi se i kod Kronove bolesti, ulceroznog kolitisa, psorijaze i gnojnog hidradenitisa.",
+      "It is also used for Crohn's disease, ulcerative colitis, psoriasis and hidradenitis suppurativa."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Daje se kao injekcija pod kožu, obično 40 mg svake druge nedelje, penom ili napunjenim špricem. Posle obuke injekciju dajete sami, u stomak ili butinu.",
+      "It is given as an injection under the skin, usually 40 mg every other week, with a pen or pre-filled syringe. After training you inject yourself into the abdomen or thigh."
+     ],
+     [
+      "p",
+      "Ako propustite dozu, dajte je čim se setite i nastavite po starom rasporedu, ili prema savetu lekara.",
+      "If you miss a dose, inject it as soon as you remember and continue on your usual schedule, or as your doctor advises."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "p",
+      "Retko se javljaju ozbiljne infekcije (uključujući tuberkulozu), pogoršanje srčane slabosti, bolesti nervnog sistema slične multiploj sklerozi, promene na koži nalik psorijazi i povećan rizik za neke vrste raka kože. Zato su redovne kontrole važne.",
+      "Rarely, serious infections (including tuberculosis), worsening heart failure, nervous system disorders resembling multiple sclerosis, psoriasis-like skin changes and an increased risk of some skin cancers can occur. This is why regular check-ups matter."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Neki blokatori TNF-a mogu da se koriste u trudnoći, prema proceni reumatologa. Trudnoću planirajte zajedno sa lekarom. Ako ste primali lek u trudnoći, recite pedijatru, jer beba prvih meseci ne sme da primi žive vakcine.",
+      "<strong>Pregnancy.</strong> Some TNF blockers can be used in pregnancy, as judged by your rheumatologist. Plan pregnancy together with your doctor. If you received the medicine during pregnancy, tell the paediatrician, because the baby must not receive live vaccines in the first months."
+     ]
+    ]
+   },
+   {
+    "id": "cuvanje",
+    "naslov": [
+     "Čuvanje",
+     "Storage"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Injekcije se čuvaju u frižideru, na 2 do 8 °C, u originalnom pakovanju, zaštićene od svetlosti. Lek ne sme da se zamrzne. Izvadite injekciju 15 do 30 minuta pre davanja da dostigne sobnu temperaturu, jer je tako davanje manje neprijatno. Koliko dugo lek sme da stoji van frižidera piše u uputstvu za vaš lek.",
+      "Injections are kept in the fridge at 2 to 8 °C, in the original pack, protected from light. Do not freeze. Take the injection out 15 to 30 minutes before use so it reaches room temperature, which makes the injection more comfortable. How long the medicine may stay out of the fridge is stated in the leaflet of your product."
+     ]
+    ]
+   },
+   {
+    "id": "biosimilari",
+    "naslov": [
+     "Biosimilari",
+     "Biosimilars"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Za adalimumab postoje biosimilari, na primer Amgevita, Hyrimoz, Imraldi, Hulio, Idacio i Yuflyma. Biosimilar je po kvalitetu, delotvornosti i bezbednosti suštinski isti kao originalni lek. Koji je lek registrovan i na listi lekova u Srbiji, i da li je moguć prelazak sa jednog na drugi, odlučuje reumatolog.",
+      "Biosimilars of adalimumab exist, for example Amgevita, Hyrimoz, Imraldi, Hulio, Idacio i Yuflyma. A biosimilar is essentially the same as the original medicine in quality, effectiveness and safety. Your rheumatologist decides which product is registered and reimbursed in Serbia and whether switching is possible."
+     ]
+    ]
+   }
+  ],
+  "epar": "Humira",
+  "ukratko3": [
+   "Adalimumab je biološki lek koji blokira TNF-alfa i koristi se kod reumatoidnog artritisa, spondiloartritisa, psorijaznog i juvenilnog artritisa. Daje se injekcijom pod kožu, obično na dve nedelje, a postoji i više biosličnih lekova. Pre početka se proverava tuberkuloza i hepatitis, a za vreme lečenja se brzo javite lekaru ako imate temperaturu ili infekciju.",
+   "Adalimumab is a biologic that blocks TNF-alpha and is used in rheumatoid arthritis, spondyloarthritis, psoriatic and juvenile arthritis. It is given as an injection under the skin, usually every two weeks, and several biosimilars exist. Before starting you are checked for tuberculosis and hepatitis, and during treatment contact your doctor quickly if you have a fever or an infection."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "infliksimab",
+  "naziv": "infliksimab",
+  "naziv_en": "infliximab",
+  "brendovi": [
+   "Remicade"
+  ],
+  "grupa": [
+   "Blokator TNF-a",
+   "TNF blocker"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Infuzija u venu, u bolnici",
+   "Intravenous infusion in hospital"
+  ],
+  "ucestalost": [
+   "Na 6 do 8 nedelja, posle uvodnih doza",
+   "Every 6 to 8 weeks, after loading doses"
+  ],
+  "ukratko": [
+   "Monoklonsko antitelo protiv TNF-alfa koje se daje infuzijom.",
+   "A monoclonal antibody against TNF-alpha given by infusion."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je infliksimab i kako deluje",
+     "What infliximab is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Infliksimab je monoklonsko antitelo koje se vezuje za TNF-alfa i blokira ga. Tako smanjuje zapaljenje u zglobovima, kičmi i drugim organima.",
+      "Infliximab is a monoclonal antibody that binds to TNF-alpha and blocks it, reducing inflammation in the joints, spine and other organs."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa, uz metotreksat",
+      "rheumatoid arthritis, together with methotrexate"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "li",
+      "ankilozirajućeg spondilitisa",
+      "ankylosing spondylitis"
+     ],
+     [
+      "p",
+      "Koristi se i kod Kronove bolesti, ulceroznog kolitisa i psorijaze.",
+      "It is also used for Crohn's disease, ulcerative colitis and psoriasis."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Daje se kao infuzija u venu, u dnevnoj bolnici, i traje oko 2 sata. Posle prve tri doze (početak, 2. i 6. nedelja) infuzije se primaju na 6 do 8 nedelja. Doza zavisi od telesne težine. Tokom infuzije i neko vreme posle nje medicinsko osoblje prati da li se javlja reakcija.",
+      "It is given as an intravenous infusion in a day hospital and takes about 2 hours. After three starting doses (week 0, 2 and 6), infusions are given every 6 to 8 weeks. The dose depends on body weight. Staff watch for reactions during and for a while after the infusion."
+     ],
+     [
+      "p",
+      "Postoji i oblik za davanje pod kožu, koji neki pacijenti posle uvodnih infuzija primaju sami.",
+      "There is also a form given under the skin, which some patients inject themselves after the starting infusions."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "li",
+      "reakcije tokom infuzije: crvenilo, svrab, drhtavica, glavobolja",
+      "infusion reactions: flushing, itching, chills, headache"
+     ],
+     [
+      "p",
+      "Retko se javljaju ozbiljne infekcije (uključujući tuberkulozu), pogoršanje srčane slabosti, bolesti nervnog sistema slične multiploj sklerozi, promene na koži nalik psorijazi i povećan rizik za neke vrste raka kože. Zato su redovne kontrole važne.",
+      "Rarely, serious infections (including tuberculosis), worsening heart failure, nervous system disorders resembling multiple sclerosis, psoriasis-like skin changes and an increased risk of some skin cancers can occur. This is why regular check-ups matter."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Neki blokatori TNF-a mogu da se koriste u trudnoći, prema proceni reumatologa. Trudnoću planirajte zajedno sa lekarom. Ako ste primali lek u trudnoći, recite pedijatru, jer beba prvih meseci ne sme da primi žive vakcine.",
+      "<strong>Pregnancy.</strong> Some TNF blockers can be used in pregnancy, as judged by your rheumatologist. Plan pregnancy together with your doctor. If you received the medicine during pregnancy, tell the paediatrician, because the baby must not receive live vaccines in the first months."
+     ]
+    ]
+   },
+   {
+    "id": "biosimilari",
+    "naslov": [
+     "Biosimilari",
+     "Biosimilars"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Za infliksimab postoje biosimilari, na primer Inflectra, Remsima, Flixabi i Zessly. Biosimilar je po kvalitetu, delotvornosti i bezbednosti suštinski isti kao originalni lek. Koji je lek registrovan i na listi lekova u Srbiji, i da li je moguć prelazak sa jednog na drugi, odlučuje reumatolog.",
+      "Biosimilars of infliximab exist, for example Inflectra, Remsima, Flixabi i Zessly. A biosimilar is essentially the same as the original medicine in quality, effectiveness and safety. Your rheumatologist decides which product is registered and reimbursed in Serbia and whether switching is possible."
+     ]
+    ]
+   }
+  ],
+  "epar": "Remicade",
+  "ukratko3": [
+   "Infliksimab je biološki lek koji blokira TNF-alfa i daje se infuzijom u venu, u bolnici. Posle uvodnih doza infuzije se obično primaju na 6 do 8 nedelja, najčešće uz metotreksat. Pre početka se proverava tuberkuloza i hepatitis, a za vreme lečenja se brzo javite lekaru ako imate temperaturu ili infekciju.",
+   "Infliximab is a biologic that blocks TNF-alpha and is given as an infusion into a vein, in hospital. After the starting doses, infusions are usually given every 6 to 8 weeks, most often together with methotrexate. Before starting you are checked for tuberculosis and hepatitis, and during treatment contact your doctor quickly if you have a fever or an infection."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "golimumab",
+  "naziv": "golimumab",
+  "naziv_en": "golimumab",
+  "brendovi": [
+   "Simponi"
+  ],
+  "grupa": [
+   "Blokator TNF-a",
+   "TNF blocker"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Injekcija pod kožu",
+   "Injection under the skin"
+  ],
+  "ucestalost": [
+   "Jednom mesečno",
+   "Once a month"
+  ],
+  "ukratko": [
+   "Monoklonsko antitelo protiv TNF-alfa, injekcija jednom mesečno.",
+   "A monoclonal antibody against TNF-alpha, injected once a month."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je golimumab i kako deluje",
+     "What golimumab is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Golimumab je monoklonsko antitelo koje blokira TNF-alfa i tako smiruje zapaljenje. Prednost mu je to što se daje samo jednom mesečno.",
+      "Golimumab is a monoclonal antibody that blocks TNF-alpha and so calms inflammation. Its advantage is that it is given only once a month."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa, uz metotreksat",
+      "rheumatoid arthritis, together with methotrexate"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "li",
+      "aksijalnog spondiloartritisa",
+      "axial spondyloarthritis"
+     ],
+     [
+      "li",
+      "juvenilnog idiopatskog artritisa",
+      "juvenile idiopathic arthritis"
+     ],
+     [
+      "p",
+      "Koristi se i kod ulceroznog kolitisa.",
+      "It is also used for ulcerative colitis."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Daje se kao injekcija pod kožu, obično 50 mg jednom mesečno, istog datuma svakog meseca. Posle obuke injekciju možete davati sami.",
+      "It is given as an injection under the skin, usually 50 mg once a month on the same date each month. After training you can inject yourself."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "p",
+      "Retko se javljaju ozbiljne infekcije (uključujući tuberkulozu), pogoršanje srčane slabosti, bolesti nervnog sistema slične multiploj sklerozi, promene na koži nalik psorijazi i povećan rizik za neke vrste raka kože. Zato su redovne kontrole važne.",
+      "Rarely, serious infections (including tuberculosis), worsening heart failure, nervous system disorders resembling multiple sclerosis, psoriasis-like skin changes and an increased risk of some skin cancers can occur. This is why regular check-ups matter."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Neki blokatori TNF-a mogu da se koriste u trudnoći, prema proceni reumatologa. Trudnoću planirajte zajedno sa lekarom. Ako ste primali lek u trudnoći, recite pedijatru, jer beba prvih meseci ne sme da primi žive vakcine.",
+      "<strong>Pregnancy.</strong> Some TNF blockers can be used in pregnancy, as judged by your rheumatologist. Plan pregnancy together with your doctor. If you received the medicine during pregnancy, tell the paediatrician, because the baby must not receive live vaccines in the first months."
+     ]
+    ]
+   },
+   {
+    "id": "cuvanje",
+    "naslov": [
+     "Čuvanje",
+     "Storage"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Injekcije se čuvaju u frižideru, na 2 do 8 °C, u originalnom pakovanju, zaštićene od svetlosti. Lek ne sme da se zamrzne. Izvadite injekciju 15 do 30 minuta pre davanja da dostigne sobnu temperaturu, jer je tako davanje manje neprijatno. Koliko dugo lek sme da stoji van frižidera piše u uputstvu za vaš lek.",
+      "Injections are kept in the fridge at 2 to 8 °C, in the original pack, protected from light. Do not freeze. Take the injection out 15 to 30 minutes before use so it reaches room temperature, which makes the injection more comfortable. How long the medicine may stay out of the fridge is stated in the leaflet of your product."
+     ]
+    ]
+   }
+  ],
+  "epar": "Simponi",
+  "ukratko3": [
+   "Golimumab je biološki lek koji blokira TNF-alfa i koristi se kod reumatoidnog artritisa, spondiloartritisa i psorijaznog artritisa. Daje se injekcijom pod kožu jednom mesečno, što mnogima olakšava lečenje. Pre početka se proverava tuberkuloza i hepatitis, a za vreme lečenja se brzo javite lekaru ako imate temperaturu ili infekciju.",
+   "Golimumab is a biologic that blocks TNF-alpha and is used in rheumatoid arthritis, spondyloarthritis and psoriatic arthritis. It is given as an injection under the skin once a month, which makes treatment easier for many people. Before starting you are checked for tuberculosis and hepatitis, and during treatment contact your doctor quickly if you have a fever or an infection."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "certolizumab-pegol",
+  "naziv": "certolizumab pegol",
+  "naziv_en": "certolizumab pegol",
+  "brendovi": [
+   "Cimzia"
+  ],
+  "grupa": [
+   "Blokator TNF-a",
+   "TNF blocker"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Injekcija pod kožu",
+   "Injection under the skin"
+  ],
+  "ucestalost": [
+   "Obično na 2 ili 4 nedelje",
+   "Usually every 2 or 4 weeks"
+  ],
+  "ukratko": [
+   "Blokator TNF-a posebne građe, koji u posteljicu prelazi u vrlo malim količinama.",
+   "A TNF blocker with a special structure that crosses the placenta only in very small amounts."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je certolizumab pegol i kako deluje",
+     "What certolizumab pegol is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Certolizumab pegol je deo antitela koji blokira TNF-alfa, vezan za molekul polietilen glikola (PEG) da bi duže delovao. Smanjuje zapaljenje, bol i otok.",
+      "Certolizumab pegol is an antibody fragment that blocks TNF-alpha, attached to a polyethylene glycol (PEG) molecule so that it lasts longer. It reduces inflammation, pain and swelling."
+     ],
+     [
+      "p",
+      "Zbog svoje građe u posteljicu i majčino mleko prelazi u vrlo malim količinama. Zato ga reumatolozi ponekad biraju kod žena koje planiraju trudnoću. Odluku uvek donosi lekar.",
+      "Because of its structure it passes into the placenta and breast milk only in very small amounts, so rheumatologists sometimes choose it for women planning a pregnancy. The decision is always made by the doctor."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa",
+      "rheumatoid arthritis"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "li",
+      "aksijalnog spondiloartritisa",
+      "axial spondyloarthritis"
+     ],
+     [
+      "p",
+      "Koristi se i kod psorijaze.",
+      "It is also used for psoriasis."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Daje se kao injekcija pod kožu. Na početku se daje veća doza (400 mg) u 0., 2. i 4. nedelji, a zatim 200 mg svake druge nedelje ili 400 mg na četiri nedelje.",
+      "It is given as an injection under the skin. Treatment starts with a higher dose (400 mg) at weeks 0, 2 and 4, followed by 200 mg every other week or 400 mg every four weeks."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "p",
+      "Retko se javljaju ozbiljne infekcije (uključujući tuberkulozu), pogoršanje srčane slabosti, bolesti nervnog sistema slične multiploj sklerozi, promene na koži nalik psorijazi i povećan rizik za neke vrste raka kože. Zato su redovne kontrole važne.",
+      "Rarely, serious infections (including tuberculosis), worsening heart failure, nervous system disorders resembling multiple sclerosis, psoriasis-like skin changes and an increased risk of some skin cancers can occur. This is why regular check-ups matter."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Može se koristiti u trudnoći i dojenju kada reumatolog proceni da je potrebno. Trudnoću planirajte zajedno sa lekarom.",
+      "<strong>Pregnancy.</strong> It can be used during pregnancy and breastfeeding when your rheumatologist judges it necessary. Plan pregnancy together with your doctor."
+     ]
+    ]
+   },
+   {
+    "id": "cuvanje",
+    "naslov": [
+     "Čuvanje",
+     "Storage"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Injekcije se čuvaju u frižideru, na 2 do 8 °C, u originalnom pakovanju, zaštićene od svetlosti. Lek ne sme da se zamrzne. Izvadite injekciju 15 do 30 minuta pre davanja da dostigne sobnu temperaturu, jer je tako davanje manje neprijatno. Koliko dugo lek sme da stoji van frižidera piše u uputstvu za vaš lek.",
+      "Injections are kept in the fridge at 2 to 8 °C, in the original pack, protected from light. Do not freeze. Take the injection out 15 to 30 minutes before use so it reaches room temperature, which makes the injection more comfortable. How long the medicine may stay out of the fridge is stated in the leaflet of your product."
+     ]
+    ]
+   }
+  ],
+  "epar": "Cimzia",
+  "ukratko3": [
+   "Certolizumab pegol je biološki lek koji blokira TNF-alfa i koristi se kod reumatoidnog artritisa, spondiloartritisa i psorijaznog artritisa. Daje se injekcijom pod kožu, obično na dve ili četiri nedelje, i jedan je od lekova o kojima se razgovara kada žena planira trudnoću. Pre početka se proverava tuberkuloza i hepatitis, a za vreme lečenja se brzo javite lekaru ako imate temperaturu ili infekciju.",
+   "Certolizumab pegol is a biologic that blocks TNF-alpha and is used in rheumatoid arthritis, spondyloarthritis and psoriatic arthritis. It is given as an injection under the skin, usually every two or four weeks, and it is one of the medicines discussed when a woman is planning a pregnancy. Before starting you are checked for tuberculosis and hepatitis, and during treatment contact your doctor quickly if you have a fever or an infection."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "tocilizumab",
+  "naziv": "tocilizumab",
+  "naziv_en": "tocilizumab",
+  "brendovi": [
+   "RoActemra"
+  ],
+  "grupa": [
+   "Blokator IL-6",
+   "IL-6 blocker"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Injekcija pod kožu ili infuzija",
+   "Injection under the skin or infusion"
+  ],
+  "ucestalost": [
+   "Jednom nedeljno (injekcija) ili na 4 nedelje (infuzija)",
+   "Weekly (injection) or every 4 weeks (infusion)"
+  ],
+  "ukratko": [
+   "Biološki lek koji blokira receptor za interleukin 6.",
+   "A biologic that blocks the interleukin-6 receptor."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je tocilizumab i kako deluje",
+     "What tocilizumab is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Tocilizumab je monoklonsko antitelo koje blokira receptor za interleukin 6 (IL-6), signalnu materiju važnu za zapaljenje, umor, slabokrvnost i povišene parametre zapaljenja. Može se davati i bez metotreksata.",
+      "Tocilizumab is a monoclonal antibody that blocks the receptor for interleukin 6 (IL-6), a signalling substance important for inflammation, fatigue, anaemia and raised inflammation markers. It can be given without methotrexate."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa",
+      "rheumatoid arthritis"
+     ],
+     [
+      "li",
+      "gigantocelularnog arteritisa (zapaljenja velikih krvnih sudova)",
+      "giant cell arteritis (inflammation of large blood vessels)"
+     ],
+     [
+      "li",
+      "sistemskog i poliartikularnog juvenilnog idiopatskog artritisa",
+      "systemic and polyarticular juvenile idiopathic arthritis"
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Daje se kao injekcija pod kožu, obično 162 mg jednom nedeljno, ili kao infuzija u venu na četiri nedelje, sa dozom prema telesnoj težini.",
+      "It is given as an injection under the skin, usually 162 mg once a week, or as an intravenous infusion every four weeks, dosed by body weight."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "li",
+      "povišen holesterol i jetrene probe",
+      "raised cholesterol and liver enzymes"
+     ],
+     [
+      "li",
+      "pad broja belih krvnih zrnaca",
+      "a drop in white blood cells"
+     ],
+     [
+      "p",
+      "Retko se javljaju ozbiljne infekcije i, kod osoba sa divertikulama, oštećenje creva.",
+      "Rarely, serious infections and, in people with diverticula, bowel perforation can occur."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Lek može da sakrije infekciju.</strong> Zbog blokade IL-6 temperatura i CRP mogu ostati normalni i kod ozbiljne infekcije. Javite se lekaru i kada se osećate loše bez temperature.",
+      "<strong>The medicine can mask an infection.</strong> Because IL-6 is blocked, temperature and CRP may stay normal even with a serious infection. Contact your doctor if you feel unwell, even without a fever."
+     ],
+     [
+      "li",
+      "<strong>Bol u stomaku.</strong> Jak ili uporan bol u stomaku odmah prijavite lekaru.",
+      "<strong>Abdominal pain.</strong> Report severe or persistent abdominal pain to your doctor straight away."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Podaci o upotrebi u trudnoći su ograničeni. Ako planirate trudnoću ili ste zatrudneli, odmah razgovarajte sa reumatologom.",
+      "<strong>Pregnancy.</strong> Data on use in pregnancy are limited. If you are planning a pregnancy or become pregnant, talk to your rheumatologist straight away."
+     ]
+    ]
+   },
+   {
+    "id": "cuvanje",
+    "naslov": [
+     "Čuvanje",
+     "Storage"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Injekcije se čuvaju u frižideru, na 2 do 8 °C, u originalnom pakovanju, zaštićene od svetlosti. Lek ne sme da se zamrzne. Izvadite injekciju 15 do 30 minuta pre davanja da dostigne sobnu temperaturu, jer je tako davanje manje neprijatno. Koliko dugo lek sme da stoji van frižidera piše u uputstvu za vaš lek.",
+      "Injections are kept in the fridge at 2 to 8 °C, in the original pack, protected from light. Do not freeze. Take the injection out 15 to 30 minutes before use so it reaches room temperature, which makes the injection more comfortable. How long the medicine may stay out of the fridge is stated in the leaflet of your product."
+     ]
+    ]
+   }
+  ],
+  "epar": "RoActemra",
+  "ukratko3": [
+   "Tocilizumab je biološki lek koji blokira interleukin 6 i koristi se kod reumatoidnog artritisa, juvenilnog artritisa i džinovskoćelijskog arteritisa. Daje se injekcijom pod kožu jednom nedeljno ili infuzijom na četiri nedelje. Lek može da prikrije temperaturu i vrednosti CRP-a kod infekcije, pa se lekaru javite i kad se samo osećate loše.",
+   "Tocilizumab is a biologic that blocks interleukin 6 and is used in rheumatoid arthritis, juvenile arthritis and giant cell arteritis. It is given as an injection under the skin once a week or as an infusion every four weeks. The medicine can hide fever and raised CRP during an infection, so contact your doctor even if you simply feel unwell."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "abatacept",
+  "naziv": "abatacept",
+  "naziv_en": "abatacept",
+  "brendovi": [
+   "Orencia"
+  ],
+  "grupa": [
+   "Blokator aktivacije T-limfocita",
+   "T-cell co-stimulation blocker"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Injekcija pod kožu ili infuzija",
+   "Injection under the skin or infusion"
+  ],
+  "ucestalost": [
+   "Jednom nedeljno (injekcija) ili na 4 nedelje (infuzija)",
+   "Weekly (injection) or every 4 weeks (infusion)"
+  ],
+  "ukratko": [
+   "Biološki lek koji sprečava aktivaciju T-limfocita.",
+   "A biologic that prevents T-cell activation."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je abatacept i kako deluje",
+     "What abatacept is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Abatacept sprečava da se T-limfociti, ćelije koje „pokreću“ imunski odgovor, potpuno aktiviraju. Tako se smanjuje zapaljenje u zglobovima. Deluje nešto sporije od nekih drugih bioloških lekova.",
+      "Abatacept stops T cells, the cells that “switch on” the immune response, from becoming fully activated, which reduces joint inflammation. It works somewhat more slowly than some other biologics."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa, najčešće uz metotreksat",
+      "rheumatoid arthritis, usually together with methotrexate"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "li",
+      "poliartikularnog juvenilnog idiopatskog artritisa",
+      "polyarticular juvenile idiopathic arthritis"
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Daje se kao injekcija pod kožu, 125 mg jednom nedeljno, ili kao infuzija u venu na četiri nedelje, posle uvodnih doza.",
+      "It is given as an injection under the skin, 125 mg once a week, or as an intravenous infusion every four weeks after starting doses."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "p",
+      "Retko se javljaju ozbiljne infekcije. Kod osoba sa hroničnom opstruktivnom bolešću pluća (HOBP) češće su tegobe sa disanjem.",
+      "Rarely, serious infections occur. People with chronic obstructive pulmonary disease (COPD) have breathing problems more often."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Podaci o upotrebi u trudnoći su ograničeni. Ako planirate trudnoću ili ste zatrudneli, odmah razgovarajte sa reumatologom.",
+      "<strong>Pregnancy.</strong> Data on use in pregnancy are limited. If you are planning a pregnancy or become pregnant, talk to your rheumatologist straight away."
+     ]
+    ]
+   },
+   {
+    "id": "cuvanje",
+    "naslov": [
+     "Čuvanje",
+     "Storage"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Injekcije se čuvaju u frižideru, na 2 do 8 °C, u originalnom pakovanju, zaštićene od svetlosti. Lek ne sme da se zamrzne. Izvadite injekciju 15 do 30 minuta pre davanja da dostigne sobnu temperaturu, jer je tako davanje manje neprijatno. Koliko dugo lek sme da stoji van frižidera piše u uputstvu za vaš lek.",
+      "Injections are kept in the fridge at 2 to 8 °C, in the original pack, protected from light. Do not freeze. Take the injection out 15 to 30 minutes before use so it reaches room temperature, which makes the injection more comfortable. How long the medicine may stay out of the fridge is stated in the leaflet of your product."
+     ]
+    ]
+   }
+  ],
+  "epar": "Orencia",
+  "ukratko3": [
+   "Abatacept je biološki lek koji smiruje aktivaciju T-limfocita, ćelija koje pokreću zapaljenje kod reumatoidnog artritisa. Daje se injekcijom pod kožu jednom nedeljno ili infuzijom na četiri nedelje, najčešće uz metotreksat. Pre početka se proverava tuberkuloza i hepatitis, a za vreme lečenja se brzo javite lekaru ako imate infekciju.",
+   "Abatacept is a biologic that calms the activation of T cells, the cells that drive inflammation in rheumatoid arthritis. It is given as an injection under the skin once a week or as an infusion every four weeks, most often with methotrexate. Before starting you are checked for tuberculosis and hepatitis, and during treatment contact your doctor quickly if you have an infection."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "rituksimab",
+  "naziv": "rituksimab",
+  "naziv_en": "rituximab",
+  "brendovi": [
+   "MabThera"
+  ],
+  "grupa": [
+   "Lek koji deluje na B-limfocite",
+   "B-cell depleting therapy"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Infuzija u venu, u bolnici",
+   "Intravenous infusion in hospital"
+  ],
+  "ucestalost": [
+   "Dve infuzije, ponavljaju se posle 6 meseci ili kasnije",
+   "Two infusions, repeated after 6 months or later"
+  ],
+  "ukratko": [
+   "Monoklonsko antitelo koje privremeno uklanja B-limfocite.",
+   "A monoclonal antibody that temporarily removes B cells."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je rituksimab i kako deluje",
+     "What rituximab is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Rituksimab se vezuje za B-limfocite (ćelije sa oznakom CD20) i dovodi do njihovog privremenog uklanjanja iz krvi. B-limfociti učestvuju u stvaranju autoantitela i održavanju zapaljenja. Efekat jednog ciklusa traje mesecima.",
+      "Rituximab binds to B cells (cells carrying the CD20 marker) and temporarily removes them from the blood. B cells help produce autoantibodies and sustain inflammation. The effect of one course lasts for months."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa, kada blokatori TNF-a nisu bili dovoljni, uz metotreksat",
+      "rheumatoid arthritis when TNF blockers have not worked well enough, together with methotrexate"
+     ],
+     [
+      "li",
+      "ANCA vaskulitisa (granulomatoza sa poliangiitisom i mikroskopski poliangiitis)",
+      "ANCA-associated vasculitis (granulomatosis with polyangiitis and microscopic polyangiitis)"
+     ],
+     [
+      "p",
+      "Koristi se i u lečenju nekih vrsta limfoma i leukemije, u drugim dozama.",
+      "It is also used, at different doses, to treat some lymphomas and leukaemias."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Kod reumatoidnog artritisa ciklus čine dve infuzije u venu od po 1000 mg, u razmaku od dve nedelje. Prva infuzija traje nekoliko sati. Pre infuzije dobijate lekove koji smanjuju rizik od reakcije (kortikosteroid, paracetamol i antihistaminik). Sledeći ciklus se daje najranije posle 6 meseci, prema aktivnosti bolesti.",
+      "In rheumatoid arthritis one course is two intravenous infusions of 1000 mg each, two weeks apart. The first infusion takes several hours. Before the infusion you receive medicines that reduce the risk of a reaction (a corticosteroid, paracetamol and an antihistamine). The next course is given at the earliest after 6 months, depending on disease activity."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "li",
+      "reakcije tokom infuzije: drhtavica, temperatura, osip, pad pritiska, najčešće tokom prve infuzije",
+      "infusion reactions: chills, fever, rash, low blood pressure, most often during the first infusion"
+     ],
+     [
+      "p",
+      "Retko se javljaju ozbiljne infekcije, ponovno buđenje hepatitisa B i, vrlo retko, teška infekcija mozga (PML).",
+      "Rarely, serious infections, reactivation of hepatitis B and, very rarely, a serious brain infection (PML) can occur."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Vakcine pre terapije.</strong> Posle rituksimaba vakcine slabije deluju mesecima, pa je najbolje primiti ih bar 4 nedelje pre ciklusa.",
+      "<strong>Vaccines before treatment.</strong> After rituximab, vaccines work less well for months, so it is best to receive them at least 4 weeks before a course."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Podaci o upotrebi u trudnoći su ograničeni. Ako planirate trudnoću ili ste zatrudneli, odmah razgovarajte sa reumatologom.",
+      "<strong>Pregnancy.</strong> Data on use in pregnancy are limited. If you are planning a pregnancy or become pregnant, talk to your rheumatologist straight away."
+     ]
+    ]
+   },
+   {
+    "id": "biosimilari",
+    "naslov": [
+     "Biosimilari",
+     "Biosimilars"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Za rituksimab postoje biosimilari, na primer Truxima i Rixathon. Biosimilar je po kvalitetu, delotvornosti i bezbednosti suštinski isti kao originalni lek. Koji je lek registrovan i na listi lekova u Srbiji, i da li je moguć prelazak sa jednog na drugi, odlučuje reumatolog.",
+      "Biosimilars of rituximab exist, for example Truxima i Rixathon. A biosimilar is essentially the same as the original medicine in quality, effectiveness and safety. Your rheumatologist decides which product is registered and reimbursed in Serbia and whether switching is possible."
+     ]
+    ]
+   }
+  ],
+  "epar": "MabThera",
+  "ukratko3": [
+   "Rituksimab je biološki lek koji uklanja B-limfocite i koristi se kod reumatoidnog artritisa i nekih vaskulitisa. Daje se u dve infuzije u bolnici, a ciklus se ponavlja posle 6 meseci ili kasnije, prema nalazu. Vakcine je najbolje primiti pre početka lečenja, jer posle infuzije slabije deluju.",
+   "Rituximab is a biologic that removes B cells and is used in rheumatoid arthritis and some types of vasculitis. It is given as two infusions in hospital, and the cycle is repeated after 6 months or later, depending on results. It is best to have vaccines before starting treatment, because they work less well after an infusion."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "sekukinumab",
+  "naziv": "sekukinumab",
+  "naziv_en": "secukinumab",
+  "brendovi": [
+   "Cosentyx"
+  ],
+  "grupa": [
+   "Blokator IL-17",
+   "IL-17 blocker"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Injekcija pod kožu",
+   "Injection under the skin"
+  ],
+  "ucestalost": [
+   "Posle uvodnih doza jednom mesečno",
+   "Once a month after starting doses"
+  ],
+  "ukratko": [
+   "Monoklonsko antitelo koje blokira interleukin 17A.",
+   "A monoclonal antibody that blocks interleukin 17A."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je sekukinumab i kako deluje",
+     "What secukinumab is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Sekukinumab blokira interleukin 17A (IL-17A), signalnu materiju koja ima važnu ulogu u zapaljenju kičme, tetiva, zglobova i kože kod spondiloartritisa i psorijaze.",
+      "Secukinumab blocks interleukin 17A (IL-17A), a signalling substance that plays a key role in inflammation of the spine, tendons, joints and skin in spondyloarthritis and psoriasis."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "li",
+      "aksijalnog spondiloartritisa (ankilozirajući spondilitis i neradiografski oblik)",
+      "axial spondyloarthritis (ankylosing spondylitis and the non-radiographic form)"
+     ],
+     [
+      "li",
+      "juvenilnog psorijaznog artritisa i artritisa povezanog sa entezitisom",
+      "juvenile psoriatic arthritis and enthesitis-related arthritis"
+     ],
+     [
+      "p",
+      "Koristi se i kod psorijaze i gnojnog hidradenitisa.",
+      "It is also used for psoriasis and hidradenitis suppurativa."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Daje se kao injekcija pod kožu, 150 mg ili 300 mg. Prvih pet doza daje se jednom nedeljno, a zatim jednom mesečno. Posle obuke injekciju dajete sami.",
+      "It is given as an injection under the skin, 150 mg or 300 mg. The first five doses are given once a week, then once a month. After training you inject yourself."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "li",
+      "gljivične infekcije usne duplje i kože (kandida)",
+      "fungal infections of the mouth and skin (candida)"
+     ],
+     [
+      "li",
+      "proliv",
+      "diarrhoea"
+     ],
+     [
+      "p",
+      "Kod osoba sa zapaljenskom bolešću creva (Kronova bolest, ulcerozni kolitis) bolest se može pogoršati.",
+      "In people with inflammatory bowel disease (Crohn's disease, ulcerative colitis), the bowel disease may get worse."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Creva.</strong> Recite lekaru ako imate Kronovu bolest ili ulcerozni kolitis, ili ako se pojavi uporan proliv sa krvlju.",
+      "<strong>Bowel.</strong> Tell your doctor if you have Crohn's disease or ulcerative colitis, or if you develop persistent bloody diarrhoea."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Podaci o upotrebi u trudnoći su ograničeni. Ako planirate trudnoću ili ste zatrudneli, odmah razgovarajte sa reumatologom.",
+      "<strong>Pregnancy.</strong> Data on use in pregnancy are limited. If you are planning a pregnancy or become pregnant, talk to your rheumatologist straight away."
+     ]
+    ]
+   },
+   {
+    "id": "cuvanje",
+    "naslov": [
+     "Čuvanje",
+     "Storage"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Injekcije se čuvaju u frižideru, na 2 do 8 °C, u originalnom pakovanju, zaštićene od svetlosti. Lek ne sme da se zamrzne. Izvadite injekciju 15 do 30 minuta pre davanja da dostigne sobnu temperaturu, jer je tako davanje manje neprijatno. Koliko dugo lek sme da stoji van frižidera piše u uputstvu za vaš lek.",
+      "Injections are kept in the fridge at 2 to 8 °C, in the original pack, protected from light. Do not freeze. Take the injection out 15 to 30 minutes before use so it reaches room temperature, which makes the injection more comfortable. How long the medicine may stay out of the fridge is stated in the leaflet of your product."
+     ]
+    ]
+   }
+  ],
+  "epar": "Cosentyx",
+  "ukratko3": [
+   "Sekukinumab je biološki lek koji blokira interleukin 17 i koristi se kod spondiloartritisa i psorijaznog artritisa, a deluje i na psorijazu kože. Posle uvodnih doza daje se injekcijom pod kožu jednom mesečno. Pre početka se proverava tuberkuloza, a ako imate zapaljensku bolest creva, obavezno to recite lekaru.",
+   "Secukinumab is a biologic that blocks interleukin 17 and is used in spondyloarthritis and psoriatic arthritis, and it also works on skin psoriasis. After the starting doses it is given as an injection under the skin once a month. Before starting you are checked for tuberculosis, and if you have inflammatory bowel disease, be sure to tell your doctor."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "iksekizumab",
+  "naziv": "iksekizumab",
+  "naziv_en": "ixekizumab",
+  "brendovi": [
+   "Taltz"
+  ],
+  "grupa": [
+   "Blokator IL-17",
+   "IL-17 blocker"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Injekcija pod kožu",
+   "Injection under the skin"
+  ],
+  "ucestalost": [
+   "Posle uvodnih doza na 4 nedelje",
+   "Every 4 weeks after starting doses"
+  ],
+  "ukratko": [
+   "Monoklonsko antitelo koje blokira interleukin 17A.",
+   "A monoclonal antibody that blocks interleukin 17A."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je iksekizumab i kako deluje",
+     "What ixekizumab is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Iksekizumab blokira interleukin 17A, signalnu materiju koja pokreće zapaljenje kičme, tetiva, zglobova i kože.",
+      "Ixekizumab blocks interleukin 17A, a signalling substance that drives inflammation of the spine, tendons, joints and skin."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "li",
+      "aksijalnog spondiloartritisa",
+      "axial spondyloarthritis"
+     ],
+     [
+      "p",
+      "Koristi se i kod psorijaze.",
+      "It is also used for psoriasis."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Daje se kao injekcija pod kožu. Kod psorijaznog artritisa i spondiloartritisa prva doza je 160 mg (dve injekcije), a zatim 80 mg na četiri nedelje.",
+      "It is given as an injection under the skin. In psoriatic arthritis and spondyloarthritis the first dose is 160 mg (two injections), followed by 80 mg every four weeks."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "li",
+      "gljivične infekcije (kandida)",
+      "fungal infections (candida)"
+     ],
+     [
+      "p",
+      "Kod osoba sa zapaljenskom bolešću creva bolest se može pogoršati.",
+      "In people with inflammatory bowel disease, the bowel disease may get worse."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Creva.</strong> Recite lekaru ako imate Kronovu bolest ili ulcerozni kolitis.",
+      "<strong>Bowel.</strong> Tell your doctor if you have Crohn's disease or ulcerative colitis."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Podaci o upotrebi u trudnoći su ograničeni. Ako planirate trudnoću ili ste zatrudneli, odmah razgovarajte sa reumatologom.",
+      "<strong>Pregnancy.</strong> Data on use in pregnancy are limited. If you are planning a pregnancy or become pregnant, talk to your rheumatologist straight away."
+     ]
+    ]
+   },
+   {
+    "id": "cuvanje",
+    "naslov": [
+     "Čuvanje",
+     "Storage"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Injekcije se čuvaju u frižideru, na 2 do 8 °C, u originalnom pakovanju, zaštićene od svetlosti. Lek ne sme da se zamrzne. Izvadite injekciju 15 do 30 minuta pre davanja da dostigne sobnu temperaturu, jer je tako davanje manje neprijatno. Koliko dugo lek sme da stoji van frižidera piše u uputstvu za vaš lek.",
+      "Injections are kept in the fridge at 2 to 8 °C, in the original pack, protected from light. Do not freeze. Take the injection out 15 to 30 minutes before use so it reaches room temperature, which makes the injection more comfortable. How long the medicine may stay out of the fridge is stated in the leaflet of your product."
+     ]
+    ]
+   }
+  ],
+  "epar": "Taltz",
+  "ukratko3": [
+   "Iksekizumab je biološki lek koji blokira interleukin 17 i koristi se kod psorijaznog artritisa i spondiloartritisa, a deluje i na psorijazu kože. Posle uvodnih doza daje se injekcijom pod kožu na četiri nedelje. Pre početka se proverava tuberkuloza, a ako imate zapaljensku bolest creva, obavezno to recite lekaru.",
+   "Ixekizumab is a biologic that blocks interleukin 17 and is used in psoriatic arthritis and spondyloarthritis, and it also works on skin psoriasis. After the starting doses it is given as an injection under the skin every four weeks. Before starting you are checked for tuberculosis, and if you have inflammatory bowel disease, be sure to tell your doctor."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "ustekinumab",
+  "naziv": "ustekinumab",
+  "naziv_en": "ustekinumab",
+  "brendovi": [
+   "Stelara"
+  ],
+  "grupa": [
+   "Blokator IL-12/23",
+   "IL-12/23 blocker"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Injekcija pod kožu",
+   "Injection under the skin"
+  ],
+  "ucestalost": [
+   "Posle uvodnih doza na 12 nedelja",
+   "Every 12 weeks after starting doses"
+  ],
+  "ukratko": [
+   "Monoklonsko antitelo koje blokira interleukine 12 i 23.",
+   "A monoclonal antibody that blocks interleukins 12 and 23."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je ustekinumab i kako deluje",
+     "What ustekinumab is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Ustekinumab blokira interleukine 12 i 23, signalne materije koje učestvuju u zapaljenju kože i zglobova kod psorijaze i psorijaznog artritisa. Daje se retko, svaka tri meseca.",
+      "Ustekinumab blocks interleukins 12 and 23, signalling substances involved in skin and joint inflammation in psoriasis and psoriatic arthritis. It is given rarely, every three months."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "p",
+      "Koristi se i kod psorijaze, Kronove bolesti i ulceroznog kolitisa.",
+      "It is also used for psoriasis, Crohn's disease and ulcerative colitis."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Daje se kao injekcija pod kožu, 45 mg (ili 90 mg kod osoba težih od 100 kg). Druga doza je posle 4 nedelje, a zatim jednom na 12 nedelja.",
+      "It is given as an injection under the skin, 45 mg (or 90 mg for people over 100 kg). The second dose follows after 4 weeks, then once every 12 weeks."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "li",
+      "umor",
+      "tiredness"
+     ],
+     [
+      "p",
+      "Retko se javljaju ozbiljne infekcije i alergijske reakcije.",
+      "Rarely, serious infections and allergic reactions can occur."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Podaci o upotrebi u trudnoći su ograničeni. Ako planirate trudnoću ili ste zatrudneli, odmah razgovarajte sa reumatologom.",
+      "<strong>Pregnancy.</strong> Data on use in pregnancy are limited. If you are planning a pregnancy or become pregnant, talk to your rheumatologist straight away."
+     ]
+    ]
+   },
+   {
+    "id": "cuvanje",
+    "naslov": [
+     "Čuvanje",
+     "Storage"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Injekcije se čuvaju u frižideru, na 2 do 8 °C, u originalnom pakovanju, zaštićene od svetlosti. Lek ne sme da se zamrzne. Izvadite injekciju 15 do 30 minuta pre davanja da dostigne sobnu temperaturu, jer je tako davanje manje neprijatno. Koliko dugo lek sme da stoji van frižidera piše u uputstvu za vaš lek.",
+      "Injections are kept in the fridge at 2 to 8 °C, in the original pack, protected from light. Do not freeze. Take the injection out 15 to 30 minutes before use so it reaches room temperature, which makes the injection more comfortable. How long the medicine may stay out of the fridge is stated in the leaflet of your product."
+     ]
+    ]
+   },
+   {
+    "id": "biosimilari",
+    "naslov": [
+     "Biosimilari",
+     "Biosimilars"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Za ustekinumab postoje biosimilari, na primer Wezenla, Pyzchiva i Uzpruvo. Biosimilar je po kvalitetu, delotvornosti i bezbednosti suštinski isti kao originalni lek. Koji je lek registrovan i na listi lekova u Srbiji, i da li je moguć prelazak sa jednog na drugi, odlučuje reumatolog.",
+      "Biosimilars of ustekinumab exist, for example Wezenla, Pyzchiva i Uzpruvo. A biosimilar is essentially the same as the original medicine in quality, effectiveness and safety. Your rheumatologist decides which product is registered and reimbursed in Serbia and whether switching is possible."
+     ]
+    ]
+   }
+  ],
+  "epar": "Stelara",
+  "ukratko3": [
+   "Ustekinumab je biološki lek koji blokira interleukine 12 i 23 i koristi se kod psorijaznog artritisa i psorijaze kože. Posle uvodnih doza daje se injekcijom pod kožu na 12 nedelja, pa je injekcija retka. Pre početka se proverava tuberkuloza, a za vreme lečenja se javite lekaru ako imate infekciju.",
+   "Ustekinumab is a biologic that blocks interleukins 12 and 23 and is used in psoriatic arthritis and skin psoriasis. After the starting doses it is given as an injection under the skin every 12 weeks, so injections are infrequent. Before starting you are checked for tuberculosis, and during treatment contact your doctor if you have an infection."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "belimumab",
+  "naziv": "belimumab",
+  "naziv_en": "belimumab",
+  "brendovi": [
+   "Benlysta"
+  ],
+  "grupa": [
+   "Lek za lupus (blokator BLyS)",
+   "Lupus medicine (BLyS blocker)"
+  ],
+  "kat": "bio",
+  "nacin": [
+   "Injekcija pod kožu ili infuzija",
+   "Injection under the skin or infusion"
+  ],
+  "ucestalost": [
+   "Jednom nedeljno (injekcija) ili na 4 nedelje (infuzija)",
+   "Weekly (injection) or every 4 weeks (infusion)"
+  ],
+  "ukratko": [
+   "Prvi biološki lek registrovan za sistemski eritemski lupus.",
+   "The first biologic approved for systemic lupus erythematosus."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je belimumab i kako deluje",
+     "What belimumab is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Belimumab blokira BLyS (BAFF), protein koji pomaže preživljavanju B-limfocita. Kod lupusa ovi limfociti stvaraju autoantitela koja napadaju sopstvene organe. Belimumab se dodaje standardnoj terapiji i pomaže da bolest bude mirnija, sa manje pogoršanja i manjom dozom kortikosteroida.",
+      "Belimumab blocks BLyS (BAFF), a protein that helps B cells survive. In lupus these cells produce autoantibodies that attack the body's own organs. Belimumab is added to standard treatment and helps keep the disease calmer, with fewer flares and a lower corticosteroid dose."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "sistemskog eritemskog lupusa sa aktivnom bolešću uprkos standardnoj terapiji",
+      "systemic lupus erythematosus that is active despite standard treatment"
+     ],
+     [
+      "li",
+      "lupus nefritisa (zahvaćenosti bubrega), uz drugu terapiju",
+      "lupus nephritis (kidney involvement), together with other treatment"
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Daje se kao infuzija u venu (doza prema telesnoj težini) u 0., 2. i 4. nedelji, a zatim na četiri nedelje, ili kao injekcija pod kožu od 200 mg jednom nedeljno, koju posle obuke dajete sami.",
+      "It is given as an intravenous infusion (dosed by body weight) at weeks 0, 2 and 4 and then every four weeks, or as a 200 mg injection under the skin once a week, which you give yourself after training."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve doze reumatolog proverava da li je lek bezbedan za vas:",
+      "Before the first dose, your rheumatologist checks that the medicine is safe for you:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu (kožni test ili test iz krvi) i snimak pluća",
+      "a tuberculosis test (skin or blood test) and a chest X-ray"
+     ],
+     [
+      "li",
+      "analize na hepatitis B i C, a često i na HIV",
+      "tests for hepatitis B and C, and often HIV"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene i bubrežne analize",
+      "blood count, liver and kidney tests"
+     ],
+     [
+      "li",
+      "vakcinalni status: vakcine koje nedostaju najbolje je primiti pre početka terapije",
+      "your vaccinations: missing vaccines are best given before treatment starts"
+     ],
+     [
+      "p",
+      "Recite lekaru ako ste nekada imali tuberkulozu, česte infekcije, srčanu slabost, rak, bolest nervnog sistema ili ako planirate trudnoću.",
+      "Tell your doctor if you have ever had tuberculosis, frequent infections, heart failure, cancer or a nervous system disease, or if you are planning a pregnancy."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "crvenilo, otok ili svrab na mestu uboda, koji obično prolaze za nekoliko dana",
+      "redness, swelling or itching at the injection site, which usually clear within a few days"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva (prehlada, upala sinusa)",
+      "upper respiratory infections (colds, sinusitis)"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "li",
+      "mučnina i proliv",
+      "nausea and diarrhoea"
+     ],
+     [
+      "li",
+      "reakcije tokom infuzije",
+      "infusion reactions"
+     ],
+     [
+      "p",
+      "Retko se javljaju ozbiljne infekcije. Prijavite lekaru promene raspoloženja, depresiju ili misli o samopovređivanju.",
+      "Rarely, serious infections occur. Tell your doctor about mood changes, depression or thoughts of self-harm."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili direktno Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or directly to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Infekcije.</strong> Lek smanjuje otpornost. Ako imate temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se ne zaceljuje, javite se lekaru pre sledeće doze.",
+      "<strong>Infections.</strong> The medicine lowers your resistance. If you have a fever, a cough that does not go away, burning when you urinate or a wound that does not heal, contact your doctor before the next dose."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine (npr. protiv žute groznice, MMR) se ne primaju tokom lečenja. Vakcine protiv gripa, pneumokoka i kovida su preporučene.",
+      "<strong>Vaccines.</strong> Live vaccines (e.g. yellow fever, MMR) must not be given during treatment. Flu, pneumococcal and COVID vaccines are recommended."
+     ],
+     [
+      "li",
+      "<strong>Operacije i stomatološki zahvati.</strong> Recite hirurgu i stomatologu da primate biološki lek. Lek se ponekad pauzira pre zahvata.",
+      "<strong>Surgery and dental work.</strong> Tell your surgeon and dentist that you take a biologic. The medicine is sometimes paused before the procedure."
+     ],
+     [
+      "li",
+      "<strong>Putovanja.</strong> Nosite potvrdu lekara i lek u rashladnoj torbi, u ručnom prtljagu.",
+      "<strong>Travel.</strong> Carry a doctor's letter and keep the medicine in a cool bag in your hand luggage."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Podaci o upotrebi u trudnoći su ograničeni. Ako planirate trudnoću ili ste zatrudneli, odmah razgovarajte sa reumatologom.",
+      "<strong>Pregnancy.</strong> Data on use in pregnancy are limited. If you are planning a pregnancy or become pregnant, talk to your rheumatologist straight away."
+     ]
+    ]
+   },
+   {
+    "id": "cuvanje",
+    "naslov": [
+     "Čuvanje",
+     "Storage"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Injekcije se čuvaju u frižideru, na 2 do 8 °C, u originalnom pakovanju, zaštićene od svetlosti. Lek ne sme da se zamrzne. Izvadite injekciju 15 do 30 minuta pre davanja da dostigne sobnu temperaturu, jer je tako davanje manje neprijatno. Koliko dugo lek sme da stoji van frižidera piše u uputstvu za vaš lek.",
+      "Injections are kept in the fridge at 2 to 8 °C, in the original pack, protected from light. Do not freeze. Take the injection out 15 to 30 minutes before use so it reaches room temperature, which makes the injection more comfortable. How long the medicine may stay out of the fridge is stated in the leaflet of your product."
+     ]
+    ]
+   }
+  ],
+  "epar": "Benlysta",
+  "ukratko3": [
+   "Belimumab je biološki lek za sistemski eritemski lupus koji smanjuje preživljavanje B-limfocita, ćelija koje stvaraju autoantitela. Daje se injekcijom pod kožu jednom nedeljno ili infuzijom na četiri nedelje, uz ostale lekove za lupus. Efekat se procenjuje posle nekoliko meseci, a raspoloženje i infekcije treba pratiti i o njima razgovarati sa lekarom.",
+   "Belimumab is a biologic for systemic lupus erythematosus that reduces the survival of B cells, which make autoantibodies. It is given as an injection under the skin once a week or as an infusion every four weeks, together with other lupus medicines. The effect is assessed after several months, and mood and infections should be watched and discussed with your doctor."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "tofacitinib",
+  "naziv": "tofacitinib",
+  "naziv_en": "tofacitinib",
+  "brendovi": [
+   "Xeljanz"
+  ],
+  "grupa": [
+   "JAK inhibitor (ciljani lek u tableti)",
+   "JAK inhibitor (targeted tablet)"
+  ],
+  "kat": "jak",
+  "nacin": [
+   "Tableta",
+   "Tablet"
+  ],
+  "ucestalost": [
+   "Dva puta dnevno",
+   "Twice a day"
+  ],
+  "ukratko": [
+   "Tableta koja blokira JAK enzime unutar ćelija imunskog sistema.",
+   "A tablet that blocks JAK enzymes inside immune cells."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je tofacitinib i kako deluje",
+     "What tofacitinib is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Tofacitinib je mala molekula koja blokira enzime Janus kinaze (JAK). Ovi enzimi unutar ćelija imunskog sistema prenose signale mnogih zapaljenskih materija. Kada su blokirani, zapaljenje se smiruje. Prednost je što se lek uzima kao tableta, a efekat se često oseti već posle nekoliko nedelja.",
+      "Tofacitinib is a small molecule that blocks Janus kinase (JAK) enzymes. Inside immune cells, these enzymes pass on the signals of many inflammatory substances. Blocking them calms inflammation. The advantage is that it is a tablet, and the effect is often felt within a few weeks."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa",
+      "rheumatoid arthritis"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "li",
+      "ankilozirajućeg spondilitisa",
+      "ankylosing spondylitis"
+     ],
+     [
+      "li",
+      "juvenilnog idiopatskog artritisa",
+      "juvenile idiopathic arthritis"
+     ],
+     [
+      "p",
+      "Koristi se i kod ulceroznog kolitisa.",
+      "It is also used for ulcerative colitis."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Kod artritisa se obično uzima 5 mg dva puta dnevno, najčešće uz metotreksat.",
+      "For arthritis the usual dose is 5 mg twice a day, often together with methotrexate."
+     ],
+     [
+      "p",
+      "Tableta se uzima sa hranom ili bez nje, svakog dana u isto vreme. Ako propustite dozu, ne uzimajte duplu dozu.",
+      "Take the tablet with or without food at the same time each day. If you miss a dose, do not take a double dose."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve tablete reumatolog proverava:",
+      "Before the first tablet, your rheumatologist checks:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu i analize na hepatitis B i C",
+      "a tuberculosis test and tests for hepatitis B and C"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene analize i masnoće u krvi",
+      "blood count, liver tests and blood lipids"
+     ],
+     [
+      "li",
+      "rizik za srce i krvne sudove, krvne ugruške i maligne bolesti",
+      "your risk of heart and blood vessel disease, blood clots and cancer"
+     ],
+     [
+      "li",
+      "vakcinalni status, posebno vakcinu protiv herpes zostera",
+      "your vaccinations, especially against shingles (herpes zoster)"
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva i mokraćnih puteva",
+      "upper respiratory and urinary tract infections"
+     ],
+     [
+      "li",
+      "herpes zoster (pojasni herpes)",
+      "shingles (herpes zoster)"
+     ],
+     [
+      "li",
+      "mučnina, glavobolja",
+      "nausea, headache"
+     ],
+     [
+      "li",
+      "povišen holesterol i jetrene probe",
+      "raised cholesterol and liver enzymes"
+     ],
+     [
+      "p",
+      "Ređe, ali ozbiljno: krvni ugrušci u venama nogu i plućima, srčani i moždani udar i neke vrste raka, posebno kod osoba sa faktorima rizika.",
+      "Less common but serious: blood clots in the leg veins and lungs, heart attack, stroke and some cancers, especially in people with risk factors."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "upoz",
+      "Evropska agencija za lekove (EMA) je 2023. godine preporučila da se JAK inhibitori kod osoba starijih od 65 godina, pušača i bivših dugogodišnjih pušača, kao i kod osoba sa povećanim rizikom za bolesti srca, krvne ugruške ili rak, koriste samo kada nema odgovarajuće druge terapije.",
+      "In 2023 the European Medicines Agency (EMA) recommended that JAK inhibitors be used in people over 65, current or long-time former smokers, and people at increased risk of heart disease, blood clots or cancer only when no suitable alternative treatment exists."
+     ],
+     [
+      "li",
+      "<strong>Infekcije,</strong> posebno herpes zoster (pojasni herpes). Javite se lekaru ako se pojavi bolan osip u pojasu ili temperatura.",
+      "<strong>Infections,</strong> especially shingles (herpes zoster). See your doctor if a painful band-like rash or a fever appears."
+     ],
+     [
+      "li",
+      "<strong>Krvni ugrušci.</strong> Odmah potražite pomoć ako imate iznenadan otok i bol u nozi, bol u grudima ili nedostatak vazduha.",
+      "<strong>Blood clots.</strong> Seek help immediately if you have sudden swelling and pain in a leg, chest pain or shortness of breath."
+     ],
+     [
+      "li",
+      "<strong>Analize.</strong> Krvna slika, jetrene analize i masnoće u krvi se kontrolišu redovno.",
+      "<strong>Blood tests.</strong> Blood count, liver tests and blood lipids are checked regularly."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine se ne primaju tokom lečenja.",
+      "<strong>Vaccines.</strong> Live vaccines must not be given during treatment."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Lek se ne uzima u trudnoći i dojenju. Žene u reproduktivnom periodu koriste pouzdanu kontracepciju.",
+      "<strong>Pregnancy.</strong> The medicine must not be taken during pregnancy or breastfeeding. Women who could become pregnant use reliable contraception."
+     ]
+    ]
+   }
+  ],
+  "epar": "Xeljanz",
+  "ukratko3": [
+   "Tofacitinib je ciljani lek u tableti iz grupe JAK inhibitora i koristi se kod reumatoidnog, psorijaznog artritisa i spondiloartritisa. Pije se dva puta dnevno. Pre početka lekar procenjuje rizik od tromboze, srčanih bolesti i herpes zostera, posebno kod osoba starijih od 65 godina i pušača.",
+   "Tofacitinib is a targeted tablet medicine from the JAK inhibitor group and is used in rheumatoid and psoriatic arthritis and spondyloarthritis. It is taken twice a day. Before starting, your doctor assesses your risk of blood clots, heart disease and shingles, especially if you are over 65 or smoke."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "baricitinib",
+  "naziv": "baricitinib",
+  "naziv_en": "baricitinib",
+  "brendovi": [
+   "Olumiant"
+  ],
+  "grupa": [
+   "JAK inhibitor (ciljani lek u tableti)",
+   "JAK inhibitor (targeted tablet)"
+  ],
+  "kat": "jak",
+  "nacin": [
+   "Tableta",
+   "Tablet"
+  ],
+  "ucestalost": [
+   "Jednom dnevno",
+   "Once a day"
+  ],
+  "ukratko": [
+   "Tableta koja blokira JAK enzime unutar ćelija imunskog sistema.",
+   "A tablet that blocks JAK enzymes inside immune cells."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je baricitinib i kako deluje",
+     "What baricitinib is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Baricitinib je mala molekula koja blokira enzime Janus kinaze (JAK). Ovi enzimi unutar ćelija imunskog sistema prenose signale mnogih zapaljenskih materija. Kada su blokirani, zapaljenje se smiruje. Prednost je što se lek uzima kao tableta, a efekat se često oseti već posle nekoliko nedelja.",
+      "Baricitinib is a small molecule that blocks Janus kinase (JAK) enzymes. Inside immune cells, these enzymes pass on the signals of many inflammatory substances. Blocking them calms inflammation. The advantage is that it is a tablet, and the effect is often felt within a few weeks."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa",
+      "rheumatoid arthritis"
+     ],
+     [
+      "li",
+      "juvenilnog idiopatskog artritisa",
+      "juvenile idiopathic arthritis"
+     ],
+     [
+      "p",
+      "Koristi se i kod atopijskog dermatitisa i alopecije areate (gubitka kose u žarištima).",
+      "It is also used for atopic dermatitis and alopecia areata (patchy hair loss)."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Obično se uzima 4 mg jednom dnevno, a kod starijih i osoba sa slabijim bubrezima 2 mg.",
+      "The usual dose is 4 mg once a day, or 2 mg for older people and those with reduced kidney function."
+     ],
+     [
+      "p",
+      "Tableta se uzima sa hranom ili bez nje, svakog dana u isto vreme. Ako propustite dozu, ne uzimajte duplu dozu.",
+      "Take the tablet with or without food at the same time each day. If you miss a dose, do not take a double dose."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve tablete reumatolog proverava:",
+      "Before the first tablet, your rheumatologist checks:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu i analize na hepatitis B i C",
+      "a tuberculosis test and tests for hepatitis B and C"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene analize i masnoće u krvi",
+      "blood count, liver tests and blood lipids"
+     ],
+     [
+      "li",
+      "rizik za srce i krvne sudove, krvne ugruške i maligne bolesti",
+      "your risk of heart and blood vessel disease, blood clots and cancer"
+     ],
+     [
+      "li",
+      "vakcinalni status, posebno vakcinu protiv herpes zostera",
+      "your vaccinations, especially against shingles (herpes zoster)"
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva i mokraćnih puteva",
+      "upper respiratory and urinary tract infections"
+     ],
+     [
+      "li",
+      "herpes zoster (pojasni herpes)",
+      "shingles (herpes zoster)"
+     ],
+     [
+      "li",
+      "mučnina, glavobolja",
+      "nausea, headache"
+     ],
+     [
+      "li",
+      "povišen holesterol i jetrene probe",
+      "raised cholesterol and liver enzymes"
+     ],
+     [
+      "p",
+      "Ređe, ali ozbiljno: krvni ugrušci u venama nogu i plućima, srčani i moždani udar i neke vrste raka, posebno kod osoba sa faktorima rizika.",
+      "Less common but serious: blood clots in the leg veins and lungs, heart attack, stroke and some cancers, especially in people with risk factors."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "upoz",
+      "Evropska agencija za lekove (EMA) je 2023. godine preporučila da se JAK inhibitori kod osoba starijih od 65 godina, pušača i bivših dugogodišnjih pušača, kao i kod osoba sa povećanim rizikom za bolesti srca, krvne ugruške ili rak, koriste samo kada nema odgovarajuće druge terapije.",
+      "In 2023 the European Medicines Agency (EMA) recommended that JAK inhibitors be used in people over 65, current or long-time former smokers, and people at increased risk of heart disease, blood clots or cancer only when no suitable alternative treatment exists."
+     ],
+     [
+      "li",
+      "<strong>Infekcije,</strong> posebno herpes zoster (pojasni herpes). Javite se lekaru ako se pojavi bolan osip u pojasu ili temperatura.",
+      "<strong>Infections,</strong> especially shingles (herpes zoster). See your doctor if a painful band-like rash or a fever appears."
+     ],
+     [
+      "li",
+      "<strong>Krvni ugrušci.</strong> Odmah potražite pomoć ako imate iznenadan otok i bol u nozi, bol u grudima ili nedostatak vazduha.",
+      "<strong>Blood clots.</strong> Seek help immediately if you have sudden swelling and pain in a leg, chest pain or shortness of breath."
+     ],
+     [
+      "li",
+      "<strong>Analize.</strong> Krvna slika, jetrene analize i masnoće u krvi se kontrolišu redovno.",
+      "<strong>Blood tests.</strong> Blood count, liver tests and blood lipids are checked regularly."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine se ne primaju tokom lečenja.",
+      "<strong>Vaccines.</strong> Live vaccines must not be given during treatment."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Lek se ne uzima u trudnoći i dojenju. Žene u reproduktivnom periodu koriste pouzdanu kontracepciju.",
+      "<strong>Pregnancy.</strong> The medicine must not be taken during pregnancy or breastfeeding. Women who could become pregnant use reliable contraception."
+     ]
+    ]
+   }
+  ],
+  "epar": "Olumiant",
+  "ukratko3": [
+   "Baricitinib je ciljani lek u tableti iz grupe JAK inhibitora i koristi se kod reumatoidnog artritisa. Pije se jednom dnevno, a doza zavisi i od rada bubrega. Pre početka lekar procenjuje rizik od tromboze, srčanih bolesti i herpes zostera, posebno kod osoba starijih od 65 godina i pušača.",
+   "Baricitinib is a targeted tablet medicine from the JAK inhibitor group and is used in rheumatoid arthritis. It is taken once a day, and the dose also depends on kidney function. Before starting, your doctor assesses your risk of blood clots, heart disease and shingles, especially if you are over 65 or smoke."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "upadacitinib",
+  "naziv": "upadacitinib",
+  "naziv_en": "upadacitinib",
+  "brendovi": [
+   "Rinvoq"
+  ],
+  "grupa": [
+   "JAK inhibitor (ciljani lek u tableti)",
+   "JAK inhibitor (targeted tablet)"
+  ],
+  "kat": "jak",
+  "nacin": [
+   "Tableta",
+   "Tablet"
+  ],
+  "ucestalost": [
+   "Jednom dnevno",
+   "Once a day"
+  ],
+  "ukratko": [
+   "Tableta koja blokira JAK enzime unutar ćelija imunskog sistema.",
+   "A tablet that blocks JAK enzymes inside immune cells."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je upadacitinib i kako deluje",
+     "What upadacitinib is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Upadacitinib je mala molekula koja blokira enzime Janus kinaze (JAK). Ovi enzimi unutar ćelija imunskog sistema prenose signale mnogih zapaljenskih materija. Kada su blokirani, zapaljenje se smiruje. Prednost je što se lek uzima kao tableta, a efekat se često oseti već posle nekoliko nedelja.",
+      "Upadacitinib is a small molecule that blocks Janus kinase (JAK) enzymes. Inside immune cells, these enzymes pass on the signals of many inflammatory substances. Blocking them calms inflammation. The advantage is that it is a tablet, and the effect is often felt within a few weeks."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa",
+      "rheumatoid arthritis"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "li",
+      "aksijalnog spondiloartritisa",
+      "axial spondyloarthritis"
+     ],
+     [
+      "li",
+      "gigantocelularnog arteritisa",
+      "giant cell arteritis"
+     ],
+     [
+      "p",
+      "Koristi se i kod atopijskog dermatitisa, Kronove bolesti i ulceroznog kolitisa.",
+      "It is also used for atopic dermatitis, Crohn's disease and ulcerative colitis."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Kod artritisa se uzima 15 mg jednom dnevno, tableta sa produženim oslobađanjem, koja se proguta cela.",
+      "For arthritis the dose is 15 mg once a day, as a prolonged-release tablet swallowed whole."
+     ],
+     [
+      "p",
+      "Tableta se uzima sa hranom ili bez nje, svakog dana u isto vreme. Ako propustite dozu, ne uzimajte duplu dozu.",
+      "Take the tablet with or without food at the same time each day. If you miss a dose, do not take a double dose."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka lečenja",
+     "Before you start"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre prve tablete reumatolog proverava:",
+      "Before the first tablet, your rheumatologist checks:"
+     ],
+     [
+      "li",
+      "test na tuberkulozu i analize na hepatitis B i C",
+      "a tuberculosis test and tests for hepatitis B and C"
+     ],
+     [
+      "li",
+      "krvnu sliku, jetrene analize i masnoće u krvi",
+      "blood count, liver tests and blood lipids"
+     ],
+     [
+      "li",
+      "rizik za srce i krvne sudove, krvne ugruške i maligne bolesti",
+      "your risk of heart and blood vessel disease, blood clots and cancer"
+     ],
+     [
+      "li",
+      "vakcinalni status, posebno vakcinu protiv herpes zostera",
+      "your vaccinations, especially against shingles (herpes zoster)"
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "infekcije gornjih disajnih puteva i mokraćnih puteva",
+      "upper respiratory and urinary tract infections"
+     ],
+     [
+      "li",
+      "herpes zoster (pojasni herpes)",
+      "shingles (herpes zoster)"
+     ],
+     [
+      "li",
+      "mučnina, glavobolja",
+      "nausea, headache"
+     ],
+     [
+      "li",
+      "povišen holesterol i jetrene probe",
+      "raised cholesterol and liver enzymes"
+     ],
+     [
+      "li",
+      "akne",
+      "acne"
+     ],
+     [
+      "p",
+      "Ređe, ali ozbiljno: krvni ugrušci u venama nogu i plućima, srčani i moždani udar i neke vrste raka, posebno kod osoba sa faktorima rizika.",
+      "Less common but serious: blood clots in the leg veins and lungs, heart attack, stroke and some cancers, especially in people with risk factors."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "upoz",
+      "Evropska agencija za lekove (EMA) je 2023. godine preporučila da se JAK inhibitori kod osoba starijih od 65 godina, pušača i bivših dugogodišnjih pušača, kao i kod osoba sa povećanim rizikom za bolesti srca, krvne ugruške ili rak, koriste samo kada nema odgovarajuće druge terapije.",
+      "In 2023 the European Medicines Agency (EMA) recommended that JAK inhibitors be used in people over 65, current or long-time former smokers, and people at increased risk of heart disease, blood clots or cancer only when no suitable alternative treatment exists."
+     ],
+     [
+      "li",
+      "<strong>Infekcije,</strong> posebno herpes zoster (pojasni herpes). Javite se lekaru ako se pojavi bolan osip u pojasu ili temperatura.",
+      "<strong>Infections,</strong> especially shingles (herpes zoster). See your doctor if a painful band-like rash or a fever appears."
+     ],
+     [
+      "li",
+      "<strong>Krvni ugrušci.</strong> Odmah potražite pomoć ako imate iznenadan otok i bol u nozi, bol u grudima ili nedostatak vazduha.",
+      "<strong>Blood clots.</strong> Seek help immediately if you have sudden swelling and pain in a leg, chest pain or shortness of breath."
+     ],
+     [
+      "li",
+      "<strong>Analize.</strong> Krvna slika, jetrene analize i masnoće u krvi se kontrolišu redovno.",
+      "<strong>Blood tests.</strong> Blood count, liver tests and blood lipids are checked regularly."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine se ne primaju tokom lečenja.",
+      "<strong>Vaccines.</strong> Live vaccines must not be given during treatment."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Lek se ne uzima u trudnoći i dojenju. Žene u reproduktivnom periodu koriste pouzdanu kontracepciju.",
+      "<strong>Pregnancy.</strong> The medicine must not be taken during pregnancy or breastfeeding. Women who could become pregnant use reliable contraception."
+     ]
+    ]
+   }
+  ],
+  "epar": "Rinvoq",
+  "ukratko3": [
+   "Upadacitinib je ciljani lek u tableti iz grupe JAK inhibitora i koristi se kod reumatoidnog, psorijaznog artritisa i spondiloartritisa. Pije se jednom dnevno. Pre početka lekar procenjuje rizik od tromboze, srčanih bolesti i herpes zostera, a žene ne treba da zatrudne za vreme lečenja.",
+   "Upadacitinib is a targeted tablet medicine from the JAK inhibitor group and is used in rheumatoid and psoriatic arthritis and spondyloarthritis. It is taken once a day. Before starting, your doctor assesses your risk of blood clots, heart disease and shingles, and women should not become pregnant during treatment."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "metotreksat",
+  "naziv": "metotreksat",
+  "naziv_en": "methotrexate",
+  "brendovi": [
+   "Methotrexat Ebewe",
+   "Metoject"
+  ],
+  "grupa": [
+   "Klasični lek koji menja tok bolesti",
+   "Conventional disease-modifying drug"
+  ],
+  "kat": "klasicni",
+  "nacin": [
+   "Tableta ili injekcija pod kožu",
+   "Tablet or injection under the skin"
+  ],
+  "ucestalost": [
+   "JEDNOM NEDELJNO",
+   "ONCE A WEEK"
+  ],
+  "ukratko": [
+   "Osnovni lek za reumatoidni artritis, uzima se jednom nedeljno.",
+   "The anchor drug for rheumatoid arthritis, taken once a week."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je metotreksat i kako deluje",
+     "What methotrexate is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Metotreksat je najčešće korišćen lek koji menja tok zapaljenskih reumatskih bolesti. U malim dozama, kakve se koriste u reumatologiji, smiruje imunski sistem i usporava oštećenje zglobova. Često se kombinuje sa biološkim lekovima, jer pomaže da oni bolje i duže deluju.",
+      "Methotrexate is the most widely used disease-modifying drug for inflammatory rheumatic diseases. In the low doses used in rheumatology, it calms the immune system and slows joint damage. It is often combined with biologics because it helps them work better and longer."
+     ],
+     [
+      "p",
+      "Deluje postepeno: poboljšanje se oseti posle 6 do 12 nedelja.",
+      "It works gradually: improvement is felt after 6 to 12 weeks."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa",
+      "rheumatoid arthritis"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ],
+     [
+      "li",
+      "juvenilnog idiopatskog artritisa",
+      "juvenile idiopathic arthritis"
+     ],
+     [
+      "li",
+      "nekih vaskulitisa, polimijalgije reumatike i lupusa, prema proceni lekara",
+      "some vasculitides, polymyalgia rheumatica and lupus, as judged by the doctor"
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "<strong>Metotreksat se uzima JEDNOM NEDELJNO, uvek istog dana.</strong> Svakodnevno uzimanje greškom je opasno i može biti smrtonosno. Zapišite dan u kalendar. Ako ste greškom uzeli više, odmah se javite lekaru.",
+      "<strong>Methotrexate is taken ONCE A WEEK, always on the same day.</strong> Taking it daily by mistake is dangerous and can be fatal. Mark the day in your calendar. If you have taken too much by mistake, contact a doctor immediately."
+     ],
+     [
+      "p",
+      "Uzima se u tabletama ili kao injekcija pod kožu, koja se obično bolje podnosi. Uz metotreksat se propisuje folna kiselina, drugog dana u nedelji, jer smanjuje mučninu i druga neželjena dejstva.",
+      "It is taken as tablets or as an injection under the skin, which is often better tolerated. Folic acid is prescribed alongside, on a different day of the week, because it reduces nausea and other side effects."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka i kontrole",
+     "Before starting and monitoring"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre početka se rade krvna slika, jetrene i bubrežne analize, analize na hepatitis i snimak pluća. Tokom lečenja analize krvi se ponavljaju, na početku češće, a kasnije na svaka 2 do 3 meseca.",
+      "Before starting, you have a blood count, liver and kidney tests, hepatitis tests and a chest X-ray. Blood tests are repeated during treatment, more often at first and later every 2 to 3 months."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "mučnina i gubitak apetita, najčešće dan posle doze",
+      "nausea and loss of appetite, usually the day after the dose"
+     ],
+     [
+      "li",
+      "ranice u ustima",
+      "mouth sores"
+     ],
+     [
+      "li",
+      "umor",
+      "tiredness"
+     ],
+     [
+      "li",
+      "blago proređivanje kose",
+      "mild hair thinning"
+     ],
+     [
+      "li",
+      "povišene jetrene probe",
+      "raised liver enzymes"
+     ],
+     [
+      "p",
+      "Retko: pad broja krvnih zrnaca, oštećenje jetre i upala pluća (suv kašalj i otežano disanje treba odmah prijaviti lekaru).",
+      "Rarely: low blood counts, liver damage and lung inflammation (a dry cough and shortness of breath should be reported to a doctor straight away)."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Alkohol.</strong> Ograničite alkohol na najmanju moguću meru, jer i on opterećuje jetru.",
+      "<strong>Alcohol.</strong> Keep alcohol to a minimum, because it also strains the liver."
+     ],
+     [
+      "li",
+      "<strong>Drugi lekovi.</strong> Neki antibiotici, posebno trimetoprim-sulfametoksazol, mogu biti opasni uz metotreksat. Svakom lekaru i farmaceutu recite da uzimate metotreksat.",
+      "<strong>Other medicines.</strong> Some antibiotics, especially trimethoprim-sulfamethoxazole, can be dangerous with methotrexate. Tell every doctor and pharmacist that you take methotrexate."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Metotreksat oštećuje plod. Tokom lečenja je potrebna pouzdana kontracepcija, a lek se prekida nekoliko meseci pre planirane trudnoće, prema savetu reumatologa. Ovo važi i za muškarce koji planiraju potomstvo.",
+      "<strong>Pregnancy.</strong> Methotrexate harms the unborn baby. Reliable contraception is needed during treatment, and the medicine is stopped several months before a planned pregnancy, as your rheumatologist advises. This also applies to men planning to father a child."
+     ],
+     [
+      "li",
+      "<strong>Infekcije i vakcine.</strong> Pri ozbiljnoj infekciji javite se lekaru, doza se ponekad preskače. Žive vakcine se ne primaju.",
+      "<strong>Infections and vaccines.</strong> If you have a serious infection, contact your doctor, as a dose is sometimes skipped. Live vaccines must not be given."
+     ]
+    ]
+   }
+  ],
+  "epar": "Metoject",
+  "ukratko3": [
+   "Metotreksat je osnovni lek za reumatoidni artritis i koristi se i kod drugih zapaljenskih reumatskih bolesti. Uzima se JEDNOM NEDELJNO, u tableti ili injekciji, uz folnu kiselinu koju lekar prepiše. Redovno se kontrolišu krvna slika i jetra, a alkohol treba izbegavati.",
+   "Methotrexate is the main medicine for rheumatoid arthritis and is also used in other inflammatory rheumatic diseases. It is taken ONCE A WEEK, as a tablet or injection, with folic acid prescribed by your doctor. Blood count and liver tests are checked regularly, and alcohol should be avoided."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "sulfasalazin",
+  "naziv": "sulfasalazin",
+  "naziv_en": "sulfasalazine",
+  "brendovi": [
+   "Salazopyrin EN"
+  ],
+  "grupa": [
+   "Klasični lek koji menja tok bolesti",
+   "Conventional disease-modifying drug"
+  ],
+  "kat": "klasicni",
+  "nacin": [
+   "Tableta",
+   "Tablet"
+  ],
+  "ucestalost": [
+   "Svakog dana, u 2 doze",
+   "Every day, in 2 doses"
+  ],
+  "ukratko": [
+   "Stari i proveren lek, koristi se i u trudnoći.",
+   "An established medicine that can also be used in pregnancy."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je sulfasalazin i kako deluje",
+     "What sulfasalazine is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Sulfasalazin je lek koji smiruje zapaljenje u zglobovima i crevima. Deluje postepeno, za 6 do 12 nedelja. Koristi se sam ili u kombinaciji sa metotreksatom i hidroksihlorohinom.",
+      "Sulfasalazine calms inflammation in the joints and bowel. It works gradually, over 6 to 12 weeks. It is used alone or combined with methotrexate and hydroxychloroquine."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa",
+      "rheumatoid arthritis"
+     ],
+     [
+      "li",
+      "spondiloartritisa sa zahvaćenim perifernim zglobovima i psorijaznog artritisa",
+      "spondyloarthritis affecting peripheral joints, and psoriatic arthritis"
+     ],
+     [
+      "li",
+      "juvenilnog idiopatskog artritisa",
+      "juvenile idiopathic arthritis"
+     ],
+     [
+      "p",
+      "Koristi se i kod ulceroznog kolitisa i Kronove bolesti.",
+      "It is also used for ulcerative colitis and Crohn's disease."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Uzima se u gastrorezistentnim tabletama, uz obrok, sa dosta tečnosti. Doza se povećava postepeno tokom nekoliko nedelja, najčešće do 2 do 3 grama dnevno.",
+      "It is taken as enteric-coated tablets with a meal and plenty of fluid. The dose is increased gradually over several weeks, usually to 2 to 3 grams a day."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka i kontrole",
+     "Before starting and monitoring"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre početka i tokom lečenja kontrolišu se krvna slika i jetrene probe, na početku češće, a zatim na svaka 3 meseca.",
+      "Blood count and liver tests are checked before and during treatment, more often at first and then every 3 months."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "mučnina, gubitak apetita, glavobolja",
+      "nausea, loss of appetite, headache"
+     ],
+     [
+      "li",
+      "osip na koži",
+      "skin rash"
+     ],
+     [
+      "li",
+      "narandžasto-žuta boja mokraće i znoja, koja može obojiti kontaktna sočiva",
+      "orange-yellow urine and sweat, which can stain contact lenses"
+     ],
+     [
+      "li",
+      "prolazno smanjenje broja spermatozoida",
+      "a temporary drop in sperm count"
+     ],
+     [
+      "p",
+      "Retko: pad broja belih krvnih zrnaca. Ako imate upalu grla, temperaturu ili neobjašnjive modrice, odmah uradite krvnu sliku.",
+      "Rarely: a drop in white blood cells. If you get a sore throat, fever or unexplained bruising, have a blood count done straight away."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Alergija na sulfonamide.</strong> Recite lekaru ako ste alergični na sulfonamide ili aspirin.",
+      "<strong>Sulfonamide allergy.</strong> Tell your doctor if you are allergic to sulfonamides or aspirin."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća i dojenje.</strong> Spada u lekove koji se mogu koristiti u trudnoći, uz folnu kiselinu i savet reumatologa.",
+      "<strong>Pregnancy and breastfeeding.</strong> It is one of the medicines that can be used in pregnancy, together with folic acid and your rheumatologist's advice."
+     ]
+    ]
+   }
+  ],
+  "epar": "Salazopyrin EN",
+  "ukratko3": [
+   "Sulfasalazin je klasični lek koji menja tok bolesti i koristi se kod reumatoidnog artritisa i perifernog spondiloartritisa. Uzima se svakog dana u dve doze, a doza se povećava postepeno. U prvim mesecima se češće kontrolišu krvna slika i jetra, a urin i znoj mogu da dobiju narandžastu boju, što nije opasno.",
+   "Sulfasalazine is a classic disease-modifying medicine used in rheumatoid arthritis and peripheral spondyloarthritis. It is taken every day in two doses, and the dose is increased gradually. In the first months blood count and liver tests are checked more often, and urine and sweat may turn orange, which is harmless."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "leflunomid",
+  "naziv": "leflunomid",
+  "naziv_en": "leflunomide",
+  "brendovi": [
+   "Arava"
+  ],
+  "grupa": [
+   "Klasični lek koji menja tok bolesti",
+   "Conventional disease-modifying drug"
+  ],
+  "kat": "klasicni",
+  "nacin": [
+   "Tableta",
+   "Tablet"
+  ],
+  "ucestalost": [
+   "Jednom dnevno",
+   "Once a day"
+  ],
+  "ukratko": [
+   "Lek u tableti koji usporava razmnožavanje aktiviranih limfocita.",
+   "A tablet that slows the multiplication of activated lymphocytes."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je leflunomid i kako deluje",
+     "What leflunomide is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Leflunomid usporava razmnožavanje aktiviranih limfocita, ćelija koje održavaju zapaljenje. Smanjuje bol i otok i usporava oštećenje zglobova. Koristi se kada metotreksat ne može da se primeni ili nije dovoljno delotvoran.",
+      "Leflunomide slows the multiplication of activated lymphocytes, the cells that sustain inflammation. It reduces pain and swelling and slows joint damage. It is used when methotrexate cannot be given or does not work well enough."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "reumatoidnog artritisa",
+      "rheumatoid arthritis"
+     ],
+     [
+      "li",
+      "psorijaznog artritisa",
+      "psoriatic arthritis"
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Uzima se jedna tableta dnevno, obično 20 mg, ponekad 10 mg.",
+      "One tablet is taken daily, usually 20 mg, sometimes 10 mg."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka i kontrole",
+     "Before starting and monitoring"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre početka i tokom lečenja kontrolišu se krvni pritisak, krvna slika i jetrene probe, na početku na svake 2 nedelje, a kasnije ređe.",
+      "Blood pressure, blood count and liver tests are checked before and during treatment, every 2 weeks at first and less often later."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "proliv i mučnina",
+      "diarrhoea and nausea"
+     ],
+     [
+      "li",
+      "povišen krvni pritisak",
+      "raised blood pressure"
+     ],
+     [
+      "li",
+      "proređivanje kose",
+      "hair thinning"
+     ],
+     [
+      "li",
+      "povišene jetrene probe",
+      "raised liver enzymes"
+     ],
+     [
+      "li",
+      "osip",
+      "rash"
+     ],
+     [
+      "p",
+      "Retko: oštećenje jetre, pad broja krvnih zrnaca, upala pluća i oštećenje nerava.",
+      "Rarely: liver damage, low blood counts, lung inflammation and nerve damage."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Leflunomid oštećuje plod i dugo ostaje u telu. Pre planirane trudnoće potrebno je prekinuti lek i sprovesti postupak „ispiranja“ (najčešće holestiraminom), uz proveru nivoa leka u krvi. Ako zatrudnite, odmah se javite lekaru.",
+      "<strong>Pregnancy.</strong> Leflunomide harms the unborn baby and stays in the body for a long time. Before a planned pregnancy, the medicine must be stopped and a “washout” procedure carried out (usually with colestyramine), with blood levels checked. If you become pregnant, contact your doctor immediately."
+     ],
+     [
+      "li",
+      "<strong>Alkohol.</strong> Izbegavajte alkohol zbog opterećenja jetre.",
+      "<strong>Alcohol.</strong> Avoid alcohol because of the strain on the liver."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine se ne primaju tokom lečenja.",
+      "<strong>Vaccines.</strong> Live vaccines must not be given during treatment."
+     ]
+    ]
+   }
+  ],
+  "epar": "Arava",
+  "ukratko3": [
+   "Leflunomid je klasični lek koji menja tok bolesti i koristi se kod reumatoidnog i psorijaznog artritisa. Pije se jednom dnevno, a redovno se kontrolišu krvni pritisak, krvna slika i jetra. Lek dugo ostaje u telu, pa trudnoću treba planirati sa lekarom, uz postupak ispiranja leka.",
+   "Leflunomide is a classic disease-modifying medicine used in rheumatoid and psoriatic arthritis. It is taken once a day, and blood pressure, blood count and liver tests are checked regularly. The medicine stays in the body for a long time, so pregnancy should be planned with your doctor, with a washout procedure."
+  ],
+  "ukratko3_provera": true
+ },
+ {
+  "slug": "hidroksihlorohin",
+  "naziv": "hidroksihlorohin",
+  "naziv_en": "hydroxychloroquine",
+  "brendovi": [
+   "Plaquenil"
+  ],
+  "grupa": [
+   "Klasični lek koji menja tok bolesti",
+   "Conventional disease-modifying drug"
+  ],
+  "kat": "klasicni",
+  "nacin": [
+   "Tableta",
+   "Tablet"
+  ],
+  "ucestalost": [
+   "Jednom ili dva puta dnevno",
+   "Once or twice a day"
+  ],
+  "ukratko": [
+   "Osnovni lek za lupus, koji se nastavlja i u trudnoći.",
+   "A cornerstone medicine for lupus, continued during pregnancy."
+  ],
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je hidroksihlorohin i kako deluje",
+     "What hydroxychloroquine is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Hidroksihlorohin je stari lek protiv malarije koji blago smiruje imunski sistem. Kod lupusa smanjuje broj pogoršanja, štiti organe i smanjuje rizik od krvnih ugrušaka, pa ga većina obolelih od lupusa uzima trajno. Deluje sporo, za 2 do 3 meseca.",
+      "Hydroxychloroquine is an old antimalarial that gently calms the immune system. In lupus it reduces flares, protects organs and lowers the risk of blood clots, so most people with lupus take it long term. It works slowly, over 2 to 3 months."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi kod:",
+      "In rheumatology it is used for:"
+     ],
+     [
+      "li",
+      "sistemskog eritemskog lupusa i kožnog lupusa",
+      "systemic lupus erythematosus and cutaneous lupus"
+     ],
+     [
+      "li",
+      "blažeg reumatoidnog artritisa, često u kombinaciji sa drugim lekovima",
+      "milder rheumatoid arthritis, often combined with other medicines"
+     ],
+     [
+      "li",
+      "Šegrenovog sindroma, prema proceni lekara",
+      "Sjögren's syndrome, as judged by the doctor"
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Uzima se u tabletama, uz obrok, jednom ili dva puta dnevno. Doza se određuje prema telesnoj težini i najčešće ne prelazi 5 mg po kilogramu dnevno.",
+      "It is taken as tablets with food, once or twice a day. The dose is based on body weight and usually does not exceed 5 mg per kilogram per day."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka i kontrole",
+     "Before starting and monitoring"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "<strong>Redovni pregledi kod oftalmologa.</strong> Lek posle dužeg uzimanja retko može oštetiti mrežnjaču oka. Zato se pregled oka radi na početku lečenja, a posle 5 godina jednom godišnje, ili ranije ako postoje faktori rizika (veća doza, oboljenje bubrega).",
+      "<strong>Regular eye checks.</strong> After long-term use the medicine can rarely damage the retina. An eye examination is done at the start of treatment and yearly after 5 years, or earlier if there are risk factors (a higher dose, kidney disease)."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "mučnina, nelagodnost u stomaku, proliv",
+      "nausea, stomach discomfort, diarrhoea"
+     ],
+     [
+      "li",
+      "osip na koži",
+      "skin rash"
+     ],
+     [
+      "li",
+      "glavobolja",
+      "headache"
+     ],
+     [
+      "p",
+      "Retko: oštećenje mrežnjače, promene srčanog ritma i pad šećera u krvi.",
+      "Rarely: retinal damage, heart rhythm changes and low blood sugar."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "li",
+      "<strong>Vid.</strong> Ako primetite promene vida, na primer teškoće pri čitanju ili zamućen vid, javite se lekaru.",
+      "<strong>Eyesight.</strong> If you notice changes in your vision, such as difficulty reading or blurred vision, see your doctor."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća i dojenje.</strong> Hidroksihlorohin se kod lupusa po pravilu nastavlja u trudnoći i dojenju, jer smanjuje rizik od pogoršanja. Ne prekidajte ga sami.",
+      "<strong>Pregnancy and breastfeeding.</strong> In lupus, hydroxychloroquine is generally continued during pregnancy and breastfeeding because it lowers the risk of flares. Do not stop it on your own."
+     ],
+     [
+      "li",
+      "<strong>Čuvajte van domašaja dece.</strong> Predoziranje je kod dece veoma opasno.",
+      "<strong>Keep out of reach of children.</strong> Overdose is very dangerous for children."
+     ]
+    ]
+   }
+  ],
+  "epar": "Plaquenil",
+  "ukratko3": [
+   "Hidroksihlorohin je klasični lek koji se najviše koristi kod lupusa, a i kod blažeg reumatoidnog artritisa. Pije se jednom ili dva puta dnevno, a pun efekat se vidi posle nekoliko meseci. Zbog retkog oštećenja mrežnjače potrebni su redovni pregledi kod oftalmologa.",
+   "Hydroxychloroquine is a classic medicine used mostly in lupus, and also in milder rheumatoid arthritis. It is taken once or twice a day, and the full effect appears after several months. Because of rare damage to the retina, regular eye checks with an ophthalmologist are needed."
+  ],
+  "ukratko3_provera": true
+ }
+]

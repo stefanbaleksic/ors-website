@@ -1,0 +1,296 @@
+[
+ {
+  "slug": "reumatoidni-artritis",
+  "naziv": "Reumatoidni artritis",
+  "naziv_mali": "reumatoidni artritis",
+  "ukratko": "Hronična zapaljenska bolest zglobova, najčešće šaka i stopala.",
+  "uvod": "Reumatoidni artritis je česta zapaljenska reumatska bolest. Rano prepoznavanje i lečenje danas mogu da spreče oštećenje zglobova i omoguće normalan život.",
+  "sta_je": "<p>Reumatoidni artritis (RA) je autoimuna bolest: imunski sistem greškom napada sopstvene zglobove i izaziva zapaljenje sinovijalne opne. Bez lečenja, zapaljenje vremenom oštećuje hrskavicu i kost.</p><p>Bolest se može javiti u bilo kom uzrastu, a najčešće počinje između 30. i 60. godine. Žene obolevaju oko tri puta češće od muškaraca.</p>",
+  "simptomi": "<ul><li>bol i otok u više zglobova, često istih zglobova na obe strane tela</li><li>jutarnja ukočenost koja traje duže od pola sata</li><li>najčešće su zahvaćeni mali zglobovi šaka, ručja i stopala</li><li>umor, malaksalost, ponekad povišena temperatura</li></ul><p>Ako otok zglobova traje duže od šest nedelja, javite se izabranom lekaru i tražite uput za reumatologa. Vreme je važno.</p>",
+  "lecenje": "<p>Cilj lečenja je remisija, odnosno stanje bez aktivne bolesti. Lečenje vodi reumatolog i obično uključuje:</p><ul><li>lekove koji menjaju tok bolesti, kao što je metotreksat</li><li>biološke i ciljane lekove kada osnovna terapija nije dovoljna</li><li>kratkotrajno kortikosteroide za smirivanje zapaljenja</li><li>fizikalnu terapiju i redovne vežbe</li></ul><p>Pristup „lečenje do cilja“ (T2T) znači da se terapija prilagođava dok se ne postigne dogovoreni cilj.</p><p>Pregled lekova, uključujući biološke lekove kao što je etanercept (<span data-notr>Enbrel</span>), nalazi se na stranici <a href=\"lekovi.html\">Lekovi i terapije</a>.</p>",
+  "zivot": "<p>Redovno kretanje, zdrava ishrana, prestanak pušenja i redovne kontrole najviše doprinose dobrom toku bolesti. Mnogi ljudi sa RA rade, putuju i imaju porodicu. Za pitanja o radnoj sposobnosti i pravima pogledajte <a href=\"podrska.html#prava\">prava pacijenata</a>.</p>",
+  "ors": "<ul><li>razgovor sa helperom koji i sam živi sa reumatskom bolešću</li><li>brošure o metotreksatu i pristupu „lečenje do cilja“</li><li>Tai-Chi i joga za članove</li></ul>",
+  "materijali": [
+   [
+    "Razumevanje T2T: ciljano lečenje (čitajte na sajtu)",
+    "vodic-t2t.html"
+   ],
+   [
+    "Metotreksat: brošura (PDF)",
+    "https://www.ors.rs/storage/files/Brosura%20MTX%20Sandoz.pdf"
+   ],
+   [
+    "Artritis traži vežbanje (čitajte na sajtu)",
+    "vezbe-za-zglobove.html"
+   ]
+  ],
+  "kratko_en": "Rheumatoid arthritis",
+  "ukratko3": [
+   "Reumatoidni artritis je hronična autoimuna bolest u kojoj imunski sistem napada sopstvene zglobove, najčešće šaka i stopala. Bez lečenja zapaljenje oštećuje hrskavicu i kost, a može da zahvati i pluća, oči i krvne sudove. Rana dijagnoza i lečenje do cilja danas kod većine obolelih sprečavaju oštećenje zglobova.",
+   "Rheumatoid arthritis is a chronic autoimmune disease in which the immune system attacks the body's own joints, most often in the hands and feet. Without treatment the inflammation damages cartilage and bone, and it can also affect the lungs, eyes and blood vessels. Early diagnosis and treat-to-target care now prevent joint damage in most people."
+  ],
+  "ukratko3_provera": "nacrt 26.11.2026",
+  "seo": {
+   "naslov": [
+    "Reumatoidni artritis: simptomi, dijagnoza i lečenje",
+    "Rheumatoid arthritis: symptoms, diagnosis and treatment"
+   ],
+   "opis": [
+    "Reumatoidni artritis: prvi znaci, kako se postavlja dijagnoza, lekovi i ciljano lečenje (T2T), život sa bolešću i podrška ORS-a.",
+    "Rheumatoid arthritis: early signs, how it is diagnosed, medicines and treat-to-target care, living with the disease and support from ORS."
+   ]
+  }
+ },
+ {
+  "slug": "lupus",
+  "naziv": "Sistemski eritemski lupus",
+  "naziv_mali": "lupus",
+  "ukratko": "Autoimuna bolest koja može da zahvati kožu, zglobove i unutrašnje organe.",
+  "uvod": "Lupus ima mnogo lica i često se dugo prepoznaje. Uz redovno praćenje i lečenje, većina obolelih vodi aktivan život.",
+  "sta_je": "<p>Sistemski eritemski lupus (SLE) je hronična autoimuna bolest u kojoj imunski sistem napada različita tkiva: kožu, zglobove, bubrege, krvne ćelije, srce, pluća ili nervni sistem. Bolest se smenjuje kroz periode pogoršanja i smirivanja.</p><p>Najčešće obolevaju mlađe žene, ali lupus se javlja i kod muškaraca i dece.</p>",
+  "simptomi": "<ul><li>izražen umor i povremeno povišena temperatura</li><li>bolovi i otok zglobova</li><li>crvenilo lica u obliku leptira i osetljivost kože na sunce</li><li>ranice u ustima, opadanje kose</li><li>promene u nalazima krvi ili urina</li></ul>",
+  "lecenje": "<p>Lečenje se prilagođava organima koji su zahvaćeni. Najčešće se koriste hidroksihlorohin, kortikosteroidi, imunosupresivni i biološki lekovi. Redovne kontrole krvi i urina pomažu da se pogoršanje otkrije na vreme.</p><p>Više o lekovima na stranici <a href=\"lekovi.html\">Lekovi i terapije</a>.</p>",
+  "zivot": "<p>Zaštita od sunca (krema sa visokim faktorom, šešir, izbegavanje podnevnog sunca), dovoljno odmora i planiranje trudnoće u dogovoru sa lekarom su posebno važni kod lupusa.</p>",
+  "ors": "<ul><li>brošura o lupusu</li><li>povezivanje sa evropskom mrežom <span data-notr>Lupus Europe</span></li></ul>",
+  "materijali": [
+   [
+    "Lupus: brošura (PDF)",
+    "https://www.ors.rs/storage/files/Lupus%20brosura%20za%20web.pdf"
+   ]
+  ],
+  "kratko_ime": "Lupus",
+  "kratko_en": "Lupus",
+  "ukratko3": [
+   "Sistemski eritemski lupus je hronična autoimuna bolest koja može da zahvati kožu, zglobove, bubrege, krv, srce, pluća i nervni sistem. Najčešće obolevaju mlade žene, a bolest se smenjuje kroz periode pogoršanja i smirivanja. Lupus nije zarazan, a redovne kontrole i terapija omogućavaju većini obolelih normalan život.",
+   "Systemic lupus erythematosus is a chronic autoimmune disease that can affect the skin, joints, kidneys, blood, heart, lungs and nervous system. It most often affects young women and alternates between flares and calmer periods. Lupus is not contagious, and regular check-ups and treatment allow most people to live a normal life."
+  ],
+  "ukratko3_provera": "nacrt 26.11.2026",
+  "seo": {
+   "naslov": [
+    "Lupus (SLE): simptomi, dijagnoza i lečenje",
+    "Lupus (SLE): symptoms, diagnosis and treatment"
+   ],
+   "opis": [
+    "Sistemski eritemski lupus: simptomi na koži, zglobovima i organima, dijagnoza, lečenje, trudnoća i život sa lupusom. Grupa za lupus ORS-a.",
+    "Systemic lupus erythematosus: symptoms in the skin, joints and organs, diagnosis, treatment, pregnancy and living with lupus. The ORS lupus group."
+   ]
+  }
+ },
+ {
+  "slug": "sistemska-skleroza",
+  "naziv": "Sistemska skleroza (sklerodermija)",
+  "naziv_mali": "sistemska skleroza",
+  "ukratko": "Retka autoimuna bolest koja izaziva zadebljanje kože i može da zahvati organe.",
+  "uvod": "Sistemska skleroza je retka bolest i zato je posebno važno da oboleli imaju gde da se obrate. U okviru ORS-a radi posebna grupa za sistemsku sklerozu.",
+  "sta_je": "<p>Kod sistemske skleroze dolazi do pojačanog stvaranja vezivnog tkiva i promena na malim krvnim sudovima. Koža postaje zadebljala i zategnuta, a bolest može da zahvati pluća, srce, bubrege i organe za varenje.</p>",
+  "simptomi": "<ul><li>Rejnoov fenomen: prsti na hladnoći pobele, pa poplave i pocrvene</li><li>otečeni prsti, zatezanje kože šaka i lica</li><li>teškoće pri gutanju, gorušica</li><li>kratak dah pri naporu</li></ul>",
+  "lecenje": "<p>Lečenje je usmereno na zahvaćene organe: lekovi za cirkulaciju, imunosupresivi, lekovi za pluća i redovni pregledi srca i pluća. Rana dijagnoza omogućava da se komplikacije otkriju na vreme.</p>",
+  "zivot": "<p>Čuvanje ruku od hladnoće (rukavice, topla odeća), nega kože, vežbe za pokretljivost šaka i lica i prestanak pušenja mnogo pomažu.</p>",
+  "ors": "<ul><li>Grupa za sistemsku sklerozu, kontakt: Tijana Bojanić, 060 33 44 692</li><li>obeležavanje Svetskog dana sklerodermije, 29. juna</li><li>okrugli stolovi o retkim autoimunim bolestima</li></ul>",
+  "kratko_ime": "Sistemska skleroza",
+  "kratko_en": "Systemic sclerosis",
+  "ukratko3": [
+   "Sistemska skleroza (sklerodermija) je retka autoimuna bolest u kojoj se stvara previše kolagena, pa koža i unutrašnji organi postaju zadebljali i kruti. Postoje ograničeni oblik, koji napreduje sporo, i difuzni oblik, koji češće rano zahvata organe. Rano otkrivanje promena na plućima, srcu i bubrezima je najvažnije, zato su redovne kontrole neophodne.",
+   "Systemic sclerosis (scleroderma) is a rare autoimmune disease in which too much collagen is made, so the skin and internal organs become thick and stiff. There is a limited form, which progresses slowly, and a diffuse form, which more often affects organs early on. Finding changes in the lungs, heart and kidneys early matters most, so regular check-ups are essential."
+  ],
+  "ukratko3_provera": "nacrt 26.11.2026",
+  "seo": {
+   "naslov": [
+    "Sistemska skleroza (sklerodermija): simptomi i lečenje",
+    "Systemic sclerosis (scleroderma): symptoms and treatment"
+   ],
+   "opis": [
+    "Sistemska skleroza ili sklerodermija: Rejnoov fenomen, zadebljanje kože, zahvatanje pluća i drugih organa, kontrole i lečenje. Grupa ORS-a.",
+    "Systemic sclerosis or scleroderma: Raynaud's phenomenon, skin thickening, lung and organ involvement, check-ups and treatment. The ORS group."
+   ]
+  }
+ },
+ {
+  "slug": "aksijalni-spondiloartritis",
+  "naziv": "Aksijalni spondiloartritis (Behterevljeva bolest)",
+  "naziv_mali": "aksijalni spondiloartritis",
+  "ukratko": "Zapaljenski bol u leđima koji počinje u mlađem dobu i popušta uz kretanje.",
+  "uvod": "Bol u leđima je čest, ali zapaljenski bol se razlikuje od mehaničkog. Ako ga prepoznate na vreme, lečenje je mnogo uspešnije.",
+  "sta_je": "<p>Aksijalni spondiloartritis, ranije poznat kao ankilozirajući spondilitis ili Behterevljeva bolest, je hronična zapaljenska bolest kičme i krsno-bedrenih zglobova. Češće počinje kod mlađih ljudi, pre 45. godine.</p>",
+  "simptomi": "<ul><li>bol u krstima koji traje duže od tri meseca</li><li>bol koji budi u drugoj polovini noći</li><li>jutarnja ukočenost koja se smanjuje uz kretanje, a ne uz odmor</li><li>ponekad bol u petama, otok zglobova ili zapaljenje oka</li></ul>",
+  "lecenje": "<p>Osnova lečenja su redovne vežbe i nesteroidni antiinflamatorni lekovi. Kada oni nisu dovoljni, reumatolog može da uvede biološke ili ciljane lekove.</p><p>Pregled lekova, uključujući biološke lekove kao što je etanercept (<span data-notr>Enbrel</span>), nalazi se na stranici <a href=\"lekovi.html\">Lekovi i terapije</a>.</p>",
+  "zivot": "<p>Svakodnevne vežbe istezanja i disanja, plivanje i pravilno držanje tela pomažu da kičma ostane pokretna.</p>",
+  "materijali": [
+   [
+    "Aksijalni spondiloartritis: brošura (PDF)",
+    "https://www.ors.rs/storage/documents/Novartis_aksijalni_spondiloartritis_brosura_v2_16str_PREVIEW.pdf"
+   ]
+  ],
+  "kratko_ime": "Aksijalni spondiloartritis",
+  "kratko_en": "Axial spondyloarthritis",
+  "ukratko3": [
+   "Aksijalni spondiloartritis je hronična zapaljenska bolest kičme i krsno-bedrenih zglobova, ranije poznata kao ankilozirajući spondilitis ili Behterevljeva bolest. Najčešće počinje u 20-im godinama bolom u krstima koji budi noću i smanjuje se uz kretanje. Redovne vežbe i savremeni lekovi mogu da uspore ili spreče ukočenje kičme.",
+   "Axial spondyloarthritis is a chronic inflammatory disease of the spine and sacroiliac joints, formerly known as ankylosing spondylitis or Bechterew's disease. It usually starts in the twenties with low back pain that wakes you at night and eases with movement. Regular exercise and modern medicines can slow or prevent stiffening of the spine."
+  ],
+  "ukratko3_provera": "nacrt 26.11.2026",
+  "seo": {
+   "naslov": [
+    "Aksijalni spondiloartritis (Behterevljeva bolest): simptomi i lečenje",
+    "Axial spondyloarthritis (Bechterew's disease): symptoms and treatment"
+   ],
+   "opis": [
+    "Zapaljenski bol u krstima koji počinje u mlađem dobu: znaci aksijalnog spondiloartritisa, dijagnoza, vežbe, lekovi i život sa bolešću.",
+    "Inflammatory back pain that starts at a young age: signs of axial spondyloarthritis, diagnosis, exercise, medicines and living with the disease."
+   ]
+  }
+ },
+ {
+  "slug": "psorijazni-artritis",
+  "naziv": "Psorijazni artritis",
+  "naziv_mali": "psorijazni artritis",
+  "ukratko": "Zapaljenje zglobova kod osoba koje imaju psorijazu kože ili noktiju.",
+  "uvod": "Psorijazni artritis se javlja kod dela ljudi sa psorijazom. Važno je da dermatolog i reumatolog sarađuju.",
+  "sta_je": "<p>Psorijazni artritis je hronična zapaljenska bolest zglobova i tetiva. Kod većine obolelih promene na koži se javljaju pre bolova u zglobovima, ali može biti i obrnuto.</p>",
+  "simptomi": "<ul><li>bol i otok zglobova, često nesimetrično</li><li>otok celog prsta na ruci ili nozi („prst kao kobasica“)</li><li>bol u petama i na mestima gde se tetive pripajaju za kost</li><li>promene na noktima, bol u leđima</li></ul>",
+  "lecenje": "<p>Koriste se lekovi koji menjaju tok bolesti, biološki i ciljani lekovi, uz lečenje kože i fizikalnu terapiju.</p><p>Pregled lekova, uključujući biološke lekove kao što je etanercept (<span data-notr>Enbrel</span>), nalazi se na stranici <a href=\"lekovi.html\">Lekovi i terapije</a>.</p>",
+  "zivot": "<p>Održavanje zdrave telesne mase, kretanje i nepušenje smanjuju aktivnost bolesti i rizik od srčanih bolesti, koji je kod psorijaze povećan.</p>",
+  "kratko_en": "Psoriatic arthritis",
+  "ukratko3": [
+   "Psorijazni artritis je hronična zapaljenska bolest zglobova, tetiva i njihovih pripoja, koja se javlja kod oko 1 od 4 osobe sa psorijazom. Kod većine promene na koži prethode bolovima u zglobovima, a bolest može da zahvati i kičmu i prste. Rano lečenje čuva zglobove, a isti lekovi često pomažu i koži.",
+   "Psoriatic arthritis is a chronic inflammatory disease of the joints, tendons and where they attach, affecting about 1 in 4 people with psoriasis. In most people skin changes come before joint pain, and the disease can also affect the spine and fingers. Early treatment protects the joints, and the same medicines often help the skin too."
+  ],
+  "ukratko3_provera": "nacrt 26.11.2026",
+  "seo": {
+   "naslov": [
+    "Psorijazni artritis: simptomi i lečenje",
+    "Psoriatic arthritis: symptoms and treatment"
+   ],
+   "opis": [
+    "Psorijazni artritis kod osoba sa psorijazom: bol i otok zglobova i prstiju, zahvatanje kičme, dijagnoza, lečenje i saveti za svaki dan.",
+    "Psoriatic arthritis in people with psoriasis: painful, swollen joints and fingers, spine involvement, diagnosis, treatment and everyday tips."
+   ]
+  }
+ },
+ {
+  "slug": "fibromijalgija",
+  "naziv": "Fibromijalgija",
+  "naziv_mali": "fibromijalgija",
+  "ukratko": "Hroničan rasprostranjen bol uz umor i loš san.",
+  "uvod": "Fibromijalgija je stvarna bolest, iako se ne vidi na snimcima i analizama. Razumevanje okoline je deo lečenja.",
+  "sta_je": "<p>Fibromijalgija je stanje u kome je nervni sistem preosetljiv na bol. Nije zapaljenska bolest i ne oštećuje zglobove, ali značajno utiče na kvalitet života.</p>",
+  "simptomi": "<ul><li>bol u mišićima i telu koji traje duže od tri meseca</li><li>izražen umor i neosvežavajući san</li><li>teškoće sa pamćenjem i koncentracijom („fibro magla“)</li><li>glavobolje, osetljivost na hladnoću i stres</li></ul>",
+  "lecenje": "<p>Najviše pomažu redovna, postepeno pojačana fizička aktivnost, edukacija o bolesti, psihološka podrška i dobra higijena spavanja. Lekari po potrebi propisuju lekove protiv bola ili za bolji san.</p>",
+  "zivot": "<p>Planirajte dan sa pauzama, birajte aktivnosti koje vam prijaju i razgovarajte sa drugima koji imaju isto iskustvo.</p>",
+  "ors": "<ul><li>Grupa za fibromijalgiju, kontakt: Marija Bučić, 060 33 66 840, mbucic@ors.rs</li><li>Psihološki kutak i kurs samopomoći</li></ul>",
+  "kratko_en": "Fibromyalgia",
+  "ukratko3": [
+   "Fibromijalgija je hronično stanje u kome je nervni sistem preosetljiv na bol, pa i blagi dodir ili napor mogu jako da bole. Nije zapaljenska bolest i ne oštećuje zglobove ni organe, ali je bol stvaran i utiče na rad i svakodnevni život. Najviše pomažu redovna umerena aktivnost, dobar san i razumevanje bolesti, uz lekove kada su potrebni.",
+   "Fibromyalgia is a chronic condition in which the nervous system is oversensitive to pain, so even a light touch or effort can hurt a lot. It is not an inflammatory disease and does not damage joints or organs, but the pain is real and affects work and daily life. Regular moderate activity, good sleep and understanding the condition help most, with medicines when needed."
+  ],
+  "ukratko3_provera": "nacrt 26.11.2026",
+  "seo": {
+   "naslov": [
+    "Fibromijalgija: simptomi, uzroci i lečenje",
+    "Fibromyalgia: symptoms, causes and treatment"
+   ],
+   "opis": [
+    "Fibromijalgija: rasprostranjen hroničan bol, umor i loš san. Zašto nastaje, kako se postavlja dijagnoza i šta zaista pomaže. Grupa ORS-a.",
+    "Fibromyalgia: widespread chronic pain, fatigue and poor sleep. Why it happens, how it is diagnosed and what really helps. The ORS group."
+   ]
+  }
+ },
+ {
+  "slug": "osteoporoza",
+  "naziv": "Osteoporoza",
+  "naziv_mali": "osteoporoza",
+  "ukratko": "Smanjena čvrstina kostiju i povećan rizik od preloma.",
+  "uvod": "Osteoporoza se često zove „tiha bolest“, jer ne boli dok ne dođe do preloma. Dobra vest: može se otkriti i lečiti na vreme.",
+  "sta_je": "<p>Kod osteoporoze kosti gube gustinu i postaju krhke. Češća je kod žena posle menopauze, kod starijih osoba i kod ljudi koji dugo uzimaju kortikosteroide, što je važno za mnoge reumatske bolesnike.</p>",
+  "simptomi": "<ul><li>najčešće nema simptoma do preloma</li><li>prelom posle manjeg pada, naročito ručja, kuka ili pršljena</li><li>smanjenje telesne visine, pogrbljenost</li></ul><p>Gustina kostiju se meri DXA pregledom. Pitajte lekara da li je za vas potreban.</p>",
+  "lecenje": "<p>Lečenje uključuje dovoljan unos kalcijuma i vitamina D, vežbe sa opterećenjem i za ravnotežu, sprečavanje padova i lekove koji jačaju kost, kada ih lekar preporuči.</p>",
+  "zivot": "<p>Uklonite tepihe o koje se možete saplesti, dobro osvetlite stan i nosite stabilnu obuću.</p>",
+  "materijali": [
+   [
+    "Vodič o osteoporozi (PDF)",
+    "https://www.ors.rs/storage/files/Brosura-o-osteoporozi.pdf"
+   ],
+   [
+    "Vodič o osteoporozi (čitajte na sajtu)",
+    "vodic-osteoporoza.html"
+   ]
+  ],
+  "kratko_en": "Osteoporosis",
+  "ukratko3": [
+   "Osteoporoza je bolest u kojoj kosti gube masu i čvrstinu, pa se lako lome, čak i pri običnom padu. Posle 50. godine prelom zbog osteoporoze doživi oko 1 od 3 žene i 1 od 5 muškaraca, a rizik povećavaju i reumatske bolesti i kortikosteroidi. Merenje gustine kostiju, kretanje, dovoljno kalcijuma i vitamina D i lekovi kada su potrebni smanjuju rizik od preloma.",
+   "Osteoporosis is a disease in which bones lose mass and strength, so they break easily, even in an ordinary fall. After 50, about 1 in 3 women and 1 in 5 men break a bone because of osteoporosis, and rheumatic diseases and corticosteroids raise the risk. Bone density testing, exercise, enough calcium and vitamin D, and medicines when needed lower the risk of fractures."
+  ],
+  "ukratko3_provera": "nacrt 26.11.2026",
+  "seo": {
+   "naslov": [
+    "Osteoporoza: rizik od preloma, dijagnoza i lečenje",
+    "Osteoporosis: fracture risk, diagnosis and treatment"
+   ],
+   "opis": [
+    "Osteoporoza: ko je u riziku, merenje gustine kostiju, kalcijum, vitamin D, vežbe i lekovi. Posebno za osobe sa reumatskim bolestima.",
+    "Osteoporosis: who is at risk, bone density testing, calcium, vitamin D, exercise and medicines. Especially for people with rheumatic diseases."
+   ]
+  }
+ },
+ {
+  "slug": "osteoartroza",
+  "naziv": "Osteoartroza (artroza)",
+  "naziv_mali": "osteoartroza",
+  "ukratko": "Najčešća bolest zglobova, sa trošenjem hrskavice kolena, kukova i šaka.",
+  "uvod": "Artroza je najčešća bolest zglobova. Kretanje je najbolji lek, iako to na prvi pogled ne deluje tako.",
+  "sta_je": "<p>Osteoartroza je bolest celog zgloba u kojoj se hrskavica postepeno troši, a kost oko nje menja. Najčešće su zahvaćeni kolena, kukovi, zglobovi prstiju i kičma.</p>",
+  "simptomi": "<ul><li>bol pri opterećenju koji se smanjuje u mirovanju</li><li>kratka ukočenost posle sedenja ili ujutru</li><li>krckanje i smanjena pokretljivost zgloba</li></ul>",
+  "lecenje": "<p>Osnova su vežbe za jačanje mišića, smanjenje telesne mase, pomagala i lekovi protiv bola. Kod uznapredovale bolesti razmatra se operacija.</p>",
+  "zivot": "<p>Hodanje, plivanje i vožnja bicikla čuvaju zglobove. Bol posle vežbanja koji prođe za dan-dva je očekivan.</p>",
+  "materijali": [
+   [
+    "Osteoartroza (PDF)",
+    "https://www.ors.rs/storage/files/Osteoartroza.pdf"
+   ]
+  ],
+  "kratko_ime": "Osteoartroza",
+  "kratko_en": "Osteoarthritis",
+  "ukratko3": [
+   "Osteoartroza je najčešća bolest zglobova: hrskavica se postepeno stanjuje, a menja se i kost i tkivo oko zgloba. Najčešće zahvata kolena, kukove, šake i kičmu i češća je posle 50. godine, ali nije neizbežna posledica starenja. Vežbe, normalna telesna težina i pravilno opterećenje zglobova najviše pomažu, a operacija je potrebna samo kod dela obolelih.",
+   "Osteoarthritis is the most common joint disease: cartilage gradually thins, and the bone and tissue around the joint change too. It most often affects the knees, hips, hands and spine and is more common after 50, but it is not an inevitable part of ageing. Exercise, a healthy weight and sensible joint loading help most, and only some people need surgery."
+  ],
+  "ukratko3_provera": "nacrt 26.11.2026",
+  "seo": {
+   "naslov": [
+    "Osteoartroza (artroza): simptomi i lečenje",
+    "Osteoarthritis: symptoms and treatment"
+   ],
+   "opis": [
+    "Artroza kolena, kuka i šaka: zašto nastaje, kako se ublažava bol, vežbe, telesna težina, lekovi i kada je potrebna operacija.",
+    "Osteoarthritis of the knee, hip and hands: why it happens, how to ease pain, exercise, weight, medicines and when surgery is needed."
+   ]
+  }
+ },
+ {
+  "slug": "juvenilni-artritis",
+  "naziv": "Juvenilni idiopatski artritis",
+  "naziv_mali": "juvenilni idiopatski artritis",
+  "ukratko": "Zapaljenje zglobova kod dece i mladih do 16 godina.",
+  "uvod": "I deca mogu imati reumatsku bolest. Uz pravovremeno lečenje većina dece normalno raste, ide u školu i bavi se sportom.",
+  "sta_je": "<p>Juvenilni idiopatski artritis (JIA) je naziv za grupu zapaljenskih bolesti zglobova koje počinju pre 16. godine i traju duže od šest nedelja.</p>",
+  "simptomi": "<ul><li>otok, toplota i ukočenost zgloba, naročito ujutru</li><li>šepanje ili izbegavanje igre, bez povrede</li><li>ponekad povišena temperatura i osip</li></ul>",
+  "lecenje": "<p>Decu leči dečji reumatolog. Pored lekova, važni su fizikalna terapija i redovni pregledi oka, jer bolest može da izazove zapaljenje oka bez simptoma.</p><p>Pregled lekova, uključujući biološke lekove kao što je etanercept (<span data-notr>Enbrel</span>), nalazi se na stranici <a href=\"lekovi.html\">Lekovi i terapije</a>.</p>",
+  "zivot": "<p>Podrška porodice, škole i druženje sa vršnjacima su jednako važni kao lekovi.</p>",
+  "kratko_ime": "Juvenilni artritis",
+  "kratko_en": "Juvenile arthritis",
+  "ukratko3": [
+   "Juvenilni idiopatski artritis je grupa hroničnih zapaljenskih bolesti zglobova koje počinju pre 16. godine i traju duže od 6 nedelja. To je najčešća hronična reumatska bolest dece, nije zarazna i roditelji nisu krivi za nju. Uz rano lečenje kod dečjeg reumatologa i redovne preglede oka većina dece raste i živi aktivno.",
+   "Juvenile idiopathic arthritis is a group of chronic inflammatory joint diseases that start before age 16 and last longer than 6 weeks. It is the most common chronic rheumatic disease in children, it is not contagious and parents are not to blame. With early treatment by a paediatric rheumatologist and regular eye checks, most children grow up active."
+  ],
+  "ukratko3_provera": "nacrt 26.11.2026",
+  "seo": {
+   "naslov": [
+    "Juvenilni idiopatski artritis: reumatske bolesti kod dece",
+    "Juvenile idiopathic arthritis: rheumatic disease in children"
+   ],
+   "opis": [
+    "Juvenilni idiopatski artritis: znaci kod dece, oblici bolesti, lečenje kod dečjeg reumatologa, pregledi oka, škola i podrška roditeljima.",
+    "Juvenile idiopathic arthritis: signs in children, forms of the disease, treatment by a paediatric rheumatologist, eye checks, school and support for parents."
+   ]
+  }
+ }
+]
