@@ -395,3 +395,24 @@ html.visok-kontrast .medij-logo { opacity: 1; }
 .vezbe-pdf h2 { margin-top: 0; }
 .vezbe-pdf .pomoc { font-size: .85rem; color: var(--tekst-2); margin-top: 12px; }
 @media print { .vezba { break-inside: avoid; } .vezba-crtez { background: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+
+/* ---------- Mobilni meni preko cele stranice (26. 11.) ---------- */
+@media (max-width: 1179.98px) {
+  .glavni-meni.otvoren { position: fixed; top: var(--visina-zaglavlja, 77px); left: 0; right: 0; bottom: 0; overflow-y: auto; overscroll-behavior: contain;
+    background: var(--bgColor-default, var(--bela)); border: 0; box-shadow: none; z-index: 60; animation: meni-ulaz .18s ease-out; }
+  .glavni-meni.otvoren > ul { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
+  .glavni-meni.otvoren > ul > li { border-bottom: 1px solid var(--borderColor-muted, var(--linija)); }
+  .glavni-meni.otvoren .meni-link { font-size: 1.15rem; min-height: 56px; }
+  html.meni-otvoren { overflow: hidden; }
+  .glavni-meni.otvoren .podmeni { box-shadow: none; background: transparent; border-radius: 0; border-left: 2px solid var(--roze-svetla); margin: 0 0 12px 8px; padding: 0 0 0 8px; }
+  .glavni-meni.otvoren .podmeni a { font-size: 1rem; min-height: 44px; }
+}
+html.disleksija .glavni-meni.otvoren { position: fixed; top: var(--visina-zaglavlja, 77px); left: 0; right: 0; bottom: 0; overflow-y: auto; background: var(--bgColor-default, var(--bela)); z-index: 60; }
+html.disleksija.meni-otvoren { overflow: hidden; }
+@keyframes meni-ulaz { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .glavni-meni.otvoren { animation: none; } }
+/* hamburger postaje X kad je meni otvoren */
+.meni-dugme[aria-expanded="true"] .crte { background: transparent; }
+.meni-dugme[aria-expanded="true"] .crte::before { top: 0; transform: rotate(45deg); }
+.meni-dugme[aria-expanded="true"] .crte::after { top: 0; transform: rotate(-45deg); }
+.meni-dugme .crte::before, .meni-dugme .crte::after { transition: transform .15s ease, top .15s ease; }
