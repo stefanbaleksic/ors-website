@@ -365,3 +365,33 @@ html.visok-kontrast .medij-logo { opacity: 1; }
 .partneri-traka img.partner-logo { object-fit: contain; background: #fff; padding: 8px; }
 .pitanja-pocetna details.pitanje { margin: 0; }
 .pitanja-pocetna details.pitanje summary { list-style-position: inside; }
+
+/* ---------- 57: mapa podružnica (kontakt) ---------- */
+.mapa-podruznica { margin: 16px 0; max-width: 420px; }
+.mapa-podruznica svg { width: 100%; height: auto; display: block; background: var(--rezeda-svetla); border-radius: var(--r, 12px); border: 1px solid var(--linija);
+  background-image: radial-gradient(circle, color-mix(in srgb, var(--rezeda-tamna) 22%, transparent) 1px, transparent 1.5px); background-size: 14px 14px; }
+.mapa-podruznica a { cursor: pointer; }
+.mapa-podruznica .mapa-tacka { fill: var(--roze); stroke: var(--bela, #fff); stroke-width: 2; }
+.mapa-podruznica .mapa-halo { fill: var(--roze); opacity: .18; }
+.mapa-podruznica text { font: 600 15px/1 system-ui, sans-serif; fill: var(--tekst); paint-order: stroke; stroke: var(--rezeda-svetla); stroke-width: 4px; }
+.mapa-podruznica a:hover .mapa-halo, .mapa-podruznica a:focus-visible .mapa-halo, .mapa-podruznica a.izabran .mapa-halo { opacity: .45; }
+.mapa-podruznica a:focus-visible { outline: none; }
+.mapa-podruznica a:focus-visible .mapa-tacka { stroke: var(--tekst); stroke-width: 3; }
+.mapa-podruznica figcaption { font-size: .85rem; color: var(--tekst-2); margin-top: 6px; }
+
+/* ---------- Vežbe sa ilustracijama (Artritis traži vežbanje) ---------- */
+.vezbe-pravila { counter-reset: none; background: var(--rezeda-svetla); border-radius: var(--r, 12px); padding: 16px 20px 16px 40px; }
+.vezbe-mreza { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); margin: 12px 0 8px; }
+.vezba { display: flex; flex-direction: column; border: 1px solid var(--linija); border-radius: var(--r, 12px); overflow: hidden; background: var(--pozadina, var(--bela)); }
+.vezba-slika { position: relative; display: flex; align-items: center; justify-content: center; height: 200px; padding: 18px; background: var(--rezeda-svetla); }
+.vezba:nth-child(even) .vezba-slika { background: var(--roze-svetla); }
+.vezba-crtez { display: block; height: 100%; max-width: 100%; background: var(--tekst); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center; }
+.vezba-broj { position: absolute; top: 10px; left: 10px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .9rem; background: var(--bela, #fff); color: var(--roze-tamna); border: 1px solid var(--linija); }
+.vezba:nth-child(odd) .vezba-broj { color: var(--rezeda-tamna); }
+.vezba-tekst { padding: 14px 16px 16px; }
+.vezba-tekst h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.vezba-tekst p { margin: 0; }
+.vezbe-pdf { margin-top: 32px; padding: 20px 24px; border: 1px solid var(--linija); border-radius: var(--r, 12px); background: var(--roze-svetla); }
+.vezbe-pdf h2 { margin-top: 0; }
+.vezbe-pdf .pomoc { font-size: .85rem; color: var(--tekst-2); margin-top: 12px; }
+@media print { .vezba { break-inside: avoid; } .vezba-crtez { background: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; } }

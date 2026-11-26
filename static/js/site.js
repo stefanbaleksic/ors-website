@@ -328,12 +328,21 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
         if (rez.contains(k)) return;
         var c = k.cloneNode(true);
         c.removeAttribute('data-grad');
+        c.removeAttribute('id');
         rez.appendChild(c);
       });
     }
     try { history.replaceState(null, '', '#grad-' + g); } catch (e) {}
   }
   sel.addEventListener('change', prikazi);
+  s.querySelectorAll('[data-grad-mapa]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      sel.value = a.getAttribute('data-grad-mapa'); prikazi();
+      s.querySelectorAll('[data-grad-mapa]').forEach(function (b) { b.classList.toggle('izabran', b === a); });
+      var r = s.querySelector('.izbor-grada-rezultat'); if (r && r.firstElementChild) r.firstElementChild.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    });
+  });
   var h = location.hash.match(/^#grad-([\w-]+)$/);
   if (h && sel.querySelector('option[value="' + h[1] + '"]')) { sel.value = h[1]; prikazi(); }
 })();

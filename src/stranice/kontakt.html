@@ -15,6 +15,7 @@
         <option value="drugi">Drugi grad</option>
       </select>
     </div>
+    <figure class="mapa-podruznica"><svg viewBox="0 0 360 360" role="group" aria-labelledby="mapa-naslov"><title id="mapa-naslov">Raspored helpera i podružnica ORS-a po gradovima</title><a href="#grad-beograd" data-grad-mapa="beograd" aria-label="Beograd: centrala i helper"><circle class="mapa-halo" cx="162" cy="115" r="14"/><circle class="mapa-tacka" cx="162" cy="115" r="7"/><text x="176" y="120" text-anchor="start">Beograd</text></a><a href="#grad-novi-sad" data-grad-mapa="novi-sad" aria-label="Novi Sad: podružnica"><circle class="mapa-halo" cx="100" cy="54" r="14"/><circle class="mapa-tacka" cx="100" cy="54" r="7"/><text x="86" y="59" text-anchor="end">Novi Sad</text></a><a href="#grad-zrenjanin" data-grad-mapa="zrenjanin" aria-label="Zrenjanin: ogranak"><circle class="mapa-halo" cx="155" cy="36" r="14"/><circle class="mapa-tacka" cx="155" cy="36" r="7"/><text x="169" y="41" text-anchor="start">Zrenjanin</text></a><a href="#grad-kragujevac" data-grad-mapa="kragujevac" aria-label="Kragujevac: podružnica"><circle class="mapa-halo" cx="207" cy="229" r="14"/><circle class="mapa-tacka" cx="207" cy="229" r="7"/><text x="221" y="234" text-anchor="start">Kragujevac</text></a><a href="#grad-uzice" data-grad-mapa="uzice" aria-label="Užice: podružnica"><circle class="mapa-halo" cx="100" cy="251" r="14"/><circle class="mapa-tacka" cx="100" cy="251" r="7"/><text x="86" y="256" text-anchor="end">Užice</text></a><a href="#grad-nis" data-grad-mapa="nis" aria-label="Niš: podružnica"><circle class="mapa-halo" cx="306" cy="326" r="14"/><circle class="mapa-tacka" cx="306" cy="326" r="7"/><text x="320" y="331" text-anchor="start">Niš</text></a></svg><figcaption>Šematski prikaz, nije u razmeri. Izaberite grad da vidite helpere i kontakt.</figcaption></figure>
     <div class="izbor-grada-rezultat" aria-live="polite"></div>
     <template id="grad-drugi"><div class="kontakt-kartica"><h3>Još nemamo podružnicu u vašem gradu</h3><p class="uloga">Pozovite helpera u Beogradu ili u najbližem gradu sa spiska. Rado će vam pomoći i telefonom.</p><a class="tel" href="tel:+381603344692" data-notr>060 33 44 692</a><a class="mejl" href="mailto:helper.bg@ors.rs">helper.bg@ors.rs</a></div></template>
   </section>
@@ -25,7 +26,7 @@
       <p class="uloga">Opšta pitanja, saradnja, mediji</p>
       <a class="mejl" href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>
     </div>
-    <div class="kontakt-kartica" data-grad="beograd">
+    <div class="kontakt-kartica" id="grad-beograd" data-grad="beograd">
       <h3>Helper Beograd</h3>
       <p class="uloga">Tijana Bojanić, Institut za reumatologiju, Resavska 69, ordinacija za klinička merenja, 1. sprat</p>
       <span class="termin">Ponedeljak, sreda i petak, 8–12 h</span>
@@ -41,34 +42,34 @@
 
   <h2 class="mt" id="podruznice">Podružnice</h2>
   <div class="mreza mreza-3">
-    <div class="kontakt-kartica" data-grad="novi-sad">
+    <div class="kontakt-kartica" id="grad-novi-sad" data-grad="novi-sad">
       <h3>Novi Sad</h3>
       <p class="uloga">Tanja Radujković, predsednica podružnice. Kancelarija u Specijalnoj bolnici za reumatske bolesti (Jodna banja).</p>
       <a class="tel" href="tel:+381603355629" data-notr>060 33 55 629</a>
       <a class="mejl" href="mailto:novisad@ors.rs">novisad@ors.rs</a>
       <p class="uloga">Helper u Jodnoj banji: <a href="tel:+381603344672" data-notr>060 33 44 672</a></p>
     </div>
-    <div class="kontakt-kartica" data-grad="nis">
+    <div class="kontakt-kartica" id="grad-nis" data-grad="nis">
       <h3>Niš</h3>
       <p class="uloga">Danijela Janković, predsednica podružnice i helper u Niškoj banji</p>
       <a class="tel" href="tel:+381603344638" data-notr>060 33 44 638</a>
       <a class="mejl" href="mailto:ors.nis@ors.rs">ors.nis@ors.rs</a>
       <p class="uloga">Helper Niška banja: <a href="tel:+381603366842" data-notr>060 33 66 842</a></p>
     </div>
-    <div class="kontakt-kartica" data-grad="uzice">
+    <div class="kontakt-kartica" id="grad-uzice" data-grad="uzice">
       <h3>Užice</h3>
       <p class="uloga">Dr Danica Bešević, predsednica podružnice</p>
       <span class="termin">Pozivi ponedeljkom, 9–11 h</span>
       <a class="tel" href="tel:+381603344629" data-notr>060 33 44 629</a>
       <a class="mejl" href="mailto:dbesevic@ors.rs">dbesevic@ors.rs</a>
     </div>
-    <div class="kontakt-kartica" data-grad="kragujevac">
+    <div class="kontakt-kartica" id="grad-kragujevac" data-grad="kragujevac">
       <h3>Kragujevac</h3>
       <p class="uloga">Gordana Matić, predsednica podružnice i helper</p>
       <a class="tel" href="tel:+381603344628" data-notr>060 33 44 628</a>
       <a class="mejl" href="mailto:gmatic@ors.rs">gmatic@ors.rs</a>
     </div>
-    <div class="kontakt-kartica" data-grad="zrenjanin">
+    <div class="kontakt-kartica" id="grad-zrenjanin" data-grad="zrenjanin">
       <h3>Zrenjanin (ogranak)</h3>
       <p class="uloga">Verica Stamatović. Dežurstva četvrtkom pre podne u Opštoj bolnici Zrenjanin, za vreme rada reumatologa.</p>
       <span class="termin">Četvrtak, pre podne</span>
