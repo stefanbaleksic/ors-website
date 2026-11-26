@@ -234,6 +234,14 @@ CITAJ_DUGME = ('<button type="button" class="dugme dugme-obrub dugme-mali citaj-
                '<span class="citaj-start">Čitaj naglas</span><span class="citaj-stop" hidden>Zaustavi čitanje</span></button>'
                '<p id="citaj-napomena" class="citaj-napomena" role="status" hidden>Ovaj uređaj nema srpski ni hrvatski glas, pa čitanje zvuči strano. '
                'U podešavanjima govora na telefonu ili računaru dodajte hrvatski glas, koji izgovara srpski skoro isto.</p>')
+def citaj_dugme(ime_fajla, pismo, root):
+    """Ako postoji snimak srpskim neuralnim glasom (alati/glas.py), dugme pušta njega umesto glasa sa uređaja."""
+    mp3 = os.path.join(STATIC, "audio", ime_fajla[:-5] + ".mp3")
+    if pismo != "en" and os.path.exists(mp3):
+        return CITAJ_DUGME.replace("data-citaj ", 'data-citaj data-audio="%sstatic/audio/%s.mp3" ' % (root, ime_fajla[:-5]), 1)
+    return CITAJ_DUGME
+
+
 LD_STRANE = {}   # ime stranice -> dodatni schema.org objekti (popunjavaju ih graditelji stranica)
 
 
@@ -312,7 +320,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
         mrv += '<li aria-current="page">%s</li>' % naslov
         zaglavlje_str = ('<div class="stranica-zaglavlje"><div class="wrap"><nav class="mrvice breadcrumbs" aria-label="Putanja"><ol>%s</ol></nav>'
                          '<div class="zaglavlje-red"><div><h1>%s</h1>%s%s</div>%s</div></div></div>') % (mrv, naslov, ('<p class="uvod">%s</p>' % meta["uvod"]) if meta.get("uvod") else "",
-                                                                                       CITAJ_DUGME if '<article class="tekst' in telo else "", meta.get("ilustracija", ""))
+                                                                                       citaj_dugme(ime_fajla, pismo, root) if '<article class="tekst' in telo else "", meta.get("ilustracija", ""))
     put = "" if ime_fajla == "index.html" else ime_fajla
     kanon = SAJT_URL + "/" + PREFIKS[pismo] + put
     godina = date.today().year

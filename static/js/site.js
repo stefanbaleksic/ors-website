@@ -436,7 +436,29 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
 (function () {
   var dugme = document.querySelector('[data-citaj]');
   var tekst = document.querySelector('article.tekst');
-  if (!dugme || !tekst || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
+  if (!dugme || !tekst) return;
+  /* Snimak srpskim neuralnim glasom (alati/glas.py), ako postoji za ovu stranicu */
+  var snimak = dugme.getAttribute('data-audio');
+  if (snimak) {
+    var zvuk = null;
+    var prikazi = function (svira) {
+      dugme.setAttribute('aria-pressed', svira ? 'true' : 'false');
+      dugme.querySelector('.citaj-start').hidden = svira; dugme.querySelector('.citaj-stop').hidden = !svira;
+    };
+    dugme.hidden = false;
+    dugme.addEventListener('click', function () {
+      if (!zvuk) {
+        zvuk = new Audio(snimak); zvuk.preload = 'auto';
+        zvuk.addEventListener('ended', function () { prikazi(false); zvuk.currentTime = 0; });
+        zvuk.addEventListener('pause', function () { prikazi(false); });
+        zvuk.addEventListener('play', function () { prikazi(true); });
+      }
+      if (zvuk.paused) zvuk.play(); else zvuk.pause();
+    });
+    window.addEventListener('pagehide', function () { if (zvuk) zvuk.pause(); });
+    return;
+  }
+  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
   var jezik = document.documentElement.lang || 'sr';
   var osnovni = jezik.slice(0, 2);
   /* Najbolji dostupan glas: srpski, pa hrvatski i bosanski (isti izgovor); među njima prednost imaju
