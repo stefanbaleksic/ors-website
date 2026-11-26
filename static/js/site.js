@@ -439,13 +439,23 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
   if (!dugme || !tekst || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
   var jezik = document.documentElement.lang || 'sr';
   var osnovni = jezik.slice(0, 2);
+  /* Najbolji dostupan glas: srpski, pa hrvatski i bosanski (isti izgovor); među njima prednost imaju
+     „prirodni“ (neuralni) glasovi. Glasovi se u Chrome-u učitavaju naknadno, zato čekamo voiceschanged. */
   function glas() {
     var svi = speechSynthesis.getVoices();
-    var redosled = osnovni === 'sr' ? ['sr', 'hr', 'bs'] : [osnovni];
+    var redosled = osnovni === 'sr' ? ['sr', 'hr', 'bs', 'sh'] : [osnovni];
+    var bolji = /natural|neural|online|enhanced|premium|google/i;
     for (var i = 0; i < redosled.length; i++) {
-      for (var j = 0; j < svi.length; j++) if (svi[j].lang && svi[j].lang.toLowerCase().indexOf(redosled[i]) === 0) return svi[j];
+      var kand = svi.filter(function (v) { return v.lang && v.lang.toLowerCase().replace('_', '-').indexOf(redosled[i]) === 0; });
+      if (kand.length) return kand.filter(function (v) { return bolji.test(v.name); })[0] || kand[0];
     }
     return null;
+  }
+  function sacekajGlasove(gotovo) {
+    if (speechSynthesis.getVoices().length) { gotovo(); return; }
+    var kraj = false, f = function () { if (!kraj) { kraj = true; gotovo(); } };
+    speechSynthesis.addEventListener('voiceschanged', f, { once: true });
+    setTimeout(f, 1200);
   }
   function delovi() {
     var out = [];
@@ -467,7 +477,14 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
   dugme.addEventListener('click', function () {
     if (dugme.getAttribute('aria-pressed') === 'true') { stani(); return; }
     speechSynthesis.cancel();
+    sacekajGlasove(function () { pokreni(); });
+  });
+  function pokreni() {
     var g = glas(), d = delovi();
+    if (!g && osnovni === 'sr') {
+      var n = document.getElementById('citaj-napomena');
+      if (n) n.hidden = false;
+    }
     d.forEach(function (t, i) {
       var u = new SpeechSynthesisUtterance(t);
       u.lang = g ? g.lang : jezik; if (g) u.voice = g; u.rate = 0.95;
@@ -476,7 +493,7 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
     });
     dugme.setAttribute('aria-pressed', 'true');
     dugme.querySelector('.citaj-start').hidden = true; dugme.querySelector('.citaj-stop').hidden = false;
-  });
+  }
   window.addEventListener('pagehide', function () { speechSynthesis.cancel(); });
 })();
 

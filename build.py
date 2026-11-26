@@ -231,7 +231,9 @@ def json_ld():
 LANG = {"lat": "sr-Latn", "cir": "sr-Cyrl", "en": "en"}
 # Čitanje naglas (Web Speech API): dugme je skriveno dok site.js ne proveri da pregledač ume da čita
 CITAJ_DUGME = ('<button type="button" class="dugme dugme-obrub dugme-mali citaj-naglas" data-citaj aria-pressed="false" hidden>'
-               '<span class="citaj-start">Čitaj naglas</span><span class="citaj-stop" hidden>Zaustavi čitanje</span></button>')
+               '<span class="citaj-start">Čitaj naglas</span><span class="citaj-stop" hidden>Zaustavi čitanje</span></button>'
+               '<p id="citaj-napomena" class="citaj-napomena" role="status" hidden>Ovaj uređaj nema srpski ni hrvatski glas, pa čitanje zvuči strano. '
+               'U podešavanjima govora na telefonu ili računaru dodajte hrvatski glas, koji izgovara srpski skoro isto.</p>')
 LD_STRANE = {}   # ime stranice -> dodatni schema.org objekti (popunjavaju ih graditelji stranica)
 
 

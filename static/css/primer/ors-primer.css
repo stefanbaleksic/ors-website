@@ -416,3 +416,4 @@ html.disleksija.meni-otvoren { overflow: hidden; }
 .meni-dugme[aria-expanded="true"] .crte::before { top: 0; transform: rotate(45deg); }
 .meni-dugme[aria-expanded="true"] .crte::after { top: 0; transform: rotate(-45deg); }
 .meni-dugme .crte::before, .meni-dugme .crte::after { transition: transform .15s ease, top .15s ease; }
+.citaj-napomena { font-size: .85rem; color: var(--tekst-2); margin: 6px 0 0; max-width: 40rem; }
