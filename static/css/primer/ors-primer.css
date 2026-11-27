@@ -647,3 +647,5 @@ html[data-tema="tamna"] .mk-bez-slike { color: #f3b6dd !important; background: #
 .fajlovi-grupa > .fajlovi-svi { padding: 0 16px 18px; margin: 0; }
 .fajlovi-grupa > summary { font-size: 1.15rem; }
 .pretraga-fajlovi + .fajlovi-grupa { margin-top: 0; }
+/* Harmonike sa karticama: isti razmak gore kao dole i sa strane */
+.fajlovi-grupa > .fajlovi-svi, .arhiva-godina > .arhiva-lista { padding: 18px 16px !important; }
