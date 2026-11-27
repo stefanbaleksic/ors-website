@@ -1152,12 +1152,27 @@ def oznake_tema(teme):
 SLIKE_OPIS = {}
 
 
+def naslovna_kartice(a):
+    """Kad tekst nema svoju fotografiju: tipografska naslovna u bojama teme (umesto uvek istog logotipa)."""
+    teme = [t for t in a.get("teme", []) if t in TEME]
+    tema = next((t for t in teme if t != "vesti"), teme[0] if teme else "vesti")
+    grupa = TEME.get(tema, ("", "", "udruzenje"))[2]
+    try:
+        n = int(a["id"])
+    except (TypeError, ValueError):
+        n = sum(map(ord, str(a.get("id", ""))))
+    boja = {"pacijenti": 0, "udruzenje": 3, "evropa": 6}.get(grupa, 3) + n % 3
+    return ('<span class="vk-bez-slike vk-naslovna vk-boja-%d vk-v-%d" aria-hidden="true"><span></span><span></span>'
+            '<span class="vkn-tema">%s</span><span class="vkn-naslov">%s</span></span>'
+            % (boja, n % 4, TEME.get(tema, ("Vesti",))[0], html.escape(a["naslov"], quote=False)))
+
+
 def slika_kartice(a):
     if not SLIKE_OPIS and os.path.exists(os.path.join(SRC, "podaci", "slike-opis.json")):
         SLIKE_OPIS.update(ucitaj("slike-opis.json"))
     s = a.get("slika")
     if not s or s in SLIKE_OPIS.get("logo", []):
-        return '<span class="vk-bez-slike" aria-hidden="true"><span></span><span></span></span>'
+        return naslovna_kartice(a)
     m = mala_slika(s)
     klasa = "vk-grafika" if s in SLIKE_OPIS.get("grafika", []) else ""
     lok = os.path.join(STATIC, unquote(m.replace("{{ROOT}}static/", ""))) if m.startswith("{{ROOT}}static/") else None
