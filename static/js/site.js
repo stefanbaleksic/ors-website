@@ -196,10 +196,22 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
     var d = el.matches('details') ? el : el.querySelector('details.vk-ceo');
     if (d) d.open = true;
     var g = el.closest('details.arhiva-godina'); if (g) g.open = true;
+    for (var p = el.parentElement; p; p = p.parentElement) if (p.tagName === 'DETAILS') p.open = true;
     var ul = el.closest('.arhiva-lista'); if (ul && ul.classList.contains('skraceno')) { ul.classList.remove('skraceno'); var b = ul.nextElementSibling; if (b && b.classList.contains('prikazi-jos')) b.remove(); }
     el.scrollIntoView();
   }
   otvoriCilj(); window.addEventListener('hashchange', otvoriCilj);
+
+  /* --- Dugi vodiči: dugme koje otvara ili zatvara sve harmonike „Pročitajte ceo tekst“ --- */
+  document.querySelectorAll('.otvori-sve').forEach(function (b) {
+    var sve = Array.prototype.slice.call(document.querySelectorAll('details.vise')); if (!sve.length) return;
+    var en = document.documentElement.lang === 'en', cir = document.documentElement.lang === 'sr-Cyrl';
+    var t = en ? ['Open all sections of the text', 'Close all sections'] : cir ? ['Отворите све делове текста', 'Затворите све делове'] : ['Otvorite sve delove teksta', 'Zatvorite sve delove'];
+    function oznaka() { var otv = sve.every(function (d) { return d.open; }); b.textContent = t[otv ? 1 : 0]; }
+    b.hidden = false; oznaka();
+    b.addEventListener('click', function () { var otv = !sve.every(function (d) { return d.open; }); sve.forEach(function (d) { d.open = otv; }); oznaka(); });
+    sve.forEach(function (d) { d.addEventListener('toggle', oznaka); });
+  });
 
   /* --- Analitika: Cloudflare Web Analytics bez kolačića (učitava se iz HTML-a samo ako je podešen token).
      Čišćenje posle ranijeg Google Analytics-a: brišu se stari izbor i _ga kolačići, ako su ostali u pregledaču. --- */
