@@ -14,17 +14,17 @@ IZLAZ = os.path.join(KOREN, 'src', 'stranice', 'vodic-osteoporoza.html')
 DIR = os.path.join(KOREN, 'static', 'img', 'osteoporoza')
 IZVORI = os.path.join(DIR, 'izvori.json')
 
-ALT = {  # ime slike -> alt na srpskom
-    'kost': 'Model ljudskog kostura',
-    'setnja': 'Starija žena i muškarac u šetnji kroz park',
-    'rendgen': 'Rendgenski snimak kostiju',
-    'ruke': 'Ruke starije osobe',
-    'lekar': 'Lekarka razgovara sa pacijentkinjom',
-    'lekovi': 'Kutija za lekove sa danima u nedelji',
-    'mlecni': 'Mleko, jogurt i sir na stolu',
-    'tegovi': 'Starija osoba vežba sa malim tegovima',
-    'dom': 'Svetlo, uredno stepenište sa rukohvatom',
-    'fizioterapija': 'Fizioterapeut pomaže pacijentu pri vežbi',
+ALT = {  # ime slike -> alt na srpskom (opisuje ono što se stvarno vidi)
+    'kost': 'Anatomski model kičme i grudnog koša',
+    'setnja': 'Stariji par šeta stazom kroz brezovu šumicu u parku',
+    'rendgen': 'Rendgenski snimak karlice, kukova i donjeg dela kičme',
+    'ruke': 'Izborane ruke starije osobe',
+    'lekar': 'Lekar u belom mantilu razgovara sa pacijentkinjom za stolom',
+    'lekovi': 'Ruka uzima tabletu iz nedeljne kutije za lekove',
+    'mlecni': 'Flaše mleka i tegla kiselog mleka na travi',
+    'tegovi': 'Grupa starijih ljudi vežba sa elastičnim trakama sedeći na stolicama',
+    'dom': 'Svetlo stepenište sa čeličnim rukohvatom',
+    'fizioterapija': 'Fizioterapeut vodi ruku žene dok vežba sa elastičnom trakom',
 }
 # Delovi koji ostaju ceo vidljivi; za ostale je vidljiv prvi blok (za 'test' prva dva)
 CEO = {'ukratko-koraci', 'koraci-dodatak', 'mitovi', 'pitanja-lekaru'}
@@ -96,7 +96,7 @@ for naslov, redovi in delovi:
     hid = re.search(r'id="([^"]+)"', naslov).group(1)
     tema = re.sub(r'<[^>]+>', '', naslov).strip()
     dodatak = any('<!--DODATAK-->' in r for r in redovi)
-    slike = [re.search(r'SLIKA:([\w-]+)', r).group(1) for r in redovi if '<!--SLIKA:' in r]
+    slike = [re.search(r'SLIKA:([a-z0-9]+(?:-[a-z0-9]+)*)', r).group(1) for r in redovi if '<!--SLIKA:' in r]
     redovi = [r for r in redovi if '<!--' not in r]
     out.append('')
     out.append(naslov)

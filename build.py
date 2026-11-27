@@ -540,6 +540,60 @@ def lokalni_storage(s, root, pismo="lat"):
                   lambda m: '%s <span class="nedostupno">%s</span>' % (m.group(1), NEDOSTUPNO[pismo]), s, flags=re.S)
 
 
+# ---------------------------------------------------------------- materijali kao kartice (PDF + „čitajte na sajtu“)
+_LI_A = re.compile(r'\s*<li><a href="([^"]+\.pdf[^"]*)"><span class="tip">PDF</span>(.*?)</a>(?: · <a href="([^"]+)">čitajte na sajtu</a>)?</li>\s*', re.I)
+_LI_B = re.compile(r'\s*<li><a href="([^"]+\.pdf[^"]*)">(.*?) \(PDF\)</a> · <a href="([^"]+)">čitajte na sajtu</a></li>\s*', re.I)
+_MK_BR = iter(range(1, 100000))
+
+
+def ime_naslovne(pdf):
+    """Ime sličice prve strane brošure (isto kao u alati/brosure-naslovne.py)."""
+    import unicodedata
+    n = unquote(re.sub(r"[?#].*$", "", pdf).rstrip("}").split("/")[-1])
+    n = unicodedata.normalize("NFKD", os.path.splitext(n)[0]).replace("đ", "dj").replace("Đ", "Dj")
+    n = "".join(c for c in n if not unicodedata.combining(c)).lower()
+    return re.sub(r"[^a-z0-9]+", "-", n).strip("-")
+
+
+def kartica_materijala(naslov, pdf=None, strana=None, kompaktno=False):
+    hid = "mk-%d" % next(_MK_BR)
+    slika = ""
+    if pdf:
+        put = os.path.join(STATIC, "img", "brosure", ime_naslovne(pdf) + ".webp")
+        if os.path.exists(put):
+            from PIL import Image
+            w, h = Image.open(put).size
+            slika = ('<span class="mk-slika"><img src="{{ROOT}}static/img/brosure/%s.webp" alt="" width="%d" height="%d" loading="lazy" decoding="async"></span>'
+                     % (ime_naslovne(pdf), w, h))
+    if not slika:
+        slika = '<span class="mk-slika mk-bez-slike" aria-hidden="true">PDF</span>'
+    akcije = []
+    if strana:
+        akcije.append('<a class="dugme dugme-mali" href="%s" aria-describedby="%s">Čitajte na sajtu</a>' % (strana, hid))
+    if pdf:
+        akcije.append('<a class="dugme dugme-obrub dugme-mali" href="%s" aria-describedby="%s">%s</a>' % (pdf, hid, "PDF" if strana else "Preuzmite PDF"))
+    return ('<li class="mk%s">%s<div class="mk-telo"><h3 class="mk-naslov" id="%s">%s</h3><p class="mk-akcije">%s</p></div></li>'
+            % (" mk-kompaktno" if kompaktno else "", slika, hid, naslov, "".join(akcije)))
+
+
+def kartice_materijala(s):
+    """Lista brošura (PDF, uz eventualno „čitajte na sajtu“) postaje lista kartica sa sličicom prve strane."""
+    def ul(m):
+        stavke = re.findall(r"<li>.*?</li>", m.group(2), re.S)
+        if not stavke or m.group(2).count("<li") != len(stavke):
+            return m.group(0)
+        kartice = []
+        for li in stavke:
+            x = _LI_A.fullmatch(li) or _LI_B.fullmatch(li)
+            if not x:
+                return m.group(0)
+            kartice.append(kartica_materijala(x.group(2), x.group(1), x.group(3)))
+        if not any(_LI_B.fullmatch(li) or (_LI_A.fullmatch(li) and _LI_A.fullmatch(li).group(3)) for li in stavke) and 'class="fajlovi"' not in m.group(1):
+            return m.group(0)
+        return '<ul class="materijali-kartice">' + "".join(kartice) + "</ul>"
+    return re.sub(r'(<ul(?: class="fajlovi")?>)(.*?)</ul>', ul, s, flags=re.S)
+
+
 def fajl(put):
     if LOKALNI_FAJLOVI and os.path.exists(os.path.join(STATIC, "ors-fajlovi", unquote(put))):
         return "{{ROOT}}static/ors-fajlovi/" + put
@@ -665,11 +719,17 @@ def stranica_bolesti(b):
     telo += ('<div class="napomena"><p><strong>Važno:</strong> tekst je informativan i ne zamenjuje pregled kod lekara. '
              'Dijagnozu postavlja i terapiju određuje reumatolog. Stručni pregled teksta: %s.</p></div>') % b.get("pregledao", "u pripremi")
     toc = "".join('<li><a href="#%s">%s</a></li>' % (s, n) for s, n, _ in sekcije) + ('<li><a href="#linkovi">Korisni linkovi</a></li>' if tekst and tekst["linkovi"] else "")
-    materijali = "".join('<li><a href="%s">%s</a></li>' % (m[1], m[0]) for m in b.get("materijali", []))
+    grupe = {}
+    for naslov_m, link_m in b.get("materijali", []):
+        kljuc = re.sub(r"\s*\((PDF|čitajte na sajtu)\)$", "", naslov_m)
+        g = grupe.setdefault(kljuc, {})
+        g["pdf" if re.search(r"\.pdf", link_m, re.I) else "strana"] = link_m
+    materijali = "".join(kartica_materijala(k, g.get("pdf"), g.get("strana"), kompaktno=True) if g.get("pdf")
+                         else '<li><a href="%s">%s</a></li>' % (g["strana"], k) for k, g in grupe.items())
     bocno = ('<aside class="bocno sidebar"><div class="okvir"><h2>Na ovoj stranici</h2><ul class="sadrzaj-stranice">%s</ul></div>'
              '<div class="okvir okvir-rezeda"><h2>Imate pitanje?</h2><p>Helper je osoba koja i sama živi sa reumatskom bolešću i zna kako je.</p>'
              '<a class="tel" href="tel:+381603344692" data-notr>060 33 44 692</a><a class="dugme dugme-rezeda dugme-mali" href="podrska.html">Svi helperi</a></div>'
-             '%s%s</aside>') % (toc, ('<div class="okvir"><h2>Materijali</h2><ul>%s</ul></div>' % materijali) if materijali else "",
+             '%s%s</aside>') % (toc, ('<div class="okvir"><h2>Materijali</h2><ul class="materijali-kartice">%s</ul></div>' % materijali) if materijali else "",
                                 ('<div class="okvir"><h2>Iz naših vesti</h2>%s</div>' % lista_tema_kratko(ARHIVA, b["slug"], 4))
                                 if any(b["slug"] in a["teme"] for a in ARHIVA) else "")
     LD_STRANE["bolest-%s.html" % b["slug"]] = [{"@type": "MedicalWebPage", "audience": {"@type": "Patient"},
@@ -1493,6 +1553,7 @@ def zameni_oznake(s, ctx):
     s = s.replace("{{LEKOVI:PREGLED}}", pregled_lekova(ctx["lekovi"]))
     for k, v in IKONE.items():
         s = s.replace("{{IKONA:%s}}" % k, v)
+    s = kartice_materijala(s)
     s = re.sub(r"\{\{SLIKA:([^}]+)\}\}", lambda m: slika(m.group(1)), s)
     s = re.sub(r"\{\{ORS-(SLIKA|FAJL):([^}]+)\}\}", lambda m: (slika if m.group(1) == "SLIKA" else fajl)(m.group(2)), s)
     a = ctx["arhiva"]

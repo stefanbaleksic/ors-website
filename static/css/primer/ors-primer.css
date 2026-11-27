@@ -562,3 +562,45 @@ html[data-tema="tamna"] .vk-boja-7 { --a: #172b31; --b: #CDEDF5; }
 .tekst dl.mitovi { margin: 0 0 1.5em; display: grid; gap: 10px; }
 .tekst dl.mitovi dt { margin: 0; font-weight: 700; }
 .tekst dl.mitovi dd { margin: 0 0 8px; padding: 0 0 12px 14px; border-left: 3px solid var(--rezeda, #3AB89A); border-bottom: 1px solid var(--linija); }
+
+/* Brošure kao kartice: sličica prve strane, naslov, akcije */
+.materijali-kartice { list-style: none !important; padding: 0 !important; margin: 12px 0 28px; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+.materijali-kartice > li { margin: 0 !important; padding: 0 !important; }
+.materijali-kartice > li::before { display: none !important; }
+.mk { display: flex; gap: 14px; align-items: stretch; padding: 12px; background: var(--bgColor-default, #fff); border: 1px solid var(--linija); border-radius: var(--r-sm, 8px); }
+.mk-slika { flex: 0 0 76px; display: block; align-self: flex-start; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 4px; border: 1px solid var(--linija); background: #fff; }
+.mk-slika img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; margin: 0; border: 0; border-radius: 0; }
+.mk-bez-slike { display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .85rem; color: var(--roze, #B8188A); background: #fbeaf5; }
+.mk-telo { display: flex; flex-direction: column; gap: 10px; min-width: 0; flex: 1; }
+.tekst .mk-naslov, .mk-naslov { margin: 0 !important; font-size: 1rem; line-height: 1.35; font-weight: 600; }
+.mk-akcije { margin: auto 0 0 !important; display: flex; flex-wrap: wrap; gap: 8px; }
+.mk-kompaktno { padding: 10px; gap: 10px; }
+.mk-kompaktno .mk-slika { flex-basis: 52px; }
+.mk-kompaktno .mk-naslov { font-size: .9rem; }
+.okvir .materijali-kartice { grid-template-columns: 1fr; margin: 8px 0 0; }
+
+/* Sarađujemo sa: automatski slajder logotipa (bez zaustavljanja i efekata) */
+.partneri-slajder { overflow: hidden; margin-top: 8px; }
+.ps-staza { display: flex; width: max-content; animation: ps-klizi 32s linear infinite; }
+.ps-niz { list-style: none !important; margin: 0 !important; padding: 0 !important; display: flex; align-items: center; gap: 72px; padding-right: 72px !important; }
+.ps-niz > li { margin: 0 !important; padding: 0 !important; flex: none; display: flex; align-items: center; height: 96px; }
+.ps-niz > li::before { display: none !important; }
+.ps-niz img { display: block; width: auto; max-width: none; border: 0; border-radius: 0; background: none; opacity: .75; }
+.partner-tekst { display: flex; flex-direction: column; align-items: center; line-height: 1.1; color: #59636e; text-transform: uppercase; text-align: center; font-family: var(--font-naslov, inherit); }
+.partner-tekst b { font-size: 1rem; font-weight: 800; }
+.partner-tekst small { font-size: .75rem; font-weight: 700; letter-spacing: .3em; margin-top: 2px; }
+@keyframes ps-klizi { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .ps-staza { animation: none; width: auto; }
+  .ps-niz { flex-wrap: wrap; justify-content: center; gap: 32px 56px; padding-right: 0 !important; }
+  .ps-niz[aria-hidden="true"] { display: none; }
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ps-niz img { filter: invert(1); opacity: .8; } :root:not([data-theme="light"]) .partner-tekst { color: #b7bdc8; } }
+:root[data-theme="dark"] .ps-niz img { filter: invert(1); opacity: .8; }
+:root[data-theme="dark"] .partner-tekst { color: #b7bdc8; }
+
+.ps-niz img.ps-logo-ures { height: 71px; }
+.ps-niz img.ps-logo-institut { height: 68px; }
+.ps-niz img.ps-logo-sb-novi-sad { height: 57px; }
+.ps-niz img.ps-logo-vma { height: 79px; }
+.partner-tekst b, .partner-tekst small { color: inherit !important; }
