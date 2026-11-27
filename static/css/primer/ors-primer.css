@@ -495,3 +495,15 @@ html.disleksija.meni-otvoren { overflow: hidden; }
 .tekst .ishrana-pregled ul, .tekst ul.superhrana-izbor { padding-left: 0 !important; margin-left: 0 !important; }
 .tekst .ishrana-pregled li, .tekst ul.superhrana-izbor li { padding-left: 0 !important; }
 .tekst .hrana-kartica .hrana-slika img { aspect-ratio: 2 / 1; }
+/* Otvoren meni u punoj širini sadržaja, poravnat sa logotipom i dugmetom Meni (27. 11.) */
+@media (max-width: 1179.98px) {
+  .glavni-meni.otvoren > ul { max-width: var(--sirina); padding: 16px 16px 8px; }
+  .glavni-meni.otvoren .cta-mob { max-width: var(--sirina); margin: 0 auto; padding: 16px 16px 40px; display: flex; gap: 10px; flex-wrap: wrap; }
+}
+@media (max-width: 1179.98px) and (min-width: 720px) {
+  .glavni-meni.otvoren > ul, .glavni-meni.otvoren .cta-mob { padding-left: 28px; padding-right: 28px; }
+}
+@media (max-width: 559.98px) {
+  .glavni-meni.otvoren .cta-mob { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .glavni-meni.otvoren .cta-mob .dugme { width: 100%; justify-content: center; text-align: center; min-height: 48px; }
+}
