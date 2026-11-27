@@ -545,3 +545,14 @@ html[data-tema="tamna"] .vk-boja-7 { --a: #172b31; --b: #CDEDF5; }
 .vk-naslovna > .vkn-tema, .vk-naslovna > .vkn-naslov { position: relative !important; width: auto !important; aspect-ratio: auto !important; background: none !important; transform: none !important; left: auto !important; top: auto !important; right: auto !important; border-radius: 0 !important; opacity: 1 !important; mix-blend-mode: normal !important; }
 .vk-naslovna > .vkn-tema { opacity: 1 !important; }
 .vk-slika:has(.vk-naslovna), .vk-naslovna, .vk-naslovna * { text-decoration: none !important; }
+
+/* Sarađujemo sa: jednobojni logotipi iste veličine */
+.partneri-traka .partner-znak { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; min-height: 0; overflow: hidden; background: #fff; border: 1px solid var(--linija); border-radius: var(--r-sm, 8px); }
+.partneri-traka .partner-znak img { position: absolute; inset: 9px 12px; width: calc(100% - 24px); height: calc(100% - 18px); aspect-ratio: auto; object-fit: contain; border: 0; border-radius: 0; padding: 0; background: none; filter: none; opacity: .78; mix-blend-mode: normal; transition: opacity .2s; }
+.partneri-traka li:hover .partner-znak img { opacity: 1; }
+.partneri-traka .partner-znak-tekst { flex-direction: column; padding: 12px; gap: 2px; color: #59636e; text-align: center; font-family: var(--font-naslov, inherit); line-height: 1.15; }
+.partneri-traka .partner-znak-tekst b { font-size: .95rem; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; }
+.partneri-traka .partner-znak-tekst small { font-size: .8rem; font-weight: 600; letter-spacing: .25em; text-transform: uppercase; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .partneri-traka .partner-znak { background: #e6edf3; border-color: transparent; } }
+:root[data-theme="dark"] .partneri-traka .partner-znak { background: #e6edf3; border-color: transparent; }
+.partneri-traka .partner-znak-tekst b, .partneri-traka .partner-znak-tekst small { color: #59636e !important; }
