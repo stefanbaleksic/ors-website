@@ -578,6 +578,23 @@ def kartica_materijala(naslov, pdf=None, strana=None, kompaktno=False):
             % (" mk-kompaktno" if kompaktno else "", slika, hid, naslov, ('<p class="mk-opis">%s</p>' % opis) if opis else "", "".join(akcije)))
 
 
+_OKVIR_PDF = re.compile(r'<div class="okvir([^"]*)"><h2>([^<]*u PDF-u)</h2>(.*?)<a class="(dugme[^"]*)" href="([^"]+\.pdf[^"]*)"', re.S)
+
+
+def naslovne_u_okviru(s):
+    """Bočni okvir „… u PDF-u“ dobija sliku naslovne strane dokumenta, kao kartice u Materijalima."""
+    def zameni(m):
+        put = os.path.join(STATIC, "img", "brosure", ime_naslovne(m.group(5)) + ".webp")
+        if not os.path.exists(put):
+            return m.group(0)
+        from PIL import Image
+        w, h = Image.open(put).size
+        slika = ('<span class="okvir-naslovna"><img src="{{ROOT}}static/img/brosure/%s.webp" alt="" width="%d" height="%d" loading="lazy" decoding="async"></span>'
+                 % (ime_naslovne(m.group(5)), w, h))
+        return '<div class="okvir okvir-pdf%s">%s<h2>%s</h2>%s<a class="%s" href="%s"' % (m.group(1), slika, m.group(2), m.group(3), m.group(4), m.group(5))
+    return _OKVIR_PDF.sub(zameni, s)
+
+
 def kartice_materijala(s):
     """Lista brošura (PDF, uz eventualno „čitajte na sajtu“) postaje lista kartica sa sličicom prve strane."""
     def ul(m):
@@ -1674,6 +1691,7 @@ def zameni_oznake(s, ctx):
     for k, v in IKONE.items():
         s = s.replace("{{IKONA:%s}}" % k, v)
     s = kartice_materijala(s)
+    s = naslovne_u_okviru(s)
     s = re.sub(r"\{\{SLIKA:([^}]+)\}\}", lambda m: slika(m.group(1)), s)
     s = re.sub(r"\{\{ORS-(SLIKA|FAJL):([^}]+)\}\}", lambda m: (slika if m.group(1) == "SLIKA" else fajl)(m.group(2)), s)
     a = ctx["arhiva"]
