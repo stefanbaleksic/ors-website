@@ -8,7 +8,14 @@
 # Brojevi u srpskom i engleskom tekstu moraju biti isti i istim redom.
 
 == reumatoidni-artritis
+pregled: sta-je | Šta je RA | What is RA | Autoimuna bolest zglobova i kako napreduje | An autoimmune joint disease and how it progresses | ra-sake
+pregled: simptomi | Simptomi | Symptoms | Prvi znaci i bolest van zglobova | Early signs and effects beyond the joints | ra-jutro
+pregled: dijagnoza | Dijagnoza i kontrole | Diagnosis and check-ups | Analize, ultrazvuk i DAS28 | Tests, ultrasound and DAS28 | ra-analize
+pregled: lecenje | Lečenje | Treatment | Metotreksat, biološki i ciljani lekovi | Methotrexate, biologic and targeted medicines | ra-lekovi
+pregled: vezbe | Vežbe i zaštita zglobova | Exercise and joint protection | Pokret, snaga i pomagala | Movement, strength and aids | ra-vezbe
+pregled: zivot | Život sa RA | Living with RA | Umor, posao, porodica i trudnoća | Fatigue, work, family and pregnancy | ra-setnja
 ## sta-je | Šta je reumatoidni artritis? | What is rheumatoid arthritis?
+slika: ra-sake
 p: Reumatoidni artritis (RA) je hronična autoimuna bolest. Imunski sistem, koji inače štiti organizam od infekcija, greškom napada sopstvene zglobove i izaziva zapaljenje sinovijalne opne, tankog sloja koji oblaže zglob iznutra.
 = Rheumatoid arthritis (RA) is a chronic autoimmune disease. The immune system, which normally protects the body from infections, mistakenly attacks the joints and causes inflammation of the synovial membrane, the thin layer that lines the inside of a joint.
 p: Upaljena opna se zadebljava, stvara višak tečnosti i luči materije koje vremenom razgrađuju hrskavicu i kost. Bez lečenja to dovodi do deformacija zglobova i gubitka funkcije, najčešće na šakama i stopalima.
@@ -17,6 +24,20 @@ p: RA nije samo bolest zglobova. Zapaljenje može da zahvati i druge delove tela
 = RA is not only a joint disease. Inflammation can also affect other parts of the body: the lungs, eyes, blood vessels, skin (rheumatoid nodules) and heart. That is why RA is classed as a systemic disease.
 p: Od RA boluje oko 0,5 do 1 odsto odraslih. Bolest se može javiti u bilo kom uzrastu, a najčešće počinje između 30. i 60. godine. Žene obolevaju oko 3 puta češće od muškaraca.
 = RA affects about 0.5 to 1 percent of adults. It can start at any age, most often between 30 and 60. Women are affected about 3 times more often than men.
+
+## tok-bolesti | Kako bolest napreduje | How the disease progresses | dodatak
+p: Tok reumatoidnog artritisa razlikuje se od osobe do osobe. Kod nekih bolest ima blag tok sa retkim pogoršanjima, dok je kod drugih aktivnija i zahteva jače lekove. Bez lečenja zapaljenje u prvim godinama najbrže oštećuje zglobove, zato je rano lečenje toliko važno.
+= The course of rheumatoid arthritis varies from person to person. In some it is mild with occasional flares, while in others it is more active and needs stronger medicines. Without treatment, inflammation damages the joints fastest in the first years, which is why early treatment matters so much.
+li: rana faza: bol, otok i ukočenost bez trajnih promena na zglobovima; lečenje tada daje najbolje rezultate
+= early phase: pain, swelling and stiffness without permanent joint changes; treatment at this stage gives the best results
+li: aktivna bolest: zapaljenje traje i počinje da razgrađuje hrskavicu i kost, što se vidi na ultrazvuku i rendgenu
+= active disease: inflammation persists and begins to break down cartilage and bone, which shows on ultrasound and X-ray
+li: remisija: uz dobro lečenje zapaljenje se smiruje, tegobe nestaju, a oštećenja se ne šire
+= remission: with good treatment the inflammation settles, symptoms disappear and damage does not spread
+li: pogoršanja (napadi): povremeni periodi pojačanog bola i otoka, često posle infekcije, stresa ili prekida lekova
+= flares: occasional periods of increased pain and swelling, often after an infection, stress or stopping medicines
+p: Danas većina obolelih koji se leče na vreme i redovno uzimaju lekove ne dobija teže deformacije zglobova. Cilj nije samo manje bola, već život u kome bolest ne određuje šta možete da radite.
+= Today most people who are treated early and take their medicines regularly do not develop severe joint deformities. The goal is not just less pain, but a life in which the disease does not decide what you can do.
 
 ## uzroci | Uzroci i faktori rizika | Causes and risk factors
 p: Tačan uzrok RA nije poznat. Bolest nastaje kada se kod osobe sa naslednom sklonošću poklopi više okidača iz okoline. RA nije zarazan i ne nastaje zbog nečega što je osoba pogrešno uradila.
@@ -33,6 +54,7 @@ li: izloženost silicijumskoj prašini na radnom mestu
 = exposure to silica dust at work
 
 ## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+slika: ra-jutro
 p: RA najčešće počinje postepeno, tokom nekoliko nedelja ili meseci. Ređe se javlja naglo, sa jakim bolovima i otokom više zglobova odjednom.
 = RA usually begins gradually, over several weeks or months. Less often it starts suddenly, with severe pain and swelling in several joints at once.
 li: bol, otok i toplota u više zglobova, često u istim zglobovima na obe strane tela
@@ -50,7 +72,26 @@ li: kasnije mogu da se jave čvorići ispod kože, suvoća očiju i usta, kratak
 p: Ako otok zglobova traje duže od 6 nedelja, javite se izabranom lekaru i tražite uput za reumatologa. Prva 3 do 6 meseci bolesti su takozvani „prozor mogućnosti“: lečenje započeto tada najbolje sprečava trajna oštećenja.
 = If joint swelling lasts longer than 6 weeks, see your GP and ask for a referral to a rheumatologist. The first 3 to 6 months of the disease are the so-called "window of opportunity": treatment started then is best at preventing permanent damage.
 
+## van-zglobova | Kada RA zahvati i druge organe | When RA affects other organs | dodatak
+p: Pošto je RA sistemska bolest, zapaljenje može da zahvati i organe van zglobova. To se češće dešava kod dugotrajne, aktivne bolesti, kod pušača i kod osoba sa visokim vrednostima reumatoidnog faktora ili anti-CCP antitela.
+= Because RA is a systemic disease, inflammation can also affect organs outside the joints. This is more common in long-standing, active disease, in smokers and in people with high levels of rheumatoid factor or anti-CCP antibodies.
+li: pluća: zapaljenje plućnog tkiva ili maramice; javlja se kao suv kašalj i kratak dah pri naporu
+= lungs: inflammation of lung tissue or the lining of the lungs; it shows up as a dry cough and shortness of breath on exertion
+li: oči i usta: suvoća (sekundarni Šegrenov sindrom), ređe zapaljenje beonjače sa crvenilom i bolom
+= eyes and mouth: dryness (secondary Sjögren's syndrome), less often inflammation of the white of the eye with redness and pain
+li: srce i krvni sudovi: veći rizik od srčanog i moždanog udara, zbog čega je važno kontrolisati pritisak, holesterol i šećer
+= heart and blood vessels: a higher risk of heart attack and stroke, so it is important to control blood pressure, cholesterol and sugar
+li: krv: blaga anemija je česta kod aktivne bolesti i obično se popravi kada se zapaljenje smiri
+= blood: mild anaemia is common in active disease and usually improves when the inflammation settles
+li: kosti: zapaljenje, manje kretanja i kortikosteroidi povećavaju rizik od osteoporoze
+= bones: inflammation, less movement and corticosteroids increase the risk of osteoporosis
+li: nervi: pritisak otečenih tetiva na nerv u ručju (sindrom karpalnog tunela) izaziva trnjenje prstiju
+= nerves: pressure from swollen tendons on the nerve in the wrist (carpal tunnel syndrome) causes tingling in the fingers
+p: Ako primetite novi kašalj, kratak dah, crveno oko ili trnjenje, recite to reumatologu na sledećoj kontroli, ili ranije ako se tegobe pogoršavaju.
+= If you notice a new cough, shortness of breath, a red eye or tingling, tell your rheumatologist at the next check-up, or sooner if the symptoms get worse.
+
 ## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+slika: ra-analize
 p: Ne postoji jedan test koji sam za sebe potvrđuje RA. Reumatolog dijagnozu postavlja na osnovu pregleda zglobova, tegoba koje opišete i rezultata analiza.
 = There is no single test that confirms RA on its own. A rheumatologist makes the diagnosis based on a joint examination, the symptoms you describe and test results.
 li: analize krvi na zapaljenje: sedimentacija (SE) i C-reaktivni protein (CRP)
@@ -66,7 +107,22 @@ li: krvna slika, funkcija jetre i bubrega, pre početka terapije
 p: Aktivnost bolesti se prati pomoću skora, najčešće DAS28, koji objedinjuje broj bolnih i otečenih zglobova, nalaz zapaljenja i procenu samog pacijenta.
 = Disease activity is tracked with a score, most often DAS28, which combines the number of tender and swollen joints, inflammation tests and the patient's own assessment.
 
+## pracenje | Kontrole i praćenje bolesti | Check-ups and monitoring | dodatak
+p: Na početku lečenja i pri svakoj promeni terapije kontrole su česte, na 1 do 3 meseca, dok se ne postigne cilj. Kada je bolest mirna, kontrole se proređuju na 3 do 6 meseci.
+= At the start of treatment and with every change in therapy, check-ups are frequent, every 1 to 3 months, until the goal is reached. When the disease is calm, check-ups are spaced out to every 3 to 6 months.
+li: DAS28: zbir koji uzima u obzir 28 zglobova, nalaz zapaljenja i vašu procenu; ispod 2,6 znači remisiju, a ispod 3,2 nisku aktivnost
+= DAS28: a score that takes into account 28 joints, the inflammation test and your own assessment; below 2.6 means remission and below 3.2 low activity
+li: analize krvi tokom lečenja metotreksatom ili drugim lekovima: krvna slika, jetrine probe i kreatinin, u početku češće, kasnije na oko 3 meseca
+= blood tests during treatment with methotrexate or other medicines: blood count, liver tests and creatinine, more often at first and later about every 3 months
+li: rendgen šaka i stopala na 1 do 2 godine u prvim godinama bolesti
+= X-rays of the hands and feet every 1 to 2 years in the early years of the disease
+li: provera gustine kostiju, krvnog pritiska, holesterola i šećera
+= checks of bone density, blood pressure, cholesterol and sugar
+p: Pre kontrole zapišite koji su zglobovi bili otečeni, koliko je trajala jutarnja ukočenost i da li ste imali nuspojave. Fotografija otečenog zgloba na telefonu može mnogo pomoći ako otok prođe do pregleda.
+= Before a check-up, write down which joints were swollen, how long morning stiffness lasted and whether you had side effects. A photo of a swollen joint on your phone can help a lot if the swelling has gone down by the time of the appointment.
+
 ## lecenje | Kako se leči | How it is treated
+slika: ra-lekovi
 p: Cilj lečenja je remisija, odnosno stanje bez aktivne bolesti, ili bar niska aktivnost bolesti. Danas je to ostvarivo kod većine obolelih. Lečenje vodi reumatolog i obično uključuje više vrsta lekova i mera.
 = The goal of treatment is remission, meaning no active disease, or at least low disease activity. Today this is achievable for most people. Treatment is led by a rheumatologist and usually combines several kinds of medicines and measures.
 li: lekovi koji menjaju tok bolesti (konvencionalni DMARD): metotreksat je osnovni lek, a koriste se i leflunomid, sulfasalazin i hidroksihlorohin
@@ -88,7 +144,39 @@ p: Lekovi koji smanjuju aktivnost imunskog sistema zahtevaju redovne kontrole kr
 p: Pregled lekova, uključujući biološke lekove kao što je etanercept (<span data-notr>Enbrel</span>), nalazi se na stranici <a href="lekovi.html">Lekovi i terapije</a>.
 = An overview of medicines, including biologics such as etanercept (<span data-notr>Enbrel</span>), is on the <a href="lekovi.html">Medicines and treatments</a> page.
 
+## lekovi | Lekovi detaljnije | More about medicines | dodatak
+p: Metotreksat je osnovni lek za RA i kod mnogih je dovoljan sam ili u kombinaciji sa drugim klasičnim lekovima. Uzima se jednom nedeljno, u tableti ili injekciji, uz folnu kiselinu koja smanjuje nuspojave. Pun efekat se vidi posle 2 do 3 meseca.
+= Methotrexate is the core medicine for RA and for many people it is enough on its own or combined with other conventional medicines. It is taken once a week, as a tablet or injection, with folic acid, which reduces side effects. The full effect shows after 2 to 3 months.
+li: metotreksat se uzima jednom nedeljno, nikada svakog dana; zapišite dan u kalendar
+= methotrexate is taken once a week, never every day; mark the day in your calendar
+li: alkohol opterećuje jetru zajedno sa metotreksatom, pa ga svedite na minimum
+= alcohol strains the liver together with methotrexate, so keep it to a minimum
+li: kortikosteroidi brzo smiruju zapaljenje, ali se zbog dugoročnih štetnih efekata koriste u najmanjoj dozi i što kraće
+= corticosteroids calm inflammation quickly, but because of long-term harmful effects they are used at the lowest dose and for as short a time as possible
+li: biološki i ciljani lekovi uvode se kada klasični lekovi posle 3 do 6 meseci ne dovedu do cilja
+= biologic and targeted medicines are added when conventional medicines have not reached the goal after 3 to 6 months
+li: pre početka biološke terapije proveravaju se tuberkuloza i hepatitis i obnavljaju vakcine
+= before biologic therapy starts, tuberculosis and hepatitis are checked and vaccinations are updated
+p: Ako dobijete infekciju sa temperaturom, javite se lekaru; često se lek privremeno preskače dok infekcija ne prođe. Lekove nikada ne prekidajte sami, jer prekid često izaziva pogoršanje.
+= If you get an infection with a fever, contact your doctor; the medicine is often skipped temporarily until the infection clears. Never stop medicines on your own, because stopping often causes a flare.
+
+## vezbe | Vežbe i zaštita zglobova | Exercise and joint protection | dodatak
+slika: ra-vezbe
+p: Redovno kretanje smanjuje bol i umor, čuva pokretljivost i snagu i štiti srce. Najbolje je kombinovati vežbe pokretljivosti, snage i aerobnu aktivnost, prilagođene stanju zglobova.
+= Regular movement reduces pain and fatigue, preserves mobility and strength and protects the heart. It is best to combine mobility, strength and aerobic exercise, adapted to the state of your joints.
+li: svakog jutra pokrenite zglobove šaka, ručja, laktova, ramena, kolena i stopala kroz ceo obim pokreta
+= every morning move the joints of your hands, wrists, elbows, shoulders, knees and feet through their full range
+li: dva do tri puta nedeljno radite vežbe snage sa elastičnom trakom ili lakim tegovima
+= two to three times a week do strength exercises with an elastic band or light weights
+li: šetnja, plivanje, vežbe u vodi i vožnja sobnog bicikla blagi su za zglobove
+= walking, swimming, water exercise and riding an exercise bike are gentle on the joints
+li: tokom pogoršanja smanjite napor i radite samo lagane pokrete, ali ne prestajte potpuno
+= during a flare reduce the effort and do only gentle movements, but do not stop completely
+p: Zaštita zglobova znači da veće i jače zglobove koristite umesto malih: teret nosite na podlaktici, a ne u prstima, vrata otvarajte ramenom, a koristite i pomagala sa debljim drškama. Radni terapeut može da vam savetuje udlage i pomagala za kuću i posao.
+= Joint protection means using larger, stronger joints instead of small ones: carry loads on your forearm rather than in your fingers, push doors open with your shoulder and use aids with thicker handles. An occupational therapist can advise you on splints and aids for home and work.
+
 ## zivot | Život sa bolešću | Living with the disease
+slika: ra-setnja
 p: Mnogi ljudi sa RA rade, putuju, bave se sportom i imaju porodicu. Uz lekove, svakodnevne navike imaju veliki uticaj na tok bolesti.
 = Many people with RA work, travel, play sport and have families. Alongside medicines, daily habits have a big influence on the course of the disease.
 li: kretanje: redovne vežbe istezanja, snage i aerobne aktivnosti (šetnja, plivanje, vožnja bicikla) čuvaju pokretljivost i smanjuju umor; u fazi pogoršanja vežba se blaže, ali se ne prestaje potpuno
@@ -107,6 +195,82 @@ li: psiha: umor, bol i neizvesnost mogu da iscrpe; razgovor sa helperom ili psih
 = mental health: fatigue, pain and uncertainty can be exhausting; talking to a helper or psychologist really helps
 p: Za pitanja o radnoj sposobnosti, invalidnosti i pravima iz zdravstvenog osiguranja pogledajte <a href="podrska.html#prava">prava pacijenata</a>.
 = For questions about work capacity, disability and health insurance rights, see <a href="podrska.html#prava">patients' rights</a>.
+
+## bol-umor | Umor, bol i raspoloženje | Fatigue, pain and mood | dodatak
+p: Umor je kod RA čest i može da bude teži od bola. Nastaje zbog zapaljenja, slabokrvnosti, lošeg sna i brige. Kada se bolest smiri, i umor se obično smanji, a pomažu i redovno kretanje i dobar raspored obaveza.
+= Fatigue is common in RA and can be harder to bear than pain. It is caused by inflammation, anaemia, poor sleep and worry. When the disease settles, fatigue usually lessens too, and regular movement and a good daily plan also help.
+li: planirajte teže poslove za doba dana kada se osećate najbolje
+= plan harder tasks for the time of day when you feel best
+li: pravite kratke pauze pre nego što se iscrpite
+= take short breaks before you are exhausted
+li: toplota opušta ukočene zglobove, a hladne obloge smiruju otečen i topao zglob
+= heat relaxes stiff joints, while cold packs soothe a swollen, warm joint
+li: ako ste duže vreme bezvoljni ili napeti, recite to lekaru; depresija je kod hroničnih bolesti česta i leči se
+= if you have felt low or tense for a long time, tell your doctor; depression is common in chronic illness and can be treated
+p: Razgovor sa osobom koja i sama živi sa RA, na primer sa helperom ORS-a, često pomaže da se lakše nosite sa bolešću.
+= Talking to someone who also lives with RA, for example an ORS helper, often makes it easier to cope with the disease.
+
+## porodica | Posao, trudnoća i porodica | Work, pregnancy and family | dodatak
+p: Većina ljudi sa RA nastavlja da radi. Ako vam posao otežava bolest, razgovarajte sa poslodavcem o prilagođavanju radnog mesta, kliznom radnom vremenu ili pomagalima. Više o tome pročitajte u <a href="posao-prirucnik.html">priručniku o radu sa reumatskom bolešću</a>.
+= Most people with RA keep working. If the disease makes your job harder, talk to your employer about adapting the workplace, flexible hours or aids. Read more in the <a href="posao-prirucnik.html">handbook on working with a rheumatic disease</a>.
+p: RA ne sprečava trudnoću. Kod mnogih žena bolest se tokom trudnoće smiri, a posle porođaja može da se pogorša. Trudnoću planirajte sa reumatologom, jer se metotreksat i leflunomid moraju prekinuti mesecima pre začeća, dok se neki drugi lekovi mogu nastaviti.
+= RA does not prevent pregnancy. In many women the disease calms down during pregnancy and may flare after the birth. Plan pregnancy with your rheumatologist, because methotrexate and leflunomide must be stopped months before conception, while some other medicines can be continued.
+li: i muškarci koji planiraju potomstvo treba da pitaju lekara o svojim lekovima
+= men planning to have children should also ask their doctor about their medicines
+li: dojenje je moguće uz mnoge lekove, ali o tome treba razgovarati sa lekarom pre porođaja
+= breastfeeding is possible with many medicines, but this should be discussed with the doctor before the birth
+li: deca obolelih imaju nešto veći rizik od RA, ali ga većina nikada ne dobije
+= children of people with RA have a slightly higher risk of RA, but most never develop it
+
+## mitovi | Mitovi i činjenice | Myths and facts | dodatak
+mit: „RA je bolest starih ljudi.“ | RA najčešće počinje između 30. i 60. godine, a može da se javi i kod dece i mladih.
+= "RA is a disease of old people." | RA most often starts between 30 and 60, and it can also occur in children and young people.
+mit: „Ako me ne boli, mogu da prestanem sa lekovima.“ | Odsustvo bola često znači da lekovi deluju. Prekid bez dogovora sa lekarom često dovodi do pogoršanja.
+= "If it doesn't hurt, I can stop my medicines." | No pain often means the medicines are working. Stopping without agreeing it with your doctor often leads to a flare.
+mit: „Vežbanje šteti zglobovima.“ | Pravilno vežbanje smanjuje bol i čuva zglobove. Štetno je samo preterano opterećenje tokom pogoršanja.
+= "Exercise damages the joints." | The right exercise reduces pain and protects the joints. Only overloading during a flare is harmful.
+mit: „Posebna dijeta može da izleči RA.“ | Nijedna dijeta ne leči RA. Zdrava ishrana pomaže opštem zdravlju, ali ne zamenjuje lekove.
+= "A special diet can cure RA." | No diet cures RA. Healthy eating helps your general health, but does not replace medicines.
+mit: „Metotreksat je lek za rak i previše je opasan.“ | U RA se koriste mnogo manje doze nego kod raka. Uz redovne kontrole to je jedan od najbolje proučenih i najsigurnijih lekova za RA.
+= "Methotrexate is a cancer drug and too dangerous." | Much lower doses are used in RA than in cancer. With regular check-ups it is one of the best-studied and safest medicines for RA.
+
+## pitanja-lekaru | Pitanja koja možete postaviti lekaru | Questions you can ask your doctor | dodatak
+li: Koliko je moja bolest sada aktivna i koji je cilj lečenja?
+= How active is my disease now and what is the goal of treatment?
+li: Kada ćemo znati da li lek deluje i šta ako ne deluje?
+= When will we know whether the medicine is working, and what if it isn't?
+li: Koje analize treba da radim i koliko često?
+= Which tests do I need and how often?
+li: Šta da radim ako dobijem infekciju ili pogoršanje?
+= What should I do if I get an infection or a flare?
+li: Koje vakcine treba da primim?
+= Which vaccines should I have?
+li: Kako lekovi utiču na trudnoću, dojenje ili alkohol?
+= How do my medicines affect pregnancy, breastfeeding or alcohol?
+li: Da li mi treba fizioterapeut ili radni terapeut?
+= Do I need a physiotherapist or an occupational therapist?
+
+## koraci | Deset koraka za svaki dan | Ten steps for every day | dodatak
+ol: Uzimajte lekove redovno i tačno kako je propisano.
+= Take your medicines regularly and exactly as prescribed.
+ol: Ne pušite.
+= Do not smoke.
+ol: Krećite se svakog dana, makar i kratko.
+= Move every day, even if only briefly.
+ol: Štitite male zglobove i koristite pomagala.
+= Protect your small joints and use aids.
+ol: Idite redovno na kontrole i analize.
+= Go to your check-ups and tests regularly.
+ol: Vodite beleške o otoku, ukočenosti i nuspojavama.
+= Keep notes about swelling, stiffness and side effects.
+ol: Hranite se raznovrsno i održavajte zdravu težinu.
+= Eat a varied diet and keep a healthy weight.
+ol: Pazite na srce: pritisak, holesterol i šećer.
+= Look after your heart: blood pressure, cholesterol and sugar.
+ol: Primite preporučene vakcine.
+= Have the recommended vaccines.
+ol: Potražite podršku: helperi i grupe ORS-a su tu za vas.
+= Seek support: ORS helpers and groups are there for you.
 
 ## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
 li: visoka temperatura, drhtavica ili znaci ozbiljne infekcije dok uzimate imunosupresivne ili biološke lekove
@@ -145,7 +309,14 @@ link: https://www.eular.org/ | EULAR | EULAR | Evropska alijansa udruženja za r
 link: lekovi.html | Lekovi i terapije | Medicines and treatments | Metotreksat, biološki i ciljani lekovi na jednom mestu | Methotrexate, biologic and targeted medicines in one place
 
 == lupus
+pregled: sta-je | Šta je lupus | What is lupus | Autoimuna bolest sa mnogo lica | An autoimmune disease with many faces | lup-priroda
+pregled: simptomi | Simptomi i organi | Symptoms and organs | Koža, zglobovi, bubrezi, krv | Skin, joints, kidneys, blood | lup-umor
+pregled: dijagnoza | Dijagnoza i kontrole | Diagnosis and check-ups | Antitela, urin i redovne analize | Antibodies, urine and regular tests | lup-analize
+pregled: lecenje | Lečenje | Treatment | Hidroksihlorohin, kortikosteroidi i drugi lekovi | Hydroxychloroquine, corticosteroids and other medicines | lup-lekovi
+pregled: zivot | Zaštita od sunca | Sun protection | Krema, odeća i navike tokom cele godine | Sunscreen, clothing and habits all year round | lup-sunce
+pregled: porodica | Trudnoća i porodica | Pregnancy and family | Planiranje trudnoće i kontracepcija | Planning pregnancy and contraception | lup-lekar
 ## sta-je | Šta je lupus? | What is lupus?
+slika: lup-priroda
 p: Sistemski eritemski lupus (SLE) je hronična autoimuna bolest. Imunski sistem stvara antitela protiv sopstvenih ćelija i tkiva, pa zapaljenje može da zahvati kožu, zglobove, bubrege, krvne ćelije, srce, pluća ili nervni sistem.
 = Systemic lupus erythematosus (SLE) is a chronic autoimmune disease. The immune system produces antibodies against the body's own cells and tissues, so inflammation can affect the skin, joints, kidneys, blood cells, heart, lungs or nervous system.
 p: Bolest se smenjuje kroz periode pogoršanja (relapsa) i smirivanja (remisije). Kod dve osobe sa lupusom bolest može da izgleda potpuno različito, pa se kaže da lupus ima „hiljadu lica“.
@@ -170,6 +341,7 @@ li: pušenje, koje pogoršava kožne promene i smanjuje dejstvo hidroksihlorohin
 = smoking, which worsens skin symptoms and reduces the effect of hydroxychloroquine
 
 ## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+slika: lup-umor
 p: Simptomi se javljaju postepeno i mogu da se menjaju tokom vremena, zbog čega se dijagnoza često postavlja kasno.
 = Symptoms appear gradually and may change over time, which is why diagnosis is often delayed.
 li: izražen umor koji ne prolazi odmorom i povremeno povišena temperatura
@@ -191,7 +363,26 @@ li: promene u krvnoj slici: malokrvnost, nizak broj belih krvnih zrnaca ili trom
 p: Zahvatanje bubrega (lupusni nefritis) u početku često nema nikakve tegobe, pa su redovne analize urina veoma važne.
 = Kidney involvement (lupus nephritis) often causes no symptoms at first, so regular urine tests are very important.
 
+## organi | Kako lupus zahvata organe | How lupus affects the organs | dodatak
+p: Lupus može da zahvati skoro svaki organ, ali retko sve odjednom. Kod većine obolelih bolest se ispoljava na koži, zglobovima i krvi, dok kod dela zahvata i bubrege, srce, pluća ili nervni sistem. Zato se lečenje uvek prilagođava osobi.
+= Lupus can affect almost any organ, but rarely all at once. In most people it shows up in the skin, joints and blood, while in some it also affects the kidneys, heart, lungs or nervous system. That is why treatment is always tailored to the person.
+li: koža: osip u obliku leptira, okrugle ljuspaste promene (diskoidni lupus) i osetljivost na sunce
+= skin: a butterfly-shaped rash, round scaly patches (discoid lupus) and sensitivity to sunlight
+li: zglobovi: bol i otok, obično bez razaranja zglobova kakvo se viđa kod reumatoidnog artritisa
+= joints: pain and swelling, usually without the joint destruction seen in rheumatoid arthritis
+li: bubrezi: lupusni nefritis zahvata deo obolelih i u početku obično nema tegoba; otkriva se analizom urina
+= kidneys: lupus nephritis affects some people and usually has no symptoms at first; it is found by urine tests
+li: srce i pluća: zapaljenje srčane kese ili plućne maramice sa bolom pri dubokom udahu
+= heart and lungs: inflammation of the heart sac or the lining of the lungs, with pain on deep breathing
+li: krv: smanjen broj crvenih ili belih krvnih zrnaca ili trombocita, i sklonost trombozi kod antifosfolipidnih antitela
+= blood: low red or white blood cell or platelet counts, and a tendency to blood clots with antiphospholipid antibodies
+li: nervni sistem: glavobolja, teškoće sa pamćenjem i koncentracijom, ređe napadi
+= nervous system: headache, problems with memory and concentration, less often seizures
+p: Mnogi oboleli kažu da je najteže to što bolest često „ne vidi“ okolina. Umor i bol su stvarni, iako se spolja ne primećuju.
+= Many people say the hardest part is that others often "can't see" the disease. Fatigue and pain are real even though they are not visible from the outside.
+
 ## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+slika: lup-analize
 p: Dijagnozu postavlja reumatolog na osnovu kombinacije simptoma, pregleda i laboratorijskih nalaza. Ne postoji jedan test koji sam potvrđuje lupus.
 = A rheumatologist makes the diagnosis from a combination of symptoms, examination and laboratory results. No single test confirms lupus on its own.
 li: antinuklearna antitela (ANA): pozitivna su kod gotovo svih obolelih, ali i kod mnogih zdravih ljudi, pa sama nisu dovoljna
@@ -207,7 +398,24 @@ li: antifosfolipidna antitela, koja povećavaju sklonost trombozi i spontanim po
 li: po potrebi biopsija bubrega ili kože
 = kidney or skin biopsy when needed
 
+## pracenje | Kontrole i praćenje bolesti | Check-ups and monitoring | dodatak
+p: Lupus se prati redovnim kontrolama i onda kada se osećate dobro, jer se pogoršanje u bubrezima ili krvi često otkrije u analizama pre nego što se pojave tegobe. Kontrole su obično na 3 do 6 meseci, a češće kada je bolest aktivna.
+= Lupus is monitored with regular check-ups even when you feel well, because a flare in the kidneys or blood is often found in tests before any symptoms appear. Check-ups are usually every 3 to 6 months, and more often when the disease is active.
+li: krvna slika, sedimentacija, funkcija bubrega i jetre
+= blood count, sedimentation rate, kidney and liver function
+li: analiza urina i proteini u urinu, na svakoj kontroli
+= urine test and protein in the urine at every check-up
+li: anti-dsDNK antitela i komplement C3 i C4, kao pokazatelji aktivnosti
+= anti-dsDNA antibodies and complement C3 and C4 as markers of activity
+li: krvni pritisak, holesterol i šećer, zbog zaštite srca
+= blood pressure, cholesterol and sugar, to protect the heart
+li: pregled kod oftalmologa jednom godišnje tokom lečenja hidroksihlorohinom, posle prvih 5 godina ili ranije kod rizika
+= an eye examination once a year during treatment with hydroxychloroquine, after the first 5 years or sooner if there are risk factors
+p: Vodite beleške o umoru, osipu, bolovima i temperaturi. Ako primetite penušav urin ili otok nogu, javite se lekaru ne čekajući sledeću kontrolu.
+= Keep notes about fatigue, rashes, pain and temperature. If you notice foamy urine or swollen legs, contact your doctor without waiting for the next check-up.
+
 ## lecenje | Kako se leči | How it is treated
+slika: lup-lekovi
 p: Lečenje se prilagođava organima koji su zahvaćeni i aktivnosti bolesti. Cilj je remisija ili najniža moguća aktivnost bolesti uz što manje kortikosteroida.
 = Treatment is tailored to the organs involved and to disease activity. The goal is remission or the lowest possible disease activity with as little corticosteroid as possible.
 li: hidroksihlorohin: osnovni lek koji se preporučuje gotovo svim obolelima; smanjuje broj pogoršanja i štiti organe; zahteva redovan pregled kod oftalmologa
@@ -225,7 +433,24 @@ p: Redovne kontrole krvi, urina i krvnog pritiska pomažu da se pogoršanje otkr
 p: Više o lekovima na stranici <a href="lekovi.html">Lekovi i terapije</a>.
 = More about medicines on the <a href="lekovi.html">Medicines and treatments</a> page.
 
+## lekovi | Lekovi detaljnije | More about medicines | dodatak
+p: Hidroksihlorohin je osnova lečenja lupusa i preporučuje se skoro svima, čak i kada je bolest mirna. Smanjuje broj pogoršanja, štiti bubrege i krvne sudove i produžava život. Deluje postepeno, pun efekat se vidi posle 2 do 3 meseca.
+= Hydroxychloroquine is the foundation of lupus treatment and is recommended for almost everyone, even when the disease is calm. It reduces flares, protects the kidneys and blood vessels and prolongs life. It works gradually, with the full effect after 2 to 3 months.
+li: uzimajte hidroksihlorohin redovno, svakog dana; najčešće se dobro podnosi
+= take hydroxychloroquine regularly every day; it is usually well tolerated
+li: kortikosteroidi se daju u najmanjoj dozi koja smiruje bolest; cilj je da doza vremenom bude 5 mg prednizona dnevno ili manje, ili da se potpuno ukinu
+= corticosteroids are given at the lowest dose that controls the disease; the aim is to reach 5 mg of prednisone a day or less over time, or to stop them completely
+li: kortikosteroide nikada ne prekidajte naglo, jer telo mora postepeno da se navikne
+= never stop corticosteroids suddenly, because the body needs to adjust gradually
+li: imunosupresivni i biološki lekovi omogućavaju da se smanji doza kortikosteroida i štite bubrege
+= immunosuppressive and biologic medicines make it possible to lower the corticosteroid dose and protect the kidneys
+li: uz kortikosteroide lekar često propisuje kalcijum i vitamin D radi zaštite kostiju
+= with corticosteroids the doctor often prescribes calcium and vitamin D to protect the bones
+p: Pre svakog novog leka, uključujući biljne preparate, posavetujte se sa reumatologom. Neki lekovi i dodaci mogu da izazovu pogoršanje lupusa ili da utiču na terapiju.
+= Before any new medicine, including herbal products, ask your rheumatologist. Some medicines and supplements can trigger a lupus flare or interfere with treatment.
+
 ## zivot | Život sa bolešću | Living with the disease
+slika: lup-sunce
 li: zaštita od sunca tokom cele godine: krema sa faktorom 50, šešir i odeća dugih rukava, izbegavanje sunca između 11 i 16 časova
 = sun protection all year round: SPF 50 sunscreen, a hat and long sleeves, avoiding the sun between 11 and 16 hours
 li: dovoljno sna i planiranje dana tako da se smenjuju aktivnost i odmor
@@ -240,6 +465,85 @@ li: trudnoća je moguća, ali se planira kada je bolest mirna najmanje 6 meseci 
 = pregnancy is possible, but should be planned when the disease has been quiet for at least 6 months and on medicines that are safe in pregnancy
 li: kontracepcija sa estrogenom se izbegava kod pozitivnih antifosfolipidnih antitela
 = contraception containing oestrogen is avoided if antiphospholipid antibodies are positive
+
+## umor | Umor, bol i raspoloženje | Fatigue, pain and mood | dodatak
+p: Umor je jedna od najčešćih i najtežih tegoba kod lupusa. Ne prolazi uvek kada se bolest smiri, pa je važno naučiti kako da rasporedite snagu tokom dana.
+= Fatigue is one of the most common and most difficult symptoms of lupus. It does not always go away when the disease calms down, so it is important to learn how to spread your energy over the day.
+li: smenjujte aktivnost i odmor i planirajte važnije obaveze za doba dana kada imate najviše snage
+= alternate activity and rest, and plan important tasks for the time of day when you have most energy
+li: umerena, redovna aktivnost kao što su šetnja ili plivanje dugoročno smanjuje umor
+= moderate, regular activity such as walking or swimming reduces fatigue in the long term
+li: proverite sa lekarom da li umor pojačavaju slabokrvnost, štitna žlezda ili manjak vitamina D
+= check with your doctor whether anaemia, the thyroid or a lack of vitamin D is making the fatigue worse
+li: briga, tuga i teškoće sa koncentracijom česte su kod lupusa i mogu da se leče
+= worry, low mood and difficulty concentrating are common in lupus and can be treated
+p: Razgovor sa drugim obolelima često pomaže. Helperi ORS-a i grupe podrške mogu da podele iskustva o tome kako se nose sa svakodnevicom.
+= Talking to others with the disease often helps. ORS helpers and support groups can share how they manage everyday life.
+
+## porodica | Trudnoća i porodica | Pregnancy and family | dodatak
+slika: lup-lekar
+p: Većina žena sa lupusom može da ima zdravu trudnoću ako je dobro planirana. Najbolje je da bolest bude mirna najmanje 6 meseci pre začeća i da se lekovi prilagode trudnoći.
+= Most women with lupus can have a healthy pregnancy if it is well planned. Ideally the disease should be calm for at least 6 months before conception, and medicines should be adjusted for pregnancy.
+li: hidroksihlorohin se nastavlja tokom trudnoće, jer smanjuje rizik od pogoršanja
+= hydroxychloroquine is continued during pregnancy because it reduces the risk of flares
+li: mikofenolat, metotreksat i ciklofosfamid moraju da se prekinu pre začeća
+= mycophenolate, methotrexate and cyclophosphamide must be stopped before conception
+li: kod antifosfolipidnih antitela lekar često propisuje aspirin u maloj dozi ili heparin
+= with antiphospholipid antibodies the doctor often prescribes low-dose aspirin or heparin
+li: kod anti-Ro antitela prati se srčani ritam bebe tokom trudnoće
+= with anti-Ro antibodies the baby's heart rhythm is monitored during pregnancy
+li: trudnoću vode zajedno reumatolog i ginekolog, uz češće kontrole
+= the pregnancy is managed jointly by a rheumatologist and a gynaecologist, with more frequent check-ups
+p: Pouzdana kontracepcija važna je dok se uzimaju lekovi koji nisu bezbedni u trudnoći. O izboru metode razgovarajte sa ginekologom i reumatologom.
+= Reliable contraception is important while taking medicines that are not safe in pregnancy. Discuss the choice of method with your gynaecologist and rheumatologist.
+
+## mitovi | Mitovi i činjenice | Myths and facts | dodatak
+mit: „Lupus je zarazan.“ | Lupus nije zarazan i ne može se preneti na druge ljude.
+= "Lupus is contagious." | Lupus is not contagious and cannot be passed on to other people.
+mit: „Lupus je uvek smrtonosan.“ | Uz savremeno lečenje većina obolelih živi dug i ispunjen život.
+= "Lupus is always fatal." | With modern treatment most people live a long and full life.
+mit: „Ako se osećam dobro, ne trebaju mi kontrole.“ | Pogoršanje u bubrezima ili krvi često se vidi u analizama pre nego što se pojave tegobe.
+= "If I feel well, I don't need check-ups." | A flare in the kidneys or blood often shows in tests before any symptoms appear.
+mit: „Sa lupusom ne mogu da imam decu.“ | Uz planiranje i praćenje većina žena sa lupusom ima zdravu trudnoću.
+= "I can't have children with lupus." | With planning and monitoring most women with lupus have a healthy pregnancy.
+mit: „Malo sunca ne može da škodi.“ | I kratko izlaganje suncu može da izazove osip ili pogoršanje bolesti, pa je zaštita važna tokom cele godine.
+= "A little sun can't hurt." | Even short sun exposure can trigger a rash or a flare, so protection matters all year round.
+
+## pitanja-lekaru | Pitanja koja možete postaviti lekaru | Questions you can ask your doctor | dodatak
+li: Koji organi su kod mene zahvaćeni i koliko je bolest aktivna?
+= Which organs are affected in my case and how active is the disease?
+li: Koje analize treba da radim i koliko često?
+= Which tests do I need and how often?
+li: Kako i kada ćemo smanjivati dozu kortikosteroida?
+= How and when will we reduce the corticosteroid dose?
+li: Koji su znaci pogoršanja na koje treba da obratim pažnju?
+= What are the signs of a flare that I should watch for?
+li: Koje vakcine smem da primim?
+= Which vaccines can I have?
+li: Kada je bezbedno planirati trudnoću i koja kontracepcija je za mene?
+= When is it safe to plan a pregnancy and which contraception is right for me?
+
+## koraci | Deset koraka za svaki dan | Ten steps for every day | dodatak
+ol: Uzimajte hidroksihlorohin i druge lekove redovno.
+= Take hydroxychloroquine and your other medicines regularly.
+ol: Štitite se od sunca tokom cele godine.
+= Protect yourself from the sun all year round.
+ol: Ne pušite.
+= Do not smoke.
+ol: Idite na kontrole i analize i kada se osećate dobro.
+= Go to check-ups and tests even when you feel well.
+ol: Pratite krvni pritisak i izgled urina.
+= Keep an eye on your blood pressure and your urine.
+ol: Smenjujte aktivnost i odmor.
+= Alternate activity and rest.
+ol: Krećite se umereno, ali redovno.
+= Exercise moderately but regularly.
+ol: Hranite se zdravo, sa malo soli.
+= Eat healthily, with little salt.
+ol: Trudnoću planirajte sa lekarom.
+= Plan pregnancy with your doctor.
+ol: Potražite podršku: helperi i grupe ORS-a su tu za vas.
+= Seek support: ORS helpers and groups are there for you.
 
 ## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
 li: visoka temperatura ili znaci infekcije dok uzimate kortikosteroide ili imunosupresive
@@ -274,7 +578,14 @@ link: https://www.eular.org/ | EULAR | EULAR | Evropske preporuke za lečenje lu
 link: lekovi.html | Lekovi i terapije | Medicines and treatments | Hidroksihlorohin, imunosupresivi i biološki lekovi | Hydroxychloroquine, immunosuppressants and biologics
 
 == sistemska-skleroza
+pregled: sta-je | Šta je sklerodermija | What is scleroderma | Bolest kože, krvnih sudova i organa | A disease of the skin, blood vessels and organs | ss-cutanje
+pregled: simptomi | Rejnoov fenomen i simptomi | Raynaud's and symptoms | Prvi znaci i organi koje bolest zahvata | Early signs and the organs it affects | ss-ruke
+pregled: dijagnoza | Dijagnoza i kontrole | Diagnosis and check-ups | Kapilaroskopija, pluća i srce | Capillaroscopy, lungs and heart | ss-pluca
+pregled: lecenje | Lečenje | Treatment | Lekovi za svaki zahvaćeni organ | Medicines for each affected organ | ss-lekar
+pregled: koza | Nega kože i šaka | Skin and hand care | Kreme, ranice i vežbe | Creams, ulcers and exercises | ss-krema
+pregled: vezbe | Vežbe | Exercise | Šake, lice, disanje i kondicija | Hands, face, breathing and fitness | ss-vezbe
 ## sta-je | Šta je sistemska skleroza? | What is systemic sclerosis?
+slika: ss-cutanje
 p: Sistemska skleroza ili sklerodermija je retka hronična autoimuna bolest. U njoj imunski sistem, krvni sudovi i vezivno tkivo zajedno dovode do prekomernog stvaranja kolagena, pa koža i unutrašnji organi postaju zadebljali i kruti.
 = Systemic sclerosis, or scleroderma, is a rare chronic autoimmune disease. In it the immune system, blood vessels and connective tissue together cause excess collagen to be produced, so the skin and internal organs become thickened and stiff.
 p: Postoje 2 glavna oblika. Kod ograničenog (limitiranog) oblika zadebljanje kože zahvata prste, šake, podlaktice i lice, a bolest napreduje sporo. Kod difuznog oblika koža se brzo menja i na trupu i nadlakticama, a unutrašnji organi su češće zahvaćeni u prvim godinama.
@@ -293,6 +604,7 @@ li: bolest je retka u porodicama, ali su autoimune bolesti uopšteno češće ko
 = the disease rarely runs in families, but autoimmune diseases in general are more common among relatives
 
 ## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+slika: ss-ruke
 li: Rejnoov fenomen: prsti na hladnoći ili pri stresu pobele, zatim poplave i pocrvene; često je prvi znak, godinama pre drugih tegoba
 = Raynaud's phenomenon: fingers turn white, then blue and red in the cold or under stress; it is often the first sign, years before other symptoms
 li: otečeni, „naduveni“ prsti, zatim zatezanje i zadebljanje kože prstiju i šaka
@@ -310,7 +622,26 @@ li: bolovi u zglobovima i mišićima, umor
 p: Ako imate Rejnoov fenomen i uz to otečene prste ili zatezanje kože, tražite pregled reumatologa. Rana dijagnoza omogućava da se organi pregledaju i lečenje počne na vreme.
 = If you have Raynaud's phenomenon together with swollen fingers or tight skin, ask to see a rheumatologist. Early diagnosis allows the organs to be checked and treatment to start in time.
 
+## organi | Kako bolest zahvata organe | How the disease affects the organs | dodatak
+p: Kod sistemske skleroze ožiljavanje i suženje krvnih sudova mogu da zahvate i unutrašnje organe. Kod ograničenog oblika to se dešava ređe i kasnije, a kod difuznog češće i u prvim godinama bolesti. Zato se organi redovno pregledaju i kada nema tegoba.
+= In systemic sclerosis, scarring and narrowing of blood vessels can also affect internal organs. In the limited form this happens less often and later, and in the diffuse form more often and in the first years of the disease. That is why the organs are checked regularly even when there are no symptoms.
+li: jednjak i creva: gorušica, otežano gutanje, nadimanje, zatvor ili proliv; zahvaćeni su kod većine obolelih
+= oesophagus and bowel: heartburn, difficulty swallowing, bloating, constipation or diarrhoea; they are affected in most people
+li: pluća: intersticijska bolest pluća (ožiljavanje plućnog tkiva) sa suvim kašljem i kratkim dahom pri naporu
+= lungs: interstitial lung disease (scarring of lung tissue) with a dry cough and shortness of breath on exertion
+li: plućna arterijska hipertenzija: povišen pritisak u krvnim sudovima pluća, koji se otkriva ultrazvukom srca i testovima disanja
+= pulmonary arterial hypertension: raised pressure in the blood vessels of the lungs, found by heart ultrasound and breathing tests
+li: srce: poremećaji ritma i slabost srčanog mišića, ređe
+= heart: rhythm disturbances and weakness of the heart muscle, less often
+li: bubrezi: retka, ali hitna renalna kriza sa naglim skokom krvnog pritiska, češća kod difuznog oblika i uz visoke doze kortikosteroida
+= kidneys: a rare but urgent renal crisis with a sudden rise in blood pressure, more common in the diffuse form and with high doses of corticosteroids
+li: zglobovi i mišići: bol, ukočenost i skraćenje tetiva, zbog kojih prsti teže mogu da se ispruže
+= joints and muscles: pain, stiffness and shortening of tendons, which make it harder to straighten the fingers
+p: Ako imate sistemsku sklerozu, merite krvni pritisak kod kuće, posebno u prvim godinama bolesti, i javite se odmah ako je naglo povišen.
+= If you have systemic sclerosis, measure your blood pressure at home, especially in the first years of the disease, and seek help at once if it rises suddenly.
+
 ## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+slika: ss-pluca
 li: pregled kože i procena njene debljine (modifikovani Rodnanov skor)
 = skin examination and assessment of its thickness (modified Rodnan skin score)
 li: kapilaroskopija: bezbolan pregled kapilara u ležištu nokta pod uvećanjem
@@ -326,7 +657,24 @@ li: kontrola krvnog pritiska i funkcije bubrega
 p: Ovi pregledi se ponavljaju jednom godišnje i kada nema tegoba, jer se promene na plućima i srcu tako otkrivaju na vreme.
 = These tests are repeated once a year even without symptoms, because that is how changes in the lungs and heart are caught early.
 
+## pracenje | Kontrole i praćenje bolesti | Check-ups and monitoring | dodatak
+p: Redovno praćenje je kod sistemske skleroze posebno važno, jer se promene na plućima i srcu najbolje leče kada se otkriju rano. Kontrole su obično na 3 do 6 meseci, a jednom godišnje se rade detaljniji pregledi organa.
+= Regular monitoring is especially important in systemic sclerosis, because lung and heart changes are best treated when found early. Check-ups are usually every 3 to 6 months, with more detailed organ tests once a year.
+li: spirometrija i difuzijski kapacitet pluća (DLCO), jednom godišnje ili češće
+= spirometry and lung diffusing capacity (DLCO), once a year or more often
+li: ultrazvuk srca, radi procene pritiska u plućnoj arteriji
+= heart ultrasound to assess the pressure in the pulmonary artery
+li: CT pluća visoke rezolucije na početku i po potrebi
+= high-resolution lung CT at the start and when needed
+li: krvni pritisak, funkcija bubrega i analiza urina
+= blood pressure, kidney function and urine test
+li: procena debljine kože i stanja ranica na prstima
+= assessment of skin thickness and finger ulcers
+p: Zapišite kada su se pojavile nove tegobe, na primer kratak dah na stepenicama ili teškoće sa gutanjem. Te informacije pomažu lekaru da na vreme uoči promene.
+= Write down when new symptoms appeared, for example shortness of breath on the stairs or difficulty swallowing. This information helps the doctor spot changes in time.
+
 ## lecenje | Kako se leči | How it is treated
+slika: ss-lekar
 p: Lek koji leči samu bolest za sada ne postoji, ali svaki zahvaćeni organ ima delotvornu terapiju. Lečenje vodi reumatolog, često zajedno sa pulmologom, kardiologom, gastroenterologom i dermatologom.
 = There is not yet a medicine that cures the disease itself, but each affected organ has effective treatment. Treatment is led by a rheumatologist, often together with a lung specialist, cardiologist, gastroenterologist and dermatologist.
 li: Rejnoov fenomen i ranice na prstima: blokatori kalcijumskih kanala, a kod težih oblika iloprost, sildenafil ili bosentan
@@ -344,6 +692,38 @@ li: fizikalna terapija i vežbe za šake i lice, koje čuvaju pokretljivost
 p: Kod teških i brzo napredujućih oblika u nekim centrima se primenjuje transplantacija matičnih ćelija.
 = For severe, rapidly progressing forms, some centres use stem cell transplantation.
 
+## koza | Nega kože, šaka i ranica | Caring for skin, hands and ulcers | dodatak
+slika: ss-krema
+p: Koža kod sistemske skleroze postaje suva, zategnuta i osetljiva, a ranice na prstima sporo zarastaju. Svakodnevna nega smanjuje tegobe i sprečava infekcije.
+= In systemic sclerosis the skin becomes dry, tight and sensitive, and finger ulcers heal slowly. Daily care reduces discomfort and prevents infections.
+li: mažite kožu više puta dnevno kremama bez mirisa, posebno posle pranja
+= moisturise your skin several times a day with fragrance-free creams, especially after washing
+li: perite ruke mlakom vodom i blagim sapunom i dobro ih osušite
+= wash your hands with lukewarm water and mild soap and dry them well
+li: nosite rukavice pri radu u kući i bašti, kao i pri držanju hladnih stvari iz frižidera
+= wear gloves for housework and gardening, and when handling cold things from the fridge
+li: ranice na prstima čuvajte čistim i pokrivenim i odmah pokažite lekaru ako su crvene, bolne ili gnojne
+= keep finger ulcers clean and covered and show them to your doctor straight away if they are red, painful or contain pus
+li: tople kupke za ruke i masaža pomažu cirkulaciji
+= warm hand baths and massage help circulation
+p: Kod Rejnoovog fenomena najvažnije je da celo telo bude toplo, a ne samo ruke. Kada prsti pobele, zagrejte ih toplom vodom ili ih stavite ispod pazuha i pomerajte prste.
+= With Raynaud's phenomenon the most important thing is to keep your whole body warm, not just your hands. When your fingers turn white, warm them in warm water or under your armpits and move your fingers.
+
+## vezbe | Vežbe za šake, lice i disanje | Exercises for hands, face and breathing | dodatak
+slika: ss-vezbe
+p: Redovne vežbe čuvaju pokretljivost prstiju, otvaranje usta i funkciju pluća. Najbolje je da ih naučite uz fizioterapeuta, a zatim ih radite kod kuće svakog dana, po 10 do 15 minuta.
+= Regular exercise preserves finger mobility, mouth opening and lung function. It is best to learn the exercises with a physiotherapist and then do them at home every day, for 10 to 15 minutes.
+li: šake: savijajte i ispružajte prste, raširite ih na stolu i svaki prst dodirnite palcem
+= hands: bend and straighten your fingers, spread them on the table and touch each finger with your thumb
+li: lice i usta: široko otvarajte usta, smejte se, naduvajte obraze i istežite usne
+= face and mouth: open your mouth wide, smile, puff out your cheeks and stretch your lips
+li: disanje: duboko dišite stomakom i grudnim košem nekoliko puta dnevno
+= breathing: breathe deeply into your belly and chest several times a day
+li: kondicija: šetnja, vožnja sobnog bicikla ili vežbe u vodi, prilagođene stanju pluća i srca
+= fitness: walking, an exercise bike or water exercise, adapted to the state of your lungs and heart
+p: Parafinske kupke i masaža šaka mogu dodatno da omekšaju kožu pre vežbi. Ne vežbajte preko jakog bola i čuvajte ranice na prstima.
+= Paraffin baths and hand massage can further soften the skin before exercising. Do not exercise through strong pain and protect any finger ulcers.
+
 ## zivot | Život sa bolešću | Living with the disease
 li: čuvajte se hladnoće: rukavice, tople čarape i slojevita odeća; zagrejte ruke pre izlaska iz kuće
 = protect yourself from the cold: gloves, warm socks and layered clothing; warm your hands before going out
@@ -359,6 +739,80 @@ li: redovno posećujte stomatologa, jer se usta teže otvaraju i suvlja su
 = see a dentist regularly, because the mouth is harder to open and drier
 li: povežite se sa drugima: Grupa za sistemsku sklerozu ORS-a okuplja obolele i organizuje sastanke sa lekarima
 = connect with others: the ORS Systemic Sclerosis Group brings patients together and holds meetings with doctors
+
+## ishrana | Ishrana i varenje | Diet and digestion | dodatak
+p: Problemi sa gutanjem i varenjem česti su kod sistemske skleroze i mogu da dovedu do gubitka telesne težine. Promena navika u ishrani često mnogo pomaže.
+= Problems with swallowing and digestion are common in systemic sclerosis and can lead to weight loss. Changing eating habits often helps a lot.
+li: jedite manje obroke više puta dnevno i dobro sažvaćite hranu
+= eat smaller meals several times a day and chew your food well
+li: pijte tečnost uz obrok, a mekša i sočnija hrana lakše se guta
+= drink fluids with meals; softer, moister food is easier to swallow
+li: ne ležite 2 do 3 sata posle jela i podignite uzglavlje kreveta
+= do not lie down for 2 to 3 hours after eating and raise the head of your bed
+li: izbegavajte hranu koja pojačava gorušicu: masno, ljuto, kafu, alkohol i gazirana pića
+= avoid foods that make heartburn worse: fatty and spicy food, coffee, alcohol and fizzy drinks
+li: ako gubite na težini, tražite savet nutricioniste
+= if you are losing weight, ask for a dietitian's advice
+p: Suvoća usta i teže otvaranje usta otežavaju negu zuba. Perite zube mekom četkicom, koristite konac i idite kod stomatologa najmanje dva puta godišnje.
+= A dry mouth and difficulty opening it make dental care harder. Brush with a soft toothbrush, use floss and see a dentist at least twice a year.
+
+## porodica | Posao, trudnoća i podrška | Work, pregnancy and support | dodatak
+p: Mnogi oboleli nastavljaju da rade, uz prilagođavanje posla: toplo radno mesto, rukavice, pomagala za kucanje i pisanje i pauze. Trudnoća je moguća, ali se planira sa reumatologom kada je bolest stabilna, jer neki lekovi moraju da se prekinu, a trudnoća se prati češće.
+= Many people keep working, with adjustments: a warm workplace, gloves, aids for typing and writing, and breaks. Pregnancy is possible, but it should be planned with the rheumatologist when the disease is stable, because some medicines must be stopped and pregnancy is monitored more closely.
+li: promene na koži i šakama mogu da utiču na samopouzdanje; razgovor sa psihologom ili drugim obolelima često pomaže
+= changes to the skin and hands can affect self-confidence; talking to a psychologist or others with the disease often helps
+li: Grupa za sistemsku sklerozu ORS-a okuplja obolele, organizuje susrete i razgovore sa lekarima
+= the ORS systemic sclerosis group brings people together and organises meetings and talks with doctors
+li: 29. jun je Svetski dan sklerodermije, kada se širom sveta govori o ovoj retkoj bolesti
+= 29 June is World Scleroderma Day, when this rare disease is talked about around the world
+p: Pošto je bolest retka, lečenje je najbolje u centru koji ima iskustva sa sistemskom sklerozom.
+= Because the disease is rare, treatment is best in a centre with experience of systemic sclerosis.
+
+## mitovi | Mitovi i činjenice | Myths and facts | dodatak
+mit: „Sklerodermija je samo bolest kože.“ | Sistemska skleroza može da zahvati i pluća, srce, bubrege i creva, zato su redovni pregledi organa važni.
+= "Scleroderma is only a skin disease." | Systemic sclerosis can also affect the lungs, heart, kidneys and bowel, so regular organ checks are important.
+mit: „Hladne ruke su samo loša cirkulacija.“ | Rejnoov fenomen sa otečenim prstima može biti prvi znak sistemske skleroze i treba ga proveriti.
+= "Cold hands are just poor circulation." | Raynaud's phenomenon with swollen fingers can be the first sign of systemic sclerosis and should be checked.
+mit: „Za sklerodermiju nema lečenja.“ | Lek koji leči samu bolest još ne postoji, ali svaki zahvaćeni organ ima delotvornu terapiju.
+= "There is no treatment for scleroderma." | There is no cure for the disease itself yet, but every affected organ has effective treatment.
+mit: „Vežbe ne pomažu zategnutoj koži.“ | Svakodnevne vežbe čuvaju pokretljivost prstiju i otvaranje usta.
+= "Exercise doesn't help tight skin." | Daily exercises preserve finger mobility and mouth opening.
+
+## pitanja-lekaru | Pitanja koja možete postaviti lekaru | Questions you can ask your doctor | dodatak
+li: Koji oblik bolesti imam i koji organi su zahvaćeni?
+= Which form of the disease do I have and which organs are affected?
+li: Koje preglede pluća i srca treba da radim i koliko često?
+= Which lung and heart tests do I need and how often?
+li: Koliko često treba da merim krvni pritisak kod kuće?
+= How often should I measure my blood pressure at home?
+li: Šta da radim kada dobijem ranicu na prstu?
+= What should I do when I get a finger ulcer?
+li: Da li mi je potreban fizioterapeut, nutricionista ili stomatolog?
+= Do I need a physiotherapist, a dietitian or a dentist?
+li: Kako lekovi utiču na trudnoću i vakcine?
+= How do my medicines affect pregnancy and vaccines?
+
+## koraci | Deset koraka za svaki dan | Ten steps for every day | dodatak
+ol: Držite celo telo toplim, ne samo ruke.
+= Keep your whole body warm, not just your hands.
+ol: Ne pušite.
+= Do not smoke.
+ol: Mažite kožu više puta dnevno.
+= Moisturise your skin several times a day.
+ol: Vežbajte šake i lice svakog dana.
+= Exercise your hands and face every day.
+ol: Jedite manje obroke i ne ležite posle jela.
+= Eat smaller meals and do not lie down after eating.
+ol: Merite krvni pritisak kod kuće.
+= Measure your blood pressure at home.
+ol: Idite na godišnje preglede pluća i srca.
+= Go for yearly lung and heart checks.
+ol: Ranice na prstima odmah pokažite lekaru.
+= Show finger ulcers to your doctor straight away.
+ol: Redovno idite kod stomatologa.
+= See your dentist regularly.
+ol: Povežite se sa Grupom za sistemsku sklerozu ORS-a.
+= Connect with the ORS systemic sclerosis group.
 
 ## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
 li: naglo povišen krvni pritisak, jaka glavobolja ili smanjeno mokrenje (moguća renalna kriza)

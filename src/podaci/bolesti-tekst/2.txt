@@ -336,7 +336,14 @@ link: https://www.versusarthritis.org/ | Versus Arthritis | Versus Arthritis | V
 link: lekovi.html | Lekovi i terapije | Medicines and treatments | NSAIL, biološki i ciljani lekovi | NSAIDs, biologic and targeted medicines
 
 == psorijazni-artritis
+pregled: sta-je | Šta je PsA | What is PsA | Veza kože, noktiju i zglobova | The link between skin, nails and joints | psa-koza
+pregled: simptomi | Simptomi | Symptoms | Prsti, pete, nokti i leđa | Fingers, heels, nails and back | psa-prsti
+pregled: dijagnoza | Dijagnoza i kontrole | Diagnosis and check-ups | Pregled, snimci i praćenje | Examination, imaging and follow-up | psa-lekar
+pregled: lecenje | Lečenje | Treatment | Lekovi za kožu i zglobove | Medicines for skin and joints | psa-injekcija
+pregled: vezbe | Kretanje i vežbe | Movement and exercise | Pete, kičma i snaga | Heels, spine and strength | psa-bicikl
+pregled: zivot | Život sa PsA | Living with PsA | Težina, srce, koža i raspoloženje | Weight, heart, skin and mood | psa-hrana
 ## sta-je | Šta je psorijazni artritis? | What is psoriatic arthritis?
+slika: psa-koza
 p: Psorijazni artritis (PsA) je hronična zapaljenska bolest zglobova, tetiva i mesta gde se tetive pripajaju za kost. Javlja se kod osoba koje imaju psorijazu kože ili noktiju, ili kod kojih psorijazu ima neko u porodici.
 = Psoriatic arthritis (PsA) is a chronic inflammatory disease of the joints, tendons and the places where tendons attach to bone. It occurs in people who have psoriasis of the skin or nails, or who have a family member with psoriasis.
 p: Oko 1 od 4 osobe sa psorijazom vremenom razvije i psorijazni artritis. Kod većine se promene na koži javljaju godinama pre bolova u zglobovima, ali kod dela obolelih je redosled obrnut.
@@ -345,6 +352,22 @@ p: Bolest ima više oblika: zahvatanje nekoliko velikih zglobova, simetrično za
 = The disease has several patterns: a few large joints, symmetrical small joints similar to rheumatoid arthritis, the end joints of the fingers, the spine and, rarely, a severe destructive form.
 p: Najčešće počinje između 30. i 50. godine i podjednako pogađa muškarce i žene.
 = It most often starts between 30 and 50 and affects men and women equally.
+
+## oblici | Oblici bolesti | Forms of the disease | dodatak
+p: Psorijazni artritis ne izgleda isto kod svih. Kod jedne osobe bole samo pete i jedno koleno, a kod druge mnogo malih zglobova šaka. Oblik bolesti može i da se menja tokom godina.
+= Psoriatic arthritis does not look the same in everyone. In one person only the heels and one knee hurt, while in another many small joints of the hands are affected. The form of the disease can also change over the years.
+li: periferni artritis: zahvata zglobove ruku i nogu, često nesimetrično
+= peripheral arthritis: affects the joints of the arms and legs, often asymmetrically
+li: daktilitis: otok celog prsta, koji je znak aktivne bolesti i povećanog rizika od oštećenja
+= dactylitis: swelling of a whole finger or toe, a sign of active disease and a higher risk of damage
+li: entezitis: zapaljenje pripoja tetiva, najčešće Ahilove tetive i tabana
+= enthesitis: inflammation where tendons attach, most often the Achilles tendon and the sole of the foot
+li: aksijalni oblik: zahvata kičmu i krstačno-bedrene zglobove, sa zapaljenskim bolom u leđima
+= axial form: affects the spine and the sacroiliac joints, with inflammatory back pain
+li: promene na koži i noktima, koje mogu biti blage i neprimećene, na primer samo u vlasištu, iza ušiju ili oko pupka
+= skin and nail changes, which can be mild and go unnoticed, for example only on the scalp, behind the ears or around the navel
+p: Zato je korisno da lekaru kažete za svaku promenu na koži i noktima, čak i ako vam deluje nevažno.
+= That is why it helps to tell your doctor about every change in your skin and nails, even if it seems unimportant.
 
 ## uzroci | Uzroci i faktori rizika | Causes and risk factors
 p: PsA nastaje kombinacijom nasledne sklonosti i okidača iz okoline koji pokreću zapaljenje. Nije zarazan.
@@ -359,6 +382,7 @@ li: psorijazni artritis kod roditelja ili braće i sestara
 = psoriatic arthritis in a parent, brother or sister
 
 ## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+slika: psa-prsti
 li: bol, otok i ukočenost zglobova, često nesimetrično, na primer samo jedno koleno i nekoliko prstiju
 = pain, swelling and stiffness in joints, often asymmetrical, for example just one knee and a few fingers
 li: otok celog prsta na ruci ili nozi („prst kao kobasica“, daktilitis)
@@ -375,6 +399,7 @@ p: Ako imate psorijazu i bol ili otok zglobova, recite to dermatologu i tražite
 = If you have psoriasis and joint pain or swelling, tell your dermatologist and ask for a referral to a rheumatologist. The dermatologist and rheumatologist should work together, because some medicines treat both skin and joints.
 
 ## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+slika: psa-lekar
 p: Dijagnozu postavlja reumatolog na osnovu pregleda zglobova, kože i noktiju. Ne postoji test krvi koji potvrđuje PsA.
 = A rheumatologist makes the diagnosis by examining the joints, skin and nails. No blood test confirms PsA.
 li: reumatoidni faktor i anti-CCP antitela su obično negativni, što pomaže u razlikovanju od reumatoidnog artritisa
@@ -386,7 +411,24 @@ li: rendgen šaka i stopala, ultrazvuk zglobova i tetiva, po potrebi magnetna re
 li: mokraćna kiselina, da bi se isključio giht
 = uric acid, to rule out gout
 
+## pracenje | Kontrole i praćenje bolesti | Check-ups and monitoring | dodatak
+p: Na početku lečenja i posle svake promene terapije kontrole su češće, na 1 do 3 meseca. Kada je bolest mirna, kontrole su obično na 3 do 6 meseci.
+= At the start of treatment and after every change in therapy, check-ups are more frequent, every 1 to 3 months. When the disease is calm, check-ups are usually every 3 to 6 months.
+li: reumatolog broji bolne i otečene zglobove, prste i pripoje tetiva i procenjuje kožu i nokte
+= the rheumatologist counts painful and swollen joints, fingers and tendon attachments and assesses the skin and nails
+li: analize krvi tokom lečenja: krvna slika, jetrine probe i kreatinin, naročito uz metotreksat i leflunomid
+= blood tests during treatment: blood count, liver tests and creatinine, especially with methotrexate and leflunomide
+li: pre biološkog leka: provera na tuberkulozu i hepatitis
+= before a biologic medicine: screening for tuberculosis and hepatitis
+li: krvni pritisak, šećer, masnoće u krvi i jetra, zbog povećanog rizika od srčanih i metaboličkih bolesti
+= blood pressure, blood sugar, blood lipids and the liver, because of the higher risk of heart and metabolic disease
+li: po potrebi ultrazvuk ili rendgen da se vidi da li bolest napreduje
+= ultrasound or X-ray when needed to see whether the disease is progressing
+p: Fotografišite otečene prste ili promene na koži kada se pojave, jer često prođu do pregleda.
+= Photograph swollen fingers or skin changes when they appear, because they often settle by the time of the appointment.
+
 ## lecenje | Kako se leči | How it is treated
+slika: psa-injekcija
 p: Cilj lečenja je remisija ili minimalna aktivnost bolesti u zglobovima, tetivama, koži i noktima. Izbor leka zavisi od toga koji su delovi tela najviše zahvaćeni.
 = The goal of treatment is remission or minimal disease activity in the joints, tendons, skin and nails. The choice of medicine depends on which parts of the body are most affected.
 li: nesteroidni antiinflamatorni lekovi i injekcije kortikosteroida u zglob za ublažavanje tegoba
@@ -404,7 +446,40 @@ li: lečenje kože kremama i svetlosnom terapijom u saradnji sa dermatologom
 p: Pregled lekova, uključujući biološke lekove kao što je etanercept (<span data-notr>Enbrel</span>), nalazi se na stranici <a href="lekovi.html">Lekovi i terapije</a>.
 = An overview of medicines, including biologics such as etanercept (<span data-notr>Enbrel</span>), is on the <a href="lekovi.html">Medicines and treatments</a> page.
 
+## lekovi | Lekovi detaljnije | More about medicines | dodatak
+p: Izbor leka zavisi od toga šta je najviše zahvaćeno: zglobovi ruku i nogu, kičma, tetive, koža ili nokti. Neki lekovi deluju dobro na zglobove, a slabije na kožu, i obrnuto.
+= The choice of medicine depends on what is most affected: the joints of the arms and legs, the spine, tendons, skin or nails. Some medicines work well on the joints but less well on the skin, and vice versa.
+li: metotreksat se uzima jednom nedeljno uz folnu kiselinu; pomaže kod perifernog artritisa i kože, ali ne i kod kičme
+= methotrexate is taken once a week with folic acid; it helps peripheral arthritis and the skin, but not the spine
+li: biološki lekovi se daju injekcijom pod kožu ili infuzijom; efekat se obično vidi posle 3 do 4 meseca
+= biologic medicines are given by injection under the skin or by infusion; the effect is usually seen after 3 to 4 months
+li: kod aksijalnog oblika i entezitisa klasični lekovi slabo deluju, pa se češće koriste biološki lekovi
+= in the axial form and enthesitis, conventional medicines work poorly, so biologics are used more often
+li: kortikosteroidi u tableti se izbegavaju ili koriste kratko, jer prekid može da pogorša psorijazu
+= corticosteroid tablets are avoided or used briefly, because stopping them can make psoriasis worse
+li: biološki lekovi i imunosupresivi povećavaju rizik od infekcija, pa javite lekaru temperaturu ili znake infekcije
+= biologics and immunosuppressants increase the risk of infection, so tell your doctor about a fever or signs of infection
+p: Ne menjajte i ne prekidajte terapiju na svoju ruku. Ako lek ne deluje ili imate nuspojave, postoji više zamenskih lekova.
+= Do not change or stop your treatment on your own. If a medicine does not work or causes side effects, there are several alternatives.
+
+## vezbe | Kretanje i vežbe | Movement and exercise | dodatak
+p: Redovno kretanje smanjuje ukočenost, jača mišiće oko zglobova i pomaže kod umora. Kod bolnih peta i kolena birajte aktivnosti koje manje opterećuju zglobove.
+= Regular movement reduces stiffness, strengthens the muscles around the joints and helps with fatigue. With painful heels and knees, choose activities that put less strain on the joints.
+li: plivanje, vežbe u vodi i vožnja bicikla
+= swimming, water exercise and cycling
+li: istezanje Ahilove tetive i tabana, naročito ujutru
+= stretching the Achilles tendon and the sole of the foot, especially in the morning
+li: vežbe za kičmu i disanje kod aksijalnog oblika
+= exercises for the spine and breathing in the axial form
+li: vežbe snage dva puta nedeljno, uz pomoć fizioterapeuta na početku
+= strength exercises twice a week, with a physiotherapist's help at first
+li: udobna obuća sa mekim đonom i uložcima za pete
+= comfortable shoes with soft soles and heel insoles
+p: Tokom pogoršanja smanjite opterećenje, ali ne prestajte potpuno da se krećete.
+= During a flare, reduce the load, but do not stop moving completely.
+
 ## zivot | Život sa bolešću | Living with the disease
+slika: psa-hrana
 li: održavajte zdravu telesnu težinu; čak i umereno mršavljenje smanjuje aktivnost bolesti i poboljšava odgovor na lekove
 = keep a healthy weight; even moderate weight loss reduces disease activity and improves the response to medicines
 li: krećite se svakog dana; plivanje i vožnja bicikla manje opterećuju bolne pete i kolena
@@ -417,6 +492,76 @@ li: negujte kožu i nokte i izbegavajte povrede kože, koje mogu da izazovu nove
 = look after your skin and nails and avoid skin injuries, which can cause new patches
 li: stres može da pogorša i kožu i zglobove; tehnike opuštanja i podrška drugih pomažu
 = stress can worsen both skin and joints; relaxation techniques and support from others help
+
+## koza-nokti | Nega kože i noktiju | Skin and nail care | dodatak
+li: kožu redovno mažite kremama bez mirisa, naročito posle kupanja
+= moisturise your skin regularly with fragrance-free creams, especially after bathing
+li: nokte sećite kratko i pažljivo, bez grubog čišćenja ispod nokta
+= keep nails short and trim them carefully, without rough cleaning under the nail
+li: izbegavajte grebanje, tetoviranje i ozlede kože, jer na tim mestima mogu da se jave nove promene
+= avoid scratching, tattoos and skin injuries, because new patches can appear in those places
+li: umereno sunce često prija koži, ali izbegavajte opekotine
+= moderate sun often helps the skin, but avoid sunburn
+li: o lečenju kože razgovarajte sa dermatologom i recite mu koje lekove za zglobove uzimate
+= talk to a dermatologist about treating your skin and tell them which joint medicines you take
+
+## porodica | Posao, trudnoća i raspoloženje | Work, pregnancy and mood | dodatak
+p: Psorijaza na vidljivim delovima tela i bol u zglobovima mogu da utiču na samopouzdanje i raspoloženje. Depresija i anksioznost su češći kod ljudi sa PsA i treba ih lečiti kao i druge tegobe.
+= Psoriasis on visible parts of the body and joint pain can affect self-confidence and mood. Depression and anxiety are more common in people with PsA and should be treated like any other symptom.
+li: trudnoću planirajte sa reumatologom, jer neki lekovi, kao metotreksat, moraju da se prekinu mesecima ranije
+= plan a pregnancy with your rheumatologist, because some medicines, such as methotrexate, must be stopped months beforehand
+li: većina ljudi sa PsA nastavlja da radi; razgovarajte sa poslodavcem o prilagođavanju posla ako je potrebno
+= most people with PsA keep working; talk to your employer about adjusting your work if needed
+li: razgovor sa drugima koji imaju istu bolest često pomaže
+= talking to others with the same disease often helps
+
+## mitovi | Mitovi i činjenice | Myths and facts | dodatak
+mit: „Psorijaza je zarazna.“ | Psorijaza i psorijazni artritis nisu zarazni i ne prenose se dodirom.
+= "Psoriasis is contagious." | Psoriasis and psoriatic arthritis are not contagious and are not passed on by touch.
+mit: „Psorijaza je samo kožna bolest.“ | Psorijaza je bolest celog organizma. Može da zahvati zglobove, tetive, oči i poveća rizik od bolesti srca.
+= "Psoriasis is only a skin disease." | Psoriasis is a disease of the whole body. It can affect the joints, tendons and eyes and raises the risk of heart disease.
+mit: „Ako je koža čista, ni zglobovi nisu ugroženi.“ | Koža i zglobovi ne moraju da budu aktivni u isto vreme. Bol i otok zglobova treba prijaviti i kada je koža mirna.
+= "If the skin is clear, the joints are safe." | The skin and joints are not always active at the same time. Joint pain and swelling should be reported even when the skin is calm.
+mit: „Bol u peti je samo od obuće.“ | Kod PsA bol u peti često je zapaljenje pripoja tetive i leči se kao deo bolesti.
+= "Heel pain is just from shoes." | In PsA, heel pain is often inflammation where the tendon attaches and is treated as part of the disease.
+
+## pitanja-lekaru | Pitanja koja možete postaviti lekaru | Questions you can ask your doctor | dodatak
+li: Koji oblik psorijaznog artritisa imam?
+= Which form of psoriatic arthritis do I have?
+li: Da li ovaj lek deluje i na kožu i na zglobove?
+= Does this medicine work on both skin and joints?
+li: Kada ćemo znati da li lečenje deluje?
+= When will we know whether the treatment is working?
+li: Koje analize treba da radim i koliko često?
+= Which tests do I need and how often?
+li: Da li treba da proverim srce, šećer i jetru?
+= Should I have my heart, blood sugar and liver checked?
+li: Koje vakcine treba da primim?
+= Which vaccines should I have?
+li: Kako da planiram trudnoću uz ove lekove?
+= How should I plan a pregnancy with these medicines?
+
+## koraci | Deset koraka za svaki dan | Ten steps for every day | dodatak
+ol: Uzimajte lekove redovno, kako je propisano.
+= Take your medicines regularly, as prescribed.
+ol: Krećite se svakog dana.
+= Move every day.
+ol: Istežite pete i tabane ujutru.
+= Stretch your heels and soles in the morning.
+ol: Održavajte zdravu telesnu težinu.
+= Keep a healthy weight.
+ol: Ne pušite i ograničite alkohol.
+= Do not smoke and limit alcohol.
+ol: Negujte kožu i nokte.
+= Look after your skin and nails.
+ol: Kontrolišite pritisak, šećer i masnoće.
+= Have your blood pressure, sugar and lipids checked.
+ol: Idite redovno na kontrole kod reumatologa i dermatologa.
+= See your rheumatologist and dermatologist regularly.
+ol: Primite preporučene vakcine.
+= Have the recommended vaccines.
+ol: Potražite podršku: helperi i grupe ORS-a su tu za vas.
+= Seek support: ORS helpers and groups are there for you.
 
 ## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
 li: crveno, bolno oko sa zamagljenim vidom
@@ -445,13 +590,32 @@ link: https://www.eular.org/ | EULAR | EULAR | Evropske preporuke za lečenje ps
 link: lekovi.html | Lekovi i terapije | Medicines and treatments | Lekovi koji leče i kožu i zglobove | Medicines that treat both skin and joints
 
 == fibromijalgija
+pregled: sta-je | Šta je fibromijalgija | What is fibromyalgia | Preosetljiv nervni sistem i stvaran bol | An oversensitive nervous system and real pain | fm-umor
+pregled: simptomi | Simptomi | Symptoms | Bol, umor, san i „fibro magla“ | Pain, fatigue, sleep and "fibro fog" | fm-san
+pregled: lecenje | Lečenje | Treatment | Kretanje, psihološka podrška i lekovi | Movement, psychological support and medicines | fm-voda
+pregled: vezbe | Kretanje korak po korak | Movement step by step | Kako početi i ne preterati | How to start without overdoing it | fm-setnja
+pregled: san | San i odmor | Sleep and rest | Navike koje pomažu snu | Habits that help sleep | fm-joga
+pregled: zivot | Život sa fibromijalgijom | Living with fibromyalgia | Ritam dana, porodica i podrška | Daily rhythm, family and support | fm-razgovor
 ## sta-je | Šta je fibromijalgija? | What is fibromyalgia?
+slika: fm-umor
 p: Fibromijalgija je hronično stanje u kome je nervni sistem preosetljiv na bol. Mozak i kičmena moždina pojačavaju signale bola, pa i blagi dodir ili napor mogu da bole jače nego inače. To se naziva centralna senzitizacija.
 = Fibromyalgia is a chronic condition in which the nervous system is oversensitive to pain. The brain and spinal cord amplify pain signals, so even a light touch or effort can hurt more than usual. This is called central sensitisation.
 p: Fibromijalgija nije zapaljenska bolest i ne oštećuje zglobove, mišiće ni unutrašnje organe. Ipak, bol je stvaran i značajno utiče na rad, porodični život i raspoloženje.
 = Fibromyalgia is not an inflammatory disease and does not damage joints, muscles or internal organs. Even so, the pain is real and significantly affects work, family life and mood.
 p: Javlja se kod 2 do 4 odsto ljudi, mnogo češće kod žena, najčešće između 30. i 60. godine. Može da postoji samostalno ili uz druge reumatske bolesti, kao što su reumatoidni artritis i lupus.
 = It affects 2 to 4 percent of people, much more often women, most often between 30 and 60. It can occur on its own or together with other rheumatic diseases, such as rheumatoid arthritis and lupus.
+
+## kako-nastaje-bol | Zašto boli kada nema oštećenja | Why it hurts when there is no damage | dodatak
+p: Bol je signal za zaštitu koji stvara mozak. Obično nas upozorava na povredu, ali kod fibromijalgije je sistem za bol stalno „pojačan“, kao alarm koji se uključuje i na sitnicu.
+= Pain is a protective signal produced by the brain. It usually warns us about an injury, but in fibromyalgia the pain system is constantly "turned up", like an alarm that goes off at the slightest thing.
+li: nervne ćelije u kičmenoj moždini i mozgu prenose jače signale nego što bi trebalo
+= nerve cells in the spinal cord and brain pass on stronger signals than they should
+li: delovi mozga koji prigušuju bol rade slabije, naročito kada je san loš
+= the parts of the brain that dampen pain work less well, especially when sleep is poor
+li: stres i umor dodatno pojačavaju osetljivost
+= stress and fatigue increase the sensitivity further
+p: Dobra vest je da nervni sistem može da se menja. Redovno kretanje, bolji san i učenje kako da upravljate stresom vremenom mogu da „stišaju“ alarm.
+= The good news is that the nervous system can change. Regular movement, better sleep and learning to manage stress can, over time, "turn down" the alarm.
 
 ## uzroci | Uzroci i faktori rizika | Causes and risk factors
 p: Tačan uzrok nije poznat. Smatra se da fibromijalgija nastaje kada se kod osobe sa sklonošću poklopi više okolnosti koje menjaju način na koji nervni sistem obrađuje bol.
@@ -468,6 +632,7 @@ li: druge hronične bolne bolesti, uključujući zapaljenske reumatske bolesti
 = other chronic pain conditions, including inflammatory rheumatic diseases
 
 ## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+slika: fm-san
 li: rasprostranjen bol u mišićima i telu, sa obe strane tela, iznad i ispod struka, koji traje duže od 3 meseca
 = widespread pain in muscles and the body, on both sides, above and below the waist, lasting more than 3 months
 li: izražen umor i san posle koga se ne budite odmorni
@@ -498,6 +663,7 @@ p: Lekari danas koriste upitnik o raširenosti bola i težini simptoma. Pritisak
 = Doctors today use a questionnaire on how widespread the pain is and how severe the symptoms are. Pressing specific "tender points" is no longer required for diagnosis.
 
 ## lecenje | Kako se leči | How it is treated
+slika: fm-voda
 p: Ne postoji jedan lek koji leči fibromijalgiju. Najbolje rezultate daje kombinacija više mera, koje pacijent uz podršku lekara postepeno uvodi u svakodnevni život. Evropske preporuke na prvo mesto stavljaju lečenje bez lekova.
 = There is no single medicine that cures fibromyalgia. The best results come from combining several measures, which the patient gradually brings into daily life with the doctor's support. European recommendations put treatment without medicines first.
 li: edukacija: razumevanje da bol ne znači oštećenje tela smanjuje strah i pomaže da se ponovo krećete
@@ -513,7 +679,40 @@ li: lekovi po proceni lekara: niske doze amitriptilina, duloksetin ili pregabali
 li: masaža, akupunktura i toplota mogu kod nekih da ublaže tegobe
 = massage, acupuncture and heat can ease symptoms for some people
 
+## vezbe | Kretanje korak po korak | Movement step by step | dodatak
+p: Kretanje je jedna od mera sa najviše dokaza da pomaže kod fibromijalgije. U početku vežbanje može malo da pojača bol, ali to nije znak oštećenja. Ključ je početi polako i povećavati postepeno.
+= Movement is one of the measures with the most evidence that it helps fibromyalgia. At first exercise may increase pain slightly, but that is not a sign of damage. The key is to start slowly and increase gradually.
+li: počnite sa količinom koju možete da uradite i u lošem danu, na primer 5 minuta šetnje
+= start with an amount you can manage even on a bad day, for example a 5-minute walk
+li: svake nedelje dodajte malo, na primer 1 do 2 minuta
+= add a little each week, for example 1 to 2 minutes
+li: vežbe u toploj vodi, šetnja, bicikl, joga i tai-či su dobar izbor
+= exercise in warm water, walking, cycling, yoga and tai chi are good choices
+li: kada se naviknete, dodajte lagane vežbe snage dva puta nedeljno
+= once you are used to it, add light strength exercises twice a week
+li: u dobrim danima ne radite mnogo više nego obično, da sledećih dana ne biste platili cenu
+= on good days do not do much more than usual, so you do not pay for it in the days that follow
+p: Fizioterapeut može da vam pomogne da napravite plan koji vam odgovara.
+= A physiotherapist can help you make a plan that suits you.
+
+## san | San i odmor | Sleep and rest | dodatak
+p: Loš san pojačava bol, a bol remeti san. Male promene navika mogu da prekinu taj krug.
+= Poor sleep increases pain, and pain disturbs sleep. Small changes in habits can break that cycle.
+li: idite na spavanje i ustajte u isto vreme, i vikendom
+= go to bed and get up at the same time, including at weekends
+li: izbegavajte kafu posle podneva i obilne obroke uveče
+= avoid coffee after midday and heavy meals in the evening
+li: sat pre spavanja isključite ekrane i birajte mirne aktivnosti
+= switch off screens an hour before bed and choose calm activities
+li: ako ne možete da zaspite 20 minuta, ustanite i vratite se kada osetite pospanost
+= if you cannot fall asleep within 20 minutes, get up and come back when you feel sleepy
+li: dnevni odmor neka bude kratak, do 30 minuta
+= keep daytime naps short, up to 30 minutes
+li: recite lekaru ako hrčete ili se budite bez daha, jer to može biti apneja u snu
+= tell your doctor if you snore or wake up short of breath, because this can be sleep apnoea
+
 ## zivot | Život sa bolešću | Living with the disease
+slika: fm-razgovor
 li: planirajte dan sa pauzama i ne radite sve odjednom u „dobrim“ danima, jer posle sledi pogoršanje
 = plan your day with breaks and do not do everything at once on "good" days, because a flare follows
 li: počnite sa kratkim vežbama od 5 do 10 minuta i polako produžavajte
@@ -526,6 +725,72 @@ li: vodite dnevnik simptoma, sna i aktivnosti da biste prepoznali šta vam pogor
 = keep a diary of symptoms, sleep and activity to find out what makes things worse
 li: razgovarajte sa drugima koji imaju isto iskustvo, na primer u Grupi za fibromijalgiju ORS-a
 = talk to others with the same experience, for example in the ORS Fibromyalgia Group
+
+## fibro-magla | Pamćenje i koncentracija | Memory and concentration | dodatak
+li: zapisujte obaveze u kalendar ili telefon
+= write your tasks in a calendar or on your phone
+li: radite jednu stvar u isto vreme i pravite kratke pauze
+= do one thing at a time and take short breaks
+li: važne poslove ostavite za doba dana kada se osećate najbolje
+= leave important tasks for the time of day when you feel best
+li: bolji san i redovno kretanje često popravljaju i koncentraciju
+= better sleep and regular movement often improve concentration too
+
+## porodica | Posao, porodica i raspoloženje | Work, family and mood | dodatak
+p: Fibromijalgija se ne vidi spolja, pa okolina često ne razume koliko je teška. Otvoren razgovor sa porodicom i kolegama pomaže da dobijete podršku umesto sumnje.
+= Fibromyalgia cannot be seen from the outside, so others often do not understand how hard it is. An open conversation with family and colleagues helps you get support rather than doubt.
+li: dogovorite sa porodicom podelu kućnih poslova
+= agree with your family on how to share the housework
+li: na poslu pitajte za pauze, prilagođeno radno mesto ili fleksibilno radno vreme
+= at work, ask about breaks, an adapted workplace or flexible hours
+li: potištenost i anksioznost su česti; razgovor sa psihologom ili lekarom može mnogo da pomogne
+= low mood and anxiety are common; talking to a psychologist or doctor can help a lot
+li: grupe podrške smanjuju osećaj usamljenosti
+= support groups reduce the feeling of being alone
+
+## mitovi | Mitovi i činjenice | Myths and facts | dodatak
+mit: „Fibromijalgija je izmišljena bolest.“ | Fibromijalgija je priznato stanje sa međunarodnim kriterijumima za dijagnozu i promenama u obradi bola koje se vide u istraživanjima.
+= "Fibromyalgia is made up." | Fibromyalgia is a recognised condition with international diagnostic criteria and changes in pain processing that show up in research.
+mit: „Ako boli, treba mirovati.“ | Dugo mirovanje pojačava bol i umor. Postepeno kretanje je jedna od najdelotvornijih mera.
+= "If it hurts, you should rest." | Long rest increases pain and fatigue. Gradual movement is one of the most effective measures.
+mit: „Jaki lekovi protiv bolova su rešenje.“ | Opioidi i jaki analgetici slabo pomažu kod fibromijalgije i nose rizik od navikavanja.
+= "Strong painkillers are the answer." | Opioids and strong painkillers help fibromyalgia poorly and carry a risk of dependence.
+mit: „Fibromijalgija oštećuje zglobove.“ | Fibromijalgija ne oštećuje zglobove, mišiće ni organe.
+= "Fibromyalgia damages the joints." | Fibromyalgia does not damage the joints, muscles or organs.
+
+## pitanja-lekaru | Pitanja koja možete postaviti lekaru | Questions you can ask your doctor | dodatak
+li: Da li su isključene druge bolesti sa sličnim tegobama?
+= Have other diseases with similar symptoms been ruled out?
+li: Kako da počnem sa vežbanjem i ko može da mi pomogne?
+= How should I start exercising and who can help me?
+li: Da li mi može pomoći psiholog ili kognitivno-bihejvioralna terapija?
+= Could a psychologist or cognitive behavioural therapy help me?
+li: Da li lek koji mi predlažete pomaže snu ili bolu, i koje su nuspojave?
+= Does the medicine you suggest help sleep or pain, and what are the side effects?
+li: Šta da radim u periodima pogoršanja?
+= What should I do during flare-ups?
+
+## koraci | Deset koraka za svaki dan | Ten steps for every day | dodatak
+ol: Krećite se svakog dana, makar i kratko.
+= Move every day, even if only briefly.
+ol: Povećavajte aktivnost polako i postepeno.
+= Increase your activity slowly and gradually.
+ol: Idite na spavanje i ustajte u isto vreme.
+= Go to bed and get up at the same time.
+ol: Planirajte dan sa pauzama.
+= Plan your day with breaks.
+ol: U dobrim danima ne preterujte.
+= Do not overdo it on good days.
+ol: Učite tehnike opuštanja i disanja.
+= Learn relaxation and breathing techniques.
+ol: Vodite dnevnik bola, sna i aktivnosti.
+= Keep a diary of pain, sleep and activity.
+ol: Radite stvari koje vas raduju.
+= Do things that make you happy.
+ol: Razgovarajte otvoreno sa porodicom i lekarom.
+= Talk openly with your family and doctor.
+ol: Potražite podršku: Grupa za fibromijalgiju ORS-a je tu za vas.
+= Seek support: the ORS Fibromyalgia Group is there for you.
 
 ## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
 li: nov bol uz povišenu temperaturu, otok zglobova ili gubitak telesne težine
