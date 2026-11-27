@@ -15,27 +15,27 @@ IZVORI = os.path.join(KOREN, 'static', 'img', 'ishrana', 'izvori.json')
 
 # id naslova -> (ime slike, alt na srpskom)
 SLIKE = {
-    'ishrana': ('povrce-pijaca', 'Sveže povrće na tezgi'),
-    'losa-ishrana': ('preradjena-hrana', 'Brza hrana: hamburger i pomfrit'),
-    'meso': ('meso', 'Komadi sirovog crvenog mesa'),
-    'mleko': ('mleko', 'Čaša mleka'),
-    'jaja': ('jaja', 'Jaja'),
-    'preradjena-hrana': ('so', 'So'),
-    'dobra-ishrana': ('salata-sareno', 'Šarena činija sa povrćem i žitaricama'),
-    'superhrana-1': ('bobicasto', 'Činija bobičastog voća'),
-    'superhrana-2': ('voce', 'Sveže voće'),
-    'superhrana-3': ('zeleno-lisnato', 'Zeleno lisnato povrće'),
-    'superhrana-4': ('krstasice', 'Brokoli i karfiol'),
-    'superhrana-5': ('povrce', 'Šargarepa, cvekla i drugo povrće'),
-    'superhrana-6': ('mahunarke', 'Sočivo, pasulj i leblebije'),
-    'superhrana-7': ('laneno-seme', 'Laneno seme'),
-    'superhrana-8': ('orasasto', 'Orasi i bademi'),
-    'superhrana-9': ('zacini', 'Kurkuma i drugi začini'),
-    'superhrana-10': ('zitarice', 'Ovsena kaša'),
-    'superhrana-11': ('zeleni-caj', 'Šolja zelenog čaja'),
-    'superhrana-12': ('crna-cokolada', 'Crna čokolada'),
-    'crevne-bakterije': ('kiseli-kupus', 'Kiseli kupus u tegli'),
-    'preporuke': ('obrok', 'Mali tanjir sa zdravim obrokom'),
+    'ishrana': ('povrce-pijaca', 'Sveže povrće na pijačnoj tezgi'),
+    'losa-ishrana': ('preradjena-hrana', 'Hamburger i pomfrit'),
+    'meso': ('meso', 'Sirovo crveno meso na drvenoj dasci'),
+    'mleko': ('mleko', 'Flaše mleka'),
+    'jaja': ('jaja', 'Smeđa jaja u kutiji'),
+    'preradjena-hrana': ('so', 'Slanik na stolu'),
+    'dobra-ishrana': ('salata-sareno', 'Šarena činija sa povrćem, leblebijama i avokadom'),
+    'superhrana-1': ('bobicasto', 'Činija malina i borovnica'),
+    'superhrana-2': ('voce', 'Narandže, papaja, kivi, grožđe i drugo voće'),
+    'superhrana-3': ('zeleno-lisnato', 'Listovi spanaća u činiji'),
+    'superhrana-4': ('krstasice', 'Brokoli i ljubičasti karfiol'),
+    'superhrana-5': ('povrce', 'Šargarepa i cvekla'),
+    'superhrana-6': ('mahunarke', 'Činija leblebija'),
+    'superhrana-7': ('laneno-seme', 'Njiva lana u cvetu'),
+    'superhrana-8': ('orasasto', 'Orasi'),
+    'superhrana-9': ('zacini', 'Kurkuma u korenu, sušena i u prahu'),
+    'superhrana-10': ('zitarice', 'Ovsena kaša sa voćem'),
+    'superhrana-11': ('zeleni-caj', 'Biljni čaj u staklenoj šolji'),
+    'superhrana-12': ('crna-cokolada', 'Komadi crne čokolade'),
+    'crevne-bakterije': ('kiseli-kupus', 'Kiseli kupus u drvenoj činiji'),
+    'preporuke': ('obrok', 'Tanjir sa lososom, kinoom i brokolijem'),
 }
 KARTICE = {'meso', 'mleko', 'jaja', 'preradjena-hrana'} | {'superhrana-%d' % i for i in range(1, 13)}
 PREGLED = [  # kratak pregled na vrhu: (id, naslov, opis, slika)
@@ -63,9 +63,9 @@ def figura(ime, alt, klasa='hrana-slika'):
     if not s:
         return ''
     utm = '?utm_source=ors_rs&utm_medium=referral'
-    return ('<figure class="%s"><img src="static/img/ishrana/%s.jpg" alt="%s" width="1200" height="800" loading="lazy" decoding="async">'
+    return ('<figure class="%s"><img src="{{ROOT}}static/img/ishrana/%s.jpg" srcset="{{ROOT}}static/img/ishrana/%s-640.jpg 640w, {{ROOT}}static/img/ishrana/%s.jpg 1200w" sizes="(min-width: 1000px) 760px, 100vw" alt="%s" width="1200" height="800" loading="lazy" decoding="async">'
             '<figcaption>Foto: <a href="%s" rel="noopener"><span data-notr>%s</span></a>, <a href="https://unsplash.com/%s" rel="noopener">Unsplash</a></figcaption></figure>'
-            % (klasa, ime, e(alt), e(s['autor_url'] + utm), e(s['autor']), utm))
+            % (klasa, ime, ime, ime, e(alt), e(s['autor_url'] + utm), e(s['autor']), utm))
 
 
 def naslov_tekst(red):
@@ -173,7 +173,7 @@ pregled = ['    <nav class="ishrana-pregled" aria-labelledby="pregled-naslov">',
 for hid, n, opis, ime in PREGLED:
     slika = ''
     if ime and ime in izvori:
-        slika = '<img src="static/img/ishrana/%s.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async">' % ime
+        slika = '<img src="{{ROOT}}static/img/ishrana/%s-640.jpg" alt="" width="640" height="427" loading="lazy" decoding="async">' % ime
     pregled.append('        <li><a href="#%s">%s<span class="pregled-naslov">%s</span><span class="pregled-opis">%s</span></a></li>' % (hid, slika, n, opis))
 pregled += ['      </ul>', '      <button type="button" class="dugme dugme-obrub dugme-mali otvori-sve" hidden>Otvorite sve delove teksta</button>', '    </nav>', '']
 
