@@ -604,3 +604,7 @@ html[data-tema="tamna"] .vk-boja-7 { --a: #172b31; --b: #CDEDF5; }
 .ps-niz img.ps-logo-sb-novi-sad { height: 57px; }
 .ps-niz img.ps-logo-vma { height: 79px; }
 .partner-tekst b, .partner-tekst small { color: inherit !important; }
+
+/* Pretraga na početnoj: isti razmak ispod kao iznad */
+.pocetna-pretraga { padding-bottom: 32px !important; }
+.pocetna-pretraga .pomoc { margin-bottom: 0; }
