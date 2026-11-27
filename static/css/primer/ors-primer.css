@@ -507,3 +507,8 @@ html.disleksija.meni-otvoren { overflow: hidden; }
   .glavni-meni.otvoren .cta-mob { display: grid; grid-template-columns: 1fr; gap: 10px; }
   .glavni-meni.otvoren .cta-mob .dugme { width: 100%; justify-content: center; text-align: center; min-height: 48px; }
 }
+/* Filteri arhive: oznake i polja u istom redu, pomoćni tekst ispod ne pomera poravnanje (27. 11.) */
+.pretraga { align-items: start; }
+.pretraga .filter-polje label { min-height: 1.5em; line-height: 1.5; }
+.pretraga .filter-polje .pomoc { margin: 0; font-size: .875rem; }
+@media (min-width: 760px) and (max-width: 979.98px) { .pretraga { grid-template-columns: 1fr 1fr; } .pretraga .filter-trazi { grid-column: 1 / -1; } }
