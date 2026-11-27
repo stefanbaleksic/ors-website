@@ -556,3 +556,9 @@ html[data-tema="tamna"] .vk-boja-7 { --a: #172b31; --b: #CDEDF5; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .partneri-traka .partner-znak { background: #e6edf3; border-color: transparent; } }
 :root[data-theme="dark"] .partneri-traka .partner-znak { background: #e6edf3; border-color: transparent; }
 .partneri-traka .partner-znak-tekst b, .partneri-traka .partner-znak-tekst small { color: #59636e !important; }
+
+/* Vodič za osteoporozu: oznaka dodatka i mitovi */
+.tekst .dodatak-oznaka { display: inline-block; margin: -4px 0 14px; padding: 2px 10px; font-size: .8rem; font-weight: 600; color: var(--fgColor-attention, #7d4e00); background: var(--bgColor-attention-muted, #fff8c5); border: 1px solid var(--borderColor-attention-muted, #d4a72c66); border-radius: 6px; }
+.tekst dl.mitovi { margin: 0 0 1.5em; display: grid; gap: 10px; }
+.tekst dl.mitovi dt { margin: 0; font-weight: 700; }
+.tekst dl.mitovi dd { margin: 0 0 8px; padding: 0 0 12px 14px; border-left: 3px solid var(--rezeda, #3AB89A); border-bottom: 1px solid var(--linija); }
