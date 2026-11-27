@@ -4803,5 +4803,13 @@
 "Foto: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>v⟦4⟧osk</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>": "Photo: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>v⟦4⟧osk</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>",
 "Foto: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>David Trinks</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>": "Photo: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>David Trinks</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>",
 "Foto: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>Sweet Life</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>": "Photo: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>Sweet Life</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>",
-"Foto: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>Marcus Ng</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>": "Photo: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>Marcus Ng</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>"
+"Foto: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>Marcus Ng</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>": "Photo: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>Marcus Ng</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>",
+"<span class=\"⟦0⟧\">Brošure i vodiči o bolestima</span><span class=\"⟦1⟧\">⟦2⟧</span>": "<span class=\"⟦0⟧\">Brochures and guides on conditions</span><span class=\"⟦1⟧\">⟦2⟧</span>",
+"<span class=\"⟦0⟧\">Lekovi i lečenje</span><span class=\"⟦1⟧\">⟦2⟧</span>": "<span class=\"⟦0⟧\">Medicines and treatment</span><span class=\"⟦1⟧\">⟦2⟧</span>",
+"<span class=\"⟦0⟧\">Ishrana i vežbanje</span><span class=\"⟦1⟧\">⟦2⟧</span>": "<span class=\"⟦0⟧\">Diet and exercise</span><span class=\"⟦1⟧\">⟦2⟧</span>",
+"<span class=\"⟦0⟧\">Rad, prava i rehabilitacija</span><span class=\"⟦1⟧\">⟦2⟧</span>": "<span class=\"⟦0⟧\">Work, rights and rehabilitation</span><span class=\"⟦1⟧\">⟦2⟧</span>",
+"<span class=\"⟦0⟧\">Stručna predavanja i radovi</span><span class=\"⟦1⟧\">⟦2⟧</span>": "<span class=\"⟦0⟧\">Expert lectures and papers</span><span class=\"⟦1⟧\">⟦2⟧</span>",
+"<span class=\"⟦0⟧\">Izveštaji i kongresi</span><span class=\"⟦1⟧\">⟦2⟧</span>": "<span class=\"⟦0⟧\">Reports and congresses</span><span class=\"⟦1⟧\">⟦2⟧</span>",
+"<span class=\"⟦0⟧\">Deklaracije i zagovaranje</span><span class=\"⟦1⟧\">⟦2⟧</span>": "<span class=\"⟦0⟧\">Declarations and advocacy</span><span class=\"⟦1⟧\">⟦2⟧</span>",
+"<span class=\"⟦0⟧\">O udruženju</span><span class=\"⟦1⟧\">⟦2⟧</span>": "<span class=\"⟦0⟧\">About the association</span><span class=\"⟦1⟧\">⟦2⟧</span>"
 }

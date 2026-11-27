@@ -1564,12 +1564,46 @@ def lista_fajlova(fajlovi):
         n = naslovi.get(f["put"], lep_naziv_fajla(f["naziv"]))
         if n:
             lista.append((n, f))
-    stavke = []
+    grupe = {}
     for n, f in sorted(lista, key=lambda x: x[0].lower()):
         ext = (os.path.splitext(unquote(f["put"]))[1][1:] or "fajl").upper()
-        stavke.append('<li><a href="%s" title="%s"><span class="tip">%s</span><span class="fajl-naslov">%s</span></a></li>' % (fajl(f["put"]), html.escape(n), html.escape(ext), html.escape(n)))
+        li = '<li><a href="%s" title="%s"><span class="tip">%s</span><span class="fajl-naslov">%s</span></a></li>' % (fajl(f["put"]), html.escape(n), html.escape(ext), html.escape(n))
+        grupe.setdefault(grupa_fajla(n, ext), []).append(li)
+    delovi = ""
+    for i, (gid, gnaslov) in enumerate(GRUPE_FAJLOVA):
+        if gid not in grupe:
+            continue
+        otv = " open data-otvoreno" if not delovi else ""
+        delovi += ('<details class="arhiva-godina fajlovi-grupa" id="dok-%s"%s><summary><span class="ag-god">%s</span><span class="ag-broj">%d</span></summary>'
+                   '<ul class="fajlovi fajlovi-svi">%s</ul></details>') % (gid, otv, gnaslov, len(grupe[gid]), "".join(grupe[gid]))
     return ('<div class="pretraga pretraga-fajlovi"><label for="trazi-fajl">Pretražite %d dokumenata</label><input id="trazi-fajl" type="search" data-pretraga="fajlovi" placeholder="npr. biološki lekovi, banja, ishrana" autocomplete="off">'
-            '<p class="pretraga-nema" hidden>Nema dokumenata za ovu pretragu.</p></div><ul class="fajlovi fajlovi-svi">%s</ul>') % (len(lista), "".join(stavke))
+            '<p class="pretraga-nema" hidden>Nema dokumenata za ovu pretragu.</p></div>%s') % (len(lista), delovi)
+
+
+GRUPE_FAJLOVA = [
+    ("bolesti", "Brošure i vodiči o bolestima"), ("lecenje", "Lekovi i lečenje"), ("ishrana", "Ishrana i vežbanje"),
+    ("rad", "Rad, prava i rehabilitacija"), ("predavanja", "Stručna predavanja i radovi"), ("izvestaji", "Izveštaji i kongresi"),
+    ("zagovaranje", "Deklaracije i zagovaranje"), ("udruzenje", "O udruženju"),
+]
+
+
+def grupa_fajla(n, ext):
+    m = n.lower()
+    if re.search(r"biografija|statut|osnivačk|deset godina|godišnji izveštaj|annual report|medijski izveštaj|media report|rts|svetski dan artritisa", m):
+        return "udruzenje"
+    if re.search(r"deklaracij|declaration|zagovaranj|samit|summit|edgar stene|transferability|anketa pare", m):
+        return "zagovaranje"
+    if re.search(r"program kongresa|izveštaj|konferencij|kongres|sastanak grupe|vebinar|welcome to serbia", m):
+        return "izvestaji"
+    if re.search(r"priručnik za (zaposlene|povratak|mlade)|radn[aeu] (sposobnost|produktivnost)|rehabilitacij|cenovnik|pravilnik", m):
+        return "rad"
+    if re.search(r"ishran|dijet|kalcijum|vežb|fizičk|kolagen|vitamin d", m) and ext in ("PDF", "DOC") or re.search(r"ishran|dijet|kalcijum|letak sa vežbama", m):
+        return "ishrana"
+    if ext in ("PPT", "PPTX") or re.search(r"naučni rad|komunikacij|optimizm|kvalitet života|porodičnog zdravlja|uticaj terapije|psihofizičk|predavanje", m):
+        return "predavanja"
+    if re.search(r"lek|metotreksat|biosimilar|glukokortikoid|imunizacij|vakcin|covid|t2t|terapij|praćenje|procena težine|hirurš", m):
+        return "lecenje"
+    return "bolesti"
 
 # ---------------------------------------------------------------- izrada
 META_RE = re.compile(r"^\s*<!--meta\s*(\{.*?\})\s*-->", re.S)

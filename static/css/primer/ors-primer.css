@@ -644,3 +644,6 @@ html:not([data-tema="tamna"]) .podnozje p, html:not([data-tema="tamna"]) .podnoz
 html:not([data-tema="tamna"]) .podnozje .dno { border-top-color: var(--borderColor-default, #d1d9e0); }
 .mk-bez-slike { color: #8f1069 !important; background: #fbeaf5 !important; }
 html[data-tema="tamna"] .mk-bez-slike { color: #f3b6dd !important; background: #3a1f33 !important; }
+.fajlovi-grupa > .fajlovi-svi { padding: 0 16px 18px; margin: 0; }
+.fajlovi-grupa > summary { font-size: 1.15rem; }
+.pretraga-fajlovi + .fajlovi-grupa { margin-top: 0; }

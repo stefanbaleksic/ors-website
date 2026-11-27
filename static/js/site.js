@@ -151,6 +151,7 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
       }, { once: true });
     }
     var godine = Array.prototype.slice.call(koren.querySelectorAll('details.arhiva-godina'));
+    var listaLi = fajlovi ? '.fajlovi-svi > li:not([hidden])' : '.arhiva-lista > li:not([hidden])';
     var tajmer;
     function primeni() {
       var reci = normalizuj(polje.value).trim().split(' ').filter(Boolean);
@@ -165,7 +166,7 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
         li.hidden = !ok; if (ok) vidljivo++;
       });
       godine.forEach(function (d) {
-        var ima = !!d.querySelector('.arhiva-lista > li:not([hidden])');
+        var ima = !!d.querySelector(listaLi);
         d.hidden = !ima;
         if (aktivno) d.open = ima; else d.open = d.hasAttribute('data-otvoreno');
       });
