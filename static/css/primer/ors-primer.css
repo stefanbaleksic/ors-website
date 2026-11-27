@@ -429,3 +429,10 @@ html.disleksija.meni-otvoren { overflow: hidden; }
   .tabela-omot table.slozena td:first-child { font-weight: var(--base-text-weight-semibold, 600); color: var(--fgColor-accent, inherit); }
   .tabela-omot table.slozena td:first-child::before { content: none; }
 }
+
+/* Priručnik o ishrani: preporučene porcije, spisak namirnica, potpis, literatura */
+.tekst p.namirnice { color: var(--fgColor-muted); font-style: italic; margin-top: -4px; }
+.tekst ul.preporuka { list-style: none; padding: 12px 16px; margin: 0 0 16px; border-left: 4px solid var(--rezeda, #3AB89A); background: var(--bgColor-muted); border-radius: 6px; }
+.tekst ul.preporuka li { margin: 2px 0; }
+.tekst p.potpis { text-align: right; font-style: italic; }
+.tekst ol.literatura { font-size: 0.9em; overflow-wrap: anywhere; }
