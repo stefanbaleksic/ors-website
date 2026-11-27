@@ -1,0 +1,74 @@
+[
+ {
+  "ime": "spa-kicma",
+  "id": "5thrMBqG5E0",
+  "autor": "Julius Toltesi",
+  "autor_url": "https://unsplash.com/@julius_toltesi",
+  "foto_url": "https://unsplash.com/photos/5thrMBqG5E0",
+  "alt_en": "Close-up of an anatomical model of the lower spine and pelvis, with one intervertebral disc highlighted in red",
+  "alt_sr": "Krupni plan anatomskog modela donjeg dela kičme i karlice, sa jednim međupršljenskim diskom istaknutim crvenom bojom"
+ },
+ {
+  "ime": "spa-ledja",
+  "id": "bNdiJ1FEbV4",
+  "autor": "Sasun Bughdaryan",
+  "autor_url": "https://unsplash.com/@sasun1990",
+  "foto_url": "https://unsplash.com/photos/bNdiJ1FEbV4",
+  "alt_en": "Woman in a light blue shirt, seen from the side without her face, holding her lower back with one hand",
+  "alt_sr": "Žena u svetloplavoj majici, snimljena sa strane bez lica, drži se rukom za donji deo leđa"
+ },
+ {
+  "ime": "spa-mr",
+  "id": "U9IriDpTcg4",
+  "autor": "David Trinks",
+  "autor_url": "https://unsplash.com/@dtrinksrph",
+  "foto_url": "https://unsplash.com/photos/U9IriDpTcg4",
+  "alt_en": "Magnetic resonance imaging scanner with an empty patient table in a hospital room",
+  "alt_sr": "Aparat za magnetnu rezonancu sa praznim stolom za pacijenta u bolničkoj prostoriji"
+ },
+ {
+  "ime": "spa-lekar",
+  "id": "iyeUwItlIPk",
+  "autor": "Vitaly Gariev",
+  "autor_url": "https://unsplash.com/@silverkblack",
+  "foto_url": "https://unsplash.com/photos/iyeUwItlIPk",
+  "alt_en": "Young female doctor in a white coat listening to a young male patient across her desk",
+  "alt_sr": "Mlada lekarka u belom mantilu sluša mladog pacijenta preko radnog stola"
+ },
+ {
+  "ime": "spa-injekcija",
+  "id": "0rXHOonM9Ug",
+  "autor": "Sweet Life",
+  "autor_url": "https://unsplash.com/@sweetlifediabetes",
+  "foto_url": "https://unsplash.com/photos/0rXHOonM9Ug",
+  "alt_en": "Person holding an injection pen in one hand and pinching the skin of the abdomen with the other, preparing to self-inject",
+  "alt_sr": "Osoba drži pen za injekciju u jednoj ruci, a drugom hvata kožu na stomaku, spremajući se da sama sebi da injekciju"
+ },
+ {
+  "ime": "spa-istezanje",
+  "id": "EUk6LRg9alk",
+  "autor": "Vitaly Gariev",
+  "autor_url": "https://unsplash.com/@silverkblack",
+  "foto_url": "https://unsplash.com/photos/EUk6LRg9alk",
+  "alt_en": "Young woman on a yoga mat at home, leaning forward and holding her foot in a leg stretch",
+  "alt_sr": "Mlada žena na prostirci za jogu kod kuće, naginje se napred i drži stopalo istežući nogu"
+ },
+ {
+  "ime": "spa-plivanje",
+  "id": "ZbbhkQ0M2AM",
+  "autor": "Marcus Ng",
+  "autor_url": "https://unsplash.com/@marcusxsnapz",
+  "foto_url": "https://unsplash.com/photos/ZbbhkQ0M2AM",
+  "alt_en": "Swimmer doing front crawl in a lane of a pool",
+  "alt_sr": "Plivač pliva kraul u stazi bazena"
+ },
+ {
+  "ime": "spa-oko",
+  "id": "In4XVKhYaiI",
+  "autor": "v2osk",
+  "autor_url": "https://unsplash.com/@v2osk",
+  "foto_url": "https://unsplash.com/photos/In4XVKhYaiI",
+  "alt_en": "Macro close-up of a human eye showing the blue-grey iris and the pupil",
+  "alt_sr": "Makro snimak ljudskog oka sa plavosivom dužicom i zenicom"
+ }
+]

@@ -1,5 +1,14 @@
 == aksijalni-spondiloartritis
+pregled: sta-je | Šta je aksSpA | What is axSpA | Bolest kičme i karlice i kako napreduje | A disease of the spine and pelvis and how it progresses | spa-kicma
+pregled: simptomi | Simptomi | Symptoms | Kako prepoznati zapaljenski bol u leđima | How to recognise inflammatory back pain | spa-ledja
+pregled: van-kicme | Oči, creva, koža | Eyes, bowel, skin | Kada bolest zahvati druge organe | When the disease affects other organs | spa-oko
+pregled: dijagnoza | Dijagnoza | Diagnosis | Rendgen, magnetna rezonanca i analize | X-ray, MRI and tests | spa-mr
+pregled: pracenje | Kontrole | Check-ups | BASDAI, ASDAS i šta se prati | BASDAI, ASDAS and what is monitored | spa-lekar
+pregled: lecenje | Lečenje | Treatment | NSAIL, biološki i ciljani lekovi | NSAIDs, biologic and targeted medicines | spa-injekcija
+pregled: vezbe | Vežbe | Exercise | Istezanje, disanje, snaga i držanje | Stretching, breathing, strength and posture | spa-istezanje
+pregled: zivot | Život sa bolešću | Living with the disease | Posao, san, porodica i putovanja | Work, sleep, family and travel | spa-plivanje
 ## sta-je | Šta je aksijalni spondiloartritis? | What is axial spondyloarthritis?
+slika: spa-kicma
 p: Aksijalni spondiloartritis (aksSpA) je hronična zapaljenska bolest kičme i krsno-bedrenih (sakroilijačnih) zglobova, koji povezuju kičmu sa karlicom. Ranije se nazivao ankilozirajući spondilitis ili Behterevljeva bolest.
 = Axial spondyloarthritis (axSpA) is a chronic inflammatory disease of the spine and the sacroiliac joints, which connect the spine to the pelvis. It used to be called ankylosing spondylitis or Bechterew's disease.
 p: Postoje 2 oblika. Kod radiografskog oblika promene na krsno-bedrenim zglobovima vide se na rendgenu. Kod neradiografskog oblika rendgen je uredan, a zapaljenje se vidi na magnetnoj rezonanci. Oba oblika mogu da izazovu jednako jake tegobe.
@@ -8,6 +17,20 @@ p: Kod dela obolelih zapaljenje vremenom dovodi do stvaranja nove kosti između 
 = In some people the inflammation eventually leads to new bone forming between the vertebrae, so the spine loses mobility. Modern treatment and regular exercise can slow or prevent this process.
 p: Bolest skoro uvek počinje pre 45. godine, najčešće u 20-im godinama. Muškarci i žene obolevaju približno jednako često, ali se kod žena dijagnoza češće postavlja kasnije.
 = The disease almost always begins before 45, most often in the 20s. Men and women are affected about equally, but women are more often diagnosed later.
+
+## tok-bolesti | Kako bolest napreduje | How the disease progresses | dodatak
+p: Aksijalni spondiloartritis se kod svakog razvija drugačije. Kod nekih ljudi bolest godinama ostaje blaga, sa povremenim periodima pojačanog bola, dok kod drugih brže dovodi do ukočenja kičme. Unapred se ne može tačno predvideti kakav će tok biti, ali se zna šta ga pogoršava i šta pomaže.
+= Axial spondyloarthritis develops differently in each person. In some people it stays mild for years, with occasional periods of worse pain, while in others it leads to spinal stiffening more quickly. The course cannot be predicted exactly in advance, but it is known what makes it worse and what helps.
+p: Bolest obično počinje u krsno-bedrenim zglobovima, na prelazu kičme u karlicu, a zatim može da se širi naviše, na slabinski, grudni i vratni deo kičme. Zapaljenje zahvata mesta na kojima se tetive i veze pripajaju za kost (enteze). Telo pokušava da ta mesta „popravi“ stvaranjem nove kosti, pa se kod dela obolelih vremenom stvaraju koštani mostići između pršljenova.
+= The disease usually begins in the sacroiliac joints, where the spine meets the pelvis, and can then spread upwards to the lower back, chest and neck sections of the spine. The inflammation affects the places where tendons and ligaments attach to bone (entheses). The body tries to "repair" these sites by forming new bone, so in some people small bony bridges gradually form between the vertebrae.
+p: Neradiografski oblik ne znači „lakšu“ bolest. Bol, ukočenost i umor mogu biti jednako izraženi kao kod radiografskog oblika. Kod jednog dela obolelih neradiografski oblik posle nekoliko godina pređe u radiografski, a kod mnogih ostaje isti.
+= The non-radiographic form does not mean a "milder" disease. Pain, stiffness and fatigue can be just as severe as in the radiographic form. In some people the non-radiographic form becomes radiographic after several years, while in many it stays the same.
+li: tok sa periodima smirivanja i pogoršanja (napadi bola, često posle stresa, infekcije ili preopterećenja)
+= a course with calmer periods and flares (bouts of pain, often after stress, infection or overexertion)
+li: brže napredovanje se češće viđa kod muškaraca, pušača, osoba sa visokim CRP-om i onih kod kojih su promene na rendgenu već prisutne
+= faster progression is more common in men, smokers, people with a high CRP and those who already have changes on X-ray
+li: redovne vežbe i lečenje koje smiruje zapaljenje čuvaju pokretljivost i kvalitet života
+= regular exercise and treatment that calms the inflammation preserve mobility and quality of life
 
 ## uzroci | Uzroci i faktori rizika | Causes and risk factors
 p: Uzrok nije sasvim poznat. Najvažniji nasledni faktor je gen HLA-B27, koji ima većina obolelih. Ipak, većina ljudi sa HLA-B27 nikada ne dobije ovu bolest.
@@ -22,6 +45,7 @@ li: neke crevne i urinarne infekcije mogu da budu okidač kod osoba sa sklonoš�
 = some gut and urinary infections may act as a trigger in people with a tendency
 
 ## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+slika: spa-ledja
 p: Glavni simptom je zapaljenski bol u leđima. On se razlikuje od uobičajenog, mehaničkog bola koji nastaje od opterećenja.
 = The main symptom is inflammatory back pain. It differs from ordinary, mechanical back pain caused by strain.
 li: bol u krstima i zadnjici koji traje duže od 3 meseca i počinje postepeno
@@ -43,7 +67,43 @@ li: umor i otežano duboko disanje zbog ukočenosti grudnog koša
 p: Ako ste mlađi od 45 godina i bol u krstima ima ove osobine, tražite uput za reumatologa. Od prvih tegoba do dijagnoze u proseku prođe i više od 5 godina, a lečenje je uspešnije što ranije počne.
 = If you are under 45 and your back pain has these features, ask for a referral to a rheumatologist. On average more than 5 years pass between the first symptoms and diagnosis, and treatment works better the earlier it starts.
 
+## zapaljenski-bol | Da li je vaš bol u leđima zapaljenski? | Is your back pain inflammatory? | dodatak
+p: Bol u krstima ima skoro svako u nekom periodu života, i u većini slučajeva je mehanički: javlja se posle napora, pojačava se pri kretanju i prolazi uz odmor. Zapaljenski bol se ponaša obrnuto. Odgovorite sebi na sledeća pitanja.
+= Almost everyone has low back pain at some point in life, and in most cases it is mechanical: it appears after exertion, gets worse with movement and eases with rest. Inflammatory pain behaves the other way round. Ask yourself the following questions.
+li: Da li je bol počeo pre 40. ili 45. godine?
+= Did the pain start before the age of 40 or 45?
+li: Da li je počeo postepeno, bez povrede, i traje duže od 3 meseca?
+= Did it start gradually, without an injury, and has it lasted longer than 3 months?
+li: Da li vas budi noću, posebno pred jutro?
+= Does it wake you at night, especially towards morning?
+li: Da li se ujutru osećate ukočeno duže od pola sata?
+= Do you feel stiff in the morning for longer than half an hour?
+li: Da li vam je bolje kada se razgibate, a gore kada dugo mirujete?
+= Do you feel better once you get moving and worse after resting for a long time?
+p: Ako ste na većinu pitanja odgovorili sa „da“, to nije dijagnoza, ali je dobar razlog da o tome razgovarate sa izabranim lekarom i zatražite uput za reumatologa. Ponesite sa sobom spisak tegoba, podatke o bolestima u porodici (psorijaza, zapaljenje creva, uveitis, spondiloartritis) i podatke o tome da li vam pomažu lekovi protiv bolova.
+= If you answered "yes" to most of the questions, this is not a diagnosis, but it is a good reason to talk to your GP and ask for a referral to a rheumatologist. Bring a list of your symptoms, information about illnesses in the family (psoriasis, inflammatory bowel disease, uveitis, spondyloarthritis) and whether painkillers help you.
+
+## van-kicme | Kada bolest zahvati i druge delove tela | When the disease affects other parts of the body | dodatak
+slika: spa-oko
+p: Spondiloartritis nije samo bolest kičme. Ista sklonost ka zapaljenju može da se ispolji na očima, crevima, koži i drugim organima. Važno je da ove znake prepoznate i da ih pomenete reumatologu, jer utiču na izbor lečenja.
+= Spondyloarthritis is not only a disease of the spine. The same tendency to inflammation can show up in the eyes, bowel, skin and other organs. It is important to recognise these signs and mention them to your rheumatologist, because they affect the choice of treatment.
+li: oči: prednji uveitis (zapaljenje dužice) javlja se kod otprilike svakog četvrtog obolelog; oko je crveno, bolno, osetljivo na svetlo i vid je zamagljen, obično na jednom oku
+= eyes: anterior uveitis (inflammation of the iris) occurs in roughly one in four people with the disease; the eye is red, painful, sensitive to light and vision is blurred, usually in one eye
+li: creva: kod dela obolelih postoji Kronova bolest ili ulcerozni kolitis, a kod još većeg broja blago zapaljenje creva bez tegoba; prolivi, krv u stolici i bol u stomaku treba da se prijave lekaru
+= bowel: some people have Crohn's disease or ulcerative colitis, and even more have mild bowel inflammation without symptoms; diarrhoea, blood in the stool and abdominal pain should be reported to a doctor
+li: koža i nokti: psorijaza, ljuspaste crvene promene na laktovima, kolenima ili poglavini
+= skin and nails: psoriasis, scaly red patches on the elbows, knees or scalp
+li: tetive i pete: bol na pripoju Ahilove tetive ili na tabanu (plantarna fascija), posebno pri prvim koracima ujutru
+= tendons and heels: pain where the Achilles tendon attaches or under the sole of the foot (plantar fascia), especially with the first steps in the morning
+li: kosti: zapaljenje i smanjena pokretljivost povećavaju rizik od osteoporoze i preloma pršljenova, čak i kod mlađih ljudi
+= bones: inflammation and reduced mobility increase the risk of osteoporosis and vertebral fractures, even in younger people
+li: srce i krvni sudovi: rizik od bolesti srca je nešto veći nego u opštoj populaciji, pa su važni krvni pritisak, holesterol i nepušenje
+= heart and blood vessels: the risk of heart disease is somewhat higher than in the general population, so blood pressure, cholesterol and not smoking are important
+p: Uveitis je hitno stanje. Ako primetite crveno, bolno oko sa zamagljenim vidom, javite se oftalmologu isti dan. Mnogi oboleli nose kod sebe kratku belešku da imaju spondiloartritis, kako bi lekar u hitnoj službi brže posumnjao na uveitis.
+= Uveitis is an emergency. If you notice a red, painful eye with blurred vision, see an eye specialist the same day. Many people carry a short note saying they have spondyloarthritis, so that the emergency doctor will suspect uveitis more quickly.
+
 ## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+slika: spa-mr
 li: razgovor o osobinama bola i pregled pokretljivosti kičme i grudnog koša
 = a talk about the features of the pain and an examination of spine and chest mobility
 li: rendgen karlice za krsno-bedrene zglobove
@@ -55,7 +115,25 @@ li: analiza na HLA-B27 i nalazi zapaljenja (SE, CRP), koji mogu biti i uredni
 p: Aktivnost bolesti se prati upitnicima BASDAI i ASDAS, koje pacijent popunjava pri kontrolama.
 = Disease activity is followed with the BASDAI and ASDAS questionnaires, which patients fill in at check-ups.
 
+## pracenje | Kontrole i praćenje bolesti | Check-ups and monitoring | dodatak
+slika: spa-lekar
+p: Posle postavljanja dijagnoze reumatolog prati koliko je bolest aktivna i da li lečenje deluje. U početku i pri promeni terapije kontrole su češće, obično na svaka 3 meseca, a kada je bolest mirna, ređe, na 6 do 12 meseci.
+= After the diagnosis, the rheumatologist monitors how active the disease is and whether treatment is working. At first and when treatment changes, check-ups are more frequent, usually every 3 months, and when the disease is calm, less often, every 6 to 12 months.
+li: BASDAI: upitnik od šest pitanja o umoru, bolu u kičmi i zglobovima, osetljivosti i jutarnjoj ukočenosti; rezultat 4 ili više obično znači aktivnu bolest
+= BASDAI: a six-question questionnaire about fatigue, spinal and joint pain, tenderness and morning stiffness; a score of 4 or more usually means active disease
+li: ASDAS: zbir koji uključuje odgovore pacijenta i CRP iz krvi; cilj lečenja je ASDAS ispod 2,1, a idealno ispod 1,3
+= ASDAS: a score that combines the patient's answers and CRP from a blood test; the treatment goal is an ASDAS below 2.1, ideally below 1.3
+li: merenje pokretljivosti kičme i grudnog koša (rastojanje prsti–pod, rastojanje potiljak–zid, širenje grudnog koša)
+= measurement of spinal and chest mobility (finger-to-floor distance, occiput-to-wall distance, chest expansion)
+li: analize krvi (CRP, SE, krvna slika, jetrine probe, kreatinin), posebno dok uzimate lekove
+= blood tests (CRP, ESR, blood count, liver tests, creatinine), especially while you are taking medicines
+li: rendgen kičme na nekoliko godina i MR kada je potrebno da se proveri zapaljenje
+= a spinal X-ray every few years and an MRI when inflammation needs to be checked
+p: Pre kontrole zapišite kako ste se osećali, koliko često ste uzimali lekove protiv bolova i da li ste imali napade bola, probleme sa očima ili crevima. Tako ćete u kratkom pregledu reći ono najvažnije. Upitnik BASDAI možete popuniti i kod kuće, svakih nekoliko nedelja, i rezultate doneti na pregled.
+= Before a check-up, write down how you have been feeling, how often you took painkillers and whether you had flares, eye or bowel problems. That way you will cover the most important things in a short appointment. You can also fill in the BASDAI questionnaire at home every few weeks and bring the results.
+
 ## lecenje | Kako se leči | How it is treated
+slika: spa-injekcija
 p: Cilj lečenja je da se smanje bol i ukočenost, očuva pokretljivost kičme i spreči oštećenje. Lečenje se sastoji od vežbi i lekova i jedno bez drugog ne daje pun efekat.
 = The goal of treatment is to reduce pain and stiffness, keep the spine mobile and prevent damage. Treatment combines exercise and medicines, and neither gives the full effect without the other.
 li: svakodnevne vežbe istezanja, jačanja i disanja, uz fizioterapeuta na početku
@@ -73,7 +151,51 @@ li: injekcije kortikosteroida u zglob ili oko tetive, ali ne dugotrajno u tablet
 p: Pregled lekova, uključujući biološke lekove kao što je etanercept (<span data-notr>Enbrel</span>), nalazi se na stranici <a href="lekovi.html">Lekovi i terapije</a>.
 = An overview of medicines, including biologics such as etanercept (<span data-notr>Enbrel</span>), is on the <a href="lekovi.html">Medicines and treatments</a> page.
 
+## lekovi | Lekovi detaljnije | More about medicines | dodatak
+p: Lečenje se planira prema cilju: da bol i ukočenost budu što manji, da se očuva pokretljivost i da možete da radite i živite kako želite. Ako cilj nije postignut za nekoliko meseci, lečenje se menja.
+= Treatment is planned towards a goal: keeping pain and stiffness as low as possible, preserving mobility and allowing you to work and live as you wish. If the goal is not reached within a few months, treatment is changed.
+p: Nesteroidni antiinflamatorni lekovi (NSAIL), kao što su ibuprofen, diklofenak, naproksen ili etorikoksib, kod ove bolesti ne služe samo protiv bola, već smiruju i zapaljenje. Zato ih reumatolog često propisuje redovno, u punoj dozi, dok je bolest aktivna. Ako jedan NSAIL ne pomogne posle 2 do 4 nedelje, obično se proba drugi.
+= Non-steroidal anti-inflammatory drugs (NSAIDs), such as ibuprofen, diclofenac, naproxen or etoricoxib, are not only painkillers in this disease but also calm inflammation. That is why rheumatologists often prescribe them regularly, at full dose, while the disease is active. If one NSAID does not help after 2 to 4 weeks, another is usually tried.
+li: uzimajte NSAIL uz obrok i ne kombinujte dva različita NSAIL-a
+= take NSAIDs with food and do not combine two different NSAIDs
+li: ako imate tegobe sa želucem, čir u prošlosti ili ste stariji, lekar može uz NSAIL da propiše zaštitu želuca
+= if you have stomach problems, have had an ulcer or are older, the doctor may prescribe stomach protection alongside the NSAID
+li: kod dugotrajne upotrebe redovno se kontrolišu krvni pritisak i rad bubrega
+= with long-term use, blood pressure and kidney function are checked regularly
+p: Kada NSAIL ne smire bolest, reumatolog uvodi biološki lek ili ciljani lek u tabletama. Biološki lekovi blokiraju signalne molekule zapaljenja, TNF-alfa ili interleukin 17, i najčešće se daju potkožnom injekcijom koju pacijent posle obuke daje sam. JAK inhibitori se uzimaju u obliku tableta. Ovi lekovi kod većine obolelih značajno smanjuju bol i ukočenost, često već u prvim nedeljama.
+= When NSAIDs do not control the disease, the rheumatologist starts a biologic medicine or a targeted tablet. Biologics block signalling molecules of inflammation, TNF-alpha or interleukin 17, and are most often given as an injection under the skin that patients give themselves after training. JAK inhibitors are taken as tablets. In most people these medicines markedly reduce pain and stiffness, often within the first weeks.
+li: pre početka lečenja proverava se da li postoji skrivena tuberkuloza ili hepatitis
+= before treatment starts, tests check for hidden tuberculosis or hepatitis
+li: pre uvođenja leka dobro je obnoviti vakcine (grip, pneumokok, a po savetu lekara i druge)
+= before starting the medicine it is good to update vaccinations (flu, pneumococcus and others on the doctor's advice)
+li: ako imate uveitis ili zapaljenje creva, to utiče na izbor leka, jer neki lekovi bolje deluju na te tegobe od drugih
+= if you have uveitis or inflammatory bowel disease, this affects the choice of medicine, because some medicines work better for these problems than others
+li: kod temperature ili ozbiljne infekcije javite se lekaru pre sledeće doze
+= if you have a fever or a serious infection, contact your doctor before the next dose
+p: Ne prekidajte lek samo zato što se osećate dobro. Ako je bolest dugo mirna, reumatolog može da proba da smanji dozu ili produži razmak između doza, ali to se radi postepeno i pod kontrolom.
+= Do not stop a medicine just because you feel well. If the disease has been calm for a long time, the rheumatologist may try to lower the dose or lengthen the interval between doses, but this is done gradually and under supervision.
+
+## vezbe | Vežbe korak po korak | Exercise step by step | dodatak
+slika: spa-istezanje
+p: Vežbanje je kod aksijalnog spondiloartritisa deo lečenja, a ne dodatak. Lekovi smiruju zapaljenje, a vežbe čuvaju pokretljivost kičme, snagu mišića i dobro držanje. Najbolje je da prve vežbe naučite uz fizioterapeuta, a zatim ih radite kod kuće svakog dana.
+= In axial spondyloarthritis, exercise is part of treatment, not an extra. Medicines calm the inflammation, and exercise preserves spinal mobility, muscle strength and good posture. It is best to learn the first exercises with a physiotherapist and then do them at home every day.
+li: istezanje: lagano istezanje kičme, kukova, ramena i zadnje lože, svaku poziciju zadržite 20 do 30 sekundi, bez cimanja
+= stretching: gently stretch the spine, hips, shoulders and hamstrings, holding each position for 20 to 30 seconds without bouncing
+li: pokretljivost: okreti i savijanja trupa i vrata u svim pravcima, polako i do granice bola
+= mobility: turning and bending the trunk and neck in all directions, slowly and up to the point of pain
+li: disanje: duboko disanje grudnim košem, nekoliko puta dnevno, da se očuva širenje grudnog koša
+= breathing: deep chest breathing several times a day to preserve chest expansion
+li: snaga: vežbe za mišiće leđa, stomaka i nogu, uz sopstvenu težinu ili elastičnu traku
+= strength: exercises for the back, abdominal and leg muscles using body weight or an elastic band
+li: držanje: nekoliko minuta dnevno ležite na stomaku i stanite leđima uz zid, sa potiljkom, ramenima i petama uz zid
+= posture: lie on your stomach for a few minutes a day and stand with your back against a wall, with the back of the head, shoulders and heels touching it
+li: kondicija: šetnja, plivanje, vožnja bicikla ili nordijsko hodanje, ukupno oko 150 minuta nedeljno
+= fitness: walking, swimming, cycling or Nordic walking, about 150 minutes a week in total
+p: Vežbe najlakše idu posle tople kupke ili tuširanja, kada su mišići opušteni. Tokom napada bola nemojte potpuno prestati, već smanjite obim i radite blaže vežbe. Grupne vežbe i banjsko lečenje dodatno pomažu, a i motivacija je veća kada se vežba u društvu.
+= Exercise is easiest after a warm bath or shower, when the muscles are relaxed. During a flare do not stop completely, but reduce the amount and do gentler exercises. Group exercise and spa treatment also help, and motivation is higher when exercising with others.
+
 ## zivot | Život sa bolešću | Living with the disease
+slika: spa-plivanje
 li: vežbajte svaki dan po 20 do 30 minuta; plivanje, nordijsko hodanje i joga su posebno pogodni
 = exercise every day for 20 to 30 minutes; swimming, Nordic walking and yoga are especially suitable
 li: pazite na držanje tela tokom rada za računarom i vožnje; spavajte na čvrstom dušeku sa niskim jastukom
@@ -86,6 +208,106 @@ li: redovno kontrolišite gustinu kostiju i zdravlje srca
 = have your bone density and heart health checked regularly
 li: većina obolelih može da radi; razgovarajte sa poslodavcem o prilagođenom radnom mestu i pauzama za kretanje
 = most people can work; talk to your employer about an adjusted workplace and breaks for movement
+
+## bol-umor | Bol, umor i san | Pain, fatigue and sleep | dodatak
+p: Umor je jedna od najčešćih tegoba kod spondiloartritisa i ne znači da ste lenji ili da ne vodite računa o sebi. Nastaje zbog zapaljenja, lošeg sna zbog noćnog bola, ali i zbog brige i stresa. Kada se bolest smiri, i umor se obično smanji.
+= Fatigue is one of the most common complaints in spondyloarthritis and does not mean that you are lazy or not looking after yourself. It is caused by inflammation, poor sleep due to night pain, and also worry and stress. When the disease calms down, fatigue usually lessens too.
+li: ustajte i lagano se razgibajte ako vas bol probudi noću, pa se vratite u krevet
+= get up and move gently if pain wakes you at night, then go back to bed
+li: tuširanje toplom vodom ujutru i nekoliko vežbi istezanja skraćuju jutarnju ukočenost
+= a warm shower in the morning and a few stretching exercises shorten morning stiffness
+li: rasporedite obaveze tokom dana i planirajte kratke pauze pre nego što se iscrpite
+= spread your tasks over the day and plan short breaks before you are exhausted
+li: odlazite na spavanje i budite se u isto vreme; izbegavajte ekrane i kafu uveče
+= go to bed and wake up at the same time; avoid screens and coffee in the evening
+li: toplota (topla kupka, termofor) obično prija kod ukočenosti, a hladne obloge kod otečenog zgloba ili pete
+= heat (a warm bath, a hot water bottle) usually helps with stiffness, and cold packs with a swollen joint or heel
+p: Hronični bol utiče i na raspoloženje. Ako ste duže vreme bezvoljni, napeti ili ne uživate u stvarima koje ste voleli, recite to lekaru. Razgovor sa psihologom ili sa nekim ko i sam ima ovu bolest, na primer sa helperom ORS-a, često pomaže.
+= Chronic pain also affects mood. If you have been feeling low, tense or have lost interest in things you used to enjoy for a long time, tell your doctor. Talking to a psychologist or to someone who has the disease themselves, for example an ORS helper, often helps.
+
+## posao | Posao, vožnja i putovanja | Work, driving and travel | dodatak
+p: Većina ljudi sa aksijalnim spondiloartritisom radi i ima aktivan društveni život. Bolest najčešće počinje u godinama školovanja i početka karijere, pa je dobro na vreme razmisliti kako da posao i bolest uskladite.
+= Most people with axial spondyloarthritis work and have an active social life. The disease usually begins during the years of education and the start of a career, so it is good to think early about how to fit work and the disease together.
+li: menjajte položaj na svakih 30 do 45 minuta; ustanite, prošetajte i istegnite se
+= change position every 30 to 45 minutes; stand up, walk around and stretch
+li: podesite stolicu i ekran tako da ekran bude u visini očiju, a leđa oslonjena
+= adjust your chair and screen so that the screen is at eye level and your back is supported
+li: kod vožnje podesite sedište i naslon za glavu i ugradite šira bočna ogledala ako vam je okretanje vrata ograničeno
+= when driving, adjust the seat and headrest, and fit wider side mirrors if turning your neck is limited
+li: na put ponesite dovoljno leka i potvrdu lekara za lekove u injekcijama; biološki lekovi se nose u ručnom prtljagu, uz hladnu torbicu ako je potrebna
+= when travelling, take enough medicine and a doctor's letter for injectable medicines; biologics go in hand luggage, with a cool bag if needed
+li: na dugim putovanjima pravite pauze za kretanje
+= on long journeys, take breaks to move around
+p: O pravima zaposlenih sa hroničnom bolešću, prilagođavanju radnog mesta i razgovoru sa poslodavcem pročitajte više u <a href="posao-prirucnik.html">priručniku o radu sa reumatskom bolešću</a>.
+= Read more about the rights of employees with a chronic illness, workplace adjustments and talking to your employer in the <a href="posao-prirucnik.html">handbook on working with a rheumatic disease</a>.
+
+## porodica | Žene, trudnoća i porodica | Women, pregnancy and family | dodatak
+p: Kod žena se dijagnoza često postavlja kasnije, jer bolest može da počne netipično, sa više bola u vratu, grudnom košu ili perifernim zglobovima, i sa manje promena na rendgenu. Ako imate zapaljenski bol u leđima, insistirajte na pregledu reumatologa bez obzira na pol.
+= In women the diagnosis is often made later, because the disease can start atypically, with more pain in the neck, chest or peripheral joints and fewer changes on X-ray. If you have inflammatory back pain, insist on seeing a rheumatologist whatever your sex.
+p: Spondiloartritis ne smanjuje plodnost i većina žena ima normalnu trudnoću i zdravu decu. Trudnoću je ipak najbolje planirati zajedno sa reumatologom, jer se neki lekovi moraju prekinuti nekoliko meseci pre začeća, a neki se mogu nastaviti i tokom trudnoće.
+= Spondyloarthritis does not reduce fertility and most women have a normal pregnancy and healthy children. Pregnancy is still best planned together with the rheumatologist, because some medicines must be stopped several months before conception, while others can be continued during pregnancy.
+li: aktivnost bolesti u trudnoći može ostati ista, smanjiti se ili pojačati; posle porođaja su pogoršanja češća
+= disease activity during pregnancy may stay the same, decrease or increase; flares are more common after childbirth
+li: većina NSAIL se ne preporučuje od 20. nedelje trudnoće
+= most NSAIDs are not recommended from the 20th week of pregnancy
+li: muškarci koji planiraju potomstvo takođe treba da pitaju lekara o svojim lekovima
+= men planning to have children should also ask their doctor about their medicines
+p: Bolest se ne nasleđuje direktno, ali je češća u porodicama obolelih. Dete roditelja sa spondiloartritisom ima veći rizik od prosečnog, a ipak ga većina dece nikada ne dobije. Dovoljno je da znaju na koje znake treba da obrate pažnju.
+= The disease is not inherited directly, but it is more common in families of people who have it. A child of a parent with spondyloarthritis has a higher than average risk, yet most such children never develop it. It is enough for them to know which signs to watch for.
+
+## mitovi | Mitovi i činjenice | Myths and facts | dodatak
+mit: „To je samo bol u leđima, proći će.“ | Zapaljenski bol u leđima ne prolazi sam od sebe. Rana dijagnoza i lečenje čuvaju pokretljivost kičme.
+= "It's just back pain, it will pass." | Inflammatory back pain does not go away on its own. Early diagnosis and treatment preserve spinal mobility.
+mit: „Treba da mirujem dok me boli.“ | Kod zapaljenskog bola mirovanje pogoršava ukočenost, a kretanje i vežbe pomažu.
+= "I should rest while it hurts." | With inflammatory pain, rest makes stiffness worse, while movement and exercise help.
+mit: „Ovo je muška bolest.“ | Žene obolevaju skoro jednako često, ali se kod njih dijagnoza češće kasno postavlja.
+= "This is a men's disease." | Women are affected almost as often, but their diagnosis is more often made late.
+mit: „Nalaz HLA-B27 je dijagnoza.“ | HLA-B27 ima mnogo zdravih ljudi. Dijagnoza se postavlja na osnovu tegoba, pregleda i snimaka.
+= "A positive HLA-B27 is the diagnosis." | Many healthy people have HLA-B27. The diagnosis is based on symptoms, examination and imaging.
+mit: „Rendgen je uredan, znači nemam ništa.“ | Kod neradiografskog oblika rendgen je uredan, a zapaljenje se vidi tek na magnetnoj rezonanci.
+= "My X-ray is normal, so there's nothing wrong." | In the non-radiographic form the X-ray is normal and the inflammation is only seen on MRI.
+mit: „Sa ovom bolešću ne mogu da se bavim sportom.“ | Većina sportova je dozvoljena i korisna. Oprez je potreban samo kod sportova sa jakim udarcima kada je kičma već ukočena.
+= "I can't do sport with this disease." | Most sports are allowed and beneficial. Caution is needed only with high-impact sports once the spine is already stiff.
+
+## pitanja-lekaru | Pitanja koja možete postaviti lekaru | Questions you can ask your doctor | dodatak
+li: Koji oblik bolesti imam i koliko je sada aktivna?
+= Which form of the disease do I have and how active is it now?
+li: Koji je cilj lečenja i kada ćemo proveriti da li je postignut?
+= What is the goal of treatment and when will we check whether it has been reached?
+li: Koliko dugo i u kojoj dozi da uzimam NSAIL i kako da zaštitim želudac?
+= How long and at what dose should I take NSAIDs, and how should I protect my stomach?
+li: Da li sam kandidat za biološki ili ciljani lek?
+= Am I a candidate for a biologic or targeted medicine?
+li: Koje vežbe su za mene najbolje i gde mogu da ih naučim?
+= Which exercises are best for me and where can I learn them?
+li: Na šta treba da pazim kod očiju, creva i kostiju?
+= What should I watch for regarding my eyes, bowel and bones?
+li: Šta da radim ako dobijem napad bola ili crveno oko?
+= What should I do if I have a flare or a red eye?
+li: Da li moji lekovi utiču na trudnoću, vakcine ili posao?
+= Do my medicines affect pregnancy, vaccines or work?
+
+## koraci | Deset koraka za svaki dan | Ten steps for every day | dodatak
+ol: Vežbajte svakog dana, makar 15 minuta.
+= Exercise every day, even if only for 15 minutes.
+ol: Uzimajte lekove kako je propisano i ne prekidajte ih na svoju ruku.
+= Take your medicines as prescribed and do not stop them on your own.
+ol: Ne pušite i izbegavajte zadimljene prostorije.
+= Do not smoke and avoid smoky rooms.
+ol: Pazite na držanje pri sedenju, radu i vožnji.
+= Mind your posture when sitting, working and driving.
+ol: Spavajte na čvrstom dušeku sa niskim jastukom.
+= Sleep on a firm mattress with a low pillow.
+ol: Dišite duboko nekoliko puta dnevno.
+= Breathe deeply several times a day.
+ol: Redovno idite na kontrole i vodite beleške o tegobama.
+= Go to your check-ups regularly and keep notes about your symptoms.
+ol: Crveno, bolno oko neka vas odmah odvede kod oftalmologa.
+= A red, painful eye means going to an eye specialist straight away.
+ol: Hranite se raznovrsno, održavajte zdravu težinu i unosite dovoljno kalcijuma i vitamina D.
+= Eat a varied diet, keep a healthy weight and get enough calcium and vitamin D.
+ol: Potražite podršku: helperi i grupe ORS-a su tu za vas.
+= Seek support: ORS helpers and groups are there for you.
 
 ## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
 li: crveno, bolno oko sa zamagljenim vidom i osetljivošću na svetlo (javite se oftalmologu isti dan)

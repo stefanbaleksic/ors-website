@@ -544,6 +544,7 @@ def lokalni_storage(s, root, pismo="lat"):
 _LI_A = re.compile(r'\s*<li><a href="([^"]+\.pdf[^"]*)"><span class="tip">PDF</span>(.*?)</a>(?: · <a href="([^"]+)">čitajte na sajtu</a>)?</li>\s*', re.I)
 _LI_B = re.compile(r'\s*<li><a href="([^"]+\.pdf[^"]*)">(.*?) \(PDF\)</a> · <a href="([^"]+)">čitajte na sajtu</a></li>\s*', re.I)
 _MK_BR = iter(range(1, 100000))
+_BROSURE_OPISI = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "src", "podaci", "brosure-opisi.json"), encoding="utf-8"))
 
 
 def ime_naslovne(pdf):
@@ -567,13 +568,14 @@ def kartica_materijala(naslov, pdf=None, strana=None, kompaktno=False):
                      % (ime_naslovne(pdf), w, h))
     if not slika:
         slika = '<span class="mk-slika mk-bez-slike" aria-hidden="true">PDF</span>'
+    opis = "" if kompaktno else _BROSURE_OPISI.get(ime_naslovne(pdf), "") if pdf else ""
     akcije = []
     if strana:
         akcije.append('<a class="dugme dugme-mali" href="%s" aria-describedby="%s">Čitajte na sajtu</a>' % (strana, hid))
     if pdf:
         akcije.append('<a class="dugme dugme-obrub dugme-mali" href="%s" aria-describedby="%s">%s</a>' % (pdf, hid, "PDF" if strana else "Preuzmite PDF"))
-    return ('<li class="mk%s">%s<div class="mk-telo"><h3 class="mk-naslov" id="%s">%s</h3><p class="mk-akcije">%s</p></div></li>'
-            % (" mk-kompaktno" if kompaktno else "", slika, hid, naslov, "".join(akcije)))
+    return ('<li class="mk%s">%s<div class="mk-telo"><h3 class="mk-naslov" id="%s">%s</h3>%s<p class="mk-akcije">%s</p></div></li>'
+            % (" mk-kompaktno" if kompaktno else "", slika, hid, naslov, ('<p class="mk-opis">%s</p>' % opis) if opis else "", "".join(akcije)))
 
 
 def kartice_materijala(s):
@@ -646,11 +648,20 @@ def ucitaj_tekstove_bolesti():
             if not r or r.startswith("#") and not r.startswith("## "):
                 continue
             if r.startswith("== "):
-                b = tekstovi.setdefault(r[3:].strip(), {"sekcije": [], "linkovi": []})
+                b = tekstovi.setdefault(r[3:].strip(), {"sekcije": [], "linkovi": [], "pregled": []})
+                continue
+            if r.startswith("pregled:"):
+                pid, sr, en_, sr_o, en_o, sl = [x.strip() for x in r[8:].split("|")]
+                b["pregled"].append((pid, sr, sr_o, sl))
+                EN_PAROVI.append((sr, en_)); EN_PAROVI.append((sr_o, en_o))
+                continue
+            if r.startswith("slika:"):
+                sek["slike"].append(r[6:].strip())
                 continue
             if r.startswith("## "):
-                sid, sr, en_ = [x.strip() for x in r[3:].split("|")]
-                sek = {"id": sid, "naslov": sr, "blokovi": []}
+                pol = [x.strip() for x in r[3:].split("|")]
+                sid, sr, en_ = pol[:3]
+                sek = {"id": sid, "naslov": sr, "blokovi": [], "slike": [], "dodatak": "dodatak" in pol[3:]}
                 b["sekcije"].append(sek)
                 EN_PAROVI.append((sr, en_))
                 continue
@@ -665,27 +676,89 @@ def ucitaj_tekstove_bolesti():
                 prevod = redovi[i][2:].strip()
                 i += 1
             sek["blokovi"].append((vrsta, tekst))
-            if prevod:
+            if prevod and vrsta == "mit":
+                for a_, b_ in zip(tekst.split(" | "), prevod.split(" | ")):
+                    EN_PAROVI.append((a_.strip(), b_.strip()))
+            elif prevod:
                 EN_PAROVI.append((tekst, prevod))
     return tekstovi
 
 
-def html_sekcije(blokovi):
+def html_sekcije(blokovi, kao_listu=False):
     out, lista = [], []
     q = None
+    mitovi, ol = [], []
     for vrsta, t in blokovi + [("kraj", "")]:
         if vrsta != "li" and lista:
             out.append("<ul>%s</ul>" % "".join("<li>%s</li>" % x for x in lista))
             lista = []
+        if vrsta != "mit" and mitovi:
+            out.append('<dl class="mitovi">%s</dl>' % "".join("<dt>%s</dt><dd>%s</dd>" % m for m in mitovi))
+            mitovi = []
+        if vrsta != "ol" and ol:
+            out.append("<ol>%s</ol>" % "".join("<li>%s</li>" % x for x in ol))
+            ol = []
         if vrsta == "li":
             lista.append(t)
+        elif vrsta == "mit":
+            mitovi.append(tuple(x.strip() for x in t.split(" | ", 1)))
+        elif vrsta == "ol":
+            ol.append(t)
         elif vrsta == "p":
             out.append("<p>%s</p>" % t)
         elif vrsta == "q":
             q = t
         elif vrsta == "a":
             out.append('<details class="pitanje"><summary>%s</summary><p>%s</p></details>' % (q, t))
-    return "".join(out)
+    return out if kao_listu else "".join(out)
+
+
+# Bolesti sa „vodičkim“ rasporedom (pregled sa slikama, fotografije, harmonike), po uzoru na vodic-osteoporoza
+SLIKE_BOLESTI = os.path.join(STATIC, "img", "bolesti")
+CEO_DEO = {"mitovi", "pitanja-lekaru", "koraci", "hitno", "pitanja", "zapaljenski-bol"}
+
+
+def _izvori_slika_bolesti():
+    p = os.path.join(SLIKE_BOLESTI, "izvori.json")
+    if not os.path.exists(p):
+        return {}
+    return {x["ime"]: x for x in json.load(open(p, encoding="utf-8")) if os.path.exists(os.path.join(SLIKE_BOLESTI, x["ime"] + ".jpg"))}
+
+
+def figura_bolesti(ime, izvori):
+    s = izvori.get(ime)
+    if not s:
+        return ""
+    _par(s["alt_sr"], s["alt_en"])
+    utm = "?utm_source=ors_rs&utm_medium=referral"
+    p = "{{ROOT}}static/img/bolesti/"
+    return ('<figure class="hrana-slika hrana-slika-siroka"><img src="%s%s.jpg" srcset="%s%s-640.jpg 640w, %s%s.jpg 1200w" sizes="(min-width: 1000px) 760px, 100vw" alt="%s" width="1200" height="800" loading="lazy" decoding="async">'
+            '<figcaption>Foto: <a href="%s" rel="noopener"><span data-notr>%s</span></a>, <a href="https://unsplash.com/%s" rel="noopener">Unsplash</a></figcaption></figure>'
+            % (p, ime, p, ime, p, ime, html.escape(s["alt_sr"]), html.escape(s["autor_url"] + utm), html.escape(s["autor"]), utm))
+
+
+def sekcija_vodic(x, izvori):
+    out = ""
+    if x.get("dodatak"):
+        out += '<p class="dodatak-oznaka">Dodatak ORS sajta · nacrt za stručnu proveru</p>'
+    out += "".join(figura_bolesti(i, izvori) for i in x.get("slike", []))
+    b = html_sekcije(x["blokovi"], kao_listu=True)
+    n = len(b) if x["id"] in CEO_DEO else 1
+    out += "".join(b[:n])
+    if b[n:]:
+        out += ('<details class="vise"><summary>Pročitajte ceo tekst<span class="vidljivo-samo-citacu">: %s</span></summary>%s</details>'
+                % (x["naslov"], "".join(b[n:])))
+    return out
+
+
+def pregled_bolesti(pregled, izvori):
+    stavke = ""
+    for pid, n, opis, ime in pregled:
+        img = ('<img src="{{ROOT}}static/img/bolesti/%s-640.jpg" alt="" width="640" height="427" loading="lazy" decoding="async">' % ime) if ime in izvori else ""
+        stavke += '<li><a href="#%s">%s<span class="pregled-naslov">%s</span><span class="pregled-opis">%s</span></a></li>' % (pid, img, n, opis)
+    return ('<nav class="ishrana-pregled" aria-labelledby="pregled-naslov"><h2 id="pregled-naslov">Kratak pregled</h2>'
+            '<p>Izaberite temu ili čitajte redom; duži delovi teksta otvaraju se na „Pročitajte ceo tekst“.</p><ul>%s</ul>'
+            '<button type="button" class="dugme dugme-obrub dugme-mali otvori-sve" hidden>Otvorite sve delove teksta</button></nav>') % stavke
 
 
 def linkovi_bolesti(linkovi):
@@ -705,11 +778,17 @@ def stranica_bolesti(b):
                ("lecenje", "Kako se leči", b["lecenje"]), ("zivot", "Život sa bolešću", b["zivot"])]
     tekst = TEKSTOVI_BOLESTI.get(b["slug"])
     if tekst:
-        sekcije = [(x["id"], x["naslov"], html_sekcije(x["blokovi"])) for x in tekst["sekcije"]]
+        if tekst.get("pregled"):
+            izv = _izvori_slika_bolesti()
+            sekcije = [(x["id"], x["naslov"], sekcija_vodic(x, izv)) for x in tekst["sekcije"]]
+        else:
+            sekcije = [(x["id"], x["naslov"], html_sekcije(x["blokovi"])) for x in tekst["sekcije"]]
     telo = ""
     if b.get("ukratko3"):
         _par(*b["ukratko3"])
         telo += '<section class="ukratko" aria-labelledby="ukratko-naslov"><h2 id="ukratko-naslov">Ukratko</h2><p>%s</p></section>' % b["ukratko3"][0]
+    if tekst and tekst.get("pregled"):
+        telo += pregled_bolesti(tekst["pregled"], _izvori_slika_bolesti())
     for sid, nasl, sad in sekcije:
         telo += '<h2 id="%s">%s</h2>%s' % (sid, nasl, sad)
     if b.get("ors"):
@@ -1478,12 +1557,19 @@ def lep_naziv_fajla(n):
 def lista_fajlova(fajlovi):
     if LOKALNI_FAJLOVI:  # dokumenti kojih nema ni na starom sajtu se ne nude
         fajlovi = [f for f in fajlovi if os.path.exists(os.path.join(STATIC, "ors-fajlovi", unquote(f["put"])))]
+    # Ljudski naslovi po sadržaju dokumenta; null = duplikat ili logotip, ne prikazuje se
+    naslovi = ucitaj("fajlovi-naslovi.json")
+    lista = []
+    for f in fajlovi:
+        n = naslovi.get(f["put"], lep_naziv_fajla(f["naziv"]))
+        if n:
+            lista.append((n, f))
     stavke = []
-    for f in sorted(fajlovi, key=lambda f: lep_naziv_fajla(f["naziv"]).lower()):
+    for n, f in sorted(lista, key=lambda x: x[0].lower()):
         ext = (os.path.splitext(unquote(f["put"]))[1][1:] or "fajl").upper()
-        stavke.append('<li><a href="%s"><span class="tip">%s</span>%s</a></li>' % (fajl(f["put"]), html.escape(ext), html.escape(lep_naziv_fajla(f["naziv"]))))
-    return ('<div class="pretraga"><label for="trazi-fajl">Pretražite %d dokumenata</label><input id="trazi-fajl" type="search" data-pretraga="fajlovi" placeholder="npr. biološki lekovi, banja, ishrana" autocomplete="off">'
-            '<p class="pretraga-nema" hidden>Nema dokumenata za ovu pretragu.</p></div><ul class="fajlovi fajlovi-svi">%s</ul>') % (len(fajlovi), "".join(stavke))
+        stavke.append('<li><a href="%s" title="%s"><span class="tip">%s</span><span class="fajl-naslov">%s</span></a></li>' % (fajl(f["put"]), html.escape(n), html.escape(ext), html.escape(n)))
+    return ('<div class="pretraga pretraga-fajlovi"><label for="trazi-fajl">Pretražite %d dokumenata</label><input id="trazi-fajl" type="search" data-pretraga="fajlovi" placeholder="npr. biološki lekovi, banja, ishrana" autocomplete="off">'
+            '<p class="pretraga-nema" hidden>Nema dokumenata za ovu pretragu.</p></div><ul class="fajlovi fajlovi-svi">%s</ul>') % (len(lista), "".join(stavke))
 
 # ---------------------------------------------------------------- izrada
 META_RE = re.compile(r"^\s*<!--meta\s*(\{.*?\})\s*-->", re.S)

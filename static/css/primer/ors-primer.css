@@ -608,3 +608,39 @@ html[data-tema="tamna"] .vk-boja-7 { --a: #172b31; --b: #CDEDF5; }
 /* Pretraga na početnoj: isti razmak ispod kao iznad */
 .pocetna-pretraga { padding-bottom: 32px !important; }
 .pocetna-pretraga .pomoc { margin-bottom: 0; }
+
+/* Svi dokumenti: kartice iste visine, naslov najviše u dva reda, široka pretraga */
+.pretraga.pretraga-fajlovi { grid-template-columns: 1fr !important; }
+.pretraga-fajlovi input { max-width: none; width: 100%; }
+.fajlovi-svi { display: grid !important; columns: auto !important; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 760px) { .fajlovi-svi { grid-template-columns: 1fr 1fr; } }
+.fajlovi-svi li { margin: 0 !important; display: flex; }
+.fajlovi-svi li[hidden] { display: none; }
+.fajlovi-svi a { flex: 1; height: 100%; min-height: 76px; box-sizing: border-box; align-items: center; }
+.fajlovi-svi .fajl-naslov { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; line-height: 1.4; font-weight: 600; }
+.pretraga-fajlovi { margin-bottom: 16px; }
+.fajlovi-svi .tip { width: 4.2em; min-width: 4.2em; text-align: center; box-sizing: border-box; }
+
+/* Kartice brošura po uzoru na vodic-ishrana: 2 kolone, velika slika gore, naslov, opis, dugmad */
+.materijali-kartice { grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 640px) { .materijali-kartice { grid-template-columns: 1fr 1fr; } }
+.mk:not(.mk-kompaktno) { flex-direction: column; gap: 0; padding: 0; overflow: hidden; border-radius: var(--borderRadius-large, 12px); border-color: var(--borderColor-default, #d1d9e0); height: 100%; box-sizing: border-box; }
+.mk:not(.mk-kompaktno) .mk-slika { flex: none; align-self: stretch; width: 100%; aspect-ratio: 16 / 9; border: 0; border-bottom: 1px solid var(--borderColor-default, #d1d9e0); border-radius: 0; background: #f6eef3; display: flex; align-items: center; justify-content: center; padding: 16px 0 0; box-sizing: border-box; overflow: hidden; }
+.mk:not(.mk-kompaktno) .mk-slika img { width: auto; height: 100%; max-width: 70%; object-fit: cover; object-position: top center; box-shadow: 0 2px 10px rgba(31,35,40,.18); border-radius: 3px 3px 0 0; align-self: flex-end; }
+.mk:not(.mk-kompaktno) .mk-bez-slike { font-size: 1.25rem; padding: 0; }
+.mk:not(.mk-kompaktno) .mk-telo { padding: 14px 16px 16px; gap: 8px; }
+.mk:not(.mk-kompaktno) .mk-naslov { font-size: 1.0625rem; }
+.tekst .mk-opis, .mk-opis { margin: 0 !important; color: var(--fgColor-muted, #59636e); font-size: .9375rem; line-height: 1.5; }
+.mk:not(.mk-kompaktno) .mk-akcije { padding-top: 6px; }
+html[data-tema="tamna"] .mk:not(.mk-kompaktno) .mk-slika { background: #2a1f28; }
+.materijali-kartice .mk-kompaktno { height: auto; }
+
+/* Futer prati temu: svetao na svetloj, taman na tamnoj */
+html:not([data-tema="tamna"]) .podnozje { background: var(--bgColor-muted, #f6f8fa); color: var(--fgColor-default, #1f2328); border-top: 1px solid var(--borderColor-default, #d1d9e0); }
+html:not([data-tema="tamna"]) .podnozje a, html:not([data-tema="tamna"]) .podnozje h2, html:not([data-tema="tamna"]) .podnozje .logo, html:not([data-tema="tamna"]) .podnozje .dno button { color: var(--fgColor-default, #1f2328); }
+html:not([data-tema="tamna"]) .podnozje li a:hover { color: var(--fgColor-accent, #0969da); }
+html:not([data-tema="tamna"]) .podnozje .logo .pun { color: #8f1069; }
+html:not([data-tema="tamna"]) .podnozje p, html:not([data-tema="tamna"]) .podnozje .dno { color: var(--fgColor-muted, #59636e); }
+html:not([data-tema="tamna"]) .podnozje .dno { border-top-color: var(--borderColor-default, #d1d9e0); }
+.mk-bez-slike { color: #8f1069 !important; background: #fbeaf5 !important; }
+html[data-tema="tamna"] .mk-bez-slike { color: #f3b6dd !important; background: #3a1f33 !important; }

@@ -1,0 +1,56 @@
+[
+ {
+  "ime": "posao-razgovor",
+  "id": "aoweP90-XwM",
+  "autor": "Vitaly Gariev",
+  "autor_url": "https://unsplash.com/@silverkblack",
+  "foto_url": "https://unsplash.com/photos/aoweP90-XwM",
+  "alt_en": "Two women talking face to face at a desk in an open-plan office",
+  "alt_sr": "Dve žene razgovaraju licem u lice za stolom u kancelariji otvorenog tipa"
+ },
+ {
+  "ime": "posao-kolege",
+  "id": "w6S3hlX1yhI",
+  "autor": "Vitaly Gariev",
+  "autor_url": "https://unsplash.com/@silverkblack",
+  "foto_url": "https://unsplash.com/photos/w6S3hlX1yhI",
+  "alt_en": "Young colleagues working together with laptops and papers at a shared table in a colorful office",
+  "alt_sr": "Mladi kolege rade zajedno sa laptopovima i papirima za zajedničkim stolom u šarenoj kancelariji"
+ },
+ {
+  "ime": "posao-lekar",
+  "id": "IDM3n0LfNCY",
+  "autor": "Vitaly Gariev",
+  "autor_url": "https://unsplash.com/@silverkblack",
+  "foto_url": "https://unsplash.com/photos/IDM3n0LfNCY",
+  "alt_en": "Older doctor in a white coat talking to a patient across his desk, the patient seen from behind",
+  "alt_sr": "Stariji lekar u belom mantilu razgovara sa pacijentkinjom preko stola, pacijentkinja je snimljena s leđa"
+ },
+ {
+  "ime": "posao-radno-mesto",
+  "id": "cgD-TtiJvRY",
+  "autor": "TheStandingDesk",
+  "autor_url": "https://unsplash.com/@thestandingdesk",
+  "foto_url": "https://unsplash.com/photos/cgD-TtiJvRY",
+  "alt_en": "Woman working at a height-adjustable standing desk by a large window",
+  "alt_sr": "Žena radi za stolom podesive visine, stojeći pored velikog prozora"
+ },
+ {
+  "ime": "posao-raspored",
+  "id": "FoKO4DpXamQ",
+  "autor": "Eric Rothermel",
+  "autor_url": "https://unsplash.com/@erothermel",
+  "foto_url": "https://unsplash.com/photos/FoKO4DpXamQ",
+  "alt_en": "Open monthly planner with a few handwritten notes on a wooden desk",
+  "alt_sr": "Otvoren mesečni planer sa nekoliko rukom pisanih beleški na drvenom stolu"
+ },
+ {
+  "ime": "posao-ucenje",
+  "id": "IMPIbSdFMc0",
+  "autor": "Vitaly Gariev",
+  "autor_url": "https://unsplash.com/@silverkblack",
+  "foto_url": "https://unsplash.com/photos/IMPIbSdFMc0",
+  "alt_en": "Young man with headphones working on a laptop at home, with an open notebook beside him",
+  "alt_sr": "Mladić sa slušalicama radi na laptopu kod kuće, pored njega je otvorena sveska"
+ }
+]
