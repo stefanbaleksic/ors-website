@@ -654,3 +654,14 @@ html[data-tema="tamna"] .mk-bez-slike { color: #f3b6dd !important; background: #
 .okvir-pdf .okvir-naslovna { display: flex; align-items: flex-end; justify-content: center; aspect-ratio: 16 / 9; margin: -22px -22px 18px; padding: 14px 0 0; background: #f6eef3; border-bottom: 1px solid var(--borderColor-default, #d1d9e0); box-sizing: border-box; overflow: hidden; }
 .okvir-pdf .okvir-naslovna img { display: block; height: 100%; width: auto; max-width: 70%; object-fit: cover; object-position: top center; box-shadow: 0 2px 10px rgba(31,35,40,.18); border-radius: 3px 3px 0 0; margin: 0; }
 html[data-tema="tamna"] .okvir-pdf .okvir-naslovna { background: #2a1f28; }
+
+/* Mobilna aplikacija */
+.app-glava{display:flex;gap:20px;align-items:center;margin:0 0 8px}
+.app-ikonica{width:96px;height:96px;border-radius:22px;flex:none;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.app-ime{margin:0 0 6px}
+.app-status{margin:0}
+.app-ekrani{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.app-ekrani li{margin:0;padding:0}
+.app-ekrani li::before{display:none}
+.app-ekrani img{width:100%;height:auto;border-radius:12px;display:block}
+@media (max-width:640px){.app-ekrani{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.app-glava{align-items:flex-start}.app-ikonica{width:72px;height:72px;border-radius:16px}}
