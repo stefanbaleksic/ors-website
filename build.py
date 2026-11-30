@@ -152,7 +152,7 @@ MENI = [("bolesti", "Reumatske bolesti", "bolesti.html", [
             ("Sve bolesti A–Ž", "bolesti.html"), ("Reumatoidni artritis", "bolest-reumatoidni-artritis.html"), ("Lupus", "bolest-lupus.html"),
             ("Psorijazni artritis", "bolest-psorijazni-artritis.html"), ("Aksijalni spondiloartritis", "bolest-aksijalni-spondiloartritis.html"),
             ("Osteoporoza", "bolest-osteoporoza.html"), ("Fibromijalgija", "bolest-fibromijalgija.html"),
-            ("Lekovi i terapije", "lekovi.html"), ("Rečnik pojmova", "recnik.html"), ("Tek ste dobili dijagnozu?", "nova-dijagnoza.html"), ("Brošure i materijali", "materijali.html")]),
+            ("Lekovi i terapije", "lekovi.html"), ("Rečnik pojmova", "recnik.html"), ("Tek ste dobili dijagnozu?", "nova-dijagnoza.html"), ("Brošure i materijali", "materijali.html"), ("Mobilna aplikacija", "mobilna-aplikacija.html")]),
         ("podrska", "Podrška", "podrska.html", [
             ("Razgovarajte sa helperom", "podrska.html#helperi"), ("Grupe po bolestima", "podrska.html#grupe"),
             ("Psihološki kutak", "podrska.html#psiholoski-kutak"), ("Kurs samopomoći", "podrska.html#kurs-samopomoci"),
@@ -406,6 +406,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
       <li><a href="bolesti.html">Reumatske bolesti A–Ž</a></li>
       <li><a href="lekovi.html">Lekovi i terapije</a></li>
       <li><a href="materijali.html">Brošure i materijali</a></li>
+      <li><a href="mobilna-aplikacija.html">Mobilna aplikacija</a></li>
       <li><a href="prava-pacijenata.html">Prava pacijenata</a></li>
       <li><a href="cesta-pitanja.html">Najčešća pitanja</a></li>
       <li><a href="recnik.html">Rečnik pojmova</a></li>

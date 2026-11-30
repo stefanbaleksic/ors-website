@@ -749,3 +749,13 @@ html[data-tema="tamna"] .app-privatnost{background:#143229;color:#fff}
 .app-pitanja details[open] summary::after{transform:rotate(-135deg)}
 .app-red{margin-bottom:56px}
 @media (prefers-reduced-motion:reduce){.app-pitanja summary::after{transition:none}}
+
+/* Početna: baner za mobilnu aplikaciju */
+.app-baner{background:linear-gradient(120deg,var(--roze-svetla) 0%,var(--bgColor-default) 50%,var(--rezeda-svetla) 100%)}
+.app-baner-red{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center}
+.app-baner-tekst h2{margin:8px 0 12px}
+.app-baner-tekst p{max-width:52ch}
+.app-baner-slika img{display:block;width:100%;height:auto}
+.app-baner-slika .tel-tamna,html[data-tema="tamna"] .app-baner-slika .tel-svetla{display:none}
+html[data-tema="tamna"] .app-baner-slika .tel-tamna{display:block}
+@media (max-width:900px){.app-baner-red{grid-template-columns:1fr;gap:8px}}
