@@ -1,39 +1,105 @@
-<!--meta {"naslov": "Mobilna aplikacija Dnevnik simptoma", "meni": "bolesti", "mrvice": [["Reumatske bolesti", "bolesti.html"], ["Dnevnik simptoma", "dnevnik-simptoma.html"]], "opis": "Dnevnik simptoma ORS-a za telefon: bol, umor, ukočenost, zglobovi i lekovi za manje od minuta, podsetnici i izveštaj za lekara u PDF-u. Podaci ostaju na telefonu.", "uvod": "Dnevnik simptoma sa ovog sajta uskoro dobija i aplikaciju za telefon. Kako vam je bilo zapisujete za manje od minuta, a pre pregleda lekaru pokazujete ili šaljete izveštaj u PDF-u."} -->
-<div class="wrap sadrzaj-raspored">
-  <article class="tekst aplikacija">
-    <div class="app-glava">
-      <img class="app-ikonica" src="{{ROOT}}static/img/aplikacija/ikonica.webp" alt="" width="96" height="96">
-      <div>
-        <p class="app-ime"><strong>Dnevnik simptoma</strong><br>Udruženje obolelih od reumatskih bolesti Srbije</p>
-        <p class="app-status"><span class="oznaka oznaka-roze">U pripremi</span> Aplikacija je u izradi i još nije u prodavnicama aplikacija. Kada bude dostupna, ovde ćete naći veze za App Store i Google Play.</p>
+<!--meta {"naslov": "Mobilna aplikacija Dnevnik simptoma", "hero": true, "meni": "bolesti", "mrvice": [["Reumatske bolesti", "bolesti.html"], ["Dnevnik simptoma", "dnevnik-simptoma.html"]], "opis": "Dnevnik simptoma ORS-a za iPhone i Android: bol, umor, ukočenost, zglobovi i lekovi za manje od minuta, podsetnici i izveštaj za lekara u PDF-u. Podaci ostaju na telefonu."} -->
+<section class="app-hero" aria-labelledby="app-naslov">
+  <div class="wrap app-hero-red">
+    <div class="app-hero-tekst">
+      <p class="app-nadnaslov"><img src="{{ROOT}}static/img/aplikacija/ikonica.webp" alt="" width="40" height="40"> Nova aplikacija ORS-a · u pripremi</p>
+      <h1 id="app-naslov">Dnevnik simptoma u vašem džepu</h1>
+      <p class="app-lid">Kako vam je bilo zapišite za manje od minuta, jednim dodirom. Pre pregleda lekaru pokažite ili pošaljite izveštaj u PDF-u. Podaci ostaju na vašem telefonu.</p>
+      <div class="app-prodavnice" role="list" aria-label="Prodavnice aplikacija">
+        <span class="app-znak" role="listitem"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1.1-2.9-4.2zM13.9 5.1c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg><span><small>Uskoro na</small>App Store</span></span>
+        <span class="app-znak" role="listitem"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M3.6 1.8 13.5 12l-9.9 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2zm10.6 10.9 2.6 2.6-11.5 6.6 8.9-9.2zm3.5-3.4 3 1.7c.8.5.8 1.5 0 2l-3 1.7-2.8-2.8 2.8-2.6zM5.3 2.1l11.5 6.6-2.6 2.6-8.9-9.2z"/></svg><span><small>Uskoro na</small>Google Play</span></span>
       </div>
+      <p class="app-hero-veza">Do tada: <a href="dnevnik-simptoma.html">odštampajte dnevnik simptoma</a></p>
     </div>
-
-    <h2 id="sta-radi">Šta aplikacija radi</h2>
-    <div class="mreza mreza-2">
-      <div class="okvir"><h3>Dnevnik za manje od minuta</h3><p>Ocenite dan, bol i umor jednim dodirom. Ukočenost, zglobovi i lekovi su gotovi izbori, bez kucanja.</p></div>
-      <div class="okvir"><h3>Kalendar i istorija</h3><p>Boje i lica pokazuju dobre i loše dane. Grafikon bola i umora, pretraga i filteri po periodu, zglobovima i lekovima.</p></div>
-      <div class="okvir"><h3>Podsetnici</h3><p>Za dnevnik, uzimanje leka, preuzimanje i primanje terapije i za veliku vizitu.</p></div>
-      <div class="okvir"><h3>Widget</h3><p>Ocenite dan direktno sa početnog ekrana telefona i vidite koliko je dana do sledećeg pregleda.</p></div>
-      <div class="okvir"><h3>Izveštaj za lekara</h3><p>Nedeljni i mesečni zbirovi i godišnji izveštaj za veliku vizitu, u PDF-u koji izgleda kao dnevnik za štampu sa ovog sajta.</p></div>
-      <div class="okvir"><h3>Podela i štampa</h3><p>Pošaljite PDF mejlom, Viberom ili WhatsApp-om, ili ga odštampajte i ponesite na pregled.</p></div>
+    <div class="app-hero-telefoni" aria-hidden="true">
+      <img class="tel-zadnji" src="{{ROOT}}static/img/aplikacija/android-danas.webp" alt="" width="420" height="904">
+      <img class="tel-prednji" src="{{ROOT}}static/img/aplikacija/ios-danas-tamno.webp" alt="" width="420" height="875">
     </div>
+  </div>
+</section>
 
-    <h2 id="ekrani">Kako izgleda</h2>
-    <p>Aplikacija se pravi za iPhone i za Android telefone. Sadržaj i koraci su isti, a izgled prati pravila svakog sistema. Ekrani su iz koncepta aplikacije. Datumi, brojevi i lekovi na njima su izmišljeni primeri.</p>
-    <h3 id="iphone">iPhone</h3>
-    <ul class="app-ekrani">
-      <li><img src="{{ROOT}}static/img/aplikacija/ekran-1.webp" alt="Ekran Danas: pitanje Kako vam je danas, sa izborom Dobro, Osrednje i Loše, i pregled nedelje" width="600" height="1302" loading="lazy"></li>
-      <li><img src="{{ROOT}}static/img/aplikacija/ekran-2.webp" alt="Unos bola i umora: brojevi od 0 do 10 koji se biraju jednim dodirom" width="600" height="1302" loading="lazy"></li>
-      <li><img src="{{ROOT}}static/img/aplikacija/ekran-3.webp" alt="Kalendar meseca u kome boje pokazuju dobre, osrednje i loše dane" width="600" height="1302" loading="lazy"></li>
-      <li><img src="{{ROOT}}static/img/aplikacija/ekran-4.webp" alt="Istorija unosa sa grafikonom bola i umora za poslednjih 30 dana" width="600" height="1303" loading="lazy"></li>
-      <li><img src="{{ROOT}}static/img/aplikacija/ekran-5.webp" alt="Lista podsetnika za dnevnik, terapiju i preglede" width="600" height="1303" loading="lazy"></li>
-      <li><img src="{{ROOT}}static/img/aplikacija/ekran-6.webp" alt="Godišnji izveštaj sa prosečnim bolom po mesecima i dugmetom za deljenje PDF-a" width="600" height="1303" loading="lazy"></li>
+<section class="app-traka" aria-label="Ukratko">
+  <ul class="wrap app-cinjenice">
+    <li><strong>&lt; 1 min</strong><span>dnevni unos, bez kucanja</span></li>
+    <li><strong>0</strong><span>podataka poslatih na internet</span></li>
+    <li><strong>iPhone i Android</strong><span>isti sadržaj na oba sistema</span></li>
+    <li><strong>PDF</strong><span>izveštaj za lekara i veliku vizitu</span></li>
+  </ul>
+</section>
+
+<div class="wrap app-strana">
+  <section class="app-funkcije" aria-labelledby="sta-radi">
+    <h2 id="sta-radi">Sve što vam treba između dva pregleda</h2>
+    <p class="app-podnaslov">Napravljeno po dnevniku simptoma sa ovog sajta, koji lekari već poznaju.</p>
+    <ul class="app-kartice">
+      <li><span class="app-ikona"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span><h3>Unos za manje od minuta</h3><p>Ocenite dan, bol i umor jednim dodirom. Ukočenost, zglobovi i lekovi su gotovi izbori.</p></li>
+      <li><span class="app-ikona"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></g></svg></span><h3>Kalendar i istorija</h3><p>Boje i lica pokazuju dobre i loše dane. Grafikon bola i umora, pretraga i filteri.</p></li>
+      <li><span class="app-ikona"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg></span><h3>Podsetnici</h3><p>Za dnevnik, uzimanje leka, preuzimanje i primanje terapije i za veliku vizitu.</p></li>
+      <li><span class="app-ikona"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></g></svg></span><h3>Widget</h3><p>Ocenite dan direktno sa početnog ekrana i vidite koliko je dana do pregleda.</p></li>
+      <li><span class="app-ikona"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></g></svg></span><h3>Izveštaj za lekara</h3><p>Nedeljni, mesečni i godišnji pregled u PDF-u, kao dnevnik za štampu sa sajta.</p></li>
+      <li><span class="app-ikona"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></g></svg></span><h3>Podela i štampa</h3><p>Pošaljite PDF mejlom, Viberom ili WhatsApp-om, ili ga odštampajte.</p></li>
     </ul>
+  </section>
 
+  <section class="app-red" aria-labelledby="unos">
+    <div class="app-red-slika"><img src="{{ROOT}}static/img/aplikacija/ios-unos.webp" alt="Unos za danas: ocena dana i brojevi od 0 do 10 za bol i umor" width="420" height="875" loading="lazy"></div>
+    <div class="app-red-tekst">
+      <p class="app-korak">Korak 1</p>
+      <h2 id="unos">Jedan dodir umesto formulara</h2>
+      <p>Unos ima tri kratka koraka i veliku, čitljivu dugmad. Prvo ocenite dan, zatim bol i umor od 0 do 10.</p>
+      <ul>
+        <li>jutarnja ukočenost u minutima: od „nema“ do „2 sata ili više“</li>
+        <li>otečeni ili bolni zglobovi: dodirnete one koji važe</li>
+        <li>lekovi: redovni da, delimično ili ne, i dodatni lek</li>
+        <li>šta je moglo da utiče: napor, stres, loš san, infekcija, promena vremena</li>
+        <li>merenja ako ih imate: težina, pritisak, puls, temperatura, san</li>
+      </ul>
+    </div>
+  </section>
 
+  <section class="app-red app-red-obrnuto" aria-labelledby="pregled-dana">
+    <div class="app-red-slika"><img src="{{ROOT}}static/img/aplikacija/android-kalendar.webp" alt="Kalendar za novembar u kome boje pokazuju dobre, osrednje i loše dane" width="420" height="904" loading="lazy"></div>
+    <div class="app-red-tekst">
+      <p class="app-korak">Korak 2</p>
+      <h2 id="pregled-dana">Vidite kako se stanje menja</h2>
+      <p>Kalendar bojama pokazuje dobre, osrednje i loše dane. U istoriji je grafikon bola i umora, a filteri brzo nalaze loše dane, bolna kolena ili propuštene lekove.</p>
+      <p>Tako i vi i lekar lakše primetite šta pogoršava tegobe, na primer stres ili loš san.</p>
+    </div>
+  </section>
+
+  <section class="app-red" aria-labelledby="podsetnici">
+    <div class="app-red-slika"><img src="{{ROOT}}static/img/aplikacija/ios-podsetnici.webp" alt="Lista podsetnika za dnevnik, terapiju i preglede" width="420" height="875" loading="lazy"></div>
+    <div class="app-red-tekst">
+      <p class="app-korak">Korak 3</p>
+      <h2 id="podsetnici">Ne zaboravite lek ni pregled</h2>
+      <p>Podsetnik uveče za dnevnik, ujutru za lek, i unapred za preuzimanje terapije, infuziju ili veliku vizitu na Institutu. Možete da izaberete i da vas podseti dan ili tri dana ranije.</p>
+    </div>
+  </section>
+
+  <section class="app-red app-red-obrnuto" aria-labelledby="izvestaj">
+    <div class="app-red-slika"><img src="{{ROOT}}static/img/aplikacija/ios-izvestaj.webp" alt="Godišnji izveštaj sa prosečnim bolom po mesecima i dugmetom za deljenje PDF-a" width="420" height="875" loading="lazy"></div>
+    <div class="app-red-tekst">
+      <p class="app-korak">Korak 4</p>
+      <h2 id="izvestaj">Izveštaj spreman za veliku vizitu</h2>
+      <p>Lekar na pregledu vidi samo jedan dan. Izveštaj mu pokazuje celu godinu: prosečan bol po mesecima, broj loših dana, koliko redovno uzimate lek i šta je najčešće pogoršavalo tegobe.</p>
+      <p>PDF izgleda kao <a href="dnevnik-simptoma.html">dnevnik za štampu</a> sa ovog sajta, pa ga lekar lako čita.</p>
+    </div>
+  </section>
+
+  <section class="app-galerija" aria-labelledby="ekrani">
+    <h2 id="ekrani">Pogledajte ekrane</h2>
+    <p class="app-podnaslov">Sadržaj je isti na oba sistema, a izgled prati pravila iPhone-a i Androida. Datumi, brojevi i lekovi na ekranima su izmišljeni primeri.</p>
+    <h3 id="iphone">iPhone</h3>
+    <ul class="app-niz" tabindex="0" aria-labelledby="iphone">
+      <li><img src="{{ROOT}}static/img/aplikacija/ios-danas.webp" alt="Ekran Danas: pitanje Kako vam je danas i pregled nedelje" width="420" height="875" loading="lazy"></li>
+      <li><img src="{{ROOT}}static/img/aplikacija/ios-unos.webp" alt="Unos bola i umora brojevima od 0 do 10" width="420" height="875" loading="lazy"></li>
+      <li><img src="{{ROOT}}static/img/aplikacija/ios-kalendar.webp" alt="Kalendar meseca sa bojama dobrih i loših dana" width="420" height="875" loading="lazy"></li>
+      <li><img src="{{ROOT}}static/img/aplikacija/ios-istorija.webp" alt="Istorija unosa sa grafikonom bola i umora" width="420" height="875" loading="lazy"></li>
+      <li><img src="{{ROOT}}static/img/aplikacija/ios-podsetnici.webp" alt="Podsetnici za dnevnik, terapiju i preglede" width="420" height="875" loading="lazy"></li>
+      <li><img src="{{ROOT}}static/img/aplikacija/ios-izvestaj.webp" alt="Godišnji izveštaj za veliku vizitu" width="420" height="875" loading="lazy"></li>
+    </ul>
     <h3 id="android">Android</h3>
-    <ul class="app-ekrani app-android">
+    <ul class="app-niz" tabindex="0" aria-labelledby="android">
       <li><img src="{{ROOT}}static/img/aplikacija/android-danas.webp" alt="Android ekran Danas: Dobro veče, izbor Dobro, Osrednje i Loše i pregled nedelje" width="420" height="904" loading="lazy"></li>
       <li><img src="{{ROOT}}static/img/aplikacija/android-unos.webp" alt="Android unos za danas: ocena dana i klizači za bol i umor" width="420" height="904" loading="lazy"></li>
       <li><img src="{{ROOT}}static/img/aplikacija/android-kalendar.webp" alt="Android kalendar za novembar sa bojama dobrih, osrednjih i loših dana" width="420" height="904" loading="lazy"></li>
@@ -41,23 +107,56 @@
       <li><img src="{{ROOT}}static/img/aplikacija/android-podsetnici.webp" alt="Android podsetnici za dnevnik, terapiju i preglede sa prekidačima" width="420" height="904" loading="lazy"></li>
       <li><img src="{{ROOT}}static/img/aplikacija/android-izvestaj.webp" alt="Android godišnji izveštaj sa prosečnim bolom po mesecima i dugmetom Podeli PDF" width="420" height="904" loading="lazy"></li>
     </ul>
+  </section>
+</div>
 
-    <h2 id="privatnost">Podaci ostaju na vašem telefonu</h2>
-    <p>Aplikacija ništa ne šalje na internet i nema nalog ni prijavu. Dnevnik delite samo kada vi to odlučite. Zaključavanje Face ID-jem možete da uključite u podešavanjima, a rezervnu kopiju čuvate u Fajlovima na telefonu. Jednim dodirom možete da obrišete sve podatke.</p>
+<section class="app-privatnost" aria-labelledby="privatnost">
+  <div class="wrap app-privatnost-red">
+    <span class="app-ikona app-ikona-velika"><svg aria-hidden="true" viewBox="0 0 24 24" width="36" height="36"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></g></svg></span>
+    <div>
+      <h2 id="privatnost">Vaši podaci ostaju na vašem telefonu</h2>
+      <ul class="app-kvacice">
+        <li>bez naloga i prijave, ništa se ne šalje na internet</li>
+        <li>dnevnik delite samo kada vi to odlučite</li>
+        <li>zaključavanje otiskom prsta ili licem</li>
+        <li>rezervna kopija u fajlovima na vašem telefonu</li>
+        <li>jednim dodirom brišete sve podatke</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
+<div class="wrap app-strana">
+  <section class="app-pocetak" aria-labelledby="kako-poceti">
     <h2 id="kako-poceti">Kako da počnete</h2>
     <ol class="koraci">
       <li><strong>Preuzmite aplikaciju.</strong> Kada bude dostupna, potražite „Dnevnik simptoma“ u prodavnici aplikacija.</li>
       <li><strong>Uključite podsetnik.</strong> Izaberite vreme kada ćete uveče dobiti obaveštenje za dnevnik.</li>
       <li><strong>Pre pregleda podelite izveštaj.</strong> Pošaljite PDF lekaru ili ga odštampajte i ponesite.</li>
     </ol>
+  </section>
 
-    <h2 id="do-tada">Do tada</h2>
-    <p>Dnevnik možete da vodite i na papiru. <a href="dnevnik-simptoma.html">Odštampajte dnevnik simptoma</a>, a pre pregleda pogledajte i <a href="priprema-za-pregled.html">listu za pregled</a>.</p>
-    <p class="napomena">Aplikacija ne zamenjuje razgovor sa lekarom. Ako se tegobe naglo pogoršaju, javite se svom lekaru i ne čekajte zakazani pregled. Pitanja o aplikaciji: <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a> ili helper na <a href="tel:+381603344692">060 33 44 692</a>.</p>
-  </article>
-  <aside class="bocno sidebar">
-    <div class="okvir"><h2>Na ovoj stranici</h2><ul class="sadrzaj-stranice"><li><a href="#sta-radi">Šta aplikacija radi</a></li><li><a href="#ekrani">Kako izgleda</a></li><li><a href="#privatnost">Privatnost</a></li><li><a href="#kako-poceti">Kako da počnete</a></li><li><a href="#do-tada">Do tada</a></li></ul></div>
-    <div class="okvir"><h2>Dnevnik na papiru</h2><p><a href="dnevnik-simptoma.html">Dnevnik simptoma za štampu</a>: tabela za jednu nedelju.</p></div>
-  </aside>
+  <section class="app-pitanja" aria-labelledby="pitanja">
+    <h2 id="pitanja">Česta pitanja</h2>
+    <details><summary>Kada će aplikacija biti dostupna?</summary><p>Aplikacija je u izradi. Kada bude u prodavnicama App Store i Google Play, objavićemo to na sajtu i na društvenim mrežama ORS-a, a na ovoj stranici će biti veze za preuzimanje.</p></details>
+    <details><summary>Da li mi treba internet ili nalog?</summary><p>Ne. Aplikacija radi bez interneta i bez prijave. Sve što upišete čuva se samo na vašem telefonu.</p></details>
+    <details><summary>Da li lekar ili udruženje vide moje podatke?</summary><p>Ne vide. Podatke vidi samo onaj kome vi pošaljete ili pokažete PDF izveštaj.</p></details>
+    <details><summary>Šta ako promenim ili izgubim telefon?</summary><p>U podešavanjima napravite rezervnu kopiju u fajlovima telefona ili na svom oblaku. Iz nje vraćate dnevnik na novi telefon.</p></details>
+    <details><summary>Za koje bolesti je aplikacija?</summary><p>Za sve reumatske bolesti kod kojih je važno pratiti bol, umor, ukočenost i otečene zglobove, na primer reumatoidni artritis, spondiloartritis, psorijazni artritis i lupus.</p></details>
+    <details><summary>Mogu li i dalje da koristim papirni dnevnik?</summary><p>Možete. <a href="dnevnik-simptoma.html">Dnevnik za štampu</a> ostaje na sajtu, a aplikacija pravi PDF koji izgleda isto.</p></details>
+    <details><summary>Da li aplikacija zamenjuje lekara?</summary><p>Ne. Aplikacija pomaže da lekaru verno opišete kako vam je bilo. Ako se tegobe naglo pogoršaju, javite se svom lekaru i ne čekajte zakazani pregled.</p></details>
+  </section>
 </div>
+
+<section class="app-poziv" aria-labelledby="poziv">
+  <div class="wrap app-poziv-red">
+    <div>
+      <h2 id="poziv">Želite da među prvima isprobate aplikaciju?</h2>
+      <p>Pišite nam i javićemo vam kada bude spremna za probu. Pitanja možete da postavite i helperu.</p>
+    </div>
+    <div class="app-poziv-dugmad">
+      <a class="dugme dugme-roze" href="mailto:udruzenje@ors.rs?subject=Aplikacija%20Dnevnik%20simptoma">Pišite nam</a>
+      <a class="dugme" href="tel:+381603344692">Pozovite helpera: 060 33 44 692</a>
+    </div>
+  </div>
+</section>

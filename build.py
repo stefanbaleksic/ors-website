@@ -318,7 +318,10 @@ def stranica_html(meta, telo, ime_fajla, pismo):
     if meta.get("tip") != "pocetna":
         mrv = '<li><a href="index.html">Početna</a></li>' + "".join('<li><a href="%s">%s</a></li>' % (h, t) for t, h in meta.get("mrvice", []))
         mrv += '<li aria-current="page">%s</li>' % naslov
-        zaglavlje_str = ('<div class="stranica-zaglavlje"><div class="wrap"><nav class="mrvice breadcrumbs" aria-label="Putanja"><ol>%s</ol></nav>'
+        if meta.get("hero"):  # stranica sama pravi uvodni deo sa h1; ovde ostaju samo mrvice
+            zaglavlje_str = '<div class="stranica-zaglavlje samo-mrvice"><div class="wrap"><nav class="mrvice breadcrumbs" aria-label="Putanja"><ol>%s</ol></nav></div></div>' % mrv
+        else:
+          zaglavlje_str = ('<div class="stranica-zaglavlje"><div class="wrap"><nav class="mrvice breadcrumbs" aria-label="Putanja"><ol>%s</ol></nav>'
                          '<div class="zaglavlje-red"><div><h1>%s</h1>%s%s</div>%s</div></div></div>') % (mrv, naslov, ('<p class="uvod">%s</p>' % meta["uvod"]) if meta.get("uvod") else "",
                                                                                        citaj_dugme(ime_fajla, pismo, root) if '<article class="tekst' in telo else "", meta.get("ilustracija", ""))
     put = "" if ime_fajla == "index.html" else ime_fajla
