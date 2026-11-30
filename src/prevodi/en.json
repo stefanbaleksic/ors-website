@@ -5029,5 +5029,14 @@
 "Istorija unosa sa grafikonom bola i umora za poslednjih ⟦0⟧ dana": "Entry history with a chart of pain and fatigue for the last ⟦0⟧ days",
 "Lista podsetnika za dnevnik, terapiju i preglede": "List of reminders for the diary, treatment and check-ups",
 "Godišnji izveštaj sa prosečnim bolom po mesecima i dugmetom za deljenje PDF-a": "Annual report with average pain by month and a button to share the PDF",
-"Dnevnik simptoma ORS-a za telefon: bol, umor, ukočenost, zglobovi i lekovi za manje od minuta, podsetnici i izveštaj za lekara u PDF-u. Podaci ostaju na telefonu.": "The ORS Symptom Diary for your phone: pain, fatigue, stiffness, joints and medicines in under a minute, reminders and a PDF report for your doctor. Your data stays on your phone."
+"Dnevnik simptoma ORS-a za telefon: bol, umor, ukočenost, zglobovi i lekovi za manje od minuta, podsetnici i izveštaj za lekara u PDF-u. Podaci ostaju na telefonu.": "The ORS Symptom Diary for your phone: pain, fatigue, stiffness, joints and medicines in under a minute, reminders and a PDF report for your doctor. Your data stays on your phone.",
+"Aplikacija se pravi za iPhone i za Android telefone. Sadržaj i koraci su isti, a izgled prati pravila svakog sistema. Ekrani su iz koncepta aplikacije. Datumi, brojevi i lekovi na njima su izmišljeni primeri.": "The app is being made for both iPhone and Android phones. The content and steps are the same, and the look follows each system's design rules. The screens are from the app concept. The dates, numbers and medicines on them are made-up examples.",
+"iPhone": "iPhone",
+"Android": "Android",
+"Android ekran Danas: Dobro veče, izbor Dobro, Osrednje i Loše i pregled nedelje": "Android Today screen: Good evening, the choices Good, So-so and Bad, and an overview of the week",
+"Android unos za danas: ocena dana i klizači za bol i umor": "Android entry for today: rating the day and sliders for pain and fatigue",
+"Android kalendar za novembar sa bojama dobrih, osrednjih i loših dana": "Android calendar for November with colours for good, so-so and bad days",
+"Android istorija sa grafikonom bola i umora za poslednjih ⟦0⟧ dana": "Android history with a chart of pain and fatigue for the last ⟦0⟧ days",
+"Android podsetnici za dnevnik, terapiju i preglede sa prekidačima": "Android reminders for the diary, treatment and check-ups with on/off switches",
+"Android godišnji izveštaj sa prosečnim bolom po mesecima i dugmetom Podeli PDF": "Android annual report with average pain by month and a Share PDF button"
 }

@@ -665,3 +665,5 @@ html[data-tema="tamna"] .okvir-pdf .okvir-naslovna { background: #2a1f28; }
 .app-ekrani li::before{display:none}
 .app-ekrani img{width:100%;height:auto;border-radius:12px;display:block}
 @media (max-width:640px){.app-ekrani{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.app-glava{align-items:flex-start}.app-ikonica{width:72px;height:72px;border-radius:16px}}
+.aplikacija h3#iphone,.aplikacija h3#android{margin-top:24px}
+.app-android img{border-radius:0}
