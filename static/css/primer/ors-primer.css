@@ -658,7 +658,7 @@ html[data-tema="tamna"] .okvir-pdf .okvir-naslovna { background: #2a1f28; }
 /* Mobilna aplikacija (landing) */
 .stranica-zaglavlje.samo-mrvice{padding-bottom:0;border-bottom:0}
 .app-hero{background:linear-gradient(135deg,var(--roze-svetla) 0%,var(--bgColor-default) 55%,var(--rezeda-svetla) 100%);overflow:hidden}
-.app-hero-red{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-top:32px;padding-bottom:0}
+.app-hero-red{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-top:32px;padding-bottom:0}
 .app-hero-tekst{padding-bottom:48px}
 .app-nadnaslov{display:inline-flex;align-items:center;gap:10px;margin:0 0 16px;font-weight:600;color:var(--roze-tamna)}
 .app-nadnaslov img{border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.15)}
@@ -669,10 +669,10 @@ html[data-tema="tamna"] .okvir-pdf .okvir-naslovna { background: #2a1f28; }
 .app-znak small{display:block;font-weight:400;font-size:.75rem;color:inherit}
 html[data-tema="tamna"] .app-znak{background:#f3f3f3;color:#111}
 .app-hero-veza{margin:0;color:var(--fgColor-muted)}
-.app-hero-telefoni{position:relative;height:520px;align-self:end}
-.app-hero-telefoni img{position:absolute;bottom:-60px;width:250px;height:auto;filter:drop-shadow(0 18px 30px rgba(60,10,45,.25))}
-.app-hero-telefoni .tel-zadnji{left:4%;transform:rotate(-6deg);bottom:-90px}
-.app-hero-telefoni .tel-prednji{right:6%;transform:rotate(4deg)}
+.app-hero-telefoni{position:relative;align-self:center;padding:24px 0 40px}
+.app-hero-telefoni img{display:block;width:118%;max-width:none;margin-left:-6%;height:auto}
+.app-hero-telefoni .tel-tamna,html[data-tema="tamna"] .app-hero-telefoni .tel-svetla{display:none}
+html[data-tema="tamna"] .app-hero-telefoni .tel-tamna{display:block}
 .app-traka{border-top:1px solid var(--borderColor-default);border-bottom:1px solid var(--borderColor-default);background:var(--bgColor-default);position:relative}
 .app-cinjenice{list-style:none;margin:0 auto;padding-top:20px;padding-bottom:20px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .app-cinjenice li{margin:0;padding:0;display:flex;flex-direction:column}
@@ -693,7 +693,10 @@ html[data-tema="tamna"] .app-znak{background:#f3f3f3;color:#111}
 .app-red-obrnuto .app-red-slika{order:2}
 .app-red-slika{display:flex;justify-content:center;padding:32px 0;border-radius:16px;background:radial-gradient(circle at 50% 45%,var(--roze-svetla) 0,transparent 70%)}
 .app-red-obrnuto .app-red-slika{background:radial-gradient(circle at 50% 45%,var(--rezeda-svetla) 0,transparent 70%)}
-.app-red-slika img{width:260px;max-width:80%;height:auto;filter:drop-shadow(0 14px 24px rgba(0,0,0,.18))}
+.app-red-slika img{width:230px;max-width:70%;height:auto}
+.app-android-foto{display:block;width:100%;height:auto;border-radius:12px;margin:0 0 16px}
+.app-promo a{display:block;text-decoration:none;font-weight:600}
+.app-promo img{display:block;width:100%;height:auto;margin:0 0 8px}
 .app-korak{margin:0 0 6px;font-weight:600;color:var(--rezeda-tamna);text-transform:uppercase;letter-spacing:.06em;font-size:.85rem}
 .app-red-tekst p{font-size:1.05rem}
 .app-galerija{margin:0 0 56px}
@@ -724,15 +727,13 @@ html[data-tema="tamna"] .app-privatnost{background:#143229;color:#fff}
 @media (max-width:900px){
  .app-hero-red{grid-template-columns:1fr;gap:8px}
  .app-hero-tekst{padding-bottom:8px}
- .app-hero-telefoni{height:330px}
- .app-hero-telefoni img{width:180px}
- .app-hero-telefoni .tel-zadnji{left:calc(50% - 175px)}
- .app-hero-telefoni .tel-prednji{right:calc(50% - 175px)}
+ .app-hero-telefoni{padding:8px 0 24px}
+ .app-hero-telefoni img{width:100%;margin-left:0}
  .app-cinjenice{grid-template-columns:repeat(2,minmax(0,1fr))}
  .app-kartice{grid-template-columns:repeat(2,minmax(0,1fr))}
  .app-red{grid-template-columns:1fr;gap:16px}
  .app-red-obrnuto .app-red-slika{order:0}
- .app-red-slika img{width:220px}
+ .app-red-slika img{width:200px}
 }
 @media (max-width:600px){
  .app-kartice{grid-template-columns:1fr}
