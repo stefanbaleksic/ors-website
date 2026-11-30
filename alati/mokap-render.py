@@ -10,7 +10,7 @@ def coeffs(dst, src):
         A.append([0,0,0,x,y,1,-v*x,-v*y]);B.append(v)
     return np.linalg.solve(np.array(A,float),np.array(B,float))
 
-def render(psd_path, keep_group, screens, out, hide=(), width=None, nobg=False, force=False):
+def render(psd_path, keep_group, screens, out, hide=(), width=None, nobg=False, force=False, recolor=None, crop=None):
     """screens: list of image paths in order of smart objects found (bottom->top) within keep_group (or whole psd)."""
     psd=PSDImage.open(psd_path)
     root=psd
@@ -54,7 +54,32 @@ def render(psd_path, keep_group, screens, out, hide=(), width=None, nobg=False, 
             if channel=='shape': return _s.reshape(_osh)
             return _orig(channel, real_mask=real_mask) if channel=='mask' else _orig(channel)
         l.numpy=fake
+    if recolor:
+        import colorsys
+        for l in psd.descendants():
+            key=(l.parent.name+'/' if l.parent is not psd else '')+l.name
+            if l.kind!='pixel' or key not in recolor: continue
+            c=l.numpy('color').copy(); rules=recolor[key]
+            r,g,b=c[...,0],c[...,1],c[...,2]
+            mx=c.max(2); mn=c.min(2); d=mx-mn+1e-6
+            h=np.where(mx==r,((g-b)/d)%6,np.where(mx==g,(b-r)/d+2,(r-g)/d+4))*60
+            S=np.where(mx>0,(mx-mn)/(mx+1e-6),0); V=mx
+            outc=c.copy()
+            for (hlo,hhi,smin,vmin,th,ks,kv) in rules:
+                inh=((h>=hlo)&(h<=hhi)) if hlo<=hhi else ((h>=hlo)|(h<=hhi))
+                w=np.clip((S-smin)/0.04,0,1)*np.clip((V-vmin)/0.05,0,1)*inh
+                ns=np.clip(S*ks,0,1); nv=np.clip(V*kv,0,1)
+                hh=(th/60.0); i=np.floor(hh)%6; f=hh-np.floor(hh)
+                p=nv*(1-ns); q=nv*(1-ns*f); t=nv*(1-ns*(1-f))
+                sel=[(nv,t,p),(q,nv,p),(p,nv,t),(p,q,nv),(t,p,nv),(nv,p,q)][int(i)]
+                nc=np.stack(sel,-1)
+                outc=outc*(1-w[...,None])+nc*w[...,None]
+            def fk(channel=None, real_mask=True, _c=outc.astype(np.float32), _o=l.numpy):
+                if channel=='color': return _c
+                return _o(channel, real_mask=real_mask) if channel=='mask' else _o(channel)
+            l.numpy=fk
     im=psd.composite(force=force)
+    if crop: im=im.crop(tuple(crop))
     bb=im.getbbox() if nobg else None
     if bb: im=im.crop(bb)
     if width: im=im.resize((width,round(im.height*width/im.width)),Image.LANCZOS)
