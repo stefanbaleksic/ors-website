@@ -35,6 +35,10 @@ STATIC = os.path.join(KOREN, "static")
 SAJT_URL = "https://www.ors.rs"
 # Cloudflare Web Analytics (bez kolačića): token iz Cloudflare kontrolne table > Web Analytics. Prazno = bez merenja.
 CF_ANALITIKA_TOKEN = ""
+# Google Analytics 4 (npr. "G-XXXXXXXXXX"). Učitava se TEK posle pristanka posetioca (Consent Mode v2, podrazumevano "denied").
+GA_ID = ""
+# Traka za pristanak se prikazuje kad postoji GA_ID; True je prikazuje i bez njega (za probni sajt).
+PRIKAZI_KOLACICE = True
 
 # Slike: ako postoji static/ors-slike/ (vidi preuzmi-slike.sh), koriste se lokalne kopije.
 # U suprotnom slike se učitavaju sa postojećeg sajta ors.rs.
@@ -207,6 +211,21 @@ def meni_html(aktivan):
 
 
 IKONE = {k: OCTICONS[k] for k in ("knjiga", "razgovor", "kalendar", "porodica", "srce")}   # Primer Octicons
+
+
+KOL_TRAKA = """<div class="kolacici" id="kolacici" role="region" aria-labelledby="kol-naslov" hidden>
+  <h2 id="kol-naslov">Kolačići</h2>
+  <p>Neophodne kolačiće koristimo da bi sajt radio. Uz vaš pristanak koristili bismo i kolačiće za merenje poseta (Google Analytics) i za marketing. Izbor možete promeniti bilo kada preko linka „Kolačići“ na dnu stranice. <a href="privatnost.html#kolacici">Više o kolačićima</a></p>
+  <form class="kol-podesavanja" id="kol-podesavanja" hidden>
+    <fieldset><legend class="vidljivo-samo-citacu">Vrste kolačića</legend>
+      <label class="kol-izbor"><input type="checkbox" checked disabled> <span><strong>Neophodni</strong> Podešavanja prikaza i vaš izbor o kolačićima. Uvek uključeni.</span></label>
+      <label class="kol-izbor"><input type="checkbox" name="analitika"> <span><strong>Analitika</strong> Google Analytics: koliko ljudi poseti sajt i koje stranice čitaju, bez vašeg imena.</span></label>
+      <label class="kol-izbor"><input type="checkbox" name="marketing"> <span><strong>Marketing</strong> Merenje uspeha kampanja i oglasa na drugim sajtovima.</span></label>
+    </fieldset>
+  </form>
+  <div class="dugmad"><button type="button" class="dugme dugme-obrub" data-kol="sve">Prihvati sve</button><button type="button" class="dugme dugme-obrub" data-kol="nista">Odbij sve</button><button type="button" class="dugme dugme-obrub kol-podesi" data-kol="podesi" aria-expanded="false" aria-controls="kol-podesavanja">Podešavanja</button><button type="button" class="dugme dugme-roze" data-kol="sacuvaj" hidden>Sačuvaj izbor</button></div>
+</div>
+"""
 
 
 def logo(root):
@@ -390,16 +409,16 @@ def stranica_html(meta, telo, ime_fajla, pismo):
   <a class="trazi-dugme" href="pretraga.html">{OCTICONS["lupa"]}<span class="trazi-tekst">Pretraga</span></a>
   <div class="cta"><a class="podrzi-link" href="donacije.html">{OCTICONS["srce16"]}Podrži nas</a><a class="dugme dugme-roze dugme-mali" href="clanstvo.html">Učlani se</a></div>
 </div>
-<div class="zaglavlje-pretraga" id="zaglavlje-pretraga" hidden><div class="wrap">
+</header>
+<dialog class="pretraga-prozor" id="zaglavlje-pretraga" aria-labelledby="pp-naslov">
   <form role="search" action="pretraga.html">
-    <label for="zaglavlje-trazi">Pretražite sajt</label>
-    <div class="red"><input id="zaglavlje-trazi" name="q" type="search" autocomplete="off" data-indeks="pretraga.json" placeholder="npr. lupus, metotreksat, helper" aria-describedby="zaglavlje-pomoc" aria-controls="zaglavlje-rezultati"><button type="submit" class="dugme dugme-roze">Traži</button></div>
-    <p class="pomoc" id="zaglavlje-pomoc">Radi i na ćirilici i na latinici. Taster <kbd data-notr>Esc</kbd> zatvara pretragu.</p>
+    <h2 id="pp-naslov" class="vidljivo-samo-citacu">Pretraga sajta</h2>
+    <div class="pp-polje">{OCTICONS["lupa"]}<label for="zaglavlje-trazi" class="vidljivo-samo-citacu">Pretražite sajt</label><input id="zaglavlje-trazi" name="q" type="search" autocomplete="off" spellcheck="false" data-indeks="pretraga.json" placeholder="Pretražite sajt, npr. lupus, metotreksat, helper" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="zaglavlje-rezultati" aria-describedby="zaglavlje-pomoc"><button type="button" class="pp-zatvori" data-zatvori aria-label="Zatvori pretragu"><span aria-hidden="true">Esc</span></button></div>
     <p id="zaglavlje-status" class="vidljivo-samo-citacu" aria-live="polite"></p>
-    <ul id="zaglavlje-rezultati" class="pretraga-rezultati" hidden></ul>
-    <p class="pretraga-svi"><a id="zaglavlje-svi" data-osnova="pretraga.html" href="pretraga.html" hidden>Svi rezultati</a></p>
+    <ul id="zaglavlje-rezultati" class="pp-rezultati" role="listbox" aria-label="Predlozi" hidden></ul>
+    <div class="pp-dno"><p id="zaglavlje-pomoc" class="pp-pomoc">Radi i na ćirilici i na latinici. <span class="pp-tasteri"><kbd>↑</kbd><kbd>↓</kbd> kretanje, <kbd data-notr>Enter</kbd> otvara, <kbd data-notr>Esc</kbd> zatvara</span></p><a id="zaglavlje-svi" data-osnova="pretraga.html" href="pretraga.html" hidden>Svi rezultati</a></div>
   </form>
-</div></div></header>
+</dialog>
 <main id="sadrzaj">
 {zaglavlje_str}
 {telo}
@@ -458,11 +477,11 @@ def stranica_html(meta, telo, ime_fajla, pismo):
   </div>
   <div class="dno">
     <span>© {godina} Udruženje obolelih od reumatskih bolesti Srbije</span>{'<span data-notr>English pages are machine translated from Serbian. The Serbian version is authoritative.</span>' if en else ''}
-    <span><a href="privatnost.html">Privatnost</a> · <a href="pristupacnost.html">Pristupačnost</a></span>
+    <span><a href="privatnost.html">Privatnost</a> · <a href="pristupacnost.html">Pristupačnost</a>{' · <button type="button" class="link-dugme" data-kol="otvori">Kolačići</button>' if (GA_ID or PRIKAZI_KOLACICE) else ''}</span>
   </div>
 </div></footer>
-<a class="poziv-helper" data-ors-poziv href="tel:+381603344692" aria-label="Pozovite helpera: 060 33 44 692">{OCTICONS["telefon24"]}</a>
-<script src="{root}static/js/site.js?v={VERZIJA['js']}" defer></script>
+{KOL_TRAKA if (GA_ID or PRIKAZI_KOLACICE) else ''}<a class="poziv-helper" data-ors-poziv href="tel:+381603344692" aria-label="Pozovite helpera: 060 33 44 692">{OCTICONS["telefon24"]}</a>
+<script src="{root}static/js/site.js?v={VERZIJA['js']}" defer{(' data-ga="%s"' % GA_ID) if GA_ID else ''}></script>
 {('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "%s"}\' data-notr></script>' % CF_ANALITIKA_TOKEN) if CF_ANALITIKA_TOKEN else ''}
 </body>
 </html>
@@ -534,23 +553,68 @@ def mala_slika(put, sirina=800):
     return "{{ROOT}}static/ors-slike/" + mala
 
 
-def galerija_html():
-    """Stranica Galerija: fotografije sa važnih događaja (src/podaci/galerija.json), opisi iz slike-alt.json."""
+def _gal_slika(put, sirina):
     from PIL import Image
-    out = ""
-    for i, d in enumerate(ucitaj("galerija.json")):
-        sid = "g%d" % (i + 1)
-        stavke = ""
-        for put in d["slike"]:
-            m = mala_slika(put, 640)
-            lok = os.path.join(STATIC, unquote(m.replace("{{ROOT}}static/", ""))) if m.startswith("{{ROOT}}static/") else None
-            w, h = Image.open(lok).size if lok and os.path.exists(lok) else (640, 480)
-            alt = html.escape(SLIKE_ALT.get(put, ""), quote=True)
-            stavke += ('<li><a href="%s" data-galerija="%s"><img src="%s" alt="%s" loading="lazy" decoding="async" width="%d" height="%d"></a></li>'
-                       % (slika(put), sid, m, alt, w, h))
-        opis = "<p>%s</p>" % d["opis"] if d.get("opis") else ""
-        out += ('<section class="galerija-dogadjaj" aria-labelledby="%s"><h2 id="%s">%s</h2><p class="galerija-meta">%s · <a href="{{VEST:%d}}">Pročitajte vest</a></p>%s<ul class="galerija-mreza">%s</ul></section>'
-                % (sid, sid, d["naslov"], d["datum"], d["vest"], opis, stavke))
+    m = mala_slika(put, sirina)
+    lok = os.path.join(STATIC, unquote(m.replace("{{ROOT}}static/", ""))) if m.startswith("{{ROOT}}static/") else None
+    w, h = Image.open(lok).size if lok and os.path.exists(lok) else (sirina, round(sirina * .75))
+    return m, w, h, html.escape(SLIKE_ALT.get(put, ""), quote=True)
+
+
+GAL_PROZOR = """<dialog class="galerija-prozor" id="galerija-prozor" aria-label="Fotografija">
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <div class="galerija-kontrole">
+    <button type="button" class="dugme dugme-obrub dugme-mali" data-g="-1">Prethodna</button>
+    <span class="galerija-broj" aria-live="polite"></span>
+    <button type="button" class="dugme dugme-obrub dugme-mali" data-g="1">Sledeća</button>
+    <button type="button" class="dugme dugme-roze dugme-mali" data-g="0">Zatvori</button>
+  </div>
+</dialog>"""
+
+
+def galerija_html():
+    """Stranica Galerija: po jedna naslovna fotografija za svaki događaj, u horizontalnom nizu (src/podaci/galerija.json)."""
+    kartice = ""
+    G = ucitaj("galerija.json")
+    for d in G:
+        m, w, h, alt = _gal_slika(d.get("istaknuta") or d["slike"][0], 800)
+        n = len(d["slike"])
+        kartice += ('<li><a class="gal-kartica" href="galerija-%s.html"><span class="gal-slika"><img src="%s" alt="%s" loading="lazy" decoding="async" width="%d" height="%d"></span>'
+                    '<span class="gal-datum">%s · %d %s</span><strong class="gal-naslov">%s</strong></a></li>'
+                    % (d["slug"], m, alt, w, h, d["datum"], n, "fotografija" if n % 10 == 1 and n % 100 != 11 else ("fotografije" if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else "fotografija"), d["naslov"]))
+    return ('<section class="gal-traka" aria-labelledby="gal-dogadjaji"><div class="gal-zaglavlje"><h2 id="gal-dogadjaji">Događaji</h2>'
+            '<div class="gal-strelice"><button type="button" class="dugme dugme-obrub dugme-mali" data-gal="-1" aria-controls="gal-niz"><span aria-hidden="true">←</span> Prethodni</button>'
+            '<button type="button" class="dugme dugme-obrub dugme-mali" data-gal="1" aria-controls="gal-niz">Sledeći <span aria-hidden="true">→</span></button></div></div>'
+            '<div class="gal-niz-okvir" id="gal-niz" role="region" aria-label="Događaji u galeriji, pomerajte strelicama levo i desno" tabindex="0"><ul class="gal-niz">%s</ul></div></section>') % kartice
+
+
+def stranice_galerije():
+    """Posebna stranica za svaki događaj iz galerija.json."""
+    G = ucitaj("galerija.json")
+    out = []
+    for i, d in enumerate(G):
+        prva, ostale = d["slike"][0], d["slike"][1:]
+        m, w, h, alt = _gal_slika(prva, 1600)
+        telo = '<div class="wrap gal-dogadjaj">'
+        telo += '<p class="gal-meta">%s · <a href="%s">Pročitajte vest</a> · <a href="galerija.html">Svi događaji</a></p>' % (d["datum"], VEST_LINK.get(d["vest"], "arhiva.html"))
+        telo += '<figure class="gal-velika"><a href="%s" data-galerija="g"><img src="%s" alt="%s" width="%d" height="%d" decoding="async"></a></figure>' % (slika(prva), m, alt, w, h)
+        if ostale:
+            telo += '<ul class="gal-mozaik">'
+            for put in ostale:
+                m2, w2, h2, alt2 = _gal_slika(put, 900)
+                telo += '<li><a href="%s" data-galerija="g"><img src="%s" alt="%s" loading="lazy" decoding="async" width="%d" height="%d"></a></li>' % (slika(put), m2, alt2, w2, h2)
+            telo += '</ul>'
+        pre, posle = G[i - 1] if i > 0 else None, G[i + 1] if i + 1 < len(G) else None
+        telo += '<nav class="gal-dalje" aria-label="Drugi događaji">'
+        if pre:
+            telo += '<a href="galerija-%s.html"><span>Noviji događaj</span><strong>%s</strong></a>' % (pre["slug"], pre["naslov"])
+        if posle:
+            telo += '<a class="gal-sledeci" href="galerija-%s.html"><span>Stariji događaj</span><strong>%s</strong></a>' % (posle["slug"], posle["naslov"])
+        telo += '</nav></div>' + GAL_PROZOR
+        meta = {"naslov": d["naslov"], "meni": "dogadjaji", "mrvice": [("Galerija", "galerija.html")],
+                "opis": "Fotografije: %s (%s)." % (_bez_html(d["naslov"]), d["datum"].rstrip(".")),
+                "uvod": d.get("opis") or "Fotografije sa događaja. Kliknite na fotografiju da je vidite u punoj veličini."}
+        out.append(("galerija-%s.html" % d["slug"], meta, telo))
     return out
 
 
@@ -567,8 +631,8 @@ def istaknuto_html():
     return ('<section class="sekcija istaknuto" aria-labelledby="istaknuto-naslov"><div class="wrap">'
             '<figure class="istaknuto-slika"><img src="%s" alt="%s" width="%d" height="%d" decoding="async"></figure>'
             '<div class="istaknuto-tekst"><p class="nadnaslov">Najnoviji događaj · %s</p><h2 id="istaknuto-naslov">%s</h2>%s'
-            '<div class="dugmad"><a class="dugme dugme-roze" href="{{VEST:%d}}">Pročitajte vest</a><a class="dugme dugme-obrub" href="galerija.html">Galerija</a></div></div>'
-            '</div></section>') % (m, alt, w, h, d["datum"], d["naslov"], opis, d["vest"])
+            '<div class="dugmad"><a class="dugme dugme-roze" href="{{VEST:%d}}">Pročitajte vest</a><a class="dugme dugme-obrub" href="galerija-%s.html">Fotografije</a></div></div>'
+            '</div></section>') % (m, alt, w, h, d["datum"], d["naslov"], opis, d["vest"], d["slug"])
 
 
 NEDOSTUPNO = {"lat": "(dokument više nije dostupan)", "cir": "(документ више није доступан)", "en": "(document no longer available)"}
@@ -1756,6 +1820,7 @@ def zameni_oznake(s, ctx):
         cipovi += "<li>%s</li>" % (f % (b["slug"], ilu, b.get("kratko_ime", b["naziv"])))
     s = s.replace("{{BOLESTI:CIPOVI}}", '<ul class="bolesti-cipovi">%s</ul>' % cipovi)
     s = s.replace("{{MREZE}}", mreze_html("mreze mreze-velike"))
+    s = s.replace("{{ORS-ZNAK}}", ZNAK)
     if "{{ISTAKNUTO}}" in s:
         s = s.replace("{{ISTAKNUTO}}", istaknuto_html())
     if "{{GALERIJA}}" in s:
@@ -1794,9 +1859,9 @@ TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,t=localStorage.ge
 def csp():
     import hashlib, base64
     sha = base64.b64encode(hashlib.sha256(TEMA_SKRIPTA.encode("utf-8")).digest()).decode()
-    return ("default-src 'self'; script-src 'self' 'sha256-%s' https://static.cloudflareinsights.com; "
+    return ("default-src 'self'; script-src 'self' 'sha256-%s' https://static.cloudflareinsights.com https://www.googletagmanager.com; "
             "style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; "
-            "connect-src 'self' https://cloudflareinsights.com https://*.workers.dev; "
+            "connect-src 'self' https://cloudflareinsights.com https://*.workers.dev https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; "
             "frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'self'; "
             "form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests") % sha
 
@@ -2208,6 +2273,7 @@ def napravi():
         if any(t in a["teme"] for a in arhiva):
             meta, telo = stranica_teme(t, arhiva)
             strane.append(("tema-%s.html" % t, meta, telo))
+    strane.extend(stranice_galerije())
     os.makedirs(os.path.join(DIST, "en"))
     en = PrevodilacEn(os.path.join(SRC, "prevodi", "en.json"), os.path.join(SRC, "prevodi", "en-nedostaje.json"))
     _par(MED_NAPOMENA, MED_NAPOMENA_EN)
