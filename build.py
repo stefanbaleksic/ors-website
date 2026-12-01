@@ -640,6 +640,28 @@ def istaknuto_html():
             '</div></section>') % (m, alt, w, h, d["datum"], d["naslov"], opis, d["vest"], d["slug"])
 
 
+_HES_SLIKA = {}
+
+
+def verzija_slika(s):
+    """Lokalnim slikama dodaje ?v=<heš sadržaja>: kad se fotografija zameni pod istim imenom,
+    pregledač i service worker ne prikazuju staru kopiju iz keša."""
+    import hashlib
+
+    def z(m):
+        put = m.group(1)
+        if put not in _HES_SLIKA:
+            f = os.path.join(STATIC, unquote(put[len("static/"):]))
+            try:
+                with open(f, "rb") as fh:
+                    _HES_SLIKA[put] = hashlib.md5(fh.read()).hexdigest()[:8]
+            except OSError:
+                _HES_SLIKA[put] = ""
+        h = _HES_SLIKA[put]
+        return m.group(0) + ("?v=" + h if h else "")
+    return re.sub(r'(?<![\w/])(?:\.\./)*(static/(?:ors-slike|img)/[^"\'\s?#)<>]+\.(?:webp|jpe?g|png|gif|svg|avif))(?![?\w])', z, s)
+
+
 NEDOSTUPNO = {"lat": "(dokument više nije dostupan)", "cir": "(документ више није доступан)", "en": "(document no longer available)"}
 
 
@@ -2320,6 +2342,7 @@ def napravi():
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
                     tekst_pretrage[pismo][ime] = reci_za_pretragu(s)
+            s = verzija_slika(s)
             cilj = os.path.join(DIST, PREFIKS[pismo], ime)
             with open(cilj, "w", encoding="utf-8") as f:
                 f.write(s)
