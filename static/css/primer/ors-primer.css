@@ -129,14 +129,14 @@ html[data-tema="tamna"] .dugme.dugme-rezeda { background: #1B735D; }
 @media (pointer: coarse) { .dugme, .dugme-mali, .pod-dugme, .kopiraj, .meni-dugme { min-height: var(--control-minTarget-coarse); } }
 
 /* ---------- 5. Polja (Primer TextInput, Select, Checkbox, FormControl) ---------- */
-.polje, .pretraga input, .pocetna-pretraga input, .pretraga select, select.polje {
+.polje, .pretraga input, .pocetna-pretraga input, .zaglavlje-pretraga input, .pretraga select, select.polje {
   font: var(--text-body-shorthand-large); color: var(--fgColor-default);
   min-height: var(--control-large-size); padding: 0 var(--control-large-paddingInline-normal);
   background-color: var(--bgColor-default); border: 1px solid var(--control-borderColor-rest);
   border-radius: var(--borderRadius-medium); box-shadow: var(--shadow-inset);
 }
 textarea.polje { padding-top: 8px; padding-bottom: 8px; min-height: 96px; }
-.polje:focus, .pretraga input:focus, .pocetna-pretraga input:focus, .pretraga select:focus, select.polje:focus {
+.polje:focus, .pretraga input:focus, .pocetna-pretraga input:focus, .zaglavlje-pretraga input:focus, .pretraga select:focus, select.polje:focus {
   border-color: var(--focus-outlineColor); outline: 2px solid var(--focus-outlineColor); outline-offset: -1px; box-shadow: none;
 }
 .polje[aria-invalid="true"] { border-color: var(--borderColor-danger-emphasis); }
@@ -581,20 +581,16 @@ html[data-tema="tamna"] .vk-boja-7 { --a: #172b31; --b: #CDEDF5; }
 
 /* Sarađujemo sa: automatski slajder logotipa (bez zaustavljanja i efekata) */
 .partneri-slajder { overflow: hidden; margin-top: 8px; }
-.ps-staza { display: flex; width: max-content; animation: ps-klizi 32s linear infinite; }
-.ps-niz { list-style: none !important; margin: 0 !important; padding: 0 !important; display: flex; align-items: center; gap: 72px; padding-right: 72px !important; }
+/* Bez pokretne trake (pristupačnost): logotipi stoje u redu koji se prelama */
+.ps-staza { display: flex; }
+.ps-niz { list-style: none !important; margin: 0 !important; padding: 0 !important; display: flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 32px 56px; width: 100%; }
 .ps-niz > li { margin: 0 !important; padding: 0 !important; flex: none; display: flex; align-items: center; height: 96px; }
 .ps-niz > li::before { display: none !important; }
 .ps-niz img { display: block; width: auto; max-width: none; border: 0; border-radius: 0; background: none; opacity: 1; }
 .partner-tekst { display: flex; flex-direction: column; align-items: center; line-height: 1.1; color: #24292f; text-transform: uppercase; text-align: center; font-family: var(--font-naslov, inherit); }
 .partner-tekst b { font-size: 1rem; font-weight: 800; }
 .partner-tekst small { font-size: .75rem; font-weight: 700; letter-spacing: .3em; margin-top: 2px; }
-@keyframes ps-klizi { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) {
-  .ps-staza { animation: none; width: auto; }
-  .ps-niz { flex-wrap: wrap; justify-content: center; gap: 32px 56px; padding-right: 0 !important; }
-  .ps-niz[aria-hidden="true"] { display: none; }
-}
+
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .ps-niz img { filter: invert(1); opacity: 1; } :root:not([data-theme="light"]) .partner-tekst { color: #dbe0e6; } }
 :root[data-theme="dark"] .ps-niz img { filter: invert(1); opacity: 1; }
 :root[data-theme="dark"] .partner-tekst { color: #dbe0e6; }

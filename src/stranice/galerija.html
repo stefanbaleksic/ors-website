@@ -1,0 +1,16 @@
+<!--meta {"naslov": "Galerija", "meni": "dogadjaji", "opis": "Fotografije sa kongresa, konferencija, obeležavanja svetskih dana i projekata Udruženja obolelih od reumatskih bolesti Srbije.", "uvod": "Fotografije sa kongresa, konferencija i obeležavanja svetskih dana. Kliknite na fotografiju da je vidite u punoj veličini."} -->
+<div class="wrap">
+  <div class="galerija">
+    {{GALERIJA}}
+  </div>
+  <p class="galerija-napomena">Imate fotografije sa nekog našeg događaja? Pošaljite ih na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a> i navedite ko je na fotografiji i da li se slažu sa objavljivanjem.</p>
+</div>
+<dialog class="galerija-prozor" id="galerija-prozor" aria-label="Fotografija">
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <div class="galerija-kontrole">
+    <button type="button" class="dugme dugme-obrub dugme-mali" data-g="-1">Prethodna</button>
+    <span class="galerija-broj" aria-live="polite"></span>
+    <button type="button" class="dugme dugme-obrub dugme-mali" data-g="1">Sledeća</button>
+    <button type="button" class="dugme dugme-roze dugme-mali" data-g="0">Zatvori</button>
+  </div>
+</dialog>

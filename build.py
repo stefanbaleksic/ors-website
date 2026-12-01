@@ -159,10 +159,10 @@ MENI = [("bolesti", "Reumatske bolesti", "bolesti.html", [
             ("Vežbe za članove", "podrska.html#vezbe"), ("Prava pacijenata", "prava-pacijenata.html"), ("Najčešća pitanja", "cesta-pitanja.html"), ("Svakodnevni život", "svakodnevni-zivot.html"), ("Za porodicu i prijatelje", "porodica.html"), ("Lako za čitanje", "lako-za-citanje.html")]),
         ("dogadjaji", "Događaji i vesti", "dogadjaji.html", [
             ("Kalendar događaja", "dogadjaji.html"), ("Najnovije vesti", "vesti.html"), ("Mesečni bilten", "bilten.html"), ("Arhiva od 2015.", "arhiva.html"),
-            ("Kongres UReS/ORS", "tema-kongres.html"), ("EULAR i Evropa", "tema-eular.html")]),
+            ("Galerija", "galerija.html"), ("Kongres UReS/ORS", "tema-kongres.html"), ("EULAR i Evropa", "tema-eular.html")]),
         ("projekti", "Projekti", "projekti.html", []),
         ("o-nama", "O nama", "o-nama.html", [
-            ("Naša misija", "o-nama.html#misija"), ("Ljudi", "o-nama.html#ljudi"), ("Partneri i donatori", "o-nama.html#partneri"),
+            ("Ko smo mi", "o-nama.html#ko-smo-mi"), ("Misija, vizija i ciljevi", "o-nama.html#misija"), ("Naš tim", "o-nama.html#ljudi"), ("Partneri i donatori", "o-nama.html#partneri"),
             ("Izveštaji o radu", "o-nama.html#izvestaji"), ("Članstvo", "clanstvo.html"), ("Kontakt i podružnice", "kontakt.html")])]
 
 # Profili ORS-a na društvenim mrežama. Dodajte red kad udruženje otvori novi profil (npr. X, Threads, TikTok).
@@ -232,8 +232,8 @@ LANG = {"lat": "sr-Latn", "cir": "sr-Cyrl", "en": "en"}
 # Čitanje naglas (Web Speech API): dugme je skriveno dok site.js ne proveri da pregledač ume da čita
 CITAJ_DUGME = ('<button type="button" class="dugme dugme-obrub dugme-mali citaj-naglas" data-citaj aria-pressed="false" hidden>'
                '<span class="citaj-start">Čitaj naglas</span><span class="citaj-stop" hidden>Zaustavi čitanje</span></button>'
-               '<p id="citaj-napomena" class="citaj-napomena" role="status" hidden>Ovaj uređaj nema srpski ni hrvatski glas, pa čitanje zvuči strano. '
-               'U podešavanjima govora na telefonu ili računaru dodajte hrvatski glas, koji izgovara srpski skoro isto.</p>')
+               '<p id="citaj-napomena" class="citaj-napomena" role="status" hidden>Ovaj uređaj nema srpski, hrvatski ni bosanski glas, pa ne može da čita na srpskom. '
+               'U podešavanjima telefona ili računara (Pristupačnost, Izgovor ili Glas) preuzmite srpski ili hrvatski glas, pa pokušajte ponovo.</p>')
 def citaj_dugme(ime_fajla, pismo, root):
     """Ako postoji snimak srpskim neuralnim glasom (alati/glas.py), dugme pušta njega umesto glasa sa uređaja."""
     mp3 = os.path.join(STATIC, "audio", ime_fajla[:-5] + ".mp3")
@@ -387,8 +387,19 @@ def stranica_html(meta, telo, ime_fajla, pismo):
     <ul>{stavke}</ul>
     <div class="cta-mob"><a class="dugme dugme-roze" href="clanstvo.html">Učlani se</a><a class="dugme dugme-obrub" href="donacije.html">Podrži nas</a><a class="dugme dugme-obrub" href="kontakt.html">Kontakt</a></div>
   </nav>
+  <a class="trazi-dugme" href="pretraga.html">{OCTICONS["lupa"]}<span class="trazi-tekst">Pretraga</span></a>
   <div class="cta"><a class="podrzi-link" href="donacije.html">{OCTICONS["srce16"]}Podrži nas</a><a class="dugme dugme-roze dugme-mali" href="clanstvo.html">Učlani se</a></div>
-</div></header>
+</div>
+<div class="zaglavlje-pretraga" id="zaglavlje-pretraga" hidden><div class="wrap">
+  <form role="search" action="pretraga.html">
+    <label for="zaglavlje-trazi">Pretražite sajt</label>
+    <div class="red"><input id="zaglavlje-trazi" name="q" type="search" autocomplete="off" data-indeks="pretraga.json" placeholder="npr. lupus, metotreksat, helper" aria-describedby="zaglavlje-pomoc" aria-controls="zaglavlje-rezultati"><button type="submit" class="dugme dugme-roze">Traži</button></div>
+    <p class="pomoc" id="zaglavlje-pomoc">Radi i na ćirilici i na latinici. Taster <kbd data-notr>Esc</kbd> zatvara pretragu.</p>
+    <p id="zaglavlje-status" class="vidljivo-samo-citacu" aria-live="polite"></p>
+    <ul id="zaglavlje-rezultati" class="pretraga-rezultati" hidden></ul>
+    <p class="pretraga-svi"><a id="zaglavlje-svi" data-osnova="pretraga.html" href="pretraga.html" hidden>Svi rezultati</a></p>
+  </form>
+</div></div></header>
 <main id="sadrzaj">
 {zaglavlje_str}
 {telo}
@@ -397,7 +408,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
   <div class="kolone">
     <div>
       {logo(root)}
-      <p>Nestranačko, nevladino i neprofitno udruženje osnovano 2007. godine. Član EULAR-a i osnivač AGORA-e.</p>
+      <p>Nestranačko, nevladino i neprofitno udruženje osnovano 2007. godine. Član <a href="https://www.eular.org/">EULAR-a</a> i osnivač <a href="http://www.agora-platform.eu/">AGORA-e</a>.</p>
       <h2 class="mreze-naslov">Pratite nas</h2>
       {mreze_html("mreze mreze-podnozje")}
     </div>
@@ -428,6 +439,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
       <li><a href="dogadjaji.html">Kalendar događaja</a></li>
       <li><a href="vesti.html">Najnovije vesti</a></li>
       <li><a href="arhiva.html">Arhiva od 2015.</a></li>
+      <li><a href="galerija.html">Galerija</a></li>
       <li><a href="tema-kongres.html">Kongres UReS/ORS</a></li>
       <li><a href="tema-eular.html">EULAR i Evropa</a></li></ul></div>
     <div><h2>Korisni linkovi</h2><ul>
@@ -435,6 +447,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
       <li><a href="https://www.rfzo.rs/">Republički fond za zdravstveno osiguranje</a></li>
       <li><a href="https://www.alims.gov.rs/">Agencija za lekove i medicinska sredstva</a></li>
       <li><a href="https://www.eular.org/" data-notr>EULAR</a></li>
+      <li><a href="http://www.agora-platform.eu/" data-notr>AGORA</a></li>
       <li><a href="https://www.lupus-europe.org/" data-notr>Lupus Europe</a></li></ul></div>
     <div><h2>Kontakt</h2><ul>
       <li><a class="mejl" href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a></li>
@@ -519,6 +532,43 @@ def mala_slika(put, sirina=800):
         except Exception:
             return slika(put)
     return "{{ROOT}}static/ors-slike/" + mala
+
+
+def galerija_html():
+    """Stranica Galerija: fotografije sa važnih događaja (src/podaci/galerija.json), opisi iz slike-alt.json."""
+    from PIL import Image
+    out = ""
+    for i, d in enumerate(ucitaj("galerija.json")):
+        sid = "g%d" % (i + 1)
+        stavke = ""
+        for put in d["slike"]:
+            m = mala_slika(put, 640)
+            lok = os.path.join(STATIC, unquote(m.replace("{{ROOT}}static/", ""))) if m.startswith("{{ROOT}}static/") else None
+            w, h = Image.open(lok).size if lok and os.path.exists(lok) else (640, 480)
+            alt = html.escape(SLIKE_ALT.get(put, ""), quote=True)
+            stavke += ('<li><a href="%s" data-galerija="%s"><img src="%s" alt="%s" loading="lazy" decoding="async" width="%d" height="%d"></a></li>'
+                       % (slika(put), sid, m, alt, w, h))
+        opis = "<p>%s</p>" % d["opis"] if d.get("opis") else ""
+        out += ('<section class="galerija-dogadjaj" aria-labelledby="%s"><h2 id="%s">%s</h2><p class="galerija-meta">%s · <a href="{{VEST:%d}}">Pročitajte vest</a></p>%s<ul class="galerija-mreza">%s</ul></section>'
+                % (sid, sid, d["naslov"], d["datum"], d["vest"], opis, stavke))
+    return out
+
+
+def istaknuto_html():
+    """Početna: najnoviji događaj sa velikom fotografijom (prva stavka u galerija.json), umesto klizača."""
+    d = ucitaj("galerija.json")[0]
+    put = d.get("istaknuta") or d["slike"][0]
+    from PIL import Image
+    m = mala_slika(put, 1200)
+    lok = os.path.join(STATIC, unquote(m.replace("{{ROOT}}static/", ""))) if m.startswith("{{ROOT}}static/") else None
+    w, h = Image.open(lok).size if lok and os.path.exists(lok) else (1200, 900)
+    alt = html.escape(SLIKE_ALT.get(put, ""), quote=True)
+    opis = "<p>%s</p>" % d["opis"] if d.get("opis") else ""
+    return ('<section class="sekcija istaknuto" aria-labelledby="istaknuto-naslov"><div class="wrap">'
+            '<figure class="istaknuto-slika"><img src="%s" alt="%s" width="%d" height="%d" decoding="async"></figure>'
+            '<div class="istaknuto-tekst"><p class="nadnaslov">Najnoviji događaj · %s</p><h2 id="istaknuto-naslov">%s</h2>%s'
+            '<div class="dugmad"><a class="dugme dugme-roze" href="{{VEST:%d}}">Pročitajte vest</a><a class="dugme dugme-obrub" href="galerija.html">Galerija</a></div></div>'
+            '</div></section>') % (m, alt, w, h, d["datum"], d["naslov"], opis, d["vest"])
 
 
 NEDOSTUPNO = {"lat": "(dokument više nije dostupan)", "cir": "(документ више није доступан)", "en": "(document no longer available)"}
@@ -847,7 +897,8 @@ def stranica_bolesti(b):
 
 # ---------------------------------------------------------------- lekovi (src/podaci/lekovi.json)
 KATEGORIJE_LEKOVA = [("bio", "Biološki lekovi", "Biologics"), ("jak", "Ciljani lekovi u tabletama (JAK inhibitori)", "Targeted tablets (JAK inhibitors)"),
-                     ("klasicni", "Klasični lekovi koji menjaju tok bolesti", "Conventional disease-modifying drugs")]
+                     ("klasicni", "Klasični lekovi koji menjaju tok bolesti", "Conventional disease-modifying drugs"),
+                     ("imuno", "Imunosupresivi", "Immunosuppressants")]
 
 
 def _par(sr, en_):
@@ -901,6 +952,10 @@ PITANJA_LEKAR = {
         ("Da li zbog mojih drugih bolesti, godina ili pušenja treba da budem oprezniji sa ovim lekom?", "Should I be more careful with this medicine because of my other conditions, age or smoking?"),
         ("Da li mi je potrebna vakcina protiv herpes zostera pre početka?", "Do I need a shingles vaccine before starting?"),
     ],
+    "imuno": [
+        ("Kako da se zaštitim od infekcija dok uzimam ovaj lek?", "How can I protect myself from infections while taking this medicine?"),
+        ("Koja kontracepcija mi je potrebna i koliko dugo posle prekida leka?", "What contraception do I need, and for how long after stopping the medicine?"),
+    ],
     "klasicni": [
         ("Koliko alkohola smem da pijem i koje lekove ne smem da kombinujem sa ovim?", "How much alcohol can I drink, and which medicines must I not combine with this one?"),
         ("Koliko dugo treba da čekam da vidim efekat?", "How long should I wait to see an effect?"),
@@ -947,7 +1002,9 @@ def stranica_leka(l, svi):
     telo += ('<h2 id="pitanja-lekaru">Šta pitati lekara</h2><p>Zapišite pitanja pre pregleda. Ova lista je samo pomoć, pitajte i sve drugo što vas brine.</p>'
              '<ul class="tacke-lista">%s</ul>') % "".join("<li>%s</li>" % sr for sr, _ in pit)
     linkovi = [("https://www.alims.gov.rs/humani-lekovi/pretrazivanje-humanih-lekova/", "Registar lekova ALIMS, sa uputstvom za lek na srpskom", "ALIMS medicines register, with patient leaflets in Serbian"),
-               ("https://www.ema.europa.eu/en/search?search_api_fulltext=%s" % l["epar"].replace(" ", "+"), "Evropska agencija za lekove (EMA): %s" % l["epar"], "European Medicines Agency (EMA): %s" % l["epar"]),
+               ("https://www.ema.europa.eu/en/search?search_api_fulltext=%s" % l["epar"].replace(" ", "+"), "Evropska agencija za lekove (EMA): %s" % l["epar"], "European Medicines Agency (EMA): %s" % l["epar"])
+               if not l.get("bez_epar") else
+               ("https://www.ema.europa.eu/en/search?search_api_fulltext=%s" % l["epar"].replace(" ", "+"), "Evropska agencija za lekove (EMA): dokumenti o bezbednosti za %s" % l["naziv"], "European Medicines Agency (EMA): safety documents for %s" % l["naziv_en"]),
                ("https://www.alims.gov.rs/farmakovigilanca/prijava-nezeljenih-reakcija-na-lek/", "Prijava neželjenog dejstva Agenciji za lekove (ALIMS)", "Report a side effect to the medicines agency (ALIMS)")]
     li = []
     for u, sr, en_ in linkovi:
@@ -964,8 +1021,16 @@ def stranica_leka(l, svi):
     izv = ('<strong>Izvori:</strong> sažetak karakteristika leka Evropske agencije za lekove (EPAR: <span data-notr>%s</span>) i uputstvo za lek '
            'iz registra Agencije za lekove i medicinska sredstva Srbije (u pretrazi upišite „%s“). Tekst je napisao ORS. Stručni pregled teksta: %s.')
     pregl = l.get("pregledao", "u pripremi")
-    izv_sr = izv % (l["epar"], l["naziv"], pregl)
-    _par(izv_sr, ('<strong>Sources:</strong> the European Medicines Agency summary of product characteristics (EPAR: <span data-notr>%s</span>) and the patient leaflet '
+    if l.get("bez_epar"):
+        izv = ('<strong>Izvori:</strong> sažetak karakteristika leka proizvođača (<span data-notr>%s</span>) i uputstvo za lek '
+               'iz registra Agencije za lekove i medicinska sredstva Srbije (u pretrazi upišite „%s“). Tekst je napisao ORS. Stručni pregled teksta: %s.')
+        izv_sr = izv % (", ".join(l["brendovi"]), l["naziv"], pregl)
+        _par(izv_sr, ('<strong>Sources:</strong> the manufacturer\'s summary of product characteristics (<span data-notr>%s</span>) and the patient leaflet '
+                      'in the register of the Medicines and Medical Devices Agency of Serbia (search for “%s”). Written by ORS. Expert review: %s.')
+             % (", ".join(l["brendovi"]), l["naziv"], {"u pripremi": "in progress"}.get(pregl, pregl)))
+    else:
+      izv_sr = izv % (l["epar"], l["naziv"], pregl)
+      _par(izv_sr, ('<strong>Sources:</strong> the European Medicines Agency summary of product characteristics (EPAR: <span data-notr>%s</span>) and the patient leaflet '
                   'in the register of the Medicines and Medical Devices Agency of Serbia (search for “%s”). Written by ORS. Expert review: %s.')
          % (l["epar"], l["naziv"], {"u pripremi": "in progress"}.get(pregl, pregl)))
     telo += '<div class="napomena izvori"><p>%s</p></div>' % izv_sr
@@ -1691,6 +1756,10 @@ def zameni_oznake(s, ctx):
         cipovi += "<li>%s</li>" % (f % (b["slug"], ilu, b.get("kratko_ime", b["naziv"])))
     s = s.replace("{{BOLESTI:CIPOVI}}", '<ul class="bolesti-cipovi">%s</ul>' % cipovi)
     s = s.replace("{{MREZE}}", mreze_html("mreze mreze-velike"))
+    if "{{ISTAKNUTO}}" in s:
+        s = s.replace("{{ISTAKNUTO}}", istaknuto_html())
+    if "{{GALERIJA}}" in s:
+        s = s.replace("{{GALERIJA}}", galerija_html())
     s = s.replace("{{LEKOVI:PREGLED}}", pregled_lekova(ctx["lekovi"]))
     for k, v in IKONE.items():
         s = s.replace("{{IKONA:%s}}" % k, v)
@@ -2176,7 +2245,7 @@ def napravi():
             s = lokalni_storage(s, root, pismo)
             if meta.get("noindex"):  # samo latinica: izbor pisma/jezika vodi na početnu tog pisma
                 s = s.replace('href="cir/%s"' % ime, 'href="cir/"').replace('href="en/%s"' % ime, 'href="en/"')
-            if ime != "404.html" and not meta.get("noindex") and not (pismo == "en" and fali):
+            if ime not in ("404.html", "pretraga.html") and not meta.get("noindex") and not (pismo == "en" and fali):
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
                     tekst_pretrage[pismo][ime] = reci_za_pretragu(s)

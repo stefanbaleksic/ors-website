@@ -1,32 +1,38 @@
 [
   {
-    "dan": "Pon",
-    "mesec": "Sre · Pet",
+    "dan": "Pon–Pet",
+    "mesec": "naizmenično",
     "naslov": "Helper na Institutu za reumatologiju",
-    "opis": "Od 8 do 12 h, ordinacija za klinička merenja, 1. sprat, Resavska 69, Beograd. Dođite ili pozovite 060 33 44 692.",
-    "ics": {
-      "ime": "helper-institut",
-      "dani": "MO,WE,FR",
-      "od": "0800",
-      "do": "1200",
-      "naslov": "Helper ORS-a na Institutu za reumatologiju",
-      "mesto": "Institut za reumatologiju, Resavska 69, Beograd",
-      "opis": "Dežurstvo helpera ORS-a. Telefon: 060 33 44 692."
-    }
+    "opis": "Dežurstva se smenjuju: jedne nedelje ponedeljak, sreda i petak, a sledeće utorak i četvrtak, od 8 do 12 h. Kabinet za radnu terapiju, 1. sprat, Institut za reumatologiju, Resavska 69, Beograd. Pre dolaska pozovite helpera na 060 33 44 692, radnim danima od 8 do 12 h."
   },
   {
     "dan": "Uto",
     "mesec": "Čet",
-    "naslov": "Tai-Chi za članove",
-    "opis": "Od 18 do 19 h na Institutu za reumatologiju. Joga ponedeljkom i sredom od 18.30 do 19.30 h. Prijava kod helpera, uz overenu člansku kartu.",
+    "naslov": "Tai-Chi (ćigong) za članove",
+    "opis": "Od 18 do 19 h na Institutu za reumatologiju. Postoji i snimljeni onlajn paket časova koji odvežbate u roku od mesec dana, u terminima koje sami izaberete. Prijava kod helpera, uz overenu člansku kartu.",
     "ics": {
       "ime": "tai-chi",
       "dani": "TU,TH",
       "od": "1800",
       "do": "1900",
-      "naslov": "Tai-Chi za članove ORS-a",
+      "naslov": "Tai-Chi (ćigong) za članove ORS-a",
       "mesto": "Institut za reumatologiju, Resavska 69, Beograd",
       "opis": "Prijava kod helpera, uz overenu člansku kartu."
+    }
+  },
+  {
+    "dan": "Pon",
+    "mesec": "Sre · Pet",
+    "naslov": "Joga za članove",
+    "opis": "Ponedeljkom i sredom od 18 do 19 h, petkom od 17 do 18 h, na Institutu za reumatologiju. Birate dva ili tri termina nedeljno. Prijava kod helpera, uz overenu člansku kartu.",
+    "ics": {
+      "ime": "joga",
+      "dani": "MO,WE",
+      "od": "1800",
+      "do": "1900",
+      "naslov": "Joga za članove ORS-a",
+      "mesto": "Institut za reumatologiju, Resavska 69, Beograd",
+      "opis": "Petkom je joga od 17 do 18 h. Prijava kod helpera, uz overenu člansku kartu."
     }
   },
   {

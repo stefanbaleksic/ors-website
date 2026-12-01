@@ -1,0 +1,13 @@
+<!--meta {"naslov": "Pretraga sajta", "meni": "", "opis": "Pretražite bolesti, lekove, savete, vesti i stranice udruženja ORS. Pretraga radi na ćirilici i na latinici.", "uvod": "Upišite reč ili deo reči. Pretraga radi na ćirilici i na latinici, i sa kvačicama i bez njih."} -->
+<div class="wrap">
+  <section class="pocetna-pretraga strana-pretraga" aria-label="Pretraga sajta">
+    <form role="search" action="pretraga.html">
+      <label for="strana-trazi">Šta tražite?</label>
+      <div class="red"><input id="strana-trazi" name="q" type="search" autocomplete="off" data-indeks="pretraga.json" placeholder="npr. lupus, biološki lekovi, banja, helper" aria-describedby="strana-pomoc" aria-controls="strana-rezultati"><button type="submit" class="dugme dugme-roze">Traži</button></div>
+      <p class="pomoc" id="strana-pomoc">Pretražuje bolesti, lekove, savete i vesti na sajtu. Za pitanja o zdravlju možete pitati i asistenta ili pozvati helpera.</p>
+      <p id="strana-status" class="strana-status" aria-live="polite"></p>
+      <ul id="strana-rezultati" class="pretraga-rezultati" hidden></ul>
+      <noscript><p>Pretraga zahteva JavaScript. Sve teme možete naći i preko glavnog menija ili u <a href="arhiva.html">arhivi vesti</a>.</p></noscript>
+    </form>
+  </section>
+</div>

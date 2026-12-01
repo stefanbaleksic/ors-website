@@ -4147,5 +4147,588 @@
    "Hydroxychloroquine is a classic medicine used mostly in lupus, and also in milder rheumatoid arthritis. It is taken once or twice a day, and the full effect appears after several months. Because of rare damage to the retina, regular eye checks with an ophthalmologist are needed."
   ],
   "ukratko3_provera": true
+ },
+ {
+  "slug": "mikofenolat-mofetil",
+  "naziv": "mikofenolat mofetil",
+  "naziv_en": "mycophenolate mofetil",
+  "brendovi": [
+   "CellCept"
+  ],
+  "grupa": [
+   "Imunosupresiv",
+   "Immunosuppressant"
+  ],
+  "kat": "imuno",
+  "nacin": [
+   "Tablete ili kapsule",
+   "Tablets or capsules"
+  ],
+  "ucestalost": [
+   "Dva puta dnevno",
+   "Twice a day"
+  ],
+  "ukratko": [
+   "Imunosupresiv koji se koristi kod lupusa, naročito kada su zahvaćeni bubrezi, i kod sistemske skleroze.",
+   "An immunosuppressant used in lupus, especially when the kidneys are affected, and in systemic sclerosis."
+  ],
+  "epar": "CellCept",
+  "ukratko3": [
+   "Mikofenolat mofetil smiruje imunski sistem tako što usporava umnožavanje limfocita. U reumatologiji se najčešće koristi kod lupusnog nefritisa i kod sistemske skleroze sa zahvaćenim plućima. Pije se dva puta dnevno, uz redovne analize krvi. Ne sme se uzimati u trudnoći.",
+   "Mycophenolate mofetil calms the immune system by slowing the multiplication of lymphocytes. In rheumatology it is used mostly for lupus nephritis and for systemic sclerosis affecting the lungs. It is taken twice a day, with regular blood tests. It must not be taken during pregnancy."
+  ],
+  "ukratko3_provera": true,
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je mikofenolat mofetil i kako deluje",
+     "What mycophenolate mofetil is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Mikofenolat mofetil je imunosupresiv: lek koji smanjuje preteranu aktivnost imunskog sistema. Usporava umnožavanje limfocita, ćelija koje kod autoimunih bolesti napadaju sopstvene organe. Prvobitno je razvijen da spreči odbacivanje presađenih organa, a u reumatologiji se koristi kod težih oblika autoimunih bolesti.",
+      "Mycophenolate mofetil is an immunosuppressant: a medicine that reduces an overactive immune system. It slows the multiplication of lymphocytes, the cells that attack your own organs in autoimmune diseases. It was first developed to prevent rejection of transplanted organs, and in rheumatology it is used for more severe forms of autoimmune disease."
+     ],
+     [
+      "p",
+      "Deluje postepeno: poboljšanje se obično vidi posle nekoliko nedelja do nekoliko meseci.",
+      "It works gradually: improvement is usually seen after several weeks to several months."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi, prema proceni lekara, kod:",
+      "In rheumatology it is used, as judged by the doctor, for:"
+     ],
+     [
+      "li",
+      "sistemskog eritemskog lupusa, naročito lupusnog nefritisa (zahvaćeni bubrezi)",
+      "systemic lupus erythematosus, especially lupus nephritis (kidney involvement)"
+     ],
+     [
+      "li",
+      "sistemske skleroze, naročito kada su zahvaćena pluća ili koža",
+      "systemic sclerosis, especially when the lungs or skin are affected"
+     ],
+     [
+      "li",
+      "nekih vaskulitisa i zapaljenskih bolesti mišića",
+      "some vasculitides and inflammatory muscle diseases"
+     ],
+     [
+      "p",
+      "Kod ovih bolesti lek se često propisuje van osnovne indikacije iz uputstva, prema preporukama stručnih udruženja.",
+      "For these diseases the medicine is often prescribed outside the main indication in the leaflet, following the recommendations of professional societies."
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Uzima se na usta, u tabletama ili kapsulama, dva puta dnevno, ujutru i uveče. Lekar obično počinje manjom dozom i postepeno je povećava. Tablete progutajte cele, ne lomite ih i ne otvarajte kapsule.",
+      "It is taken by mouth, as tablets or capsules, twice a day, morning and evening. The doctor usually starts with a lower dose and increases it gradually. Swallow the tablets whole; do not break them or open the capsules."
+     ],
+     [
+      "p",
+      "Lekove protiv gorušice koji sadrže magnezijum ili aluminijum uzimajte u drugo vreme, jer smanjuju upijanje mikofenolata.",
+      "Take antacids containing magnesium or aluminium at a different time, because they reduce the absorption of mycophenolate."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka i kontrole",
+     "Before starting and monitoring"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre početka se rade krvna slika, jetrene i bubrežne analize i analize na hepatitis. Žene u reproduktivnom dobu rade test na trudnoću. Tokom lečenja krvna slika se proverava često, na početku svake jedne do dve nedelje, a kasnije ređe, prema dogovoru sa lekarom.",
+      "Before starting you have a blood count, liver and kidney tests and hepatitis tests. Women of childbearing age have a pregnancy test. During treatment the blood count is checked often, every one to two weeks at first and less often later, as agreed with your doctor."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "proliv, mučnina, bol u stomaku",
+      "diarrhoea, nausea, stomach pain"
+     ],
+     [
+      "li",
+      "pad broja belih krvnih zrnaca, koji se vidi u analizama",
+      "a fall in white blood cells, which shows up in blood tests"
+     ],
+     [
+      "li",
+      "češće infekcije, uključujući herpes",
+      "more frequent infections, including herpes"
+     ],
+     [
+      "p",
+      "Retko: teže infekcije, malokrvnost i, posle dugotrajnog lečenja, nešto veći rizik od raka kože i limfoma.",
+      "Rarely: serious infections, anaemia and, after long-term treatment, a slightly higher risk of skin cancer and lymphoma."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "upoz",
+      "<strong>Trudnoća.</strong> Mikofenolat izaziva teške urođene mane i pobačaj. Žene koje mogu da zatrudne koriste pouzdanu kontracepciju pre početka, tokom lečenja i najmanje 6 nedelja posle prekida. Muškarci koriste kondom tokom lečenja i najmanje 90 dana posle. Trudnoću planirajte sa reumatologom, jer se lek mora zameniti na vreme.",
+      "<strong>Pregnancy.</strong> Mycophenolate causes serious birth defects and miscarriage. Women who can become pregnant use reliable contraception before starting, during treatment and for at least 6 weeks after stopping. Men use condoms during treatment and for at least 90 days after. Plan a pregnancy with your rheumatologist, because the medicine has to be switched in time."
+     ],
+     [
+      "li",
+      "<strong>Infekcije.</strong> Ako imate temperaturu, kašalj, peckanje pri mokrenju ili druge znake infekcije, javite se lekaru.",
+      "<strong>Infections.</strong> If you have a fever, cough, burning when passing urine or other signs of infection, contact your doctor."
+     ],
+     [
+      "li",
+      "<strong>Sunce.</strong> Štitite kožu kremom sa visokim zaštitnim faktorom i odećom, i redovno pregledajte mladeže.",
+      "<strong>Sun.</strong> Protect your skin with high-factor sunscreen and clothing, and check your moles regularly."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine nisu dozvoljene tokom lečenja. Pre vakcinacije pitajte reumatologa.",
+      "<strong>Vaccines.</strong> Live vaccines are not allowed during treatment. Ask your rheumatologist before any vaccination."
+     ],
+     [
+      "li",
+      "<strong>Davanje krvi.</strong> Ne dajte krv tokom lečenja i najmanje 6 nedelja posle.",
+      "<strong>Giving blood.</strong> Do not donate blood during treatment and for at least 6 weeks after."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "azatioprin",
+  "naziv": "azatioprin",
+  "naziv_en": "azathioprine",
+  "brendovi": [
+   "Imuran"
+  ],
+  "grupa": [
+   "Imunosupresiv",
+   "Immunosuppressant"
+  ],
+  "kat": "imuno",
+  "nacin": [
+   "Tablete",
+   "Tablets"
+  ],
+  "ucestalost": [
+   "Jednom ili dva puta dnevno",
+   "Once or twice a day"
+  ],
+  "ukratko": [
+   "Imunosupresiv koji se koristi kod lupusa, vaskulitisa i drugih autoimunih bolesti, često da bi se smanjila doza kortikosteroida.",
+   "An immunosuppressant used in lupus, vasculitis and other autoimmune diseases, often to lower the steroid dose."
+  ],
+  "epar": "azathioprine",
+  "bez_epar": true,
+  "ukratko3": [
+   "Azatioprin je stariji, dobro poznat imunosupresiv. Koristi se kod lupusa, vaskulitisa i zapaljenskih bolesti mišića, često da bi se smanjila doza kortikosteroida ili održalo smirenje bolesti. Uzima se u tabletama, uz redovne analize krvi. Ne sme se kombinovati sa alopurinolom bez dogovora sa lekarom.",
+   "Azathioprine is an older, well-known immunosuppressant. It is used in lupus, vasculitis and inflammatory muscle diseases, often to lower the steroid dose or to keep the disease calm. It is taken as tablets, with regular blood tests. It must not be combined with allopurinol without your doctor's agreement."
+  ],
+  "ukratko3_provera": true,
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je azatioprin i kako deluje",
+     "What azathioprine is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Azatioprin je imunosupresiv: smanjuje preteranu aktivnost imunskog sistema tako što usporava stvaranje novih ćelija imunskog sistema. Koristi se decenijama i dobro je poznat lekarima.",
+      "Azathioprine is an immunosuppressant: it reduces an overactive immune system by slowing the production of new immune cells. It has been used for decades and is well known to doctors."
+     ],
+     [
+      "p",
+      "Deluje sporo: pun efekat se obično vidi posle 2 do 3 meseca.",
+      "It works slowly: the full effect is usually seen after 2 to 3 months."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi, prema proceni lekara, kod:",
+      "In rheumatology it is used, as judged by the doctor, for:"
+     ],
+     [
+      "li",
+      "sistemskog eritemskog lupusa",
+      "systemic lupus erythematosus"
+     ],
+     [
+      "li",
+      "vaskulitisa, najčešće da bi se održalo smirenje bolesti posle početnog lečenja",
+      "vasculitis, most often to keep the disease calm after the initial treatment"
+     ],
+     [
+      "li",
+      "zapaljenskih bolesti mišića (polimiozitis, dermatomiozitis)",
+      "inflammatory muscle diseases (polymyositis, dermatomyositis)"
+     ],
+     [
+      "li",
+      "drugih autoimunih bolesti, kada je potrebno smanjiti dozu kortikosteroida",
+      "other autoimmune diseases, when the steroid dose needs to be lowered"
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Uzima se na usta, u tabletama, jednom ili dva puta dnevno. Uzimajte ga uz obrok ili posle jela, jer se tako bolje podnosi. Lekar obično počinje manjom dozom i povećava je prema rezultatima analiza.",
+      "It is taken by mouth, as tablets, once or twice a day. Take it with or after food, because it is better tolerated that way. The doctor usually starts with a lower dose and increases it according to your test results."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka i kontrole",
+     "Before starting and monitoring"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre početka se rade krvna slika, jetrene i bubrežne analize i analize na hepatitis. Gde je dostupno, radi se i analiza enzima TPMT, koja pokazuje kako vaš organizam razgrađuje lek i pomaže da se odredi bezbedna doza.",
+      "Before starting you have a blood count, liver and kidney tests and hepatitis tests. Where available, a TPMT enzyme test is also done; it shows how your body breaks down the medicine and helps set a safe dose."
+     ],
+     [
+      "p",
+      "Tokom lečenja krvna slika i jetrene analize proveravaju se često, na početku svake nedelje ili dve, a kasnije na svakih 1 do 3 meseca.",
+      "During treatment the blood count and liver tests are checked often, every week or two at first, and later every 1 to 3 months."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "mučnina i povraćanje, naročito na početku",
+      "nausea and vomiting, especially at first"
+     ],
+     [
+      "li",
+      "pad broja belih krvnih zrnaca, koji se vidi u analizama",
+      "a fall in white blood cells, which shows up in blood tests"
+     ],
+     [
+      "li",
+      "povišene jetrene probe",
+      "raised liver enzymes"
+     ],
+     [
+      "li",
+      "češće infekcije",
+      "more frequent infections"
+     ],
+     [
+      "p",
+      "Retko: zapaljenje pankreasa (jak bol u stomaku), teška reakcija preosetljivosti i, posle dugotrajnog lečenja, nešto veći rizik od raka kože i limfoma.",
+      "Rarely: inflammation of the pancreas (severe stomach pain), a serious hypersensitivity reaction and, after long-term treatment, a slightly higher risk of skin cancer and lymphoma."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "upoz",
+      "<strong>Alopurinol i febuksostat.</strong> Lekovi za giht i povišenu mokraćnu kiselinu mogu opasno povećati dejstvo azatioprina. Svakom lekaru recite da pijete azatioprin, a ove lekove uzimajte samo uz dogovor sa reumatologom.",
+      "<strong>Allopurinol and febuxostat.</strong> Medicines for gout and high uric acid can dangerously increase the effect of azathioprine. Tell every doctor that you take azathioprine, and take these medicines only after agreeing it with your rheumatologist."
+     ],
+     [
+      "li",
+      "<strong>Infekcije i krvarenje.</strong> Ako imate temperaturu, bol u grlu, neobične modrice ili krvarenje, javite se lekaru.",
+      "<strong>Infections and bleeding.</strong> If you have a fever, sore throat, unusual bruising or bleeding, contact your doctor."
+     ],
+     [
+      "li",
+      "<strong>Sunce.</strong> Štitite kožu kremom sa visokim zaštitnim faktorom i odećom, i redovno pregledajte mladeže.",
+      "<strong>Sun.</strong> Protect your skin with high-factor sunscreen and clothing, and check your moles regularly."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine nisu dozvoljene tokom lečenja. Pre vakcinacije pitajte reumatologa.",
+      "<strong>Vaccines.</strong> Live vaccines are not allowed during treatment. Ask your rheumatologist before any vaccination."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća i dojenje.</strong> Azatioprin spada u lekove koji se kod nekih bolesti, prema proceni lekara, mogu nastaviti u trudnoći. Ne prekidajte ga sami, a trudnoću planirajte sa reumatologom.",
+      "<strong>Pregnancy and breastfeeding.</strong> Azathioprine is one of the medicines that, in some diseases and as judged by the doctor, can be continued during pregnancy. Do not stop it on your own, and plan a pregnancy with your rheumatologist."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ciklofosfamid",
+  "naziv": "ciklofosfamid",
+  "naziv_en": "cyclophosphamide",
+  "brendovi": [
+   "Endoxan"
+  ],
+  "grupa": [
+   "Imunosupresiv",
+   "Immunosuppressant"
+  ],
+  "kat": "imuno",
+  "nacin": [
+   "Infuzija u bolnici, ređe tablete",
+   "Infusion in hospital, less often tablets"
+  ],
+  "ucestalost": [
+   "Obično na 2 do 4 nedelje, nekoliko meseci",
+   "Usually every 2 to 4 weeks, for several months"
+  ],
+  "ukratko": [
+   "Snažan imunosupresiv za teške oblike lupusa, vaskulitisa i sistemske skleroze, kada su ugroženi važni organi.",
+   "A strong immunosuppressant for severe lupus, vasculitis and systemic sclerosis, when important organs are at risk."
+  ],
+  "epar": "cyclophosphamide",
+  "bez_epar": true,
+  "ukratko3": [
+   "Ciklofosfamid je snažan imunosupresiv. Koristi se kratko, nekoliko meseci, kod teških oblika lupusa, vaskulitisa i sistemske skleroze, kada su ugroženi bubrezi, pluća ili drugi važni organi. Najčešće se daje kao infuzija u bolnici, a posle toga se prelazi na blaži lek. Tokom lečenja pijte dosta tečnosti i javite se odmah ako primetite krv u mokraći ili dobijete temperaturu.",
+   "Cyclophosphamide is a strong immunosuppressant. It is used for a short time, several months, in severe lupus, vasculitis and systemic sclerosis, when the kidneys, lungs or other important organs are at risk. It is usually given as an infusion in hospital, followed by a switch to a milder medicine. During treatment drink plenty of fluids, and get in touch straight away if you see blood in your urine or get a fever."
+  ],
+  "ukratko3_provera": true,
+  "sekcije": [
+   {
+    "id": "sta-je",
+    "naslov": [
+     "Šta je ciklofosfamid i kako deluje",
+     "What cyclophosphamide is and how it works"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Ciklofosfamid je snažan lek koji zaustavlja deobu ćelija, pa i ćelija imunskog sistema koje kod autoimunih bolesti oštećuju organe. U većim dozama koristi se i u lečenju raka, a u reumatologiji se daju manje doze, kratko, da bi se brzo smirila teška bolest.",
+      "Cyclophosphamide is a strong medicine that stops cells from dividing, including the immune cells that damage organs in autoimmune diseases. In higher doses it is also used to treat cancer; in rheumatology lower doses are given for a short time to bring severe disease under control quickly."
+     ],
+     [
+      "p",
+      "Posle nekoliko meseci lečenja obično se prelazi na blaži lek koji održava smirenje bolesti, na primer azatioprin ili mikofenolat mofetil.",
+      "After several months of treatment, patients usually switch to a milder medicine that keeps the disease calm, such as azathioprine or mycophenolate mofetil."
+     ]
+    ]
+   },
+   {
+    "id": "bolesti",
+    "naslov": [
+     "Kod kojih bolesti se koristi",
+     "What it is used for"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "U reumatologiji se koristi, prema proceni lekara, kod:",
+      "In rheumatology it is used, as judged by the doctor, for:"
+     ],
+     [
+      "li",
+      "teških oblika sistemskog eritemskog lupusa, naročito lupusnog nefritisa",
+      "severe systemic lupus erythematosus, especially lupus nephritis"
+     ],
+     [
+      "li",
+      "teških vaskulitisa, na primer ANCA vaskulitisa",
+      "severe vasculitis, such as ANCA-associated vasculitis"
+     ],
+     [
+      "li",
+      "sistemske skleroze sa zahvaćenim plućima",
+      "systemic sclerosis affecting the lungs"
+     ]
+    ]
+   },
+   {
+    "id": "primena",
+    "naslov": [
+     "Kako se daje",
+     "How it is given"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešće se daje kao infuzija u venu, u bolnici, obično na 2 do 4 nedelje, ukupno nekoliko meseci. Pre infuzije dobijate lek protiv mučnine, a ponekad i lek koji štiti mokraćnu bešiku. Ređe se propisuje u tabletama.",
+      "It is usually given as an infusion into a vein, in hospital, typically every 2 to 4 weeks for several months in total. Before the infusion you receive a medicine against nausea, and sometimes a medicine that protects the bladder. Less often it is prescribed as tablets."
+     ],
+     [
+      "p",
+      "Na dan infuzije i dan-dva posle pijte dosta tečnosti i često mokrite, jer to štiti mokraćnu bešiku.",
+      "On the day of the infusion and for a day or two after, drink plenty of fluids and pass urine often, because this protects the bladder."
+     ]
+    ]
+   },
+   {
+    "id": "pre-pocetka",
+    "naslov": [
+     "Pre početka i kontrole",
+     "Before starting and monitoring"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Pre početka se rade krvna slika, jetrene i bubrežne analize, analiza urina i analize na hepatitis. Žene u reproduktivnom dobu rade test na trudnoću. Pre početka razgovarajte sa lekarom o plodnosti, jer lek može da je smanji, i o tome da li možete da sačuvate jajne ćelije ili spermu.",
+      "Before starting you have a blood count, liver and kidney tests, a urine test and hepatitis tests. Women of childbearing age have a pregnancy test. Before starting, talk to your doctor about fertility, because the medicine can reduce it, and about whether you can preserve eggs or sperm."
+     ],
+     [
+      "p",
+      "Tokom lečenja krvna slika se proverava pre svake infuzije i obično 10 do 14 dana posle nje, kada je broj belih krvnih zrnaca najniži.",
+      "During treatment the blood count is checked before each infusion and usually 10 to 14 days after it, when the white blood cell count is at its lowest."
+     ]
+    ]
+   },
+   {
+    "id": "nezeljena",
+    "naslov": [
+     "Moguća neželjena dejstva",
+     "Possible side effects"
+    ],
+    "blokovi": [
+     [
+      "p",
+      "Najčešća neželjena dejstva su:",
+      "The most common side effects are:"
+     ],
+     [
+      "li",
+      "mučnina i povraćanje, prvih dan-dva posle infuzije",
+      "nausea and vomiting, for the first day or two after an infusion"
+     ],
+     [
+      "li",
+      "pad broja belih krvnih zrnaca i češće infekcije",
+      "a fall in white blood cells and more frequent infections"
+     ],
+     [
+      "li",
+      "opadanje kose, koje je obično blago i prolazno",
+      "hair loss, which is usually mild and temporary"
+     ],
+     [
+      "li",
+      "izostanak ili neredovne menstruacije",
+      "missed or irregular periods"
+     ],
+     [
+      "p",
+      "Ređe: krvarenje iz mokraćne bešike (krv u mokraći), smanjena plodnost i, godinama kasnije, veći rizik od nekih vrsta raka, naročito raka mokraćne bešike. Zbog toga se ukupna doza drži što manjom.",
+      "Less often: bleeding from the bladder (blood in the urine), reduced fertility and, years later, a higher risk of some cancers, especially bladder cancer. That is why the total dose is kept as low as possible."
+     ],
+     [
+      "p",
+      "Spisak nije potpun. Sva neželjena dejstva navedena su u uputstvu za lek. Neželjeno dejstvo možete prijaviti lekaru ili Agenciji za lekove i medicinska sredstva Srbije (ALIMS).",
+      "This list is not complete. All side effects are listed in the patient leaflet. You can report a side effect to your doctor or to the Medicines and Medical Devices Agency of Serbia (ALIMS)."
+     ]
+    ]
+   },
+   {
+    "id": "paznja",
+    "naslov": [
+     "Na šta treba paziti",
+     "What to watch out for"
+    ],
+    "blokovi": [
+     [
+      "upoz",
+      "<strong>Odmah se javite lekaru</strong> ako dobijete temperaturu, drhtavicu ili druge znake infekcije, ili ako primetite krv u mokraći.",
+      "<strong>Contact a doctor straight away</strong> if you get a fever, chills or other signs of infection, or if you notice blood in your urine."
+     ],
+     [
+      "li",
+      "<strong>Trudnoća.</strong> Ciklofosfamid oštećuje plod. Žene i muškarci koriste pouzdanu kontracepciju tokom lečenja i određeno vreme posle, koliko kaže lekar.",
+      "<strong>Pregnancy.</strong> Cyclophosphamide harms the unborn baby. Women and men use reliable contraception during treatment and for a period afterwards, as advised by the doctor."
+     ],
+     [
+      "li",
+      "<strong>Vakcine.</strong> Žive vakcine nisu dozvoljene tokom lečenja. Pre vakcinacije pitajte reumatologa.",
+      "<strong>Vaccines.</strong> Live vaccines are not allowed during treatment. Ask your rheumatologist before any vaccination."
+     ],
+     [
+      "li",
+      "<strong>Kontrole posle lečenja.</strong> I posle završenog lečenja redovno radite analizu urina i javite se lekaru ako primetite krv u mokraći, čak i godinama kasnije.",
+      "<strong>Check-ups after treatment.</strong> Even after treatment ends, have regular urine tests, and see a doctor if you notice blood in your urine, even years later."
+     ]
+    ]
+   }
+  ]
  }
 ]
