@@ -577,7 +577,10 @@ def galerija_html():
     kartice = ""
     G = ucitaj("galerija.json")
     for d in G:
-        m, w, h, alt = _gal_slika(d.get("istaknuta") or d["slike"][0], 800)
+        put = d.get("naslovna") or d.get("istaknuta") or d["slike"][0]
+        m, w, h, alt = _gal_slika(put, 800)
+        if os.path.exists(os.path.join(STATIC, "img", "galerija", d["slug"] + ".webp")):   # obrađena naslovna 3:2 (alati/naslovne-galerije.py)
+            m, w, h = "{{ROOT}}static/img/galerija/%s.webp" % d["slug"], 960, 640
         n = len(d["slike"])
         kartice += ('<li><a class="gal-kartica" href="galerija-%s.html"><span class="gal-slika"><img src="%s" alt="%s" loading="lazy" decoding="async" width="%d" height="%d"></span>'
                     '<span class="gal-datum">%s · %d %s</span><strong class="gal-naslov">%s</strong></a></li>'

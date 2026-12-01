@@ -1018,10 +1018,10 @@ html.bez-skrola { overflow: hidden; }
 .gal-niz-okvir { overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 0; padding: 4px 0 16px; margin: 0; scrollbar-width: thin; scrollbar-color: var(--roze) transparent; scroll-behavior: smooth; border-radius: var(--r-sm); }
 .gal-niz-okvir:focus-visible { outline: 2px solid var(--roze); outline-offset: 2px; }
 .gal-niz { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; }
-.gal-niz > li { flex: 0 0 clamp(250px, 30vw, 380px); margin: 0; scroll-snap-align: start; }
+.gal-niz > li { flex: 0 0 clamp(270px, 36vw, 440px); margin: 0; scroll-snap-align: start; }
 .gal-niz > li::before { display: none !important; }
 .gal-kartica { display: grid; gap: 8px; text-decoration: none; color: var(--tekst); }
-.gal-slika { display: block; overflow: hidden; border-radius: var(--r-sm); background: var(--linija); aspect-ratio: 4 / 5; }
+.gal-slika { display: block; overflow: hidden; border-radius: var(--r-sm); background: var(--linija); aspect-ratio: 3 / 2; }
 .gal-slika img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
 .gal-kartica:hover .gal-slika img, .gal-kartica:focus-visible .gal-slika img { transform: scale(1.04); }
 .gal-datum { color: var(--tekst-2); font-size: .9rem; margin-top: 4px; }
