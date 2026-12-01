@@ -1005,14 +1005,14 @@ html.bez-skrola { overflow: hidden; }
 .galerija-kontrole .galerija-broj { margin-right: auto; order: -1; font-weight: 600; }
 
 /* ---------- Početna: istaknut najnoviji događaj ---------- */
-.istaknuto .wrap { display: grid; gap: 24px; align-items: center; }
+.istaknuto-dogadjaj .wrap { display: grid; gap: 24px; align-items: center; }
 .istaknuto-slika { margin: 0; border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--linija); background: var(--bela); }
 .istaknuto-slika img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .istaknuto-tekst h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 4px 0 12px; }
 .istaknuto-tekst .nadnaslov { margin: 0; font-weight: 600; color: var(--roze-tamna); }
 .istaknuto-tekst > p:not(.nadnaslov) { color: var(--tekst-2); font-size: 1.08rem; }
 .istaknuto-tekst .dugmad { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
-@media (min-width: 900px) { .istaknuto .wrap { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; } }
+@media (min-width: 900px) { .istaknuto-dogadjaj .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; } }
 
 /* ---------- Galerija: niz događaja i stranica događaja ---------- */
 .gal-traka { margin: 32px 0 32px; }

@@ -624,14 +624,16 @@ def stranice_galerije():
 def istaknuto_html():
     """Početna: najnoviji događaj sa velikom fotografijom (prva stavka u galerija.json), umesto klizača."""
     d = ucitaj("galerija.json")[0]
-    put = d.get("istaknuta") or d["slike"][0]
+    put = d.get("naslovna") or d.get("istaknuta") or d["slike"][0]
     from PIL import Image
     m = mala_slika(put, 1200)
     lok = os.path.join(STATIC, unquote(m.replace("{{ROOT}}static/", ""))) if m.startswith("{{ROOT}}static/") else None
     w, h = Image.open(lok).size if lok and os.path.exists(lok) else (1200, 900)
+    if os.path.exists(os.path.join(STATIC, "img", "galerija", d["slug"] + ".webp")):   # ista obrađena naslovna 3:2 kao u Galeriji
+        m, w, h = "{{ROOT}}static/img/galerija/%s.webp" % d["slug"], 960, 640
     alt = html.escape(SLIKE_ALT.get(put, ""), quote=True)
     opis = "<p>%s</p>" % d["opis"] if d.get("opis") else ""
-    return ('<section class="sekcija istaknuto" aria-labelledby="istaknuto-naslov"><div class="wrap">'
+    return ('<section class="sekcija sekcija-bela istaknuto-dogadjaj" aria-labelledby="istaknuto-naslov"><div class="wrap">'
             '<figure class="istaknuto-slika"><img src="%s" alt="%s" width="%d" height="%d" decoding="async"></figure>'
             '<div class="istaknuto-tekst"><p class="nadnaslov">Najnoviji događaj · %s</p><h2 id="istaknuto-naslov">%s</h2>%s'
             '<div class="dugmad"><a class="dugme dugme-roze" href="{{VEST:%d}}">Pročitajte vest</a><a class="dugme dugme-obrub" href="galerija-%s.html">Fotografije</a></div></div>'
