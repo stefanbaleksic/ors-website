@@ -1071,3 +1071,10 @@ html.bez-skrola { overflow: hidden; }
 @media (max-width: 380px) { .clanska-karta { padding: 14px; } .ck-foto { width: 58px; } .ck-podaci strong { font-size: 1rem; } }
 .clanska-karta small, .clanska-karta span, .clanska-karta strong { color: #fff; }
 .clanska-karta .ck-vrh svg circle[style] { fill: #fff !important; }
+/* Fotografije sa potpisom u tekstu vesti */
+.clanak-figura { margin: 1.4em 0; }
+.clanak-figura img { display: block; width: 100%; height: auto; border-radius: var(--r-sm); }
+.clanak-figura.uspravna img { width: auto; max-width: 100%; max-height: 80vh; margin: 0 auto; }
+.clanak-figura figcaption { font-size: .88rem; color: var(--tekst-2); margin-top: 8px; line-height: 1.45; }
+.clanak-figura.uspravna figcaption { text-align: center; }
+.potpis { margin-top: 1.6em; color: var(--tekst-2); }
