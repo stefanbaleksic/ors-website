@@ -96,7 +96,8 @@ def main():
         # fokus unutar isečka
         im = im.resize((SIR, VIS), Image.LANCZOS)
         cx, cy = d.get("fokus-kadra", [0.5, 0.5])
-        im = obrada(im, cx, cy, d.get("dubina", 1.0))
+        if not d.get("obradjena"):   # već obrađena fotografija (npr. od Stefana) se samo iseca i umanjuje
+            im = obrada(im, cx, cy, d.get("dubina", 1.0))
         cilj = os.path.join(CILJ, d["slug"] + ".webp")
         im.save(cilj, "WEBP", quality=82, method=6)
         print(d["slug"], "<-", put)
