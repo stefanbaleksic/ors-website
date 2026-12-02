@@ -1,11 +1,12 @@
 {
- "id": 824,
- "naslov": "OSTVARI SVOJE SNOVE - Svetski dan borbe protiv artritisa 12. oktobar 2026.",
- "datum": "2026-10-24",
- "teme": [
-  "vesti"
- ],
- "slika": "",
- "izvod": "Predstavljanje knjige Ostvari svoje snove od strane Amaterskog pozorišta Čukarica, u režiji Stele Računice. Predavanje dr sci med. Maje Zlatanović: Značaj rane dijagnostike i savremenog…",
- "html": "<p>Predstavljanje knjige Ostvari svoje snove od strane Amaterskog pozorišta Čukarica, u režiji Stele Računice.</p>\n<p>Predavanje dr sci med. Maje Zlatanović: Značaj rane dijagnostike i savremenog lečenja artritisa.</p>"
+  "naslov": "Ostvari svoje snove - Svetski dan borbe protiv artritisa - 12. oktobar 2026.",
+  "id": 824,
+  "datum": "2026-10-24",
+  "istaknuto": false,
+  "teme": [
+    "vesti"
+  ],
+  "izvod": "Predstavljanje knjige Ostvari svoje snove od strane Amaterskog pozorišta Čukarica, u režiji Stele Računice. Predavanje dr sci med. Maje Zlatanović: Značaj rane dijagnostike i savremenog…",
+  "html": "<p>Predstavljanje knjige Ostvari svoje snove od strane Amaterskog pozorišta Čukarica, u režiji Stele Računice.</p>\n<p>Predavanje dr sci med. Maje Zlatanović: Značaj rane dijagnostike i savremenog lečenja artritisa.</p>",
+  "slike_na_starom_sajtu": false
 }
