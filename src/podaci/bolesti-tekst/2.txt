@@ -17,6 +17,8 @@ p: Kod dela obolelih zapaljenje vremenom dovodi do stvaranja nove kosti između 
 = In some people the inflammation eventually leads to new bone forming between the vertebrae, so the spine loses mobility. Modern treatment and regular exercise can slow or prevent this process.
 p: Bolest skoro uvek počinje pre 45. godine, najčešće u 20-im godinama. Muškarci i žene obolevaju približno jednako često, ali se kod žena dijagnoza češće postavlja kasnije.
 = The disease almost always begins before 45, most often in the 20s. Men and women are affected about equally, but women are more often diagnosed later.
+p: Aksijalni spondiloartritis se često zameni sa reumatoidnim artritisom, iako je češći: u Evropi od njega boluje više od 1,8 miliona ljudi, a od reumatoidnog artritisa približno 1,5 miliona.
+= Axial spondyloarthritis is often mistaken for rheumatoid arthritis, although it is more common: more than 1.8 million people in Europe have it, compared with about 1.5 million with rheumatoid arthritis.
 
 ## tok-bolesti | Kako bolest napreduje | How the disease progresses | dodatak
 p: Aksijalni spondiloartritis se kod svakog razvija drugačije. Kod nekih ljudi bolest godinama ostaje blaga, sa povremenim periodima pojačanog bola, dok kod drugih brže dovodi do ukočenja kičme. Unapred se ne može tačno predvideti kakav će tok biti, ali se zna šta ga pogoršava i šta pomaže.
@@ -29,6 +31,8 @@ li: tok sa periodima smirivanja i pogoršanja (napadi bola, često posle stresa,
 = a course with calmer periods and flares (bouts of pain, often after stress, infection or overexertion)
 li: brže napredovanje se češće viđa kod muškaraca, pušača, osoba sa visokim CRP-om i onih kod kojih su promene na rendgenu već prisutne
 = faster progression is more common in men, smokers, people with a high CRP and those who already have changes on X-ray
+li: neradiografski oblik se češće javlja kod žena, a radiografski oblik (ankilozirajući spondilitis) kod muškaraca
+= the non-radiographic form is more common in women, and the radiographic form (ankylosing spondylitis) in men
 li: redovne vežbe i lečenje koje smiruje zapaljenje čuvaju pokretljivost i kvalitet života
 = regular exercise and treatment that calms the inflammation preserve mobility and quality of life
 
@@ -80,8 +84,12 @@ li: Da li se ujutru osećate ukočeno duže od pola sata?
 = Do you feel stiff in the morning for longer than half an hour?
 li: Da li vam je bolje kada se razgibate, a gore kada dugo mirujete?
 = Do you feel better once you get moving and worse after resting for a long time?
+li: Da li bol popušta posle leka iz grupe NSAIL, na primer ibuprofena ili naproksena?
+= Does the pain ease after a medicine from the NSAID group, such as ibuprofen or naproxen?
 p: Ako ste na većinu pitanja odgovorili sa „da“, to nije dijagnoza, ali je dobar razlog da o tome razgovarate sa izabranim lekarom i zatražite uput za reumatologa. Ponesite sa sobom spisak tegoba, podatke o bolestima u porodici (psorijaza, zapaljenje creva, uveitis, spondiloartritis) i podatke o tome da li vam pomažu lekovi protiv bolova.
 = If you answered "yes" to most of the questions, this is not a diagnosis, but it is a good reason to talk to your GP and ask for a referral to a rheumatologist. Bring a list of your symptoms, information about illnesses in the family (psoriasis, inflammatory bowel disease, uveitis, spondyloarthritis) and whether painkillers help you.
+p: Uporednu tabelu mehaničkog i upalnog bola i upitnik sa 8 pitanja naći ćete u brošuri <a href="vest-631.html">„Da li prepoznajete napASt na svojim leđima?“</a>.
+= A side-by-side table of mechanical and inflammatory pain and an 8-question checklist are in the brochure <a href="vest-631.html">"Do you recognise axSpA in your back?"</a>.
 
 ## van-kicme | Kada bolest zahvati i druge delove tela | When the disease affects other parts of the body | dodatak
 slika: spa-oko
@@ -329,6 +337,7 @@ q: Ako imam HLA-B27, da li imam i bolest?
 a: Ne. HLA-B27 ima oko 8 odsto ljudi u Evropi, a samo mali deo njih dobije spondiloartritis. Nalaz ima smisla samo uz odgovarajuće tegobe.
 = No. About 8 percent of people in Europe carry HLA-B27, and only a small share of them develop spondyloarthritis. The result only matters together with matching symptoms.
 
+link: vest-631.html | Brošura: Da li prepoznajete napASt na svojim leđima? | Brochure: Do you recognise axSpA in your back? | Čitljiva verzija brošure: upalni bol, oblici bolesti, lečenje i upitnik | Readable version of the brochure: inflammatory pain, forms of the disease, treatment and a checklist
 link: https://www.nhs.uk/conditions/ankylosing-spondylitis/ | NHS: Ankilozirajući spondilitis | NHS: Ankylosing spondylitis | Simptomi, vežbe i lečenje (na engleskom) | Symptoms, exercise and treatment
 link: https://medlineplus.gov/ankylosingspondylitis.html | MedlinePlus: Ankilozirajući spondilitis | MedlinePlus: Ankylosing spondylitis | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
 link: https://asif.info/ | ASIF | ASIF | Međunarodna federacija udruženja obolelih od aksijalnog spondiloartritisa (na engleskom) | International federation of axial spondyloarthritis patient groups
