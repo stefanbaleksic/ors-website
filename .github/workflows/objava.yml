@@ -24,6 +24,7 @@ concurrency:
 permissions:
   contents: write   # grana nacrt i mašinski prevodi (koraci „Nacrt prati sajt“ i „Mašinski prevod“)
   issues: write     # obaveštenje kad objava ne uspe
+  actions: write    # pokretanje objave nacrta posle „Nacrt prati sajt“
 
 jobs:
   objava:
@@ -115,7 +116,15 @@ jobs:
       # Grana nacrt se pravi sama pri prvoj objavi.
       - name: Nacrt prati sajt
         if: ${{ github.ref_name == 'main' }}
-        run: git push origin HEAD:refs/heads/nacrt || echo "::notice::Nacrt ima neobjavljene izmene, ostaje kakav jeste."
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git push origin HEAD:refs/heads/nacrt 2>&1 | tee /tmp/push.log; then
+            # Push sa GITHUB_TOKEN-om ne pokreće novu objavu sam, pa se probna adresa (pregled u CMS-u) pokreće ovde.
+            if ! grep -q "Everything up-to-date" /tmp/push.log; then gh workflow run objava.yml --ref nacrt; fi
+          else
+            echo "::notice::Nacrt ima neobjavljene izmene, ostaje kakav jeste."
+          fi
 
       - name: Napomena
         if: ${{ vars.OBJAVA_UKLJUCENA != 'da' }}
