@@ -27,6 +27,7 @@ from ilustracije import ILUSTRACIJE
 from octicons import OCTICONS
 from prevod_en import PrevodilacEn, kljuc
 from blokovi import stranica_iz_blokova
+from cms_podaci import iz_cms
 
 KOREN = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(KOREN, "src")
@@ -546,7 +547,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 # ---------------------------------------------------------------- podaci
 def ucitaj(ime):
     with open(os.path.join(SRC, "podaci", ime), encoding="utf-8") as f:
-        return json.load(f)
+        return iz_cms(ime, json.load(f))  # {"sr", "en"} iz CMS-a -> [sr, en] (cms_podaci.py)
 
 
 def _bez_sudara(p):

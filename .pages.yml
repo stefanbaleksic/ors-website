@@ -255,6 +255,51 @@ components:
                 - { value: kragujevac, label: Kragujevac }
                 - { value: uzice, label: Užice }
 
+  # ---- podaci na dva jezika (cms_podaci.py): {sr, en}
+  dvojezicno:
+    type: object
+    fields:
+      - { name: sr, label: Srpski (latinica), type: text }
+      - { name: en, label: Engleski, type: text }
+
+  dvojezicno-kratko:
+    type: object
+    fields:
+      - { name: sr, label: Srpski (latinica), type: string }
+      - { name: en, label: Engleski, type: string }
+
+  blokovi-teksta:
+    type: object
+    list: true
+    label: Tekst (redom)
+    fields:
+      - name: vrsta
+        label: Vrsta
+        type: select
+        default: p
+        options:
+          values:
+            - { value: p, label: Pasus }
+            - { value: h3, label: Podnaslov }
+            - { value: li, label: Stavka liste }
+            - { value: ol, label: Numerisana stavka }
+            - { value: q, label: Pitanje }
+            - { value: a, label: 'Odgovor (ide posle pitanja)' }
+            - { value: napomena, label: Napomena }
+            - { value: upoz, label: Upozorenje }
+      - { name: sr, label: 'Srpski (može HTML link)', type: text }
+      - { name: en, label: Engleski, type: text }
+
+  sekcije-podataka:
+    type: object
+    list: true
+    label: Odeljci
+    fields:
+      - { name: naslov, label: Naslov odeljka, component: dvojezicno-kratko }
+      - { name: id, label: 'Sidro (za link, npr. lecenje)', type: string }
+      - { name: blokovi, component: blokovi-teksta }
+      - { name: provera, label: Napomena o stručnoj proveri, type: string }
+
   b-html:
     label: HTML (napredno)
     fields:
@@ -355,6 +400,96 @@ content:
           - { name: raspored, type: string, hidden: true }
           - { name: beleska, label: Beleška za urednike (ne prikazuje se na sajtu), type: text }
 
+      - name: bolesti
+        label: Bolesti
+        type: file
+        path: src/podaci/bolesti.json
+        format: json
+        list: true
+        fields:
+          - { name: naziv, label: Naziv, type: string, required: true }
+          - { name: slug, label: 'Adresa stranice (bolest-….html)', type: string, required: true }
+          - { name: naziv_mali, label: 'Naziv malim slovima (u rečenici)', type: string }
+          - { name: kratko_ime, label: 'Kratko ime (u meniju i karticama)', type: string }
+          - { name: kratko_en, label: Naziv na engleskom, type: string }
+          - { name: ukratko, label: Opis u jednoj rečenici (kartica), type: text }
+          - { name: uvod, label: Uvod ispod naslova, type: text }
+          - { name: ukratko3, label: 'Ukratko (tri rečenice na vrhu)', component: dvojezicno }
+          - { name: ukratko3_provera, label: Stručna provera teksta „Ukratko“, type: string }
+          - { name: sta_je, label: Šta je to, component: bogat-tekst }
+          - { name: simptomi, label: Simptomi, component: bogat-tekst }
+          - { name: lecenje, label: Lečenje, component: bogat-tekst }
+          - { name: zivot, label: Život sa bolešću, component: bogat-tekst }
+          - { name: ors, label: Kako ORS pomaže, component: bogat-tekst }
+          - name: materijali
+            label: Materijali
+            type: object
+            list: true
+            fields:
+              - { name: tekst, label: Naziv, type: string, required: true }
+              - { name: link, label: Link, type: string, required: true }
+          - name: seo
+            label: Google (naslov i opis)
+            type: object
+            fields:
+              - { name: naslov, label: Naslov za Google, component: dvojezicno-kratko }
+              - { name: opis, label: Opis za Google, component: dvojezicno }
+      - name: lekovi
+        label: Lekovi
+        type: file
+        path: src/podaci/lekovi.json
+        format: json
+        list: true
+        fields:
+          - { name: naziv, label: Naziv (generički), type: string, required: true }
+          - { name: slug, label: 'Adresa stranice (lek-….html)', type: string, required: true }
+          - { name: naziv_en, label: Naziv na engleskom, type: string }
+          - { name: brendovi, label: Zaštićena imena, type: string, list: true }
+          - name: kat
+            label: Grupa lekova
+            type: select
+            options:
+              values:
+                - { value: bio, label: Biološki lekovi }
+                - { value: jak, label: JAK inhibitori }
+                - { value: klasicni, label: Klasični lekovi }
+                - { value: imuno, label: Imunosupresivi }
+          - { name: grupa, label: Vrsta leka, component: dvojezicno-kratko }
+          - { name: nacin, label: Kako se uzima, component: dvojezicno-kratko }
+          - { name: ucestalost, label: Koliko često, component: dvojezicno-kratko }
+          - { name: ukratko, label: Ukratko (ispod naslova), component: dvojezicno }
+          - { name: ukratko3, label: 'Ukratko (tri rečenice)', component: dvojezicno }
+          - { name: ukratko3_provera, label: Tekst „Ukratko“ je stručno proveren, type: boolean }
+          - { name: sekcije, component: sekcije-podataka }
+          - { name: epar, label: 'Naziv u EMA bazi (EPAR)', type: string }
+          - { name: bez_epar, label: Nema EPAR dokument, type: boolean }
+      - name: recnik
+        label: Rečnik pojmova
+        type: file
+        path: src/podaci/recnik.json
+        format: json
+        fields:
+          - { name: naslov, label: Naslov stranice, component: dvojezicno-kratko }
+          - { name: uvod, label: Uvod, component: dvojezicno }
+          - { name: opis, label: Opis za Google, component: dvojezicno }
+          - name: pojmovi
+            label: Pojmovi
+            type: object
+            list: true
+            fields:
+              - { name: termin, label: Pojam, component: dvojezicno-kratko }
+              - { name: opis, label: Objašnjenje, component: dvojezicno }
+              - { name: id, label: 'Sidro (recnik.html#pojam-…)', type: string, required: true }
+              - name: osnove
+                label: 'Reči u tekstu koje vode na pojam (napredno, regex)'
+                type: object
+                fields:
+                  - { name: sr, label: Srpski, type: string, list: true }
+                  - { name: en, label: Engleski, type: string, list: true }
+              - { name: provera, label: Napomena o stručnoj proveri, type: string }
+          - { name: slug, type: string, hidden: true }
+          - { name: meni, type: string, hidden: true }
+
   - name: meni-podrska
     label: Podrška
     type: group
@@ -366,6 +501,40 @@ content:
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice
+      - name: cesta-pitanja
+        label: Najčešća pitanja
+        type: file
+        path: src/podaci/pitanja.json
+        format: json
+        fields:
+          - { name: naslov, label: Naslov stranice, component: dvojezicno-kratko }
+          - { name: uvod, label: Uvod, component: dvojezicno }
+          - { name: ukratko3, label: 'Ukratko (tri rečenice)', component: dvojezicno }
+          - { name: sekcije, component: sekcije-podataka }
+          - { name: opis, label: Opis za Google, component: dvojezicno }
+          - { name: slug, type: string, hidden: true }
+          - { name: meni, type: string, hidden: true }
+      - name: prava-pacijenata
+        label: Prava pacijenata
+        type: file
+        path: src/podaci/prava.json
+        format: json
+        fields:
+          - { name: naslov, label: Naslov stranice, component: dvojezicno-kratko }
+          - { name: uvod, label: Uvod, component: dvojezicno }
+          - { name: ukratko3, label: 'Ukratko (tri rečenice)', component: dvojezicno }
+          - { name: sekcije, component: sekcije-podataka }
+          - { name: opis, label: Opis za Google, component: dvojezicno }
+          - { name: slug, type: string, hidden: true }
+          - { name: meni, type: string, hidden: true }
+          - name: mrvice
+            type: object
+            list: true
+            hidden: true
+            fields:
+              - { name: sr, type: string }
+              - { name: en, type: string }
+              - { name: link, type: string }
 
   - name: meni-dogadjaji
     label: Događaji i vesti
@@ -400,6 +569,12 @@ content:
           - name: link
             label: Link (ceo tekst vesti, npr. vest-832.html ili adresa drugog sajta)
             type: string
+          - name: boja
+            label: Boja oznake teme
+            type: select
+            options:
+              values:
+                - { value: roze, label: Roze }
 
       - name: dogadjaji
         label: Događaji i dežurstva
