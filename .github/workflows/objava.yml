@@ -91,6 +91,11 @@ jobs:
             python3 build.py
           fi
 
+      # Asistent za pretragu (demo režim: radi u pregledaču, bez servera i bez slanja podataka).
+      # Ubacuje se u gotov sajt, pa mora posle poslednjeg build.py. Vidi asistent/pripremi.py.
+      - name: Asistent na sajtu
+        run: python3 asistent/pripremi.py --demo --dist dist
+
       - name: Provera linkova
         run: python3 alati/provera.py
 
