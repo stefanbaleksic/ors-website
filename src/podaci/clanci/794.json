@@ -1,12 +1,14 @@
 {
-  "naslov": "Izveštaj sa konferencije EULAR PARE 2025",
-  "id": 794,
-  "datum": "2025-12-01",
-  "istaknuto": false,
-  "teme": [
-    "izvestaji"
-  ],
-  "izvod": "IZVEŠTAJ",
-  "html": "<p><a href=\"{{ORS-FAJL:izvestaji/%D0%98%D0%97%D0%92%D0%95%D0%A8%D0%A2%D0%90%D0%88%20%D0%A1%D0%90%20%D0%9A%D0%9E%D0%9D%D0%A4%D0%95%D0%A0%D0%95%D0%9D%D0%A6%D0%98%D0%88%D0%95%20EULAR%20PARE%202025.docx}}\">IZVEŠTAJ</a></p>",
-  "slike_na_starom_sajtu": false
+ "naslov": "Izveštaj sa konferencije EULAR PARE 2025",
+ "id": 794,
+ "datum": "2025-12-01",
+ "istaknuto": false,
+ "teme": [
+  "izvestaji"
+ ],
+ "izvod": "Izveštaj Marka Mladenovića sa konferencije EULAR PARE u Briselu (20–22. novembra 2025): sastanak mladih, bolovanje od 65% zarade i 45 radnih dana za preuzimanje biološke terapije u Srbiji.",
+ "html": "<p>Konferencija EULAR PARE (People with Arthritis/Rheumatism across Europe) održana je od 20. do 22. novembra 2025. u Briselu. Okupila je više od 100 učesnika iz Evrope, Južne Amerike, SAD i Južne Afrike. Sastanak EULAR YOUNG PARE počeo je dva dana ranije, 18. novembra. Konferenciju su otvorili novoizabrani predsednik EULAR-a prof. Xenofon Baraliakos i programski menadžer Simon Stones.</p>\n<p>Prvog dana rad je podeljen u sesije Young PARE, CEO i PRP (pacijent partner u istraživanju). Predstavnik ORS-a prisustvovao je sesiji Young PARE, uz predstavnike pacijentskih udruženja iz Španije, Italije, Grčke, Portugala i Nemačke. Mladi su posetili i Evropski parlament, a za njih je održana i dvodelna obuka „Communicating Impactful Messages“ o jasnom i samouverenom iznošenju ideja i odgovaranju na teška pitanja.</p>\n<figure class=\"clanak-figura\"><img src=\"{{ORS-SLIKA:posts/December2026/794-1.webp}}\" alt=\"Učesnici konferencije EULAR PARE u Briselu na zajedničkoj fotografiji, sa EULAR zastavom u prvom planu\" width=\"1600\" height=\"1200\"></figure>\n<h2>Šta je predstavnik ORS-a izneo</h2>\n<ul>\n<li>Na panelu o konkurentnosti u EU, socijalnim pravima i zapošljavanju govorio je o položaju pacijenata u Srbiji, koja nije uskladila zakonodavstvo sa propisima i direktivama EU. Najviše pažnje izazvala je činjenica da u Srbiji bolovanje nije plaćeno 100%, već 65% prosečne plate, čak ni kod retkih bolesti.</li>\n<li>ORS je istraživanjem utvrdio da pacijentima na biološkoj terapiji treba 45 radnih dana da je preuzmu u ustanovama tercijarne zaštite, a da pacijenti iz unutrašnjosti moraju da putuju u Beograd jer najbliži zdravstveni centri još ne izdaju lekove o trošku RFZO-a.</li>\n<li>Kao primer dobre prakse naveo je saradnju sa kliničkim psihologom Tijanom Vranješ, koja je članovima ORS-a besplatno pružala psihološka savetovanja, i podsetio da ORS godinama zagovara zapošljavanje psihologa u ustanovama gde se leče reumatološki pacijenti.</li>\n</ul>\n<p><em>Izveštaj je sačinio Marko Mladenović.</em></p>\n<h2>Za preuzimanje</h2>\n<p><a href=\"{{ORS-FAJL:izvestaji/%D0%98%D0%97%D0%92%D0%95%D0%A8%D0%A2%D0%90%D0%88%20%D0%A1%D0%90%20%D0%9A%D0%9E%D0%9D%D0%A4%D0%95%D0%A0%D0%95%D0%9D%D0%A6%D0%98%D0%88%D0%95%20EULAR%20PARE%202025.docx}}\">IZVEŠTAJ</a></p>",
+ "slike_na_starom_sajtu": false,
+ "slika": "/static/ors-slike/posts/December2026/794-1.webp",
+ "slika_opis": "Učesnici konferencije EULAR PARE u Briselu na zajedničkoj fotografiji, sa EULAR zastavom u prvom planu"
 }
