@@ -916,6 +916,73 @@ def ucitaj_tekstove_bolesti():
     return tekstovi
 
 
+# Originalne ilustracije ORS (alati/ilustracije-spa.py); natpisi su u HTML-u radi prevoda i ćirilice
+IL = "{{ROOT}}static/img/bolesti/ilustracije/"
+ILUSTRACIJE_BOLESTI = {
+    "tok": {"vrsta": "paneli", "paneli": [
+        ("spa-zdrava", 260, 320, "Tri zdrava pršljena sa diskovima između njih", "Three healthy vertebrae with discs between them",
+         "Zdrava kičma", "Healthy spine",
+         "Pršljenovi su odvojeni elastičnim diskovima, pa se kičma slobodno savija.", "The vertebrae are separated by flexible discs, so the spine bends freely."),
+        ("spa-upala", 260, 320, "Isti pršljenovi sa zapaljenjem označenim roze bojom na ivicama i malim zglobovima", "The same vertebrae with inflammation shown in pink at the edges and small joints",
+         "Zapaljenje", "Inflammation",
+         "Zapaljenje zahvata ivice pršljenova i male zglobove kičme. Javljaju se bol i jutarnja ukočenost.", "Inflammation affects the edges of the vertebrae and the small joints of the spine, causing pain and morning stiffness."),
+        ("spa-srastanje", 260, 320, "Pršljenovi srasli u jedan koštani blok, diskovi su tanki", "Vertebrae fused into one bony block, with thin discs",
+         "Srastanje", "Fusion",
+         "Kod dela obolelih nova kost premošćava diskove i spaja pršljenove, pa kičma postaje kruta („bambusova kičma“).", "In some people new bone bridges the discs and joins the vertebrae, so the spine becomes stiff (\"bamboo spine\")."),
+    ], "opis": ("Kako bolest može da napreduje: bočni prikaz tri pršljena slabinskog dela kičme. Savremeno lečenje i redovne vežbe mogu da uspore ili spreče srastanje. Ilustracija: ORS.",
+                "How the disease can progress: side view of three vertebrae in the lower back. Modern treatment and regular exercise can slow or prevent fusion. Illustration: ORS.")},
+    "drzanje": {"vrsta": "paneli", "paneli": [
+        ("spa-drzanje", 380, 420, "Dve figure iz profila: levo uspravno držanje, desno pognuto držanje sa savijenim gornjim delom leđa", "Two figures in profile: upright posture on the left, stooped posture with a rounded upper back on the right",
+         "Uspravno i pognuto držanje", "Upright and stooped posture",
+         "Levo: kičma ima prirodne krivine, a glava je iznad ramena. Desno: kod uznapredovale bolesti grudni deo kičme se savija napred, a glava se pomera ispred tela.",
+         "Left: the spine has its natural curves and the head is above the shoulders. Right: in advanced disease the upper back curves forward and the head moves in front of the body."),
+    ], "opis": ("Vežbe za držanje i disanje, uz lečenje, pomažu da se sačuva uspravno držanje. Ilustracija: ORS.",
+                "Posture and breathing exercises, together with treatment, help keep an upright posture. Illustration: ORS.")},
+    "karlica": {"vrsta": "legenda", "slika": ("spa-karlica", 420, 330, "Karlica spreda sa krsnom kosti u sredini; levi krsno-bedreni zglob je zdrav, desni je upaljen",
+                                            "The pelvis from the front with the sacrum in the middle; the left sacroiliac joint is healthy and the right one is inflamed"),
+        "stavke": [("Zdrav krsno-bedreni zglob: uzan i ravnomeran zglobni prostor.", "Healthy sacroiliac joint: a narrow, even joint space."),
+                   ("Sakroiliitis: zapaljenje krsno-bedrenog zgloba, obično prvo mesto koje bolest zahvata. Rano se vidi na magnetnoj rezonanci, a kasnije i na rendgenu.",
+                    "Sacroiliitis: inflammation of the sacroiliac joint, usually the first place the disease affects. It shows early on MRI and later also on X-ray.")],
+        "boje": ["rezeda", "roze"],
+        "opis": ("Krsno-bedreni (sakroilijačni) zglobovi povezuju krsnu kost sa karlicom. Ilustracija: ORS.",
+                 "The sacroiliac joints connect the sacrum to the pelvis. Illustration: ORS.")},
+    "telo": {"vrsta": "legenda", "slika": ("spa-telo", 300, 440, "Silueta tela sa 7 označenih mesta koja bolest može da zahvati", "Body outline with 7 marked places the disease can affect"),
+        "stavke": [("Oči: uveitis, crveno i bolno oko", "Eyes: uveitis, a red and painful eye"),
+                   ("Srce i krvni sudovi", "Heart and blood vessels"),
+                   ("Creva: Kronova bolest ili ulcerozni kolitis", "Bowel: Crohn's disease or ulcerative colitis"),
+                   ("Kičma i krsno-bedreni zglobovi, kao i kosti (osteoporoza)", "Spine and sacroiliac joints, as well as bones (osteoporosis)"),
+                   ("Koža i nokti: psorijaza, na primer na laktovima", "Skin and nails: psoriasis, for example on the elbows"),
+                   ("Kolena i drugi zglobovi ruku i nogu: otok", "Knees and other joints of the arms and legs: swelling"),
+                   ("Pete i tetive: bol na mestu pripoja tetive", "Heels and tendons: pain where the tendon attaches")],
+        "opis": ("Delovi tela koje spondiloartritis može da zahvati osim kičme. Ilustracija: ORS.",
+                 "Parts of the body that spondyloarthritis can affect besides the spine. Illustration: ORS.")},
+}
+
+
+def figura_ilustracije(ime):
+    f = ILUSTRACIJE_BOLESTI.get(ime)
+    if not f:
+        return ""
+    _par(*f["opis"])
+    slika = lambda n, w, h, alt: '<img src="%s%s.svg" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">' % (IL, n, html.escape(alt), w, h)
+    if f["vrsta"] == "paneli":
+        paneli = ""
+        for n, w, h, alt, alt_en, nas, nas_en, op, op_en in f["paneli"]:
+            _par(alt, alt_en); _par(nas, nas_en); _par(op, op_en)
+            paneli += '<div class="il-panel">%s<p class="il-naslov">%s</p><p class="il-opis">%s</p></div>' % (slika(n, w, h, alt), nas, op)
+        return '<figure class="ilustracija il-%d">%s<figcaption>%s</figcaption></figure>' % (len(f["paneli"]), '<div class="il-paneli">%s</div>' % paneli, f["opis"][0])
+    n, w, h, alt, alt_en = f["slika"]
+    _par(alt, alt_en)
+    boje = f.get("boje", [])
+    stavke = ""
+    for i, (sr, en_) in enumerate(f["stavke"]):
+        _par(sr, en_)
+        stavke += '<li class="il-%s">%s</li>' % (boje[i] if i < len(boje) else "roze", sr)
+    return ('<figure class="ilustracija il-legenda"><div class="il-raspored"><div class="il-panel">%s</div><ol class="il-stavke">%s</ol></div><figcaption>%s</figcaption></figure>'
+            % (slika(n, w, h, alt), stavke, f["opis"][0]))
+
+
+
 def html_sekcije(blokovi, kao_listu=False):
     out, lista = [], []
     q = None
@@ -938,6 +1005,8 @@ def html_sekcije(blokovi, kao_listu=False):
             ol.append(t)
         elif vrsta == "p":
             out.append("<p>%s</p>" % t)
+        elif vrsta == "ilustracija":
+            out.append(figura_ilustracije(t))
         elif vrsta == "q":
             q = t
         elif vrsta == "a":
@@ -976,6 +1045,10 @@ def sekcija_vodic(x, izvori):
     out += "".join(figura_bolesti(i, izvori) for i in x.get("slike", []))
     b = html_sekcije(x["blokovi"], kao_listu=True)
     n = len(b) if x["id"] in CEO_DEO else 1
+    if n == 1 and len(b) > 1 and b[0].startswith("<figure"):
+        n = 2    # ilustracija na početku: vidljiv ostaje i prvi pasus
+    while n < len(b) and b[n].startswith("<figure"):
+        n += 1   # ilustracija posle vidljivog pasusa ostaje vidljiva
     out += "".join(b[:n])
     if b[n:]:
         out += ('<details class="vise"><summary>Pročitajte ceo tekst<span class="vidljivo-samo-citacu">: %s</span></summary>%s</details>'

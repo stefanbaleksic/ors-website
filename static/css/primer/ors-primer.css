@@ -781,3 +781,21 @@ html[data-tema="tamna"] .okvir .mk-kompaktno .mk-slika { background: #2a1f28; }
 .okvir .mk-kompaktno .mk-slika { border: 1px solid var(--borderColor-default, #d1d9e0); border-radius: var(--borderRadius-medium, 8px); }
 .okvir .mk-kompaktno .mk-telo { padding: 14px 0 0; }
 .okvir .materijali-kartice + *, .okvir .materijali-kartice > li + li { margin-top: 12px !important; }
+
+/* Originalne ilustracije ORS na stranicama bolesti (natpisi u HTML-u) */
+.tekst .ilustracija { margin: 16px 0 24px; padding: 16px; background: var(--bgColor-default, #fff); border: 1px solid var(--borderColor-default, #d1d9e0); border-radius: var(--borderRadius-large, 12px); }
+.ilustracija .il-paneli { display: grid; gap: 16px; grid-template-columns: 1fr; }
+@media (min-width: 560px) { .ilustracija.il-3 .il-paneli { grid-template-columns: repeat(3, 1fr); } }
+.ilustracija .il-panel img { display: block; width: 100%; height: auto; margin: 0; border: 0; border-radius: 12px; background: #FBF7F2; }
+.ilustracija.il-1 .il-panel img { max-width: 420px; margin: 0 auto; }
+.tekst .ilustracija .il-naslov { margin: 10px 0 4px !important; font-weight: 700; font-size: 1rem; }
+.tekst .ilustracija .il-opis { margin: 0 !important; font-size: .9375rem; line-height: 1.5; color: var(--fgColor-muted, #59636e); }
+.ilustracija .il-raspored { display: grid; gap: 16px; align-items: center; }
+@media (min-width: 560px) { .ilustracija .il-raspored { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.tekst .ilustracija .il-stavke { margin: 0 !important; padding: 0 !important; list-style: none !important; counter-reset: il; display: grid; gap: 10px; }
+.tekst .ilustracija .il-stavke li { counter-increment: il; position: relative; margin: 0 !important; padding: 2px 0 0 38px !important; font-size: .9375rem; line-height: 1.5; }
+.tekst .ilustracija .il-stavke li::before { content: counter(il); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: #B8188A; color: #fff; font-weight: 700; font-size: .875rem; display: flex !important; align-items: center; justify-content: center; }
+.tekst .ilustracija .il-stavke li.il-rezeda::before { background: #1F7A63; }
+.tekst .ilustracija figcaption { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--borderColor-default, #d1d9e0); font-size: .875rem; color: var(--fgColor-muted, #59636e); }
+html[data-tema="tamna"] figure.ilustracija { filter: none; }
+html[data-tema="tamna"] figure.ilustracija .il-panel img { filter: brightness(.94); }

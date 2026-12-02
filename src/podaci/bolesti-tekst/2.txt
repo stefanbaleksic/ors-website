@@ -11,6 +11,7 @@ pregled: zivot | Život sa bolešću | Living with the disease | Posao, san, por
 slika: spa-kicma
 p: Aksijalni spondiloartritis (aksSpA) je hronična zapaljenska bolest kičme i krsno-bedrenih (sakroilijačnih) zglobova, koji povezuju kičmu sa karlicom. Ranije se nazivao ankilozirajući spondilitis ili Behterevljeva bolest.
 = Axial spondyloarthritis (axSpA) is a chronic inflammatory disease of the spine and the sacroiliac joints, which connect the spine to the pelvis. It used to be called ankylosing spondylitis or Bechterew's disease.
+ilustracija: karlica
 p: Postoje 2 oblika. Kod radiografskog oblika promene na krsno-bedrenim zglobovima vide se na rendgenu. Kod neradiografskog oblika rendgen je uredan, a zapaljenje se vidi na magnetnoj rezonanci. Oba oblika mogu da izazovu jednako jake tegobe.
 = There are 2 forms. In the radiographic form, changes in the sacroiliac joints are visible on X-ray. In the non-radiographic form the X-ray is normal and the inflammation shows on MRI. Both forms can cause equally severe symptoms.
 p: Kod dela obolelih zapaljenje vremenom dovodi do stvaranja nove kosti između pršljenova, pa kičma gubi pokretljivost. Savremeno lečenje i redovne vežbe mogu da uspore ili spreče taj proces.
@@ -21,6 +22,7 @@ p: Aksijalni spondiloartritis se često zameni sa reumatoidnim artritisom, iako 
 = Axial spondyloarthritis is often mistaken for rheumatoid arthritis, although it is more common: more than 1.8 million people in Europe have it, compared with about 1.5 million with rheumatoid arthritis.
 
 ## tok-bolesti | Kako bolest napreduje | How the disease progresses | dodatak
+ilustracija: tok
 p: Aksijalni spondiloartritis se kod svakog razvija drugačije. Kod nekih ljudi bolest godinama ostaje blaga, sa povremenim periodima pojačanog bola, dok kod drugih brže dovodi do ukočenja kičme. Unapred se ne može tačno predvideti kakav će tok biti, ali se zna šta ga pogoršava i šta pomaže.
 = Axial spondyloarthritis develops differently in each person. In some people it stays mild for years, with occasional periods of worse pain, while in others it leads to spinal stiffening more quickly. The course cannot be predicted exactly in advance, but it is known what makes it worse and what helps.
 p: Bolest obično počinje u krsno-bedrenim zglobovima, na prelazu kičme u karlicu, a zatim može da se širi naviše, na slabinski, grudni i vratni deo kičme. Zapaljenje zahvata mesta na kojima se tetive i veze pripajaju za kost (enteze). Telo pokušava da ta mesta „popravi“ stvaranjem nove kosti, pa se kod dela obolelih vremenom stvaraju koštani mostići između pršljenova.
@@ -95,6 +97,7 @@ p: Uporednu tabelu mehaničkog i upalnog bola i upitnik sa 8 pitanja naći ćete
 slika: spa-oko
 p: Spondiloartritis nije samo bolest kičme. Ista sklonost ka zapaljenju može da se ispolji na očima, crevima, koži i drugim organima. Važno je da ove znake prepoznate i da ih pomenete reumatologu, jer utiču na izbor lečenja.
 = Spondyloarthritis is not only a disease of the spine. The same tendency to inflammation can show up in the eyes, bowel, skin and other organs. It is important to recognise these signs and mention them to your rheumatologist, because they affect the choice of treatment.
+ilustracija: telo
 li: oči: prednji uveitis (zapaljenje dužice) javlja se kod otprilike svakog četvrtog obolelog; oko je crveno, bolno, osetljivo na svetlo i vid je zamagljen, obično na jednom oku
 = eyes: anterior uveitis (inflammation of the iris) occurs in roughly one in four people with the disease; the eye is red, painful, sensitive to light and vision is blurred, usually in one eye
 li: creva: kod dela obolelih postoji Kronova bolest ili ulcerozni kolitis, a kod još većeg broja blago zapaljenje creva bez tegoba; prolivi, krv u stolici i bol u stomaku treba da se prijave lekaru
@@ -187,6 +190,7 @@ p: Ne prekidajte lek samo zato što se osećate dobro. Ako je bolest dugo mirna,
 slika: spa-istezanje
 p: Vežbanje je kod aksijalnog spondiloartritisa deo lečenja, a ne dodatak. Lekovi smiruju zapaljenje, a vežbe čuvaju pokretljivost kičme, snagu mišića i dobro držanje. Najbolje je da prve vežbe naučite uz fizioterapeuta, a zatim ih radite kod kuće svakog dana.
 = In axial spondyloarthritis, exercise is part of treatment, not an extra. Medicines calm the inflammation, and exercise preserves spinal mobility, muscle strength and good posture. It is best to learn the first exercises with a physiotherapist and then do them at home every day.
+ilustracija: drzanje
 li: istezanje: lagano istezanje kičme, kukova, ramena i zadnje lože, svaku poziciju zadržite 20 do 30 sekundi, bez cimanja
 = stretching: gently stretch the spine, hips, shoulders and hamstrings, holding each position for 20 to 30 seconds without bouncing
 li: pokretljivost: okreti i savijanja trupa i vrata u svim pravcima, polako i do granice bola
