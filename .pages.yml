@@ -787,6 +787,9 @@ content:
             label: Glavna fotografija (kartica i vrh članka)
             type: image
             options: { media: slike }
+          - name: slika_opis
+            label: 'Opis glavne fotografije za slepe i slabovide (šta se vidi, npr. „Članovi ORS-a na štandu u Knez Mihailovoj“)'
+            type: string
           - name: izvod
             label: Kratak opis za kartice i pretragu (ako je prazno, uzima se početak teksta)
             type: text
@@ -807,6 +810,20 @@ content:
               - { name: naziv, label: 'Naziv (npr. Izveštaj sa konferencije)', type: string }
               - { name: fajl, label: Fajl, type: file, required: true, options: { media: dokumenti } }
           - { name: slike_na_starom_sajtu, type: boolean, hidden: true }
+
+      # Opisi fotografija (alt) za čitače ekrana: važe svuda gde se fotografija pojavi (galerija, vesti, članci).
+      - name: slike-alt
+        label: Opisi fotografija (za slepe i slabovide)
+        type: file
+        path: src/podaci/slike-alt.json
+        format: json
+        list: true
+        fields:
+          - { name: slika, label: Fotografija, type: image, required: true, options: { media: slike } }
+          - name: opis
+            label: 'Opis: šta se vidi na fotografiji, jednom rečenicom (npr. „Grupna fotografija članova ORS-a ispred Skupštine grada“)'
+            type: text
+            required: true
 
       # Galerija: svaki događaj ima svoju stranicu (galerija-<slug>.html). Prvi u listi je najnoviji
       # i stoji i na početnoj. Fotografije se pri objavi same smanjuju; naslovna 3:2 se pravi sama

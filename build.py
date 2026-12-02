@@ -1632,7 +1632,7 @@ def interni_link(link):
 
 
 _alt_put = os.path.join(os.path.dirname(os.path.abspath(__file__)), "src", "podaci", "slike-alt.json")
-SLIKE_ALT = json.load(open(_alt_put, encoding="utf-8")) if os.path.exists(_alt_put) else {}
+SLIKE_ALT = iz_cms("slike-alt.json", json.load(open(_alt_put, encoding="utf-8"))) if os.path.exists(_alt_put) else {}   # CMS: Opisi fotografija
 
 
 def razresi_arhivu(h):
@@ -1832,7 +1832,8 @@ def telo_clanka(a):
     sl = ""
     slika_kartice(a)  # učitava SLIKE_OPIS
     if a.get("slika") and a["slika"] not in a["html"] and a["slika"] not in SLIKE_OPIS.get("logo", []):
-        sl = '<img class="clanak-slika" src="%s" alt="" loading="lazy">' % slika(a["slika"])
+        sl = '<img class="clanak-slika" src="%s" alt="%s" loading="lazy">' % (
+            slika(a["slika"]), html.escape(a.get("slika_opis") or SLIKE_ALT.get(a["slika"], ""), quote=True))
     nap = ""
     if a.get("slike_na_starom_sajtu"):
         nap = '<p class="napomena">Fotografije iz ovog teksta još nisu prenete na novi sajt.</p>'
