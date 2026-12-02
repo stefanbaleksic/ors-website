@@ -1,0 +1,90 @@
+<!-- Šablon biltena (mejl članovima) za jedan članak. build.py popunjava oznake {{…}} i pravi
+     dist/bilten/vest-<broj>.html; {{UNSUBSCRIBE_URL}} ostaje za program kojim šaljete (oznaka za odjavu).
+     Izgled je iz ORS mejl predložaka (svetla i tamna tema, telefon, Outlook). -->
+<!DOCTYPE html>
+<html lang="sr-Latn" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>{{NASLOV_CIST}}</title>
+<!--[if mso]>
+<noscript><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript>
+<style>table,td,div,p,a,h1,h2,h3{font-family:Arial,Helvetica,sans-serif !important;}</style>
+<![endif]-->
+<style>
+:root{color-scheme:light dark;supported-color-schemes:light dark;}
+body,table,td,a{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;}
+table,td{mso-table-lspace:0pt;mso-table-rspace:0pt;}
+img{-ms-interpolation-mode:bicubic;border:0;outline:none;text-decoration:none;display:block;}
+body{margin:0 !important;padding:0 !important;width:100% !important;}
+a{color:#B8188A;}
+a[x-apple-data-detectors]{color:inherit !important;text-decoration:none !important;}
+u+#body a{color:inherit;text-decoration:none;}
+#MessageViewBody a{color:inherit;text-decoration:none;}
+.btn-a:hover{background-color:#9C1175 !important;}
+@media only screen and (max-width:620px){
+  .container{width:100% !important;max-width:100% !important;}
+  .px{padding-left:20px !important;padding-right:20px !important;}
+  .h1{font-size:28px !important;line-height:34px !important;}
+  .lead{font-size:17px !important;line-height:26px !important;}
+  .col{display:block !important;width:100% !important;max-width:100% !important;}
+  .col-pad{padding:0 0 16px 0 !important;}
+  .fluid{width:100% !important;height:auto !important;}
+  .center-m{text-align:center !important;}
+  .btn-full{width:100% !important;}
+  .btn-full a{display:block !important;}
+  .hide-m{display:none !important;max-height:0 !important;overflow:hidden !important;}
+}
+@media (prefers-color-scheme:dark){
+  .bg-body{background-color:#0B0D12 !important;}
+  .bg-card{background-color:#161A22 !important;}
+  .bg-soft{background-color:#1D222C !important;}
+  .bg-rose{background-color:#3A1431 !important;}
+  .bg-green{background-color:#10332B !important;}
+  .tx{color:#F3F0F5 !important;}
+  .tx2{color:#B9B2C0 !important;}
+  .tx-rose{color:#F07BCB !important;}
+  .tx-green{color:#5ED6B6 !important;}
+  .bd{border-color:#2C3340 !important;}
+  .lnk{color:#F07BCB !important;}
+  .btn-bg{background-color:#C9279C !important;}
+  .btn-a{background-color:#C9279C !important;border-color:#C9279C !important;}
+  .img-card{background-color:#1D222C !important;}
+  .btn-a2{background-color:#161A22 !important;border-color:#3A4252 !important;color:#F3F0F5 !important;}
+}
+[data-ogsc] .tx{color:#F3F0F5 !important;}
+[data-ogsc] .tx2{color:#B9B2C0 !important;}
+[data-ogsc] .tx-rose,[data-ogsc] .lnk{color:#F07BCB !important;}
+[data-ogsc] .tx-green{color:#5ED6B6 !important;}
+[data-ogsb] .bg-body{background-color:#0B0D12 !important;}
+[data-ogsb] .bg-card{background-color:#161A22 !important;}
+[data-ogsb] .bg-soft{background-color:#1D222C !important;}
+[data-ogsb] .bg-rose{background-color:#3A1431 !important;}
+[data-ogsb] .bg-green{background-color:#10332B !important;}
+</style>
+</head>
+<body id="body" class="bg-body" style="margin:0;padding:0;background-color:#EEF1F4;word-spacing:normal;">
+<div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">{{PREDNASLOV}}&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="bg-body" bgcolor="#EEF1F4"><tr><td align="center" style="padding:24px 12px;">
+<!--[if mso]><table role="presentation" align="center" width="600" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+<table role="presentation" class="container" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px;">
+<tr><td class="px bg-card" bgcolor="#FFFFFF" style="padding:22px 40px;border-radius:16px 16px 0 0;border-bottom:1px solid #D1D9E0;" >
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td valign="middle" width="96"><a href="{{ADRESA}}" target="_blank"><img src="{{ADRESA}}static/img/mejl/ors-logo.png" width="84" height="auto" alt="ORS" style="width:84px;height:auto;"></a></td>
+<td valign="middle" class="hide-m" style="padding-left:12px;"><p class="tx2" style="margin:0;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;line-height:16px;color:#5A5060;">Udruženje obolelih od<br>reumatskih bolesti Srbije</p></td>
+<td valign="middle" align="right"><p class="tx-rose" style="margin:0;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;color:#5A5060;"><a class="lnk" href="{{ADRESA}}" target="_blank" style="color:#B8188A;text-decoration:none;font-weight:700;">{{ADRESA_TEKST}}</a></p></td></tr></table></td></tr><tr><td class="px bg-card" bgcolor="#FFFFFF" style="padding:36px 40px 20px 40px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td class="bg-rose" bgcolor="#FBEAF4" style="border-radius:20px;padding:6px 14px;"><p class="tx-rose" style="margin:0;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:18px;color:#B8188A;"><strong>{{TEMA}} · {{DATUM}}</strong></p></td></tr></table><div style="height:14px;line-height:14px;font-size:14px;">&nbsp;</div><h1 class="h1 tx" style="margin:0;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:32px;line-height:38px;font-weight:800;color:#2B2330;letter-spacing:-0.5px;">{{NASLOV}}</h1><div style="height:14px;line-height:14px;font-size:14px;">&nbsp;</div><p class="lead tx2" style="margin:0;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:18px;line-height:28px;color:#5A5060;">{{IZVOD}}</p>{{SLIKA}}</td></tr><tr><td class="px bg-card" bgcolor="#FFFFFF" style="padding:4px 40px 32px 40px;">{{TEKST}}<div style="height:12px;line-height:12px;font-size:12px;">&nbsp;</div><table role="presentation" cellpadding="0" cellspacing="0" border="0" class="btn-full"><tr><td class="btn-bg" style="border-radius:12px;" bgcolor="#B8188A"><!--[if mso]><v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{LINK}}" style="height:48px;v-text-anchor:middle;width:280px;" arcsize="25%" strokecolor="#B8188A" fillcolor="#B8188A"><w:anchorlock/><center style="color:#FFFFFF;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;">Pročitajte na sajtu</center></v:roundrect><![endif]--><!--[if !mso]><!--><a class="btn-a" href="{{LINK}}" target="_blank" style="background-color:#B8188A;border:2px solid #B8188A;border-radius:12px;color:#FFFFFF;display:inline-block;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;font-weight:700;line-height:44px;text-align:center;text-decoration:none;padding:0 28px;-webkit-text-size-adjust:none;">Pročitajte na sajtu</a><!--<![endif]--></td></tr></table></td></tr><tr><td class="px bg-soft" bgcolor="#F6F8FA" style="padding:28px 40px;border-radius:0 0 16px 16px;border-top:1px solid #D1D9E0;" align="center">
+<p class="tx-rose" style="margin:0;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:22px;color:#B8188A;text-align:center;"><a class="lnk" href="https://www.facebook.com/udruzenjeORS/" target="_blank" style="color:#B8188A;text-decoration:none;font-weight:600;">Facebook</a> &nbsp;·&nbsp; <a class="lnk" href="https://www.instagram.com/udruzenjeors_srbija/" target="_blank" style="color:#B8188A;text-decoration:none;font-weight:600;">Instagram</a> &nbsp;·&nbsp; <a class="lnk" href="https://www.youtube.com/@udruzenjeors9790" target="_blank" style="color:#B8188A;text-decoration:none;font-weight:600;">YouTube</a></p>
+<div style="height:14px;line-height:14px;font-size:14px;">&nbsp;</div>
+<p class="tx2" style="margin:0;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5A5060;text-align:center;">Pitajte helpera: <a href="tel:+381603344692" style="color:inherit;text-decoration:underline;">060 33 44 692</a> &nbsp;·&nbsp; <a href="mailto:udruzenje@ors.rs" style="color:inherit;text-decoration:underline;">udruzenje@ors.rs</a></p>
+<div style="height:10px;line-height:10px;font-size:10px;">&nbsp;</div>
+<p class="tx2" style="margin:0;font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;line-height:18px;color:#5A5060;text-align:center;">Ovu poruku ste dobili jer ste član ili prijatelj Udruženja obolelih od reumatskih bolesti Srbije (ORS). Ne želite više da primate naša obaveštenja? <a href="{{UNSUBSCRIBE_URL}}" style="color:inherit;text-decoration:underline;">Odjavite se</a>.</p>
+</td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr></table>
+</body></html>

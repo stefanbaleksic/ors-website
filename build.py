@@ -36,6 +36,9 @@ STATIC = os.path.join(KOREN, "static")
 
 # Adresa na kojoj će sajt biti objavljen (za kanonske linkove i sitemap).
 SAJT_URL = "https://www.ors.rs"
+# Javna adresa novog sajta: linkovi i slike u biltenu (mejl članovima) moraju biti pune adrese.
+# Kad sajt pređe na ors.rs, promenite na "https://www.ors.rs/".
+BILTEN_ADRESA = "https://ors-sajt.stefan-b-aleksi.workers.dev/"
 # Cloudflare Web Analytics (bez kolačića): token iz Cloudflare kontrolne table > Web Analytics. Prazno = bez merenja.
 CF_ANALITIKA_TOKEN = ""
 # Google Analytics 4 (npr. "G-XXXXXXXXXX"). Učitava se TEK posle pristanka posetioca (Consent Mode v2, podrazumevano "denied").
@@ -1704,6 +1707,103 @@ def razresi_arhivu(h):
     return h
 
 
+_MF = "font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"
+_MEJL_STIL = {
+    "p": "margin:0 0 14px 0;" + _MF + "font-size:16px;line-height:25px;color:#2B2330;",
+    "h2": "margin:22px 0 10px 0;" + _MF + "font-size:21px;line-height:28px;font-weight:800;color:#2B2330;",
+    "h3": "margin:18px 0 8px 0;" + _MF + "font-size:18px;line-height:25px;font-weight:700;color:#2B2330;",
+    "ul": "margin:0 0 14px 0;padding:0 0 0 22px;" + _MF + "font-size:16px;line-height:25px;color:#2B2330;",
+    "ol": "margin:0 0 14px 0;padding:0 0 0 22px;" + _MF + "font-size:16px;line-height:25px;color:#2B2330;",
+    "li": "margin:0 0 6px 0;",
+    "blockquote": "margin:0 0 14px 0;padding:4px 0 4px 16px;border-left:4px solid #B8188A;",
+    "a": "color:#B8188A;text-decoration:underline;",
+    "td": "padding:6px 8px;border:1px solid #D1D9E0;" + _MF + "font-size:14px;line-height:20px;color:#2B2330;",
+    "th": "padding:6px 8px;border:1px solid #D1D9E0;" + _MF + "font-size:14px;line-height:20px;color:#2B2330;text-align:left;",
+}
+_MEJL_KLASE = {"p": "tx", "h2": "tx", "h3": "tx", "ul": "tx", "ol": "tx", "td": "tx bd", "th": "tx bd", "a": "lnk"}
+
+
+def mejl_slika(src, adresa):
+    """Slika za mejl: JPEG do 1040 px (Outlook ne prikazuje WebP), static/ors-slike/_mejl/. src je adresa sa sajta."""
+    m = re.match(r"(?:\{\{ROOT\}\}|%s)?static/ors-slike/([^?\"]+)" % re.escape(adresa), src)
+    if not m:
+        return src.replace("{{ROOT}}", adresa)
+    izvor = os.path.join(STATIC, "ors-slike", unquote(m.group(1)))
+    ime = "_mejl/" + os.path.splitext(m.group(1))[0] + ".jpg"
+    cilj = os.path.join(STATIC, "ors-slike", unquote(ime))
+    if not os.path.exists(cilj):
+        try:
+            from PIL import Image, ImageOps
+            im = ImageOps.exif_transpose(Image.open(izvor)).convert("RGB")
+            im.thumbnail((1040, 1040 * 3), Image.LANCZOS)
+            os.makedirs(os.path.dirname(cilj), exist_ok=True)
+            im.save(cilj, "JPEG", quality=80, optimize=True, progressive=True)
+        except Exception:
+            return src.replace("{{ROOT}}", adresa)
+        os.makedirs(os.path.dirname(os.path.join(DIST, "static", "ors-slike", unquote(ime))), exist_ok=True)
+    kopija = os.path.join(DIST, "static", "ors-slike", unquote(ime))
+    if not os.path.exists(kopija):
+        os.makedirs(os.path.dirname(kopija), exist_ok=True)
+        shutil.copyfile(cilj, kopija)
+    return adresa + "static/ors-slike/" + ime
+
+
+def mejl_tekst(h, adresa):
+    """HTML članka -> HTML za mejl: pune adrese, stilovi u samim oznakama, slike preko cele širine (520 px)."""
+    h = razresi_arhivu(h)
+    h = re.sub(r"<(script|style|iframe|form)\b.*?</\1>", "", h, flags=re.S | re.I)
+    h = re.sub(r'<div class="tabela-omot"[^>]*>(.*?)</div>', r"\1", h, flags=re.S)
+    h = h.replace("{{ROOT}}", adresa)
+    h = re.sub(r'(href|src)="(?!https?:|mailto:|tel:|#|\{\{)([^"]+)"', lambda m: '%s="%s%s"' % (m.group(1), adresa, m.group(2)), h)
+    h = re.sub(r'<img\b[^>]*?src="([^"]+)"[^>]*?(?:alt="([^"]*)")?[^>]*>', lambda m: '<img src="%s" width="520" alt="%s" class="fluid" style="width:100%%;max-width:520px;height:auto;border-radius:12px;margin:6px 0 14px 0;">' % (mejl_slika(m.group(1), adresa), m.group(2) or ""), h)
+    h = re.sub(r"<table\b[^>]*>", '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;margin:0 0 14px 0;">', h)
+
+    def stil(m):
+        tag, atributi = m.group(1).lower(), m.group(2) or ""
+        atributi = re.sub(r'\s(class|style)="[^"]*"', "", atributi)
+        return '<%s%s class="%s" style="%s">' % (tag, atributi, _MEJL_KLASE.get(tag, ""), _MEJL_STIL[tag])
+    h = re.sub(r"<(%s)(\s[^>]*)?>" % "|".join(_MEJL_STIL), stil, h)
+    return h
+
+
+def napravi_biltene(arhiva, dana=400):
+    """dist/bilten/vest-<broj>.html: gotov HTML mejl za članke iz poslednjih ~13 meseci (CMS: „Bilten (HTML mejl)“).
+    Šablon je src/sabloni/bilten.html; mejl šaljete programom po izboru (oznaku {{UNSUBSCRIBE_URL}} menja on)."""
+    put = os.path.join(SRC, "sabloni", "bilten.html")
+    if not os.path.exists(put):
+        return
+    sablon = re.sub(r"^\s*<!--.*?-->\s*", "", open(put, encoding="utf-8").read(), flags=re.S)
+    from datetime import timedelta
+    granica = (date.today() - timedelta(days=dana)).isoformat()
+    a_ = BILTEN_ADRESA
+    os.makedirs(os.path.join(DIST, "bilten"), exist_ok=True)
+    for a in arhiva:
+        if a["datum"] < granica:
+            continue
+        link = a_ + "vest-%d.html" % a["id"]
+        sl = ""
+        if a.get("slika"):
+            src = mejl_slika(slika(a["slika"]), a_)
+            alt = html.escape(a.get("slika_opis") or SLIKE_ALT.get(a["slika"], ""), quote=True)
+            sl = ('<div style="height:22px;line-height:22px;font-size:22px;">&nbsp;</div><a href="%s" target="_blank"><img src="%s" width="520" alt="%s" class="fluid" '
+                  'style="width:100%%;max-width:520px;height:auto;border-radius:14px;"></a>' % (link, src, alt))
+        g, m = a["datum"][:4], int(a["datum"][5:7])
+        zamene = {
+            "{{NASLOV_CIST}}": html.escape(_bez_html(a["naslov"]), quote=False), "{{PREDNASLOV}}": html.escape(_bez_html(a["izvod"])[:140], quote=False),
+            "{{ADRESA}}": a_, "{{ADRESA_TEKST}}": re.sub(r"^https?://|/$", "", a_), "{{TEMA}}": TEME.get(a["teme"][0], ("Vesti",))[0],
+            "{{DATUM}}": "%d. %s %s." % (int(a["datum"][8:10]), MESECI_GEN_SR[m - 1], g), "{{NASLOV}}": a["naslov"], "{{IZVOD}}": html.escape(a["izvod"], quote=False),
+            "{{SLIKA}}": sl, "{{LINK}}": link, "{{TEKST}}": mejl_tekst(a["html"], a_),
+        }
+        h = sablon
+        for k, v in zamene.items():
+            h = h.replace(k, v)
+        with open(os.path.join(DIST, "bilten", "vest-%d.html" % a["id"]), "w", encoding="utf-8") as f:
+            f.write(h)
+
+
+MESECI_GEN_SR = ["januara", "februara", "marta", "aprila", "maja", "juna", "jula", "avgusta", "septembra", "oktobra", "novembra", "decembra"]
+
+
 def oznake_tema(teme):
     return "".join('<a class="oznaka%s" href="tema-%s.html">%s</a>' % (" oznaka-roze" if TEME[t][2] == "udruzenje" else "", t, TEME[t][0])
                    for t in teme if t in TEME)
@@ -2667,8 +2767,9 @@ def napravi():
                              {"src": "static/img/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]},
                   f, ensure_ascii=False)
     napravi_sw(strane)
+    napravi_biltene(arhiva)
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
-        f.write("User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % SAJT_URL)
+        f.write("User-agent: *\nAllow: /\nDisallow: /bilten/\nSitemap: %s/sitemap.xml\n" % SAJT_URL)
     en.sacuvaj_nedostaje()
     print("Napravljeno %d stranica (latinica, ćirilica, engleski) u %s. Slike: %s" % (len(strane), DIST, "lokalne" if LOKALNE_SLIKE else "sa ors.rs"))
     print("Engleski: %d stranica nije potpuno prevedeno, %d segmenata čeka prevod (src/prevodi/en-nedostaje.json)" % (nepotpune, len(en.nedostaje)))
