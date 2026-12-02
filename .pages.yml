@@ -8,80 +8,435 @@ media:
     rename: safe
     categories: [image]
 
-content:
-  - name: vesti
-    label: Vesti (početna i stranica Vesti)
-    type: file
-    path: src/podaci/vesti.json
-    format: json
-    list: true
-    fields:
-      - name: naslov
-        label: Naslov
-        type: string
-        required: true
-      - name: kratko
-        label: Kratak opis (jedna do dve rečenice)
-        type: text
-        required: true
-      - name: tema
-        label: Tema (npr. Za pacijente, Iz udruženja, Međunarodna saradnja)
-        type: string
-      - name: datum
-        label: Datum kako se prikazuje (npr. Novembar 2026)
-        type: string
-      - name: slika
-        label: Slika
-        type: image
-        options:
-          media: slike
-      - name: link
-        label: Link (ceo tekst vesti, npr. vest-832.html ili adresa drugog sajta)
-        type: string
 
-  - name: dogadjaji
-    label: Događaji i dežurstva
-    type: file
-    path: src/podaci/dogadjaji.json
-    format: json
-    list: true
+# ---------------------------------------------------------------- stranice od blokova
+# Stranice iz menija su u src/podaci/stranice/*.json. Blokovi se dodaju, brišu i pomeraju
+# (strelice ili prevlačenje); build.py od njih pravi stranicu (blokovi.py).
+components:
+  bogat-tekst:
+    type: rich-text
+    label: Tekst
+    options:
+      format: html
+      media: slike
+      preserve:
+        - { start: '{{', end: '}}' }
+
+  b-naslov:
+    label: Naslov odeljka
     fields:
-      - name: dan
-        label: Dan ili datum (krupno, npr. 12 ili Pon)
-        type: string
-        required: true
-      - name: mesec
-        label: Mesec ili dodatni dani (npr. Dec ili Sre · Pet)
-        type: string
-      - name: naslov
-        label: Naslov
-        type: string
-        required: true
-      - name: opis
-        label: Opis (vreme, mesto, kontakt)
-        type: text
-      - name: ics
-        label: Dodaj u kalendar (samo za događaje koji se ponavljaju svake nedelje)
+      - { name: tekst, label: Naslov, type: string, required: true }
+      - name: nivo
+        label: Veličina
+        type: select
+        default: '2'
+        options:
+          values:
+            - { value: '2', label: Veliki naslov (H2) }
+            - { value: '3', label: Podnaslov (H3) }
+      - { name: id, label: 'Sidro za link (npr. misija, pa link o-nama.html#misija)', type: string }
+      - { name: u_sadrzaju, label: 'Tekst u okviru „Na ovoj stranici“ (prazno = ne prikazuje se; traži sidro)', type: string }
+      - { name: razmak, label: Veći razmak iznad, type: boolean }
+
+  b-tekst:
+    label: Tekst
+    fields:
+      - { name: sadrzaj, component: bogat-tekst }
+
+  b-ukratko:
+    label: Ukratko (istaknut okvir na vrhu)
+    fields:
+      - { name: tekst, label: Tekst, type: text, required: true }
+
+  b-napomena:
+    label: Napomena (sitniji tekst)
+    fields:
+      - { name: tekst, label: Tekst, type: text, required: true }
+
+  b-citat:
+    label: Citat
+    fields:
+      - { name: tekst, label: Citat, type: text, required: true }
+
+  b-koraci:
+    label: Koraci (numerisani)
+    fields:
+      - name: stil
+        label: Izgled
+        type: select
+        default: koraci
+        options:
+          values:
+            - { value: koraci, label: Veliki brojevi }
+            - { value: tacke-lista, label: Lista sa tačkama na liniji }
+      - name: stavke
+        label: Koraci
         type: object
+        list: true
         fields:
-          - name: ime
-            label: Kratko ime fajla, bez razmaka (npr. tai-chi)
+          - { name: naslov, label: Naslov koraka, type: string, required: true }
+          - { name: tekst, component: bogat-tekst }
+
+  b-kartice:
+    label: Kartice u dve kolone
+    fields:
+      - name: stavke
+        label: Kartice
+        type: object
+        list: true
+        fields:
+          - { name: naslov, label: Naslov, type: string, required: true }
+          - { name: tekst, component: bogat-tekst }
+
+  b-kartice-sa-slikom:
+    label: Kartice sa slikom
+    fields:
+      - name: stavke
+        label: Kartice
+        type: object
+        list: true
+        fields:
+          - { name: naslov, label: Naslov, type: string, required: true }
+          - { name: oznaka, label: 'Oznaka iznad naslova (npr. 2026)', type: string }
+          - { name: oznaka_roze, label: Roze oznaka, type: boolean }
+          - { name: tekst, component: bogat-tekst }
+          - { name: slika, label: 'Slika (adresa)', type: string }
+          - { name: alt, label: Opis slike, type: string }
+          - { name: sirina, label: Širina slike (px), type: number }
+          - { name: visina, label: Visina slike (px), type: number }
+
+  b-brojke:
+    label: Brojke
+    fields:
+      - name: stavke
+        label: Brojke
+        type: object
+        list: true
+        fields:
+          - { name: broj, label: 'Broj (npr. 3150+)', type: string, required: true }
+          - { name: opis, label: 'Opis (npr. članova)', type: string }
+
+  b-ljudi:
+    label: Spisak ljudi
+    fields:
+      - name: stavke
+        label: Ljudi
+        type: object
+        list: true
+        fields:
+          - { name: ime, label: Ime, type: string, required: true }
+          - { name: opis, label: 'Uloga ili opis', type: string }
+          - { name: foto, label: Fotografija (kvadratna), type: image, options: { media: slike } }
+          - { name: link, label: Link na imenu, type: string }
+          - { name: bez_prevoda, label: Ime se ne prevodi (npr. EULAR), type: boolean }
+
+  b-fajlovi:
+    label: Dokumenti (PDF)
+    fields:
+      - name: stavke
+        label: Dokumenti
+        type: object
+        list: true
+        fields:
+          - { name: naslov, label: Naziv, type: string, required: true }
+          - { name: link, label: Link, type: string, required: true }
+          - { name: tip, label: Vrsta, type: string, default: PDF }
+
+  b-portret:
+    label: Portret
+    fields:
+      - { name: slika, label: Fotografija, type: image, options: { media: slike } }
+      - { name: alt, label: Opis fotografije, type: string }
+      - { name: sirina, label: Širina (px), type: number }
+      - { name: visina, label: Visina (px), type: number }
+
+  b-partneri:
+    label: Partneri
+    fields:
+      - name: stavke
+        label: Partneri
+        type: object
+        list: true
+        fields:
+          - { name: naziv, label: Naziv, type: string, required: true }
+          - { name: link, label: Sajt, type: string }
+          - { name: opis, label: Opis saradnje, type: string }
+          - { name: slika, label: Slika ili logo, type: image, options: { media: slike } }
+          - { name: logo, label: Slika je logo, type: boolean }
+          - { name: alt, label: Opis slike, type: string }
+          - { name: sirina, label: Širina slike (px), type: number }
+          - { name: visina, label: Visina slike (px), type: number }
+          - { name: izvor, label: 'Izvor fotografije (može HTML link)', type: string }
+
+  b-donatori:
+    label: Logotipi donatora
+    fields:
+      - name: stavke
+        label: Logotipi
+        type: object
+        list: true
+        fields:
+          - { name: logo, label: 'Logo (SVG, adresa)', type: string, required: true }
+          - { name: odnos, label: 'Odnos širine i visine (npr. 922/173)', type: string }
+
+  b-uplata:
+    label: Podaci za uplatu
+    fields:
+      - { name: primalac, label: Primalac, type: string }
+      - { name: racun, label: Račun, type: string }
+      - { name: iznos, label: Iznos, type: string }
+      - { name: sifra, label: Šifra plaćanja, type: string }
+      - { name: svrha, label: Svrha uplate, type: string }
+      - name: qr
+        label: IPS QR kodovi
+        type: object
+        list: true
+        fields:
+          - { name: slika, label: 'QR kod (adresa SVG-a)', type: string, required: true }
+          - { name: alt, label: Opis, type: string }
+          - { name: iznos, label: 'Iznos (za izbor iznosa donacije)', type: string }
+          - { name: skriven, label: Skriven dok se ne izabere iznos, type: boolean }
+      - { name: qr_opis, label: Tekst ispod QR koda, type: text }
+      - { name: qr_po_iznosu, label: QR kod se menja sa izabranim iznosom, type: boolean }
+
+  b-tekstovi-teme:
+    label: Najnoviji tekstovi iz teme
+    fields:
+      - { name: tema, label: 'Tema (npr. saveti, psiholoski-kutak)', type: string, required: true }
+      - { name: broj, label: Koliko tekstova, type: number, default: 5 }
+
+  b-html:
+    label: HTML (napredno)
+    fields:
+      - { name: kod, label: HTML, type: code, options: { format: html } }
+
+content:
+  - name: meni-bolesti
+    label: Reumatske bolesti
+    type: group
+    items:
+      - name: stranica-nova-dijagnoza
+        label: Tek ste dobili dijagnozu?
+        type: file
+        path: src/podaci/stranice/nova-dijagnoza.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: &polja-stranice
+          - { name: naslov, label: Naslov stranice, type: string, required: true }
+          - { name: uvod, label: Uvod ispod naslova, type: text }
+          - { name: opis, label: Opis za Google i deljenje, type: text }
+          - name: blokovi
+            label: Sadržaj (blokovi)
+            type: block
+            list: true
+            blocks:
+              - { name: naslov, component: b-naslov }
+              - { name: tekst, component: b-tekst }
+              - { name: ukratko, component: b-ukratko }
+              - { name: napomena, component: b-napomena }
+              - { name: citat, component: b-citat }
+              - { name: koraci, component: b-koraci }
+              - { name: kartice, component: b-kartice }
+              - { name: kartice_sa_slikom, component: b-kartice-sa-slikom }
+              - { name: brojke, component: b-brojke }
+              - { name: ljudi, component: b-ljudi }
+              - { name: fajlovi, component: b-fajlovi }
+              - { name: portret, component: b-portret }
+              - { name: partneri, component: b-partneri }
+              - { name: donatori, component: b-donatori }
+              - { name: uplata, component: b-uplata }
+              - { name: tekstovi_teme, component: b-tekstovi-teme }
+              - { name: html, component: b-html }
+          - name: bocno
+            label: Bočna kolona
+            type: block
+            list: true
+            blocks:
+              - name: sadrzaj
+                label: 'Okvir „Na ovoj stranici“'
+                fields:
+                  - { name: naslov, label: Naslov okvira, type: string, default: Na ovoj stranici }
+                  - name: dodatno
+                    label: 'Dodatni linkovi (naslovi odeljka se dodaju sami)'
+                    type: object
+                    list: true
+                    fields:
+                      - { name: tekst, label: Tekst, type: string, required: true }
+                      - { name: link, label: Link, type: string, required: true }
+              - name: okvir
+                label: Okvir
+                fields:
+                  - { name: naslov, label: Naslov, type: string, required: true }
+                  - { name: tekst, component: bogat-tekst }
+                  - name: boja
+                    label: Boja
+                    type: select
+                    default: obican
+                    options:
+                      values:
+                        - { value: obican, label: Beli }
+                        - { value: roze, label: Roze }
+                        - { value: rezeda, label: Rezeda }
+                  - { name: telefon, label: 'Telefon (npr. 060 33 44 692)', type: string }
+                  - { name: mejl, label: E-pošta, type: string }
+                  - { name: dugme_tekst, label: Tekst dugmeta, type: string }
+                  - { name: dugme_link, label: Link dugmeta, type: string }
+                  - name: dugme_boja
+                    label: Boja dugmeta
+                    type: select
+                    default: roze
+                    options:
+                      values:
+                        - { value: roze, label: Roze }
+                        - { value: rezeda, label: Rezeda }
+                        - { value: obrub, label: Samo ivica }
+          - { name: meni, label: 'Istaknuta stavka glavnog menija', type: string, hidden: true }
+          - name: mrvice
+            label: Putanja iznad naslova
+            type: object
+            list: true
+            hidden: true
+            fields:
+              - { name: tekst, type: string }
+              - { name: link, type: string }
+          - { name: siroko, label: Sadržaj preko cele širine, type: boolean, hidden: true }
+          - { name: raspored, type: string, hidden: true }
+          - { name: beleska, label: Beleška za urednike (ne prikazuje se na sajtu), type: text }
+
+  - name: meni-podrska
+    label: Podrška
+    type: group
+    items:
+      - name: stranica-podrska
+        label: Podrška
+        type: file
+        path: src/podaci/stranice/podrska.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+
+  - name: meni-dogadjaji
+    label: Događaji i vesti
+    type: group
+    items:
+      - name: vesti
+        label: Vesti (početna i stranica Vesti)
+        type: file
+        path: src/podaci/vesti.json
+        format: json
+        list: true
+        fields:
+          - name: naslov
+            label: Naslov
             type: string
-          - name: dani
-            label: Dani (MO, TU, WE, TH, FR, SA, SU, odvojeni zarezom)
+            required: true
+          - name: kratko
+            label: Kratak opis (jedna do dve rečenice)
+            type: text
+            required: true
+          - name: tema
+            label: Tema (npr. Za pacijente, Iz udruženja, Međunarodna saradnja)
             type: string
-          - name: od
-            label: Početak (npr. 0800)
+          - name: datum
+            label: Datum kako se prikazuje (npr. Novembar 2026)
             type: string
-          - name: do
-            label: Kraj (npr. 1200)
+          - name: slika
+            label: Slika
+            type: image
+            options:
+              media: slike
+          - name: link
+            label: Link (ceo tekst vesti, npr. vest-832.html ili adresa drugog sajta)
+            type: string
+
+      - name: dogadjaji
+        label: Događaji i dežurstva
+        type: file
+        path: src/podaci/dogadjaji.json
+        format: json
+        list: true
+        fields:
+          - name: dan
+            label: Dan ili datum (krupno, npr. 12 ili Pon)
+            type: string
+            required: true
+          - name: mesec
+            label: Mesec ili dodatni dani (npr. Dec ili Sre · Pet)
             type: string
           - name: naslov
-            label: Naslov u kalendaru
+            label: Naslov
             type: string
-          - name: mesto
-            label: Mesto
-            type: string
+            required: true
           - name: opis
-            label: Opis u kalendaru
-            type: string
+            label: Opis (vreme, mesto, kontakt)
+            type: text
+          - name: ics
+            label: Dodaj u kalendar (samo za događaje koji se ponavljaju svake nedelje)
+            type: object
+            fields:
+              - name: ime
+                label: Kratko ime fajla, bez razmaka (npr. tai-chi)
+                type: string
+              - name: dani
+                label: Dani (MO, TU, WE, TH, FR, SA, SU, odvojeni zarezom)
+                type: string
+              - name: od
+                label: Početak (npr. 0800)
+                type: string
+              - name: do
+                label: Kraj (npr. 1200)
+                type: string
+              - name: naslov
+                label: Naslov u kalendaru
+                type: string
+              - name: mesto
+                label: Mesto
+                type: string
+              - name: opis
+                label: Opis u kalendaru
+                type: string
+
+  - name: meni-projekti
+    label: Projekti
+    type: group
+    items:
+      - name: stranica-projekti
+        label: Projekti i međunarodna saradnja
+        type: file
+        path: src/podaci/stranice/projekti.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+
+  - name: meni-o-nama
+    label: O nama
+    type: group
+    items:
+      - name: stranica-o-nama
+        label: O nama
+        type: file
+        path: src/podaci/stranice/o-nama.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-clanstvo
+        label: Postanite član
+        type: file
+        path: src/podaci/stranice/clanstvo.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-kontakt
+        label: Kontakt i podružnice
+        type: file
+        path: src/podaci/stranice/kontakt.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-donacije
+        label: Podržite ORS (donacije)
+        type: file
+        path: src/podaci/stranice/donacije.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice

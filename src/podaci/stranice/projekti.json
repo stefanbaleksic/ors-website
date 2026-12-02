@@ -1,0 +1,162 @@
+{
+  "naslov": "Projekti i međunarodna saradnja",
+  "meni": "projekti",
+  "opis": "Projekti ORS-a (Uoči rano, Vreme je za rad, Time2Research, POZNAT), Stinova nagrada i saradnja sa EULAR-om, AGORA-om, ENFA i EPIS.",
+  "uvod": "Kroz projekte podižemo svest o reumatskim bolestima i zalažemo se za bolje uslove lečenja i rada. Kao član evropskih mreža donosimo iskustva iz Evrope u Srbiju.",
+  "siroko": true,
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Aktuelni projekti",
+      "nivo": "2"
+    },
+    {
+      "_block": "kartice_sa_slikom",
+      "stavke": [
+        {
+          "slika": "{{SLIKA:posts/June2026/uS9cmoEaLD5OrB2uLlPH.jpg}}",
+          "alt": "",
+          "sirina": 640,
+          "visina": 400,
+          "naslov": "POZNAT",
+          "tekst": "<p>Projekat o retkim autoimunim bolestima, sistemskoj sklerozi i Šegrenovom sindromu, uz podršku EU programa.</p>",
+          "oznaka": "2026"
+        },
+        {
+          "slika": "{{SLIKA:posts/July2022/caJyHufR2xJpLgpChckx.jpg}}",
+          "alt": "",
+          "sirina": 640,
+          "visina": 400,
+          "naslov": "Vreme je za istraživanja (Time2Research)",
+          "tekst": "<p>Kampanja za više istraživanja reumatskih bolesti i uključivanje pacijenata u njih.</p>",
+          "oznaka": "Istraživanja",
+          "oznaka_roze": true
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kampanje „Ne odlaži“",
+      "nivo": "2",
+      "razmak": true
+    },
+    {
+      "_block": "kartice",
+      "stavke": [
+        {
+          "naslov": "Uoči rano",
+          "tekst": "<p>Prepoznajte prve znake reumatske bolesti i javite se lekaru na vreme. Rano lečenje čuva zglobove.</p><p><a href=\"{{VEST:82}}\">Više o kampanji</a></p>"
+        },
+        {
+          "naslov": "Vreme je za rad",
+          "tekst": "<p>Priručnici i podrška za ljude sa reumatskim bolestima koji rade, vraćaju se na posao ili prvi put traže zaposlenje.</p><p><a href=\"materijali.html#posao\">Priručnici</a></p>"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Stinova nagrada",
+      "nivo": "2",
+      "razmak": true,
+      "id": "stinova-nagrada",
+      "u_sadrzaju": "Stinova nagrada"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>EULAR-ova nagrada „Edgar Stene“ dodeljuje se za najbolji esej pacijenata na zadatu temu. ORS svake godine objavljuje poziv i bira rad koji predstavlja Srbiju.</p>"
+    },
+    {
+      "_block": "tekstovi_teme",
+      "tema": "stinova-nagrada",
+      "broj": 4
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Istraživanja",
+      "nivo": "2",
+      "razmak": true,
+      "id": "istrazivanja",
+      "u_sadrzaju": "Istraživanja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Od aprila do avgusta 2014. ORS je sproveo istraživanje „Uticaj društveno-ekonomskih faktora na samoprijavljeni zamor, anksioznost i depresiju kod obolelih od reumatoidnog artritisa“. Rezultati su objavljeni u časopisu <em>Revista Brasileira de Reumatologia</em>.</p>"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Stručni rad na srpskom",
+          "link": "{{ORS-FAJL:files/Lapcevic-M-et-al.-Rev-Bras-Reumatol_In_Press_Srb.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Objava u brazilskom časopisu (engleski)",
+          "link": "{{ORS-FAJL:files/Lapcevic-M-et-al.-Rev-Bras-Reumatol_In-Press_2017.pdf}}",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p class=\"mt\">Novija istraživanja i ankete ORS-a, kao i kampanja „Vreme je za istraživanja“, nalaze se u temama <a href=\"tema-time2research.html\">Time2Research</a> i <a href=\"tema-izvestaji.html\">Izveštaji</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Međunarodna saradnja",
+      "nivo": "2",
+      "razmak": true,
+      "id": "medjunarodna-saradnja",
+      "u_sadrzaju": "Međunarodna saradnja"
+    },
+    {
+      "_block": "ljudi",
+      "stavke": [
+        {
+          "ime": "EULAR",
+          "opis": "Evropska alijansa udruženja za reumatologiju. ORS je član od juna 2009.",
+          "link": "https://www.eular.org/",
+          "bez_prevoda": true
+        },
+        {
+          "ime": "EULAR PARE",
+          "opis": "Mreža udruženja pacijenata u okviru EULAR-a. Konferencije i obuke za aktiviste.",
+          "link": "https://www.eular.org/the-eular-pare-community",
+          "bez_prevoda": true
+        },
+        {
+          "ime": "AGORA",
+          "opis": "Savez udruženja reumatskih pacijenata južne Evrope. ORS je jedan od osnivača (2011). Konferencija 2027. je u Beogradu.",
+          "link": "http://www.agora-platform.eu/",
+          "bez_prevoda": true
+        },
+        {
+          "ime": "ENFA",
+          "opis": "Evropska mreža udruženja za fibromijalgiju."
+        },
+        {
+          "ime": "EPIS",
+          "opis": "Evropska saradnja pacijenata, uključujući Evropski samit pacijenata u Beogradu 2018."
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici",
+      "dodatno": [
+        {
+          "tekst": "Svi tekstovi o projektima",
+          "link": "tema-projekti.html"
+        }
+      ]
+    },
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Želite da sarađujete?",
+      "tekst": "<p>Pišite nam na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.</p>"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "naslov": "Podrška",
+  "meni": "podrska",
+  "opis": "Helperi ORS-a, grupe za sistemsku sklerozu i fibromijalgiju, psihološki kutak, kurs samopomoći, vežbe i prava pacijenata.",
+  "uvod": "Ne morate sami da tražite odgovore. Helperi, grupe po bolestima i psihološki kutak tu su za članove i za sve koji se prvi put susreću sa reumatskom bolešću.",
+  "siroko": true,
+  "blokovi": [
+    {
+      "_block": "ukratko",
+      "tekst": "Helperi ORS-a i sami žive sa reumatskom bolešću. Pozovite ih da vas saslušaju i upute na prava mesta, ali dijagnozu i terapiju određuje lekar. Postoje i grupe za sistemsku sklerozu i fibromijalgiju, psihološki kutak, vežbe za članove i šestonedeljni kurs samopomoći."
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Razgovarajte sa helperom",
+      "nivo": "2",
+      "id": "helperi",
+      "u_sadrzaju": "Helperi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Helper je obučeni volonter ORS-a koji i sam ima reumatsku bolest. Može da vas sasluša, objasni kako funkcioniše sistem, uputi vas na prava mesta i pomogne oko učlanjenja. Helper ne postavlja dijagnozu i ne menja terapiju.</p>"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"osobe\">\n      <article class=\"osoba\">\n        <div class=\"osoba-foto roze\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">TB</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Beograd</span>\n          <h3>Tijana Bojanić</h3>\n          <p class=\"osoba-mesto\">Institut za reumatologiju, Resavska 69, kabinet za radnu terapiju, 1. sprat</p>\n          <span class=\"termin\">Naizmenično: jedne nedelje ponedeljak, sreda i petak, sledeće utorak i četvrtak, 8–12 h</span>\n          <p class=\"osoba-napomena\">Za razgovor uživo i preuzimanje članske karte prvo pozovite helpera, radnim danima od 8 do 12 h.</p>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603344692\"><span>Pozovite</span> <span data-notr>060 33 44 692</span></a>\n            <a class=\"dugme dugme-mali dugme-obrub\" href=\"mailto:helper.bg@ors.rs\">Pišite</a>\n          </div>\n        </div>\n      </article>\n      <article class=\"osoba\">\n        <div class=\"osoba-foto rezeda\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">NS</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Novi Sad, Jodna banja</span>\n          <h3>Kancelarija ORS-a</h3>\n          <p class=\"osoba-mesto\">Specijalna bolnica za reumatske bolesti</p>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603344672\"><span>Pozovite</span> <span data-notr>060 33 44 672</span></a>\n          </div>\n        </div>\n      </article>\n      <article class=\"osoba\">\n        <div class=\"osoba-foto rezeda\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">DJ</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Niš, Niška banja</span>\n          <h3>Danijela Janković</h3>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603366842\"><span>Pozovite</span> <span data-notr>060 33 66 842</span></a>\n          </div>\n        </div>\n      </article>\n      <article class=\"osoba\">\n        <div class=\"osoba-foto roze\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">GM</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Kragujevac</span>\n          <h3>Gordana Matić</h3>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603344628\"><span>Pozovite</span> <span data-notr>060 33 44 628</span></a>\n          </div>\n        </div>\n      </article>\n    </div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p class=\"mt\">Kontakt za Užice je na stranici <a href=\"kontakt.html#podruznice\">Kontakt i podružnice</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Grupe po bolestima",
+      "nivo": "2",
+      "id": "grupe",
+      "u_sadrzaju": "Grupe po bolestima"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"osobe\">\n      <article class=\"osoba\">\n        <div class=\"osoba-foto roze\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">TB</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Grupa za sistemsku sklerozu</span>\n          <h3>Tijana Bojanić</h3>\n          <p class=\"osoba-mesto\">Kontakt osoba</p>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603344692\"><span>Pozovite</span> <span data-notr>060 33 44 692</span></a>\n            <a class=\"osoba-link\" href=\"bolest-sistemska-skleroza.html\">O sistemskoj sklerozi</a>\n          </div>\n        </div>\n      </article>\n      <article class=\"osoba\">\n        <div class=\"osoba-foto rezeda\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">MB</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Grupa za fibromijalgiju</span>\n          <h3>Marija Bučić</h3>\n          <p class=\"osoba-mesto\">Kontakt osoba</p>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603366840\"><span>Pozovite</span> <span data-notr>060 33 66 840</span></a>\n            <a class=\"dugme dugme-mali dugme-obrub\" href=\"mailto:mbucic@ors.rs\">Pišite</a>\n            <a class=\"osoba-link\" href=\"bolest-fibromijalgija.html\">O fibromijalgiji</a>\n          </div>\n        </div>\n      </article>\n    </div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Psihološki kutak",
+      "nivo": "2",
+      "id": "psiholoski-kutak",
+      "u_sadrzaju": "Psihološki kutak"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Hronična bolest utiče i na raspoloženje, odnose i posao. U Psihološkom kutku objavljujemo tekstove o suočavanju sa bolom, stresom i promenama, a članovi mogu da učestvuju u radionicama psihosocijalne podrške.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Najnoviji tekstovi",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekstovi_teme",
+      "tema": "psiholoski-kutak",
+      "broj": 5
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Saveti",
+      "nivo": "2",
+      "id": "saveti",
+      "u_sadrzaju": "Saveti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Praktični tekstovi o ishrani, kretanju, lekovima, putovanjima i svakodnevnom životu sa reumatskom bolešću.</p>"
+    },
+    {
+      "_block": "tekstovi_teme",
+      "tema": "saveti",
+      "broj": 6
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe i kurs samopomoći",
+      "nivo": "2",
+      "id": "vezbe",
+      "u_sadrzaju": "Vežbe i kurs samopomoći"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li><strong>Tai-Chi (ćigong)</strong> utorkom i četvrtkom od 18 do 19 h na Institutu za reumatologiju. Postoji i snimljeni onlajn paket časova: odvežbate ga u roku od mesec dana, u terminima koje sami izaberete.</li>\n      <li><strong>Joga</strong> ponedeljkom i sredom od 18 do 19 h i petkom od 17 do 18 h na Institutu za reumatologiju. Birate dva ili tri termina nedeljno.</li>\n      <li>Vežbe su za članove sa overenom članskom kartom, a prijavljujete se kod helpera.</li>\n      <li><strong>Onlajn časovi zdravstvenog pilatesa</strong> za članove.</li>\n      <li><strong>Kurs samopomoći</strong>: radionice na kojima učite kako da upravljate bolom, umorom i svakodnevnim obavezama.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kurs samopomoći",
+      "nivo": "3",
+      "id": "kurs-samopomoci"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Želite sebi da pomognete, a ne znate kako? Kurs traje šest nedelja, a program po nedeljama je u tabeli ispod. Prijavite se preko <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfzwV0g7ooFzENfKoUj32uejZH0fDSkyrETrIfQpvPN768wcw/viewform\">onlajn prijave</a> ili kod helpera.</p>"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"tabela-omot\" tabindex=\"0\" role=\"region\" aria-label=\"Tabela: Program kursa samopomoći\"><table class=\"kurs-tabela\">\n      <caption>Program kursa samopomoći po nedeljama</caption>\n      <thead><tr><th scope=\"col\">Tema</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>1.</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>2.</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>3.</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>4.</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>5.</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>6.</th></tr></thead>\n      <tbody>\n        <tr><th scope=\"row\">Plan za samopomoć</th><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Procesi</th><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Vežbanje za bolje zdravlje i bolji život</th><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Kontrola bola i relaksacione tehnike</th><td></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td></tr>\n        <tr><th scope=\"row\">Osećanja i zamor</th><td></td><td></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Kako se nositi sa gubitkom</th><td></td><td></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Zdrave kosti i ishrana</th><td></td><td></td><td></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Alternativne metode lečenja</th><td></td><td></td><td></td><td></td><td></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td></tr>\n        <tr><th scope=\"row\">Rešavanje problema</th><td></td><td></td><td></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td></td></tr>\n        <tr><th scope=\"row\">Komunikacija</th><td></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td></td></tr>\n        <tr><th scope=\"row\">Zajednički rad sa doktorom</th><td></td><td></td><td></td><td></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td></td></tr>\n        <tr><th scope=\"row\">Lekovi</th><td></td><td></td><td></td><td></td><td></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td></tr>\n        <tr><th scope=\"row\">Zaključci i ciljevi</th><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><span aria-hidden=\"true\">✓</span><span class=\"vidljivo-samo-citacu\">da</span></td></tr>\n      </tbody>\n    </table></div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Snimljena predavanja o vežbanju, kao što je predavanje o tai čiju sa kongresa UReS/ORS, nalaze se u <a href=\"tema-kongres.html\">arhivi kongresa</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Prava pacijenata",
+      "nivo": "2",
+      "id": "prava",
+      "u_sadrzaju": "Prava pacijenata"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Šta vam pripada kod lekova, bolovanja, invalidnosti i banjskog lečenja, i kako da podnesete prigovor, objasnili smo na posebnoj stranici sa linkovima na propise.</p>\n<ul>\n      <li><a href=\"prava-pacijenata.html\">Prava pacijenata: lekovi, bolovanje, invalidnost, banje</a></li>\n      <li><a href=\"cesta-pitanja.html\">Najčešća pitanja koja dobijaju helperi</a></li>\n      <li><a href=\"recnik.html\">Rečnik pojmova iz nalaza i razgovora sa lekarom</a></li>\n    </ul>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Članovi dobijaju više",
+      "dugme_boja": "roze",
+      "dugme_link": "clanstvo.html",
+      "dugme_tekst": "Učlani se",
+      "tekst": "<p>Vežbe po sniženim cenama, predavanja i popuste kod partnera.</p>"
+    }
+  ]
+}

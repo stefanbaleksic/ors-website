@@ -19,6 +19,21 @@ mogu da se uređuju u pregledaču, kroz obrazac, bez otvaranja koda. Za to služ
 3. Slike se otpremaju u `static/ors-slike/posts/cms/`. Koristite fotografije široke bar 1200 px.
 4. Pages CMS čuva izmenu kao commit u repozitorijumu.
 
+## Stranice od blokova
+
+Stranice iz menija (O nama, Članstvo, Kontakt, Donacije, Podrška, Projekti, Tek ste dobili dijagnozu)
+čuvaju se u `src/podaci/stranice/*.json` i u CMS-u su raspoređene po stavkama glavnog menija.
+Svaka stranica ima listu **blokova** (naslov, tekst, koraci, kartice, ljudi, dokumenti, partneri,
+podaci za uplatu, najnoviji tekstovi iz teme, HTML…) i **bočnu kolonu** (okvir „Na ovoj stranici“ i okviri
+sa dugmetom, telefonom ili e-poštom). Blokovi se dodaju, brišu i pomeraju u CMS-u.
+
+- Od blokova `blokovi.py` pravi isti HTML koji je ranije bio pisan ručno (latinica, ćirilica i engleski).
+- Okvir „Na ovoj stranici“ sam navodi naslove koji imaju sidro i popunjeno polje „Tekst u okviru“.
+- Blok **HTML** je za delove koji još nemaju svoj obrazac (obrazac za prijavu, izbor iznosa donacije,
+  kartice kontakata i helpera). Menjajte ga pažljivo.
+- Ostale stranice su i dalje u `src/stranice/*.html`. Nova stranica u blokove: `python3 alati/u-blokove.py ime`,
+  pa obrisati `src/stranice/ime.html` i dodati je u `.pages.yml`.
+
 ## Objava
 
 ### Automatska objava (GitHub Actions)
