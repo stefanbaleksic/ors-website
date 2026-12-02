@@ -1,5 +1,16 @@
 # Pages CMS (https://pagescms.org): uređivanje vesti i događaja iz pregledača, bez programiranja.
 # Radi kada je sajt u GitHub repozitorijumu. Uputstvo: CMS.md
+# Dugme u bočnom meniju: izmene sa grane „nacrt“ idu na pravi sajt (.github/workflows/objavi-nacrt.yml).
+# Ograničeni saradnici ga ne vide (ors-cms: ors/ogranicenja.server.ts).
+actions:
+  - name: objavi
+    label: Objavi nacrt na sajt
+    icon: Rocket01
+    workflow: objavi-nacrt.yml
+    ref: main
+    scope: sidebar
+    confirm: { title: 'Objaviti sve izmene iz nacrta na sajt?', button: Objavi }
+
 media:
   - name: slike
     label: Slike za vesti

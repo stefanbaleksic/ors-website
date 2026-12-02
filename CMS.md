@@ -93,6 +93,17 @@ Uključivanje (jednom, radi vlasnik repozitorijuma i Cloudflare naloga):
 
 Ručno pokretanje: Actions › Objava sajta › Run workflow.
 
+### Pregled pre objave (grana „nacrt“)
+
+U CMS-u gore levo izaberite granu **nacrt** i tamo radite izmene. Svaka sačuvana izmena se za par minuta vidi
+na probnoj adresi https://ors-sajt-nacrt.stefan-b-aleksi.workers.dev/ (pretraživači je ne indeksiraju;
+„Prikaži na sajtu“ na grani nacrt vodi tamo). Kad je sve u redu, u bočnom meniju kliknite
+**Objavi nacrt na sajt**: izmene prelaze na glavnu granu i sajt se objavljuje.
+
+Grana nacrt nastaje sama pri prvoj objavi glavne grane i sama prati sajt dok u njoj nema neobjavljenih izmena.
+Izmene direktno na glavnoj grani i dalje idu odmah na sajt. Saradnici sa ograničenim pristupom vide samo
+granu nacrt i ne vide dugme za objavu (podešavanje u ors-cms, UPUTSTVO.md).
+
 ### Ručna objava
 
     python3 build.py
