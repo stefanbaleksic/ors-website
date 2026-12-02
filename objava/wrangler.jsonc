@@ -1,0 +1,12 @@
+// Cloudflare Worker za automatsku objavu (samo statički fajlovi iz dist/).
+// Ovo je NOVI Worker „ors-sajt“; probni sajt ors-temp i postojeći ors.rs se ovim ne menjaju.
+// Domen (npr. www.ors.rs) se dodaje kasnije, u Cloudflare-u: Workers › ors-sajt › Settings › Domains & Routes.
+{
+  "name": "ors-sajt",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "../dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

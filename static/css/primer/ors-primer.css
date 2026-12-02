@@ -385,6 +385,7 @@ html.visok-kontrast .medij-logo { opacity: 1; }
 .mapa-podruznica a:hover .mapa-halo, .mapa-podruznica a:focus-visible .mapa-halo, .mapa-podruznica a.izabran .mapa-halo { opacity: .45; }
 .mapa-podruznica a:focus-visible { outline: none; }
 .mapa-podruznica a:focus-visible .mapa-tacka { stroke: var(--tekst); stroke-width: 3; }
+.mapa-podruznica a:focus-visible .mapa-halo { opacity: 1; fill: none; stroke: var(--rezeda-tamna, #1f7a63); stroke-width: 3; }
 .mapa-podruznica figcaption { font-size: .85rem; color: var(--tekst-2); margin-top: 6px; }
 
 /* ---------- Vežbe sa ilustracijama (Artritis traži vežbanje) ---------- */

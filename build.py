@@ -84,13 +84,63 @@ def u_cirilicu_rec(w):
     return out
 
 
+_ENG = None   # reči koje se javljaju samo u engleskim prevodima (iz src/prevodi/en.json), za strane nazive u tekstu
+
+
+def _engleske_reci():
+    global _ENG
+    if _ENG is None:
+        import collections
+        en, sr = collections.Counter(), collections.Counter()
+        try:
+            with open(os.path.join(SRC, "prevodi", "en.json"), encoding="utf-8") as f:
+                parovi = json.load(f)
+        except (OSError, ValueError):
+            parovi = {}
+        rec = re.compile(r"[A-Za-z]+")
+        for k, v in parovi.items():
+            kw = {w.lower() for w in rec.findall(re.sub(r"<[^>]+>|⟦\d+⟧", " ", k))}
+            vw = {w.lower() for w in rec.findall(re.sub(r"<[^>]+>|⟦\d+⟧", " ", v))}
+            en.update(vw)
+            sr.update(kw - vw)
+        _ENG = {w for w, n in en.items() if n >= 3 * max(sr[w], 1) and sr[w] < 3}
+    return _ENG
+
+
+STRANO_SLOVO = re.compile(r"[wxyqWXYQ]")
+SAMO_ASCII = re.compile(r"[A-Za-z0-9]+")
+
+
 def u_cirilicu(t):
-    def zam(m):
+    """Latinica -> ćirilica. Strane reči ostaju latinicom: reč sa slovima w, x, y, q (npr. Webinar, AxSpA)
+    i engleske reči koje stoje uz nju (npr. „Pregnancy and Family Planning“)."""
+    delovi = list(TOKEN.finditer(t))
+    zadrzi = set()
+    for i, m in enumerate(delovi):
         s = m.group(0)
-        if s.startswith(("http", "www.")) or "@" in s:
-            return s
-        return u_cirilicu_rec(s)
-    return TOKEN.sub(zam, t)
+        if SAMO_ASCII.fullmatch(s) and STRANO_SLOVO.search(s):
+            zadrzi.add(i)
+    if zadrzi:
+        eng = _engleske_reci()
+        def susedni(i, j):   # dve reči odvojene samo razmakom, crticom, dvotačkom ili &
+            return re.fullmatch(r"[  ]*[-–:&,]?[  ]*", t[delovi[i].end():delovi[j].start()]) is not None
+        promena = True
+        while promena:
+            promena = False
+            for i, m in enumerate(delovi):
+                s = m.group(0)
+                if i in zadrzi or not SAMO_ASCII.fullmatch(s) or s.isdigit() or s.lower() not in eng:
+                    continue
+                if (i - 1 in zadrzi and susedni(i - 1, i)) or (i + 1 in zadrzi and susedni(i, i + 1)):
+                    zadrzi.add(i); promena = True
+    out, poz = [], 0
+    for i, m in enumerate(delovi):
+        out.append(t[poz:m.start()])
+        s = m.group(0)
+        out.append(s if (i in zadrzi or s.startswith(("http", "www.")) or "@" in s) else u_cirilicu_rec(s))
+        poz = m.end()
+    out.append(t[poz:])
+    return "".join(out)
 
 
 class Prevodilac(HTMLParser):
@@ -246,7 +296,11 @@ def json_ld():
          "address": {"@type": "PostalAddress", "streetAddress": "Resavska 69", "postalCode": "11000", "addressLocality": "Beograd", "addressCountry": "RS"},
          "memberOf": {"@type": "Organization", "name": "EULAR", "url": "https://www.eular.org/"},
          "sameAs": [u for _, u, _ in MREZE]}
-    return '<script type="application/ld+json" data-notr>%s</script>\n' % json.dumps(d, ensure_ascii=False)
+    sajt = {"@type": "WebSite", "name": "ORS", "alternateName": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/",
+            "inLanguage": ["sr-Latn", "sr-Cyrl", "en"], "publisher": {"@id": SAJT_URL + "/#ors"}}
+    d["@id"] = SAJT_URL + "/#ors"
+    return '<script type="application/ld+json" data-notr>%s</script>\n' % json.dumps(
+        {"@context": "https://schema.org", "@graph": [dict((k, v) for k, v in d.items() if k != "@context"), sajt]}, ensure_ascii=False)
 LANG = {"lat": "sr-Latn", "cir": "sr-Cyrl", "en": "en"}
 # Čitanje naglas (Web Speech API): dugme je skriveno dok site.js ne proveri da pregledač ume da čita
 CITAJ_DUGME = ('<button type="button" class="dugme dugme-obrub dugme-mali citaj-naglas" data-citaj aria-pressed="false" hidden>'
@@ -638,6 +692,22 @@ def istaknuto_html():
             '<div class="istaknuto-tekst"><p class="nadnaslov">Najnoviji događaj · %s</p><h2 id="istaknuto-naslov">%s</h2>%s'
             '<div class="dugmad"><a class="dugme dugme-roze" href="{{VEST:%d}}">Pročitajte vest</a><a class="dugme dugme-obrub" href="galerija-%s.html">Fotografije</a></div></div>'
             '</div></section>') % (m, alt, w, h, d["datum"], d["naslov"], opis, d["vest"], d["slug"])
+
+
+_MRTVI = None
+
+
+def bez_mrtvih_linkova(s):
+    """Spoljni linkovi koji više ne rade (src/podaci/mrtvi-linkovi.json): ostaje tekst, bez linka."""
+    global _MRTVI
+    if _MRTVI is None:
+        p = os.path.join(SRC, "podaci", "mrtvi-linkovi.json")
+        _MRTVI = json.load(open(p, encoding="utf-8")).get("linkovi", []) if os.path.exists(p) else []
+    if not _MRTVI:
+        return s
+    def z(m):
+        return m.group(2) if html.unescape(m.group(1)).startswith(tuple(_MRTVI)) else m.group(0)
+    return re.sub(r'<a\b[^>]*?\shref="(https?://[^"]+)"[^>]*>(.*?)</a>', z, s, flags=re.S)
 
 
 _HES_SLIKA = {}
@@ -1096,7 +1166,7 @@ def stranica_leka(l, svi):
                ("https://www.ema.europa.eu/en/search?search_api_fulltext=%s" % l["epar"].replace(" ", "+"), "Evropska agencija za lekove (EMA): %s" % l["epar"], "European Medicines Agency (EMA): %s" % l["epar"])
                if not l.get("bez_epar") else
                ("https://www.ema.europa.eu/en/search?search_api_fulltext=%s" % l["epar"].replace(" ", "+"), "Evropska agencija za lekove (EMA): dokumenti o bezbednosti za %s" % l["naziv"], "European Medicines Agency (EMA): safety documents for %s" % l["naziv_en"]),
-               ("https://www.alims.gov.rs/farmakovigilanca/prijava-nezeljenih-reakcija-na-lek/", "Prijava neželjenog dejstva Agenciji za lekove (ALIMS)", "Report a side effect to the medicines agency (ALIMS)")]
+               ("https://www.alims.gov.rs/farmakovigilanca/prijavljivanje-nezeljenih-reakcija-na-lek/", "Prijava neželjenog dejstva Agenciji za lekove (ALIMS)", "Report a side effect to the medicines agency (ALIMS)")]
     li = []
     for u, sr, en_ in linkovi:
         f = '<a href="%s" rel="noopener">%s</a>'
@@ -1599,6 +1669,8 @@ def odgovorne_slike(h):
     def zameni(m):
         tag = m.group(0)
         src = re.search(r'src="\{\{ROOT\}\}static/ors-slike/([^"]+)"', tag)
+        if not src and re.search(r'src="https?://', tag) and "loading=" not in tag:   # slika sa drugog sajta: bar lenjo učitavanje
+            return tag[:-1].rstrip("/").rstrip() + ' loading="lazy" decoding="async">'
         if not src or "_male/" in src.group(1) or "srcset=" in tag:
             return tag
         rel = src.group(1)
@@ -1666,8 +1738,25 @@ def stranica_clanka(a, arhiva, i):
         stari += '<section class="ukratko" aria-labelledby="ukratko-naslov"><h2 id="ukratko-naslov">Ukratko</h2><p>%s</p></section>' % uk[0]
     telo = ('<div class="wrap sadrzaj-raspored"><article class="tekst clanak"><p class="clanak-meta dateline"><time datetime="%s">%s</time>%s</p>%s%s%s</article>%s</div>'
             % (a["datum"], lep_datum(a["datum"]), oznake_tema(a["teme"]), stari, telo_clanka(a), navig, bocno))
-    meta = {"naslov": html.escape(a["naslov"], quote=False), "opis": a["izvod"], "meni": "dogadjaji",
+    # Opis za pretraživače: izvod, a ako je prekratak ili prazan (npr. „Kliknite ovde za download“), naslov teksta
+    opis = a["izvod"] if len(_bez_html(a.get("izvod") or "")) >= 50 else a["naslov"]
+    meta = {"naslov": html.escape(a["naslov"], quote=False), "opis": opis, "meni": "dogadjaji", "datum": a["datum"],
             "mrvice": [("Događaji i vesti", "dogadjaji.html"), ("Arhiva vesti", "arhiva.html")], "tip": "clanak"}
+    if sum(1 for x in arhiva if x["naslov"].strip() == a["naslov"].strip()) > 1:   # isti naslov kod više tekstova: dodaj datum
+        meta["seo_naslov"] = "%s (%s)" % (html.escape(a["naslov"], quote=False), lep_datum(a["datum"]))
+    ime = "vest-%d.html" % a["id"]
+    clanak_ld = {"@type": "NewsArticle", "headline": _bez_html(a["naslov"])[:110], "datePublished": a["datum"], "inLanguage": "sr-Latn",
+                 "mainEntityOfPage": "%s/%s" % (SAJT_URL, ime),
+                 "author": {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/"},
+                 "publisher": {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/",
+                               "logo": {"@type": "ImageObject", "url": SAJT_URL + "/static/img/icon-512.png"}}}
+    if a.get("slika"):
+        s = slika(a["slika"])
+        if s:
+            clanak_ld["image"] = s.replace("{{ROOT}}", SAJT_URL + "/") if not s.startswith("http") else s
+    if len(_bez_html(opis)) >= 50:
+        clanak_ld["description"] = _bez_html(opis)[:300]
+    LD_STRANE[ime] = [clanak_ld]
     return meta, telo
 
 
@@ -1907,8 +1996,9 @@ def bezbednost_headers():
     z = ZAGLAVLJA + [("Content-Security-Policy", csp())]
     godina = "  Cache-Control: public, max-age=31536000, immutable\n"
     nedelja = "  Cache-Control: public, max-age=604800\n"
+    mesec = "  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800\n"   # slike imaju ?v=heš u adresi
     kes = ("\n/static/css/*\n" + godina + "/static/js/*\n" + godina + "/static/fonts/*\n" + godina +
-           "/sw.js\n  Cache-Control: no-cache\n/static/img/*\n" + nedelja + "/static/ors-slike/*\n" + nedelja +
+           "/sw.js\n  Cache-Control: no-cache\n/static/img/*\n" + nedelja + "/static/ors-slike/*\n" + mesec +
            "/static/kalendar/*\n  Cache-Control: public, max-age=86400\n  Content-Type: text/calendar; charset=utf-8\n")
     return "/*\n" + "".join("  %s: %s\n" % kv for kv in z) + kes
 
@@ -2342,7 +2432,7 @@ def napravi():
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
                     tekst_pretrage[pismo][ime] = reci_za_pretragu(s)
-            s = verzija_slika(s)
+            s = verzija_slika(bez_mrtvih_linkova(s))
             cilj = os.path.join(DIST, PREFIKS[pismo], ime)
             with open(cilj, "w", encoding="utf-8") as f:
                 f.write(s)
@@ -2358,7 +2448,7 @@ def napravi():
         alt = "".join('<xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (h, adresa(p, i)) for h, p in verzije)
         alt += '<xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % adresa("", i)
         for _, p in verzije:
-            urls += "<url><loc>%s</loc><lastmod>%s</lastmod>%s</url>" % (adresa(p, i), danas, alt)
+            urls += "<url><loc>%s</loc><lastmod>%s</lastmod>%s</url>" % (adresa(p, i), m.get("datum") or danas, alt)
     with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
                 'xmlns:xhtml="http://www.w3.org/1999/xhtml">%s</urlset>' % urls)

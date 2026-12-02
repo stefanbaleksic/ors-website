@@ -21,14 +21,32 @@ mogu da se uređuju u pregledaču, kroz obrazac, bez otvaranja koda. Za to služ
 
 ## Objava
 
-Posle izmene treba ponovo napraviti sajt i objaviti ga:
+### Automatska objava (GitHub Actions)
+
+Posle svake izmene u repozitorijumu (i kad Pages CMS sačuva vest) GitHub sam pokreće
+`.github/workflows/objava.yml`: pravi sajt (`python3 build.py`), proverava sve linkove (`alati/provera.py`)
+i, kad je objava uključena, šalje sajt na Cloudflare (Worker `ors-sajt`, podešavanje u `objava/wrangler.jsonc`).
+Tok rada se vidi na GitHub-u, kartica **Actions**. Ako provera linkova ne prođe, sajt se ne objavljuje.
+
+Uključivanje (jednom, radi vlasnik repozitorijuma i Cloudflare naloga):
+
+1. **Dokumenti.** PDF i Word fajlovi arhive (~360 MB) nisu u gitu. Na GitHub-u: Releases › Draft a new release,
+   tag `dokumenti`, priložiti fajl `ors-fajlovi.tar` (tar fascikle `static/ors-fajlovi`), Publish.
+   Bez toga sajt se i dalje pravi, ali linkovi ka dokumentima vode na stari sajt.
+2. **Cloudflare ključ.** Cloudflare › My Profile › API Tokens › Create Token › šablon „Edit Cloudflare Workers“.
+   Na GitHub-u: Settings › Secrets and variables › Actions › New repository secret:
+   `CLOUDFLARE_API_TOKEN` (taj ključ) i `CLOUDFLARE_ACCOUNT_ID` (Account ID sa početne strane Cloudflare-a).
+3. **Uključiti objavu.** Isto mesto, kartica Variables › New repository variable: `OBJAVA_UKLJUCENA` = `da`.
+4. Prva objava napravi Worker `ors-sajt` sa adresom `ors-sajt.<nalog>.workers.dev`. Kad je sve provereno,
+   domen se dodaje u Cloudflare-u: Workers › ors-sajt › Settings › Domains & Routes.
+
+Ručno pokretanje: Actions › Objava sajta › Run workflow.
+
+### Ručna objava
 
     python3 build.py
     python3 alati/prevedi.py     # samo ako želite engleski prevod novih tekstova
     python3 build.py
-
-Dok objava ne bude automatska (npr. Cloudflare Workers Builds povezan sa repozitorijumom, komanda
-`python3 build.py`, izlazna fascikla `dist`), ovo radi osoba koja održava sajt, jednom mesečno.
 
 ## Napomene
 
