@@ -21,8 +21,42 @@
       "sadrzaj": "<p>Helper je obučeni volonter ORS-a koji i sam ima reumatsku bolest. Može da vas sasluša, objasni kako funkcioniše sistem, uputi vas na prava mesta i pomogne oko učlanjenja. Helper ne postavlja dijagnozu i ne menja terapiju.</p>"
     },
     {
-      "_block": "html",
-      "kod": "<div class=\"osobe\">\n      <article class=\"osoba\">\n        <div class=\"osoba-foto roze\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">TB</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Beograd</span>\n          <h3>Tijana Bojanić</h3>\n          <p class=\"osoba-mesto\">Institut za reumatologiju, Resavska 69, kabinet za radnu terapiju, 1. sprat</p>\n          <span class=\"termin\">Naizmenično: jedne nedelje ponedeljak, sreda i petak, sledeće utorak i četvrtak, 8–12 h</span>\n          <p class=\"osoba-napomena\">Za razgovor uživo i preuzimanje članske karte prvo pozovite helpera, radnim danima od 8 do 12 h.</p>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603344692\"><span>Pozovite</span> <span data-notr>060 33 44 692</span></a>\n            <a class=\"dugme dugme-mali dugme-obrub\" href=\"mailto:helper.bg@ors.rs\">Pišite</a>\n          </div>\n        </div>\n      </article>\n      <article class=\"osoba\">\n        <div class=\"osoba-foto rezeda\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">NS</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Novi Sad, Jodna banja</span>\n          <h3>Kancelarija ORS-a</h3>\n          <p class=\"osoba-mesto\">Specijalna bolnica za reumatske bolesti</p>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603344672\"><span>Pozovite</span> <span data-notr>060 33 44 672</span></a>\n          </div>\n        </div>\n      </article>\n      <article class=\"osoba\">\n        <div class=\"osoba-foto rezeda\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">DJ</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Niš, Niška banja</span>\n          <h3>Danijela Janković</h3>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603366842\"><span>Pozovite</span> <span data-notr>060 33 66 842</span></a>\n          </div>\n        </div>\n      </article>\n      <article class=\"osoba\">\n        <div class=\"osoba-foto roze\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">GM</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Kragujevac</span>\n          <h3>Gordana Matić</h3>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603344628\"><span>Pozovite</span> <span data-notr>060 33 44 628</span></a>\n          </div>\n        </div>\n      </article>\n    </div>"
+      "_block": "osobe",
+      "stavke": [
+        {
+          "ime": "Tijana Bojanić",
+          "grad": "Beograd",
+          "boja": "roze",
+          "inicijali": "TB",
+          "mesto": "Institut za reumatologiju, Resavska 69, kabinet za radnu terapiju, 1. sprat",
+          "termin": "Naizmenično: jedne nedelje ponedeljak, sreda i petak, sledeće utorak i četvrtak, 8–12 h",
+          "napomena": "Za razgovor uživo i preuzimanje članske karte prvo pozovite helpera, radnim danima od 8 do 12 h.",
+          "telefon": "060 33 44 692",
+          "mejl": "helper.bg@ors.rs"
+        },
+        {
+          "ime": "Kancelarija ORS-a",
+          "grad": "Novi Sad, Jodna banja",
+          "boja": "rezeda",
+          "inicijali": "NS",
+          "mesto": "Specijalna bolnica za reumatske bolesti",
+          "telefon": "060 33 44 672"
+        },
+        {
+          "ime": "Danijela Janković",
+          "grad": "Niš, Niška banja",
+          "boja": "rezeda",
+          "inicijali": "DJ",
+          "telefon": "060 33 66 842"
+        },
+        {
+          "ime": "Gordana Matić",
+          "grad": "Kragujevac",
+          "boja": "roze",
+          "inicijali": "GM",
+          "telefon": "060 33 44 628"
+        }
+      ]
     },
     {
       "_block": "tekst",
@@ -36,8 +70,30 @@
       "u_sadrzaju": "Grupe po bolestima"
     },
     {
-      "_block": "html",
-      "kod": "<div class=\"osobe\">\n      <article class=\"osoba\">\n        <div class=\"osoba-foto roze\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">TB</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Grupa za sistemsku sklerozu</span>\n          <h3>Tijana Bojanić</h3>\n          <p class=\"osoba-mesto\">Kontakt osoba</p>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603344692\"><span>Pozovite</span> <span data-notr>060 33 44 692</span></a>\n            <a class=\"osoba-link\" href=\"bolest-sistemska-skleroza.html\">O sistemskoj sklerozi</a>\n          </div>\n        </div>\n      </article>\n      <article class=\"osoba\">\n        <div class=\"osoba-foto rezeda\" role=\"img\" aria-label=\"Mesto za fotografiju\"><span class=\"inicijali\" aria-hidden=\"true\">MB</span><span class=\"foto-napomena\">Fotografija uskoro</span></div>\n        <div class=\"osoba-telo\">\n          <span class=\"osoba-grad\">Grupa za fibromijalgiju</span>\n          <h3>Marija Bučić</h3>\n          <p class=\"osoba-mesto\">Kontakt osoba</p>\n          <div class=\"osoba-kontakt\">\n            <a class=\"dugme dugme-mali dugme-rezeda\" href=\"tel:+381603366840\"><span>Pozovite</span> <span data-notr>060 33 66 840</span></a>\n            <a class=\"dugme dugme-mali dugme-obrub\" href=\"mailto:mbucic@ors.rs\">Pišite</a>\n            <a class=\"osoba-link\" href=\"bolest-fibromijalgija.html\">O fibromijalgiji</a>\n          </div>\n        </div>\n      </article>\n    </div>"
+      "_block": "osobe",
+      "stavke": [
+        {
+          "ime": "Tijana Bojanić",
+          "grad": "Grupa za sistemsku sklerozu",
+          "boja": "roze",
+          "inicijali": "TB",
+          "mesto": "Kontakt osoba",
+          "telefon": "060 33 44 692",
+          "link": "bolest-sistemska-skleroza.html",
+          "link_tekst": "O sistemskoj sklerozi"
+        },
+        {
+          "ime": "Marija Bučić",
+          "grad": "Grupa za fibromijalgiju",
+          "boja": "rezeda",
+          "inicijali": "MB",
+          "mesto": "Kontakt osoba",
+          "telefon": "060 33 66 840",
+          "mejl": "mbucic@ors.rs",
+          "link": "bolest-fibromijalgija.html",
+          "link_tekst": "O fibromijalgiji"
+        }
+      ]
     },
     {
       "_block": "naslov",

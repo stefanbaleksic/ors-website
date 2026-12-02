@@ -201,6 +201,36 @@ def blok(el):
             b["qr_po_iznosu"] = True
         b["qr_opis"] = m.group(4)
         return b
+    m = re.fullmatch(r'<div class="osobe">(.*)</div>', el, re.S)
+    if m:
+        stavke = []
+        for x in deca(m.group(1)):
+            y = re.fullmatch(r'<article class="osoba">\s*<div class="osoba-foto (roze|rezeda)" role="img" aria-label="Mesto za fotografiju"><span class="inicijali" aria-hidden="true">(.*?)</span><span class="foto-napomena">Fotografija uskoro</span></div>\s*'
+                             r'<div class="osoba-telo">\s*<span class="osoba-grad">(.*?)</span>\s*<h3>(.*?)</h3>\s*(?:<p class="osoba-mesto">(.*?)</p>\s*)?(?:<span class="termin">(.*?)</span>\s*)?(?:<p class="osoba-napomena">(.*?)</p>\s*)?'
+                             r'<div class="osoba-kontakt">\s*(?:<a class="dugme dugme-mali dugme-rezeda" href="tel:[^"]*"><span>Pozovite</span> <span data-notr>(.*?)</span></a>\s*)?'
+                             r'(?:<a class="dugme dugme-mali dugme-obrub" href="mailto:([^"]*)">Pišite</a>\s*)?(?:<a class="osoba-link" href="([^"]*)">(.*?)</a>\s*)?</div>\s*</div>\s*</article>', x, re.S)
+            if not y:
+                return None
+            o = {"ime": y.group(4), "grad": y.group(3), "boja": y.group(1), "inicijali": y.group(2)}
+            for k, g in (("mesto", 5), ("termin", 6), ("napomena", 7), ("telefon", 8), ("mejl", 9), ("link", 10), ("link_tekst", 11)):
+                if y.group(g):
+                    o[k] = y.group(g)
+            stavke.append(o)
+        return {"_block": "osobe", "stavke": stavke}
+    m = re.fullmatch(r'<div class="mreza mreza-3">(.*)</div>', el, re.S)
+    if m:
+        stavke = []
+        for x in deca(m.group(1)):
+            y = re.fullmatch(r'<div class="kontakt-kartica"(?: id="grad-([\w-]+)" data-grad="\1")?>\s*<h3>(.*?)</h3>\s*(?:<p class="uloga">(.*?)</p>\s*)?(?:<span class="termin">(.*?)</span>\s*)?(?:<p class="uloga">(.*?)</p>\s*)?'
+                             r'(?:<a class="tel" href="tel:[^"]*" data-notr>(.*?)</a>\s*)?(?:<a class="mejl" href="mailto:([^"]*)">\7</a>\s*)?(?:<p class="uloga">(.*?)</p>\s*)?</div>', x, re.S)
+            if not y:
+                return None
+            k = {"naslov": y.group(2)}
+            for ime, g in (("grad", 1), ("opis", 3), ("termin", 4), ("napomena", 5), ("telefon", 6), ("mejl", 7), ("dodatno", 8)):
+                if y.group(g):
+                    k[ime] = y.group(g)
+            stavke.append(k)
+        return {"_block": "kontakti", "stavke": stavke}
     return None
 
 

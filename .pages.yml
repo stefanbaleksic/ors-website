@@ -205,6 +205,56 @@ components:
       - { name: tema, label: 'Tema (npr. saveti, psiholoski-kutak)', type: string, required: true }
       - { name: broj, label: Koliko tekstova, type: number, default: 5 }
 
+  b-osobe:
+    label: Helperi i kontakt osobe (kartice sa slikom)
+    fields:
+      - name: stavke
+        label: Osobe
+        type: object
+        list: true
+        fields:
+          - { name: ime, label: Ime ili naziv, type: string, required: true }
+          - { name: grad, label: 'Grad ili grupa (iznad imena)', type: string }
+          - { name: mesto, label: 'Gde se nalazi (adresa, ustanova)', type: string }
+          - { name: termin, label: 'Termin (dani i sati)', type: string }
+          - { name: napomena, label: Napomena, type: text }
+          - { name: telefon, label: 'Telefon (npr. 060 33 44 692)', type: string }
+          - { name: mejl, label: E-pošta, type: string }
+          - { name: link, label: 'Dodatni link (adresa)', type: string }
+          - { name: link_tekst, label: Tekst dodatnog linka, type: string }
+          - { name: inicijali, label: 'Inicijali na slici (prazno = iz imena)', type: string }
+          - name: boja
+            label: Boja kruga
+            type: select
+            default: roze
+            options: { values: [{ value: roze, label: Roze }, { value: rezeda, label: Rezeda }] }
+
+  b-kontakti:
+    label: Kontakt kartice (tri kolone)
+    fields:
+      - name: stavke
+        label: Kartice
+        type: object
+        list: true
+        fields:
+          - { name: naslov, label: 'Naslov (npr. Novi Sad, Helper Beograd)', type: string, required: true }
+          - { name: opis, label: 'Ko je i gde (može HTML link)', type: text }
+          - { name: termin, label: 'Termin (dani i sati)', type: string }
+          - { name: napomena, label: Napomena ispod termina, type: text }
+          - { name: telefon, label: 'Telefon (npr. 060 33 44 692)', type: string }
+          - { name: mejl, label: E-pošta, type: string }
+          - { name: dodatno, label: 'Dodatni red na dnu (može HTML link)', type: text }
+          - name: grad
+            label: Grad za izbor grada i mapu
+            type: select
+            options:
+              values:
+                - { value: beograd, label: Beograd }
+                - { value: novi-sad, label: Novi Sad }
+                - { value: nis, label: Niš }
+                - { value: kragujevac, label: Kragujevac }
+                - { value: uzice, label: Užice }
+
   b-html:
     label: HTML (napredno)
     fields:
@@ -246,6 +296,8 @@ content:
               - { name: donatori, component: b-donatori }
               - { name: uplata, component: b-uplata }
               - { name: tekstovi_teme, component: b-tekstovi-teme }
+              - { name: osobe, component: b-osobe }
+              - { name: kontakti, component: b-kontakti }
               - { name: html, component: b-html }
           - name: bocno
             label: Bočna kolona

@@ -142,6 +142,53 @@ def tekstovi_teme(b):
     return "{{TEMA:%s:%s}}" % (b["tema"], b.get("broj") or 5)
 
 
+def osobe(b):
+    """Kartice helpera i kontakt osoba (stranica Podrška)."""
+    out = []
+    for o in b.get("stavke", []):
+        delovi = ['<span class="osoba-grad">%s</span>' % o.get("grad", ""), "<h3>%s</h3>" % o["ime"]]
+        if o.get("mesto"):
+            delovi.append('<p class="osoba-mesto">%s</p>' % o["mesto"])
+        if o.get("termin"):
+            delovi.append('<span class="termin">%s</span>' % o["termin"])
+        if o.get("napomena"):
+            delovi.append('<p class="osoba-napomena">%s</p>' % o["napomena"])
+        kontakt = []
+        if o.get("telefon"):
+            kontakt.append('<a class="dugme dugme-mali dugme-rezeda" href="%s"><span>Pozovite</span> <span data-notr>%s</span></a>' % (tel_link(o["telefon"]), o["telefon"]))
+        if o.get("mejl"):
+            kontakt.append('<a class="dugme dugme-mali dugme-obrub" href="mailto:%s">Pišite</a>' % o["mejl"])
+        if o.get("link"):
+            kontakt.append('<a class="osoba-link" href="%s">%s</a>' % (o["link"], o.get("link_tekst") or o["link"]))
+        delovi.append('<div class="osoba-kontakt">%s</div>' % "".join(kontakt))
+        out.append('<article class="osoba"><div class="osoba-foto %s" role="img" aria-label="Mesto za fotografiju"><span class="inicijali" aria-hidden="true">%s</span>'
+                   '<span class="foto-napomena">Fotografija uskoro</span></div><div class="osoba-telo">%s</div></article>'
+                   % (o.get("boja") or "roze", o.get("inicijali") or "".join(w[0] for w in o["ime"].split()[:2]), "".join(delovi)))
+    return '<div class="osobe">%s</div>' % "".join(out)
+
+
+def kontakti(b):
+    """Kartice kontakata i podružnica (stranica Kontakt); „grad“ povezuje karticu sa izborom grada i mapom."""
+    out = []
+    for k in b.get("stavke", []):
+        delovi = ["<h3>%s</h3>" % k["naslov"]]
+        if k.get("opis"):
+            delovi.append('<p class="uloga">%s</p>' % k["opis"])
+        if k.get("termin"):
+            delovi.append('<span class="termin">%s</span>' % k["termin"])
+        if k.get("napomena"):
+            delovi.append('<p class="uloga">%s</p>' % k["napomena"])
+        if k.get("telefon"):
+            delovi.append('<a class="tel" href="%s" data-notr>%s</a>' % (tel_link(k["telefon"]), k["telefon"]))
+        if k.get("mejl"):
+            delovi.append('<a class="mejl" href="mailto:%s">%s</a>' % (k["mejl"], k["mejl"]))
+        if k.get("dodatno"):
+            delovi.append('<p class="uloga">%s</p>' % k["dodatno"])
+        grad = ' id="grad-%s" data-grad="%s"' % (k["grad"], k["grad"]) if k.get("grad") else ""
+        out.append('<div class="kontakt-kartica"%s>%s</div>' % (grad, "".join(delovi)))
+    return '<div class="mreza mreza-3">%s</div>' % "".join(out)
+
+
 def html_blok(b):
     return (b.get("kod") or "").strip()
 
@@ -149,7 +196,7 @@ def html_blok(b):
 BLOKOVI = {"naslov": naslov, "tekst": tekst, "ukratko": ukratko, "napomena": napomena, "citat": citat,
            "koraci": koraci, "kartice": kartice, "kartice_sa_slikom": kartice_sa_slikom, "brojke": brojke,
            "ljudi": ljudi, "fajlovi": fajlovi, "portret": portret, "partneri": partneri, "donatori": donatori,
-           "uplata": uplata, "tekstovi_teme": tekstovi_teme, "html": html_blok}
+           "uplata": uplata, "tekstovi_teme": tekstovi_teme, "osobe": osobe, "kontakti": kontakti, "html": html_blok}
 
 
 def sadrzaj_stranice(b, blokovi):
