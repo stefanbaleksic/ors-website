@@ -682,7 +682,7 @@ content:
         type: file
         path: src/podaci/vesti.json
         format: json
-        list: true
+        list: { collapsible: { collapsed: true } }
         fields:
           - name: naslov
             label: Naslov
@@ -718,7 +718,7 @@ content:
         type: file
         path: src/podaci/dogadjaji.json
         format: json
-        list: true
+        list: { collapsible: { collapsed: true } }
         fields:
           - name: dan
             label: Dan ili datum (krupno, npr. 12 ili Pon)
@@ -770,7 +770,7 @@ content:
         filename: '{year}-{month}-{day}-{primary}.json'   # pri objavi se preimenuje u <broj>.json
         subfolders: false
         view:
-          fields: [naslov, datum, id]
+          fields: [slika, naslov, datum, id]
           primary: naslov
           sort: [datum, naslov, id]
           search: [naslov, izvod]
@@ -846,7 +846,7 @@ content:
         type: file
         path: src/podaci/slike-alt.json
         format: json
-        list: true
+        list: { collapsible: { collapsed: true } }
         fields:
           - { name: slika, label: Fotografija, type: image, required: true, options: { media: slike } }
           - name: opis
@@ -862,7 +862,7 @@ content:
         type: file
         path: src/podaci/galerija.json
         format: json
-        list: true
+        list: { collapsible: { collapsed: true } }
         fields:
           - { name: naslov, label: Naslov događaja, type: string, required: true }
           - name: slug
