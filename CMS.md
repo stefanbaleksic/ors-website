@@ -49,10 +49,12 @@ sa dugmetom, telefonom ili e-poštom). Blokovi se dodaju, brišu i pomeraju u CM
 U CMS-u: **Događaji i vesti → Članci**. Svaki članak je poseban fajl (`src/podaci/clanci/<broj>.json`),
 a stranica `vest-<broj>.html` se pravi sama. Novi članak:
 
-1. „Novi“, pa upišite naslov, broj (sledeći slobodan: najveći broj u listi + 1), datum i teme.
+1. „Novi“, pa upišite naslov i teme. Datum je unapred današnji; **budući datum znači zakazanu objavu**
+   (vest se pojavi na sajtu tog dana posle ponoći, a na probnoj adresi odmah). Broj članka se dodeljuje sam pri objavi.
 2. Tekst pišite u editoru; fotografije se ubacuju iz biblioteke „Slike za vesti“.
 3. Dokumenti (PDF, Word) idu u „Dokumenti za preuzimanje“ i pojavljuju se na kraju članka.
-4. Da bi se vest videla i na početnoj, dodajte karticu u **Vesti** sa linkom `vest-<broj>.html`.
+4. Da bi se vest videla i na početnoj, uključite **Istakni na početnoj** (kartica se pravi sama, ispred
+   kartica iz odeljka Vesti).
 
 Stariji članci sa posebnim HTML-om (`<figure>`, `<details>`, ukupno 4) mogu pri čuvanju u editoru da izgube
 taj deo; njih je bolje menjati direktno na GitHub-u.

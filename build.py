@@ -550,19 +550,37 @@ def ucitaj(ime):
         return iz_cms(ime, json.load(f))  # {"sr", "en"} iz CMS-a -> [sr, en] (cms_podaci.py)
 
 
+def danas_beograd():
+    try:
+        from zoneinfo import ZoneInfo
+        from datetime import datetime
+        return datetime.now(ZoneInfo("Europe/Belgrade")).date().isoformat()
+    except Exception:
+        return date.today().isoformat()
+
+
 def ucitaj_clanke():
     """Svi članci iz src/podaci/clanci/<id>.json, najnoviji prvi (po datumu, pa po broju).
-    Slike koje CMS upiše kao /static/ors-slike/... vraćaju se u oblik sa kojim radi ostatak build-a."""
+    Slike koje CMS upiše kao /static/ors-slike/... vraćaju se u oblik sa kojim radi ostatak build-a.
+    Zakazana objava: članak sa budućim datumom se ne prikazuje do tog dana (objava se pokreće svake noći);
+    na probnoj adresi (ORS_NACRT=1) vide se i zakazani."""
     fasc = os.path.join(SRC, "podaci", "clanci")
     out, vidjeni = [], {}
+    danas = danas_beograd()
+    nacrt = os.environ.get("ORS_NACRT") == "1"
     for ime in os.listdir(fasc):
         if not ime.endswith(".json"):
             continue
         with open(os.path.join(fasc, ime), encoding="utf-8") as f:
             a = json.load(f)
+        if a.get("id") in (None, ""):   # nov članak iz CMS-a; broj mu dodeljuje alati/brojevi-clanaka.py
+            print("Članak %s još nema broj (pokrenite python3 alati/brojevi-clanaka.py), preskačem ga." % ime)
+            continue
         if a["id"] in vidjeni:
             sys.exit("Članak broj %d postoji dva puta: %s i %s" % (a["id"], vidjeni[a["id"]], ime))
         vidjeni[a["id"]] = ime
+        if not nacrt and str(a.get("datum", "")) > danas:
+            continue
         a["id"] = int(a["id"])
         a["teme"] = a.get("teme") or ["vesti"]
         if a.get("slika"):
@@ -892,6 +910,26 @@ def fajl(put):
     if LOKALNI_FAJLOVI and os.path.exists(os.path.join(STATIC, "ors-fajlovi", unquote(put))):
         return "{{ROOT}}static/ors-fajlovi/" + put
     return SAJT_URL + "/storage/" + put
+
+
+MESECI = ["Januar", "Februar", "Mart", "April", "Maj", "Jun", "Jul", "Avgust", "Septembar", "Oktobar", "Novembar", "Decembar"]
+
+
+def istaknuti_clanci(arhiva, najvise=9):
+    """Kartice za početnu od članaka sa uključenim „Istakni na početnoj“ (CMS), najnoviji prvi.
+    Dodaju se ispred ručno napravljenih kartica iz vesti.json; ista vest se ne ponavlja."""
+    rucne = ucitaj("vesti.json")
+    out = []
+    for a in arhiva:
+        if not a.get("istaknuto"):
+            continue
+        if any(re.search(r"(vest-%d\.html|/vesti/%d/)" % (a["id"], a["id"]), v.get("link", "")) for v in rucne):
+            continue
+        g, m = a["datum"][:4], int(a["datum"][5:7])
+        out.append({"naslov": a["naslov"], "kratko": a["izvod"], "tema": TEME.get(a["teme"][0], ("Vesti",))[0],
+                    "datum": "%s %s" % (MESECI[m - 1], g), "slika": a.get("slika", ""), "link": "vest-%d.html" % a["id"],
+                    "boja": a.get("boja", "")})
+    return out[:najvise]
 
 
 def kartice_vesti(vesti):
@@ -2481,6 +2519,7 @@ def napravi():
     _ev = os.path.join(SRC, "prevodi", "en-vesti.json")
     EN_VESTI.update(json.load(open(_ev, encoding="utf-8")) if os.path.exists(_ev) else [])
     ARHIVA[:] = arhiva
+    ctx["vesti"] = istaknuti_clanci(arhiva) + ctx["vesti"]
     for _t, (_n, _ne, _r) in TEME_BOLESTI.items():
         _par(_n, _ne)
         _par(TEME[_t][1], "News, lectures and articles about %s." % _ne.lower())

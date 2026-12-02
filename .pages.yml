@@ -767,7 +767,7 @@ content:
         type: collection
         path: src/podaci/clanci
         format: json
-        filename: '{fields.id}.json'
+        filename: '{year}-{month}-{day}-{primary}.json'   # pri objavi se preimenuje u <broj>.json
         subfolders: false
         view:
           fields: [naslov, datum, id]
@@ -778,11 +778,14 @@ content:
         fields:
           - { name: naslov, label: Naslov, type: string, required: true }
           - name: id
-            label: 'Broj članka: sledeći slobodan broj (najveći + 1). Adresa je vest-<broj>.html i posle se ne menja.'
+            label: 'Broj članka (adresa vest-<broj>.html): dodeljuje se sam pri objavi'
             type: number
+            readonly: true
+          - name: datum
+            label: 'Datum (budući datum = zakazana objava: vest se pojavi na sajtu tog dana; na probnoj adresi se vidi odmah)'
+            type: date
             required: true
-            options: { min: 1, step: 1 }
-          - { name: datum, label: Datum, type: date, required: true }
+          - { name: istaknuto, label: Istakni na početnoj (kartica među vestima na početnoj), type: boolean }
           - name: teme
             label: Teme (prva je glavna; teme po bolesti se dodaju same)
             type: select

@@ -11,6 +11,11 @@ on:
     paths-ignore:
       - "**.md"
   workflow_dispatch:
+  # Zakazana objava: svake noći posle ponoći po beogradskom vremenu (zimi 23:05 UTC, leti 22:05 UTC)
+  # sajt se pravi ponovo, pa se pojavljuju vesti čiji je datum stigao.
+  schedule:
+    - cron: "5 22 * * *"
+    - cron: "5 23 * * *"
 
 concurrency:
   group: objava-${{ github.ref_name }}
@@ -26,6 +31,7 @@ jobs:
     timeout-minutes: 30
     env:
       PREVOD_KLJUC: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
+      ORS_NACRT: ${{ github.ref_name == 'nacrt' && '1' || '' }}   # na probnoj adresi se vide i zakazane vesti
     steps:
       - uses: actions/checkout@v4
         with:
@@ -47,6 +53,17 @@ jobs:
             echo "Dokumenata: $(find static/ors-fajlovi -type f | wc -l)"
           else
             echo "::warning::Nema izdanja „dokumenti“, pa linkovi ka dokumentima vode na stari sajt."
+          fi
+
+      # Članci napravljeni u CMS-u dobijaju broj (vest-<broj>.html); promena se čuva u repozitorijumu.
+      - name: Brojevi novih članaka
+        run: |
+          if [ -n "$(python3 alati/brojevi-clanaka.py)" ]; then
+            git config user.name "ORS CMS"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add -A src/podaci/clanci
+            git commit -m "Brojevi novih članaka"
+            git push origin HEAD:${{ github.ref_name }}
           fi
 
       - name: Naslovne fotografije novih događaja u galeriji
