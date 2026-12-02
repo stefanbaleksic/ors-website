@@ -1,0 +1,123 @@
+{
+  "naslov": "Podržite ORS",
+  "meni": "",
+  "opis": "Podržite Udruženje obolelih od reumatskih bolesti Srbije donacijom, volontiranjem ili partnerstvom.",
+  "uvod": "ORS je neprofitno udruženje koje radi zahvaljujući članarinama, donacijama i volonterima. Vaša podrška ide direktno na pomoć pacijentima.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Na šta idu donacije",
+      "nivo": "2"
+    },
+    {
+      "_block": "kartice",
+      "stavke": [
+        {
+          "naslov": "Helperi i dežurstva",
+          "tekst": "<p>Da pacijenti u više gradova imaju kome da se obrate.</p>"
+        },
+        {
+          "naslov": "Brošure i priručnici",
+          "tekst": "<p>Štampa i besplatna podela materijala u ordinacijama.</p>"
+        },
+        {
+          "naslov": "Radionice i vežbe",
+          "tekst": "<p>Kurs samopomoći, psihološka podrška, Tai-Chi i joga.</p>"
+        },
+        {
+          "naslov": "Glas pacijenata",
+          "tekst": "<p>Učešće u EULAR-u i AGORA-i i zagovaranje boljeg pristupa lečenju u Srbiji.</p>"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta znači vaša donacija",
+      "nivo": "2",
+      "id": "znacaj"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Izaberite iznos. Primeri pokazuju na šta idu donacije, a ne tačnu cenu jedne usluge. Svaki iznos pomaže, i manji od ponuđenih.</p>"
+    },
+    {
+      "_block": "html",
+      "kod": "<fieldset class=\"iznosi\" data-iznosi>\n      <legend class=\"vidljivo-samo-citacu\">Izaberite iznos donacije</legend>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"500\"><span class=\"iznos-broj\">500 din</span><span class=\"iznos-opis\">Pomaže štampu brošura koje novi pacijenti dobijaju u ordinacijama.</span></label>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"1000\" checked><span class=\"iznos-broj\">1.000 din</span><span class=\"iznos-opis\">Koliko i godišnja članarina. Pomaže da helperi budu dostupni telefonom i na dežurstvima.</span></label>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"2000\"><span class=\"iznos-broj\">2.000 din</span><span class=\"iznos-opis\">Doprinos radionicama, kursu samopomoći i psihološkoj podršci.</span></label>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"5000\"><span class=\"iznos-broj\">5.000 din</span><span class=\"iznos-opis\">Pomaže da glas pacijenata iz Srbije stigne do EULAR-a i AGORA-e.</span></label>\n    </fieldset>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Donacija uplatom na račun",
+      "nivo": "2",
+      "id": "uplata"
+    },
+    {
+      "_block": "uplata",
+      "primalac": "Udruženje obolelih od reumatskih bolesti Srbije",
+      "racun": "265-1620310003472-31",
+      "sifra": "289",
+      "svrha": "Donacija",
+      "qr": [
+        {
+          "slika": "{{ROOT}}static/img/ips/donacija-500.svg",
+          "alt": "IPS QR kod za donaciju od 500 dinara na račun ORS-a",
+          "iznos": "500",
+          "skriven": true
+        },
+        {
+          "slika": "{{ROOT}}static/img/ips/donacija-1000.svg",
+          "alt": "IPS QR kod za donaciju od 1.000 dinara na račun ORS-a",
+          "iznos": "1000"
+        },
+        {
+          "slika": "{{ROOT}}static/img/ips/donacija-2000.svg",
+          "alt": "IPS QR kod za donaciju od 2.000 dinara na račun ORS-a",
+          "iznos": "2000",
+          "skriven": true
+        },
+        {
+          "slika": "{{ROOT}}static/img/ips/donacija-5000.svg",
+          "alt": "IPS QR kod za donaciju od 5.000 dinara na račun ORS-a",
+          "iznos": "5000",
+          "skriven": true
+        }
+      ],
+      "qr_po_iznosu": true,
+      "qr_opis": "Skenirajte kod u aplikaciji svoje banke (opcija „IPS skeniraj“). Iznos možete promeniti u aplikaciji pre potvrde."
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p class=\"mt\">Za donacije kompanija, potvrdu o donaciji ili drugi način uplate pišite nam na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Postanite volonter",
+      "nivo": "2",
+      "id": "volontiranje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Potrebni su nam ljudi koji mogu da pomognu na događajima, u podružnicama, oko društvenih mreža, prevoda i dizajna materijala. Ne morate imati reumatsku bolest. Javite nam se na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Za kompanije i institucije",
+      "nivo": "2",
+      "id": "partneri"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Sarađujemo sa zdravstvenim ustanovama, stručnim udruženjima i kompanijama na edukativnim projektima, uz punu nezavisnost udruženja. Pogledajte <a href=\"projekti.html\">naše projekte</a> i <a href=\"o-nama.html#izvestaji\">izveštaje o radu</a>.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Postanite član",
+      "dugme_boja": "roze",
+      "dugme_link": "clanstvo.html",
+      "dugme_tekst": "Učlani se",
+      "tekst": "<p>Članarina od 1000 dinara godišnje je najjednostavniji način da podržite udruženje.</p>"
+    }
+  ]
+}

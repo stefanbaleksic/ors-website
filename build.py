@@ -7,6 +7,7 @@ Rezultat:    folder dist/  (latinica u korenu, ćirilica u dist/cir/)
 
 Sadržaj se uređuje u:
   src/stranice/*.html      tekst stranica (latinicom; ćirilica se pravi automatski)
+  src/podaci/stranice/*.json stranice iz menija, sastavljene od blokova (CMS; vidi blokovi.py)
   src/podaci/vesti.json    istaknute vesti na početnoj (najviše 9)
   src/podaci/arhiva.json   SVE vesti i članci (novi članak dodajte na vrh)
   src/podaci/fajlovi.json  dokumenti za preuzimanje
@@ -25,6 +26,7 @@ from datetime import date
 from ilustracije import ILUSTRACIJE
 from octicons import OCTICONS
 from prevod_en import PrevodilacEn, kljuc
+from blokovi import stranica_iz_blokova
 
 KOREN = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(KOREN, "src")
@@ -2425,8 +2427,16 @@ def napravi():
     for a in arhiva:
         VEST_LINK[a["id"]] = ("arhiva-%s.html#v%d" % (a["datum"][:4], a["id"])) if KOMPAKTNO else ("vest-%d.html" % a["id"])
     strane = []
-    for ime in sorted(os.listdir(os.path.join(SRC, "stranice"))):
-        if not ime.endswith(".html"):
+    # obične stranice: ručno pisan HTML (src/stranice/*.html) ili blokovi iz CMS-a (src/podaci/stranice/*.json)
+    blok_dir = os.path.join(SRC, "podaci", "stranice")
+    iz_blokova = {f[:-5] + ".html" for f in os.listdir(blok_dir) if f.endswith(".json")} if os.path.isdir(blok_dir) else set()
+    html_strane = {f for f in os.listdir(os.path.join(SRC, "stranice")) if f.endswith(".html")}
+    if iz_blokova & html_strane:
+        raise SystemExit("Stranica postoji i kao HTML i kao blokovi: " + ", ".join(sorted(iz_blokova & html_strane)))
+    for ime in sorted(iz_blokova | html_strane):
+        if ime in iz_blokova:
+            meta, telo = stranica_iz_blokova(json.load(open(os.path.join(blok_dir, ime[:-5] + ".json"), encoding="utf-8")))
+            strane.append((ime, meta, zameni_oznake(telo, ctx)))
             continue
         with open(os.path.join(SRC, "stranice", ime), encoding="utf-8") as f:
             s = f.read()

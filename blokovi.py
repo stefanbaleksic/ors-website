@@ -1,0 +1,198 @@
+"""Stranice sastavljene od blokova (src/podaci/stranice/*.json), koje se uređuju u CMS-u.
+
+Svaka stranica je JSON sa naslovom, opisom i uvodom, listom blokova za glavni deo („blokovi“)
+i listom okvira za bočnu kolonu („bocno“). Blokovi se u CMS-u dodaju, brišu i pomeraju;
+ovde se od njih pravi isti HTML kakav je ranije bio ručno pisan u src/stranice/*.html.
+Polje „_block“ kaže koja je vrsta bloka (tako ga upisuje Pages CMS).
+"""
+import html as _html
+import re
+
+esc = lambda s: _html.escape(s or "", quote=True)
+
+
+def _klase(*k):
+    return " ".join(x for x in k if x)
+
+
+def _atr(ime, v):
+    return ' %s="%s"' % (ime, v) if v else ""
+
+
+def tel_link(broj):
+    """„060 33 44 692“ -> „tel:+381603344692“."""
+    cifre = re.sub(r"\D", "", broj or "")
+    if cifre.startswith("0"):
+        cifre = "381" + cifre[1:]
+    return "tel:+" + cifre
+
+
+def slika_src(p):
+    """Slike izabrane u CMS-u imaju adresu /static/...; na sajtu idu relativno (latinica, ćirilica, engleski)."""
+    return "{{ROOT}}" + p[1:] if (p or "").startswith("/static/") else (p or "")
+
+
+def naslov(b):
+    nivo = str(b.get("nivo") or "2")
+    klasa = "mt" if b.get("razmak") else ""
+    return "<h%s%s%s>%s</h%s>" % (nivo, _atr("class", klasa), _atr("id", b.get("id")), b["tekst"], nivo)
+
+
+def tekst(b):
+    return (b.get("sadrzaj") or "").strip()
+
+
+def ukratko(b):
+    return ('<section class="ukratko" aria-labelledby="ukratko-naslov"><h2 id="ukratko-naslov">Ukratko</h2>'
+            '<p>%s</p></section>' % b["tekst"])
+
+
+def napomena(b):
+    return '<p class="napomena">%s</p>' % b["tekst"]
+
+
+def citat(b):
+    return '<blockquote class="citat-kratak"><p>%s</p></blockquote>' % b["tekst"]
+
+
+def koraci(b):
+    klasa = b.get("stil") or "koraci"
+    stavke = "".join("<li><h3>%s</h3>%s</li>" % (s["naslov"], (s.get("tekst") or "").strip()) for s in b.get("stavke", []))
+    return '<ol class="%s">%s</ol>' % (klasa, stavke)
+
+
+def kartice(b):
+    stavke = "".join('<div class="okvir"><h3>%s</h3>%s</div>' % (s["naslov"], (s.get("tekst") or "").strip()) for s in b.get("stavke", []))
+    return '<div class="mreza mreza-2">%s</div>' % stavke
+
+
+def kartice_sa_slikom(b):
+    out = []
+    for s in b.get("stavke", []):
+        oznaka = ('<span class="%s">%s</span>' % (_klase("oznaka", "oznaka-roze" if s.get("oznaka_roze") else ""), s["oznaka"])) if s.get("oznaka") else ""
+        out.append('<article class="kartica"><img src="%s" alt="%s" loading="lazy" width="%s" height="%s"><div class="kartica-telo">%s<h3>%s</h3>%s</div></article>'
+                   % (s["slika"], esc(s.get("alt")), s.get("sirina") or 640, s.get("visina") or 400, oznaka, s["naslov"], (s.get("tekst") or "").strip()))
+    return '<div class="mreza mreza-2">%s</div>' % "".join(out)
+
+
+def brojke(b):
+    return '<div class="brojke">%s</div>' % "".join(
+        '<div class="brojka"><b>%s</b><span>%s</span></div>' % (s["broj"], s["opis"]) for s in b.get("stavke", []))
+
+
+def ljudi(b):
+    out = []
+    for s in b.get("stavke", []):
+        ime = s["ime"]
+        if s.get("link"):
+            ime = '<a href="%s"%s>%s</a>' % (s["link"], " data-notr" if s.get("bez_prevoda") else "", ime)
+        telo = "<b>%s</b><span>%s</span>" % (ime, s.get("opis") or "")
+        if s.get("foto"):
+            out.append('<li class="sa-foto"><img class="ljudi-foto" src="%s" alt="" width="240" height="240" loading="lazy"><div>%s</div></li>' % (slika_src(s["foto"]), telo))
+        else:
+            out.append("<li>%s</li>" % telo)
+    return '<ul class="ljudi">%s</ul>' % "".join(out)
+
+
+def fajlovi(b):
+    return '<ul class="fajlovi">%s</ul>' % "".join(
+        '<li><a href="%s"><span class="tip">%s</span>%s</a></li>' % (s["link"], s.get("tip") or "PDF", s["naslov"]) for s in b.get("stavke", []))
+
+
+def portret(b):
+    return '<figure class="predsednica-foto portret"><img src="%s" alt="%s" width="%s" height="%s"></figure>' % (
+        slika_src(b["slika"]), esc(b.get("alt")), b.get("sirina") or 458, b.get("visina") or 458)
+
+
+def partneri(b):
+    out = []
+    for s in b.get("stavke", []):
+        naziv = '<a href="%s">%s</a>' % (s["link"], s["naziv"]) if s.get("link") else s["naziv"]
+        izvor = '<small class="foto-izvor">%s</small>' % s["izvor"] if s.get("izvor") else ""
+        out.append('<li><img class="%s" src="%s" alt="%s" width="%s" height="%s" loading="lazy"><div class="partner-telo"><b>%s</b><span>%s</span>%s</div></li>'
+                   % (_klase("partner-slika", "partner-logo" if s.get("logo") else ""), slika_src(s["slika"]), esc(s.get("alt")),
+                      s.get("sirina") or 800, s.get("visina") or 450, naziv, s.get("opis") or "", izvor))
+    return '<ul class="ljudi partneri">%s</ul>' % "".join(out)
+
+
+def donatori(b):
+    out = []
+    for s in b.get("stavke", []):
+        u = s["logo"]
+        out.append('<li><span class="donator-logo" aria-hidden="true"  style="-webkit-mask-image:url(%s);mask-image:url(%s);aspect-ratio:%s"></span></li>'
+                   % (u, u, s.get("odnos") or "4/1"))
+    return '<ul class="donatori donatori-logotipi">%s</ul>' % "".join(out)
+
+
+def uplata(b):
+    redovi = [("Primalac", b.get("primalac")),
+              ("Račun", '<span data-notr>%s</span> <button type="button" class="kopiraj" data-kopiraj="%s" data-gotovo="Kopirano">Kopiraj</button>'
+               % (b["racun"], b["racun"]) if b.get("racun") else ""),
+              ("Iznos", b.get("iznos")), ("Šifra plaćanja", b.get("sifra")), ("Svrha uplate", b.get("svrha"))]
+    dl = "".join("<dt>%s</dt><dd>%s</dd>" % (k, v) for k, v in redovi if v)
+    slike = "".join('<img src="%s" width="200" height="200" alt="%s" loading="lazy"%s%s>'
+                    % (q["slika"], esc(q.get("alt")), _atr("data-iznos", q.get("iznos")), " hidden" if q.get("skriven") else "")
+                    for q in b.get("qr", []))
+    qr = ('<figure class="ips-qr"%s>%s<figcaption>%s</figcaption></figure>'
+          % (" data-qr-donacija" if b.get("qr_po_iznosu") else "", slike, b.get("qr_opis") or "")) if slike else ""
+    return '<div class="%s"><dl>%s</dl>%s</div>' % (_klase("uplatnica", "uplata-sa-qr" if qr else ""), dl, qr)
+
+
+def tekstovi_teme(b):
+    return "{{TEMA:%s:%s}}" % (b["tema"], b.get("broj") or 5)
+
+
+def html_blok(b):
+    return (b.get("kod") or "").strip()
+
+
+BLOKOVI = {"naslov": naslov, "tekst": tekst, "ukratko": ukratko, "napomena": napomena, "citat": citat,
+           "koraci": koraci, "kartice": kartice, "kartice_sa_slikom": kartice_sa_slikom, "brojke": brojke,
+           "ljudi": ljudi, "fajlovi": fajlovi, "portret": portret, "partneri": partneri, "donatori": donatori,
+           "uplata": uplata, "tekstovi_teme": tekstovi_teme, "html": html_blok}
+
+
+def sadrzaj_stranice(b, blokovi):
+    stavke = ['<li><a href="#%s">%s</a></li>' % (x["id"], x["u_sadrzaju"])
+              for x in blokovi if x.get("_block") == "naslov" and x.get("id") and x.get("u_sadrzaju")]
+    stavke += ['<li><a href="%s">%s</a></li>' % (s["link"], s["tekst"]) for s in b.get("dodatno", [])]
+    return ('<div class="okvir">\n      <h2>%s</h2>\n      <ul class="sadrzaj-stranice">\n        %s\n      </ul>\n    </div>'
+            % (b.get("naslov") or "Na ovoj stranici", "\n        ".join(stavke)))
+
+
+def okvir(b):
+    delovi = ["<h2>%s</h2>" % b["naslov"]]
+    if b.get("tekst"):
+        delovi.append(b["tekst"].strip())
+    if b.get("telefon"):
+        delovi.append('<a class="tel" href="%s" data-notr>%s</a>' % (tel_link(b["telefon"]), b["telefon"]))
+    if b.get("mejl"):
+        delovi.append('<a class="mejl" href="mailto:%s">%s</a>' % (b["mejl"], b["mejl"]))
+    if b.get("dugme_tekst"):
+        delovi.append('<a class="dugme dugme-%s dugme-mali" href="%s">%s</a>' % (b.get("dugme_boja") or "roze", b.get("dugme_link") or "", b["dugme_tekst"]))
+    boja = b.get("boja") or ""
+    return '<div class="%s">\n      %s\n    </div>' % (_klase("okvir", "okvir-" + boja if boja and boja != "obican" else ""), "\n      ".join(delovi))
+
+
+def telo_stranice(d):
+    blokovi = d.get("blokovi", [])
+    glavno = "\n    ".join(x for x in (BLOKOVI[b["_block"]](b) for b in blokovi) if x)
+    if d.get("raspored") == "ceo":
+        return '<div class="wrap" style="padding-top:36px;padding-bottom:64px">\n  %s\n</div>' % glavno.replace("\n    ", "\n  ")
+    bocno = []
+    for b in d.get("bocno", []):
+        bocno.append(sadrzaj_stranice(b, blokovi) if b.get("_block") == "sadrzaj" else okvir(b))
+    article = '<article class="tekst"%s>' % (' style="max-width:none"' if d.get("siroko") else "")
+    return ('<div class="wrap sadrzaj-raspored">\n  %s\n    %s\n  </article>\n  <aside class="bocno">\n    %s\n  </aside>\n</div>'
+            % (article, glavno, "\n    ".join(bocno)))
+
+
+META_POLJA = ("naslov", "meni", "mrvice", "opis", "uvod", "noindex")
+
+
+def stranica_iz_blokova(d):
+    meta = {k: d[k] for k in META_POLJA if k in d}
+    meta.setdefault("meni", "")
+    if "mrvice" in meta:
+        meta["mrvice"] = [[m["tekst"], m["link"]] for m in meta["mrvice"]]
+    return meta, telo_stranice(d)
