@@ -42,6 +42,9 @@ jobs:
             echo "::warning::Nema izdanja „dokumenti“, pa linkovi ka dokumentima vode na stari sajt."
           fi
 
+      - name: Naslovne fotografije novih događaja u galeriji
+        run: python3 alati/naslovne-galerije.py --nove
+
       - name: Pravljenje sajta
         run: python3 build.py
 

@@ -717,6 +717,49 @@ content:
                 label: Opis u kalendaru
                 type: string
 
+      # Galerija: svaki događaj ima svoju stranicu (galerija-<slug>.html). Prvi u listi je najnoviji
+      # i stoji i na početnoj. Fotografije se pri objavi same smanjuju; naslovna 3:2 se pravi sama
+      # (alati/naslovne-galerije.py --nove u automatskoj objavi).
+      - name: galerija
+        label: Galerija (događaji sa fotografijama)
+        type: file
+        path: src/podaci/galerija.json
+        format: json
+        list: true
+        fields:
+          - { name: naslov, label: Naslov događaja, type: string, required: true }
+          - name: slug
+            label: Adresa stranice, mala slova i crtice bez razmaka (npr. dan-artritisa-2026 → galerija-dan-artritisa-2026.html)
+            type: string
+            required: true
+            pattern: { regex: '^[a-z0-9]+(-[a-z0-9]+)*$', message: 'Samo mala slova bez kvačica, brojevi i crtice (npr. dan-artritisa-2026).' }
+          - { name: datum, label: 'Datum kako se prikazuje (npr. novembar 2026.)', type: string, required: true }
+          - { name: opis, label: Kratak opis (jedna do dve rečenice), type: text }
+          - { name: vest, label: 'Broj vesti o događaju (npr. 832 za vest-832.html); prazno ako vesti nema', type: number }
+          - name: slike
+            label: Fotografije (prva je velika na stranici događaja; redosled se menja prevlačenjem)
+            type: image
+            required: true
+            list: true
+            options: { media: slike }
+          - name: naslovna
+            label: Naslovna fotografija u Galeriji i na početnoj (ako je prazno, uzima se prva)
+            type: image
+            options: { media: slike }
+          - name: fokus
+            label: 'Fokus naslovne: x i y od 0 do 1 (0,5 i 0,5 = sredina; manji y = bliže vrhu)'
+            type: number
+            list: { min: 2, max: 2 }
+            options: { min: 0, max: 1, step: 0.05 }
+          - { name: zum, label: 'Uvećanje naslovne (1 = cela fotografija, 0,7 = bliže)', type: number, options: { min: 0.2, max: 1, step: 0.05 } }
+          - name: obradjena
+            label: Naslovna je već obrađena (bez automatske obrade boja i kontrasta)
+            type: boolean
+          # pomoćna polja za obradu naslovne i stara istaknuta fotografija; ne menjati
+          - { name: fokus-kadra, type: number, list: true, hidden: true }
+          - { name: istaknuta, type: string, hidden: true }
+          - { name: dubina, type: number, hidden: true }
+
   - name: meni-projekti
     label: Projekti
     type: group

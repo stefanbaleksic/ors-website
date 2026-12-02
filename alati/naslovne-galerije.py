@@ -7,7 +7,9 @@ oko tačke fokusa "fokus": [x, y] (0–1) i pravi ujednačenu obradu kao sa isto
 - blago zamućenje van zone fokusa (plitka dubinska oštrina) i blaga vinjeta.
 Samo globalna tonska i optička obrada: lica, tela i sadržaj se ne menjaju. Originali ostaju netaknuti.
 Rezultat: static/img/galerija/<slug>.webp (960x640).
-Pokretanje: python3 alati/naslovne-galerije.py
+Pokretanje: python3 alati/naslovne-galerije.py          (sve naslovne ponovo)
+            python3 alati/naslovne-galerije.py --nove   (samo događaji koji je još nemaju; ovo radi
+            automatska objava, pa događaj dodat u CMS-u dobija naslovnu sam od sebe)
 """
 import json, os, sys
 from urllib.parse import unquote
@@ -24,6 +26,7 @@ CILJ = os.path.join(KOREN, "static", "img", "galerija")
 
 
 def izvor(put):
+    put = build._cms_put(put)
     for p in (build._bez_sudara(os.path.splitext(put)[0] + ".webp"), build._bez_sudara(put)):
         f = os.path.join(build.STATIC, "ors-slike", unquote(p))
         if os.path.exists(f):
@@ -82,7 +85,10 @@ def obrada(im, fx, fy, dubina=1.0):
 def main():
     os.makedirs(CILJ, exist_ok=True)
     G = json.load(open(os.path.join(KOREN, "src", "podaci", "galerija.json")))
+    samo_nove = "--nove" in sys.argv
     for d in G:
+        if samo_nove and os.path.exists(os.path.join(CILJ, d["slug"] + ".webp")):
+            continue
         put = d.get("naslovna") or d["slike"][0]
         fx, fy = d.get("fokus", [0.5, 0.5])
         im = Image.open(izvor(put)).convert("RGB")

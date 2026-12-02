@@ -42,6 +42,21 @@ sa dugmetom, telefonom ili e-poštom). Blokovi se dodaju, brišu i pomeraju u CM
 - Ostale stranice su i dalje u `src/stranice/*.html`. Nova stranica u blokove: `python3 alati/u-blokove.py ime`,
   pa obrisati `src/stranice/ime.html` i dodati je u `.pages.yml`.
 
+## Galerija
+
+U CMS-u: **Događaji i vesti → Galerija**. Novi događaj:
+
+1. Dodajte stavku i prevucite je na vrh liste (prvi događaj je najnoviji i stoji i na početnoj).
+2. Upišite naslov, adresu (npr. `dan-artritisa-2026`, stranica će biti `galerija-dan-artritisa-2026.html`), datum i kratak opis.
+3. Broj vesti (npr. 832) ako postoji vest o događaju; bez njega nema dugmeta „Pročitajte vest“.
+4. Dodajte fotografije (mogu i velike, direktno sa telefona). Prva je velika na stranici događaja.
+5. Po želji izaberite naslovnu i fokus (x i y od 0 do 1), ako bi automatski isečak odsekao glave.
+
+Pri objavi se fotografije same smanjuju: za kartice i mozaik na 800–900 px (WebP), a za prikaz u punoj
+veličini na najviše 2400 px (`static/ors-slike/_velike/`). Naslovna 3:2 sa ujednačenom obradom boja pravi
+se sama (`alati/naslovne-galerije.py --nove`) za svaki događaj koji je još nema. Ako ste fotografiju već
+sami obradili, uključite „Naslovna je već obrađena“. Opis fotografije za čitače ekrana je „Naslov, fotografija N“.
+
 ## Objava
 
 ### Automatska objava (GitHub Actions)
