@@ -51,6 +51,14 @@ class PrevodilacEn:
     def __init__(self, recnik_put, nedostaje_put):
         self.recnik_put, self.nedostaje_put = recnik_put, nedostaje_put
         self.recnik = json.load(open(recnik_put, encoding="utf-8")) if os.path.exists(recnik_put) else {}
+        # mašinski prevodi koji čekaju pregled u CMS-u (src/prevodi/pregled/<stranica>.json, alati/prevedi.py)
+        pregled = os.path.join(os.path.dirname(recnik_put), "pregled")
+        if os.path.isdir(pregled):
+            for ime in sorted(os.listdir(pregled)):
+                if ime.endswith(".json"):
+                    for x in json.load(open(os.path.join(pregled, ime), encoding="utf-8")).get("segmenti", []):
+                        if x.get("sr") and x.get("en"):
+                            self.recnik.setdefault(x["sr"], x["en"])
         self.nedostaje = {}
 
     def _prevedi(self, seg, stranica):

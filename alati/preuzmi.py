@@ -20,10 +20,10 @@ def putanje():
         s = open(f, encoding="utf-8").read()
         slike.update(re.findall(r"\{\{(?:ORS-)?SLIKA:([^}]+)\}\}", s))
         fajlovi.update(re.findall(r"\{\{ORS-FAJL:([^}]+)\}\}", s))
-    for ime in ("arhiva.json", "vesti.json"):
-        for a in json.load(open(os.path.join(KOREN, "src", "podaci", ime), encoding="utf-8")):
-            if a.get("slika") and not a["slika"].startswith("http"):
-                slike.add(a["slika"])
+    clanci = [json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(KOREN, "src", "podaci", "clanci", "*.json"))]
+    for a in clanci + json.load(open(os.path.join(KOREN, "src", "podaci", "vesti.json"), encoding="utf-8")):
+        if a.get("slika") and not a["slika"].startswith("http"):
+            slike.add(re.sub(r"^/?static/ors-slike/", "", a["slika"]))
     for a in json.load(open(os.path.join(KOREN, "src", "podaci", "fajlovi.json"), encoding="utf-8")):
         fajlovi.add(a["put"])
     return sorted(slike), sorted(fajlovi)

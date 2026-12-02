@@ -1,0 +1,11 @@
+{
+ "id": 276,
+ "naslov": "20. EULAR-ova godišnja evropska konferencija PARE-a",
+ "datum": "2017-06-29",
+ "teme": [
+  "eular-pare"
+ ],
+ "slika": "/static/ors-slike/images/pare.jpg",
+ "izvod": "Od 24.- 26. februara 2017. godine, u Lisabonu (Portugalija), održana je XX EULAR-ova godišnja evropska konferencija PARE-a. Izveštaj možete pročitati ovde.",
+ "html": "<p>Od 24.- 26. februara 2017. godine, u Lisabonu (Portugalija), održana je XX EULAR-ova godišnja evropska konferencija PARE-a. Izveštaj možete pročitati <a href=\"{{ORS-FAJL:files/20-EULAR-ova-god-evr-konf-PAREa.pdf}}\">ovde.</a></p>"
+}

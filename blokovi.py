@@ -225,18 +225,20 @@ def okvir(b):
 def telo_stranice(d):
     blokovi = d.get("blokovi", [])
     glavno = "\n    ".join(x for x in (BLOKOVI[b["_block"]](b) for b in blokovi) if x)
+    if d.get("raspored") == "sekcije":   # početna: sekcije jedna ispod druge, bez okvira stranice
+        return "\n".join(glavno.split("\n    "))
     if d.get("raspored") == "ceo":
         return '<div class="wrap" style="padding-top:36px;padding-bottom:64px">\n  %s\n</div>' % glavno.replace("\n    ", "\n  ")
     bocno = []
     for b in d.get("bocno", []):
         vrsta = b.get("_block")
         bocno.append(sadrzaj_stranice(b, blokovi) if vrsta == "sadrzaj" else html_blok(b) if vrsta == "html" else okvir(b))
-    article = '<article class="tekst"%s>' % (' style="max-width:none"' if d.get("siroko") else "")
+    article = '<article class="tekst%s"%s>' % (" " + d["klasa"] if d.get("klasa") else "", ' style="max-width:none"' if d.get("siroko") else "")
     aside = ('\n  <aside class="bocno%s">\n    %s\n  </aside>' % (" sidebar" if d.get("bocno_sidebar") else "", "\n    ".join(bocno))) if bocno else ""
     return ('<div class="wrap sadrzaj-raspored">\n  %s\n    %s\n  </article>%s\n</div>' % (article, glavno, aside))
 
 
-META_POLJA = ("naslov", "meni", "mrvice", "opis", "uvod", "noindex")
+META_POLJA = ("naslov", "tip", "meni", "mrvice", "opis", "uvod", "noindex")
 
 
 def stranica_iz_blokova(d):

@@ -1,0 +1,11 @@
+{
+ "id": 279,
+ "naslov": "Proverite da li ste skloni osteoporozi",
+ "datum": "2017-08-13",
+ "teme": [
+  "saveti"
+ ],
+ "slika": "/static/ors-slike/images/osteoporoza-1.jpg",
+ "izvod": "Uradite kratki test i proverite da li ste skloni osteoporozi. Test možete pogledati ovde .",
+ "html": "<p>Uradite kratki test i proverite da li ste skloni osteoporozi.\nTest možete pogledati <a href=\"{{ORS-FAJL:files/1.minute.risk_.test-SRP.pdf}}\">ovde</a>.</p>"
+}

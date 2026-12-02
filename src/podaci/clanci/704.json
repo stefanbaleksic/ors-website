@@ -1,0 +1,11 @@
+{
+ "id": 704,
+ "naslov": "Brošure za edukaciju pacijenata sa hroničnim artritisima",
+ "datum": "2023-06-08",
+ "teme": [
+  "brosure"
+ ],
+ "slika": "",
+ "izvod": "ORS je priredio i odštampao dve nove brošure: Lupus brošura Lupus Imunizacija imunokompromitovanih pacijenata Imunizacija",
+ "html": "<p>ORS je priredio i odštampao dve nove brošure:</p>\n<ul>\n<li>Lupus brošura<br><a href=\"{{ORS-FAJL:files/Lupus%20brosura%20za%20web.pdf}}\">Lupus</a></li>\n</ul>\n<ul>\n<li>Imunizacija imunokompromitovanih pacijenata <br><a href=\"{{ORS-FAJL:files/Imunizacija%20imunokompromitovanih%20pacijenata%20za%20web.pdf}}\">Imunizacija</a></li>\n</ul>"
+}

@@ -284,23 +284,33 @@ def pretvori(ime):
     for k in meta:
         if k not in ("naslov", "meni", "opis", "uvod", "mrvice"):
             d[k] = meta[k]
-    r = re.fullmatch(r'<div class="wrap sadrzaj-raspored">\s*<article class="tekst"( style="max-width:none")?>(.*)</article>\s*(?:<aside class="bocno( sidebar)?">(.*)</aside>\s*)?</div>\s*', telo, re.S)
+    r = re.fullmatch(r'<div class="wrap sadrzaj-raspored">\s*<article class="tekst( [\w -]+)?"( style="max-width:none")?>(.*)</article>\s*(?:<aside class="bocno( sidebar)?">(.*)</aside>\s*)?</div>\s*', telo, re.S)
     if r:
         if r.group(1):
+            d["klasa"] = r.group(1).strip()   # izgled posebne stranice (npr. lista-za-stampu)
+        if r.group(2):
             d["siroko"] = True
-        if r.group(3):
+        if r.group(4):
             d["bocno_sidebar"] = True
-        glavno, bocno = r.group(2), r.group(4) or ""
+        glavno, bocno = r.group(3), r.group(5) or ""
     else:
         r = re.fullmatch(r'<div class="wrap" style="padding-top:36px;padding-bottom:64px">(.*)</div>\s*', telo, re.S)
-        if not r:
-            raise SystemExit("%s: raspored stranice nije prepoznat, ostaje HTML" % ime)
-        d["raspored"] = "ceo"
-        glavno, bocno = r.group(1), ""
+        if r:
+            d["raspored"] = "ceo"
+            glavno, bocno = r.group(1), ""
+        elif "--sekcije" in sys.argv:
+            # stranica od celih sekcija (npr. početna): svaka sekcija je HTML blok koji se pomera ili briše
+            d["raspored"] = "sekcije"
+            glavno, bocno = telo, ""
+        else:
+            raise SystemExit("%s: raspored stranice nije prepoznat, ostaje HTML (za stranicu od sekcija: --sekcije)" % ime)
     blokovi = []
     for el in deca(glavno):
         if el.startswith("<!--"):
             beleske.append(el[4:-3].strip())
+            continue
+        if d.get("raspored") == "sekcije":
+            blokovi.append({"_block": "html", "kod": el})
             continue
         b = blok(el)
         if b is None and proza(el):
@@ -334,7 +344,7 @@ def pretvori(ime):
             if dodatno:
                 b["dodatno"] = dodatno
         d["bocno"].append(b)
-    if d.get("raspored") == "ceo" or not d["bocno"]:
+    if d.get("raspored") in ("ceo", "sekcije") or not d["bocno"]:
         del d["bocno"]
     put = os.path.join(KOREN, "src", "podaci", "stranice", ime + ".json")
     os.makedirs(os.path.dirname(put), exist_ok=True)
@@ -347,4 +357,5 @@ def pretvori(ime):
 
 if __name__ == "__main__":
     for ime in sys.argv[1:]:
-        pretvori(ime)
+        if not ime.startswith("--"):
+            pretvori(ime)

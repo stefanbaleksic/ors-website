@@ -21,11 +21,13 @@ mogu da se uređuju u pregledaču, kroz obrazac, bez otvaranja koda. Za to služ
 
 ## Stranice od blokova
 
-Stranice iz menija (O nama, Članstvo, Kontakt, Donacije, Podrška, Projekti, Tek ste dobili dijagnozu),
-vodiči, Posao, Svakodnevni život, Za porodicu, Materijali, Privatnost i Pristupačnost čuvaju se u
-`src/podaci/stranice/*.json` i u CMS-u su raspoređene po stavkama glavnog menija. U HTML-u su ostale
-stranice-alati i liste (početna, pretraga, dnevnik simptoma, listići, mobilna aplikacija, priprema za
-pregled, lako za čitanje) i vodiči koje prave skripte iz `alati/` (ishrana, osteoporoza, priručnik o radu).
+Početna, stranice iz menija (O nama, Članstvo, Kontakt, Donacije, Podrška, Projekti, Tek ste dobili
+dijagnozu), vodiči, Posao, Svakodnevni život, Za porodicu, Materijali, Priprema za pregled, Lako za čitanje,
+Privatnost i Pristupačnost čuvaju se u `src/podaci/stranice/*.json` i u CMS-u su raspoređene po stavkama
+glavnog menija. Na početnoj je svaka sekcija jedan HTML blok: sekcije se pomeraju i brišu, a oznake `{{…}}`
+(vesti, događaji, istaknuti događaj) popunjava build. U HTML-u su ostale stranice-alati i liste (pretraga,
+dnevnik simptoma, listići, mobilna aplikacija) i vodiči koje prave skripte iz `alati/` (ishrana,
+osteoporoza, priručnik o radu).
 
 Bolesti, lekovi, česta pitanja, prava pacijenata i rečnik su u CMS-u sa poljima za srpski i engleski.
 U fajlovima stoje kao `{"sr": …, "en": …}`; `cms_podaci.py` ih pri build-u vraća u oblik sa kojim radi build.py.
@@ -41,6 +43,19 @@ sa dugmetom, telefonom ili e-poštom). Blokovi se dodaju, brišu i pomeraju u CM
   izbor grada sa mapom, tabele). Menjajte ga pažljivo.
 - Ostale stranice su i dalje u `src/stranice/*.html`. Nova stranica u blokove: `python3 alati/u-blokove.py ime`,
   pa obrisati `src/stranice/ime.html` i dodati je u `.pages.yml`.
+
+## Članci (ceo tekst vesti)
+
+U CMS-u: **Događaji i vesti → Članci**. Svaki članak je poseban fajl (`src/podaci/clanci/<broj>.json`),
+a stranica `vest-<broj>.html` se pravi sama. Novi članak:
+
+1. „Novi“, pa upišite naslov, broj (sledeći slobodan: najveći broj u listi + 1), datum i teme.
+2. Tekst pišite u editoru; fotografije se ubacuju iz biblioteke „Slike za vesti“.
+3. Dokumenti (PDF, Word) idu u „Dokumenti za preuzimanje“ i pojavljuju se na kraju članka.
+4. Da bi se vest videla i na početnoj, dodajte karticu u **Vesti** sa linkom `vest-<broj>.html`.
+
+Stariji članci sa posebnim HTML-om (`<figure>`, `<details>`, ukupno 4) mogu pri čuvanju u editoru da izgube
+taj deo; njih je bolje menjati direktno na GitHub-u.
 
 ## Galerija
 
@@ -79,6 +94,30 @@ Uključivanje (jednom, radi vlasnik repozitorijuma i Cloudflare naloga):
    domen se dodaje u Cloudflare-u: Workers › ors-sajt › Settings › Domains & Routes.
 
 Ručno pokretanje: Actions › Objava sajta › Run workflow.
+
+### Pregled pre objave (grana „nacrt“)
+
+U CMS-u gore levo izaberite granu **nacrt** i tamo radite izmene. Svaka sačuvana izmena se za par minuta vidi
+na probnoj adresi https://ors-sajt-nacrt.stefan-b-aleksi.workers.dev/ (pretraživači je ne indeksiraju;
+„Prikaži na sajtu“ na grani nacrt vodi tamo). Kad je sve u redu, u bočnom meniju kliknite
+**Objavi nacrt na sajt**: izmene prelaze na glavnu granu i sajt se objavljuje.
+
+Grana nacrt nastaje sama pri prvoj objavi glavne grane i sama prati sajt dok u njoj nema neobjavljenih izmena.
+Izmene direktno na glavnoj grani i dalje idu odmah na sajt. Saradnici sa ograničenim pristupom vide samo
+granu nacrt i ne vide dugme za objavu (podešavanje u ors-cms, UPUTSTVO.md).
+
+### Kad objava ne uspe
+
+Ako pravljenje ili provera sajta ne prođe (najčešće neispravan link), sajt ostaje kakav je bio, a na GitHub-u
+se otvara Issue „Objava sajta nije uspela“ sa linkom ka grešci; GitHub vlasniku šalje mejl. Sledeće greške
+se dopisuju u isti Issue. Kad je popravljeno, Issue zatvorite.
+
+### Engleski prevod
+
+Rečenice koje još nemaju engleski prevod automatska objava šalje u Google Translate (najviše 150.000 znakova
+po objavi), ako je na GitHub-u dodata tajna `GOOGLE_TRANSLATE_API_KEY` (Settings › Secrets and variables ›
+Actions; ključ se pravi kako piše na vrhu `alati/prevedi.py`). Prevodi se odmah vide na sajtu, a u CMS-u
+(**Engleski prevod (pregled)**) se po stranicama ispravljaju i označavaju kao provereni.
 
 ### Ručna objava
 

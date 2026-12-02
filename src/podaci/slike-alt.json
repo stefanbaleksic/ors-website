@@ -1,287 +1,1142 @@
-{
- "posts/November2026/DISPLEJ.jpg": "Ekran na konferenciji EULAR PARE sa natpisom da je ORS virtuelni asistent osvojio prvo mesto u izboru primera dobre prakse",
- "posts/June2025/IMG_20250528_134541.jpg": "Stranica časopisa sa tekstom o ORS-u i grupnom fotografijom članova udruženja u sali",
- "posts/June2025/IMG_20250528_134432.jpg": "Stranica časopisa sa fotografijama članova ORS-a ispred zgrade i na sastanku za stolom",
- "posts/June2025/IMG_20250528_134414.jpg": "Stranica časopisa sa fotografijom predstavnice ORS-a pored plakata i spiskom pogodnosti za članove",
- "posts/March2025/20250228_115938 (1)1.jpg": "Dve osobe na ulici drže ram za fotografisanje sa porukom kampanje za retke bolesti",
- "posts/January2025/IMG_20241203_180609.jpg": "Četiri učesnice ispred ekrana sa natpisom „We are EULAR PARE Family“",
- "posts/January2025/IMG_20241129_181202.jpg": "Šest učesnica panela sedi na bini konferencije EULAR PARE",
- "posts/January2025/IMG-593e2fb5f84d06eccd8d50d1652d77a4-V.jpg": "Četiri učesnika panela na bini konferencije, iza njih prikazana prezentacija",
- "posts/October2024/viber_image_2024-10-01_00-35-58-277.jpg": "Troje ljudi se smeše, jedna osoba drži brošuru o hroničnim artritisima",
- "posts/September2024/P1180246.jpg": "Predavač za govornicom na Kongresu UReS/ORS 2024, pored platna sa prezentacijom",
- "posts/September2024/P1180259.jpg": "Predavačica za govornicom na Kongresu UReS/ORS 2024",
- "posts/September2024/P1180265.jpg": "Predavač za govornicom na Kongresu UReS/ORS 2024",
- "posts/September2024/P1180288.jpg": "Četiri učesnika okruglog stola sede za stolom na bini Kongresa UReS/ORS 2024 na Zlatiboru",
- "posts/September2024/P1180324.jpg": "Bina Kongresa UReS/ORS 2024 sa govornicom i panelistima za stolom",
- "posts/September2024/P1180343.jpg": "Pet panelista za stolom na bini Kongresa UReS/ORS 2024",
- "posts/September2024/P1180336.jpg": "Predavačica za govornicom pored slajda „Kada je indikovana primena biološke terapije“",
- "posts/September2024/P1180257.jpg": "Publika u sali prati predavanje na kongresu",
- "posts/September2024/viber_image_2024-09-23_22-20-39-498.jpg": "Velika grupa učesnika kongresa pozira na ulici ispred autobusa na Zlatiboru",
- "posts/July2024/IMG_4295.jpg": "Pet učesnica ispred panoa EULAR-a na kongresu",
- "posts/July2024/IMG_42911.jpg": "Sedam učesnika kongresa EULAR pozira zajedno u holu",
- "posts/May2024/P1170151.jpg": "Učesnice predavanja razgovaraju u učionici pre početka",
- "posts/May2024/P1170158.jpg": "Predavačica stoji pored govornice i platna u sali za predavanje",
- "posts/May2024/P1170140.jpg": "Predavačica govori publici, pored nje za stolom sedi slušateljka",
- "posts/May2024/P1170161.jpg": "Predavačica za govornicom ispod slajda „Za bolji život sa lupusom ključno je poverenje“",
- "posts/May2024/P1170113.jpg": "Brošura „Vodič za obolele od sistemskog eritemskog lupusa“ sa ljubičastim leptirima i logotipom ORS-a",
- "posts/May2024/P1170174.jpg": "Publika u sali prati predavanje o lupusu, u prvom planu kamera na stativu",
- "posts/May2024/1000014575.jpg": "Učesnici obeležavanja Svetskog dana lupusa u gradu drže roze i plave balone",
- "posts/May2024/1.jpg": "Govornica na konferenciji za novinare u Pres centru Udruženja novinara Srbije",
- "posts/May2024/2.jpg": "Učesnica konferencije za novinare za stolom sa mikrofonom, u Pres centru",
- "posts/May2024/3.jpg": "Učesnica konferencije za novinare za stolom sa mikrofonom, u Pres centru",
- "posts/May2024/4.jpg": "Učesnik konferencije za novinare za stolom sa mikrofonom, u Pres centru",
- "posts/May2024/5.jpg": "Učesnik konferencije za novinare za stolom sa mikrofonom, u Pres centru",
- "posts/May2024/6.jpg": "Učesnica konferencije za novinare za stolom sa mikrofonom, u Pres centru",
- "posts/May2024/7.jpg": "Učesnica konferencije za novinare za stolom sa mikrofonom, u Pres centru",
- "posts/May2024/8.jpg": "Učesnica konferencije za novinare za stolom sa mikrofonom, u Pres centru",
- "posts/May2024/image00005.jpeg": "Novinari i gosti u sali Pres centra prate konferenciju",
- "posts/May2024/image00001.jpeg": "Učesnici konferencije za novinare sede za dugim stolom u Pres centru",
- "posts/April2024/011.jpg": "Puna sala lekara i gostiju na svečanom skupu u Institutu za reumatologiju",
- "posts/April2024/021.jpg": "Dva govornika, jedan u belom mantilu, obraćaju se publici na skupu u Institutu za reumatologiju",
- "posts/April2024/031.jpg": "Predavačica pored platna sa slajdom „Zaključak“",
- "posts/April2024/051.jpg": "Publika prati predavanje, na platnu slajd „Kontrastna sredstva“",
- "posts/April2024/042.jpg": "Predavačica govori pored platna sa slajdom „Zaključak“",
- "posts/April2024/Humanitarni-aspekt-trke-zadovoljstva-1-1024x683.jpg": "Učesnici trke, među njima osoba u invalidskim kolicima, trče ulicom uz navijanje publike",
- "posts/March2024/IMG_20230930_120802556~2.jpg": "Predavačica za govornicom sa logotipom ORS-a na kongresu",
- "posts/March2024/DSC02081 (1).jpg": "Učesnik konferencije za novinare u Pres centru",
- "posts/March2024/FB_IMG_1710701124451.jpg": "Čestitka EULAR-a: Marija Kosanović, treće mesto za Stinovu nagradu 2024, uz njenu fotografiju i citat",
- "posts/January2024/Screenshot_20240102-124919~2.png": "Zora Radović u majici Svetskog dana artritisa na jednom od skupova udruženja",
- "posts/June2023/sklero JUN 23.jpg": "Suncokreti",
- "posts/June2023/IMG_20230607_210215.jpg": "Bele rade u travi, sa natpisom „Jun, mesec sklerodermije“",
- "posts/November2022/274215045_3307364706217962_8739872528857108038_n.jpg": "Portret uz tekst objavljen u časopisu „Moje zdravlje“",
- "posts/October2022/IMG-2ff47edf3c8710014ceea0dcb7269c3d-V1.jpg": "Grupa članica ORS-a pozira u svečanoj sali",
- "posts/October2022/IMG-43a39e2482b6b0f7b4c8b7f1b1068a9b-V.jpg": "Publika u svečanoj sali sa lusterom na obeležavanju Svetskog dana artritisa",
- "posts/October2022/IMG-a2e86a125bb2df9390bbd3fe463a86ed-V.jpg": "Gosti u prvom redu svečane sale, među njima sveštenik, na obeležavanju Svetskog dana artritisa",
- "posts/October2021/Svetski dan borbe protiv artritisa 001.jpg": "Učesnici konferencije za novinare za stolom u Pres centru, ispred njih baloni",
- "posts/October2021/Mirjana Lapccevich AV156.jpg": "Učesnica konferencije za novinare u Pres centru, za stolom sa mikrofonom",
- "posts/October2021/Mirjana Lapccevich AV155.jpg": "Učesnica konferencije za novinare u Pres centru, za stolom sa mikrofonom",
- "posts/October2021/Svetski dan borbe protiv artritisa 003.jpg": "Pogled iz publike na konferenciju za novinare u Pres centru, na ekranima prezentacija",
- "posts/October2021/Mirjana Lapccevich AV1551.jpg": "Učesnica konferencije za novinare u Pres centru, za stolom sa mikrofonom",
- "posts/October2021/Predrag Ostojich ANVAS01.jpg": "Učesnik konferencije za novinare u Pres centru, za stolom sa mikrofonom",
- "posts/October2021/Zoran Martinovic ANVAS01.jpg": "Učesnik konferencije za novinare u Pres centru, za stolom sa mikrofonom",
- "posts/October2021/Svetlana Budimccevich 02.jpg": "Učesnica konferencije za novinare u Pres centru, za stolom sa mikrofonom",
- "posts/October2021/Stana Bozzovich ANVAS02.jpg": "Učesnica konferencije za novinare u Pres centru, za stolom sa mikrofonom",
- "posts/October2021/Svetski dan borbe protiv artritisa 005.jpg": "Novinarka postavlja pitanje u mikrofon na konferenciji za novinare",
- "posts/October2021/Svetski dan borbe protiv artritisa 004.jpg": "Novinari i snimatelji sa kamerama na konferenciji za novinare, sedišta na razmaku zbog epidemije",
- "posts/May2021/ORS reumatske bolesti AV03.jpg": "Pet učesnika konferencije za novinare za stolom u Pres centru",
- "posts/May2021/ORS reumatske bolesti AV02.jpg": "Publika na konferenciji za novinare u Pres centru",
- "posts/May2021/ORS reumatske bolesti AV04.jpg": "Publika sa maskama i snimatelji na konferenciji za novinare",
- "posts/May2021/2.jpg": "Žena leži budna sa rukom na čelu, ilustracija umora i nesanice kod fibromijalgije",
- "posts/May2021/3.jpg": "Ilustracija mozga sa naglašenim zapaljenim delovima",
- "posts/May2021/1.jpg": "Termovizijski snimak leđa i vrata osobe koja se drži za bolno rame",
- "posts/May2021/2.png": "Žena leži budna sa rukom na čelu, ilustracija umora i nesanice kod fibromijalgije",
- "posts/May2021/3.png": "Ilustracija mozga sa naglašenim zapaljenim delovima",
- "posts/May2021/4.png": "Krupni plan lica dve žene, ilustracija",
- "posts/May2021/5.png": "Umorna žena drži glavu rukama",
- "posts/May2021/6.png": "Ilustracija nervne ćelije sa razgranatim vlaknima",
- "posts/May2021/7.png": "Lekar razgovara sa pacijentkinjom u ordinaciji",
- "posts/May2021/8.png": "Osoba u krevetu pokriva glavu jastukom",
- "posts/May2021/9.jpg": "Umorna žena za volanom automobila drži se za čelo",
- "posts/May2021/10.jpg": "Tri bočice sa kapsulama",
- "posts/May2021/11.jpg": "Noge u patikama u hodu po atletskoj stazi",
- "posts/May2021/12.jpg": "Sveska sa zapisanim obrocima za jedan dan, dnevnik ishrane",
- "posts/May2021/13.jpg": "Masaža ramena",
- "posts/May2021/14.jpg": "Lekar daje akupunkturu u rame pacijentkinje",
- "posts/May2021/15.jpg": "Osoba rešava ukrštene reči u avionu",
- "posts/May2021/16.jpg": "Ruka položena na koleno u položaju za meditaciju",
- "posts/May2021/17.png": "Ilustracija ljudskog tela sa naglašenim bolnim mestima, kao vatra",
- "posts/May2021/Lokacija Beograd.png": "Satelitska mapa Ade Ciganlije sa ucrtanom putanjom šetnje i mestom okupljanja",
- "posts/May2021/Nis mapa_Trg Stevana Sremca1.JPG": "Mapa centra Niša sa označenim mestom okupljanja kod spomenika Stevanu Sremcu i Kalči",
- "posts/May2021/Novi Sad mapa1.PNG": "Mapa plaže Štrand u Novom Sadu sa zaokruženim mestom okupljanja",
- "posts/March2021/pasted image 0.png": "Plakat evropske kampanje „Lica fibromijalgije“ sa uputstvom kako učestvovati",
- "images/prva-1.jpg": "Članovi podružnice Niš na sastanku za stolom, pored plakata ORS-a",
- "images/druga-1.jpg": "Predavačica se obraća članovima podružnice Niš u sali za sastanke",
- "images/DSC_0001.jpg": "Prazna bina Godišnjeg kongresa UReS/ORS 2019 u Nišu",
- "images/DSC_0002.jpg": "Predavačica za govornicom na Kongresu UReS/ORS 2019, na platnu mapa Srbije",
- "images/DSC_0007.jpg": "Puna sala na Kongresu UReS/ORS 2019 prati predavanje",
- "images/DSC_0012.jpg": "Predavanje na Kongresu UReS/ORS 2019, publika u sali",
- "images/DSC_0016.jpg": "Kongres UReS/ORS 2019 u Nišu: predavačica govori pored platna sa slajdom „Šta je lupus?“",
- "images/DSC_0027.jpg": "Kongres UReS/ORS 2019 u Nišu: predavačica za govornicom, publika sedi u sali sa posterima",
- "images/DSC_0038.jpg": "Kongres UReS/ORS 2019 u Nišu: predavač pokazuje slajd sa fotografijama",
- "images/DSC_0045.jpg": "Kongres UReS/ORS 2019 u Nišu: predavač pored platna sa prezentacijom",
- "images/DSC_0050.jpg": "Kongres UReS/ORS 2019 u Nišu: publika podiže ruke tokom vežbe za vreme predavanja",
- "images/DSC_0058.jpg": "Kongres UReS/ORS 2019 u Nišu: panoi sa programom kongresa, Oficirski dom, 20–23. septembar 2019",
- "images/DSC_0071.jpg": "Kongres UReS/ORS 2019 u Nišu: predavač govori pored platna sa tekstom",
- "images/DSC_0071-1.jpg": "Kongres UReS/ORS 2019 u Nišu: predavač za govornicom, publika u prvom planu",
- "images/DSC_0080.jpg": "Kongres UReS/ORS 2019 u Nišu: predavačica pored slajda „Uticaj terapije metotreksatom na kvalitet života“",
- "images/DSC_0086.jpg": "Kongres UReS/ORS 2019 u Nišu: predavačica za govornicom pored slajda o kvalitetu života obolelih od hroničnih artritisa",
- "images/DSC_0090.jpg": "Kongres UReS/ORS 2019 u Nišu: predavačica pored slajda „Biološki lekovi“",
- "images/DSC_0095.jpg": "Kongres UReS/ORS 2019 u Nišu: dve predavačice ispred publike u sali sa staklenim krovom",
- "images/DSC_0101.jpg": "Kongres UReS/ORS 2019 u Nišu: predavač pored slajda o lečenju bolesnika sa zapaljenskim reumatskim bolestima, Institut „Niška Banja“",
- "images/DSC_0108.jpg": "Kongres UReS/ORS 2019 u Nišu: predavač za govornicom pored slajda o biološkoj terapiji",
- "images/DSC_0115.jpg": "Kongres UReS/ORS 2019 u Nišu: predavačica na bini, na platnu tabela sa obojenim poljima",
- "images/DSC_0127.jpg": "Kongres UReS/ORS 2019 u Nišu: govornik za govornicom na bini, za stolom moderatorke",
- "images/DSC_0138.jpg": "Kongres UReS/ORS 2019 u Nišu: puna velika sala prati otvaranje",
- "images/DSC_0141.jpg": "Kongres UReS/ORS 2019 u Nišu: predavač na bini pored slajda o komunikaciji sa reumatologom",
- "images/DSC_0151.jpg": "Kongres UReS/ORS 2019 u Nišu: pitanje iz publike preko mikrofona, panelisti na bini",
- "images/DSC_0152.jpg": "Kongres UReS/ORS 2019 u Nišu: puna sala, pogled preko publike",
- "images/DSC_0156.jpg": "Kongres UReS/ORS 2019 u Nišu: publika prati predavanje, na platnu spisak tačaka",
- "images/DSC_0166.jpg": "Kongres UReS/ORS 2019 u Nišu: govornica za govornicom, moderatori za stolom na bini",
- "images/DSC_0169.jpg": "Kongres UReS/ORS 2019 u Nišu: govornik i govornica sa mikrofonom ispred publike",
- "images/DSC_0173.jpg": "Kongres UReS/ORS 2019 u Nišu: govornik za govornicom na bini",
- "images/DSC_0174.jpg": "Kongres UReS/ORS 2019 u Nišu: predavačica pored slajda „Značaj terapije osteoartritisa hondroitin sulfatom“",
- "images/DSC_0187.jpg": "Kongres UReS/ORS 2019 u Nišu: velika grupa učesnika pozira ispred Oficirskog doma",
- "images/Pozivnica-Udruzenja-roditelja-i-dece-obolele-od-RB.jpg": "Pozivnica Udruženja roditelja i dece obolele od reumatskih bolesti za druženje i šetnju do Zoološkog vrta, 12. 10. 2019.",
- "images/prva.jpg": "Konferencija EULAR PARE 2019 u Pragu: grupna fotografija svih učesnika u holu",
- "images/druga.jpg": "Konferencija EULAR PARE 2019 u Pragu: predstavnici ORS-a pored postera sa mapom Srbije",
- "images/treca.jpg": "Konferencija EULAR PARE 2019 u Pragu: predstavnici ORS-a izlažu za govornicom",
- "images/cetvrta.jpg": "Konferencija EULAR PARE 2019 u Pragu: grupa učesnika na večernjem druženju",
- "images/peta.jpg": "Konferencija EULAR PARE 2019 u Pragu: troje učesnika za stolom na večeri",
- "images/image-10.jpeg": "Konferencija za novinare kampanje „Ne odlaži, vreme je za rad“ u Pres centru, učesnici za stolom u obliku slova U",
- "images/01-1.jpg": "EULAR kongres 2019 u Madridu: velika sala, na ekranu kampanja „Time2Work“",
- "images/02-1.jpg": "EULAR kongres 2019 u Madridu: selfi predstavnika ORS-a u sali",
- "images/03.jpg": "EULAR kongres 2019 u Madridu: četvoro učesnika u izložbenom prostoru",
- "images/04.jpg": "EULAR kongres 2019 u Madridu: tri učesnice za stolom na večeri",
- "images/DSC_0619.jpg": "EULAR kongres 2019 u Madridu: predavanje, na platnu prezentacija",
- "images/DSC_0621.jpg": "EULAR kongres 2019 u Madridu: publika u sali za sesije pacijenata",
- "images/DSC_0626.jpg": "EULAR kongres 2019 u Madridu: grupa učesnika pozira ispod narandžastog zida",
- "images/DSC_0629.jpg": "EULAR kongres 2019 u Madridu: četvoro učesnika pozira zajedno",
- "images/DSC_0700.jpg": "EULAR kongres 2019 u Madridu: učesnici u majicama kampanje „Don't Delay, Connect Today“",
- "images/DSC_0719.jpg": "EULAR kongres 2019 u Madridu: predavač za govornicom pored slajda o ranoj dijagnozi",
- "images/DSC_0749.jpg": "EULAR kongres 2019 u Madridu: učesnici razgovaraju za visokim stolom pored prozora",
- "images/DSC_0775.jpg": "EULAR kongres 2019 u Madridu: učesnici u razgovoru tokom pauze",
- "images/DSC_0779.jpg": "EULAR kongres 2019 u Madridu: učesnici razgovaraju tokom pauze",
- "images/IMG_20190613_133515287_HDR.jpg": "EULAR kongres 2019 u Madridu: zid sa predstavljanjem organizacija pacijenata, deo o Srbiji i ORS-u",
- "images/IMG_20190614_160818631.jpg": "EULAR kongres 2019 u Madridu: dvoje predstavnika ispred panoa kampanje „Don't Delay, Connect Today“",
- "images/image-1.jpeg": "Podružnica Niš: članovi na sastanku za dugim stolom",
- "images/image-7.png": "Podružnica Niš: četvoro učesnika sastanka pozira zajedno",
- "images/image-2.jpeg": "Podružnica Niš: predavanje „Smanjenje doze bioloških lekova“, na platnu prezentacija",
- "images/image-3.jpeg": "Podružnica Niš: predavačica se obraća članovima za stolom",
- "images/image-4.jpeg": "Leja sa roze lalama i plavim cvećem",
- "images/image-5.jpeg": "Cvetna leja u parku banje, iza nje zgrada",
- "images/image-6.jpeg": "Četvoro učesnika pozira zajedno u prostoriji",
- "images/image-7.jpeg": "Podružnica Niš: četvoro učesnika sastanka pozira zajedno",
- "images/image-8.jpeg": "Podružnica Niš: učesnik sastanka sedi za stolom",
- "images/image-9.jpeg": "Podružnica Niš: petoro učesnika sastanka pozira zajedno",
- "images/image-1.png": "Podružnica Niš: članovi na sastanku za dugim stolom",
- "images/image-4.png": "Leja sa roze lalama i plavim cvećem",
- "images/image-2.png": "Predavanje „Smanjenje doze bioloških lekova“, na platnu prezentacija",
- "images/image.png": "Ulaz u objekat sa izlogom na kome su informacije o lečenju",
- "images/image-5.png": "Cvetna leja u parku banje, iza nje zgrada",
- "images/image-3.png": "Predavačica se obraća članovima za dugim stolom",
- "images/image-6.png": "Četvoro učesnika pozira zajedno u prostoriji",
- "images/damjanov.jpeg": "Godišnja skupština ORS-a 2019: puna sala, na platnu znak zabrane pušenja",
- "images/lapcevic.jpeg": "Godišnja skupština ORS-a 2019: članovi u sali prate izlaganje",
- "images/VIDEO.02_30_52_19.Still003.jpg": "Godišnja skupština ORS-a 2019: pogled preko pune sale",
- "images/fruits-300x200.jpg": "Razno voće: lubenica, ananas, banane, jabuke, pomorandže i jagode",
- "images/bad-food-300x169.jpg": "Brza hrana: hamburgeri, pomfrit, pica i pohovana piletina",
- "images/veggies.jpeg": "Raznobojno povrće: brokoli, šargarepa, paprika, paradajz i kupus",
- "images/strawberry.jpeg": "Jagode na drvenom stolu",
- "images/paprika-300x166.jpg": "Crvene paprike na stabljici",
- "images/d-vitamin-300x239.jpg": "Ilustracija kapsule vitamina D",
- "images/bike.jpg": "Biciklisti voze stazom kroz prirodu",
- "images/Image-1-3.jpg": "Četvoro učesnika Evropskog samita pacijenata 2018 u Beogradu na bini",
- "images/IMG-c9e348d8a63e6b2fc31e0d6a0f14d5d4-V.jpg": "Dve učesnice 4. konferencije EEOP u Beogradu, novembar 2018",
- "images/IMG-2b0d348128e3be14a6519bd0515ad4fa-V.jpg": "Četvoro učesnika 4. konferencije EEOP u Beogradu ispred logotipa skupa",
- "images/Image-1-2.jpg": "Pano sa porukama učesnika napisanim na plavim trouglovima",
- "images/rodjendan.jpg": "Čestitka ORS-a sa tortom i natpisom „Srećan nam rođendan!!!“",
- "images/Image-2_day2.jpg": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: predavačica ispred velikog platna u mračnoj sali",
- "images/Image-3_day2.jpg": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: bina kongresnog centra, na ekranu bicikl",
- "images/Image-1-1.jpg": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: dve govornice otvaraju kongres",
- "images/2-1.jpg": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: tri govornika na otvaranju kongresa",
- "images/Image-3.jpg": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: tri govornice na otvaranju kongresa",
- "images/Image-4.jpg": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: govornik i dve govornice na otvaranju kongresa",
- "images/Image-5.jpg": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: plesni par i plesači nastupaju na otvaranju",
- "images/Mapa-717x1024-sa-zastavicama-final-2.jpg": "Mapa Srbije sa označenim gradovima u kojima su održana predavanja",
- "images/aleksandra-stamenkovic.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored slajda o zapaljenskim reumatskim bolestima",
- "images/biljana-arsin.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori pored laptopa",
- "images/lapcevic-1.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica objašnjava, iza nje slajd o lekarima opšte medicine",
- "images/jeremic.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač govori u sali",
- "images/lapcevic-2.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori publici",
- "images/publika-1.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: lekari i medicinske sestre u publici",
- "images/svenda.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori pored laptopa",
- "images/publika.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: puna sala zdravstvenih radnika",
- "images/aleksandra-tomic-lucic.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori u amfiteatru",
- "images/publika1.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: publika u amfiteatru",
- "images/publika2.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: slušaoci u amfiteatru prate predavanje",
- "images/IMG_4196.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: četiri predavačice pozira ispred platna",
- "images/IMG_4128_1.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: slušaoci u sali",
- "images/WhatsApp-Image-2019-02-24-at-18.16.29.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač pored panoa kampanje",
- "images/WhatsApp-Image-2019-02-24-at-18.19.46.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica objašnjava pored panoa kampanje i platna",
- "images/WhatsApp-Image-2019-02-24-at-18.20.42.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored platna i panoa kampanje",
- "images/WhatsApp-Image-2019-02-24-at-18.21.51.jpeg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored platna sa prezentacijom",
- "images/IMG_3085.jpg": "Plakat kampanje „Ne odlaži, uoči rano“ na ulazu u Zdravstveni centar Kruševac",
- "images/lapcevic.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: puna sala, na platnu znak zabrane pušenja",
- "images/IMG_3137.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač za govornicom pored slajda „Reumatske bolesti“",
- "images/IMG_3224.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica za govornicom Zdravstvenog centra Kruševac",
- "images/IMG_3248-1.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica za govornicom, na platnu „ORS, tu smo da bismo menjali stvari“",
- "images/IMG_3103.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: slušaoci prate predavanje o zapaljenskim reumatskim bolestima",
- "images/IMG_2836.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač pored slajda o pristupu bolesniku sa reumatskim tegobama u primarnoj zaštiti",
- "images/IMG_2830-1.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: slušaoci u sali sa drvenim zidovima",
- "images/IMG_2748.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored govornice",
- "images/IMG_2753.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored govornice",
- "images/IMG_2757.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored govornice",
- "images/IMG_2689.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: slušaoci u sali",
- "images/IMG_2680.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori publici",
- "images/IMG_2688.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica stoji pored table",
- "images/IMG_2701.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica stoji pored table",
- "images/Mirjana-Šefik-Bukilica.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica za govornicom pored plakata Kongresa UReS/ORS 2018",
- "images/Mirjana-Zlatković-Švenda.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori u mikrofon",
- "images/Ivana-Nešić.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica za govornicom pored plakata Kongresa UReS/ORS 2018",
- "images/DSC_0111.jpg": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: predavačica na bini, na platnu mapa Evrope",
- "images/DSC_0117.jpg": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: predavačica sa mikrofonom ispred bine, na platnu logo kampanje „Ne odlaži, uoči rano“",
- "images/IMG_2551.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica za govornicom u Domu zdravlja Novi Sad",
- "images/IMG_2526-1.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored govornice u Domu zdravlja Novi Sad",
- "images/IMG_2535.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: četiri predavačice pored panoa kampanje",
- "images/Prof.-Dr-Jelena-Vojinovic.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored panoa kampanje",
- "images/Registration-of-the-participants.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: zdravstveni radnici i posetioci kod štanda ORS-a u holu doma zdravlja",
- "images/1-2.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: posetioci u holu pored panoa kampanje",
- "images/3-1.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori publici u učionici",
- "images/2-2.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori publici u učionici",
- "images/4-1.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica stoji ispred table",
- "images/5-1.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica stoji ispred table",
- "images/DSC_0288.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač razgovara sa publikom",
- "images/DSC_0302.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica stoji pored monitora",
- "images/DSC_0310.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored platna sa slajdom o kursu „Samopomoć“",
- "images/DSC_0270.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: puna sala slušalaca",
- "images/DSC_0181.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač pored slajda „Reuma“",
- "images/DSC_0220.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored platna sa logotipom kampanje u Institutu za reumatologiju",
- "images/Press-conference-min.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: konferencija za novinare u Pres centru, učesnici za stolom",
- "images/Prof.-Dr-Nemanja-Damjanov-min-3.jpg": "Predavanje kampanje „Ne odlaži, uoči rano“: učesnik konferencije za novinare ispred panoa kampanje",
- "images/dont-delaz.jpg": "Logo kampanje „Don't Delay, Connect Today“ sa satom",
- "images/LjiljanaJasnicBolnica-e1517944344409.jpg": "Fotografija iz života Ljiljane Jasnić: razgovor u bolničkoj sobi",
- "images/LjiljanaJasnicFakultet.png-e1517944383578.jpg": "Fotografija iz života Ljiljane Jasnić ispred Filozofskog fakulteta",
- "images/LjiljanaJasnicTeretana.jpg": "Fotografija iz života Ljiljane Jasnić: vežbanje sa loptom u teretani",
- "images/LjiljanaJasnicMladjiBrat.jpg": "Fotografija iz života Ljiljane Jasnić sa bliskom osobom",
- "images/LjiljanaJasnicStarijiBrat.jpg": "Fotografija iz života Ljiljane Jasnić: igra sa detetom kod kuće",
- "images/LjiljanaJasnicMamaIBrat.png-e1517944402539.jpg": "Fotografija iz života Ljiljane Jasnić sa detetom na stepeništu",
- "images/LjiljanaJasnicTata.png.jpg": "Fotografija iz života Ljiljane Jasnić sa članom porodice",
- "images/image1-1.jpg": "Kongres UReS/ORS 2017: predavačica i predavač za govornicom",
- "images/IMG_8666-e1506340140449.jpg": "Kongres UReS/ORS 2017: predavačica govori u mikrofon",
- "images/image2-1-e1506340106659.jpg": "Kongres UReS/ORS 2017: predavačica pored slajda o primeni oralnih citostatika",
- "images/image3-1.jpg": "Kongres UReS/ORS 2017: predavačica stoji ispred postera",
- "images/IMG_8652-e1506208310369.jpg": "Kongres UReS/ORS 2017: govornici na otvaranju kongresa",
- "images/IMG_8631.jpg": "Kongres UReS/ORS 2017: predavač pored slajda „Da li NSAIL utiču na kardiovaskularni komorbiditet?“",
- "images/IMG_8641.jpg": "Kongres UReS/ORS 2017: predavačica govori u mikrofon",
- "images/IMG_8621-e1506208287580.jpg": "Kongres UReS/ORS 2017: predavačica govori u mikrofon",
- "images/image-0-02-05-c843e1eaabbc1df3570086210f645c09944475e8d6ff259590406352f6dacd7d-V.jpg": "EULAR kongres 2017 u Madridu: veliki ekran sa natpisom „Madrid, 14–17 June, eular 2017“",
- "images/image-0-02-05-4ac3a4938c726dde9f0e9469174dd6f1bd1b13912ff4177b0d8f388952bdc290-V.jpg": "EULAR kongres 2017 u Madridu: govornik na velikom ekranu tokom otvaranja",
- "images/image-0-02-05-2060b387935a2803a30964431ad21bd6f807b4a0dfead2569e86373a5fb3ff54-V.jpg": "EULAR kongres 2017 u Madridu: dodela priznanja na bini",
- "images/image-0-02-05-860a76f1eb17d5aca6de5a025e77943d7323adb9885187bcf7b3cf5bcf0f6cae-V.jpg": "EULAR kongres 2017 u Madridu: dodela priznanja dobitnici na bini",
- "images/image-0-02-05-159875c86c41c2d68075188321b6259b842f73fd921d246ecc3cbbeb0b5d8ff3-V.jpg": "EULAR kongres 2017 u Madridu: muzički nastup na bini",
- "images/image-0-02-05-0aeda6bcac835eb42a02945c1a14f3512a69ef8da90059ca870725df248dbfc4-V.jpg": "EULAR kongres 2017 u Madridu: torta za 70. rođendan EULAR-a na velikom ekranu",
- "images/image-0-02-05-bd11b3e6aa45bd74fa99e38bd48880096d8f8cf79c71fc486048a7d84a4e8d9d-V.jpg": "EULAR kongres 2017 u Madridu: dve predstavnice ORS-a u dvorištu kongresnog centra",
- "images/fruskogorski-manastiri-037.jpg": "Izlet u Fruškogorske manastire: članovi ORS-a za stolom u restoranu",
- "images/IMG_6119.jpg": "Izlet u Fruškogorske manastire: ulaz u manastirsku portu",
- "images/IMG_6120.jpg": "Izlet u Fruškogorske manastire: krst i stepenice u zelenilu",
- "images/IMG_6122.jpg": "Izlet u Fruškogorske manastire: kameni izvor u šumi",
- "images/IMG_6123.jpg": "Izlet u Fruškogorske manastire: potok i kamenje",
- "images/SDBPL2017_5610.jpg": "Svetski dan lupusa: članice ORS-a dele letke u Knez Mihailovoj ulici",
- "images/SDBPL2017_5614.jpg": "Svetski dan lupusa: štand ORS-a „Naša misija“ i prolaznici u centru grada",
- "images/SDBPL2017_5615.jpg": "Svetski dan lupusa: članovi ORS-a pored štanda „Naša misija“",
- "images/Logo.jpg": "Logo ORS-a",
- "images/Budimpešta.jpg": "Učesnici AGORA radionice mašu u grupnoj fotografiji",
- "images/Lekovi2-e1485714383923.png": "Grafikon: biološki lekovi i datumi njihovog odobrenja",
- "images/brisel.jpg": "Velika grupa učesnika konferencije ispred zgrade Evropskog parlamenta",
- "images/IMG_4529-1.jpg": "Dve žene zajedno čitaju papire, razgovor uz podršku",
- "images/IMG_9252.jpg": "Dve žene razgovaraju za stolom u kancelariji, savetovanje",
- "posts/November2026/bSfYqUf0P1LfN1mkxRE0.jpg": "Troje učesnika na bini konferencije EULAR PARE 2026, jedan govori za govornicom",
- "posts/July2026/kyAPppPEJEwkxz5YiebF.png": "Velika grupna fotografija učesnika Globalnog foruma ispred hotela u Minhenu",
- "posts/February2026/HZILpqKnzCQrpMD3b9VN.jpg": "Četiri govornika za stolom na promociji Beogradske deklaracije, iza njih ekran sa logotipom udruženja pacijenata",
- "posts/December2025/3887eLdzBdpBi5f3vGqy.jpg": "Dve žene ispred zlatnog panoa na proslavi 60 godina Instituta za reumatologiju",
- "posts/March2025/LNXsaJisCPrD0mge5CdB.jpg": "Panelisti za stolom na obeležavanju Dana retkih bolesti, iza njih baneri kampanje",
- "posts/September2024/zwcY9G7haKHCbQuWeaui.jpg": "Govornica za govornicom na otvaranju Kongresa UReS/ORS 2024",
- "posts/July2024/PIf4AvX5Bg4OhRwUD33q.jpeg": "Predavačica za govornicom na velikoj bini kongresa EULAR 2024",
- "images/mapa-srbije-kampanja.svg": "Mapa Srbije sa označenim gradovima u kojima su održana predavanja kampanje: Subotica, Novi Sad, Beograd, Smederevo, Kragujevac, Vrnjačka Banja, Kruševac, Niš, Leskovac i Vranje",
- "posts/May2026/fibromijalgija-traka.png": "Ljubičasto-plava traka podrške osobama sa fibromijalgijom i datum 12. 5."
-}
+[
+ {
+  "slika": "/static/ors-slike/posts/November2026/DISPLEJ.jpg",
+  "opis": "Ekran na konferenciji EULAR PARE sa natpisom da je ORS virtuelni asistent osvojio prvo mesto u izboru primera dobre prakse"
+ },
+ {
+  "slika": "/static/ors-slike/posts/June2025/IMG_20250528_134541.jpg",
+  "opis": "Stranica časopisa sa tekstom o ORS-u i grupnom fotografijom članova udruženja u sali"
+ },
+ {
+  "slika": "/static/ors-slike/posts/June2025/IMG_20250528_134432.jpg",
+  "opis": "Stranica časopisa sa fotografijama članova ORS-a ispred zgrade i na sastanku za stolom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/June2025/IMG_20250528_134414.jpg",
+  "opis": "Stranica časopisa sa fotografijom predstavnice ORS-a pored plakata i spiskom pogodnosti za članove"
+ },
+ {
+  "slika": "/static/ors-slike/posts/March2025/20250228_115938 (1)1.jpg",
+  "opis": "Dve osobe na ulici drže ram za fotografisanje sa porukom kampanje za retke bolesti"
+ },
+ {
+  "slika": "/static/ors-slike/posts/January2025/IMG_20241203_180609.jpg",
+  "opis": "Četiri učesnice ispred ekrana sa natpisom „We are EULAR PARE Family“"
+ },
+ {
+  "slika": "/static/ors-slike/posts/January2025/IMG_20241129_181202.jpg",
+  "opis": "Šest učesnica panela sedi na bini konferencije EULAR PARE"
+ },
+ {
+  "slika": "/static/ors-slike/posts/January2025/IMG-593e2fb5f84d06eccd8d50d1652d77a4-V.jpg",
+  "opis": "Četiri učesnika panela na bini konferencije, iza njih prikazana prezentacija"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2024/viber_image_2024-10-01_00-35-58-277.jpg",
+  "opis": "Troje ljudi se smeše, jedna osoba drži brošuru o hroničnim artritisima"
+ },
+ {
+  "slika": "/static/ors-slike/posts/September2024/P1180246.jpg",
+  "opis": "Predavač za govornicom na Kongresu UReS/ORS 2024, pored platna sa prezentacijom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/September2024/P1180259.jpg",
+  "opis": "Predavačica za govornicom na Kongresu UReS/ORS 2024"
+ },
+ {
+  "slika": "/static/ors-slike/posts/September2024/P1180265.jpg",
+  "opis": "Predavač za govornicom na Kongresu UReS/ORS 2024"
+ },
+ {
+  "slika": "/static/ors-slike/posts/September2024/P1180288.jpg",
+  "opis": "Četiri učesnika okruglog stola sede za stolom na bini Kongresa UReS/ORS 2024 na Zlatiboru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/September2024/P1180324.jpg",
+  "opis": "Bina Kongresa UReS/ORS 2024 sa govornicom i panelistima za stolom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/September2024/P1180343.jpg",
+  "opis": "Pet panelista za stolom na bini Kongresa UReS/ORS 2024"
+ },
+ {
+  "slika": "/static/ors-slike/posts/September2024/P1180336.jpg",
+  "opis": "Predavačica za govornicom pored slajda „Kada je indikovana primena biološke terapije“"
+ },
+ {
+  "slika": "/static/ors-slike/posts/September2024/P1180257.jpg",
+  "opis": "Publika u sali prati predavanje na kongresu"
+ },
+ {
+  "slika": "/static/ors-slike/posts/September2024/viber_image_2024-09-23_22-20-39-498.jpg",
+  "opis": "Velika grupa učesnika kongresa pozira na ulici ispred autobusa na Zlatiboru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/July2024/IMG_4295.jpg",
+  "opis": "Pet učesnica ispred panoa EULAR-a na kongresu"
+ },
+ {
+  "slika": "/static/ors-slike/posts/July2024/IMG_42911.jpg",
+  "opis": "Sedam učesnika kongresa EULAR pozira zajedno u holu"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/P1170151.jpg",
+  "opis": "Učesnice predavanja razgovaraju u učionici pre početka"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/P1170158.jpg",
+  "opis": "Predavačica stoji pored govornice i platna u sali za predavanje"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/P1170140.jpg",
+  "opis": "Predavačica govori publici, pored nje za stolom sedi slušateljka"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/P1170161.jpg",
+  "opis": "Predavačica za govornicom ispod slajda „Za bolji život sa lupusom ključno je poverenje“"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/P1170113.jpg",
+  "opis": "Brošura „Vodič za obolele od sistemskog eritemskog lupusa“ sa ljubičastim leptirima i logotipom ORS-a"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/P1170174.jpg",
+  "opis": "Publika u sali prati predavanje o lupusu, u prvom planu kamera na stativu"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/1000014575.jpg",
+  "opis": "Učesnici obeležavanja Svetskog dana lupusa u gradu drže roze i plave balone"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/1.jpg",
+  "opis": "Govornica na konferenciji za novinare u Pres centru Udruženja novinara Srbije"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/2.jpg",
+  "opis": "Učesnica konferencije za novinare za stolom sa mikrofonom, u Pres centru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/3.jpg",
+  "opis": "Učesnica konferencije za novinare za stolom sa mikrofonom, u Pres centru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/4.jpg",
+  "opis": "Učesnik konferencije za novinare za stolom sa mikrofonom, u Pres centru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/5.jpg",
+  "opis": "Učesnik konferencije za novinare za stolom sa mikrofonom, u Pres centru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/6.jpg",
+  "opis": "Učesnica konferencije za novinare za stolom sa mikrofonom, u Pres centru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/7.jpg",
+  "opis": "Učesnica konferencije za novinare za stolom sa mikrofonom, u Pres centru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/8.jpg",
+  "opis": "Učesnica konferencije za novinare za stolom sa mikrofonom, u Pres centru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/image00005.jpeg",
+  "opis": "Novinari i gosti u sali Pres centra prate konferenciju"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2024/image00001.jpeg",
+  "opis": "Učesnici konferencije za novinare sede za dugim stolom u Pres centru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/April2024/011.jpg",
+  "opis": "Puna sala lekara i gostiju na svečanom skupu u Institutu za reumatologiju"
+ },
+ {
+  "slika": "/static/ors-slike/posts/April2024/021.jpg",
+  "opis": "Dva govornika, jedan u belom mantilu, obraćaju se publici na skupu u Institutu za reumatologiju"
+ },
+ {
+  "slika": "/static/ors-slike/posts/April2024/031.jpg",
+  "opis": "Predavačica pored platna sa slajdom „Zaključak“"
+ },
+ {
+  "slika": "/static/ors-slike/posts/April2024/051.jpg",
+  "opis": "Publika prati predavanje, na platnu slajd „Kontrastna sredstva“"
+ },
+ {
+  "slika": "/static/ors-slike/posts/April2024/042.jpg",
+  "opis": "Predavačica govori pored platna sa slajdom „Zaključak“"
+ },
+ {
+  "slika": "/static/ors-slike/posts/April2024/Humanitarni-aspekt-trke-zadovoljstva-1-1024x683.jpg",
+  "opis": "Učesnici trke, među njima osoba u invalidskim kolicima, trče ulicom uz navijanje publike"
+ },
+ {
+  "slika": "/static/ors-slike/posts/March2024/IMG_20230930_120802556~2.jpg",
+  "opis": "Predavačica za govornicom sa logotipom ORS-a na kongresu"
+ },
+ {
+  "slika": "/static/ors-slike/posts/March2024/DSC02081 (1).jpg",
+  "opis": "Učesnik konferencije za novinare u Pres centru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/March2024/FB_IMG_1710701124451.jpg",
+  "opis": "Čestitka EULAR-a: Marija Kosanović, treće mesto za Stinovu nagradu 2024, uz njenu fotografiju i citat"
+ },
+ {
+  "slika": "/static/ors-slike/posts/January2024/Screenshot_20240102-124919~2.png",
+  "opis": "Zora Radović u majici Svetskog dana artritisa na jednom od skupova udruženja"
+ },
+ {
+  "slika": "/static/ors-slike/posts/June2023/sklero JUN 23.jpg",
+  "opis": "Suncokreti"
+ },
+ {
+  "slika": "/static/ors-slike/posts/June2023/IMG_20230607_210215.jpg",
+  "opis": "Bele rade u travi, sa natpisom „Jun, mesec sklerodermije“"
+ },
+ {
+  "slika": "/static/ors-slike/posts/November2022/274215045_3307364706217962_8739872528857108038_n.jpg",
+  "opis": "Portret uz tekst objavljen u časopisu „Moje zdravlje“"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2022/IMG-2ff47edf3c8710014ceea0dcb7269c3d-V1.jpg",
+  "opis": "Grupa članica ORS-a pozira u svečanoj sali"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2022/IMG-43a39e2482b6b0f7b4c8b7f1b1068a9b-V.jpg",
+  "opis": "Publika u svečanoj sali sa lusterom na obeležavanju Svetskog dana artritisa"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2022/IMG-a2e86a125bb2df9390bbd3fe463a86ed-V.jpg",
+  "opis": "Gosti u prvom redu svečane sale, među njima sveštenik, na obeležavanju Svetskog dana artritisa"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2021/Svetski dan borbe protiv artritisa 001.jpg",
+  "opis": "Učesnici konferencije za novinare za stolom u Pres centru, ispred njih baloni"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2021/Mirjana Lapccevich AV156.jpg",
+  "opis": "Učesnica konferencije za novinare u Pres centru, za stolom sa mikrofonom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2021/Mirjana Lapccevich AV155.jpg",
+  "opis": "Učesnica konferencije za novinare u Pres centru, za stolom sa mikrofonom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2021/Svetski dan borbe protiv artritisa 003.jpg",
+  "opis": "Pogled iz publike na konferenciju za novinare u Pres centru, na ekranima prezentacija"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2021/Mirjana Lapccevich AV1551.jpg",
+  "opis": "Učesnica konferencije za novinare u Pres centru, za stolom sa mikrofonom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2021/Predrag Ostojich ANVAS01.jpg",
+  "opis": "Učesnik konferencije za novinare u Pres centru, za stolom sa mikrofonom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2021/Zoran Martinovic ANVAS01.jpg",
+  "opis": "Učesnik konferencije za novinare u Pres centru, za stolom sa mikrofonom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2021/Svetlana Budimccevich 02.jpg",
+  "opis": "Učesnica konferencije za novinare u Pres centru, za stolom sa mikrofonom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2021/Stana Bozzovich ANVAS02.jpg",
+  "opis": "Učesnica konferencije za novinare u Pres centru, za stolom sa mikrofonom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2021/Svetski dan borbe protiv artritisa 005.jpg",
+  "opis": "Novinarka postavlja pitanje u mikrofon na konferenciji za novinare"
+ },
+ {
+  "slika": "/static/ors-slike/posts/October2021/Svetski dan borbe protiv artritisa 004.jpg",
+  "opis": "Novinari i snimatelji sa kamerama na konferenciji za novinare, sedišta na razmaku zbog epidemije"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/ORS reumatske bolesti AV03.jpg",
+  "opis": "Pet učesnika konferencije za novinare za stolom u Pres centru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/ORS reumatske bolesti AV02.jpg",
+  "opis": "Publika na konferenciji za novinare u Pres centru"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/ORS reumatske bolesti AV04.jpg",
+  "opis": "Publika sa maskama i snimatelji na konferenciji za novinare"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/2.jpg",
+  "opis": "Žena leži budna sa rukom na čelu, ilustracija umora i nesanice kod fibromijalgije"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/3.jpg",
+  "opis": "Ilustracija mozga sa naglašenim zapaljenim delovima"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/1.jpg",
+  "opis": "Termovizijski snimak leđa i vrata osobe koja se drži za bolno rame"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/2.png",
+  "opis": "Žena leži budna sa rukom na čelu, ilustracija umora i nesanice kod fibromijalgije"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/3.png",
+  "opis": "Ilustracija mozga sa naglašenim zapaljenim delovima"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/4.png",
+  "opis": "Krupni plan lica dve žene, ilustracija"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/5.png",
+  "opis": "Umorna žena drži glavu rukama"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/6.png",
+  "opis": "Ilustracija nervne ćelije sa razgranatim vlaknima"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/7.png",
+  "opis": "Lekar razgovara sa pacijentkinjom u ordinaciji"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/8.png",
+  "opis": "Osoba u krevetu pokriva glavu jastukom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/9.jpg",
+  "opis": "Umorna žena za volanom automobila drži se za čelo"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/10.jpg",
+  "opis": "Tri bočice sa kapsulama"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/11.jpg",
+  "opis": "Noge u patikama u hodu po atletskoj stazi"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/12.jpg",
+  "opis": "Sveska sa zapisanim obrocima za jedan dan, dnevnik ishrane"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/13.jpg",
+  "opis": "Masaža ramena"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/14.jpg",
+  "opis": "Lekar daje akupunkturu u rame pacijentkinje"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/15.jpg",
+  "opis": "Osoba rešava ukrštene reči u avionu"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/16.jpg",
+  "opis": "Ruka položena na koleno u položaju za meditaciju"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/17.png",
+  "opis": "Ilustracija ljudskog tela sa naglašenim bolnim mestima, kao vatra"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/Lokacija Beograd.png",
+  "opis": "Satelitska mapa Ade Ciganlije sa ucrtanom putanjom šetnje i mestom okupljanja"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/Nis mapa_Trg Stevana Sremca1.JPG",
+  "opis": "Mapa centra Niša sa označenim mestom okupljanja kod spomenika Stevanu Sremcu i Kalči"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2021/Novi Sad mapa1.PNG",
+  "opis": "Mapa plaže Štrand u Novom Sadu sa zaokruženim mestom okupljanja"
+ },
+ {
+  "slika": "/static/ors-slike/posts/March2021/pasted image 0.png",
+  "opis": "Plakat evropske kampanje „Lica fibromijalgije“ sa uputstvom kako učestvovati"
+ },
+ {
+  "slika": "/static/ors-slike/images/prva-1.jpg",
+  "opis": "Članovi podružnice Niš na sastanku za stolom, pored plakata ORS-a"
+ },
+ {
+  "slika": "/static/ors-slike/images/druga-1.jpg",
+  "opis": "Predavačica se obraća članovima podružnice Niš u sali za sastanke"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0001.jpg",
+  "opis": "Prazna bina Godišnjeg kongresa UReS/ORS 2019 u Nišu"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0002.jpg",
+  "opis": "Predavačica za govornicom na Kongresu UReS/ORS 2019, na platnu mapa Srbije"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0007.jpg",
+  "opis": "Puna sala na Kongresu UReS/ORS 2019 prati predavanje"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0012.jpg",
+  "opis": "Predavanje na Kongresu UReS/ORS 2019, publika u sali"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0016.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavačica govori pored platna sa slajdom „Šta je lupus?“"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0027.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavačica za govornicom, publika sedi u sali sa posterima"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0038.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavač pokazuje slajd sa fotografijama"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0045.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavač pored platna sa prezentacijom"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0050.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: publika podiže ruke tokom vežbe za vreme predavanja"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0058.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: panoi sa programom kongresa, Oficirski dom, 20–23. septembar 2019"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0071.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavač govori pored platna sa tekstom"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0071-1.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavač za govornicom, publika u prvom planu"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0080.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavačica pored slajda „Uticaj terapije metotreksatom na kvalitet života“"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0086.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavačica za govornicom pored slajda o kvalitetu života obolelih od hroničnih artritisa"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0090.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavačica pored slajda „Biološki lekovi“"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0095.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: dve predavačice ispred publike u sali sa staklenim krovom"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0101.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavač pored slajda o lečenju bolesnika sa zapaljenskim reumatskim bolestima, Institut „Niška Banja“"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0108.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavač za govornicom pored slajda o biološkoj terapiji"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0115.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavačica na bini, na platnu tabela sa obojenim poljima"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0127.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: govornik za govornicom na bini, za stolom moderatorke"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0138.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: puna velika sala prati otvaranje"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0141.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavač na bini pored slajda o komunikaciji sa reumatologom"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0151.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: pitanje iz publike preko mikrofona, panelisti na bini"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0152.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: puna sala, pogled preko publike"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0156.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: publika prati predavanje, na platnu spisak tačaka"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0166.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: govornica za govornicom, moderatori za stolom na bini"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0169.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: govornik i govornica sa mikrofonom ispred publike"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0173.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: govornik za govornicom na bini"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0174.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: predavačica pored slajda „Značaj terapije osteoartritisa hondroitin sulfatom“"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0187.jpg",
+  "opis": "Kongres UReS/ORS 2019 u Nišu: velika grupa učesnika pozira ispred Oficirskog doma"
+ },
+ {
+  "slika": "/static/ors-slike/images/Pozivnica-Udruzenja-roditelja-i-dece-obolele-od-RB.jpg",
+  "opis": "Pozivnica Udruženja roditelja i dece obolele od reumatskih bolesti za druženje i šetnju do Zoološkog vrta, 12. 10. 2019."
+ },
+ {
+  "slika": "/static/ors-slike/images/prva.jpg",
+  "opis": "Konferencija EULAR PARE 2019 u Pragu: grupna fotografija svih učesnika u holu"
+ },
+ {
+  "slika": "/static/ors-slike/images/druga.jpg",
+  "opis": "Konferencija EULAR PARE 2019 u Pragu: predstavnici ORS-a pored postera sa mapom Srbije"
+ },
+ {
+  "slika": "/static/ors-slike/images/treca.jpg",
+  "opis": "Konferencija EULAR PARE 2019 u Pragu: predstavnici ORS-a izlažu za govornicom"
+ },
+ {
+  "slika": "/static/ors-slike/images/cetvrta.jpg",
+  "opis": "Konferencija EULAR PARE 2019 u Pragu: grupa učesnika na večernjem druženju"
+ },
+ {
+  "slika": "/static/ors-slike/images/peta.jpg",
+  "opis": "Konferencija EULAR PARE 2019 u Pragu: troje učesnika za stolom na večeri"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-10.jpeg",
+  "opis": "Konferencija za novinare kampanje „Ne odlaži, vreme je za rad“ u Pres centru, učesnici za stolom u obliku slova U"
+ },
+ {
+  "slika": "/static/ors-slike/images/01-1.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: velika sala, na ekranu kampanja „Time2Work“"
+ },
+ {
+  "slika": "/static/ors-slike/images/02-1.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: selfi predstavnika ORS-a u sali"
+ },
+ {
+  "slika": "/static/ors-slike/images/03.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: četvoro učesnika u izložbenom prostoru"
+ },
+ {
+  "slika": "/static/ors-slike/images/04.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: tri učesnice za stolom na večeri"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0619.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: predavanje, na platnu prezentacija"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0621.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: publika u sali za sesije pacijenata"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0626.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: grupa učesnika pozira ispod narandžastog zida"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0629.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: četvoro učesnika pozira zajedno"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0700.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: učesnici u majicama kampanje „Don't Delay, Connect Today“"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0719.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: predavač za govornicom pored slajda o ranoj dijagnozi"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0749.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: učesnici razgovaraju za visokim stolom pored prozora"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0775.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: učesnici u razgovoru tokom pauze"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0779.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: učesnici razgovaraju tokom pauze"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_20190613_133515287_HDR.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: zid sa predstavljanjem organizacija pacijenata, deo o Srbiji i ORS-u"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_20190614_160818631.jpg",
+  "opis": "EULAR kongres 2019 u Madridu: dvoje predstavnika ispred panoa kampanje „Don't Delay, Connect Today“"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-1.jpeg",
+  "opis": "Podružnica Niš: članovi na sastanku za dugim stolom"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-7.png",
+  "opis": "Podružnica Niš: četvoro učesnika sastanka pozira zajedno"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-2.jpeg",
+  "opis": "Podružnica Niš: predavanje „Smanjenje doze bioloških lekova“, na platnu prezentacija"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-3.jpeg",
+  "opis": "Podružnica Niš: predavačica se obraća članovima za stolom"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-4.jpeg",
+  "opis": "Leja sa roze lalama i plavim cvećem"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-5.jpeg",
+  "opis": "Cvetna leja u parku banje, iza nje zgrada"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-6.jpeg",
+  "opis": "Četvoro učesnika pozira zajedno u prostoriji"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-7.jpeg",
+  "opis": "Podružnica Niš: četvoro učesnika sastanka pozira zajedno"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-8.jpeg",
+  "opis": "Podružnica Niš: učesnik sastanka sedi za stolom"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-9.jpeg",
+  "opis": "Podružnica Niš: petoro učesnika sastanka pozira zajedno"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-1.png",
+  "opis": "Podružnica Niš: članovi na sastanku za dugim stolom"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-4.png",
+  "opis": "Leja sa roze lalama i plavim cvećem"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-2.png",
+  "opis": "Predavanje „Smanjenje doze bioloških lekova“, na platnu prezentacija"
+ },
+ {
+  "slika": "/static/ors-slike/images/image.png",
+  "opis": "Ulaz u objekat sa izlogom na kome su informacije o lečenju"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-5.png",
+  "opis": "Cvetna leja u parku banje, iza nje zgrada"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-3.png",
+  "opis": "Predavačica se obraća članovima za dugim stolom"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-6.png",
+  "opis": "Četvoro učesnika pozira zajedno u prostoriji"
+ },
+ {
+  "slika": "/static/ors-slike/images/damjanov.jpeg",
+  "opis": "Godišnja skupština ORS-a 2019: puna sala, na platnu znak zabrane pušenja"
+ },
+ {
+  "slika": "/static/ors-slike/images/lapcevic.jpeg",
+  "opis": "Godišnja skupština ORS-a 2019: članovi u sali prate izlaganje"
+ },
+ {
+  "slika": "/static/ors-slike/images/VIDEO.02_30_52_19.Still003.jpg",
+  "opis": "Godišnja skupština ORS-a 2019: pogled preko pune sale"
+ },
+ {
+  "slika": "/static/ors-slike/images/fruits-300x200.jpg",
+  "opis": "Razno voće: lubenica, ananas, banane, jabuke, pomorandže i jagode"
+ },
+ {
+  "slika": "/static/ors-slike/images/bad-food-300x169.jpg",
+  "opis": "Brza hrana: hamburgeri, pomfrit, pica i pohovana piletina"
+ },
+ {
+  "slika": "/static/ors-slike/images/veggies.jpeg",
+  "opis": "Raznobojno povrće: brokoli, šargarepa, paprika, paradajz i kupus"
+ },
+ {
+  "slika": "/static/ors-slike/images/strawberry.jpeg",
+  "opis": "Jagode na drvenom stolu"
+ },
+ {
+  "slika": "/static/ors-slike/images/paprika-300x166.jpg",
+  "opis": "Crvene paprike na stabljici"
+ },
+ {
+  "slika": "/static/ors-slike/images/d-vitamin-300x239.jpg",
+  "opis": "Ilustracija kapsule vitamina D"
+ },
+ {
+  "slika": "/static/ors-slike/images/bike.jpg",
+  "opis": "Biciklisti voze stazom kroz prirodu"
+ },
+ {
+  "slika": "/static/ors-slike/images/Image-1-3.jpg",
+  "opis": "Četvoro učesnika Evropskog samita pacijenata 2018 u Beogradu na bini"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG-c9e348d8a63e6b2fc31e0d6a0f14d5d4-V.jpg",
+  "opis": "Dve učesnice 4. konferencije EEOP u Beogradu, novembar 2018"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG-2b0d348128e3be14a6519bd0515ad4fa-V.jpg",
+  "opis": "Četvoro učesnika 4. konferencije EEOP u Beogradu ispred logotipa skupa"
+ },
+ {
+  "slika": "/static/ors-slike/images/Image-1-2.jpg",
+  "opis": "Pano sa porukama učesnika napisanim na plavim trouglovima"
+ },
+ {
+  "slika": "/static/ors-slike/images/rodjendan.jpg",
+  "opis": "Čestitka ORS-a sa tortom i natpisom „Srećan nam rođendan!!!“"
+ },
+ {
+  "slika": "/static/ors-slike/images/Image-2_day2.jpg",
+  "opis": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: predavačica ispred velikog platna u mračnoj sali"
+ },
+ {
+  "slika": "/static/ors-slike/images/Image-3_day2.jpg",
+  "opis": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: bina kongresnog centra, na ekranu bicikl"
+ },
+ {
+  "slika": "/static/ors-slike/images/Image-1-1.jpg",
+  "opis": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: dve govornice otvaraju kongres"
+ },
+ {
+  "slika": "/static/ors-slike/images/2-1.jpg",
+  "opis": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: tri govornika na otvaranju kongresa"
+ },
+ {
+  "slika": "/static/ors-slike/images/Image-3.jpg",
+  "opis": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: tri govornice na otvaranju kongresa"
+ },
+ {
+  "slika": "/static/ors-slike/images/Image-4.jpg",
+  "opis": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: govornik i dve govornice na otvaranju kongresa"
+ },
+ {
+  "slika": "/static/ors-slike/images/Image-5.jpg",
+  "opis": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: plesni par i plesači nastupaju na otvaranju"
+ },
+ {
+  "slika": "/static/ors-slike/images/Mapa-717x1024-sa-zastavicama-final-2.jpg",
+  "opis": "Mapa Srbije sa označenim gradovima u kojima su održana predavanja"
+ },
+ {
+  "slika": "/static/ors-slike/images/aleksandra-stamenkovic.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored slajda o zapaljenskim reumatskim bolestima"
+ },
+ {
+  "slika": "/static/ors-slike/images/biljana-arsin.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori pored laptopa"
+ },
+ {
+  "slika": "/static/ors-slike/images/lapcevic-1.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica objašnjava, iza nje slajd o lekarima opšte medicine"
+ },
+ {
+  "slika": "/static/ors-slike/images/jeremic.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač govori u sali"
+ },
+ {
+  "slika": "/static/ors-slike/images/lapcevic-2.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori publici"
+ },
+ {
+  "slika": "/static/ors-slike/images/publika-1.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: lekari i medicinske sestre u publici"
+ },
+ {
+  "slika": "/static/ors-slike/images/svenda.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori pored laptopa"
+ },
+ {
+  "slika": "/static/ors-slike/images/publika.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: puna sala zdravstvenih radnika"
+ },
+ {
+  "slika": "/static/ors-slike/images/aleksandra-tomic-lucic.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori u amfiteatru"
+ },
+ {
+  "slika": "/static/ors-slike/images/publika1.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: publika u amfiteatru"
+ },
+ {
+  "slika": "/static/ors-slike/images/publika2.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: slušaoci u amfiteatru prate predavanje"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_4196.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: četiri predavačice pozira ispred platna"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_4128_1.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: slušaoci u sali"
+ },
+ {
+  "slika": "/static/ors-slike/images/WhatsApp-Image-2019-02-24-at-18.16.29.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač pored panoa kampanje"
+ },
+ {
+  "slika": "/static/ors-slike/images/WhatsApp-Image-2019-02-24-at-18.19.46.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica objašnjava pored panoa kampanje i platna"
+ },
+ {
+  "slika": "/static/ors-slike/images/WhatsApp-Image-2019-02-24-at-18.20.42.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored platna i panoa kampanje"
+ },
+ {
+  "slika": "/static/ors-slike/images/WhatsApp-Image-2019-02-24-at-18.21.51.jpeg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored platna sa prezentacijom"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_3085.jpg",
+  "opis": "Plakat kampanje „Ne odlaži, uoči rano“ na ulazu u Zdravstveni centar Kruševac"
+ },
+ {
+  "slika": "/static/ors-slike/images/lapcevic.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: puna sala, na platnu znak zabrane pušenja"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_3137.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač za govornicom pored slajda „Reumatske bolesti“"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_3224.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica za govornicom Zdravstvenog centra Kruševac"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_3248-1.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica za govornicom, na platnu „ORS, tu smo da bismo menjali stvari“"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_3103.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: slušaoci prate predavanje o zapaljenskim reumatskim bolestima"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2836.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač pored slajda o pristupu bolesniku sa reumatskim tegobama u primarnoj zaštiti"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2830-1.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: slušaoci u sali sa drvenim zidovima"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2748.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored govornice"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2753.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored govornice"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2757.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored govornice"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2689.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: slušaoci u sali"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2680.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori publici"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2688.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica stoji pored table"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2701.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica stoji pored table"
+ },
+ {
+  "slika": "/static/ors-slike/images/Mirjana-Šefik-Bukilica.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica za govornicom pored plakata Kongresa UReS/ORS 2018"
+ },
+ {
+  "slika": "/static/ors-slike/images/Mirjana-Zlatković-Švenda.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori u mikrofon"
+ },
+ {
+  "slika": "/static/ors-slike/images/Ivana-Nešić.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica za govornicom pored plakata Kongresa UReS/ORS 2018"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0111.jpg",
+  "opis": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: predavačica na bini, na platnu mapa Evrope"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0117.jpg",
+  "opis": "Kongres UReS/ORS 2018 u Vrnjačkoj Banji: predavačica sa mikrofonom ispred bine, na platnu logo kampanje „Ne odlaži, uoči rano“"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2551.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica za govornicom u Domu zdravlja Novi Sad"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2526-1.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored govornice u Domu zdravlja Novi Sad"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_2535.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: četiri predavačice pored panoa kampanje"
+ },
+ {
+  "slika": "/static/ors-slike/images/Prof.-Dr-Jelena-Vojinovic.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored panoa kampanje"
+ },
+ {
+  "slika": "/static/ors-slike/images/Registration-of-the-participants.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: zdravstveni radnici i posetioci kod štanda ORS-a u holu doma zdravlja"
+ },
+ {
+  "slika": "/static/ors-slike/images/1-2.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: posetioci u holu pored panoa kampanje"
+ },
+ {
+  "slika": "/static/ors-slike/images/3-1.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori publici u učionici"
+ },
+ {
+  "slika": "/static/ors-slike/images/2-2.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica govori publici u učionici"
+ },
+ {
+  "slika": "/static/ors-slike/images/4-1.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica stoji ispred table"
+ },
+ {
+  "slika": "/static/ors-slike/images/5-1.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica stoji ispred table"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0288.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač razgovara sa publikom"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0302.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica stoji pored monitora"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0310.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored platna sa slajdom o kursu „Samopomoć“"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0270.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: puna sala slušalaca"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0181.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavač pored slajda „Reuma“"
+ },
+ {
+  "slika": "/static/ors-slike/images/DSC_0220.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: predavačica pored platna sa logotipom kampanje u Institutu za reumatologiju"
+ },
+ {
+  "slika": "/static/ors-slike/images/Press-conference-min.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: konferencija za novinare u Pres centru, učesnici za stolom"
+ },
+ {
+  "slika": "/static/ors-slike/images/Prof.-Dr-Nemanja-Damjanov-min-3.jpg",
+  "opis": "Predavanje kampanje „Ne odlaži, uoči rano“: učesnik konferencije za novinare ispred panoa kampanje"
+ },
+ {
+  "slika": "/static/ors-slike/images/dont-delaz.jpg",
+  "opis": "Logo kampanje „Don't Delay, Connect Today“ sa satom"
+ },
+ {
+  "slika": "/static/ors-slike/images/LjiljanaJasnicBolnica-e1517944344409.jpg",
+  "opis": "Fotografija iz života Ljiljane Jasnić: razgovor u bolničkoj sobi"
+ },
+ {
+  "slika": "/static/ors-slike/images/LjiljanaJasnicFakultet.png-e1517944383578.jpg",
+  "opis": "Fotografija iz života Ljiljane Jasnić ispred Filozofskog fakulteta"
+ },
+ {
+  "slika": "/static/ors-slike/images/LjiljanaJasnicTeretana.jpg",
+  "opis": "Fotografija iz života Ljiljane Jasnić: vežbanje sa loptom u teretani"
+ },
+ {
+  "slika": "/static/ors-slike/images/LjiljanaJasnicMladjiBrat.jpg",
+  "opis": "Fotografija iz života Ljiljane Jasnić sa bliskom osobom"
+ },
+ {
+  "slika": "/static/ors-slike/images/LjiljanaJasnicStarijiBrat.jpg",
+  "opis": "Fotografija iz života Ljiljane Jasnić: igra sa detetom kod kuće"
+ },
+ {
+  "slika": "/static/ors-slike/images/LjiljanaJasnicMamaIBrat.png-e1517944402539.jpg",
+  "opis": "Fotografija iz života Ljiljane Jasnić sa detetom na stepeništu"
+ },
+ {
+  "slika": "/static/ors-slike/images/LjiljanaJasnicTata.png.jpg",
+  "opis": "Fotografija iz života Ljiljane Jasnić sa članom porodice"
+ },
+ {
+  "slika": "/static/ors-slike/images/image1-1.jpg",
+  "opis": "Kongres UReS/ORS 2017: predavačica i predavač za govornicom"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_8666-e1506340140449.jpg",
+  "opis": "Kongres UReS/ORS 2017: predavačica govori u mikrofon"
+ },
+ {
+  "slika": "/static/ors-slike/images/image2-1-e1506340106659.jpg",
+  "opis": "Kongres UReS/ORS 2017: predavačica pored slajda o primeni oralnih citostatika"
+ },
+ {
+  "slika": "/static/ors-slike/images/image3-1.jpg",
+  "opis": "Kongres UReS/ORS 2017: predavačica stoji ispred postera"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_8652-e1506208310369.jpg",
+  "opis": "Kongres UReS/ORS 2017: govornici na otvaranju kongresa"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_8631.jpg",
+  "opis": "Kongres UReS/ORS 2017: predavač pored slajda „Da li NSAIL utiču na kardiovaskularni komorbiditet?“"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_8641.jpg",
+  "opis": "Kongres UReS/ORS 2017: predavačica govori u mikrofon"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_8621-e1506208287580.jpg",
+  "opis": "Kongres UReS/ORS 2017: predavačica govori u mikrofon"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-0-02-05-c843e1eaabbc1df3570086210f645c09944475e8d6ff259590406352f6dacd7d-V.jpg",
+  "opis": "EULAR kongres 2017 u Madridu: veliki ekran sa natpisom „Madrid, 14–17 June, eular 2017“"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-0-02-05-4ac3a4938c726dde9f0e9469174dd6f1bd1b13912ff4177b0d8f388952bdc290-V.jpg",
+  "opis": "EULAR kongres 2017 u Madridu: govornik na velikom ekranu tokom otvaranja"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-0-02-05-2060b387935a2803a30964431ad21bd6f807b4a0dfead2569e86373a5fb3ff54-V.jpg",
+  "opis": "EULAR kongres 2017 u Madridu: dodela priznanja na bini"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-0-02-05-860a76f1eb17d5aca6de5a025e77943d7323adb9885187bcf7b3cf5bcf0f6cae-V.jpg",
+  "opis": "EULAR kongres 2017 u Madridu: dodela priznanja dobitnici na bini"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-0-02-05-159875c86c41c2d68075188321b6259b842f73fd921d246ecc3cbbeb0b5d8ff3-V.jpg",
+  "opis": "EULAR kongres 2017 u Madridu: muzički nastup na bini"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-0-02-05-0aeda6bcac835eb42a02945c1a14f3512a69ef8da90059ca870725df248dbfc4-V.jpg",
+  "opis": "EULAR kongres 2017 u Madridu: torta za 70. rođendan EULAR-a na velikom ekranu"
+ },
+ {
+  "slika": "/static/ors-slike/images/image-0-02-05-bd11b3e6aa45bd74fa99e38bd48880096d8f8cf79c71fc486048a7d84a4e8d9d-V.jpg",
+  "opis": "EULAR kongres 2017 u Madridu: dve predstavnice ORS-a u dvorištu kongresnog centra"
+ },
+ {
+  "slika": "/static/ors-slike/images/fruskogorski-manastiri-037.jpg",
+  "opis": "Izlet u Fruškogorske manastire: članovi ORS-a za stolom u restoranu"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_6119.jpg",
+  "opis": "Izlet u Fruškogorske manastire: ulaz u manastirsku portu"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_6120.jpg",
+  "opis": "Izlet u Fruškogorske manastire: krst i stepenice u zelenilu"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_6122.jpg",
+  "opis": "Izlet u Fruškogorske manastire: kameni izvor u šumi"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_6123.jpg",
+  "opis": "Izlet u Fruškogorske manastire: potok i kamenje"
+ },
+ {
+  "slika": "/static/ors-slike/images/SDBPL2017_5610.jpg",
+  "opis": "Svetski dan lupusa: članice ORS-a dele letke u Knez Mihailovoj ulici"
+ },
+ {
+  "slika": "/static/ors-slike/images/SDBPL2017_5614.jpg",
+  "opis": "Svetski dan lupusa: štand ORS-a „Naša misija“ i prolaznici u centru grada"
+ },
+ {
+  "slika": "/static/ors-slike/images/SDBPL2017_5615.jpg",
+  "opis": "Svetski dan lupusa: članovi ORS-a pored štanda „Naša misija“"
+ },
+ {
+  "slika": "/static/ors-slike/images/Logo.jpg",
+  "opis": "Logo ORS-a"
+ },
+ {
+  "slika": "/static/ors-slike/images/Budimpešta.jpg",
+  "opis": "Učesnici AGORA radionice mašu u grupnoj fotografiji"
+ },
+ {
+  "slika": "/static/ors-slike/images/Lekovi2-e1485714383923.png",
+  "opis": "Grafikon: biološki lekovi i datumi njihovog odobrenja"
+ },
+ {
+  "slika": "/static/ors-slike/images/brisel.jpg",
+  "opis": "Velika grupa učesnika konferencije ispred zgrade Evropskog parlamenta"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_4529-1.jpg",
+  "opis": "Dve žene zajedno čitaju papire, razgovor uz podršku"
+ },
+ {
+  "slika": "/static/ors-slike/images/IMG_9252.jpg",
+  "opis": "Dve žene razgovaraju za stolom u kancelariji, savetovanje"
+ },
+ {
+  "slika": "/static/ors-slike/posts/November2026/bSfYqUf0P1LfN1mkxRE0.jpg",
+  "opis": "Troje učesnika na bini konferencije EULAR PARE 2026, jedan govori za govornicom"
+ },
+ {
+  "slika": "/static/ors-slike/posts/July2026/kyAPppPEJEwkxz5YiebF.png",
+  "opis": "Velika grupna fotografija učesnika Globalnog foruma ispred hotela u Minhenu"
+ },
+ {
+  "slika": "/static/ors-slike/posts/February2026/HZILpqKnzCQrpMD3b9VN.jpg",
+  "opis": "Četiri govornika za stolom na promociji Beogradske deklaracije, iza njih ekran sa logotipom udruženja pacijenata"
+ },
+ {
+  "slika": "/static/ors-slike/posts/December2025/3887eLdzBdpBi5f3vGqy.jpg",
+  "opis": "Dve žene ispred zlatnog panoa na proslavi 60 godina Instituta za reumatologiju"
+ },
+ {
+  "slika": "/static/ors-slike/posts/March2025/LNXsaJisCPrD0mge5CdB.jpg",
+  "opis": "Panelisti za stolom na obeležavanju Dana retkih bolesti, iza njih baneri kampanje"
+ },
+ {
+  "slika": "/static/ors-slike/posts/September2024/zwcY9G7haKHCbQuWeaui.jpg",
+  "opis": "Govornica za govornicom na otvaranju Kongresa UReS/ORS 2024"
+ },
+ {
+  "slika": "/static/ors-slike/posts/July2024/PIf4AvX5Bg4OhRwUD33q.jpeg",
+  "opis": "Predavačica za govornicom na velikoj bini kongresa EULAR 2024"
+ },
+ {
+  "slika": "/static/ors-slike/images/mapa-srbije-kampanja.svg",
+  "opis": "Mapa Srbije sa označenim gradovima u kojima su održana predavanja kampanje: Subotica, Novi Sad, Beograd, Smederevo, Kragujevac, Vrnjačka Banja, Kruševac, Niš, Leskovac i Vranje"
+ },
+ {
+  "slika": "/static/ors-slike/posts/May2026/fibromijalgija-traka.png",
+  "opis": "Ljubičasto-plava traka podrške osobama sa fibromijalgijom i datum 12. 5."
+ }
+]

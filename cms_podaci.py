@@ -56,18 +56,44 @@ def _primeni(sema, podaci, f):
     return out
 
 
+# Opisi fotografija (alt): u fajlu lista [{"slika": "/static/ors-slike/…", "opis": …}] da bi se u CMS-u
+# fotografija birala iz biblioteke; build radi sa rečnikom {putanja unutar ors-slike/: opis}.
+_SLIKA_PREFIKS = "/static/ors-slike/"
+
+
+def _alt_iz(podaci):
+    if isinstance(podaci, dict):
+        return podaci
+    out = {}
+    for x in podaci:
+        if x.get("slika") and x.get("opis"):
+            put = x["slika"]
+            out[put[len(_SLIKA_PREFIKS):] if put.startswith(_SLIKA_PREFIKS) else put.lstrip("/")] = x["opis"]
+    return out
+
+
+def _alt_u(podaci):
+    if isinstance(podaci, list):
+        return podaci
+    return [{"slika": _SLIKA_PREFIKS + k, "opis": v} for k, v in podaci.items()]
+
+
 def iz_cms(ime, podaci):
+    if ime == "slike-alt.json":
+        return _alt_iz(podaci)
     return _primeni(SEMA[ime], podaci, _iz) if ime in SEMA else podaci
 
 
 def u_cms(ime, podaci):
+    if ime == "slike-alt.json":
+        return _alt_u(podaci)
     return _primeni(SEMA[ime], podaci, _u) if ime in SEMA else podaci
 
 
 if __name__ == "__main__":  # jednokratno: python3 cms_podaci.py  (prebacuje fajlove u oblik za CMS)
     import json, os
     koren = os.path.join(os.path.dirname(os.path.abspath(__file__)), "src", "podaci")
-    for ime in SEMA:
+    for ime in list(SEMA) + ["slike-alt.json"]:
         put = os.path.join(koren, ime)
         stari = json.load(open(put, encoding="utf-8"))
         novi = u_cms(ime, stari)

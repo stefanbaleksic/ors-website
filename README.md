@@ -72,11 +72,11 @@ Bilo koji statički hosting radi: Netlify, Cloudflare Pages, GitHub Pages ili po
 ## Arhiva vesti (sve sa starog sajta)
 
 - Sav sadržaj starog sajta prenet je 25. 11. 2026: 426 tekstova (2015–2026), 119 dokumenata i stalne stranice.
-- Tekstovi su u `src/podaci/arhiva.json`. **Novu vest dodajte na vrh tog fajla** (polja: id, naslov, datum u obliku 2026-12-01, teme, slika, izvod, html). Za id uzmite sledeći slobodan broj.
+- Tekstovi su u `src/podaci/clanci/<id>.json`, jedan fajl po članku (polja: id, naslov, datum u obliku 2026-12-01, teme, slika, izvod, html, dokumenti). Najlakše se dodaju u CMS-u (Događaji i vesti → Članci); redosled je po datumu.
 - Svaki tekst dobija svoju stranicu `vest-ID.html`; teme su na `tema-*.html`, a sve zajedno na `arhiva.html` (sa pretragom).
 - Istaknute vesti na početnoj su i dalje u `vesti.json`; link `https://www.ors.rs/vesti/ID` se automatski pretvara u novu stranicu.
 - `dist/.htaccess` preusmerava stare adrese (`/vesti/832/...`, `/stranica/...`, `/kategorija/...`) na nove, da linkovi sa Fejsbuka i iz Gugla nastave da rade (Apache server).
-- `alati/uvoz_arhive.py` je jednokratni uvoz; ne pokrećite ga ponovo, jer bi pregazio ručne izmene u arhiva.json. Sirovi izvoz je u `alati/`.
+- `alati/uvoz_arhive.py` je jednokratni uvoz; ne pokrećite ga ponovo, jer bi pregazio ručne izmene u člancima. Sirovi izvoz je u `alati/`.
 
 ## Prikaz: tamni režim, font za disleksiju, veći tekst
 Meni „Aa Prikaz“ u gornjoj traci ima tri prekidača. Izbor se pamti u pregledaču (localStorage).
@@ -104,7 +104,7 @@ Ključ se ne upisuje u fajlove. Prevod se može ručno ispraviti direktno u `en.
 - Tekstove o bolestima treba da pregleda lekar (polje `pregledao` u `bolesti.json`).
 - Logo u zaglavlju je vektorska rekonstrukcija originala. Ako postoji originalni vektorski fajl, zamenite ga.
 - Brošure, dokumenti i slike iz arhive i dalje se učitavaju sa ors.rs/storage/. Pre gašenja starog sajta pokrenite `sh preuzmi-slike.sh --fajlovi` (sve se kopira u static/) ili zadržite folder storage/ na serveru.
-- 7 starih tekstova imalo je galerije ili slike ugrađene direktno u tekst; one nisu prenete (tekst to navodi). Spisak: polje `slike_na_starom_sajtu` u arhiva.json.
+- 7 starih tekstova imalo je galerije ili slike ugrađene direktno u tekst; one nisu prenete (tekst to navodi). Spisak: polje `slike_na_starom_sajtu` u člancima.
 - Na starom sajtu stranica Vežbe navodi Tai-Chi utorkom i četvrtkom 17.30–18.30 i jogu pon/sre/pet 17.30–18.30, a vesti iz 2024. druge termine. Proveriti koji važe.
 
 ## Pristupačnost (provereno 25. 11. 2026)

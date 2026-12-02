@@ -1,0 +1,84 @@
+{
+  "naslov": "ORS lako za čitanje",
+  "meni": "podrska",
+  "opis": "Najvažnije o udruženju ORS, reumatskim bolestima i pomoći, napisano kratkim i jednostavnim rečenicama.",
+  "uvod": "Ovde je najvažnije napisano kratko i jednostavno. Jedna misao, jedan red.",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    }
+  ],
+  "klasa": "lako-citanje",
+  "bocno_sidebar": true,
+  "beleska": "NACRT 26. 11. 2026: čeka proveru helpera (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Šta je ORS",
+      "nivo": "2",
+      "id": "ors",
+      "u_sadrzaju": "Šta je ORS"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>ORS je udruženje ljudi koji imaju reumatsku bolest.</li>\n      <li>U udruženju su i njihove porodice i prijatelji.</li>\n      <li>ORS pomaže ljudima da bolje žive sa bolešću.</li>\n      <li>ORS ne naplaćuje savete i razgovor.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je reumatska bolest",
+      "nivo": "2",
+      "id": "bolest",
+      "u_sadrzaju": "Šta je reumatska bolest"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Reumatska bolest napada zglobove, kosti ili mišiće.</li>\n      <li>Neke reumatske bolesti napadaju i kožu, bubrege ili pluća.</li>\n      <li>Bolest može da boli, da otekne zglob ili da budete jako umorni.</li>\n      <li>Bolest najčešće traje dugo, ali može dobro da se leči.</li>\n      <li>Bolest ne može da se prenese na drugu osobu.</li>\n    </ul>\n<p><a href=\"bolesti.html\">Pročitajte o svakoj bolesti</a></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lečenje",
+      "nivo": "2",
+      "id": "lecenje",
+      "u_sadrzaju": "Lečenje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Lečenje vodi lekar reumatolog.</li>\n      <li>Lekove pijte tačno kako je lekar rekao.</li>\n      <li>Ne prekidajte lek sami, ni kada vam je bolje.</li>\n      <li>Kretanje i vežbe pomažu zglobovima.</li>\n      <li>Zapišite pitanja pre pregleda kod lekara.</li>\n    </ul>\n<p><a href=\"priprema-za-pregled.html\">Lista za pregled kod lekara</a></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kome da se javite",
+      "nivo": "2",
+      "id": "pomoc",
+      "u_sadrzaju": "Kome da se javite"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Helper je osoba koja i sama ima reumatsku bolest.</li>\n      <li>Helper vas sasluša i kaže vam gde možete da dobijete pomoć.</li>\n      <li>Pozovite helpera: <a class=\"tel\" href=\"tel:+381603344692\" data-notr>060 33 44 692</a></li>\n      <li>Možete i da pišete: <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a></li>\n      <li>Ako vam je jako loše, zovite hitnu pomoć: <a class=\"tel\" href=\"tel:194\" data-notr>194</a></li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako da postanete član",
+      "nivo": "2",
+      "id": "clan",
+      "u_sadrzaju": "Kako da postanete član"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Članarina je 1.000 dinara za godinu dana.</li>\n      <li>Član dobija pomoć, druženje, predavanja i vežbe.</li>\n      <li>Na stranici „Postanite član“ piše kako se plaća.</li>\n    </ul>\n<p><a href=\"clanstvo.html\">Postanite član</a></p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Tekst je i dalje težak?",
+      "tekst": "<p>U meniju „Prikaz“ možete uključiti veća slova i font za disleksiju, a dugme „Čitaj naglas“ čita tekst glasom.</p>"
+    }
+  ]
+}

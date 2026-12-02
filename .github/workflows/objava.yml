@@ -1,28 +1,35 @@
 # Automatska objava: posle svake izmene u repozitorijumu (npr. vest sačuvana u Pages CMS-u)
 # sajt se ponovo pravi, proveravaju se linkovi i, kad je objava uključena, šalje se na Cloudflare.
 # Uputstvo za uključivanje: CMS.md, deo „Automatska objava“.
+# Grana „nacrt“ se objavljuje na probnu adresu (Worker ors-sajt-nacrt, bez indeksiranja), a na pravi sajt
+# ide dugmetom „Objavi nacrt na sajt“ u CMS-u (objavi-nacrt.yml). Vidi CMS.md, „Pregled pre objave“.
 name: Objava sajta
 
 on:
   push:
-    branches: [main]
+    branches: [main, nacrt]
     paths-ignore:
       - "**.md"
   workflow_dispatch:
 
 concurrency:
-  group: objava
+  group: objava-${{ github.ref_name }}
   cancel-in-progress: true
 
 permissions:
-  contents: read
+  contents: write   # grana nacrt i mašinski prevodi (koraci „Nacrt prati sajt“ i „Mašinski prevod“)
+  issues: write     # obaveštenje kad objava ne uspe
 
 jobs:
   objava:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    env:
+      PREVOD_KLJUC: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -48,16 +55,67 @@ jobs:
       - name: Pravljenje sajta
         run: python3 build.py
 
+      # Nove rečenice bez engleskog prevoda prevodi Google Translate (ako postoji tajna GOOGLE_TRANSLATE_API_KEY),
+      # najviše 150.000 znakova po objavi (besplatno je 500.000 mesečno). Prevodi idu u src/prevodi/pregled/
+      # i pregledaju se u CMS-u (Engleski prevod). Sajt se zatim pravi ponovo.
+      - name: Mašinski prevod na engleski
+        if: ${{ github.ref_name == 'main' && env.PREVOD_KLJUC != '' }}
+        env:
+          GOOGLE_TRANSLATE_API_KEY: ${{ env.PREVOD_KLJUC }}
+        run: |
+          python3 alati/prevedi.py --najvise 150000
+          if [ -n "$(git status --porcelain src/prevodi/pregled)" ]; then
+            git config user.name "ORS CMS"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add src/prevodi/pregled
+            git commit -m "Mašinski prevod na engleski (čeka pregled u CMS-u)"
+            git push origin HEAD:main || echo "::warning::Prevod nije sačuvan (grana se u međuvremenu promenila); biće ponovo sledeći put."
+            python3 build.py
+          fi
+
       - name: Provera linkova
         run: python3 alati/provera.py
 
       - name: Objava na Cloudflare
-        if: ${{ vars.OBJAVA_UKLJUCENA == 'da' }}
+        if: ${{ vars.OBJAVA_UKLJUCENA == 'da' && github.ref_name == 'main' }}
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: npx --yes wrangler@4 deploy --config objava/wrangler.jsonc
 
+      - name: Objava nacrta na probnu adresu
+        if: ${{ vars.OBJAVA_UKLJUCENA == 'da' && github.ref_name == 'nacrt' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > dist/robots.txt
+          npx --yes wrangler@4 deploy --config objava/wrangler.jsonc --name ors-sajt-nacrt
+
+      # Ako u nacrtu nema neobjavljenih izmena, nacrt se pomera na isto stanje kao sajt (samo „fast-forward“).
+      # Grana nacrt se pravi sama pri prvoj objavi.
+      - name: Nacrt prati sajt
+        if: ${{ github.ref_name == 'main' }}
+        run: git push origin HEAD:refs/heads/nacrt || echo "::notice::Nacrt ima neobjavljene izmene, ostaje kakav jeste."
+
       - name: Napomena
         if: ${{ vars.OBJAVA_UKLJUCENA != 'da' }}
         run: echo "::notice::Sajt je napravljen i proveren. Objava na Cloudflare nije uključena (promenljiva OBJAVA_UKLJUCENA)."
+
+      # GitHub ne šalje mejl kad objavu pokrene CMS (izmenu čuva aplikacija, ne osoba), pa se otvara
+      # „Issue“: vlasnik repozitorijuma dobija mejl. Sledeće greške se dopisuju u isti Issue dok se ne zatvori.
+      - name: Obaveštenje kad objava ne uspe
+        if: ${{ failure() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ADRESA: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          GRANA: ${{ github.ref_name }}
+        run: |
+          TEKST="Objava (grana $GRANA) nije uspela. Šta je pošlo naopako vidi se ovde: $ADRESA (otvorite korak označen crvenim X). Najčešće je to neispravan link: popravite ga u CMS-u i sačuvajte, objava se pokreće sama. Sajt je ostao kakav je bio pre ove izmene."
+          BROJ=$(gh issue list --state open --label objava --json number -q '.[0].number' 2>/dev/null || true)
+          if [ -n "$BROJ" ]; then
+            gh issue comment "$BROJ" --body "$TEKST"
+          else
+            gh label create objava --color D93F0B --description "Objava sajta nije uspela" 2>/dev/null || true
+            gh issue create --title "Objava sajta nije uspela" --label objava --body "$TEKST"
+          fi
