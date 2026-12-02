@@ -104,6 +104,19 @@ Grana nacrt nastaje sama pri prvoj objavi glavne grane i sama prati sajt dok u n
 Izmene direktno na glavnoj grani i dalje idu odmah na sajt. Saradnici sa ograničenim pristupom vide samo
 granu nacrt i ne vide dugme za objavu (podešavanje u ors-cms, UPUTSTVO.md).
 
+### Kad objava ne uspe
+
+Ako pravljenje ili provera sajta ne prođe (najčešće neispravan link), sajt ostaje kakav je bio, a na GitHub-u
+se otvara Issue „Objava sajta nije uspela“ sa linkom ka grešci; GitHub vlasniku šalje mejl. Sledeće greške
+se dopisuju u isti Issue. Kad je popravljeno, Issue zatvorite.
+
+### Engleski prevod
+
+Rečenice koje još nemaju engleski prevod automatska objava šalje u Google Translate (najviše 150.000 znakova
+po objavi), ako je na GitHub-u dodata tajna `GOOGLE_TRANSLATE_API_KEY` (Settings › Secrets and variables ›
+Actions; ključ se pravi kako piše na vrhu `alati/prevedi.py`). Prevodi se odmah vide na sajtu, a u CMS-u
+(**Engleski prevod (pregled)**) se po stranicama ispravljaju i označavaju kao provereni.
+
 ### Ručna objava
 
     python3 build.py

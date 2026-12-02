@@ -11,10 +11,13 @@ Ključ se pravi u Google Cloud konzoli: APIs & Services › Credentials › Crea
 uz uključen "Cloud Translation API". Prvih 500.000 znakova mesečno je besplatno.
 
 Opcije:
-  --probno     prevede samo prvih 20 segmenata, da proverite ključ i kvalitet
-  --koliko     samo ispiše koliko znakova čeka prevod (ništa ne šalje)
+  --probno          prevede samo prvih 20 segmenata, da proverite ključ i kvalitet
+  --koliko          samo ispiše koliko znakova čeka prevod (ništa ne šalje)
+  --najvise N       prevede najviše N znakova (ostatak sledeći put); automatska objava koristi 150000
 
-Ručne ispravke prevoda unesite direktno u src/prevodi/en.json; skripta ih ne dira.
+Novi prevodi idu u src/prevodi/pregled/<stranica>.json, jedan fajl po stranici. U CMS-u
+(Engleski prevod) se pregledaju, ispravljaju i označavaju kao provereni; build ih koristi odmah.
+Stari, već provereni prevodi su u src/prevodi/en.json; skripta ih ne dira.
 """
 import html, json, os, re, sys, time, urllib.request, urllib.parse
 
@@ -22,6 +25,12 @@ KOREN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RECNIK = os.path.join(KOREN, "src", "prevodi", "en.json")
 NEDOSTAJE = os.path.join(KOREN, "src", "prevodi", "en-nedostaje.json")
 URL = "https://translation.googleapis.com/language/translate/v2"
+PREGLED = os.path.join(KOREN, "src", "prevodi", "pregled")
+
+
+def ucitaj_pregled(ime):
+    put = os.path.join(PREGLED, ime)
+    return json.load(open(put, encoding="utf-8")) if os.path.exists(put) else {"stranica": "", "segmenti": []}
 
 
 def zastiti(t):
@@ -52,9 +61,12 @@ def prevedi_paket(segmenti, kljuc):
 def main():
     if not os.path.exists(NEDOSTAJE):
         raise SystemExit("Prvo pokrenite: python3 build.py")
-    nedostaje = list(json.load(open(NEDOSTAJE, encoding="utf-8")))
+    stranice = json.load(open(NEDOSTAJE, encoding="utf-8"))   # segment -> stranica
     recnik = json.load(open(RECNIK, encoding="utf-8")) if os.path.exists(RECNIK) else {}
-    nedostaje = [k for k in nedostaje if k not in recnik]
+    for f in os.listdir(PREGLED) if os.path.isdir(PREGLED) else []:
+        if f.endswith(".json"):
+            recnik.update({x["sr"]: x["en"] for x in ucitaj_pregled(f)["segmenti"] if x.get("en")})
+    nedostaje = [k for k in stranice if k not in recnik]
     znakova = sum(len(k) for k in nedostaje)
     print("Čeka prevod: %d segmenata, %d znakova." % (len(nedostaje), znakova))
     if "--koliko" in sys.argv or not nedostaje:
@@ -64,15 +76,30 @@ def main():
         raise SystemExit("Nedostaje GOOGLE_TRANSLATE_API_KEY (vidi uputstvo na vrhu ove skripte).")
     if "--probno" in sys.argv:
         nedostaje = nedostaje[:20]
+    if "--najvise" in sys.argv:
+        granica, zbir, izbor = int(sys.argv[sys.argv.index("--najvise") + 1]), 0, []
+        for k in nedostaje:
+            if zbir + len(k) > granica:
+                break
+            izbor.append(k); zbir += len(k)
+        nedostaje = izbor
     paket, duzina, gotovo = [], 0, 0
     def posalji():
         nonlocal paket, duzina, gotovo
+        po_stranici = {}
         for k, t in zip(paket, prevedi_paket(paket, kljuc)):
-            recnik[k] = t
+            po_stranici.setdefault(stranice[k], []).append({"sr": k, "en": t, "proveren": False})
+        for stranica, novi in po_stranici.items():   # čuva posle svakog paketa
+            ime = os.path.splitext(stranica.replace("/", "-"))[0] + ".json"
+            d = ucitaj_pregled(ime)
+            d["stranica"] = stranica
+            d["segmenti"] += novi
+            os.makedirs(PREGLED, exist_ok=True)
+            with open(os.path.join(PREGLED, ime), "w", encoding="utf-8") as f:
+                json.dump(d, f, ensure_ascii=False, indent=1)
+                f.write("\n")
         gotovo += len(paket)
         paket, duzina = [], 0
-        with open(RECNIK, "w", encoding="utf-8") as f:  # čuva posle svakog paketa
-            json.dump(recnik, f, ensure_ascii=False, indent=1)
         print("  prevedeno %d / %d" % (gotovo, len(nedostaje)))
     for k in nedostaje:
         if paket and (len(paket) >= 100 or duzina + len(k) > 25000):

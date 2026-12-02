@@ -868,6 +868,30 @@ content:
           - { name: istaknuta, type: string, hidden: true }
           - { name: dubina, type: number, hidden: true }
 
+  # Engleski prevod: mašinski prevodi (alati/prevedi.py, automatska objava) čekaju pregled, jedan fajl po stranici.
+  - name: prevod-en
+    label: Engleski prevod (pregled)
+    type: collection
+    path: src/prevodi/pregled
+    format: json
+    subfolders: false
+    operations: { create: false, rename: false }
+    view:
+      fields: [stranica]
+      primary: stranica
+      sort: [stranica]
+      search: [stranica]
+    fields:
+      - { name: stranica, label: Stranica, type: string, readonly: true }
+      - name: segmenti
+        label: Rečenice (srpski original i engleski prevod)
+        type: object
+        list: true
+        fields:
+          - { name: sr, label: Srpski (original), type: text, readonly: true }
+          - { name: en, label: Engleski, type: text }
+          - { name: proveren, label: Prevod je proveren, type: boolean }
+
   - name: meni-projekti
     label: Projekti
     type: group
