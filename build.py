@@ -40,6 +40,9 @@ SAJT_URL = "https://www.ors.rs"
 CF_ANALITIKA_TOKEN = ""
 # Google Analytics 4 (npr. "G-XXXXXXXXXX"). Učitava se TEK posle pristanka posetioca (Consent Mode v2, podrazumevano "denied").
 GA_ID = ""
+# Prijava za članstvo stiže u CMS (Prijave sa sajta) umesto da se priprema mejl. Pre uključivanja ispraviti
+# pasus o prijavi u Privatnosti (predlog teksta: CMS.md, „Prijave sa sajta“). Prazno = kao do sada (mejl).
+OBRASCI_URL = ""   # npr. "https://ors-cms.stefanbaleksic.com/api/plugins/ors-obrasci/prijava"
 # Traka za pristanak se prikazuje kad postoji GA_ID; True je prikazuje i bez njega (za probni sajt).
 PRIKAZI_KOLACICE = True
 
@@ -538,7 +541,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
   </div>
 </div></footer>
 {KOL_TRAKA if (GA_ID or PRIKAZI_KOLACICE) else ''}<a class="poziv-helper" data-ors-poziv href="tel:+381603344692" aria-label="Pozovite helpera: 060 33 44 692">{OCTICONS["telefon24"]}</a>
-<script src="{root}static/js/site.js?v={VERZIJA['js']}" defer{(' data-ga="%s"' % GA_ID) if GA_ID else ''}></script>
+<script src="{root}static/js/site.js?v={VERZIJA['js']}" defer{(' data-ga="%s"' % GA_ID) if GA_ID else ''}{(' data-obrasci="%s"' % OBRASCI_URL) if OBRASCI_URL else ''}></script>
 {('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "%s"}\' data-notr></script>' % CF_ANALITIKA_TOKEN) if CF_ANALITIKA_TOKEN else ''}
 </body>
 </html>
@@ -2156,7 +2159,7 @@ def csp():
     sha = base64.b64encode(hashlib.sha256(TEMA_SKRIPTA.encode("utf-8")).digest()).decode()
     return ("default-src 'self'; script-src 'self' 'sha256-%s' https://static.cloudflareinsights.com https://www.googletagmanager.com; "
             "style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; "
-            "connect-src 'self' https://cloudflareinsights.com https://*.workers.dev https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; "
+            "connect-src 'self' https://cloudflareinsights.com https://*.workers.dev https://ors-cms.stefanbaleksic.com https://cms.ors.rs https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; "
             "frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'self'; "
             "form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests") % sha
 

@@ -59,6 +59,20 @@ a stranica `vest-<broj>.html` se pravi sama. Novi članak:
 Stariji članci sa posebnim HTML-om (`<figure>`, `<details>`, ukupno 4) mogu pri čuvanju u editoru da izgube
 taj deo; njih je bolje menjati direktno na GitHub-u.
 
+## Prijave sa sajta
+
+Prijava za članstvo može da stiže u CMS (**Prijave sa sajta**, vidi je samo vlasnik), umesto da se samo
+pripremi mejl. Uključuje se u `build.py`: `OBRASCI_URL = "https://ors-cms.stefanbaleksic.com/api/plugins/ors-obrasci/prijava"`.
+Ako slanje ne uspe, obrazac kao i do sada pripremi mejl. Obaveštenje o novoj prijavi mejlom: ors-cms, UPUTSTVO.md.
+
+**Pre uključivanja** treba ispraviti pasus u Privatnosti (sada piše da sajt ne čuva podatke o članovima).
+Predlog teksta:
+
+> Prijava za članstvo poslata preko sajta čuva se u sistemu za uređivanje sajta udruženja (Cloudflare), dostupna je
+> samo ovlašćenim licima u udruženju i briše se čim se podaci upišu u evidenciju članova, a najkasnije posle 12 meseci.
+> Dijagnozu upisujete samo ako želite. Pristanak za obradu dijagnoze možete povući u svakom trenutku porukom na
+> udruzenje@ors.rs.
+
 ## Galerija
 
 U CMS-u: **Događaji i vesti → Galerija**. Novi događaj:
