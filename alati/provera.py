@@ -24,6 +24,8 @@ def linkovi():
     greske, ids = [], {}
     strane = []
     for d, _, fajlovi in os.walk(DIST):
+        if os.path.relpath(d, DIST).split(os.sep)[0] == "bilten":   # mejlovi: pune adrese i oznaka za odjavu
+            continue
         for f in fajlovi:
             if f.endswith(".html"):
                 strane.append(os.path.join(d, f))

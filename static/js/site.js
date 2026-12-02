@@ -532,10 +532,14 @@ var orsPretraga = (function () {
   });
 })();
 
-/* Prijava za članstvo: proveri polja i pripremi poruku u programu za e-poštu (sajt ništa ne čuva) */
+/* Prijava za članstvo: proveri polja, pa je pošalji u CMS udruženja (ako je uključeno, data-obrasci na site.js)
+   ili pripremi poruku u programu za e-poštu */
 (function () {
   var f = document.querySelector('[data-prijava]');
   if (!f) return;
+  var skr = document.querySelector('script[data-obrasci]');
+  var OBRASCI = skr ? skr.getAttribute('data-obrasci') : '';
+  var ucitano = Date.now();
   function $(id) { return document.getElementById(id); }
   function oznaci(polje, greska, los) {
     if (polje) { if (los) polje.setAttribute('aria-invalid', 'true'); else polje.removeAttribute('aria-invalid'); }
@@ -575,6 +579,31 @@ var orsPretraga = (function () {
     redovi.push('', sag.parentNode.querySelector('label').textContent.replace(/\*/g, '').trim() + ' ✓');
     var tekst = redovi.join('\n');
     var st = f.querySelector('.obrazac-status');
+    if (OBRASCI && window.fetch) {
+      var telo = new URLSearchParams();
+      telo.append('_vrsta', 'clanstvo'); telo.append('_pocetak', String(ucitano)); telo.append('_web', '');
+      telo.append('_stranica', location.pathname);
+      f.querySelectorAll('.polje-red').forEach(function (r) {
+        var p = r.querySelector('input, select, textarea'), l = r.querySelector('label');
+        if (!p || !l) return;
+        var ime = l.textContent.replace(/\*/g, '').trim();
+        if (p.type === 'checkbox') { if (p.checked) telo.append('Saglasnost', 'Da'); return; }
+        if (p.value.trim()) telo.append(ime, p.value.trim());
+      });
+      var b = f.querySelector('button[type="submit"]'); b.disabled = true;
+      fetch(OBRASCI, { method: 'POST', body: telo }).then(function (o) { return o.ok ? o.json() : { ok: false }; }).then(function (o) {
+        if (!o.ok) throw new Error();
+        var gotovo = document.createElement('div');
+        gotovo.className = 'obrazac-status'; gotovo.setAttribute('role', 'status'); gotovo.tabIndex = -1;
+        gotovo.innerHTML = '<p><strong>Prijava je poslata.</strong> Javićemo vam se uskoro. Ne zaboravite da potvrdu o uplati članarine pošaljete na <a href="mailto:helper.bg@ors.rs">helper.bg@ors.rs</a>.</p>';
+        f.replaceWith(gotovo); gotovo.focus();
+      }).catch(function () {
+        b.disabled = false;
+        st.querySelector('[data-prijava-tekst]').value = tekst; st.hidden = false;
+        location.href = 'mailto:helper.bg@ors.rs?subject=' + encodeURIComponent(document.getElementById('prijava').textContent.trim()) + '&body=' + encodeURIComponent(tekst);
+      });
+      return;
+    }
     st.querySelector('[data-prijava-tekst]').value = tekst;
     st.hidden = false;
     location.href = 'mailto:helper.bg@ors.rs?subject=' + encodeURIComponent(document.getElementById('prijava').textContent.trim()) + '&body=' + encodeURIComponent(tekst);

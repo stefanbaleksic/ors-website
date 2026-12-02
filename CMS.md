@@ -49,13 +49,45 @@ sa dugmetom, telefonom ili e-poštom). Blokovi se dodaju, brišu i pomeraju u CM
 U CMS-u: **Događaji i vesti → Članci**. Svaki članak je poseban fajl (`src/podaci/clanci/<broj>.json`),
 a stranica `vest-<broj>.html` se pravi sama. Novi članak:
 
-1. „Novi“, pa upišite naslov, broj (sledeći slobodan: najveći broj u listi + 1), datum i teme.
+1. „Novi“, pa upišite naslov i teme. Datum je unapred današnji; **budući datum znači zakazanu objavu**
+   (vest se pojavi na sajtu tog dana posle ponoći, a na probnoj adresi odmah). Broj članka se dodeljuje sam pri objavi.
 2. Tekst pišite u editoru; fotografije se ubacuju iz biblioteke „Slike za vesti“.
 3. Dokumenti (PDF, Word) idu u „Dokumenti za preuzimanje“ i pojavljuju se na kraju članka.
-4. Da bi se vest videla i na početnoj, dodajte karticu u **Vesti** sa linkom `vest-<broj>.html`.
+4. Da bi se vest videla i na početnoj, uključite **Istakni na početnoj** (kartica se pravi sama, ispred
+   kartica iz odeljka Vesti).
 
 Stariji članci sa posebnim HTML-om (`<figure>`, `<details>`, ukupno 4) mogu pri čuvanju u editoru da izgube
 taj deo; njih je bolje menjati direktno na GitHub-u.
+
+## Prijave sa sajta
+
+Prijava za članstvo može da stiže u CMS (**Prijave sa sajta**, vidi je samo vlasnik), umesto da se samo
+pripremi mejl. Uključuje se u `build.py`: `OBRASCI_URL = "https://ors-cms.stefanbaleksic.com/api/plugins/ors-obrasci/prijava"`.
+Ako slanje ne uspe, obrazac kao i do sada pripremi mejl. Obaveštenje o novoj prijavi mejlom: ors-cms, UPUTSTVO.md.
+
+**Pre uključivanja** treba ispraviti pasus u Privatnosti (sada piše da sajt ne čuva podatke o članovima).
+Predlog teksta:
+
+> Prijava za članstvo poslata preko sajta čuva se u sistemu za uređivanje sajta udruženja (Cloudflare), dostupna je
+> samo ovlašćenim licima u udruženju i briše se čim se podaci upišu u evidenciju članova, a najkasnije posle 12 meseci.
+> Dijagnozu upisujete samo ako želite. Pristanak za obradu dijagnoze možete povući u svakom trenutku porukom na
+> udruzenje@ors.rs.
+
+## Bilten (HTML mejl za članove)
+
+Za svaki članak iz poslednjih 13 meseci sajt pri objavi napravi gotov HTML mejl u ORS šablonu
+(`src/sabloni/bilten.html`): naslov, izvod, glavna slika, ceo tekst i dugme „Pročitajte na sajtu“.
+
+1. U CMS-u otvorite članak, u meniju „⋯“ izaberite **Bilten (HTML mejl)**. Otvara se
+   `…/bilten/vest-<broj>.html` (za nacrt na probnoj adresi, za objavljen članak na sajtu).
+2. Proverite izgled, pa sačuvajte stranicu (Cmd+S, „Web Page, HTML Only“) ili kopirajte izvorni kod.
+3. Ubacite HTML u alat kojim šaljete (Brevo, Mailchimp, MailerLite…). Oznaka `{{UNSUBSCRIBE_URL}}`
+   u podnožju je za link za odjavu: većina alata je sama menja; ako Vaš koristi drugu oznaku,
+   zamenite je pre slanja. Ako šaljete iz običnog mejla, uklonite red sa odjavom.
+
+Slike u mejlu su JPEG (Outlook ne prikazuje WebP) i vuku se sa sajta, pa članak mora biti objavljen
+pre slanja. Adresa sajta u mejlu je `BILTEN_ADRESA` u `build.py`; promenite je kad sajt pređe na ors.rs.
+Folder `bilten/` je zabranjen pretraživačima (robots.txt).
 
 ## Galerija
 
