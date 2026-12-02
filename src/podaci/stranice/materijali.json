@@ -1,0 +1,196 @@
+{
+  "naslov": "Brošure i materijali",
+  "meni": "bolesti",
+  "opis": "Besplatne brošure i priručnici ORS-a: bolesti, lekovi, ishrana, vežbe i rad sa reumatskom bolešću.",
+  "uvod": "Besplatni materijali za pacijente i porodice. Možete ih preuzeti, odštampati i poneti lekaru.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    }
+  ],
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Bolesti",
+      "nivo": "2"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Vodič o osteoporozi</a> · <a href=\"vodic-osteoporoza.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Brosura-o-osteoporozi.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Lupus: brošura za pacijente</a> · <a href=\"vodic-lupus.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Lupus%20brosura%20za%20web.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Osteoartroza</a> · <a href=\"vodic-osteoartroza.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Osteoartroza.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Praćenje bolesnika sa zapaljenskim reumatskim bolestima</a> · <a href=\"vodic-pracenje.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Pra%C4%87enje-reumatskih-bolesnika-sa-zapaljenskim-reumatskim-bolestima.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Test rizika za osteoporozu za jedan minut",
+          "link": "https://www.ors.rs/storage/files/1.minute.risk_.test-SRP.pdf",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lečenje i lekovi",
+      "nivo": "2"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Razumevanje pristupa „lečenje do cilja“ (T2T)</a> · <a href=\"vodic-t2t.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Brosura-Razumevanje-T2T-final-boldirano.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Metotreksat: brošura</a> · <a href=\"vodic-metotreksat.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Brosura%20MTX%20Sandoz.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Metotreksat: primena injekcijom",
+          "link": "https://www.ors.rs/storage/files/MTX-parenteralna-primena.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Biološki lekovi",
+          "link": "https://www.ors.rs/storage/files/Bioloski_lekovi.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Biosimilari",
+          "link": "https://www.ors.rs/storage/files/BIOSIMILARI.pdf",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Ishrana i vežbe",
+      "nivo": "2"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Priručnik ORS: ishrana</a> · <a href=\"vodic-ishrana.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Priru%C4%8Dnik%20ORS%20-%20ishrana.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Ishrana i artritis",
+          "link": "https://www.ors.rs/storage/files/Jagoda%20Jorga%20-%20Ishrana%20i%20artritis.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Artritis traži vežbanje (letak)</a> · <a href=\"vezbe-za-zglobove.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Letak_Artritis_trazi_vezbanje.pdf",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Rad i zapošljavanje",
+      "nivo": "2",
+      "id": "posao"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Za one koji rade kada im je otkrivena bolest</a> · <a href=\"posao-prirucnik.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Prirucnik-za-ljude-sa-reum.-bolestima-koji-rade-kada-im-je-otkrivena-bolest.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Za povratak na posao posle rehabilitacije</a> · <a href=\"posao-povratak.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Prirucnik-za-ljude-sa-reum.bolestima-koji-se-ponovo-zaposljavju-posle-rehabilitacije.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Za mlade koji prvi put traže posao</a> · <a href=\"posao-mladi.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Prirucnik-za-mlade-ljude-koji-prvi-put-traze-posao.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Radna sposobnost obolelih od hroničnih zapaljenskih reumatskih bolesti",
+          "link": "https://www.ors.rs/storage/files/Radna-sposobnost-obolelih-od-hroni%C4%8Dnih-zapaljenskih-reumatskih-bolesti.pdf",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Za štampu",
+      "nivo": "2",
+      "id": "za-stampu"
+    },
+    {
+      "_block": "html",
+      "kod": "<ul class=\"fajlovi\">\n      <li><a href=\"priprema-za-pregled.html\">Pripremite se za pregled: lista za popunjavanje pre pregleda kod reumatologa</a></li>\n      <li><a href=\"dnevnik-simptoma.html\">Dnevnik simptoma: tabela za jednu nedelju, za praćenje između dva pregleda</a></li>\n      <li><a href=\"mobilna-aplikacija.html\">Mobilna aplikacija Dnevnik simptoma (u pripremi)</a></li>\n      <li><a href=\"listici.html\">Listići za čekaonice: jedna strana po bolesti, sa QR kodom</a></li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zagovaranje",
+      "nivo": "2"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Beogradska deklaracija",
+          "link": "https://www.ors.rs/storage/files/Beogradska%20deklaracija.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Briselska deklaracija",
+          "link": "https://www.ors.rs/storage/files/Briselska-deklaracija-finalno.pdf",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Svi dokumenti",
+      "nivo": "2",
+      "razmak": true,
+      "id": "svi-dokumenti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Kompletna biblioteka sa starog sajta: brošure, priručnici, izveštaji, prezentacije i obrasci.</p>"
+    },
+    {
+      "_block": "html",
+      "kod": "{{FAJLOVI}}"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Treba vam štampana brošura?",
+      "dugme_boja": "rezeda",
+      "dugme_link": "kontakt.html",
+      "dugme_tekst": "Kontakti",
+      "tekst": "<p>Štampane brošure možete dobiti kod helpera na Institutu za reumatologiju i u podružnicama.</p>"
+    }
+  ]
+}

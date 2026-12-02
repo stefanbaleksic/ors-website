@@ -218,7 +218,8 @@ def okvir(b):
     if b.get("dugme_tekst"):
         delovi.append('<a class="dugme dugme-%s dugme-mali" href="%s">%s</a>' % (b.get("dugme_boja") or "roze", b.get("dugme_link") or "", b["dugme_tekst"]))
     boja = b.get("boja") or ""
-    return '<div class="%s">\n      %s\n    </div>' % (_klase("okvir", "okvir-" + boja if boja and boja != "obican" else ""), "\n      ".join(delovi))
+    # bez razmaka između delova: build.py prepoznaje okvir „… u PDF-u“ i dodaje mu naslovnu stranu
+    return '<div class="%s">%s</div>' % (_klase("okvir", "okvir-" + boja if boja and boja != "obican" else ""), "".join(delovi))
 
 
 def telo_stranice(d):
@@ -228,10 +229,11 @@ def telo_stranice(d):
         return '<div class="wrap" style="padding-top:36px;padding-bottom:64px">\n  %s\n</div>' % glavno.replace("\n    ", "\n  ")
     bocno = []
     for b in d.get("bocno", []):
-        bocno.append(sadrzaj_stranice(b, blokovi) if b.get("_block") == "sadrzaj" else okvir(b))
+        vrsta = b.get("_block")
+        bocno.append(sadrzaj_stranice(b, blokovi) if vrsta == "sadrzaj" else html_blok(b) if vrsta == "html" else okvir(b))
     article = '<article class="tekst"%s>' % (' style="max-width:none"' if d.get("siroko") else "")
-    return ('<div class="wrap sadrzaj-raspored">\n  %s\n    %s\n  </article>\n  <aside class="bocno">\n    %s\n  </aside>\n</div>'
-            % (article, glavno, "\n    ".join(bocno)))
+    aside = ('\n  <aside class="bocno%s">\n    %s\n  </aside>' % (" sidebar" if d.get("bocno_sidebar") else "", "\n    ".join(bocno))) if bocno else ""
+    return ('<div class="wrap sadrzaj-raspored">\n  %s\n    %s\n  </article>%s\n</div>' % (article, glavno, aside))
 
 
 META_POLJA = ("naslov", "meni", "mrvice", "opis", "uvod", "noindex")

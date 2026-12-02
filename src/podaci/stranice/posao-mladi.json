@@ -1,0 +1,221 @@
+{
+  "naslov": "Prvi posao za mlade sa reumatskom bolešću",
+  "meni": "podrska",
+  "opis": "Priručnik za mlade sa reumatskim bolestima koji prvi put traže posao: kako tražiti posao, kako napisati CV i propratno pismo, preporuke, da li reći za bolest i šta kada bolest bukne.",
+  "uvod": "Tekst ORS-ovog „Priručnika za mlade ljude sa reumatskim bolestima koji se prvi put zapošljavaju“, prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    },
+    {
+      "tekst": "Svakodnevni život",
+      "link": "svakodnevni-zivot.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p><strong>Pre čitanja:</strong> priručnik je zasnovan na EULAR-ovom materijalu „Pobednički putevi do posla“ i napisan je pre više godina. Tekst je ovde blago skraćen, a delovi koji su isti kao u priručniku <a href=\"posao-povratak.html\">Povratak na posao posle rehabilitacije</a> nalaze se tamo. Zakoni i kontakti su se možda promenili. Ceo priručnik, sa primerom CV-a i propratnog pisma, možete <a href=\"#pdf-naslov\">preuzeti kao PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Uvod",
+      "nivo": "2",
+      "id": "uvod"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Prelazak iz škole ili sa fakulteta u svet rada izazov je za svakoga, a za mlade sa reumatskom bolešću možda i stresniji. Neki od vas su već radili honorarno, volontirali ili imali praksu, a za druge će sve ovo biti novo. Priručnik pomaže da se zaposlite, bilo na puno ili skraćeno radno vreme, honorarno ili kao volonteri.</p>\n<p>Na prvi pogled saveti deluju kao da su za kancelarijske poslove, ali većina važi i za fizičke poslove. Mnogim ljudima sa reumatskim bolestima lakše je da rade honorarno ili za sebe, jer to daje više fleksibilnosti. U tom slučaju o klijentima razmišljajte kao o poslodavcima, a o ljudima sa kojima radite kao o kolegama.</p>\n<p>Priručnik vam pomaže da se pripremite za konkurisanje i skreće pažnju na ono o čemu treba razmisliti kada dobijete prvi posao, na primer kako da odgovorite na pitanja o zdravlju.</p>\n<p>Delovi koji su zajednički sa priručnikom za povratak na posao:</p>\n<ul>\n      <li><a href=\"posao-povratak.html#vestine\">Spisak veština i kvalifikacija</a>. Za mlade se računaju i diploma škole, jezici, zanati, testovi znanja i posebne uloge u školi ili na fakultetu: kapiten tima, rad na školskom listu, organizovanje događaja. Imate verovatno i veštine kojih niste svesni: dobro radite pod pritiskom, motivisani ste, poštujete rokove, ne bojite se da tražite pomoć, brzo učite.</li>\n      <li><a href=\"posao-povratak.html#poslodavci\">Šta poslodavci žele</a></li>\n      <li><a href=\"posao-povratak.html#intervju\">Priprema za razgovor za posao</a>. Pristupite svakom razgovoru iznova, pozitivno i motivisano, i uspeh će doći.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako pristupiti potencijalnom poslodavcu",
+      "nivo": "2",
+      "id": "trazenje",
+      "u_sadrzaju": "Kako tražiti posao"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Bez obzira da li već znate čime želite da se bavite ili ste otvoreni za različite poslove, najvažnije je da imate pozitivan stav i da se usmerite na ono što <strong>možete</strong>. Pozitivan stav, entuzijazam i spremnost da probate nešto novo poslodavci cene više od iskustva i viših kvalifikacija uz negativan stav.</p>\n<p>Kada razmišljate o poslovima, oblastima i firmama u kojima biste želeli da radite:</p>\n<ul>\n      <li>pratite oglase za posao,</li>\n      <li>pretražite sajtove firmi i agencija za zapošljavanje i prijavite se za obaveštenja o slobodnim mestima,</li>\n      <li>napravite listu poslova i firmi koje vas zanimaju i pratite ih; kasnije beležite sve prijave i kontakte sa poslodavcima,</li>\n      <li>razgovarajte sa prijateljima, porodicom, nastavnicima i profesorima o mogućnostima; oni mogu da imaju dobar savet ili da vas povežu sa nekim iz oblasti koja vas zanima,</li>\n      <li>savetnici za karijeru mogu da vam pomognu da otkrijete šta vas zanima; ponekad ih imaju škole i fakulteti, a pomoć pruža i Nacionalna služba za zapošljavanje (<a href=\"https://www.nsz.gov.rs/\">www.nsz.gov.rs</a>).</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je CV i zašto vam je potreban",
+      "nivo": "2",
+      "id": "cv",
+      "u_sadrzaju": "CV i propratno pismo"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pre nego što se obratite poslodavcu, treba da znate šta mu nudite i zašto bi baš vas zaposlio. To se upisuje u kratku biografiju, CV (<span lang=\"la\" data-notr>curriculum vitae</span>), a iste informacije pomažu vam da se „prodate“ i na razgovoru.</p>\n<p>CV sadrži kvalifikacije, veštine, sposobnosti i svako radno iskustvo, uključujući rad na školskom listu ili u timu, i druga dostignuća. CV je vaša ulaznica za razgovor. Kada tražite posao, najvažnije je da dobro obrazložite zašto ste baš vi najbolji kandidat, naročito ako imate zdravstvene probleme.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Neka se vaš CV izdvoji",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Poslodavci dobijaju mnogo prijava, pa CV treba da izgleda dobro i da sadrži ono što će ih zainteresovati.</p>\n<ul>\n      <li><strong>Kratak:</strong> najviše dve strane A4.</li>\n      <li><strong>Uredan:</strong> otkucan, ako ga šaljete poštom, na dobrom belom papiru, nesavijen, u A4 koverti. Prvi utisak je važan.</li>\n      <li><strong>Pregledan:</strong> podelite ga u odvojene celine, koristite jasan font, podebljane naslove i prazan red između celina.</li>\n      <li><strong>Pozitivan:</strong> usmerite se na ono što možete, na dostignuća i uspehe i na to kako možete doprineti poslodavcu. Dodajte primere gde možete. Koristite reči kao „timski igrač“, „brzo učim“.</li>\n      <li><strong>Koncizan:</strong> iznesite činjenice jasno; detalje ostavite za razgovor.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta CV sadrži",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li><strong>Kontakt podaci:</strong> ime, adresa, telefon i elektronska pošta.</li>\n      <li><strong>Ključne veštine i osobine:</strong> kratka rečenica na početku koja „prodaje“ vaše veštine, iskustvo i kvalitete, do šest reči kao „prilagodljiv“, „motivisan“. Pomenite kvalifikacije i veštine važne za taj posao.</li>\n      <li><strong>Radno iskustvo:</strong> i volonterski rad, praksa i aktivnosti u školi ili na fakultetu.</li>\n      <li><strong>Kvalifikacije:</strong> obrazovanje i veštine, na primer rad na računaru. Nikada ne izmišljajte kvalifikacije ili zaposlenja; kasnije mogu tražiti dokaz.</li>\n      <li><strong>Interesovanja:</strong> hobiji mogu da pokažu vođstvo, timski rad, kreativnost i kako se nosite sa izazovima.</li>\n      <li><strong>Preporuke:</strong> mogu se dodati ili poslati na zahtev.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta se može izostaviti",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li><strong>Datum rođenja:</strong> neki poslodavci ga traže kasnije.</li>\n      <li><strong>Fotografija:</strong> nije potrebna, osim kada posao to zahteva.</li>\n      <li><strong>Plata:</strong> ne pregovarajte o početnoj plati u CV-u; na razgovoru vas mogu pitati za očekivanja. Ako se poslodavac dvoumi da zaposli osobu sa invaliditetom, možete ponuditi probni period da pokažete da možete da radite taj posao.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Propratno pismo",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Profesionalno je da CV pošaljete sa propratnim pismom. CV govori o vašem obrazovanju i iskustvu, a pismo objašnjava zašto vas posao zanima i zašto ste dobar kandidat. Dajte poslodavcu razlog da pročita vaš CV. Pismo treba da bude kratko, nekoliko pasusa na jednoj strani, sa vašim kontakt podacima. Proverite da nema pravopisnih i gramatičkih grešaka. Primer CV-a i pisma nalazi se na kraju PDF priručnika.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Preporuke",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Poslodavac može tražiti preporuke iz škole, sa fakulteta ili lične preporuke. Lične preporuke treba da da ugledna osoba koja vas dugo poznaje, na primer profesor, mentor, lekar ili porodični prijatelj. Pre nego što navedete nečije ime, pitajte za dozvolu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Ne zaboravite",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>da redovno ažurirate CV i pismo,</li>\n      <li>da ih prilagodite svakoj prijavi, ističući ono što je važno baš za taj posao,</li>\n      <li>da zamolite prijatelje za mišljenje: da li ste previše skromni ili preuveličavate.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zapošljavanje osoba sa invaliditetom",
+      "nivo": "2",
+      "id": "invaliditet",
+      "u_sadrzaju": "Zapošljavanje osoba sa invaliditetom"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Proverite da li firme imaju politiku zapošljavanja osoba sa invaliditetom. Neki poslodavci ih češće zapošljavaju; potražite izjave o jednakim mogućnostima, koje pokazuju da zapošljavaju bez predrasuda.</p>\n<p>Priručnik navodi definiciju osobe sa invaliditetom iz zakona: to je lice sa trajnim posledicama telesnog, senzornog, mentalnog ili duševnog oštećenja ili bolesti koje se ne mogu otkloniti lečenjem ili medicinskom rehabilitacijom, koje se suočava sa ograničenjima koja utiču na radnu sposobnost i zaposlenje, i koje nema ili ima smanjene mogućnosti da se pod ravnopravnim uslovima uključi na tržište rada. Proverite važeću definiciju u zakonu.</p>\n<p>Ako poslodavcu kažete za bolest, kasnije možete tražiti <a href=\"posao-povratak.html#otkriti\">razumna prilagođavanja</a>: odsustvo zbog pregleda i lečenja, fleksibilno radno vreme, parking blizu posla ili prilagođeno radno mesto. Ako niste rekli, poslodavac ima opravdanje da ih ne prihvati.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Razgovor sa poslodavcem, šefovima i kolegama",
+      "nivo": "2",
+      "id": "razgovor",
+      "u_sadrzaju": "Razgovor o bolesti na poslu"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Na vama je da odlučite da li ćete o zdravlju razgovarati sa budućim ili sadašnjim poslodavcem, šefom ili kolegama. Ako bolest ima vidljive znake, verovatno ćete morati da kažete šta ona znači za vaš rad. Ako nije vidljiva, imaćete istu dilemu kao mnogi: mnogi ne žele da kažu, jer žele da budu kao svi i ne žele diskriminaciju.</p>\n<p>Osećaćete se opuštenije ako imate podršku, a i stres na poslu biće manji. Ljudi rado pomažu nekome ko se trudi. Loše reaguju na nekoga ko se stalno žali ili koristi bolest da bi izostajao više nego što mora. Zato je dobra komunikacija važna.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li morate da kažete?",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Prema priručniku, nemate zakonsku obavezu da dobrovoljno kažete za zdravlje, osim ako to traži ugovor o radu ili ako bolest može da ugrozi vaše zdravlje i bezbednost ili zdravlje i bezbednost kolega. Na pitanja o zdravlju možete naići u prijavi ili upitniku; ako date netačan odgovor, a poslodavac to kasnije sazna, rizikujete da izgubite posao.</p>\n<p>Prednosti otvorenog razgovora: skrivanje simptoma stvara pritisak, pa vam otkrivanje može doneti olakšanje, a poslodavac koji zna za bolest može da obezbedi prilagođavanja. Ako ljudi ne znaju da imate problem, ne mogu ni da pomognu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako da razgovarate",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Ne ulazite u detalje i ne koristite medicinske izraze. Recite samo ono što je ljudima potrebno: kako bolest utiče na posao i kakva su rešenja.</li>\n      <li>Budite pozitivni i nudite rešenja, čak i kada se ne osećate dobro.</li>\n      <li>Jednostavno objašnjenje: reumatske bolesti uključuju zapaljenje zglobova; većina ljudi ima bolove i teškoće u kretanju; bolest može da izazove slabost stiska šake, ukočenost i umor; bol se može osetiti i van zahvaćenih zglobova; većina ljudi ima dobre i loše dane.</li>\n      <li>Ako žele da saznaju više, uputite ih na <a href=\"bolesti.html\">stranice o reumatskim bolestima</a> na ovom sajtu.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Problemi i rešenja",
+      "nivo": "3"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"tabela-omot\" tabindex=\"0\" role=\"region\" aria-label=\"Tabela: Problemi na poslu i moguća rešenja\"><table class=\"uska slozena\">\n      <caption>Problemi na poslu i moguća rešenja</caption>\n      <thead><tr><th scope=\"col\">Problem</th><th scope=\"col\">Rešenja</th></tr></thead>\n      <tbody>\n        <tr><td data-label=\"Problem\">Odsustvo zbog pregleda ili pogoršanja</td><td data-label=\"Rešenja\">Kada znate za pregled ili očekujete odsustvo, recite šefu što ranije i organizujte posao da ne trpi.</td></tr>\n        <tr><td data-label=\"Problem\">Dolazak kasnije ili odlazak ranije, sastanci, dodatne odgovornosti, napredovanje</td><td data-label=\"Rešenja\">Proverite da li neke sastanke možete da obavite od kuće ili ostanete u vezi sa timom na drugi način. Saznajte šta posao zahteva i šta možete da preuzmete. Ako vam treba podrška, kao prilagođavanje radnog mesta ili pomoć kolega, dogovorite rešenja sa poslodavcem. Savete možete dobiti od zdravstvenog tima ili udruženja.</td></tr>\n        <tr><td data-label=\"Problem\">Teškoće sa kolegama i nadređenima</td><td data-label=\"Rešenja\">Dobra komunikacija je najvažnija. Obaveštavajte ljude na vreme, vodite posao ažurno da kolege mogu da preuzmu kada niste tu, i neka svi znaju vaš raspored i kako da vas kontaktiraju.</td></tr>\n        <tr><td data-label=\"Problem\">Zadaci koje ne možete da preuzmete</td><td data-label=\"Rešenja\">Izaberite posao koji je realan za vas. Ako vam za neke zadatke treba podrška, razgovarajte sa šefom. Možda treba da zatražite druge zadatke, one koje možete da radite.</td></tr>\n        <tr><td data-label=\"Problem\">Preduhitrite probleme</td><td data-label=\"Rešenja\">Rasporedite posao da radite ujednačenim tempom i koristite pauze za istezanje. Ako predviđate problem, razgovarajte sa poslodavcem na vreme i ponudite rešenja.</td></tr>\n      </tbody>\n    </table></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako izbeći pitanja o bolesti",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ako ne želite da pričate o bolesti, uputite ljude na pouzdan sajt ili ljubazno recite da o zdravlju ne biste razgovarali, jer ne mislite da je važno za posao ili ne želite da to bude u središtu pažnje. To nije nešto o čemu morate da razgovarate, osim ako utiče na rad i bezbednost.</p>\n<p>Većina ljudi na poslu će vas podržati, ali neki imaju svoje planove i nesigurnosti, i ponekad se o vašem zdravlju ne raspituju iz najboljih razloga. Ako prepoznate takve osobe, potražite podršku šefa, starijih i saosećajnih kolega.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekar i zdravstveni tim",
+      "nivo": "2",
+      "id": "lekar",
+      "u_sadrzaju": "Lekar i zdravstveni tim"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Lekar možda ne razume koliko vam je važno da radite. Na sledećem pregledu razgovarajte o želji da radite, napravite listu razloga i kako vam lekar i tim mogu pomoći, i proverite da lekar razume vaše planove i kakav posao bi to bio. Lekar vas može uputiti fizijatru ili lekaru medicine rada radi saveta o prilagođavanju posla.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada bolest bukne",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Recite lekaru da želite što pre da budete spremni za rad; neki lekari drže ljude na bolovanju ne shvatajući koliko im je rad važan. Kada bolest bukne, odmah obavestite poslodavca, šefa ili agenciju za zapošljavanje da ćete biti odsutni i pokušajte da procenite koliko dugo. Oporavite se potpuno pre nego što se vratite na posao ili traženje posla; možda možete da radite od kuće ili da se vraćate postepeno.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Umor na novom poslu",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Svaki novi posao je zamoran, jer ima mnogo novog za učenje. Očekujte da ćete biti umorni na početku. Ako vas posao iscrpljuje, razmislite šta bi ga učinilo manje zamornim i čuvajte ravnotežu između posla, kuće i društvenog života. Traženje posla i početak rada mogu da izazovu nervozu i stres, a stres može da pogorša bolest; ako je anksioznost jaka ili stalna, javite se lekaru.</p>\n<p>Više o bolu, umoru, jutarnjoj ukočenosti i pripremi za pregled: <a href=\"posao-povratak.html#lekar\">Kako vam mogu pomoći lekar i zdravstveni tim</a>.</p>"
+    },
+    {
+      "_block": "html",
+      "kod": "<section class=\"vezbe-pdf\" aria-labelledby=\"pdf-naslov\">\n      <h2 id=\"pdf-naslov\">Priručnik za štampu</h2>\n      <p>Originalni priručnik ima i primer CV-a, primer propratnog pisma i poslovni rečnik.</p>\n      <a class=\"dugme dugme-roze\" href=\"{{ORS-FAJL:files/Prirucnik-za-mlade-ljude-koji-prvi-put-traze-posao.pdf}}\" download>Preuzmite priručnik (PDF, 710 KB)</a>\n      <p class=\"pomoc\">Neki sajtovi i kontakti navedeni u priručniku su stari. Za posao i profesionalnu rehabilitaciju obratite se Nacionalnoj službi za zapošljavanje.</p>\n    </section>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Priručnik u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Prirucnik-za-mlade-ljude-koji-prvi-put-traze-posao.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa primerima CV-a i pisma.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Posao i bolest",
+      "tekst": "<p><a href=\"posao-povratak.html\">Povratak na posao posle rehabilitacije</a></p>\n<p><a href=\"posao-prirucnik.html\">Kada radite, a otkrivena vam je reumatska bolest</a></p>"
+    }
+  ]
+}

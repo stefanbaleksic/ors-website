@@ -1,0 +1,81 @@
+{
+  "naslov": "Svakodnevni život sa reumatskom bolešću",
+  "meni": "podrska",
+  "opis": "Vežbe, posao, ishrana i putovanja sa reumatskom bolešću: praktični saveti, priručnici ORS-a i materijali EULAR-a.",
+  "uvod": "Lekovi su samo deo lečenja. Kretanje, posao, ishrana i odmor jednako utiču na to kako se osećate.",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 26. 11. 2026: čeka proveru fizijatra (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "ukratko",
+      "tekst": "Redovno kretanje je deo lečenja i pomaže zglobovima, srcu i raspoloženju. Uz prilagođavanja, većina ljudi sa reumatskom bolešću može da radi, putuje i živi aktivno. Raznovrsna ishrana i normalna telesna težina olakšavaju zglobovima, ali ne zamenjuju lekove."
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe i kretanje",
+      "nivo": "2",
+      "id": "vezbe",
+      "u_sadrzaju": "Vežbe i kretanje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Preporuka evropskih stručnjaka je da se osobe sa zapaljenskim reumatskim bolestima i artrozom kreću kao i svi drugi: umereno, većinu dana u nedelji. Najbolje je kombinovati vežbe za pokretljivost, snagu i izdržljivost.</p>\n<ul>\n      <li><strong>Pokretljivost:</strong> lagano razgibavanje svakog jutra, naročito kada traje ukočenost. Primeri su na stranici <a href=\"vezbe-za-zglobove.html\">Artritis traži vežbanje</a>.</li>\n      <li><strong>Snaga:</strong> vežbe sa sopstvenom težinom ili lakim tegovima dva puta nedeljno čuvaju mišiće oko zglobova.</li>\n      <li><strong>Izdržljivost:</strong> šetnja, plivanje, vožnja bicikla ili vežbe u vodi.</li>\n    </ul>\n<p>Počnite polako i povećavajte postepeno. Blagi bol posle vežbanja je očekivan, ali ako traje duže od dva sata ili se zglob otekne, sledeći put vežbajte lakše. Za vreme jakog pogoršanja odmorite otečeni zglob. Program prilagođen vama napraviće fizijatar ili fizioterapeut.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Posao",
+      "nivo": "2",
+      "id": "posao",
+      "u_sadrzaju": "Posao"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Mnogi ljudi sa reumatskom bolešću nastavljaju da rade, a rano lečenje to čini sve lakšim. Pomažu pauze za razgibavanje, prilagođeno radno mesto, pomagala i, kada je moguće, fleksibilno radno vreme. O tome da li ćete poslodavcu reći za bolest odlučujete sami.</p>\n<p>ORS je pripremio priručnike o radu:</p>\n<ul>\n      <li><a href=\"{{ORS-FAJL:files/Prirucnik-za-ljude-sa-reum.-bolestima-koji-rade-kada-im-je-otkrivena-bolest.pdf}}\">Za ljude koji rade kada im je otkrivena bolest (PDF)</a> · <a href=\"posao-prirucnik.html\">čitajte na sajtu</a></li>\n      <li><a href=\"{{ORS-FAJL:files/Prirucnik-za-ljude-sa-reum.bolestima-koji-se-ponovo-zaposljavju-posle-rehabilitacije.pdf}}\">Za ponovno zapošljavanje posle rehabilitacije (PDF)</a> · <a href=\"posao-povratak.html\">čitajte na sajtu</a></li>\n      <li><a href=\"{{ORS-FAJL:files/Prirucnik-za-mlade-ljude-koji-prvi-put-traze-posao.pdf}}\">Za mlade koji prvi put traže posao (PDF)</a> · <a href=\"posao-mladi.html\">čitajte na sajtu</a></li>\n    </ul>\n<p>O bolovanju i invalidnosti pročitajte na stranici <a href=\"prava-pacijenata.html\">Prava pacijenata</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Ishrana",
+      "nivo": "2",
+      "id": "ishrana",
+      "u_sadrzaju": "Ishrana"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Nijedna dijeta ne leči reumatske bolesti. Raznovrsna ishrana sa dosta povrća, voća, integralnih žitarica, ribe i maslinovog ulja, uz normalnu telesnu težinu, olakšava zglobovima i čuva srce, koje je kod zapaljenskih bolesti pod većim rizikom. Ako dugo uzimate kortikosteroide, pitajte lekara za kalcijum i vitamin D. Više u priručniku <a href=\"{{ORS-FAJL:files/Priručnik ORS - ishrana.pdf}}\">Priručnik ORS: ishrana (PDF)</a>, koji možete <a href=\"vodic-ishrana.html\">čitati i na sajtu</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Putovanja",
+      "nivo": "2",
+      "id": "putovanja",
+      "u_sadrzaju": "Putovanja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Ponesite dovoljno leka za ceo put i nekoliko dana više, u ručnom prtljagu.</li>\n      <li>Lekovi koji se čuvaju u frižideru mogu da putuju u rashladnoj torbi. Za avion ponesite potvrdu lekara na engleskom za špriceve i penove.</li>\n      <li>Ako primate lekove koji smanjuju imunitet, pre puta pitajte lekara za vakcine i zaštitu od infekcija.</li>\n      <li>Planirajte odmor između dužih vožnji i ustanite i prošetajte svakih sat ili dva.</li>\n      <li>Za putovanje u inostranstvo proverite putno zdravstveno osiguranje.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Materijali EULAR-a",
+      "nivo": "2",
+      "id": "eular",
+      "u_sadrzaju": "Materijali EULAR-a"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Evropska alijansa udruženja za reumatologiju (<a href=\"https://www.eular.org/\" rel=\"noopener\">EULAR</a>) objavljuje preporuke i materijale za pacijente, uglavnom na engleskom jeziku. ORS je član EULAR-ove mreže pacijentskih organizacija. Vesti o radu sa EULAR-om su u temi <a href=\"tema-eular.html\">EULAR</a>.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    }
+  ]
+}

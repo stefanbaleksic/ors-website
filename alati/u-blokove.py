@@ -271,22 +271,33 @@ def pretvori(ime):
     m = re.match(r"^\s*<!--meta\s*(\{.*?\})\s*-->\s*", izvor, re.S)
     meta = json.loads(m.group(1))
     telo = izvor[m.end():]
+    beleske = []
+    while True:  # komentari na početku (npr. „NACRT … čeka proveru“) idu u belešku za urednike
+        k = re.match(r"\s*<!--(.*?)-->\s*", telo, re.S)
+        if not k:
+            break
+        beleske.append(k.group(1).strip())
+        telo = telo[k.end():]
     d = {k: meta[k] for k in ("naslov", "meni", "opis", "uvod") if k in meta}
     if "mrvice" in meta:
         d["mrvice"] = [{"tekst": t, "link": l} for t, l in meta["mrvice"]]
     for k in meta:
         if k not in ("naslov", "meni", "opis", "uvod", "mrvice"):
             d[k] = meta[k]
-    r = re.fullmatch(r'<div class="wrap sadrzaj-raspored">\s*<article class="tekst"( style="max-width:none")?>(.*)</article>\s*<aside class="bocno">(.*)</aside>\s*</div>\s*', telo, re.S)
+    r = re.fullmatch(r'<div class="wrap sadrzaj-raspored">\s*<article class="tekst"( style="max-width:none")?>(.*)</article>\s*(?:<aside class="bocno( sidebar)?">(.*)</aside>\s*)?</div>\s*', telo, re.S)
     if r:
         if r.group(1):
             d["siroko"] = True
-        glavno, bocno = r.group(2), r.group(3)
+        if r.group(3):
+            d["bocno_sidebar"] = True
+        glavno, bocno = r.group(2), r.group(4) or ""
     else:
         r = re.fullmatch(r'<div class="wrap" style="padding-top:36px;padding-bottom:64px">(.*)</div>\s*', telo, re.S)
+        if not r:
+            raise SystemExit("%s: raspored stranice nije prepoznat, ostaje HTML" % ime)
         d["raspored"] = "ceo"
         glavno, bocno = r.group(1), ""
-    blokovi, beleske = [], []
+    blokovi = []
     for el in deca(glavno):
         if el.startswith("<!--"):
             beleske.append(el[4:-3].strip())
@@ -310,9 +321,7 @@ def pretvori(ime):
     d["blokovi"] = blokovi
     d["bocno"] = []
     for el in deca(bocno):
-        b = okvir(el)
-        if b is None:
-            raise SystemExit("%s: bočni okvir nije prepoznat:\n%s" % (ime, el[:300]))
+        b = okvir(el) or {"_block": "html", "kod": el}
         if b["_block"] == "sadrzaj":
             # stavke koje vode na naslove ove stranice upisujemo u te naslove (polje „U sadržaju“)
             dodatno = []
@@ -325,7 +334,7 @@ def pretvori(ime):
             if dodatno:
                 b["dodatno"] = dodatno
         d["bocno"].append(b)
-    if d.get("raspored") == "ceo":
+    if d.get("raspored") == "ceo" or not d["bocno"]:
         del d["bocno"]
     put = os.path.join(KOREN, "src", "podaci", "stranice", ime + ".json")
     os.makedirs(os.path.dirname(put), exist_ok=True)

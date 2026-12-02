@@ -1,0 +1,331 @@
+{
+  "naslov": "Vodič za obolele od sistemskog eritemskog lupusa",
+  "meni": "bolesti",
+  "opis": "Tekst ORS brošure o lupusu (2023): šta je SEL, simptomi, dijagnoza, praćenje, lečenje, vežbanje, trudnoća, kontracepcija i vakcine.",
+  "uvod": "Tekst brošure „Vodič za obolele od sistemskog eritemskog lupusa“ (ORS, 2023), prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Lupus",
+      "link": "bolest-lupus.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 26. 11. 2026: tekst preuzet OCR-om iz PDF-a, čeka proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Autori: prof. dr Mirjana Šefik Bukilica i doc. dr Ivica Jeremić, Institut za reumatologiju u Beogradu, Medicinski fakultet Univerziteta u Beogradu. Izdavač: ORS, 2023. Slike i klasifikacioni kriterijumi nisu preneti, nalaze se u <a href=\"#pdf-naslov\">PDF brošuri</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kakva je bolest sistemski eritemski lupus?",
+      "nivo": "2",
+      "id": "sta-je",
+      "u_sadrzaju": "Šta je lupus"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Sistemski eritemski lupus (SEL) je hronična autoimunska bolest koja može da napadne različite organe, a naročito kožu, zglobove, ćelije krvi, pluća i bubrege.</p>\n<p>SEL je hronična bolest, što znači da traje dugo vremena, doživotno. Autoimunska znači da postoji poremećaj imunskog sistema, koji umesto da samo štiti telo od bakterija i virusa, napada bolesnikova sopstvena tkiva.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Ko najčešće oboleva od SEL?",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Početak bolesti od 16. do 55. godine života ima 65% obolelih, od kojih su 90% žene. Pre 16. godine oboleva 20%, a posle 55. godine 15% bolesnika, i u tim godinama žene dva puta češće obolevaju.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji su uzroci bolesti?",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Tačan uzrok SEL nije poznat. Zna se da je SEL autoimunska bolest, gde imunski sistem gubi svoju sposobnost da razlikuje stranog napadača od sopstvenih tkiva i ćelija. Imunski sistem pravi greške i stvara autoantitela koja prepoznaju delove sopstvene, normalne ćelije kao strane. Rezultat je autoimunska reakcija koja izaziva zapaljenje koje pogađa specifične organe (zglobove, kožu, bubrege itd.). Ako su znaci upale dugotrajni, može doći do oštećenja tkiva i organa i tada je njihova funkcija umanjena.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li je bolest nasledna?",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>SEL nije nasledna bolest, pošto se ne može preneti sa roditelja na njihovu decu. Ipak, deca nasleđuju neke još nepoznate genetske činioce od svojih roditelja koji mogu predstavljati sklonost za razvoj SEL. Lupus može da se javi kod više članova jedne porodice, ali rizik da dete ili brat ili sestra obolelog dobije lupus je ipak jako nizak.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li je bolest zarazna?",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>SEL nije zarazna bolest i ne može se preneti sa osobe na osobu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji su česti simptomi bolesti?",
+      "nivo": "2",
+      "id": "simptomi",
+      "u_sadrzaju": "Simptomi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Bolni ili otečeni zglobovi</li>\n      <li>Neobjašnjena povišena temperatura</li>\n      <li>Osip na koži, najčešće na koži lica</li>\n      <li>Bol u grudnom košu pri dubokom disanju</li>\n      <li>Neuobičajeno opadanje kose</li>\n      <li>Bledi ili modri prsti pri izlaganju hladnoći ili stresu (Raynaudov fenomen)</li>\n      <li>Prekomerna osetljivost na izlaganje sunčevoj svetlosti (fotosenzitivnost)</li>\n      <li>Otoci potkolenica ili oko očiju</li>\n      <li>Ranice u ustima</li>\n      <li>Otečene limfne žlezde</li>\n      <li>Ekstremni zamor</li>\n    </ul>\n<p>Bolest može biti laka (zahvata kožu i zglobove), srednje teška (zahvata pluća i srce) ili teška (zahvata bubrege i centralni nervni sistem, uz teške poremećaje ćelija krvi).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li je bolest ista kod svakog obolelog?",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Svaka osoba sa lupusom ima različite simptome, od vrlo blagih do jako teških. Jedini karakterističan simptom koji se viđa samo u sistemskom eritemskom lupusu je crvenilo (raš) u vidu leptira na koži nosa i obraza. Raš može da se javi i na ostalim delovima lica, ušnim školjkama, nadlakticama, ramenima, dekolteu i šakama i drugim delovima tela izloženim suncu. S obzirom na to da su mnoge osobe sa lupusom osetljive na sunčevu svetlost, raš se uobičajeno prvo javlja ili pogoršava posle izlaganja suncu.</p>\n<p>Novi simptomi mogu da se javljaju godinama posle postavljanja dijagnoze, i različiti simptomi mogu da nastanu u različito vreme. Zbog toga su bitne <strong>redovne kontrole</strong>.</p>"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"tabela-omot\" tabindex=\"0\" role=\"region\" aria-label=\"Tabela: Učestalost najčešćih kliničkih manifestacija SEL na početku bolesti\"><table class=\"uska\">\n      <caption>Učestalost najčešćih kliničkih manifestacija SEL na početku bolesti</caption>\n      <thead><tr><th scope=\"col\">Manifestacija</th><th scope=\"col\">Učestalost</th></tr></thead>\n      <tbody>\n        <tr><td>Bolovi u zglobovima (artralgija)</td><td>77%</td></tr>\n        <tr><td>Opšti simptomi</td><td>53%</td></tr>\n        <tr><td>Kožne promene</td><td>53%</td></tr>\n        <tr><td>Artritis</td><td>44%</td></tr>\n        <tr><td>Bubrežna lezija</td><td>38%</td></tr>\n        <tr><td>Raynaudov fenomen</td><td>33%</td></tr>\n        <tr><td>Mukozne ulceracije</td><td>21%</td></tr>\n        <tr><td>Limfadenopatija</td><td>16%</td></tr>\n        <tr><td>Pleuritis</td><td>16%</td></tr>\n        <tr><td>Perikarditis</td><td>13%</td></tr>\n      </tbody>\n    </table></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se postavlja dijagnoza bolesti?",
+      "nivo": "2",
+      "id": "dijagnoza",
+      "u_sadrzaju": "Dijagnoza"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Dijagnoza lupusa može biti zahtevna. Ponekad su potrebni meseci ili čak godine da bi se simptomi uklopili u dijagnozu ove kompleksne bolesti. Postavljanje prave dijagnoze lupusa zahteva znanje i obaveštenost doktora i dobru komunikaciju sa bolesnikom.</p>\n<p>Davanje doktoru kompletne, precizne medicinske istorije je ključno za proces dijagnoze. Takve informacije, uz objektivni pregled i rezultate laboratorijskih testova, pomažu doktoru da razmotri bolesti koje mogu da imitiraju lupus ili da potvrdi da zaista imate bolest. Postavljanje dijagnoze može da zahteva i pojavu novih simptoma.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je potrebno za dijagnozu lupusa?",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Medicinska istorija</li>\n      <li>Kompletan objektivni pregled</li>\n      <li>Laboratorijski testovi: kompletna krvna slika, brzina sedimentacije eritrocita (SE), analiza urina, biohemijske analize, ANA test, drugi testovi (anti-DNK, anti-Sm, anti-RNP, anti-Ro/SSA, anti-La/SSB) i antifosfolipidna antitela</li>\n      <li>Biopsija kože</li>\n      <li>Biopsija bubrega</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Imunološke analize u sistemskom eritemskom lupusu",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ne postoji jedan test koji može da odredi da li osoba ima lupus, ali brojni laboratorijski testovi mogu da pomognu doktoru da potvrdi dijagnozu ili isključi druge razloge za njene simptome.</p>\n<p>Najkorisniji testovi identifikuju određena autoantitela koja su često prisutna u krvi obolelih. Na primer, test za određivanje antinukleusnih antitela (ANA test) se često koristi za otkrivanje antitela koja su uperena protiv sastojaka ćelijskog jedra. Većina obolelih ima pozitivna ANA, međutim postoje brojni drugi razlozi pozitivnih ANA, uključujući infekcije i druge autoimunske bolesti, a ponekad se mogu naći i kod zdravih osoba.</p>\n<p>Postoje i testovi za pojedinačna autoantitela koja su mnogo specifičnija za osobe sa lupusom, ali ih nemaju sve osobe sa lupusom. Ova antitela su: anti-DNK, anti-Sm, anti-RNP, anti-Ro (SSA), anti-La (SSB). Doktori mogu da koriste ova antitela kao pomoć za postavljanje dijagnoze bolesti.</p>"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"tabela-omot\" tabindex=\"0\" role=\"region\" aria-label=\"Tabela: Autoantitela u sistemskom eritemskom lupusu\"><table class=\"uska slozena\">\n      <caption>Autoantitela u sistemskom eritemskom lupusu</caption>\n      <thead><tr><th scope=\"col\">Antitela</th><th scope=\"col\">Učestalost</th><th scope=\"col\">Klinički značaj</th></tr></thead>\n      <tbody>\n        <tr><td data-label=\"Antitela\">Antinukleusna</td><td data-label=\"Učestalost\">96–98%</td><td data-label=\"Klinički značaj\">Najbolji skrining test</td></tr>\n        <tr><td data-label=\"Antitela\">Anti-DNK</td><td data-label=\"Učestalost\">50–60%</td><td data-label=\"Klinički značaj\">Visok titar je specifičan za SEL</td></tr>\n        <tr><td data-label=\"Antitela\">Anti-Sm</td><td data-label=\"Učestalost\">25%</td><td data-label=\"Klinički značaj\">Visoka specifičnost za SEL</td></tr>\n        <tr><td data-label=\"Antitela\">Anti-Ro/SSA</td><td data-label=\"Učestalost\">30%</td><td data-label=\"Klinički značaj\">Nespecifična za SEL, udružena sa sika sindromom, subakutnim kožnim lupusom i neonatalnim lupusom</td></tr>\n        <tr><td data-label=\"Antitela\">Anti-La/SSB</td><td data-label=\"Učestalost\">10%</td><td data-label=\"Klinički značaj\">Obično udružena sa anti-Ro antitelima</td></tr>\n        <tr><td data-label=\"Antitela\">Antihistonska</td><td data-label=\"Učestalost\">70%</td><td data-label=\"Klinički značaj\">Češća u lupusu izazvanom lekom</td></tr>\n        <tr><td data-label=\"Antitela\">Antifosfolipidna</td><td data-label=\"Učestalost\">50%</td><td data-label=\"Klinički značaj\">Udružena sa trombozama, spontanim pobačajima, trombocitopenijom</td></tr>\n        <tr><td data-label=\"Antitela\">Antieritrocitna</td><td data-label=\"Učestalost\">60%</td><td data-label=\"Klinički značaj\">Udružena sa hemoliznom anemijom</td></tr>\n        <tr><td data-label=\"Antitela\">Antiribozomalna P</td><td data-label=\"Učestalost\">20%</td><td data-label=\"Klinički značaj\">Udružena sa lupusom centralnog nervnog sistema</td></tr>\n      </tbody>\n    </table></div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Klasifikacioni kriterijumi za sistemski eritemski lupus (ACR/EULAR 2019) prikazani su kao šema u PDF brošuri.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Praćenje toka bolesti",
+      "nivo": "2",
+      "id": "pracenje",
+      "u_sadrzaju": "Praćenje bolesti"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se prati aktivnost bolesti?",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Anamneza i pregled</li>\n      <li>Laboratorijske analize: krvna slika, analiza urina, biohemijske analize, brzina sedimentacije eritrocita (SE), određivanje komponenti komplementa (C3 i C4) i anti-DNK antitela</li>\n      <li>Rendgen ili druge metode vizualizacije (ultrazvuk, skener, magnetna rezonanca i dr.) mogu da pomognu u sagledavanju zahvaćenosti organa u lupusu.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kakav je tok bolesti?",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Lupus karakteriše produženo trajanje tokom mnogo godina. Bolest ima svoje mirne faze, koje mogu biti isprekidane periodima pogoršanja. Često je veoma teško predvideti kakav će biti tok bolesti kod svakog pojedinačnog bolesnika. Bolest može da bukne bilo kad, bilo spontano ili kao reakcija na infekciju ili drugi prepoznatljivi događaj. Ne postoji način da se predvidi koliko će dugo trajati pogoršanje, niti koliko će dugo trajati mirna faza bolesti.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se leči sistemski eritemski lupus?",
+      "nivo": "2",
+      "id": "lecenje",
+      "u_sadrzaju": "Lečenje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Obim i efikasnost tretmana za lupus su dramatično porasli u poslednjih nekoliko decenija, što doktorima omogućava više izbora u tome kako da drže bolest pod kontrolom.</p>\n<p>Važno je da pacijent blisko sarađuje sa lekarom i preuzme aktivnu ulogu u lečenju bolesti. Kada postavi dijagnozu lupusa, lekar donosi plan lečenja na osnovu starosti, pola, zdravstvenog stanja, simptoma i načina života obolelog.</p>\n<p>Planovi lečenja su prilagođeni potrebama pojedinca i mogu se menjati i preispitivati tokom vremena. U izradi plana lečenja lekar ima nekoliko ciljeva: da se spreči pogoršanje, da tretira pogoršanje kada se pojavi i da minimizira štetu i komplikacije na organskim sistemima.</p>\n<p>Postoji pet grupa lekova koji se koriste u lečenju lupusa:</p>\n<ol>\n      <li>Nesteroidni antizapaljenski lekovi (NSAIL)</li>\n      <li>Antimalarici</li>\n      <li>Kortikosteroidi</li>\n      <li>Imunosupresivni lekovi</li>\n      <li>Biološki lekovi</li>\n    </ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Nesteroidni antizapaljenski lekovi",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Za osobe sa bolovima u zglobovima ili bolom u grudima ili povišenom temperaturom često se koriste lekovi koji smanjuju zapaljenje, koji se nazivaju nesteroidni antiinflamatorni lekovi (NSAIL). NSAIL se mogu koristiti sami ili u kombinaciji sa drugim vrstama lekova u kontroli bola, oticanja i povišene telesne temperature.</p>\n<p>Iako se NSAIL mogu kupiti bez recepta, važno je da se oni uzimaju pod lekarskim nadzorom. Česti neželjeni efekti NSAIL su bolovi u stomaku, gorušica, dijareja i zadržavanje tečnosti. Neke obolele osobe razvijaju poremećaje enzima jetre, bubrežne ili čak neurološke komplikacije, tako da je posebno važno da ostanu u bliskom kontaktu sa lekarom dok uzimaju ove lekove.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Antimalarici",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Antimalarici su lekovi koji se koriste za lečenje malarije, ali su lekari otkrili da su korisni i za terapiju lupusa. Najčešći antimalarik koji se koristi za lečenje lupusa je hidroksihlorokin. Može se koristiti samostalno ili u kombinaciji sa drugim lekovima i generalno se koristi za lečenje svih oblika lupusa. Antimalarike treba da uzimaju svi pacijenti, sem onih koji su razvili neželjene efekte na primenu ovih lekova.</p>\n<p>Kliničke studije su pokazale da kontinuirano lečenje antimalarikom može sprečiti pogoršanje bolesti i smanjiti rizik za kardiovaskularne bolesti.</p>\n<p>Neželjeni efekti antimalarika su gastrične tegobe i, izuzetno retko, oštećenja mrežnjače oka.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kortikosteroidi",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Najčešće korišćeni lekovi su kortikosteroidni hormoni, kao što su prednizon (Pronison), metilprednizolon (Medrol) i deksametazon (Dexason).</p>\n<p>Kortikosteroidi su lekovi slični hormonu nadbubrežne žlezde, kortizolu. Oni su moćni antizapaljenski lekovi koji veoma brzo suzbijaju zapaljenje.</p>\n<p>Kortikosteroidi se mogu davati oralno, u vidu krema koje se nanose na kožu, injekcijom ili intravenskom (IV) infuzijom. S obzirom na to da su veoma potentni lekovi, cilj je da se primenjuju u najmanjoj efikasnoj dozi. Ponekad, kada su u pitanju teške manifestacije bolesti, primenjuju se visoke doze kortikosteroida intravenskom infuzijom („bolus“ ili „pulsna“ terapija) tokom kratkog vremenskog perioda (1 do 5 dana).</p>\n<p>Oralne kortikosteroide je najbolje uzimati ujutru nakon doručka. Na taj način se imitira prirodan ciklus lučenja kortikosteroida i nanosi se najmanje štete organizmu. Nekada, kada pacijenti uzimaju veće doze leka, on se može podeliti u dve doze, kada se jedna uzima nakon doručka, a druga nakon ručka. Lek se uzima posle jela jer deluje nadražajno na želudac. Kada dobijate veće doze kortikosteroida, lekar će Vam nekada preporučiti da uzimate lekove za zaštitu želuca, kao što su Pepticaid, Nolpaza, Controloc, Sabax, Omeprol i slični.</p>\n<p>Kratkoročni neželjeni efekti kortikosteroida su oticanje, povećanje apetita i povećanje telesne mase. Ovi neželjeni efekti obično se povlače kada se prekine lek. Veoma je opasno da se naglo prekine lečenje kortikosteroidima, tako da je veoma važno da postoji saradnja lekara i pacijenta pri promeni doze kortikosteroida.</p>\n<p>Dugoročni neželjeni efekti kortikosteroida su pojava strija na koži, oslabljene ili oštećene kosti (osteoporoza i osteonekroza), visok krvni pritisak, oštećenje arterija, visok šećer u krvi (dijabetes), infekcije i katarakta. Što je veća doza i što se duže koriste, to je veći rizik i težina neželjenih efekata.</p>\n<p>Osobe sa lupusom koje koriste kortikosteroide treba da razgovaraju sa svojim lekarima o terapiji koja smanjuje rizik za osteoporozu (dodatni kalcijum i vitamin D).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Imunosupresivni lekovi",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Kod bolesnika koji imaju zahvaćenost bubrega, centralnog nervnog sistema, teške poremećaje ćelija krvi ili druge teške manifestacije lupusa koriste se imunosupresivi.</p>\n<p>Ciklofosfamid, azatioprin, mikofenolat mofetil i mikofenolna kiselina zauzdavaju previše aktivan imunski sistem blokiranjem produkcije imunskih ćelija. Ovi lekovi mogu da se daju oralno ili IV infuzijom.</p>\n<p>Rizik od neželjenih efekata povećava se sa dužinom tretmana. Kao i kod drugih lekova za lupus, postoji opasnost od pogoršanja bolesti ukoliko se prestane sa terapijom imunosupresivima. Neželjeni efekti mogu uključivati mučninu, povraćanje, gubitak kose, probleme sa bešikom, smanjenje plodnosti i povećan rizik od raka i infekcija.</p>\n<p>Kod nekih pacijenata metotreksat ili leflunomid mogu da se koriste za kontrolu bolesti.</p>\n<p>Intravenski imunoglobulini (proteini proizvedeni iz humane krvi) mogu da se koriste u slučajevima kada drugi lekovi nisu bili efikasni ili postoji kontraindikacija za njihovu primenu.</p>\n<p>Bliska saradnja sa lekarom pomaže da terapija lupusa bude uspešnija. S obzirom na to da lekovi mogu izazvati štetne nuspojave, važno je da se lekaru prijave svi novi simptomi bez odlaganja. Takođe je važno da se ne prekida ili menja lečenje bez prethodnog razgovora sa doktorom.</p>\n<p>Osim lekova za sam lupus, u mnogim slučajevima može biti neophodno da se uvode dodatni lekovi za lečenje poremećaja vezanih za lupus, poput visokog holesterola, visokog krvnog pritiska ili infekcije.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Biološka terapija",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Lekovi belimumab (Benlysta) i anifrolumab (Saphnelo) se koriste za terapiju lupusa kod odraslih osoba kod kojih je bolest i dalje aktivna uprkos primenjenom standardnom lečenju.</p>\n<p>Lek Benlysta smanjuje broj B ćelija u krvi obolelih blokiranjem aktivnosti BLyS proteina, koji pomaže da B ćelije žive duže i koji je pronađen u velikoj koncentraciji kod osoba koje boluju od lupusa. B ćelije su odgovorne za produkciju čitavog niza autoantitela u lupusu.</p>\n<p>Lek Saphnelo blokira receptor za koji se vezuje interferon alfa, koji je glavni medijator u patogenezi SEL.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alternativne i komplementarne terapije",
+      "nivo": "3"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Zbog vrste i cene lekova koji se koriste za lečenje lupusa i potencijalnih ozbiljnih neželjenih efekata, mnogi pacijenti traže druge načine lečenja bolesti.</p>\n<p>Neki bolesnici su pokušavali da primenjuju posebne dijete, dodatke ishrani, riblje ulje, masti i kreme, lečenje kod kiropraktičara i homeopatiju. Za sada nema dokaza da ovi vidovi terapije mogu da utiču na sam proces bolesti ili sprečavanje oštećenja organa. Neki alternativni ili komplementarni pristupi mogu pomoći pacijentu da se nosi sa lupusom ili da smanji stres povezan sa životom sa hroničnom bolešću.</p>\n<p>Ako lekar smatra da alternativni pristup ima vrednost i neće biti štetan, može se ugraditi u plan lečenja pacijenta. Međutim, važno je da se ne zanemaruju redovne zdravstvene kontrole ili lečenje teških simptoma. Otvoreni dijalog između pacijenta i lekara o relativnim vrednostima komplementarne i alternativne terapije omogućava pacijentu da napravi pravi izbor.</p>\n<p>Pacijentima sa sistemskim lupusom se savetuje da se pridržavaju mediteranskog tipa ishrane, jer on smanjuje rizik od nastanka kardiovaskularnih bolesti i pomaže u održavanju normalne telesne težine.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lupus i kvalitet života",
+      "nivo": "2",
+      "id": "kvalitet-zivota",
+      "u_sadrzaju": "Kvalitet života"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Lupus može imati značajan uticaj na kvalitet života, uključujući i sposobnost za rad. Karakteristike radnog mesta (fizičko i psihološko opterećenje, radno okruženje) i same bolesti imaju najveći uticaj na gubitak radne sposobnosti.</p>\n<p>Uprkos simptomima lupusa i potencijalnim neželjenim efektima lečenja, osobe sa lupusom mogu da održavaju visok kvalitet života u celini. Jedna od ključnih stvari je dobro razumevanje same bolesti i blagovremeno prepoznavanje znakova pogoršanja.</p>\n<p>Takođe je važno da osobe koje imaju lupus redovno dolaze na zakazane kontrole, a ne da traže pomoć tek kada se simptomi pogoršaju. Ako se novi simptomi prepoznaju rano, tretman je efikasniji. Redovne kontrole omogućavaju i da lekar da smernice o pitanjima kao što su upotreba zaštitnih krema za UV zračenje, smanjenje stresa, stepen i vrsta fizičkih aktivnosti, kao i kontrola rađanja i planiranje porodice.</p>\n<p>Žene sa lupusom treba da imaju redovnu preventivnu zdravstvenu zaštitu, kao što su ginekološki pregledi i pregledi dojki. Muškarci sa lupusom treba redovno da rade test na prostata-specifični antigen (PSA).</p>\n<p>I muškarci i žene treba redovno da kontrolišu krvni pritisak i holesterol. Ako osoba uzima kortikosteroide ili antimalarike, neophodni su redovni pregledi oftalmologa.</p>\n<p>Osobe sa lupusom treba da budu svesne da imaju povećan rizik za ranu pojavu kardiovaskularnih bolesti. To znači da njihov izbor mora da bude zdrav način života, što podrazumeva uravnoteženu ishranu, redovno vežbanje i, naročito važno za osobe sa lupusom, da ne puše.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zašto je vežbanje korisno?",
+      "nivo": "3",
+      "id": "vezbanje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Vežbanje može ojačati delove vašeg tela koji mogu biti zahvaćeni lupusom: srce, pluća, kosti i zglobove.</li>\n      <li>Vežbanje pomaže u smanjenju upale regulacijom hemijskih supstanci uključenih u proces upale.</li>\n      <li>Vežbanje može pomoći u kontroli povećanja telesne težine uzrokovanog upotrebom kortikosteroidnih lekova i održava vaše telo u kondiciji.</li>\n      <li>Vežbanje, pa čak i jednostavno kretanje sa malim opterećenjem, učiniće mišiće manje ukočenim, povećati opseg pokreta i pomoći vam da smanjite rizik od srčanih bolesti.</li>\n      <li>Vežbanje može poboljšati vaše mentalno zdravlje, olakšavajući suočavanje sa životnim stresorima i potencijalno poboljšavajući raspoloženje i samopoštovanje. Pored toga, vežbanje može smanjiti umor.</li>\n    </ul>\n<p>Jednostavne vežbe sa slikama možete naći na stranici <a href=\"vezbe-za-zglobove.html\">Vežbe za zglobove</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Znaci koji mogu ukazivati na pogoršanje bolesti",
+      "nivo": "3",
+      "id": "pogorsanje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Povećan umor</li>\n      <li>Povišena temperatura</li>\n      <li>Bol</li>\n      <li>Glavobolja</li>\n      <li>Raš</li>\n      <li>Vrtoglavice</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Napomene pri poseti lekaru",
+      "nivo": "3",
+      "id": "poseta-lekaru"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Potražite zdravstvenog radnika koji je upoznat sa lupusom i koji će vas saslušati i otkloniti nedoumice.</li>\n      <li>Uvek pružajte kompletne, tačne medicinske informacije.</li>\n      <li>Napravite listu vaših pitanja i nedoumica unapred.</li>\n      <li>Budite iskreni i recite vaše mišljenje lekaru.</li>\n      <li>Pitajte za razjašnjenje ili dalja objašnjenja ako je to potrebno.</li>\n      <li>Nemojte oklevati da razgovarate o osetljivim temama (na primer kontrola rađanja, intimnost) sa svojim lekarom.</li>\n      <li>Prodiskutujte bilo kakvu promenu lečenja sa svojim lekarom.</li>\n    </ul>\n<p>Istraživanja su pokazala da pacijenti koji su dobro informisani o svojoj bolesti i aktivno učestvuju u tretmanu imaju manje bola, ređe posećuju lekara, izgrađuju samopouzdanje i aktivniji su. Za praćenje tegoba između pregleda možete koristiti <a href=\"dnevnik-simptoma.html\">dnevnik simptoma</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Trudnoća i lupus",
+      "nivo": "2",
+      "id": "trudnoca",
+      "u_sadrzaju": "Trudnoća i kontracepcija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Iako se trudnoća kod žena sa lupusom smatra visokorizičnom, većina žena sprovede uspešnu trudnoću.</p>\n<p>Žene sa lupusom imaju veći rizik za pobačaje i prevremeni porođaj u poređenju sa opštom populacijom. Posebno žene koje imaju pozitivna antifosfolipidna antitela imaju veći rizik za gubitak ploda u II i III trimestru trudnoće zbog povećanog rizika za trombozu posteljice.</p>\n<p>Žene sa lupusom koje imaju bubrežne manifestacije imaju veći rizik za preeklampsiju (hipertenzija, otoci tokom trudnoće). Neophodno je dobro planiranje trudnoće kod žena sa lupusom. Idealno je da žena nema simptome i znakove lupusa, odnosno da je u fazi neaktivne bolesti najmanje 6 meseci, najbolje 12 meseci pre trudnoće.</p>\n<p>Neke žene mogu da imaju blago pogoršanje ili pogoršanje srednjeg intenziteta tokom ili posle trudnoće. Neophodne su redovne kontrole krvnog pritiska, glukoze i urina i redovne posete ordinirajućem lekaru tokom cele trudnoće.</p>\n<p><strong>Neophodna je konsultacija sa lekarom vezano za upotrebu lekova tokom trudnoće. Samoinicijativno isključivanje lekova može imati velike posledice.</strong></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kontracepcija kod žena sa lupusom",
+      "nivo": "3",
+      "id": "kontracepcija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Izbor najboljeg kontraceptivnog sredstva zavisi od simptoma bolesti, faktora rizika, terapije koja se primenjuje i želje same bolesnice. Moguće opcije su:</p>\n<ul>\n      <li>Ugradnja spirale, od kojih se najčešće preporučuju one koje oslobađaju hormon progesteron.</li>\n      <li>Pilule za kontracepciju. Većina sadrži dva hormona, estrogen i progesteron, i mogu se koristiti kod žena sa blagom formom lupusa. Međutim, žene koje imaju povećan rizik za zgrušavanje krvi ne bi smele da koriste preparate koji sadrže estrogen. Za te žene izbor su pilule koje sadrže samo progesteron.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vakcinacija i lupus",
+      "nivo": "2",
+      "id": "vakcine",
+      "u_sadrzaju": "Vakcine"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Postoji jako malo vakcina koje ne bi trebalo da se daju osobama sa lupusom. Međutim, ukoliko je oboleli na visokim dozama kortikosteroida ili imunosupresivnih lekova, potrebno je odložiti vakcinaciju. Oboleli uvek treba da konsultuje lekara ukoliko nije siguran da li sme da se vakciniše.</p>\n<p>Preporučuje se upotreba sledećih vakcina:</p>\n<ul>\n      <li>Vakcina protiv gripa</li>\n      <li>Pneumokokna vakcina</li>\n      <li>Vakcina protiv varičele</li>\n      <li>Vakcina protiv SARS-CoV-2 virusa</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kakva je prognoza bolesti?",
+      "nivo": "2",
+      "id": "prognoza",
+      "u_sadrzaju": "Prognoza"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Teško je predvideti kako će lupus da utiče na zdravlje i život obolelog. Lupus može da uzrokuje širok spektar simptoma. Kod nekih osoba je relativno blag, dok kod drugih može da bude teška, po život ugrožavajuća bolest.</p>\n<p>Dužina života obolelih sa lupusom se dramatično produžila poslednjih decenija. Veće preživljavanje je verovatno posledica brojnih faktora, kao što su mogućnost da se bolest dijagnostikuje ranije primenom osetljivijih testova, ranije uvođenje i veći izbor terapije i neodložni tretman komplikacija.</p>\n<p>Neki bolesnici ulaze u višegodišnju remisiju (nemaju simptome bolesti), ali izuzetno retko mogu da budu bez ikakve terapije.</p>"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena napomena-upozorenje\"><p><strong>Veoma je važno obratiti pažnju na pridružene bolesti (komorbiditete):</strong> bubrežnu bolest, dijabetes, kataraktu, depresiju, vaskularne bolesti mozga, osteoporozu i kardiovaskularne bolesti.</p></div>\n<section class=\"vezbe-pdf\" aria-labelledby=\"pdf-naslov\">\n      <h2 id=\"pdf-naslov\">Brošura za štampu</h2>\n      <p>Originalna brošura sadrži i ilustracije, šemu kliničkog spektra bolesti i klasifikacione kriterijume ACR/EULAR 2019. Odštampajte je i ponesite na kontrolu.</p>\n      <a class=\"dugme dugme-roze\" href=\"{{ORS-FAJL:files/Lupus brosura za web.pdf}}\" download>Preuzmite brošuru (PDF, 3,8 MB)</a>\n      <p class=\"pomoc\">Kontakti udruženja u štampanoj brošuri su iz 2023. godine. Aktuelne kontakte pogledajte na stranici <a href=\"kontakt.html\">Kontakt</a>.</p>\n    </section>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Lupus brosura za web.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa ilustracijama.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Više o lupusu",
+      "tekst": "<p><a href=\"bolest-lupus.html\">Lupus: simptomi, dijagnoza i lečenje</a></p>"
+    }
+  ]
+}

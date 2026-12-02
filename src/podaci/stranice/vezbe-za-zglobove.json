@@ -1,0 +1,93 @@
+{
+  "naslov": "Artritis traži vežbanje",
+  "meni": "bolesti",
+  "opis": "Jednostavne vežbe za šake, ramena, leđa i noge koje možete raditi sedeći, uz gledanje televizije ili dok čekate.",
+  "uvod": "Tekst letka „Artritis traži vežbanje“: jednostavne vežbe koje olakšavaju zglobovima i povećavaju pokretljivost i snagu.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Reumatoidni artritis",
+      "link": "bolest-reumatoidni-artritis.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Letak je štampan uz dozvolu Arthritis Foundation of NSW. Kontakt podaci iz letka su stari, a aktuelni su na stranici <a href=\"kontakt.html\">Kontakt</a>. Original sa slikama vežbi možete <a href=\"{{ORS-FAJL:files/Letak_Artritis_trazi_vezbanje.pdf}}\">preuzeti kao PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pre nego što počnete",
+      "nivo": "2",
+      "id": "pravila",
+      "u_sadrzaju": "Pre nego što počnete"
+    },
+    {
+      "_block": "html",
+      "kod": "<ol class=\"vezbe-pravila\">\n      <li>Radite ove jednostavne vežbe, da olakšate vašim zglobovima i da povećate pokretljivost i snagu.</li>\n      <li>Radite svaku vežbu polako 3 do 5 puta.</li>\n      <li>Prestanite bilo koji pokret koji izaziva jači bol.</li>\n      <li>Uključite ove vežbe u vaše dnevne aktivnosti, kao što su gledanje televizije, stajanje na semaforu ili dok čekate neki sastanak.</li>\n    </ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šake i prsti",
+      "nivo": "2",
+      "id": "sake",
+      "u_sadrzaju": "Šake i prsti"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"vezbe-mreza\">\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/krugovi-prstima.png);mask-image:url({{ROOT}}static/img/vezbe/krugovi-prstima.png);aspect-ratio:460/400\"></span><span class=\"vezba-broj\">1</span></div><div class=\"vezba-tekst\"><h3>Pravite krugove prstima</h3><p>Napravite krug između palca i svakog prsta pojedinačno.</p></div></div>\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/povlacenje-prstiju.png);mask-image:url({{ROOT}}static/img/vezbe/povlacenje-prstiju.png);aspect-ratio:516/522\"></span><span class=\"vezba-broj\">2</span></div><div class=\"vezba-tekst\"><h3>Povlačenje prstiju</h3><p>Ispružen palac i ostale prste pritisnite čvrsto uz butine, zatim ih vratite u početni položaj.</p></div></div>\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/protresite-sake.png);mask-image:url({{ROOT}}static/img/vezbe/protresite-sake.png);aspect-ratio:656/770\"></span><span class=\"vezba-broj\">3</span></div><div class=\"vezba-tekst\"><h3>Protresite šake</h3><p>Protresite šake iznad glave i sa strane na stranu.</p></div></div>\n    </div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Glava, ramena i ruke",
+      "nivo": "2",
+      "id": "gornji-deo",
+      "u_sadrzaju": "Glava, ramena i ruke"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"vezbe-mreza\">\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/okretanje-glave.png);mask-image:url({{ROOT}}static/img/vezbe/okretanje-glave.png);aspect-ratio:426/528\"></span><span class=\"vezba-broj\">4</span></div><div class=\"vezba-tekst\"><h3>Okretanje glave</h3><p>Okrenite glavu tako da pogledate preko ramena u jednu, pa u drugu stranu.</p></div></div>\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/kruzenje-ramenima.png);mask-image:url({{ROOT}}static/img/vezbe/kruzenje-ramenima.png);aspect-ratio:492/530\"></span><span class=\"vezba-broj\">5</span></div><div class=\"vezba-tekst\"><h3>Kruženje ramenima</h3><p>Pravite krugove ramenima unazad.</p></div></div>\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/podizanje-ruke.png);mask-image:url({{ROOT}}static/img/vezbe/podizanje-ruke.png);aspect-ratio:826/1198\"></span><span class=\"vezba-broj\">6</span></div><div class=\"vezba-tekst\"><h3>Podizanje ruke</h3><p>Podižite ruke naizmenično, tako da osetite zatezanje duž te strane tela.</p></div></div>\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/povlacenje-konopca.png);mask-image:url({{ROOT}}static/img/vezbe/povlacenje-konopca.png);aspect-ratio:516/742\"></span><span class=\"vezba-broj\">7</span></div><div class=\"vezba-tekst\"><h3>Povlačenje konopca</h3><p>Posegnite napred naizmenično rukama, kao da želite nešto da dohvatite, ispružite prste, uhvatite zamišljeni konopac i povucite ga ka svojim grudima.</p></div></div>\n    </div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Leđa",
+      "nivo": "2",
+      "id": "ledja",
+      "u_sadrzaju": "Leđa"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"vezbe-mreza\">\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/vezbe-za-ledja.png);mask-image:url({{ROOT}}static/img/vezbe/vezbe-za-ledja.png);aspect-ratio:500/832\"></span><span class=\"vezba-broj\">8</span></div><div class=\"vezba-tekst\"><h3>Vežbe za leđa</h3><p>Sedite pravo, okrenite se i uhvatite se za naslon stolice i zadržite taj položaj 5 sekundi. Ponovite isto i sa drugom stranom.</p></div></div>\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/stezanje-zadnjice.png);mask-image:url({{ROOT}}static/img/vezbe/stezanje-zadnjice.png);aspect-ratio:502/620\"></span><span class=\"vezba-broj\">9</span></div><div class=\"vezba-tekst\"><h3>Stezanje zadnjice</h3><p>Sedite pravo na stolici i stegnite zadnjicu i tako držite dok izbrojite do 5, ali ne prekidajte disanje.</p></div></div>\n    </div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Noge i stopala",
+      "nivo": "2",
+      "id": "noge",
+      "u_sadrzaju": "Noge i stopala"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"vezbe-mreza\">\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/podizanje-nogu.png);mask-image:url({{ROOT}}static/img/vezbe/podizanje-nogu.png);aspect-ratio:500/736\"></span><span class=\"vezba-broj\">10</span></div><div class=\"vezba-tekst\"><h3>Podizanje nogu</h3><p>Ispravite i spustite u početni položaj naizmenično noge u kolenu.</p></div></div>\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/trcanje-u-mestu.png);mask-image:url({{ROOT}}static/img/vezbe/trcanje-u-mestu.png);aspect-ratio:430/680\"></span><span class=\"vezba-broj\">11</span></div><div class=\"vezba-tekst\"><h3>Trčanje u mestu</h3><p>Sedite napred na stolici, podižite i spuštajte naizmenično stopala u mestu, dok ne izbrojite 10 ponavljanja.</p></div></div>\n    <div class=\"vezba\"><div class=\"vezba-slika\" aria-hidden=\"true\"><span class=\"vezba-crtez\" style=\"-webkit-mask-image:url({{ROOT}}static/img/vezbe/kruzenje-stopalima.png);mask-image:url({{ROOT}}static/img/vezbe/kruzenje-stopalima.png);aspect-ratio:546/660\"></span><span class=\"vezba-broj\">12</span></div><div class=\"vezba-tekst\"><h3>Kruženje stopalima</h3><p>Kružite stopalima u jednom, pa u drugom pravcu.</p></div></div>\n    </div>\n<section class=\"vezbe-pdf\" aria-labelledby=\"pdf-naslov\">\n      <h2 id=\"pdf-naslov\">Letak za štampu</h2>\n      <p>Odštampajte originalni letak i držite ga pored fotelje ili na frižideru.</p>\n      <a class=\"dugme dugme-roze\" href=\"{{ORS-FAJL:files/Letak_Artritis_trazi_vezbanje.pdf}}\" download>Preuzmite letak (PDF, 295 KB)</a>\n      <p class=\"pomoc\">Ilustracije i tekst: letak „Artritis traži vežbanje“, štampan uz dozvolu Arthritis Foundation of NSW.</p>\n    </section>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Letak u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Letak_Artritis_trazi_vezbanje.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa slikama svake vežbe.</p>"
+    }
+  ]
+}

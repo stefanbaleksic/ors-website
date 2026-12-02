@@ -360,6 +360,7 @@ content:
                     fields:
                       - { name: tekst, label: Tekst, type: string, required: true }
                       - { name: link, label: Link, type: string, required: true }
+              - { name: html, label: HTML (napredno), fields: [{ name: kod, label: HTML, type: code, options: { format: html } }] }
               - name: okvir
                 label: Okvir
                 fields:
@@ -397,6 +398,7 @@ content:
               - { name: tekst, type: string }
               - { name: link, type: string }
           - { name: siroko, label: Sadržaj preko cele širine, type: boolean, hidden: true }
+          - { name: bocno_sidebar, type: boolean, hidden: true }
           - { name: raspored, type: string, hidden: true }
           - { name: beleska, label: Beleška za urednike (ne prikazuje se na sajtu), type: text }
 
@@ -489,6 +491,66 @@ content:
               - { name: provera, label: Napomena o stručnoj proveri, type: string }
           - { name: slug, type: string, hidden: true }
           - { name: meni, type: string, hidden: true }
+      - name: vodici
+        label: Vodiči i materijali
+        type: group
+        items:
+        - name: stranica-materijali
+          label: "Brošure i materijali"
+          type: file
+          path: src/podaci/stranice/materijali.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-bioloska-prva-godina
+          label: "Prvih godinu dana sa biološkom terapijom"
+          type: file
+          path: src/podaci/stranice/bioloska-prva-godina.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-vodic-t2t
+          label: "Razumevanje T2T: ciljano lečenje reumatoidnog artritisa"
+          type: file
+          path: src/podaci/stranice/vodic-t2t.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-vodic-pracenje
+          label: "Praćenje bolesnika sa zapaljenskim reumatskim bolestima"
+          type: file
+          path: src/podaci/stranice/vodic-pracenje.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-vodic-metotreksat
+          label: "Optimalna primena metotreksata u reumatologiji"
+          type: file
+          path: src/podaci/stranice/vodic-metotreksat.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-vodic-lupus
+          label: "Vodič za obolele od sistemskog eritemskog lupusa"
+          type: file
+          path: src/podaci/stranice/vodic-lupus.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-vodic-osteoartroza
+          label: "Osteoartroza: vodič za pacijente"
+          type: file
+          path: src/podaci/stranice/vodic-osteoartroza.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-vezbe-za-zglobove
+          label: "Artritis traži vežbanje"
+          type: file
+          path: src/podaci/stranice/vezbe-za-zglobove.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
 
   - name: meni-podrska
     label: Podrška
@@ -535,6 +597,38 @@ content:
               - { name: sr, type: string }
               - { name: en, type: string }
               - { name: link, type: string }
+      - name: zivot-i-posao
+        label: Svakodnevni život i posao
+        type: group
+        items:
+        - name: stranica-svakodnevni-zivot
+          label: "Svakodnevni život sa reumatskom bolešću"
+          type: file
+          path: src/podaci/stranice/svakodnevni-zivot.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-porodica
+          label: "Za porodicu i negovatelje"
+          type: file
+          path: src/podaci/stranice/porodica.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-posao-mladi
+          label: "Prvi posao za mlade sa reumatskom bolešću"
+          type: file
+          path: src/podaci/stranice/posao-mladi.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-posao-povratak
+          label: "Povratak na posao posle rehabilitacije"
+          type: file
+          path: src/podaci/stranice/posao-povratak.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
 
   - name: meni-dogadjaji
     label: Događaji i vesti
@@ -664,6 +758,25 @@ content:
         label: Podržite ORS (donacije)
         type: file
         path: src/podaci/stranice/donacije.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+
+  - name: ostale-stranice
+    label: Ostale stranice
+    type: group
+    items:
+      - name: stranica-pristupacnost
+        label: "Izjava o pristupačnosti"
+        type: file
+        path: src/podaci/stranice/pristupacnost.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-privatnost
+        label: "Privatnost i kolačići"
+        type: file
+        path: src/podaci/stranice/privatnost.json
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice
