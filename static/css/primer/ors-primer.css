@@ -162,7 +162,7 @@ details.pitanje summary { font-weight: var(--base-text-weight-semibold); }
 details.pitanje[open] summary { border-bottom: 1px solid var(--borderColor-muted); }
 
 /* ---------- 7. Obaveštenja (Primer Banner / Flash) ---------- */
-.napomena, .med-napomena .wrap {
+.napomena, .med-napomena-okvir {
   background: var(--bgColor-attention-muted); border: 1px solid var(--borderColor-attention-muted); border-left-width: 1px;
   border-radius: var(--borderRadius-large); color: var(--fgColor-default); padding: 12px 16px;
 }

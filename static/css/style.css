@@ -887,7 +887,8 @@ body:has(.glavni-meni.otvoren) .poziv-helper { display: none; }
 
 /* ---- medicinska napomena, rečnik (26. 11.) ---- */
 .med-napomena { background: var(--krem); border-top: 1px solid var(--linija); margin-top: 48px; }
-.med-napomena .wrap { display: flex; gap: 12px; align-items: flex-start; padding-top: 16px; padding-bottom: 16px; }
+.sekcija + .med-napomena { margin-top: 0; }   /* sekcija iznad već ima donji razmak */
+.med-napomena-okvir { display: flex; gap: 12px; align-items: flex-start; padding-top: 16px; padding-bottom: 16px; }
 .med-napomena svg { width: 22px; height: 22px; flex: none; color: var(--roze-tamna); margin-top: 2px; }
 .med-napomena p { margin: 0; font-size: .95rem; color: var(--tekst); }
 .med-napomena a { font-weight: 700; }

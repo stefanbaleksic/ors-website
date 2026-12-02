@@ -372,8 +372,8 @@ MED_STRANE = ("index.html", "bolesti.html", "lekovi.html", "nova-dijagnoza.html"
 
 def medicinska_napomena(ime):
     if ime in MED_STRANE or ime.startswith(("bolest-", "lek-")):
-        return ('<aside class="med-napomena" aria-label="Medicinska napomena"><div class="wrap">' + OCTICONS["info"] + ''
-                '<p>%s</p></div></aside>\n' % MED_NAPOMENA)
+        return ('<aside class="med-napomena" aria-label="Medicinska napomena"><div class="wrap"><div class="med-napomena-okvir">' + OCTICONS["info"] + ''
+                '<p>%s</p></div></div></aside>\n' % MED_NAPOMENA)
     return ""
 
 
