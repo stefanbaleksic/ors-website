@@ -1,11 +1,12 @@
 {
- "id": 822,
- "naslov": "KONFERENCIJA LUPUS EVROPE 2027 u BEOGRADU",
- "datum": "2026-09-27",
- "teme": [
-  "vesti"
- ],
- "slika": "",
- "izvod": "Sastanak aktivista ORS-a sa Rikijem Čotai, članom borda Lupus Evrope u vezi saradnje sa ORS-om i organizaciji Konferencije LUPUS EVROPE 2027 u Beogradu. Riki Čotai",
- "html": "<p>Sastanak aktivista ORS-a sa Rikijem Čotai, članom borda Lupus Evrope u vezi saradnje sa ORS-om i organizaciji Konferencije LUPUS EVROPE 2027 u Beogradu.</p>\n<p><a href=\"{{ORS-FAJL:documents/%D0%A0%D0%B8%D0%BA%D0%B8%20%D0%A6%D0%BE%D1%82%D0%B0%D0%B8.docx}}\">Riki Čotai</a></p>"
+  "naslov": "Konferencija LUPUS EVROPE 2027 u Beogradu",
+  "id": 822,
+  "datum": "2026-09-27",
+  "istaknuto": false,
+  "teme": [
+    "vesti"
+  ],
+  "izvod": "Sastanak aktivista ORS-a sa Rikijem Čotai, članom borda Lupus Evrope u vezi saradnje sa ORS-om i organizaciji Konferencije LUPUS EVROPE 2027 u Beogradu. Riki Čotai",
+  "html": "<p>Sastanak aktivista ORS-a sa Rikijem Čotai, članom borda Lupus Evrope u vezi saradnje sa ORS-om i organizaciji Konferencije LUPUS EVROPE 2027 u Beogradu.</p>\n<p><a href=\"{{ORS-FAJL:documents/%D0%A0%D0%B8%D0%BA%D0%B8%20%D0%A6%D0%BE%D1%82%D0%B0%D0%B8.docx}}\">Riki Čotai</a></p>",
+  "slike_na_starom_sajtu": false
 }
