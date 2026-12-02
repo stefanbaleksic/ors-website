@@ -21,11 +21,13 @@ mogu da se uređuju u pregledaču, kroz obrazac, bez otvaranja koda. Za to služ
 
 ## Stranice od blokova
 
-Stranice iz menija (O nama, Članstvo, Kontakt, Donacije, Podrška, Projekti, Tek ste dobili dijagnozu),
-vodiči, Posao, Svakodnevni život, Za porodicu, Materijali, Privatnost i Pristupačnost čuvaju se u
-`src/podaci/stranice/*.json` i u CMS-u su raspoređene po stavkama glavnog menija. U HTML-u su ostale
-stranice-alati i liste (početna, pretraga, dnevnik simptoma, listići, mobilna aplikacija, priprema za
-pregled, lako za čitanje) i vodiči koje prave skripte iz `alati/` (ishrana, osteoporoza, priručnik o radu).
+Početna, stranice iz menija (O nama, Članstvo, Kontakt, Donacije, Podrška, Projekti, Tek ste dobili
+dijagnozu), vodiči, Posao, Svakodnevni život, Za porodicu, Materijali, Priprema za pregled, Lako za čitanje,
+Privatnost i Pristupačnost čuvaju se u `src/podaci/stranice/*.json` i u CMS-u su raspoređene po stavkama
+glavnog menija. Na početnoj je svaka sekcija jedan HTML blok: sekcije se pomeraju i brišu, a oznake `{{…}}`
+(vesti, događaji, istaknuti događaj) popunjava build. U HTML-u su ostale stranice-alati i liste (pretraga,
+dnevnik simptoma, listići, mobilna aplikacija) i vodiči koje prave skripte iz `alati/` (ishrana,
+osteoporoza, priručnik o radu).
 
 Bolesti, lekovi, česta pitanja, prava pacijenata i rečnik su u CMS-u sa poljima za srpski i engleski.
 U fajlovima stoje kao `{"sr": …, "en": …}`; `cms_podaci.py` ih pri build-u vraća u oblik sa kojim radi build.py.

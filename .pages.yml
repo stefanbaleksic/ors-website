@@ -323,6 +323,103 @@ components:
       - { name: kod, label: HTML, type: code, options: { format: html } }
 
 content:
+  # Početna: svaka sekcija je jedan blok (HTML) koji se pomera strelicama ili briše.
+  # Oznake {{…}} (npr. {{DOGADJAJI:3}}, {{ISTAKNUTO}}) popunjava build iz drugih sekcija CMS-a.
+  - name: stranica-index
+    label: Početna
+    type: file
+    path: src/podaci/stranice/index.json
+    format: json
+    operations: { create: false, delete: false }
+    fields: &polja-stranice
+      - { name: naslov, label: Naslov stranice, type: string, required: true }
+      - { name: uvod, label: Uvod ispod naslova, type: text }
+      - { name: opis, label: Opis za Google i deljenje, type: text }
+      - name: blokovi
+        label: Sadržaj (blokovi)
+        type: block
+        list: true
+        blocks:
+          - { name: naslov, component: b-naslov }
+          - { name: tekst, component: b-tekst }
+          - { name: ukratko, component: b-ukratko }
+          - { name: napomena, component: b-napomena }
+          - { name: citat, component: b-citat }
+          - { name: koraci, component: b-koraci }
+          - { name: kartice, component: b-kartice }
+          - { name: kartice_sa_slikom, component: b-kartice-sa-slikom }
+          - { name: brojke, component: b-brojke }
+          - { name: ljudi, component: b-ljudi }
+          - { name: fajlovi, component: b-fajlovi }
+          - { name: portret, component: b-portret }
+          - { name: partneri, component: b-partneri }
+          - { name: donatori, component: b-donatori }
+          - { name: uplata, component: b-uplata }
+          - { name: tekstovi_teme, component: b-tekstovi-teme }
+          - { name: osobe, component: b-osobe }
+          - { name: kontakti, component: b-kontakti }
+          - { name: html, component: b-html }
+      - name: bocno
+        label: Bočna kolona
+        type: block
+        list: true
+        blocks:
+          - name: sadrzaj
+            label: 'Okvir „Na ovoj stranici“'
+            fields:
+              - { name: naslov, label: Naslov okvira, type: string, default: Na ovoj stranici }
+              - name: dodatno
+                label: 'Dodatni linkovi (naslovi odeljka se dodaju sami)'
+                type: object
+                list: true
+                fields:
+                  - { name: tekst, label: Tekst, type: string, required: true }
+                  - { name: link, label: Link, type: string, required: true }
+          - { name: html, label: HTML (napredno), fields: [{ name: kod, label: HTML, type: code, options: { format: html } }] }
+          - name: okvir
+            label: Okvir
+            fields:
+              - { name: naslov, label: Naslov, type: string, required: true }
+              - { name: tekst, component: bogat-tekst }
+              - name: boja
+                label: Boja
+                type: select
+                default: obican
+                options:
+                  values:
+                    - { value: obican, label: Beli }
+                    - { value: roze, label: Roze }
+                    - { value: rezeda, label: Rezeda }
+              - { name: telefon, label: 'Telefon (npr. 060 33 44 692)', type: string }
+              - { name: mejl, label: E-pošta, type: string }
+              - { name: dugme_tekst, label: Tekst dugmeta, type: string }
+              - { name: dugme_link, label: Link dugmeta, type: string }
+              - name: dugme_boja
+                label: Boja dugmeta
+                type: select
+                default: roze
+                options:
+                  values:
+                    - { value: roze, label: Roze }
+                    - { value: rezeda, label: Rezeda }
+                    - { value: obrub, label: Samo ivica }
+      - { name: meni, label: 'Istaknuta stavka glavnog menija', type: string, hidden: true }
+      - name: mrvice
+        label: Putanja iznad naslova
+        type: object
+        list: true
+        hidden: true
+        fields:
+          - { name: tekst, type: string }
+          - { name: link, type: string }
+      - { name: siroko, label: Sadržaj preko cele širine, type: boolean, hidden: true }
+      - { name: bocno_sidebar, type: boolean, hidden: true }
+      - { name: klasa, type: string, hidden: true }
+      - { name: tip, type: string, hidden: true }
+      - { name: raspored, type: string, hidden: true }
+      - { name: beleska, label: Beleška za urednike (ne prikazuje se na sajtu), type: text }
+
+
   - name: meni-bolesti
     label: Reumatske bolesti
     type: group
@@ -333,92 +430,14 @@ content:
         path: src/podaci/stranice/nova-dijagnoza.json
         format: json
         operations: { create: false, delete: false }
-        fields: &polja-stranice
-          - { name: naslov, label: Naslov stranice, type: string, required: true }
-          - { name: uvod, label: Uvod ispod naslova, type: text }
-          - { name: opis, label: Opis za Google i deljenje, type: text }
-          - name: blokovi
-            label: Sadržaj (blokovi)
-            type: block
-            list: true
-            blocks:
-              - { name: naslov, component: b-naslov }
-              - { name: tekst, component: b-tekst }
-              - { name: ukratko, component: b-ukratko }
-              - { name: napomena, component: b-napomena }
-              - { name: citat, component: b-citat }
-              - { name: koraci, component: b-koraci }
-              - { name: kartice, component: b-kartice }
-              - { name: kartice_sa_slikom, component: b-kartice-sa-slikom }
-              - { name: brojke, component: b-brojke }
-              - { name: ljudi, component: b-ljudi }
-              - { name: fajlovi, component: b-fajlovi }
-              - { name: portret, component: b-portret }
-              - { name: partneri, component: b-partneri }
-              - { name: donatori, component: b-donatori }
-              - { name: uplata, component: b-uplata }
-              - { name: tekstovi_teme, component: b-tekstovi-teme }
-              - { name: osobe, component: b-osobe }
-              - { name: kontakti, component: b-kontakti }
-              - { name: html, component: b-html }
-          - name: bocno
-            label: Bočna kolona
-            type: block
-            list: true
-            blocks:
-              - name: sadrzaj
-                label: 'Okvir „Na ovoj stranici“'
-                fields:
-                  - { name: naslov, label: Naslov okvira, type: string, default: Na ovoj stranici }
-                  - name: dodatno
-                    label: 'Dodatni linkovi (naslovi odeljka se dodaju sami)'
-                    type: object
-                    list: true
-                    fields:
-                      - { name: tekst, label: Tekst, type: string, required: true }
-                      - { name: link, label: Link, type: string, required: true }
-              - { name: html, label: HTML (napredno), fields: [{ name: kod, label: HTML, type: code, options: { format: html } }] }
-              - name: okvir
-                label: Okvir
-                fields:
-                  - { name: naslov, label: Naslov, type: string, required: true }
-                  - { name: tekst, component: bogat-tekst }
-                  - name: boja
-                    label: Boja
-                    type: select
-                    default: obican
-                    options:
-                      values:
-                        - { value: obican, label: Beli }
-                        - { value: roze, label: Roze }
-                        - { value: rezeda, label: Rezeda }
-                  - { name: telefon, label: 'Telefon (npr. 060 33 44 692)', type: string }
-                  - { name: mejl, label: E-pošta, type: string }
-                  - { name: dugme_tekst, label: Tekst dugmeta, type: string }
-                  - { name: dugme_link, label: Link dugmeta, type: string }
-                  - name: dugme_boja
-                    label: Boja dugmeta
-                    type: select
-                    default: roze
-                    options:
-                      values:
-                        - { value: roze, label: Roze }
-                        - { value: rezeda, label: Rezeda }
-                        - { value: obrub, label: Samo ivica }
-          - { name: meni, label: 'Istaknuta stavka glavnog menija', type: string, hidden: true }
-          - name: mrvice
-            label: Putanja iznad naslova
-            type: object
-            list: true
-            hidden: true
-            fields:
-              - { name: tekst, type: string }
-              - { name: link, type: string }
-          - { name: siroko, label: Sadržaj preko cele širine, type: boolean, hidden: true }
-          - { name: bocno_sidebar, type: boolean, hidden: true }
-          - { name: raspored, type: string, hidden: true }
-          - { name: beleska, label: Beleška za urednike (ne prikazuje se na sajtu), type: text }
-
+        fields: *polja-stranice
+      - name: stranica-priprema-za-pregled
+        label: Pripremite se za pregled (lista za štampu)
+        type: file
+        path: src/podaci/stranice/priprema-za-pregled.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
       - name: bolesti
         label: Bolesti
         type: file
@@ -577,6 +596,13 @@ content:
         label: Podrška
         type: file
         path: src/podaci/stranice/podrska.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-lako-za-citanje
+        label: ORS lako za čitanje
+        type: file
+        path: src/podaci/stranice/lako-za-citanje.json
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice
