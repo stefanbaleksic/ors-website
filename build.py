@@ -9,7 +9,7 @@ Sadržaj se uređuje u:
   src/stranice/*.html      tekst stranica (latinicom; ćirilica se pravi automatski)
   src/podaci/stranice/*.json stranice iz menija, sastavljene od blokova (CMS; vidi blokovi.py)
   src/podaci/vesti.json    istaknute vesti na početnoj (najviše 9)
-  src/podaci/arhiva.json   SVE vesti i članci (novi članak dodajte na vrh)
+  src/podaci/clanci/*.json SVE vesti i članci, jedan fajl po članku (<id>.json; CMS: Članci)
   src/podaci/fajlovi.json  dokumenti za preuzimanje
   src/podaci/dogadjaji.json događaji
   src/podaci/bolesti.json  stranice o bolestima
@@ -548,6 +548,32 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 def ucitaj(ime):
     with open(os.path.join(SRC, "podaci", ime), encoding="utf-8") as f:
         return iz_cms(ime, json.load(f))  # {"sr", "en"} iz CMS-a -> [sr, en] (cms_podaci.py)
+
+
+def ucitaj_clanke():
+    """Svi članci iz src/podaci/clanci/<id>.json, najnoviji prvi (po datumu, pa po broju).
+    Slike koje CMS upiše kao /static/ors-slike/... vraćaju se u oblik sa kojim radi ostatak build-a."""
+    fasc = os.path.join(SRC, "podaci", "clanci")
+    out, vidjeni = [], {}
+    for ime in os.listdir(fasc):
+        if not ime.endswith(".json"):
+            continue
+        with open(os.path.join(fasc, ime), encoding="utf-8") as f:
+            a = json.load(f)
+        if a["id"] in vidjeni:
+            sys.exit("Članak broj %d postoji dva puta: %s i %s" % (a["id"], vidjeni[a["id"]], ime))
+        vidjeni[a["id"]] = ime
+        a["id"] = int(a["id"])
+        a["teme"] = a.get("teme") or ["vesti"]
+        if a.get("slika"):
+            a["slika"] = _cms_put(a["slika"])
+        a["html"] = re.sub(r'src="/?static/ors-slike/([^"]+)"', r'src="{{ORS-SLIKA:\1}}"', a.get("html") or "")
+        a["html"] = re.sub(r'(href|src)="/(static/[^"]+)"', r'\1="{{ROOT}}\2"', a["html"])
+        if not a.get("izvod"):
+            t = re.sub(r"\s+", " ", _bez_html(a["html"])).strip()
+            a["izvod"] = t if len(t) <= 200 else t[:200].rsplit(" ", 1)[0] + "…"
+        out.append(a)
+    return sorted(out, key=lambda a: (a["datum"], a["id"]), reverse=True)
 
 
 def _bez_sudara(p):
@@ -1813,7 +1839,14 @@ def telo_clanka(a):
     yt = yt_plejeri(a["html"])
     if yt:
         sl = ""
-    return odgovorne_slike(sl.replace(' loading="lazy"', "") + yt + h + nap)
+    dok = ""
+    if a.get("dokumenti"):   # dokumenti dodati u CMS-u (static/dokumenti/)
+        dok = '<ul class="fajlovi">%s</ul>' % "".join(
+            '<li><a href="%s"><span class="tip">%s</span>%s</a></li>' % (
+                "{{ROOT}}" + d["fajl"].lstrip("/") if d["fajl"].startswith("/static/") else d["fajl"],
+                os.path.splitext(d["fajl"])[1].lstrip(".").upper() or "PDF", html.escape(d.get("naziv") or os.path.basename(d["fajl"]), quote=False))
+            for d in a["dokumenti"] if d.get("fajl"))
+    return odgovorne_slike(sl.replace(' loading="lazy"', "") + yt + h + dok + nap)
 
 
 def stranica_clanka(a, arhiva, i):
@@ -2436,7 +2469,7 @@ def napravi():
     os.makedirs(os.path.join(DIST, "cir"))
     shutil.copytree(STATIC, os.path.join(DIST, "static"))
     ctx = {"vesti": ucitaj("vesti.json"), "dogadjaji": ucitaj("dogadjaji.json"), "bolesti": ucitaj("bolesti.json"),
-           "arhiva": ucitaj("arhiva.json"), "fajlovi": ucitaj("fajlovi.json"), "lekovi": ucitaj("lekovi.json")}
+           "arhiva": ucitaj_clanke(), "fajlovi": ucitaj("fajlovi.json"), "lekovi": ucitaj("lekovi.json")}
     pripremi_statiku()
     arhiva = ctx["arhiva"]
     arhiva.sort(key=lambda a: (a["datum"], a["id"]), reverse=True)

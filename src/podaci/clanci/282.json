@@ -1,0 +1,11 @@
+{
+ "id": 282,
+ "naslov": "Kako vitamin D utiče na osteoporozu",
+ "datum": "2017-09-03",
+ "teme": [
+  "saveti"
+ ],
+ "slika": "/static/ors-slike/images/vitamin-D.jpg",
+ "izvod": "Ako želite da saznate kako to vitamin D utiče na osteoporozu, klinkite ovde .",
+ "html": "<p>Ako želite da saznate kako to vitamin D utiče na osteoporozu, klinkite <a href=\"{{ORS-FAJL:files/Vitamin-D-Brosura-za-pacijente-mart-2014.pdf}}\">ovde</a>.</p>"
+}

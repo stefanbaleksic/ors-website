@@ -42,6 +42,19 @@ sa dugmetom, telefonom ili e-poštom). Blokovi se dodaju, brišu i pomeraju u CM
 - Ostale stranice su i dalje u `src/stranice/*.html`. Nova stranica u blokove: `python3 alati/u-blokove.py ime`,
   pa obrisati `src/stranice/ime.html` i dodati je u `.pages.yml`.
 
+## Članci (ceo tekst vesti)
+
+U CMS-u: **Događaji i vesti → Članci**. Svaki članak je poseban fajl (`src/podaci/clanci/<broj>.json`),
+a stranica `vest-<broj>.html` se pravi sama. Novi članak:
+
+1. „Novi“, pa upišite naslov, broj (sledeći slobodan: najveći broj u listi + 1), datum i teme.
+2. Tekst pišite u editoru; fotografije se ubacuju iz biblioteke „Slike za vesti“.
+3. Dokumenti (PDF, Word) idu u „Dokumenti za preuzimanje“ i pojavljuju se na kraju članka.
+4. Da bi se vest videla i na početnoj, dodajte karticu u **Vesti** sa linkom `vest-<broj>.html`.
+
+Stariji članci sa posebnim HTML-om (`<figure>`, `<details>`, ukupno 4) mogu pri čuvanju u editoru da izgube
+taj deo; njih je bolje menjati direktno na GitHub-u.
+
 ## Galerija
 
 U CMS-u: **Događaji i vesti → Galerija**. Novi događaj:

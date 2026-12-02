@@ -1,0 +1,11 @@
+{
+ "id": 379,
+ "naslov": "Pozivnica Udruženja roditelja i dece obolele od reumatskih bolesti",
+ "datum": "2019-10-07",
+ "teme": [
+  "vesti"
+ ],
+ "slika": "/static/ors-slike/images/Pozivnica-Udruzenja-roditelja-i-dece-obolele-od-RB.jpg",
+ "izvod": "",
+ "html": "<p><img src=\"{{ORS-SLIKA:images/Pozivnica-Udruzenja-roditelja-i-dece-obolele-od-RB.jpg}}\" alt=\"\"></p>"
+}

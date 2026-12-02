@@ -1,0 +1,11 @@
+{
+ "id": 25,
+ "naslov": "Priručnici",
+ "datum": "2016-02-23",
+ "teme": [
+  "saveti"
+ ],
+ "slika": "/static/ors-slike/images/24259891634_5766ce809d_o.jpg",
+ "izvod": "ORS je priredio tri priručnika koji pružaju savete i uputstva za pristupanje prema poslodavcu i i traženju posla tokom bolesti. Ispod možete preuzeti priručnike u odnosu na trenutak u vašoj…",
+ "html": "<p><a href=\"{{ORS-FAJL:images/kerosene-lamp-1202277.jpg}}\"><img src=\"{{ORS-SLIKA:images/kerosene-lamp-1202277.jpg}}\" alt=\"kerosene-lamp-1202277\"></a></p>\n<p>ORS je priredio tri priručnika koji pružaju savete i uputstva za pristupanje prema poslodavcu i i traženju posla tokom bolesti. Ispod možete preuzeti priručnike u odnosu na trenutak u vašoj karijeri.</p>\n<blockquote>\n<ol>\n<li><a href=\"{{ORS-FAJL:files/Prirucnik-za-mlade-ljude-koji-prvi-put-traze-posao.pdf}}\">Prirucnik za mlade ljude koji prvi put traze posao</a></li>\n<li><a href=\"{{ORS-FAJL:files/Prirucnik-za-ljude-sa-reum.-bolestima-koji-rade-kada-im-je-otkrivena-bolest.pdf}}\">Prirucnik za ljude sa reum. bolestima koji rade kada im je otkrivena bolest</a></li>\n<li><a href=\"{{ORS-FAJL:files/Prirucnik-za-ljude-sa-reum.bolestima-koji-se-ponovo-zaposljavju-posle-rehabilitacije.pdf}}\">Prirucnik za ljude sa reum.bolestima koji se ponovo zaposljavju posle rehabilitacije</a></li>\n</ol>\n</blockquote>"
+}

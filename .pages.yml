@@ -7,6 +7,12 @@ media:
     output: /static/ors-slike
     rename: safe
     categories: [image]
+  - name: dokumenti
+    label: Dokumenti (PDF, Word) za članke
+    input: static/dokumenti
+    output: /static/dokumenti
+    rename: safe
+    categories: [document]
 
 
 # ---------------------------------------------------------------- stranice od blokova
@@ -716,6 +722,80 @@ content:
               - name: opis
                 label: Opis u kalendaru
                 type: string
+
+      # Članci: ceo tekst svake vesti, jedan fajl po članku (src/podaci/clanci/<broj>.json).
+      # Stranica vest-<broj>.html se pravi sama; redosled na sajtu je po datumu.
+      - name: clanci
+        label: Članci (ceo tekst vesti)
+        type: collection
+        path: src/podaci/clanci
+        format: json
+        filename: '{fields.id}.json'
+        subfolders: false
+        view:
+          fields: [naslov, datum, id]
+          primary: naslov
+          sort: [datum, naslov, id]
+          search: [naslov, izvod]
+          default: { sort: datum, order: desc }
+        fields:
+          - { name: naslov, label: Naslov, type: string, required: true }
+          - name: id
+            label: 'Broj članka: sledeći slobodan broj (najveći + 1). Adresa je vest-<broj>.html i posle se ne menja.'
+            type: number
+            required: true
+            options: { min: 1, step: 1 }
+          - { name: datum, label: Datum, type: date, required: true }
+          - name: teme
+            label: Teme (prva je glavna; teme po bolesti se dodaju same)
+            type: select
+            options:
+              multiple: true
+              values:
+                - { value: saveti, label: 'Saveti' }
+                - { value: psiholoski-kutak, label: 'Psihološki kutak' }
+                - { value: savetovaliste, label: 'Savetovalište' }
+                - { value: sistemska-skleroza, label: 'Sistemska skleroza' }
+                - { value: brosure, label: 'Brošure' }
+                - { value: vesti, label: 'Vesti' }
+                - { value: obavestenja, label: 'Obaveštenja' }
+                - { value: aktivnosti, label: 'Aktivnosti ORS-a' }
+                - { value: izvestaji, label: 'Izveštaji' }
+                - { value: projekti, label: 'Projekti' }
+                - { value: kongres, label: 'Kongres UReS/ORS' }
+                - { value: stinova-nagrada, label: 'Stinova nagrada' }
+                - { value: podruznica-nis, label: 'Podružnica Niš' }
+                - { value: podruznica-novi-sad, label: 'Podružnica Novi Sad' }
+                - { value: eular, label: 'EULAR' }
+                - { value: eular-pare, label: 'EULAR PARE' }
+                - { value: agora, label: 'AGORA' }
+                - { value: enfa, label: 'ENFA' }
+                - { value: epis, label: 'EPIS' }
+                - { value: time2research, label: 'Time2Research' }
+          - name: slika
+            label: Glavna fotografija (kartica i vrh članka)
+            type: image
+            options: { media: slike }
+          - name: izvod
+            label: Kratak opis za kartice i pretragu (ako je prazno, uzima se početak teksta)
+            type: text
+          - name: html
+            label: Tekst članka
+            type: rich-text
+            required: true
+            options:
+              format: html
+              media: slike
+              preserve:
+                - { start: '{{', end: '}}' }
+          - name: dokumenti
+            label: Dokumenti za preuzimanje (na kraju članka)
+            type: object
+            list: true
+            fields:
+              - { name: naziv, label: 'Naziv (npr. Izveštaj sa konferencije)', type: string }
+              - { name: fajl, label: Fajl, type: file, required: true, options: { media: dokumenti } }
+          - { name: slike_na_starom_sajtu, type: boolean, hidden: true }
 
       # Galerija: svaki događaj ima svoju stranicu (galerija-<slug>.html). Prvi u listi je najnoviji
       # i stoji i na početnoj. Fotografije se pri objavi same smanjuju; naslovna 3:2 se pravi sama

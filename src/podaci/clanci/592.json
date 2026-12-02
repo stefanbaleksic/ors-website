@@ -1,0 +1,11 @@
+{
+ "id": 592,
+ "naslov": "Čestitka",
+ "datum": "2020-12-31",
+ "teme": [
+  "vesti"
+ ],
+ "slika": "/static/ors-slike/posts/December2020/tFef7EdER6WkiztbReyk.png",
+ "izvod": "Čestitka",
+ "html": "<p><a href=\"{{ORS-FAJL:čestitka.pdf}}\">Čestitka</a></p>"
+}

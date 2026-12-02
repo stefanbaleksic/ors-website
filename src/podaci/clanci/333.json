@@ -1,0 +1,11 @@
+{
+ "id": 333,
+ "naslov": "Srećan nam 11. rodjendan!",
+ "datum": "2018-10-09",
+ "teme": [
+  "vesti"
+ ],
+ "slika": "/static/ors-slike/images/rodjendan.jpg",
+ "izvod": "",
+ "html": "<p><img src=\"{{ORS-SLIKA:images/rodjendan.jpg}}\" alt=\"\"></p>"
+}
