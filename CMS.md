@@ -21,18 +21,41 @@ mogu da se uređuju u pregledaču, kroz obrazac, bez otvaranja koda. Za to služ
 
 ## Stranice od blokova
 
-Stranice iz menija (O nama, Članstvo, Kontakt, Donacije, Podrška, Projekti, Tek ste dobili dijagnozu)
-čuvaju se u `src/podaci/stranice/*.json` i u CMS-u su raspoređene po stavkama glavnog menija.
+Stranice iz menija (O nama, Članstvo, Kontakt, Donacije, Podrška, Projekti, Tek ste dobili dijagnozu),
+vodiči, Posao, Svakodnevni život, Za porodicu, Materijali, Privatnost i Pristupačnost čuvaju se u
+`src/podaci/stranice/*.json` i u CMS-u su raspoređene po stavkama glavnog menija. U HTML-u su ostale
+stranice-alati i liste (početna, pretraga, dnevnik simptoma, listići, mobilna aplikacija, priprema za
+pregled, lako za čitanje) i vodiči koje prave skripte iz `alati/` (ishrana, osteoporoza, priručnik o radu).
+
+Bolesti, lekovi, česta pitanja, prava pacijenata i rečnik su u CMS-u sa poljima za srpski i engleski.
+U fajlovima stoje kao `{"sr": …, "en": …}`; `cms_podaci.py` ih pri build-u vraća u oblik sa kojim radi build.py.
+Svako polje iz tih fajlova mora biti opisano u `.pages.yml`, jer CMS pri čuvanju briše polja koja ne poznaje.
 Svaka stranica ima listu **blokova** (naslov, tekst, koraci, kartice, ljudi, dokumenti, partneri,
 podaci za uplatu, najnoviji tekstovi iz teme, HTML…) i **bočnu kolonu** (okvir „Na ovoj stranici“ i okviri
 sa dugmetom, telefonom ili e-poštom). Blokovi se dodaju, brišu i pomeraju u CMS-u.
 
 - Od blokova `blokovi.py` pravi isti HTML koji je ranije bio pisan ručno (latinica, ćirilica i engleski).
 - Okvir „Na ovoj stranici“ sam navodi naslove koji imaju sidro i popunjeno polje „Tekst u okviru“.
+- Helperi (Podrška) i kontakt kartice (Kontakt) imaju svoja polja: ime, grad, adresa, termin, telefon, e-pošta.
 - Blok **HTML** je za delove koji još nemaju svoj obrazac (obrazac za prijavu, izbor iznosa donacije,
-  kartice kontakata i helpera). Menjajte ga pažljivo.
+  izbor grada sa mapom, tabele). Menjajte ga pažljivo.
 - Ostale stranice su i dalje u `src/stranice/*.html`. Nova stranica u blokove: `python3 alati/u-blokove.py ime`,
   pa obrisati `src/stranice/ime.html` i dodati je u `.pages.yml`.
+
+## Galerija
+
+U CMS-u: **Događaji i vesti → Galerija**. Novi događaj:
+
+1. Dodajte stavku i prevucite je na vrh liste (prvi događaj je najnoviji i stoji i na početnoj).
+2. Upišite naslov, adresu (npr. `dan-artritisa-2026`, stranica će biti `galerija-dan-artritisa-2026.html`), datum i kratak opis.
+3. Broj vesti (npr. 832) ako postoji vest o događaju; bez njega nema dugmeta „Pročitajte vest“.
+4. Dodajte fotografije (mogu i velike, direktno sa telefona). Prva je velika na stranici događaja.
+5. Po želji izaberite naslovnu i fokus (x i y od 0 do 1), ako bi automatski isečak odsekao glave.
+
+Pri objavi se fotografije same smanjuju: za kartice i mozaik na 800–900 px (WebP), a za prikaz u punoj
+veličini na najviše 2400 px (`static/ors-slike/_velike/`). Naslovna 3:2 sa ujednačenom obradom boja pravi
+se sama (`alati/naslovne-galerije.py --nove`) za svaki događaj koji je još nema. Ako ste fotografiju već
+sami obradili, uključite „Naslovna je već obrađena“. Opis fotografije za čitače ekrana je „Naslov, fotografija N“.
 
 ## Objava
 

@@ -21,8 +21,28 @@
       "nivo": "2"
     },
     {
-      "_block": "html",
-      "kod": "<div class=\"mreza mreza-3\">\n    <div class=\"kontakt-kartica\">\n      <h3>Kancelarija udruženja</h3>\n      <p class=\"uloga\">Opšta pitanja, saradnja, mediji</p>\n      <a class=\"mejl\" href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>\n    </div>\n    <div class=\"kontakt-kartica\" id=\"grad-beograd\" data-grad=\"beograd\">\n      <h3>Helper Beograd</h3>\n      <p class=\"uloga\">Tijana Bojanić, Institut za reumatologiju, Resavska 69, kabinet za radnu terapiju, 1. sprat</p>\n      <span class=\"termin\">Naizmenično: jedne nedelje ponedeljak, sreda i petak, sledeće utorak i četvrtak, 8–12 h</span>\n      <p class=\"uloga\">Za razgovor uživo i preuzimanje članske karte prvo pozovite helpera, radnim danima od 8 do 12 h.</p>\n      <a class=\"tel\" href=\"tel:+381603344692\" data-notr>060 33 44 692</a>\n      <a class=\"mejl\" href=\"mailto:helper.bg@ors.rs\">helper.bg@ors.rs</a>\n    </div>\n    <div class=\"kontakt-kartica\">\n      <h3>Predsednica</h3>\n      <p class=\"uloga\">Prim. dr Mirjana Lapčević</p>\n      <a class=\"mejl\" href=\"mailto:mlapcevic@ors.rs\">mlapcevic@ors.rs</a>\n    </div>\n  </div>"
+      "_block": "kontakti",
+      "stavke": [
+        {
+          "naslov": "Kancelarija udruženja",
+          "opis": "Opšta pitanja, saradnja, mediji",
+          "mejl": "udruzenje@ors.rs"
+        },
+        {
+          "naslov": "Helper Beograd",
+          "grad": "beograd",
+          "opis": "Tijana Bojanić, Institut za reumatologiju, Resavska 69, kabinet za radnu terapiju, 1. sprat",
+          "termin": "Naizmenično: jedne nedelje ponedeljak, sreda i petak, sledeće utorak i četvrtak, 8–12 h",
+          "napomena": "Za razgovor uživo i preuzimanje članske karte prvo pozovite helpera, radnim danima od 8 do 12 h.",
+          "telefon": "060 33 44 692",
+          "mejl": "helper.bg@ors.rs"
+        },
+        {
+          "naslov": "Predsednica",
+          "opis": "Prim. dr Mirjana Lapčević",
+          "mejl": "mlapcevic@ors.rs"
+        }
+      ]
     },
     {
       "_block": "naslov",
@@ -32,8 +52,40 @@
       "id": "podruznice"
     },
     {
-      "_block": "html",
-      "kod": "<div class=\"mreza mreza-3\">\n    <div class=\"kontakt-kartica\" id=\"grad-novi-sad\" data-grad=\"novi-sad\">\n      <h3>Novi Sad</h3>\n      <p class=\"uloga\">Tanja Radujković, predsednica podružnice. Kancelarija u Specijalnoj bolnici za reumatske bolesti (Jodna banja).</p>\n      <a class=\"tel\" href=\"tel:+381603355629\" data-notr>060 33 55 629</a>\n      <a class=\"mejl\" href=\"mailto:novisad@ors.rs\">novisad@ors.rs</a>\n      <p class=\"uloga\">Helper u Jodnoj banji: <a href=\"tel:+381603344672\" data-notr>060 33 44 672</a></p>\n    </div>\n    <div class=\"kontakt-kartica\" id=\"grad-nis\" data-grad=\"nis\">\n      <h3>Niš</h3>\n      <p class=\"uloga\">Danijela Janković, predsednica podružnice i helper u Niškoj banji</p>\n      <a class=\"tel\" href=\"tel:+381603344638\" data-notr>060 33 44 638</a>\n      <a class=\"mejl\" href=\"mailto:ors.nis@ors.rs\">ors.nis@ors.rs</a>\n      <p class=\"uloga\">Helper Niška banja: <a href=\"tel:+381603366842\" data-notr>060 33 66 842</a></p>\n    </div>\n    <div class=\"kontakt-kartica\" id=\"grad-uzice\" data-grad=\"uzice\">\n      <h3>Užice</h3>\n      <p class=\"uloga\">Dr Danica Bešević, predsednica podružnice</p>\n      <span class=\"termin\">Pozivi ponedeljkom, 9–11 h</span>\n      <a class=\"tel\" href=\"tel:+381603344629\" data-notr>060 33 44 629</a>\n      <a class=\"mejl\" href=\"mailto:dbesevic@ors.rs\">dbesevic@ors.rs</a>\n    </div>\n    <div class=\"kontakt-kartica\" id=\"grad-kragujevac\" data-grad=\"kragujevac\">\n      <h3>Kragujevac</h3>\n      <p class=\"uloga\">Gordana Matić, predsednica podružnice i helper</p>\n      <a class=\"tel\" href=\"tel:+381603344628\" data-notr>060 33 44 628</a>\n      <a class=\"mejl\" href=\"mailto:gmatic@ors.rs\">gmatic@ors.rs</a>\n    </div>\n  </div>"
+      "_block": "kontakti",
+      "stavke": [
+        {
+          "naslov": "Novi Sad",
+          "grad": "novi-sad",
+          "opis": "Tanja Radujković, predsednica podružnice. Kancelarija u Specijalnoj bolnici za reumatske bolesti (Jodna banja).",
+          "telefon": "060 33 55 629",
+          "mejl": "novisad@ors.rs",
+          "dodatno": "Helper u Jodnoj banji: <a href=\"tel:+381603344672\" data-notr>060 33 44 672</a>"
+        },
+        {
+          "naslov": "Niš",
+          "grad": "nis",
+          "opis": "Danijela Janković, predsednica podružnice i helper u Niškoj banji",
+          "telefon": "060 33 44 638",
+          "mejl": "ors.nis@ors.rs",
+          "dodatno": "Helper Niška banja: <a href=\"tel:+381603366842\" data-notr>060 33 66 842</a>"
+        },
+        {
+          "naslov": "Užice",
+          "grad": "uzice",
+          "opis": "Dr Danica Bešević, predsednica podružnice",
+          "termin": "Pozivi ponedeljkom, 9–11 h",
+          "telefon": "060 33 44 629",
+          "mejl": "dbesevic@ors.rs"
+        },
+        {
+          "naslov": "Kragujevac",
+          "grad": "kragujevac",
+          "opis": "Gordana Matić, predsednica podružnice i helper",
+          "telefon": "060 33 44 628",
+          "mejl": "gmatic@ors.rs"
+        }
+      ]
     },
     {
       "_block": "naslov",
@@ -42,8 +94,20 @@
       "razmak": true
     },
     {
-      "_block": "html",
-      "kod": "<div class=\"mreza mreza-3\">\n    <div class=\"kontakt-kartica\"><h3>Sistemska skleroza</h3><p class=\"uloga\">Tijana Bojanić</p><a class=\"tel\" href=\"tel:+381603344692\" data-notr>060 33 44 692</a></div>\n    <div class=\"kontakt-kartica\"><h3>Fibromijalgija</h3><p class=\"uloga\">Marija Bučić</p><a class=\"tel\" href=\"tel:+381603366840\" data-notr>060 33 66 840</a><a class=\"mejl\" href=\"mailto:mbucic@ors.rs\">mbucic@ors.rs</a></div>\n  </div>"
+      "_block": "kontakti",
+      "stavke": [
+        {
+          "naslov": "Sistemska skleroza",
+          "opis": "Tijana Bojanić",
+          "telefon": "060 33 44 692"
+        },
+        {
+          "naslov": "Fibromijalgija",
+          "opis": "Marija Bučić",
+          "telefon": "060 33 66 840",
+          "mejl": "mbucic@ors.rs"
+        }
+      ]
     }
   ]
 }

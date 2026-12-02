@@ -1,0 +1,152 @@
+{
+  "naslov": "Praćenje bolesnika sa zapaljenskim reumatskim bolestima",
+  "meni": "bolesti",
+  "opis": "Kako se prati reumatoidni, psorijazni artritis i ankilozirajući spondilitis: cilj lečenja, indeksi aktivnosti DAS28, SDAI, CDAI, DAPSA, ASDAS i BASDAI, upitnici HAQ i BASFI i kontrole krvi tokom lečenja.",
+  "uvod": "Tekst prezentacije „Praćenje bolesnika sa zapaljenskim reumatskim bolestima“, prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Lekovi",
+      "link": "lekovi.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 26. 11. 2026: tekst prepisan sa slajdova (skenirani PDF), čeka proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Prezentaciju je pripremio dr Jovan Nedović, Institut za lečenje i rehabilitaciju „Niška Banja“. Na sajt je prenet tekst sa slajdova; upitnici (DAS28, DAPSA, ASDAS, BASDAI, HAQ, BASFI) nalaze se kao slike u originalu. Učestalost kontrola uvek određuje vaš lekar. Celu prezentaciju možete <a href=\"#pdf-naslov\">preuzeti kao PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta podrazumeva praćenje",
+      "nivo": "2",
+      "id": "sta-je"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Praćenje bolesnika sa hroničnim zapaljenskim reumatskim bolestima podrazumeva:</p>\n<ol>\n      <li>praćenje aktivnosti bolesti radi procene efekata lečenja i</li>\n      <li>praćenje potencijalnih neželjenih efekata lekova.</li>\n    </ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Cilj lečenja",
+      "nivo": "2",
+      "id": "cilj",
+      "u_sadrzaju": "Cilj lečenja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Izlečenje hroničnih zapaljenskih reumatskih bolesti (reumatoidni artritis, RA; psorijazni artritis, PsA; ankilozirajući spondilitis, AS) nije moguće. Cilj lečenja je:</p>\n<ol>\n      <li>postizanje remisije (odsustvo znakova zapaljenja) ili</li>\n      <li>niske aktivnosti (minimalno prisustvo znakova zapaljenja).</li>\n    </ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Procena aktivnosti bolesti",
+      "nivo": "2",
+      "id": "aktivnost",
+      "u_sadrzaju": "Procena aktivnosti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ol>\n      <li>Broj bolnih i otečenih zglobova, subjektivne procene bolesnika i lekara pomoću tzv. VAS skale.</li>\n      <li>Laboratorijski parametri (brzina sedimentacije eritrocita i koncentracija CRP-a).</li>\n    </ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kompozitni indeksi aktivnosti",
+      "nivo": "3",
+      "id": "indeksi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ol>\n      <li>Reumatoidni artritis: <span data-notr>DAS28, SDAI, CDAI</span></li>\n      <li>Psorijazni artritis: <span data-notr>DAS44, DAPSA, cDAPSA</span></li>\n      <li>Ankilozirajući spondilitis: <span data-notr>ASDAS</span> i <span data-notr>BASDAI</span></li>\n    </ol>"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"tabela-omot\" tabindex=\"0\" role=\"region\" aria-label=\"Tabela: Upoređivanje kompozitnih indeksa za reumatoidni artritis\"><table class=\"uska slozena\">\n      <caption>Upoređivanje kompozitnih indeksa za reumatoidni artritis</caption>\n      <thead><tr><th scope=\"col\">Aktivnost</th><th scope=\"col\"><span data-notr>DAS28</span></th><th scope=\"col\"><span data-notr>SDAI</span></th><th scope=\"col\"><span data-notr>CDAI</span></th></tr></thead>\n      <tbody>\n        <tr><td data-label=\"Aktivnost\">Remisija</td><td data-label=\"DAS28\">&lt; 2,6</td><td data-label=\"SDAI\">≤ 3,3</td><td data-label=\"CDAI\">≤ 2,8</td></tr>\n        <tr><td data-label=\"Aktivnost\">Niska</td><td data-label=\"DAS28\">2,6 do 3,2</td><td data-label=\"SDAI\">3,4 do 11,0</td><td data-label=\"CDAI\">2,9 do 10,0</td></tr>\n        <tr><td data-label=\"Aktivnost\">Umerena</td><td data-label=\"DAS28\">3,2 do 5,1</td><td data-label=\"SDAI\">11,1 do 26,0</td><td data-label=\"CDAI\">10,1 do 22,0</td></tr>\n        <tr><td data-label=\"Aktivnost\">Visoka</td><td data-label=\"DAS28\">&gt; 5,1</td><td data-label=\"SDAI\">26,1 do 86,0</td><td data-label=\"CDAI\">22,1 do 76,0</td></tr>\n      </tbody>\n    </table></div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Remisija i niska aktivnost su cilj lečenja.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "DAPSA za psorijazni artritis",
+      "nivo": "3",
+      "id": "dapsa"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><span data-notr>DAPSA</span> (<span lang=\"en\" data-notr>Disease Activity in PSoriatic Arthritis</span>) je zbir broja bolnih zglobova (0–68), broja otečenih zglobova (0–66), CRP-a (mg/dl), bolesnikove procene aktivnosti bolesti u poslednjoj nedelji (0–10) i bolesnikove procene bola u zglobovima u poslednjoj nedelji (0–10).</p>\n<p>Aktivnost bolesti: 0–4 remisija, 5–14 niska, 15–28 umerena, više od 28 visoka.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "ASDAS i BASDAI za ankilozirajući spondilitis",
+      "nivo": "3",
+      "id": "asdas"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><span data-notr>ASDAS</span> se računa iz bola u leđima, bola i otoka perifernih zglobova, trajanja jutarnje ukočenosti, bolesnikove opšte procene (sve na skali 0–10) i CRP-a ili sedimentacije. Stanja aktivnosti bolesti: manje od 1,3 neaktivna bolest, od 1,3 do 2,1 niska, od 2,1 do 3,5 visoka i više od 3,5 veoma visoka aktivnost. Smanjenje za 1,1 ili više je klinički važno poboljšanje, a za 2,0 ili više veliko poboljšanje.</p>\n<p><span data-notr>BASDAI</span> je upitnik u kome bolesnik na skali od 0 (bez) do 10 (veoma jak) označava kako se osećao u prethodnoj nedelji:</p>\n<ol>\n      <li>Kako biste opisali ukupan nivo umora/iscrpljenosti koji ste imali?</li>\n      <li>Kako biste opisali sveukupni nivo bola u leđima, vratu ili kuku zbog AS?</li>\n      <li>Kako biste opisali sveukupni nivo bola/otoka u zglobovima koji ste imali, ne računajući leđa, vrat i kukove?</li>\n      <li>Kako biste opisali nivo nelagodnosti regije koja je bolna na dodir ili pritisak?</li>\n      <li>Kako biste opisali nivo jutarnje ukočenosti koju ste imali od trenutka buđenja?</li>\n      <li>Koliko dugo traje Vaša jutarnja ukočenost od trenutka buđenja? (od 0 do 2 ili više sati)</li>\n    </ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada i koliko često određivati indekse aktivnosti",
+      "nivo": "3",
+      "id": "kada",
+      "u_sadrzaju": "Kada određivati indekse"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Na početku bolesti i pri započinjanju lečenja tzv. lekovima koji menjaju tok bolesti (LKMTB), kao što su metotreksat, salazopirin, azatioprin, leflunomid, hlorokin, hidroksihlorokin i biološki lekovi.</li>\n      <li>U početku lečenja ove indekse bi trebalo određivati na 1–3 meseca.</li>\n      <li>Kada se dostigne cilj lečenja, onda na 6 meseci.</li>\n    </ul>\n<p>Simptome između pregleda možete beležiti u <a href=\"dnevnik-simptoma.html\">dnevnik simptoma</a> i poneti ga na <a href=\"priprema-za-pregled.html\">pregled</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Indeksi za procenu funkcionalne sposobnosti",
+      "nivo": "2",
+      "id": "funkcija",
+      "u_sadrzaju": "Funkcionalna sposobnost"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ol>\n      <li><span data-notr>HAQ</span> za reumatoidni i psorijazni artritis: upitnik o tome koliko teško u prethodnoj nedelji obavljate svakodnevne radnje (oblačenje i doterivanje, ustajanje, jelo, hodanje, higijena, dohvatanje, stisak, aktivnosti), od „bez ikakvih teškoća“ do „ne mogu da uradim“, i koja pomagala koristite.</li>\n      <li><span data-notr>BASFI</span> za ankilozirajući spondilitis: deset pitanja o prethodnom mesecu, na primer obuvanje čarapa, pretklon i podizanje olovke s poda, ustajanje sa stolice i s poda, stajanje 10 minuta, penjanje uz 12–15 stepenika, gledanje preko ramena i obavljanje fizički zahtevnih i svakodnevnih aktivnosti. Rezultat je zbir vrednosti podeljen sa 10.</li>\n    </ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Praćenje potencijalnih neželjenih efekata lekova",
+      "nivo": "2",
+      "id": "nezeljeni-efekti",
+      "u_sadrzaju": "Neželjeni efekti lekova"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ol>\n      <li>Krvna slika: broj eritrocita, leukocita i trombocita.</li>\n      <li>Analize za jetru (AST, ALT).</li>\n      <li>Bubreg (kreatinin i pregled mokraće).</li>\n    </ol>\n<p>Ove analize:</p>\n<ul>\n      <li>rade se pre početka lečenja,</li>\n      <li>zatim na 1–2 nedelje narednog meseca,</li>\n      <li>zatim mesečno naredna 2 meseca,</li>\n      <li>a nakon toga na 3 meseca.</li>\n    </ul>\n<p>Više o kontrolama kod metotreksata: <a href=\"vodic-metotreksat.html\">Optimalna primena metotreksata</a>.</p>"
+    },
+    {
+      "_block": "html",
+      "kod": "<section class=\"vezbe-pdf\" aria-labelledby=\"pdf-naslov\">\n      <h2 id=\"pdf-naslov\">Prezentacija za štampu</h2>\n      <p>Original sadrži i slike upitnika DAS28, DAPSA, ASDAS, BASDAI, HAQ i BASFI.</p>\n      <a class=\"dugme dugme-roze\" href=\"{{ORS-FAJL:files/Praćenje-reumatskih-bolesnika-sa-zapaljenskim-reumatskim-bolestima.pdf}}\" download>Preuzmite prezentaciju (PDF, 461 KB)</a>\n      <p class=\"pomoc\">Autor: dr Jovan Nedović, Institut „Niška Banja“.</p>\n    </section>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Prezentacija u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Praćenje-reumatskih-bolesnika-sa-zapaljenskim-reumatskim-bolestima.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa upitnicima.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Povezano",
+      "tekst": "<p><a href=\"lekovi.html\">Lekovi i terapije</a></p>\n<p><a href=\"dnevnik-simptoma.html\">Dnevnik simptoma</a></p>\n<p><a href=\"priprema-za-pregled.html\">Priprema za pregled</a></p>"
+    }
+  ]
+}

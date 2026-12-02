@@ -27,6 +27,7 @@ from ilustracije import ILUSTRACIJE
 from octicons import OCTICONS
 from prevod_en import PrevodilacEn, kljuc
 from blokovi import stranica_iz_blokova
+from cms_podaci import iz_cms
 
 KOREN = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(KOREN, "src")
@@ -546,7 +547,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 # ---------------------------------------------------------------- podaci
 def ucitaj(ime):
     with open(os.path.join(SRC, "podaci", ime), encoding="utf-8") as f:
-        return json.load(f)
+        return iz_cms(ime, json.load(f))  # {"sr", "en"} iz CMS-a -> [sr, en] (cms_podaci.py)
 
 
 def _bez_sudara(p):
@@ -609,12 +610,40 @@ def mala_slika(put, sirina=800):
     return "{{ROOT}}static/ors-slike/" + mala
 
 
-def _gal_slika(put, sirina):
+def _gal_slika(put, sirina, opis=""):
     from PIL import Image
     m = mala_slika(put, sirina)
     lok = os.path.join(STATIC, unquote(m.replace("{{ROOT}}static/", ""))) if m.startswith("{{ROOT}}static/") else None
     w, h = Image.open(lok).size if lok and os.path.exists(lok) else (sirina, round(sirina * .75))
-    return m, w, h, html.escape(SLIKE_ALT.get(put, ""), quote=True)
+    return m, w, h, html.escape(SLIKE_ALT.get(_cms_put(put), opis), quote=True)
+
+
+VELIKA = 2400   # najduža strana fotografije u punoj veličini (galerija)
+
+
+def velika_slika(put):
+    """Fotografija u punoj veličini za galeriju. Velike fotografije iz CMS-a (npr. JPG sa telefona od 4000 px)
+    pri objavi se smanjuju na najviše VELIKA px i pretvaraju u WebP (static/ors-slike/_velike/); original ostaje."""
+    s = slika(put)
+    if not s.startswith("{{ROOT}}static/ors-slike/"):
+        return s
+    izvor = s[len("{{ROOT}}static/ors-slike/"):]
+    lok = os.path.join(STATIC, "ors-slike", unquote(izvor))
+    try:
+        from PIL import Image, ImageOps
+        im = Image.open(lok)
+        if izvor.endswith(".webp") and max(im.size) <= VELIKA:
+            return s
+        velika = "_velike/" + os.path.splitext(izvor)[0] + ".webp"
+        cilj = os.path.join(STATIC, "ors-slike", unquote(velika))
+        if not os.path.exists(cilj):
+            im = ImageOps.exif_transpose(im).convert("RGB")
+            im.thumbnail((VELIKA, VELIKA), Image.LANCZOS)
+            os.makedirs(os.path.dirname(cilj), exist_ok=True)
+            im.save(cilj, "WEBP", quality=80, method=6)
+        return "{{ROOT}}static/ors-slike/" + velika
+    except Exception:
+        return s
 
 
 GAL_PROZOR = """<dialog class="galerija-prozor" id="galerija-prozor" aria-label="Fotografija">
@@ -634,7 +663,7 @@ def galerija_html():
     G = ucitaj("galerija.json")
     for d in G:
         put = d.get("naslovna") or d.get("istaknuta") or d["slike"][0]
-        m, w, h, alt = _gal_slika(put, 800)
+        m, w, h, alt = _gal_slika(put, 800, _bez_html(d["naslov"]))
         if os.path.exists(os.path.join(STATIC, "img", "galerija", d["slug"] + ".webp")):   # obrađena naslovna 3:2 (alati/naslovne-galerije.py)
             m, w, h = "{{ROOT}}static/img/galerija/%s.webp" % d["slug"], 960, 640
         n = len(d["slike"])
@@ -653,15 +682,17 @@ def stranice_galerije():
     out = []
     for i, d in enumerate(G):
         prva, ostale = d["slike"][0], d["slike"][1:]
-        m, w, h, alt = _gal_slika(prva, 1600)
+        ime = _bez_html(d["naslov"])
+        m, w, h, alt = _gal_slika(prva, 1600, ime + ", fotografija 1")
         telo = '<div class="wrap gal-dogadjaj">'
-        telo += '<p class="gal-meta">%s · <a href="%s">Pročitajte vest</a> · <a href="galerija.html">Svi događaji</a></p>' % (d["datum"], VEST_LINK.get(d["vest"], "arhiva.html"))
-        telo += '<figure class="gal-velika"><a href="%s" data-galerija="g"><img src="%s" alt="%s" width="%d" height="%d" decoding="async"></a></figure>' % (slika(prva), m, alt, w, h)
+        vest = ' · <a href="%s">Pročitajte vest</a>' % VEST_LINK.get(d["vest"], "arhiva.html") if d.get("vest") else ""
+        telo += '<p class="gal-meta">%s%s · <a href="galerija.html">Svi događaji</a></p>' % (d["datum"], vest)
+        telo += '<figure class="gal-velika"><a href="%s" data-galerija="g"><img src="%s" alt="%s" width="%d" height="%d" decoding="async"></a></figure>' % (velika_slika(prva), m, alt, w, h)
         if ostale:
             telo += '<ul class="gal-mozaik">'
-            for put in ostale:
-                m2, w2, h2, alt2 = _gal_slika(put, 900)
-                telo += '<li><a href="%s" data-galerija="g"><img src="%s" alt="%s" loading="lazy" decoding="async" width="%d" height="%d"></a></li>' % (slika(put), m2, alt2, w2, h2)
+            for j, put in enumerate(ostale, 2):
+                m2, w2, h2, alt2 = _gal_slika(put, 900, "%s, fotografija %d" % (ime, j))
+                telo += '<li><a href="%s" data-galerija="g"><img src="%s" alt="%s" loading="lazy" decoding="async" width="%d" height="%d"></a></li>' % (velika_slika(put), m2, alt2, w2, h2)
             telo += '</ul>'
         pre, posle = G[i - 1] if i > 0 else None, G[i + 1] if i + 1 < len(G) else None
         telo += '<nav class="gal-dalje" aria-label="Drugi događaji">'
@@ -687,13 +718,14 @@ def istaknuto_html():
     w, h = Image.open(lok).size if lok and os.path.exists(lok) else (1200, 900)
     if os.path.exists(os.path.join(STATIC, "img", "galerija", d["slug"] + ".webp")):   # ista obrađena naslovna 3:2 kao u Galeriji
         m, w, h = "{{ROOT}}static/img/galerija/%s.webp" % d["slug"], 960, 640
-    alt = html.escape(SLIKE_ALT.get(put, ""), quote=True)
+    alt = html.escape(SLIKE_ALT.get(_cms_put(put), _bez_html(d["naslov"])), quote=True)
     opis = "<p>%s</p>" % d["opis"] if d.get("opis") else ""
+    vest = '<a class="dugme dugme-roze" href="{{VEST:%d}}">Pročitajte vest</a>' % d["vest"] if d.get("vest") else ""
     return ('<section class="sekcija sekcija-bela istaknuto-dogadjaj" aria-labelledby="istaknuto-naslov"><div class="wrap">'
             '<figure class="istaknuto-slika"><img src="%s" alt="%s" width="%d" height="%d" decoding="async"></figure>'
             '<div class="istaknuto-tekst"><p class="nadnaslov">Najnoviji događaj · %s</p><h2 id="istaknuto-naslov">%s</h2>%s'
-            '<div class="dugmad"><a class="dugme dugme-roze" href="{{VEST:%d}}">Pročitajte vest</a><a class="dugme dugme-obrub" href="galerija-%s.html">Fotografije</a></div></div>'
-            '</div></section>') % (m, alt, w, h, d["datum"], d["naslov"], opis, d["vest"], d["slug"])
+            '<div class="dugmad">%s<a class="dugme dugme-obrub" href="galerija-%s.html">Fotografije</a></div></div>'
+            '</div></section>') % (m, alt, w, h, d["datum"], d["naslov"], opis, vest, d["slug"])
 
 
 _MRTVI = None

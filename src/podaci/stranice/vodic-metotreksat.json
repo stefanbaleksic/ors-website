@@ -1,0 +1,237 @@
+{
+  "naslov": "Optimalna primena metotreksata u reumatologiji",
+  "meni": "bolesti",
+  "opis": "Poruke za pacijente sa hroničnim artritisima: kako deluje metotreksat, doziranje, tablete i injekcije, folna kiselina, kontrole krvi, kada se lek prekida, trudnoća, infekcije, operacije i vakcine.",
+  "uvod": "Tekst brošure „Optimalna primena metotreksata u reumatologiji: poruke za pacijente sa hroničnim artritisima“ (Udruženje reumatologa Srbije), prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Lekovi",
+      "link": "lekovi.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 26. 11. 2026: tekst preuzet OCR-om iz PDF-a, čeka proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Brošuru su pripremili doc. dr Sonja Stojanović (Institut „Niška Banja“, Medicinski fakultet u Nišu) i Radna grupa za reumatoidni artritis Udruženja reumatologa Srbije. Dozu i kontrole uvek određuje vaš lekar. Celu brošuru možete <a href=\"#pdf-naslov\">preuzeti kao PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Poštovani pacijenti",
+      "nivo": "2",
+      "id": "uvod"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Hronični artritisi (zapaljenja zglobova) su bolesti nedovoljno poznate etiologije (ne zna se tačan uzrok nastanka), te stoga nema njihovog definitivnog izlečenja. Međutim, pravovremeno postavljena dijagnoza i rano započeta terapija lekovima koji utiču na tok bolesti mogu da uspostave dobru kontrolu artritisa, omoguće svakodnevno normalno funkcionisanje obolelog i spreče nastanak komplikacija bolesti.</p>\n<p>Zbog toga je važno da budete upoznati sa značajem pridržavanja propisanoj terapiji i neophodnošću redovnih kontrola reumatologa (adherenca i perzistencija). Danas pacijent sa hroničnim artritisom ima ravnopravan, partnerski odnos sa svojim reumatologom u planiranju lečenja. Terapija bilo kojim lekom uvodi se uvek uz saglasnost bolesnika.</p>\n<p>Ova brošura Vas informiše o najčešćim dilemama vezanim za upotrebu metotreksata, najčešće propisivanog leka za hronične artritise.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Opšta razmatranja",
+      "nivo": "2",
+      "id": "opste",
+      "u_sadrzaju": "Opšta razmatranja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Metotreksat (MTX) je osnovni lek koji utiče na tok bolesti, „zlatni standard“ za dugotrajnu terapiju hroničnih artritisa: reumatoidnog artritisa, juvenilnog idiopatskog artritisa, psorijaznog artritisa.</li>\n      <li>Prva saopštenja o njegovoj upotrebi kod reumatskih bolesti datiraju iz 1960-ih godina i vezana su za lečenje psorijaze i reumatoidnog artritisa (RA). Nakon kliničkih studija koje su sprovedene 80-ih godina prošlog veka, MTX postaje stožer terapije RA i drugih hroničnih artritisa.</li>\n      <li>Koristi se u terapiji sistemskih bolesti vezivnog tkiva: sistemskog eritemskog lupusa, polimiozitisa, sistemske skleroze.</li>\n      <li>Terapiju treba započeti rano, odmah nakon postavljanja dijagnoze, ako nema kontraindikacija (stanja u kojima nije dozvoljena primena leka).</li>\n      <li>Ako se pravovremeno uvede optimalna doza metotreksata (od 15 do 25 mg nedeljno) i promeni stil života (izbegavanje infekcija i stresa, dovoljno sna noću i odmor tokom dana, upražnjavanje preporučene fizičke aktivnosti i vežbi, zdrava ishrana; vidite i ORS <a href=\"{{ORS-FAJL:files/Priručnik ORS - ishrana.pdf}}\">Priručnik za ishranu</a> doc. dr Vere Milić), kod 75% obolelih se može zaustaviti dalje napredovanje bolesti.</li>\n      <li>Primenjuje se kao monoterapija ili u kombinaciji sa drugim hemijskim lekovima koji utiču na tok bolesti ili sa biološkim i usmerenim lekovima (JAK inhibitorima).</li>\n      <li>Preporuka je da se, kada se uvede biološka terapija ili terapija JAK inhibitorima, nastavi sa primenom metotreksata, zato što on sprečava razvoj antitela na navedene lekove, odnosno smanjuje razvoj sekundarnog neuspeha lečenja tim lekovima.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako deluje metotreksat",
+      "nivo": "2",
+      "id": "kako-deluje",
+      "u_sadrzaju": "Kako deluje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Osnovni mehanizam dejstva je inhibicija dihidrofolat reduktaze i drugih enzima koji učestvuju u metaboličkom putu folne kiseline, smanjujući tako biosintezu molekula DNK. Pored toga, metotreksat povećava oslobađanje adenozina u tkivima, što dodatno povećava antizapaljensko dejstvo leka.</li>\n      <li>Terapijska efikasnost metotreksata posledica je antifolatne aktivnosti, antizapaljenskog delovanja, ali i delovanja na imunološki sistem.</li>\n      <li>U reumatologiji se primenjuje u malim dozama i tada dominira antizapaljensko i imunomodulatorno dejstvo leka.</li>\n      <li><strong>Metotreksat ispoljava svoje dejstvo za 6 do 8 nedelja.</strong></li>\n      <li>Višegodišnje iskustvo primene u reumatologiji pokazuje da metotreksat ima izrazito povoljan odnos efikasnost/bezbednost.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Doziranje i način primene metotreksata",
+      "nivo": "2",
+      "id": "doziranje",
+      "u_sadrzaju": "Doziranje i primena"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Početna doza metotreksata je 15 mg nedeljno (ukoliko je očuvana funkcija bubrega), sa postepenim povećanjem doze za 5 mg na 7 do 14 dana, do maksimalne doze 25 mg nedeljno, u zavisnosti od aktivnosti bolesti.</li>\n      <li><strong>Preporuka je lek uzimati uvek istog dana u nedelji.</strong></li>\n      <li>Kada se MTX koristi u dozi većoj od 15 mg nedeljno, efekti mogu biti poboljšani podelom doze (12-časovni prozor; dve dnevne doze na 7 dana) ili subkutanom primenom leka.</li>\n      <li>Kada se uz MTX postigne optimalni klinički odgovor (remisija bolesti), moguće je smanjenje doze leka, o čemu se dogovarate sa Vašim reumatologom.</li>\n      <li><strong>Obavezno je 24 sata nakon metotreksata uzeti folnu kiselinu, 5 mg (1 do 2 puta nedeljno)</strong>, zbog smanjenja neželjenih efekata leka. Kombinovana upotreba folne kiseline sa MTX-om smanjuje neke od neželjenih efekata MTX-a, bez značajnog smanjenja njegove efikasnosti.</li>\n      <li>Način primene MTX-a: peroralni (tablete) i parenteralni, injekcije (u mišić ili subkutano, pod kožu). Preferira se subkutani način primene zbog većeg komfora.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Tablete",
+      "nivo": "3",
+      "id": "tablete"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Najčešći način primene je peroralna upotreba.</li>\n      <li>Tablete su dostupne u dozi od 2,5 mg, 5 mg, 10 mg i 20 mg (na našem tržištu uglavnom 2,5 mg i 5 mg).</li>\n      <li>Pre i posle kontakta s lekom obavezno oprati ruke.</li>\n      <li>Kutije od leka ne bacati u komunalni otpad, već u posebne kutije za medicinski otpad.</li>\n      <li>Optimalnu upotrebu tableta ograničava česta gastrična nepodnošljivost (mučnina, gubitak apetita, povraćanje, bol u stomaku) i nedovoljna efikasnost u većim dozama.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Prednosti injekcija (subkutane primene) metotreksata",
+      "nivo": "3",
+      "id": "injekcije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Veća efikasnost u istoj dozi u odnosu na peroralni oblik leka.</li>\n      <li>Manje neželjenih gastrointestinalnih događaja (mučnina, gubitak apetita, povraćanje, bol u stomaku) i smanjenje rizika za oštećenje jetre.</li>\n      <li>Veći stepen privrženosti terapiji (adherenca i perzistencija).</li>\n      <li>Parenteralna primena metotreksata „odlaže“ primenu biološke terapije i JAK inhibitora i tako smanjuje ukupne troškove lečenja.</li>\n      <li>Preporuka je da se, pre uvođenja biološke terapije ili terapije JAK inhibitorima, peroralna primena metotreksata zameni subkutanom.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Početak terapije metotreksatom",
+      "nivo": "2",
+      "id": "pocetak",
+      "u_sadrzaju": "Početak terapije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Nakon urađene laboratorije (osnovne laboratorijske analize, ispitivanje na virusne hepatitise) i rendgena pluća i srca, reumatolog će Vam predložiti terapiju MTX-om.</li>\n      <li>Pre uvođenja MTX-a u terapiju, Vaš reumatolog je obavezan da Vas upozna sa načinom pravilne primene leka, neophodnošću redovne upotrebe, redovnom laboratorijskom i kliničkom kontrolom i mogućim neželjenim efektima leka.</li>\n      <li><strong>Potencijalni česti neželjeni efekti:</strong> gubitak apetita, mučnina, povraćanje, bol u stomaku, stomatitis, porast transaminaza i bilirubina, anemija, leukopenija, trombocitopenija, zamor, pospanost, razdražljivost (naročito kod dece), plućne komplikacije zbog intersticijalnog alveolitisa/pneumonitisa.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kontraindikacije (situacije u kojima se metotreksat ne sme uvoditi u terapiju)",
+      "nivo": "3",
+      "id": "kontraindikacije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>preosetljivost na metotreksat ili bilo koju pomoćnu supstancu leka,</li>\n      <li>teško oštećenje funkcije jetre (ako je serumski bilirubin &gt;5 mg/dL, odnosno 85,5 µmol/L),</li>\n      <li>zloupotreba alkohola,</li>\n      <li>teško oštećenje funkcije bubrega (klirens kreatinina &lt;30 mL/min, ili vrednosti serumskog kreatinina &gt;2 mg/dL); MTX se može dati ukoliko je klirens kreatinina 30–60 mL/min, ali sa manjom početnom dozom i uz strogo praćenje pri postepenom povećanju doze MTX-a,</li>\n      <li>hipoplazija koštane srži (oštećenje koštane srži), leukopenija (smanjen broj belih krvnih zrnaca), trombocitopenija (smanjen broj krvnih pločica) ili značajna anemija (malokrvnost),</li>\n      <li>imunodeficijencija (značajno oslabljen imuni sistem),</li>\n      <li>ozbiljne, akutne ili hronične infekcije kao što su tuberkuloza i HIV, stomatitis, ulceracije u usnoj duplji,</li>\n      <li>poznata aktivna gastrointestinalna ulkusna bolest,</li>\n      <li>trudnoća,</li>\n      <li>dojenje,</li>\n      <li>vakcinacija živim vakcinama.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Praćenje (monitoring) tokom terapije metotreksatom",
+      "nivo": "2",
+      "id": "pracenje",
+      "u_sadrzaju": "Praćenje i analize"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Pre uvođenja MTX-a reumatolog razmatra vaše laboratorijske analize i, ako nema navedenih kontraindikacija, daje predlog za početak terapije MTX-om ili ne savetuje uvođenje ovog leka zbog postojećih kontraindikacija.</li>\n      <li>Dalje praćenje terapije MTX-om (laboratorijsko praćenje) je u domenu izabranog lekara opšte medicine ili pedijatra na nivou primarne zdravstvene zaštite, dok reumatolog prati efikasnost i bezbednost terapije uz redovnu kliničku i laboratorijsku kontrolu na 3 do 6 meseci.</li>\n      <li>Izabrani lekar prati obolelog od artritisa, prema preporukama reumatologa, tako što prati eventualne neželjene događaje (pad leukocita i trombocita, novonastala anemija, porast transaminaza, odnosno enzima jetre ALT i AST, izražene gastrointestinalne tegobe: mučnina, povraćanje, gorušica, bol u želucu).</li>\n      <li>Izabrani lekar, ako se pojavi neki od neželjenih događaja na metotreksat, prvo treba da smanji dozu metotreksata, a ukoliko je potrebno isključi dalju primenu metotreksata i uputi pacijenta vanredno reumatologu.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koje analize se rade i kada",
+      "nivo": "3",
+      "id": "analize"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li><strong>Pre početka terapije:</strong> kompletna krvna slika sa leukocitarnom formulom i brojem trombocita, enzimi jetre, bilirubin, serumski albumin, urea, kreatinin, rendgenski snimak pluća i, ako je klinički indikovano, isključiti tuberkulozu i hepatitis.</li>\n      <li><strong>Tokom terapije</strong> prate se napred navedene laboratorijske analize jednom nedeljno tokom prve dve nedelje, zatim na dve nedelje tokom narednog meseca, a nakon toga, u zavisnosti od broja leukocita i stabilnosti pacijenta, najmanje jednom mesečno tokom sledećih šest meseci, a zatim najmanje na svaka tri meseca.</li>\n      <li>Češće laboratorijsko praćenje potrebno je nakon povećanja doze MTX-a.</li>\n      <li>Kontrolni rendgenski snimak pluća i srca na godinu do dve, ili u slučaju pojave respiratornih simptoma (kašalj, gušenje, bol u grudima).</li>\n    </ul>\n<p>Za beleženje analiza i tegoba između pregleda možete koristiti <a href=\"dnevnik-simptoma.html\">dnevnik simptoma</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada prekinuti terapiju metotreksatom?",
+      "nivo": "2",
+      "id": "prekid",
+      "u_sadrzaju": "Kada prekinuti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Terapiju MTX-om treba prekinuti ukoliko se javi:</p>\n<ul>\n      <li>alergijska reakcija,</li>\n      <li>hemoragijski sindrom (krvarenje),</li>\n      <li>mukozne ulceracije (ranice na sluzokožama),</li>\n      <li>leukocitopenija (broj leukocita &lt;3,5; broj neutrofila &lt;2,0; broj eozinofila &lt;0,5),</li>\n      <li>trombocitopenija (broj trombocita &lt;100),</li>\n      <li>makrocitoza (<span data-notr>MCV</span> &gt;105),</li>\n      <li>povećan kreatinin (smanjena funkcija bubrega),</li>\n      <li>porast transaminaza 2 do 3 puta u odnosu na normalne vrednosti,</li>\n      <li>neobjašnjen pad albumina,</li>\n      <li>pojava suvog kašlja i otežanog disanja.</li>\n    </ul>"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena napomena-upozorenje\"><p>Lek ne prekidajte sami. Ako primetite neki od ovih znakova, odmah se javite izabranom lekaru ili reumatologu.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Metotreksat u posebnim situacijama",
+      "nivo": "2",
+      "id": "posebne-situacije",
+      "u_sadrzaju": "Posebne situacije"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Metotreksat u trudnoći",
+      "nivo": "3",
+      "id": "trudnoca"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Kontraindikovan (zabranjen) je tokom trudnoće i dojenja.</li>\n      <li>Pri planiranju potomstva prekinuti terapiju metotreksatom (i žene i muškarci) 3 do 6 meseci pre začeća.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Metotreksat i infekcija",
+      "nivo": "3",
+      "id": "infekcija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Primena metotreksata je kontraindikovana (zabranjena) kod ozbiljnih akutnih ili hroničnih infekcija (tuberkuloza, HIV).</li>\n      <li>Kod sumnje na lokalnu ili sistemsku infekciju potrebno je energično lečiti infekciju.</li>\n      <li>Ukoliko je prisutna minimalna simptomatologija, nastaviti terapiju.</li>\n      <li>Tokom terapije mogu se javiti oportunističke infekcije (<span lang=\"la\" data-notr>Pneumocystis carinii</span>), zbog čega je potreban oprez kod respiratornih infekcija.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Metotreksat i preoperativna priprema",
+      "nivo": "3",
+      "id": "operacija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Savetuje se pauza u terapiji metotreksatom 7 dana pre hirurške intervencije i nastavak terapije 7 dana nakon intervencije, iako nema dokaza da povećava rizik od hirurških komplikacija i infekcija.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Metotreksat i maligniteti",
+      "nivo": "3",
+      "id": "maligniteti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Metotreksat ne povećava rizik od pojave malignih bolesti; prijavljivani su pojedinačni slučajevi obolevanja od limfoma.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Metotreksat i vakcinacija",
+      "nivo": "3",
+      "id": "vakcine"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Tokom terapije metotreksatom nije indikovana primena živih vakcina; nežive vakcine se mogu primeniti.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lista lekova",
+      "nivo": "2",
+      "id": "lista-lekova",
+      "u_sadrzaju": "Lista lekova"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Tablete metotreksata (2,5 mg i 5 mg) su na A listi lekova (propisuju se i izdaju na obrascu lekarskog recepta, bez ograničenja i napomena u propisivanju).</li>\n      <li>Parenteralni metotreksat za subkutanu primenu (7,5 mg, 10 mg, 12,5 mg, 15 mg, 20 mg i 25 mg) je na B listi lekova (primenjuje se u toku ambulantnog i bolničkog lečenja u zdravstvenim ustanovama na svim nivoima zdravstvene zaštite, primarnom, sekundarnom i tercijarnom, bez ograničenja i napomena u propisivanju).</li>\n      <li>U reumatologiji je, kao parenteralna, najčešća subkutana primena metotreksata. Lek je u vidu rastvora za injekciju u napunjenom injekcionom špricu, pripremljen za samoaplikaciju. Detaljno, ilustrovano uputstvo o načinu aplikacije leka dato je u sažetku karakteristika leka. Nisu potrebne posebne mere i uslovi pri aplikaciji leka. Potrebno je bolesnika edukovati o načinu čuvanja, odlaganju medicinskog otpada, načinu samoaplikacije i praćenju potencijalnih neželjenih efekata.</li>\n      <li>Izabrani lekar, na predlog reumatologa, piše obolelom od artritisa nalog za injekcije za mesečnu terapiju metotreksatom (četiri napunjena injekciona šprica za samodavanje) sa naznakom na vrhu naloga: „Pacijent obučen za samodavanje“, i pored ove rečenice stavlja svoj potpis, faksimil i okrugli pečat doma zdravlja (vidite dokument <a href=\"{{ORS-FAJL:files/MTX-parenteralna-primena.pdf}}\">Metotreksat za parenteralnu primenu</a>).</li>\n    </ul>\n<p>Ako dom zdravlja odbija da vam da injekcije, javite se helperu ORS-a; pogledajte i stranicu <a href=\"prava-pacijenata.html\">Prava pacijenata</a>.</p>"
+    },
+    {
+      "_block": "html",
+      "kod": "<section class=\"vezbe-pdf\" aria-labelledby=\"pdf-naslov\">\n      <h2 id=\"pdf-naslov\">Brošura za štampu</h2>\n      <p>Originalna brošura je na ćirilici. Odštampajte je i ponesite izabranom lekaru, posebno deo o praćenju analiza i nalogu za injekcije.</p>\n      <a class=\"dugme dugme-roze\" href=\"{{ORS-FAJL:files/Brosura MTX Sandoz.pdf}}\" download>Preuzmite brošuru (PDF, 1,3 MB)</a>\n      <p class=\"pomoc\">Brošura: Udruženje reumatologa Srbije (UReS). Stručni dokument o injekcijama metotreksata u domu zdravlja: <a href=\"{{ORS-FAJL:files/MTX-parenteralna-primena.pdf}}\">Metotreksat za parenteralnu primenu (PDF)</a>.</p>\n    </section>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Brosura MTX Sandoz.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original na ćirilici.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Lekovi",
+      "tekst": "<p><a href=\"lekovi.html\">Lekovi i terapije</a></p>\n<p><a href=\"bioloska-prva-godina.html\">Prvih godinu dana sa biološkom terapijom</a></p>"
+    }
+  ]
+}

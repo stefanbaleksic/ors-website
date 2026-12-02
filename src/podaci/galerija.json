@@ -5,12 +5,12 @@
     "datum": "novembar 2026.",
     "vest": 832,
     "slike": [
-      "posts/November2026/bSfYqUf0P1LfN1mkxRE0.jpg",
-      "posts/November2026/DISPLEJ.jpg"
+      "/static/ors-slike/posts/November2026/bSfYqUf0P1LfN1mkxRE0.jpg",
+      "/static/ors-slike/posts/November2026/DISPLEJ.jpg"
     ],
-    "istaknuta": "posts/November2026/DISPLEJ.jpg",
+    "istaknuta": "/static/ors-slike/posts/November2026/DISPLEJ.jpg",
     "slug": "eular-pare-2026",
-    "naslovna": "posts/November2026/bSfYqUf0P1LfN1mkxRE0.jpg",
+    "naslovna": "/static/ors-slike/posts/November2026/bSfYqUf0P1LfN1mkxRE0.jpg",
     "fokus": [
       0.5,
       0.5
@@ -23,10 +23,10 @@
     "datum": "jun 2026.",
     "vest": 816,
     "slike": [
-      "posts/July2026/kyAPppPEJEwkxz5YiebF.png"
+      "/static/ors-slike/posts/July2026/kyAPppPEJEwkxz5YiebF.png"
     ],
     "slug": "minhen-2026",
-    "naslovna": "posts/July2026/kyAPppPEJEwkxz5YiebF.png",
+    "naslovna": "/static/ors-slike/posts/July2026/kyAPppPEJEwkxz5YiebF.png",
     "fokus": [
       0.5,
       0.45
@@ -43,10 +43,10 @@
     "datum": "februar 2026.",
     "vest": 804,
     "slike": [
-      "posts/February2026/HZILpqKnzCQrpMD3b9VN.jpg"
+      "/static/ors-slike/posts/February2026/HZILpqKnzCQrpMD3b9VN.jpg"
     ],
     "slug": "beogradska-deklaracija",
-    "naslovna": "posts/February2026/HZILpqKnzCQrpMD3b9VN.jpg",
+    "naslovna": "/static/ors-slike/posts/February2026/HZILpqKnzCQrpMD3b9VN.jpg",
     "fokus": [
       0.5,
       0.5
@@ -62,10 +62,10 @@
     "datum": "decembar 2025.",
     "vest": 801,
     "slike": [
-      "posts/December2025/3887eLdzBdpBi5f3vGqy.jpg"
+      "/static/ors-slike/posts/December2025/3887eLdzBdpBi5f3vGqy.jpg"
     ],
     "slug": "institut-60-godina",
-    "naslovna": "posts/December2025/3887eLdzBdpBi5f3vGqy.jpg",
+    "naslovna": "/static/ors-slike/posts/December2025/3887eLdzBdpBi5f3vGqy.jpg",
     "fokus": [
       0.5,
       0.5
@@ -81,10 +81,10 @@
     "datum": "februar 2025.",
     "vest": 766,
     "slike": [
-      "posts/March2025/LNXsaJisCPrD0mge5CdB.jpg"
+      "/static/ors-slike/posts/March2025/LNXsaJisCPrD0mge5CdB.jpg"
     ],
     "slug": "dan-retkih-bolesti-2025",
-    "naslovna": "posts/March2025/LNXsaJisCPrD0mge5CdB.jpg",
+    "naslovna": "/static/ors-slike/posts/March2025/LNXsaJisCPrD0mge5CdB.jpg",
     "fokus": [
       0.62,
       0.85
@@ -101,12 +101,12 @@
     "datum": "novembar 2024.",
     "vest": 760,
     "slike": [
-      "posts/January2025/IMG_20241203_180609.jpg",
-      "posts/January2025/IMG_20241129_181202.jpg",
-      "posts/January2025/IMG-593e2fb5f84d06eccd8d50d1652d77a4-V.jpg"
+      "/static/ors-slike/posts/January2025/IMG_20241203_180609.jpg",
+      "/static/ors-slike/posts/January2025/IMG_20241129_181202.jpg",
+      "/static/ors-slike/posts/January2025/IMG-593e2fb5f84d06eccd8d50d1652d77a4-V.jpg"
     ],
     "slug": "eular-pare-2024",
-    "naslovna": "posts/January2025/IMG_20241129_181202.jpg",
+    "naslovna": "/static/ors-slike/posts/January2025/IMG_20241129_181202.jpg",
     "fokus": [
       0.5,
       0.55
@@ -122,18 +122,18 @@
     "datum": "septembar 2024.",
     "vest": 746,
     "slike": [
-      "posts/September2024/zwcY9G7haKHCbQuWeaui.jpg",
-      "posts/September2024/P1180246.jpg",
-      "posts/September2024/P1180259.jpg",
-      "posts/September2024/P1180288.jpg",
-      "posts/September2024/P1180324.jpg",
-      "posts/September2024/P1180336.jpg",
-      "posts/September2024/P1180343.jpg",
-      "posts/September2024/P1180257.jpg",
-      "posts/September2024/viber_image_2024-09-23_22-20-39-498.jpg"
+      "/static/ors-slike/posts/September2024/zwcY9G7haKHCbQuWeaui.jpg",
+      "/static/ors-slike/posts/September2024/P1180246.jpg",
+      "/static/ors-slike/posts/September2024/P1180259.jpg",
+      "/static/ors-slike/posts/September2024/P1180288.jpg",
+      "/static/ors-slike/posts/September2024/P1180324.jpg",
+      "/static/ors-slike/posts/September2024/P1180336.jpg",
+      "/static/ors-slike/posts/September2024/P1180343.jpg",
+      "/static/ors-slike/posts/September2024/P1180257.jpg",
+      "/static/ors-slike/posts/September2024/viber_image_2024-09-23_22-20-39-498.jpg"
     ],
     "slug": "kongres-2024",
-    "naslovna": "posts/September2024/P1180288.jpg",
+    "naslovna": "/static/ors-slike/posts/September2024/P1180288.jpg",
     "fokus": [
       0.5,
       0.45
@@ -149,12 +149,12 @@
     "datum": "jun 2024.",
     "vest": 741,
     "slike": [
-      "posts/July2024/PIf4AvX5Bg4OhRwUD33q.jpeg",
-      "posts/July2024/IMG_4295.jpg",
-      "posts/July2024/IMG_42911.jpg"
+      "/static/ors-slike/posts/July2024/PIf4AvX5Bg4OhRwUD33q.jpeg",
+      "/static/ors-slike/posts/July2024/IMG_4295.jpg",
+      "/static/ors-slike/posts/July2024/IMG_42911.jpg"
     ],
     "slug": "eular-2024",
-    "naslovna": "posts/July2024/IMG_42911.jpg",
+    "naslovna": "/static/ors-slike/posts/July2024/IMG_42911.jpg",
     "fokus": [
       0.5,
       0.55
@@ -170,15 +170,15 @@
     "datum": "maj 2024.",
     "vest": 734,
     "slike": [
-      "posts/May2024/1000014575.jpg",
-      "posts/May2024/image00001.jpeg",
-      "posts/May2024/1.jpg",
-      "posts/May2024/image00005.jpeg",
-      "posts/May2024/P1170161.jpg",
-      "posts/May2024/P1170174.jpg"
+      "/static/ors-slike/posts/May2024/1000014575.jpg",
+      "/static/ors-slike/posts/May2024/image00001.jpeg",
+      "/static/ors-slike/posts/May2024/1.jpg",
+      "/static/ors-slike/posts/May2024/image00005.jpeg",
+      "/static/ors-slike/posts/May2024/P1170161.jpg",
+      "/static/ors-slike/posts/May2024/P1170174.jpg"
     ],
     "slug": "dan-lupusa-2024",
-    "naslovna": "posts/May2024/1000014575.jpg",
+    "naslovna": "/static/ors-slike/posts/May2024/1000014575.jpg",
     "fokus": [
       0.5,
       0.5
@@ -194,13 +194,13 @@
     "datum": "april 2024.",
     "vest": 732,
     "slike": [
-      "posts/April2024/011.jpg",
-      "posts/April2024/021.jpg",
-      "posts/April2024/031.jpg",
-      "posts/April2024/051.jpg"
+      "/static/ors-slike/posts/April2024/011.jpg",
+      "/static/ors-slike/posts/April2024/021.jpg",
+      "/static/ors-slike/posts/April2024/031.jpg",
+      "/static/ors-slike/posts/April2024/051.jpg"
     ],
     "slug": "institut-skup-2024",
-    "naslovna": "posts/April2024/011.jpg",
+    "naslovna": "/static/ors-slike/posts/April2024/011.jpg",
     "fokus": [
       0.5,
       0.5

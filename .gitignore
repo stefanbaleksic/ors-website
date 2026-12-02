@@ -6,3 +6,4 @@ __pycache__/
 .DS_Store
 # PDF dokumenti arhive (~360 MB) se ne čuvaju u gitu; preuzimaju se skriptom alati/preuzmi.py --fajlovi
 static/ors-fajlovi/
+static/ors-slike/_velike/

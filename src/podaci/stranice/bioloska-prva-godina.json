@@ -1,0 +1,135 @@
+{
+  "naslov": "Prvih godinu dana sa biološkom terapijom",
+  "meni": "bolesti",
+  "opis": "Šta da očekujete u prvoj godini biološke ili ciljane terapije: pripreme, prve injekcije, infekcije, vakcine, putovanja, kontrole i obnova odobrenja.",
+  "uvod": "Praktičan vodič za prvih 12 meseci, od prvog pregleda do prve obnove odobrenja. Ne zamenjuje savet vašeg reumatologa.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Lekovi",
+      "link": "lekovi.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 26. 11. 2026: čeka stručnu proveru lekara (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena napomena-upozorenje\"><p>Nacrt čeka stručnu proveru. Pravila i lekovi se razlikuju od osobe do osobe, pa se za sve odluke o terapiji dogovorite sa svojim reumatologom.</p></div>"
+    },
+    {
+      "_block": "ukratko",
+      "tekst": "Pre početka terapije radi se provera na tuberkulozu i hepatitis i pregleda se vakcinalni status. Lek najčešće deluje posle nekoliko nedelja do tri meseca. Kod povišene temperature ili infekcije javite se lekaru, a pre operacije, vakcine ili trudnoće obavezno razgovarajte sa reumatologom."
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pre prve doze",
+      "nivo": "2",
+      "id": "pre-pocetka",
+      "u_sadrzaju": "Pre prve doze"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Reumatolog predlaže lek, a odobrenje daje stručna komisija. Helper vam može reći kako ovaj postupak ide u vašem gradu.</li>\n      <li>Pre početka se rade analize krvi i provera na tuberkulozu (test i snimak pluća) i hepatitis B i C.</li>\n      <li>Proverite sa lekarom koje vakcine treba da primite pre terapije. Neke vakcine je bolje primiti pre prve doze.</li>\n      <li>Recite lekaru ako planirate trudnoću, ako ste imali česte infekcije, tuberkulozu, rak ili bolest srca.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Prvi mesec: prve doze",
+      "nivo": "2",
+      "id": "prvi-mesec",
+      "u_sadrzaju": "Prvi mesec"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Lek se daje kao injekcija pod kožu, kao infuzija u bolnici, a neki ciljani lekovi kao tableta. Medicinska sestra vam pokazuje kako da sami date injekciju.</li>\n      <li>Lekove za injekcije čuvajte u frižideru, na temperaturi od 2 do 8 °C, ako u uputstvu nije drugačije navedeno. Ne zamrzavajte ih.</li>\n      <li>Crvenilo ili blagi otok na mestu uboda su česti i obično prolaze za nekoliko dana. Menjajte mesto uboda.</li>\n      <li>Upišite datum svake doze. Možete koristiti <a href=\"dnevnik-simptoma.html\">dnevnik simptoma</a>.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Prva tri meseca: da li lek deluje?",
+      "nivo": "2",
+      "id": "prva-tri-meseca",
+      "u_sadrzaju": "Prva tri meseca"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Mnogi ljudi osete poboljšanje posle nekoliko nedelja, a puna procena se obično radi posle tri do šest meseci.</li>\n      <li>Nastavite i druge lekove koje vam je lekar propisao, na primer metotreksat, osim ako on ne kaže drugačije.</li>\n      <li>Na kontroli lekar meri aktivnost bolesti i proverava analize. Pročitajte i <a href=\"vodic-t2t.html\">vodič o ciljanom lečenju</a>.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Infekcije i povišena temperatura",
+      "nivo": "2",
+      "id": "infekcije",
+      "u_sadrzaju": "Infekcije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Ovi lekovi smanjuju odbranu organizma, pa su neke infekcije češće.</li>\n      <li>Javite se lekaru ako imate povišenu temperaturu, kašalj koji ne prolazi, peckanje pri mokrenju ili ranu koja se crveni.</li>\n      <li>Ne preskačite i ne prekidajte lek sami. Pitajte lekara da li dozu treba odložiti dok traje infekcija.</li>\n      <li>Perite ruke, a u sezoni gripa izbegavajte gužve kad možete.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vakcine",
+      "nivo": "2",
+      "id": "vakcine",
+      "u_sadrzaju": "Vakcine"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Vakcine protiv gripa i pneumokoka se obično preporučuju. Dogovorite se sa lekarom o vremenu.</li>\n      <li>Žive vakcine se uglavnom ne daju tokom biološke terapije. Uvek recite da primate biološki lek pre bilo koje vakcine.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zubar, operacije, putovanja i trudnoća",
+      "nivo": "2",
+      "id": "svakodnevno",
+      "u_sadrzaju": "Zubar, putovanja, trudnoća"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Pre operacije ili većeg zahvata kod zubara recite lekaru da primate biološki lek. Možda će doza morati da se pomeri.</li>\n      <li>Na put nosite lek u torbi za hlađenje i potvrdu lekara na engleskom. U avionu ga nosite u ručnom prtljagu.</li>\n      <li>Ako planirate trudnoću, razgovarajte sa reumatologom unapred. Neki lekovi se mogu nastaviti, a neki ne.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kontrole tokom godine",
+      "nivo": "2",
+      "id": "kontrole",
+      "u_sadrzaju": "Kontrole"
+    },
+    {
+      "_block": "html",
+      "kod": "<ol class=\"tacke-lista\">\n      <li>Analize krvi u razmacima koje odredi lekar, najčešće na nekoliko meseci.</li>\n      <li>Kontrola kod reumatologa, uz merenje aktivnosti bolesti.</li>\n      <li>Pre isteka odobrenja, lekar priprema dokumentaciju za produženje. Pitajte na vreme kada ističe vaše odobrenje.</li>\n    </ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta da pitate lekara",
+      "nivo": "2",
+      "id": "pitajte",
+      "u_sadrzaju": "Šta da pitate lekara"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Koliko brzo očekujemo da lek počne da deluje i kako ćemo to meriti?</li>\n      <li>Šta da radim ako propustim dozu?</li>\n      <li>Kada da odložim dozu i kome da se javim ako dobijem temperaturu?</li>\n      <li>Koje vakcine treba da primim i kada?</li>\n      <li>Šta ako lek ne deluje ili ga ne podnosim?</li>\n    </ul>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Lekovi",
+      "tekst": "<p><a href=\"lekovi.html\">Biološki i ciljani lekovi, jedan po jedan</a></p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "tekst": "<p>Helper i sam živi sa reumatskom bolešću i zna kako izgledaju prvi meseci terapije.</p>"
+    }
+  ]
+}

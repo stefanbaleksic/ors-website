@@ -1,0 +1,104 @@
+{
+  "naslov": "Privatnost i kolačići",
+  "meni": "",
+  "opis": "Obaveštenje o obradi podataka o ličnosti na sajtu ORS-a, u skladu sa ZZPL i GDPR. Kolačiće za analitiku i marketing koristimo samo uz vaš pristanak.",
+  "uvod": "Kratko i jasno: koje podatke obrađujemo, zašto, koliko dugo i kako možete da ostvarite svoja prava.",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<p class=\"napomena-datum\">Važi od 26. 11. 2026. (izmenjeno 1. 12. 2026: Google Analytics samo uz vaš pristanak, izbor kolačića)</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Ko je rukovalac podacima",
+      "nivo": "2",
+      "id": "rukovalac"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Udruženje obolelih od reumatskih bolesti Srbije (ORS)</strong><br>\n    Sedište: Resavska 69, 11000 Beograd<br>\n    Matični broj: 17450930 · PIB: 105291292<br>\n    E-pošta za pitanja o privatnosti: <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a></p>\n<p>Udruženje nije imenovalo lice za zaštitu podataka o ličnosti jer za to nema zakonsku obavezu. Sva pitanja šaljite na adresu iznad.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koje podatke obrađujemo i zašto",
+      "nivo": "2",
+      "id": "podaci"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"tabela-omot\" tabindex=\"0\" role=\"region\" aria-label=\"Tabela: Obrada podataka\"><table>\n      <thead><tr><th>Kada</th><th>Koji podaci</th><th>Svrha</th><th>Pravni osnov</th><th>Koliko dugo</th></tr></thead>\n      <tbody>\n        <tr><td>Svaka poseta sajtu</td><td>IP adresa, vrsta pregledača, vreme posete (tehnički zapisi servera)</td><td>Isporuka sajta i zaštita od napada</td><td>Legitimni interes (čl. 12. st. 1. tač. 6) ZZPL, čl. 6(1)(f) GDPR)</td><td>Kratko, prema pravilima pružaoca hostinga (Cloudflare)</td></tr>\n        <tr><td>Merenje poseta (Cloudflare Web Analytics)</td><td>Posećena stranica, izvor posete, vrsta uređaja i pregledača, država. Bez kolačića, bez identifikatora posetioca i bez čuvanja IP adrese</td><td>Zbirna statistika poseta, da bi sajt bio korisniji</td><td>Legitimni interes (čl. 12. st. 1. tač. 6) ZZPL, čl. 6(1)(f) GDPR)</td><td>Samo zbirni podaci, prema pravilima kompanije Cloudflare</td></tr>\n        <tr><td>Merenje poseta (Google Analytics 4), samo ako ga uključite</td><td>Posećene stranice, izvor posete, vrsta uređaja i pregledača, približna lokacija (grad ili država), slučajni identifikator pregledača u kolačiću. IP adresa se ne čuva</td><td>Statistika poseta, da bismo znali koje informacije su ljudima korisne</td><td>Vaš pristanak (čl. 12. st. 1. tač. 1) ZZPL, čl. 6(1)(a) GDPR, uz Zakon o elektronskim komunikacijama)</td><td>Kolačići do 2 godine, podaci u Google Analytics-u 14 meseci</td></tr>\n        <tr><td>Kada nam pišete ili pozovete helpera</td><td>Ime, e-pošta ili broj telefona i ono što sami napišete ili kažete</td><td>Odgovor na vaše pitanje</td><td>Legitimni interes, odnosno vaš zahtev</td><td>Dok traje prepiska i najviše 12 meseci posle toga</td></tr>\n        <tr id=\"clanstvo\"><td>Prijava za članstvo</td><td>Ime i prezime, mesto i adresa, telefon ili e-pošta, podružnica, poruka i, samo ako je sami upišete, dijagnoza</td><td>Evidencija članova, članska karta, obaveštenja o aktivnostima i povezivanje sa grupom za vašu bolest</td><td>Pripremne radnje za učlanjenje (čl. 12. st. 1. tač. 2) ZZPL, čl. 6(1)(b) GDPR), a za dijagnozu izričit pristanak (čl. 17. st. 2. tač. 1) ZZPL, čl. 9(2)(a) GDPR)</td><td>Dok traje članstvo i najviše 12 meseci posle njegovog prestanka</td></tr>\n        <tr><td>Prijava na kurs samopomoći</td><td>Podaci koje unesete u onlajn prijavu (Google obrazac)</td><td>Organizacija kursa</td><td>Pristanak</td><td>Do kraja kursa i najviše 12 meseci</td></tr>\n        <tr><td>Kada pustite video</td><td>YouTube (Google) prima vašu IP adresu i podatke o pregledaču tek kada kliknete na video</td><td>Prikaz videa</td><td>Pristanak (klik na video)</td><td>Po pravilima kompanije Google</td></tr>\n        <tr><td>Kada koristite asistenta</td><td>Tekst pitanja, bez imena i kontakata; lične podatke iz pitanja automatski uklanjamo pre čuvanja</td><td>Odgovor na pitanje i poboljšanje odgovora</td><td>Legitimni interes</td><td>Najviše 12 meseci, u anonimnom obliku</td></tr>\n      </tbody>\n    </table></div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Ne tražimo podatke o vašem zdravlju</strong>, osim dijagnoze koju po želji možete upisati u prijavu za članstvo. Molimo vas da u poruke i u asistenta ne upisujete ime, JMBG, broj zdravstvene knjižice ni dijagnozu vezanu za vaše ime. <strong>Ovaj sajt ne prikuplja i ne čuva podatke o članovima udruženja.</strong> Obrazac za prijavu za članstvo ne šalje ništa sajtu: on samo pripremi poruku u vašem programu za e-poštu, a vi odlučujete da li ćete je poslati. Evidencija članova i članarina vodi se u udruženju, van sajta. Pristanak za obradu dijagnoze možete povući u svakom trenutku porukom na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kome se podaci prosleđuju",
+      "nivo": "2",
+      "id": "primaoci"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li><strong>Cloudflare, Inc.</strong> (SAD): hosting sajta i asistenta, zaštita od napada i merenje poseta bez kolačića.</li>\n      <li><strong>Google Ireland Ltd. / Google LLC</strong> (EU i SAD): Google Analytics samo ako ste ga uključili, YouTube video tek na vaš klik, Google obrazac za prijavu na kurs.</li>\n      <li><strong>Anthropic PBC</strong> (SAD): obrada pitanja postavljenih asistentu, bez imena i kontakata.</li>\n    </ul>\n<p>Ove kompanije podatke obrađuju po našem nalogu ili kao samostalni rukovaoci za svoje usluge. Prenos u SAD zasniva se na odluci Evropske komisije o adekvatnosti (EU–SAD okvir za zaštitu podataka) i standardnim ugovornim klauzulama, a Srbija primenjuje iste mehanizme po čl. 64–65. ZZPL. Podatke ne prodajemo. Marketinške kolačiće trenutno ne koristimo; ako ih uvedemo, biće navedeni ovde i koristiće se samo uz vaš pristanak.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kolačići i slični zapisi",
+      "nivo": "2",
+      "id": "kolacici"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Kolačići i lokalno skladište su mali zapisi u vašem pregledaču. Delimo ih u tri vrste:</p>\n<ul>\n      <li><strong>Neophodni</strong> pamte podešavanja prikaza i vaš izbor o kolačićima. Bez njih sajt ne radi kako treba, pa su uvek uključeni.</li>\n      <li><strong>Analitika</strong> (Google Analytics) meri posete. Uključuje se samo ako to izaberete.</li>\n      <li><strong>Marketing</strong> služi za merenje kampanja i oglasa. Trenutno ih ne koristimo, a i oni bi radili samo uz vaš pristanak.</li>\n    </ul>\n<p>Pri prvoj poseti sajt vas pita za pristanak. Dugmad „Prihvati sve“ i „Odbij sve“ su ravnopravna, a preko „Podešavanja“ birate svaku vrstu posebno. Dok ne izaberete, a i ako odbijete, Google Analytics se ne učitava i ne postavlja kolačiće. Vaš izbor pamtimo 12 meseci, a zatim vas ponovo pitamo.</p>\n<p><strong>Kako da promenite ili povučete pristanak:</strong> kliknite na „Kolačići“ na dnu bilo koje stranice i promenite izbor. Kada isključite analitiku, sajt briše Google Analytics kolačiće iz vašeg pregledača. Kolačiće možete obrisati i u podešavanjima pregledača.</p>\n<p>Pravni osnov za neophodne zapise je izuzetak za tehnički neophodno čuvanje po Zakonu o elektronskim komunikacijama i legitimni interes, a za analitiku i marketing vaš pristanak (ZZPL, GDPR i Zakon o elektronskim komunikacijama).</p>"
+    },
+    {
+      "_block": "html",
+      "kod": "<div class=\"tabela-omot\" tabindex=\"0\" role=\"region\" aria-label=\"Tabela: Kolačići\"><table>\n      <thead><tr><th>Naziv</th><th>Vrsta</th><th>Svrha</th><th>Trajanje</th></tr></thead>\n      <tbody>\n        <tr><td data-notr>ors-saglasnost</td><td>Neophodan (lokalno skladište pregledača)</td><td>Pamti vaš izbor o kolačićima</td><td>12 meseci</td></tr>\n        <tr><td data-notr>ors-tema, ors-disleksija, ors-veci-tekst, ors-kontrast</td><td>Neophodan (lokalno skladište pregledača)</td><td>Pamti podešavanja prikaza koja ste izabrali</td><td>Dok ga ne obrišete</td></tr>\n        <tr><td data-notr>ors-asistent-razgovor</td><td>Neophodan (skladište sesije pregledača)</td><td>Pamti razgovor sa asistentom dok je kartica otvorena</td><td>Do zatvaranja kartice</td></tr>\n        <tr><td data-notr>_ga</td><td>Analitika, kolačić kompanije Google (samo uz pristanak)</td><td>Razlikuje pregledače, da bi se posete brojale bez vašeg imena</td><td>2 godine</td></tr>\n        <tr><td data-notr>_ga_&lt;ID&gt;</td><td>Analitika, kolačić kompanije Google (samo uz pristanak)</td><td>Čuva stanje posete (sesije) za Google Analytics 4</td><td>2 godine</td></tr>\n      </tbody>\n    </table></div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Podaci iz lokalnog skladišta ostaju samo u vašem pregledaču i ne šalju se nama. Podatke iz Google Analytics kolačića prima Google.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vaša prava",
+      "nivo": "2",
+      "id": "prava"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U svakom trenutku možete da tražite:</p>\n<ul>\n      <li>uvid u podatke koje o vama obrađujemo i kopiju tih podataka,</li>\n      <li>ispravku netačnih podataka,</li>\n      <li>brisanje podataka („pravo na zaborav“),</li>\n      <li>ograničenje obrade i prenos podataka drugom rukovaocu,</li>\n      <li>prigovor na obradu zasnovanu na legitimnom interesu,</li>\n      <li>povlačenje pristanka, bez uticaja na zakonitost obrade pre povlačenja.</li>\n    </ul>\n<p>Zahtev pošaljite na <a href=\"mailto:udruzenje@ors.rs?subject=Zahtev%20u%20vezi%20sa%20podacima%20o%20li%C4%8Dnosti\">udruzenje@ors.rs</a>. Odgovorićemo najkasnije u roku od 30 dana. Ako smatrate da su vaša prava povređena, možete podneti pritužbu <a href=\"https://www.poverenik.rs/\">Povereniku za informacije od javnog značaja i zaštitu podataka o ličnosti</a>, Bulevar kralja Aleksandra 15, Beograd.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Bezbednost",
+      "nivo": "2",
+      "id": "bezbednost"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Sajt radi isključivo preko šifrovane veze (HTTPS), nema bazu podataka ni administratorsku prijavu, a skripte trećih strana su Cloudflare-ovo merenje poseta bez kolačića i, samo uz vaš pristanak, Google Analytics. U slučaju povrede bezbednosti podataka obavestićemo Poverenika u roku od 72 sata, a vas bez odlaganja ako postoji visok rizik po vaša prava.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Maloletna lica",
+      "nivo": "2",
+      "id": "maloletni"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Sajt nije namenjen deci mlađoj od 15 godina. Prijavu za članstvo za dete mlađe od 15 godina podnosi roditelj.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Izmene ovog obaveštenja",
+      "nivo": "2",
+      "id": "izmene"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ako promenimo način obrade podataka, ovde ćemo objaviti novu verziju sa datumom od kada važi.</p>"
+    }
+  ]
+}
