@@ -1,13 +1,13 @@
 [
   {
-    "dan": "Pon–Pet",
-    "mesec": "naizmenično",
+    "dani": "MO,TU,WE,TH,FR",
+    "kada": "Radnim danima, naizmenično, od 8 do 12 h",
     "naslov": "Helper na Institutu za reumatologiju",
     "opis": "Dežurstva se smenjuju: jedne nedelje ponedeljak, sreda i petak, a sledeće utorak i četvrtak, od 8 do 12 h. Kabinet za radnu terapiju, 1. sprat, Institut za reumatologiju, Resavska 69, Beograd. Pre dolaska pozovite helpera na 060 33 44 692, radnim danima od 8 do 12 h."
   },
   {
-    "dan": "Uto",
-    "mesec": "Čet",
+    "dani": "TU,TH",
+    "kada": "Utorkom i četvrtkom, od 18 do 19 h",
     "naslov": "Tai-Chi (ćigong) za članove",
     "opis": "Od 18 do 19 h na Institutu za reumatologiju. Postoji i snimljeni onlajn paket časova koji odvežbate u roku od mesec dana, u terminima koje sami izaberete. Prijava kod helpera, uz overenu člansku kartu.",
     "ics": {
@@ -21,8 +21,8 @@
     }
   },
   {
-    "dan": "Pon",
-    "mesec": "Sre · Pet",
+    "dani": "MO,WE,FR",
+    "kada": "Ponedeljkom, sredom i petkom",
     "naslov": "Joga za članove",
     "opis": "Ponedeljkom i sredom od 18 do 19 h, petkom od 17 do 18 h, na Institutu za reumatologiju. Birate dva ili tri termina nedeljno. Prijava kod helpera, uz overenu člansku kartu.",
     "ics": {
@@ -36,38 +36,38 @@
     }
   },
   {
-    "dan": "2027",
-    "mesec": "Beograd",
+    "godina": "2027",
+    "kada": "Beograd, datum objavljujemo uskoro",
     "naslov": "AGORA godišnja konferencija",
     "opis": "ORS je domaćin konferencije saveza udruženja pacijenata južne Evrope. Datum i program objavljujemo uskoro."
   },
   {
-    "dan": "2027",
-    "mesec": "Beograd",
+    "godina": "2027",
+    "kada": "Beograd, datum objavljujemo uskoro",
     "naslov": "Konferencija <span data-notr>Lupus Europe</span>",
     "opis": "Evropski skup udruženja obolelih od lupusa. Detalje objavljujemo čim budu potvrđeni."
   },
   {
-    "dan": "12",
-    "mesec": "Okt",
+    "datum": "2026-10-12",
+    "svake_godine": true,
     "naslov": "Svetski dan borbe protiv artritisa",
     "opis": "Svake godine obeležavamo predavanjima i akcijama u Beogradu i podružnicama."
   },
   {
-    "dan": "29",
-    "mesec": "Jun",
+    "datum": "2026-06-29",
+    "svake_godine": true,
     "naslov": "Svetski dan sklerodermije",
     "opis": "Dan posvećen podizanju svesti o sistemskoj sklerozi. Grupa za sistemsku sklerozu u okviru ORS-a organizuje aktivnosti."
   },
   {
-    "dan": "12",
-    "mesec": "Maj",
+    "datum": "2026-05-12",
+    "svake_godine": true,
     "naslov": "Svetski dan fibromijalgije",
     "opis": "Grupa za fibromijalgiju ORS-a priprema susrete i informativne materijale."
   },
   {
-    "dan": "20",
-    "mesec": "Okt",
+    "datum": "2026-10-20",
+    "svake_godine": true,
     "naslov": "Svetski dan osteoporoze",
     "opis": "Prilika da se podsetimo koliko su važni pregled gustine kostiju, kretanje i ishrana."
   }

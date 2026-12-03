@@ -985,12 +985,44 @@ def kartice_vesti(vesti):
     return "".join(out)
 
 
+DANI_ICS = ["MO", "TU", "WE", "TH", "FR", "SA", "SU"]
+
+
+def datum_dogadjaja(d, danas=None):
+    """(dan, mesec, godina) za kockicu: sledeći termin nedeljnog događaja, sledeći godišnji datum ili samo godina."""
+    danas = danas or date.today()
+    if d.get("dani"):
+        dani = [DANI_ICS.index(x.strip()) for x in d["dani"].split(",") if x.strip() in DANI_ICS]
+        for i in range(7):
+            t = date.fromordinal(danas.toordinal() + i)
+            if t.weekday() in dani:
+                return t.day, MESECI_KRATKO[t.month - 1], t.year
+    if d.get("datum"):
+        g, m, dn = (int(x) for x in d["datum"][:10].split("-"))
+        if d.get("svake_godine"):
+            g = danas.year + (1 if (m, dn) < (danas.month, danas.day) else 0)
+        return dn, MESECI_KRATKO[m - 1], g
+    return None, None, d.get("godina", "")
+
+
 def lista_dogadjaja(dog):
+    _par("uskoro", "TBA")
+    for sr, en_ in zip(MESECI_KRATKO, ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]):
+        _par(sr, en_)
+    def red(d):   # nedeljni prvi, pa po datumu, a događaji bez tačnog datuma na kraju svoje godine
+        dn, mes, god = datum_dogadjaja(d)
+        return (0 if d.get("dani") else 1, int(god or 9999), MESECI_KRATKO.index(mes) if mes else 12, dn or 32)
+    dog = sorted(dog, key=red)
     out = []
     for i, d in enumerate(dog):
         kal = ('<p class="dodaj-kal"><a href="{{ROOT}}static/kalendar/%s.ics" download>{{IKONA:kalendar}}Dodaj u kalendar</a></p>' % d["ics"]["ime"]) if (d.get("ics") or {}).get("ime") else ""
-        out.append('<li class="dogadjaj%s"><div class="kal" aria-hidden="true"><span class="d">%s</span><span class="m">%s</span></div>'
-                   '<div><h3>%s</h3><p>%s</p>%s</div></li>' % (" rezeda" if i % 2 else "", d["dan"], d["mesec"], d["naslov"], d["opis"], kal))
+        dn, mes, god = datum_dogadjaja(d)
+        nedeljno = (' data-dani="%s"' % d["dani"]) if d.get("dani") else ""
+        kocka = ('<div class="kal"%s aria-hidden="true"><span class="d">%s</span><span class="m">%s</span><span class="g">%s</span></div>'
+                 % (nedeljno, dn if dn else "–", mes if mes else "uskoro", god))
+        kada = ('<p class="kada">%s</p>' % d["kada"]) if d.get("kada") else ""
+        out.append('<li class="dogadjaj%s">%s<div><h3>%s</h3>%s<p>%s</p>%s</div></li>'
+                   % (" rezeda" if i % 2 else "", kocka, d["naslov"], kada, d.get("opis", ""), kal))
     return '<ul class="dogadjaji">%s</ul>' % "".join(out)
 
 
@@ -2595,11 +2627,12 @@ MESECI_KRATKO = ["Jan", "Feb", "Mar", "Apr", "Maj", "Jun", "Jul", "Avg", "Sep", 
 def dopuni_godisnje_ics(dogadjaji):
     """Događaji sa stalnim datumom (npr. 12. oktobar) dobijaju .ics koji se ponavlja svake godine (ceo dan)."""
     for d in dogadjaji:
-        if d.get("ics") or not str(d.get("dan", "")).isdigit() or d.get("mesec") not in MESECI_KRATKO or int(d["dan"]) > 31:
+        if d.get("ics") or not (d.get("datum") and d.get("svake_godine")):
             continue
+        dn, mes, _ = datum_dogadjaja(d)
         naslov = re.sub(r"<[^>]+>", "", d["naslov"])
         ime = re.sub(r"[^a-z0-9]+", "-", prevedi_ascii(naslov.lower())).strip("-")
-        d["ics"] = {"ime": ime, "godisnje": "%02d%02d" % (MESECI_KRATKO.index(d["mesec"]) + 1, int(d["dan"])),
+        d["ics"] = {"ime": ime, "godisnje": "%02d%02d" % (MESECI_KRATKO.index(mes) + 1, dn),
                     "naslov": naslov, "mesto": "", "opis": re.sub(r"<[^>]+>", "", d.get("opis", ""))}
 
 
