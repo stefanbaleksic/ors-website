@@ -539,6 +539,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <link rel="apple-touch-icon" href="{root}static/img/apple-touch-icon.png">
 <link rel="manifest" href="{root}manifest.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="ORS vesti" href="rss.xml">
+<style>html{{visibility:hidden;background:#fff;animation:ors-prikazi 0s 3s forwards}}html[data-tema=tamna]{{background:#0d1117}}@keyframes ors-prikazi{{to{{visibility:visible}}}}</style>
 <link rel="stylesheet" href="{root}static/css/style.css?v={VERZIJA['css']}">
 {json_ld() if meta.get("tip") == "pocetna" else ""}{strukturirani_podaci(meta, ime_fajla, pismo)}</head>
 <body>
