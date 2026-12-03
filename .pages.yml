@@ -809,7 +809,7 @@ content:
             required: true
           - { name: istaknuto, label: Istakni na početnoj (kartica među vestima na početnoj), type: boolean }
           - name: autor_lista
-            label: 'Autor teksta: izaberite sa spiska (ako ostane prazno, autor je ORS). Novog autora dodajte u sekciji „Autori“.'
+            label: 'Autor teksta: izaberite sa spiska (ako ostane prazno, autor je ORS). Nema ga na spisku? Upišite ga u polje „Novi autor“ ispod.'
             type: reference
             required: false
             options:
@@ -818,7 +818,7 @@ content:
               label: '{fields.ime} ({fields.uloga})'
               search: 'fields.ime'
           - name: autor
-            label: 'Ili jednokratni autor (upišite samo ako nije na spisku; ima prednost nad izborom sa spiska)'
+            label: 'Novi autor (samo ako nije na spisku): upišite ime i ulogu; posle objave se sam dodaje na spisak za sledeći put'
             type: object
             required: false
             fields:
