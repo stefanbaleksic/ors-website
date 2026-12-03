@@ -122,12 +122,15 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
   }
 
   /* Prozor: <dialog> sa showModal() drži fokus unutra, Esc zatvara, fokus se vraća na dugme */
-  var dugmeP = document.querySelector('.prikaz-dugme');
+  /* Dugme Prikaz postoji u gornjoj traci i u futeru; fokus se vraća na ono koje je otvorilo prozor */
+  var svaDugmeP = document.querySelectorAll('.prikaz-dugme'), dugmeP = svaDugmeP[0];
   if (prozorP && dugmeP && prozorP.showModal) {
     var statusP = prozorP.querySelector('.pr-status'), porukaP = prozorP.querySelector('.pr-poruka');
-    dugmeP.addEventListener('click', function () {
-      prozorP.showModal(); dugmeP.setAttribute('aria-expanded', 'true');
-      var prvi = prozorP.querySelector('.pr-segment [aria-pressed="true"]'); if (prvi) prvi.focus();
+    svaDugmeP.forEach(function (d) {
+      d.addEventListener('click', function () {
+        dugmeP = d; prozorP.showModal(); d.setAttribute('aria-expanded', 'true');
+        var prvi = prozorP.querySelector('.pr-segment [aria-pressed="true"]'); if (prvi) prvi.focus();
+      });
     });
     prozorP.addEventListener('close', function () { dugmeP.setAttribute('aria-expanded', 'false'); if (statusP) statusP.textContent = ''; dugmeP.focus(); });
     prozorP.addEventListener('click', function (e) {
@@ -145,7 +148,7 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
         if (statusP && porukaP) { statusP.textContent = ''; setTimeout(function () { statusP.textContent = porukaP.textContent; }, 50); }
       }
     });
-  } else if (dugmeP) dugmeP.hidden = true;
+  } else svaDugmeP.forEach(function (d) { d.hidden = true; });
 
   /* --- Zapamti izabrano pismo --- */
   document.querySelectorAll('.pismo a, .jezik a').forEach(function (a) {
@@ -881,11 +884,11 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
 
 /* Jezik: zatvori padajući meni klikom van njega ili tasterom Esc */
 (function () {
-  var j = document.querySelector('details.jezik');
-  if (!j) return;
-  document.addEventListener('click', function (e) { if (j.open && !j.contains(e.target)) j.open = false; });
-  j.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && j.open) { j.open = false; j.querySelector('summary').focus(); e.stopPropagation(); }
+  document.querySelectorAll('details.jezik').forEach(function (j) {
+    document.addEventListener('click', function (e) { if (j.open && !j.contains(e.target)) j.open = false; });
+    j.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && j.open) { j.open = false; j.querySelector('summary').focus(); e.stopPropagation(); }
+    });
+    j.addEventListener('focusout', function (e) { if (j.open && e.relatedTarget && !j.contains(e.relatedTarget)) j.open = false; });
   });
-  j.addEventListener('focusout', function (e) { if (j.open && e.relatedTarget && !j.contains(e.relatedTarget)) j.open = false; });
 })();
