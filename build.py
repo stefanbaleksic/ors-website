@@ -2031,6 +2031,9 @@ ORS_ZNAK = ('<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circ
             '<circle cx="22" cy="32" r="22" fill="#fff"/><circle cx="22" cy="32" r="19" fill="#3AB89A"/></svg>')
 
 
+AUTOR_PODRAZUMEVANO_ORS = False   # True: vesti bez upisanog autora prikazuju „ORS“ sa logom udruženja
+
+
 def inicijali(ime):
     osobe = [o for o in re.split(r"\s+i\s+|,\s*", ime.strip()) if o]
     if len(osobe) > 1:   # više autora: prvo slovo imena prve dve osobe
@@ -2043,6 +2046,8 @@ def blok_autora(a):
     """Autor ispod naslova: okrugli avatar, ime i kratka uloga. Bez autora u CMS-u piše udruženje."""
     au = a.get("autor") or {}
     ime = (au.get("ime") or "").strip()
+    if not ime and not AUTOR_PODRAZUMEVANO_ORS:
+        return ""
     if not ime:
         uloga = _par("Udruženje obolelih od reumatskih bolesti Srbije", "Association of Rheumatic Disease Patients of Serbia")
         return ('<div class="autor"><span class="autor-avatar autor-znak">%s</span><div class="autor-tekst">'
