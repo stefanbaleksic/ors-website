@@ -19,7 +19,7 @@ Nije potreban nijedan dodatni paket, samo Python 3.8+.
                                  prototipa, gde je broj fajlova ograničen)
 """
 import json
-import shutil, os, re, shutil, html, sys
+import glob, shutil, os, re, shutil, html, sys
 from urllib.parse import unquote
 from html.parser import HTMLParser
 from datetime import date, timedelta
@@ -2031,7 +2031,15 @@ ORS_ZNAK = ('<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circ
             '<circle cx="22" cy="32" r="22" fill="#fff"/><circle cx="22" cy="32" r="19" fill="#3AB89A"/></svg>')
 
 
-AUTOR_PODRAZUMEVANO_ORS = False   # True: vesti bez upisanog autora prikazuju „ORS“ sa logom udruženja
+AUTOR_PODRAZUMEVANO_ORS = True   # vesti bez upisanog autora prikazuju „ORS“ sa logom udruženja
+AUTORI = {}   # src/podaci/autori/<ime-fajla>.json: autori koje urednik bira iz liste pri pisanju vesti
+
+
+def autor_iz_liste(oznaka):
+    if not AUTORI:
+        for f in glob.glob(os.path.join(SRC, "podaci", "autori", "*.json")):
+            AUTORI[os.path.splitext(os.path.basename(f))[0]] = json.load(open(f, encoding="utf-8"))
+    return AUTORI.get(re.sub(r"\.json$", "", os.path.basename(str(oznaka or "").strip())), {})
 
 
 def inicijali(ime):
@@ -2045,6 +2053,8 @@ def inicijali(ime):
 def blok_autora(a):
     """Autor ispod naslova: okrugli avatar, ime i kratka uloga. Bez autora u CMS-u piše udruženje."""
     au = a.get("autor") or {}
+    if not (au.get("ime") or "").strip() and a.get("autor_lista"):
+        au = autor_iz_liste(a["autor_lista"])
     ime = (au.get("ime") or "").strip()
     if not ime and not AUTOR_PODRAZUMEVANO_ORS:
         return ""
@@ -2101,10 +2111,11 @@ def stranica_clanka(a, arhiva, i):
     ime = "vest-%d.html" % a["id"]
     if a.get("slika"):
         meta["og_slika"] = og_slika_za(a["id"], a["slika"])
+    au_ld = a.get("autor") if (a.get("autor") or {}).get("ime", "").strip() else (autor_iz_liste(a.get("autor_lista")) if a.get("autor_lista") else {})
     clanak_ld = {"@type": "NewsArticle", "headline": _bez_html(a["naslov"])[:110], "datePublished": a["datum"], "inLanguage": "sr-Latn",
                  "mainEntityOfPage": "%s/%s" % (SAJT_URL, ime),
-                 "author": ({"@type": "Person", "name": a["autor"]["ime"].strip(), **({"jobTitle": a["autor"]["uloga"].strip()} if (a["autor"].get("uloga") or "").strip() else {})}
-                            if (a.get("autor") or {}).get("ime", "").strip() else
+                 "author": ({"@type": "Person", "name": au_ld["ime"].strip(), **({"jobTitle": au_ld["uloga"].strip()} if (au_ld.get("uloga") or "").strip() else {})}
+                            if (au_ld.get("ime") or "").strip() else
                             {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/"}),
                  "publisher": {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/",
                                "logo": {"@type": "ImageObject", "url": SAJT_URL + "/static/img/icon-512.png"}}}
