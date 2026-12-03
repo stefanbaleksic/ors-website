@@ -211,7 +211,7 @@ def prevedi_html(s):
 # ---------------------------------------------------------------- delovi izgleda
 ZNAK = """<svg viewBox="0 0 128 78" aria-hidden="true" focusable="false"><circle cx="86" cy="32" r="28" fill="#B8188A"/><circle cx="34" cy="32" r="33" style="fill:var(--bela)"/><circle cx="34" cy="32" r="29" fill="#3AB89A"/><path d="M8 60 L13 74 Q60 56 126 58" fill="none" stroke="#B8188A" stroke-width="3" stroke-linecap="round"/></svg>"""
 
-MENI = [("bolesti", "Reumatske bolesti", "bolesti.html", [
+MENI = [("bolesti", "Bolesti", "bolesti.html", [
             ("Sve bolesti A–Ž", "bolesti.html"), ("Reumatoidni artritis", "bolest-reumatoidni-artritis.html"), ("Lupus", "bolest-lupus.html"),
             ("Psorijazni artritis", "bolest-psorijazni-artritis.html"), ("Aksijalni spondiloartritis", "bolest-aksijalni-spondiloartritis.html"),
             ("Osteoporoza", "bolest-osteoporoza.html"), ("Fibromijalgija", "bolest-fibromijalgija.html"),
@@ -220,7 +220,7 @@ MENI = [("bolesti", "Reumatske bolesti", "bolesti.html", [
             ("Razgovarajte sa helperom", "podrska.html#helperi"), ("Grupe po bolestima", "podrska.html#grupe"),
             ("Psihološki kutak", "podrska.html#psiholoski-kutak"), ("Kurs samopomoći", "podrska.html#kurs-samopomoci"),
             ("Vežbe za članove", "podrska.html#vezbe"), ("Prava pacijenata", "prava-pacijenata.html"), ("Najčešća pitanja", "cesta-pitanja.html"), ("Svakodnevni život", "svakodnevni-zivot.html"), ("Za porodicu i prijatelje", "porodica.html"), ("Lako za čitanje", "lako-za-citanje.html")]),
-        ("dogadjaji", "Događaji i vesti", "dogadjaji.html", [
+        ("dogadjaji", "Vesti", "dogadjaji.html", [
             ("Kalendar događaja", "dogadjaji.html"), ("Najnovije vesti", "vesti.html"), ("Mesečni bilten", "bilten.html"), ("Arhiva od 2015.", "arhiva.html"),
             ("Galerija", "galerija.html"), ("Kongres UReS/ORS", "tema-kongres.html"), ("EULAR i Evropa", "tema-eular.html")]),
         ("projekti", "Projekti", "projekti.html", []),
@@ -248,7 +248,7 @@ def mreze_html(klasa="mreze"):
         for ime, u, ik in MREZE))
 
 
-MENI_EN = {"Reumatske bolesti": "Rheumatic diseases", "Podrška": "Support", "Događaji i vesti": "Events and news", "O nama": "About us"}
+MENI_EN = {"Bolesti": "Diseases", "Podrška": "Support", "Vesti": "News", "O nama": "About us"}
 STRELICA = OCTICONS["strelica"]
 
 
@@ -259,13 +259,14 @@ def meni_html(aktivan):
         if not pod:
             out.append('<li><a class="meni-link" href="%s"%s>%s</a></li>' % (h, cur, t))
             continue
+        # Jedno dugme (natpis + strelica) otvara podmeni; stranica odeljka je prva stavka podmenija.
         pid = "podmeni-%d" % i
-        f = '<span class="vidljivo-samo-citacu">%s: %s</span>%s'
-        _par(f % ("Podmeni", t, STRELICA), f % ("Submenu", MENI_EN.get(t, t), STRELICA))
+        f = '<span>%s</span>%s'
+        _par(f % (t, STRELICA), f % (MENI_EN.get(t, t), STRELICA))
         stavke = "".join('<li><a href="%s">%s</a></li>' % (ph, pt) for pt, ph in pod)
-        out.append('<li class="ima-pod"><a class="meni-link" href="%s"%s>%s</a>'
-                   '<button type="button" class="pod-dugme" aria-expanded="false" aria-controls="%s"><span class="vidljivo-samo-citacu">Podmeni: %s</span>%s</button>'
-                   '<ul class="podmeni" id="%s">%s</ul></li>' % (h, cur, t, pid, t, STRELICA, pid, stavke))
+        akt = " aktivan" if k == aktivan else ""
+        out.append('<li class="ima-pod%s"><button type="button" class="meni-link pod-dugme" aria-expanded="false" aria-controls="%s">'
+                   '<span>%s</span>%s</button><ul class="podmeni" id="%s">%s</ul></li>' % (akt, pid, t, STRELICA, pid, stavke))
     return "".join(out)
 
 
@@ -629,6 +630,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
       <li class="hitno">Hitna pomoć: <a href="tel:194" data-notr>194</a></li></ul></div>
   </div>
   <div class="dno">
+    <div class="podnozje-alati"><button type="button" class="prikaz-dugme" aria-haspopup="dialog" aria-controls="prikaz-prozor" aria-expanded="false">{IKONA_PRISTUPACNOST}<span>Prikaz i pristupačnost</span></button>{jezik_meni(pismo, linkovi).replace('<details class="jezik">', '<details class="jezik jezik-gore">', 1)}</div>
     <span>© {godina} Udruženje obolelih od reumatskih bolesti Srbije</span>{'<span data-notr>English pages are machine translated from Serbian. The Serbian version is authoritative.</span>' if en else ''}
     <span><a href="privatnost.html">Privatnost</a> · <a href="pristupacnost.html">Pristupačnost</a>{' · <button type="button" class="link-dugme" data-kol="otvori">Kolačići</button>' if (GA_ID or PRIKAZI_KOLACICE) else ''}</span>
   </div>
@@ -2950,6 +2952,7 @@ def napravi():
     en = PrevodilacEn(os.path.join(SRC, "prevodi", "en.json"), os.path.join(SRC, "prevodi", "en-nedostaje.json"))
     _par(MED_NAPOMENA, MED_NAPOMENA_EN)
     meni_html(""), mreze_html()  # registruju engleske parove pre učitavanja rečnika
+    _par(IKONA_PRISTUPACNOST + "<span>Prikaz i pristupačnost</span>", IKONA_PRISTUPACNOST + "<span>Display and accessibility</span>")
     for p_ in PREFIKS:
         jezik_meni(p_, {q: PREFIKS[q] for q in PREFIKS})
     for sr, en_ in EN_PAROVI:  # prevodi koji stoje uz srpski tekst (bolesti)

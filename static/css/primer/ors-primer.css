@@ -85,8 +85,11 @@ a:hover { color: var(--fgColor-accent); text-decoration-thickness: 2px; }
 .glavni-meni .meni-link { font: var(--text-body-shorthand-medium); font-weight: var(--base-text-weight-semibold); color: var(--fgColor-default); border-radius: var(--borderRadius-medium); padding: 6px 8px; }
 .glavni-meni .meni-link:hover { background: var(--control-transparent-bgColor-hover); color: var(--fgColor-default); }
 .glavni-meni .meni-link[aria-current="page"] { background: transparent; color: var(--fgColor-default); box-shadow: inset 0 -2px 0 var(--roze); border-radius: 0; }
-.pod-dugme { width: var(--control-medium-size); height: var(--control-medium-size); border-radius: var(--borderRadius-medium); color: var(--fgColor-muted); }
-.pod-dugme:hover { background: var(--control-transparent-bgColor-hover); }
+/* Stavka sa podmenijem = jedno dugme: natpis i strelica imaju zajednički hover i fokus */
+.glavni-meni .pod-dugme { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; cursor: pointer; text-align: left; }
+.glavni-meni .pod-dugme svg { flex: none; color: var(--fgColor-muted); }
+.glavni-meni .pod-dugme:hover svg, .glavni-meni .pod-dugme[aria-expanded="true"] svg { color: currentColor; }
+.glavni-meni .ima-pod.aktivan > .pod-dugme { box-shadow: inset 0 -2px 0 var(--roze); border-radius: 0; }
 /* Podmeni = Primer ActionMenu (overlay + ActionList) */
 .glavni-meni .podmeni { background: var(--overlay-bgColor, var(--bgColor-default)); border: 0; border-radius: var(--borderRadius-large); box-shadow: var(--shadow-floating-small); padding: 8px; }
 .glavni-meni .podmeni a { font: var(--text-body-shorthand-medium); color: var(--fgColor-default); text-decoration: none; border-radius: var(--borderRadius-medium); padding: 6px 8px; min-height: var(--control-medium-size); display: flex; align-items: center; }

@@ -83,7 +83,7 @@
     },
     {
       "_block": "html",
-      "kod": "<section class=\"sekcija\" style=\"padding-top:0\">\n  <div class=\"wrap\">\n    <div class=\"cta-traka\">\n      <div>\n        <h2>Pomozite nam da pomognemo</h2>\n        <p>ORS radi zahvaljujući članarinama, donacijama i volonterima. Svaki dinar ide na podršku pacijentima.</p>\n      </div>\n      <div class=\"dugmad\">\n        <a class=\"dugme dugme-belo\" href=\"clanstvo.html\">Učlani se</a>\n        <a class=\"dugme dugme-obrub dugme-na-roze\" href=\"donacije.html\">Doniraj</a>\n      </div>\n    </div>\n  </div>\n</section>"
+      "kod": "<section class=\"sekcija\">\n  <div class=\"wrap\">\n    <div class=\"cta-traka\">\n      <div>\n        <h2>Pomozite nam da pomognemo</h2>\n        <p>ORS radi zahvaljujući članarinama, donacijama i volonterima. Svaki dinar ide na podršku pacijentima.</p>\n      </div>\n      <div class=\"dugmad\">\n        <a class=\"dugme dugme-belo\" href=\"clanstvo.html\">Učlani se</a>\n        <a class=\"dugme dugme-obrub dugme-na-roze\" href=\"donacije.html\">Doniraj</a>\n      </div>\n    </div>\n  </div>\n</section>"
     }
   ]
 }
