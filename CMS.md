@@ -163,3 +163,8 @@ Actions; ključ se pravi kako piše na vrhu `alati/prevedi.py`). Prevodi se odma
   dugme za kalendar se ne prikazuje.
 - Nove vesti na engleskoj verziji ostaju na srpskom dok se ne pokrene `alati/prevedi.py`.
 - Ostale stranice (`src/stranice/*.html`) i dalje se menjaju u kodu, jer imaju složeniji raspored.
+
+## Obaveštenje o objavi i nedeljna provera linkova
+
+- **Mejl posle objave**: u GitHub-u › Settings › Secrets and variables › Actions dodajte tajnu `RESEND_API_KEY` (isti Resend ključ kao u CMS-u) i promenljivu `OBAVESTI_ADRESE` (adrese odvojene zarezom). Dok jedno od toga nedostaje, mejl se ne šalje, a objava ide normalno. Pošiljalac je `OBAVESTI_OD` (podrazumevano `ORS CMS <cms@mail.stefanbaleksic.com>`).
+- **Nedeljna provera**: `nedeljna-provera.yml` ponedeljkom proverava spoljne linkove i otvara Issue „Spoljni linkovi sa sajta koji ne rade“ sa spiskom. Pokreće se i ručno (Actions › Nedeljna provera linkova › Run workflow).

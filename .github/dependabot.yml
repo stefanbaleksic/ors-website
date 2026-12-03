@@ -1,0 +1,7 @@
+# Nedeljne provere bezbednosnih ispravki za GitHub Actions korišćene u objavi.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

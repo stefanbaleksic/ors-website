@@ -822,6 +822,10 @@ content:
           - name: izvod
             label: Kratak opis za kartice i pretragu (ako je prazno, uzima se početak teksta)
             type: text
+          - name: ukratko
+            label: 'Ukratko (2–3 jednostavne rečenice na vrhu članka; za čitaoce kojima je lakše kratko; ostavite prazno ako ne treba)'
+            type: text
+            required: false
           - name: html
             label: Tekst članka
             type: rich-text
