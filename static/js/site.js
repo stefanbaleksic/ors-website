@@ -148,7 +148,7 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
   } else if (dugmeP) dugmeP.hidden = true;
 
   /* --- Zapamti izabrano pismo --- */
-  document.querySelectorAll('.pismo a').forEach(function (a) {
+  document.querySelectorAll('.pismo a, .jezik a').forEach(function (a) {
     a.addEventListener('click', function () { sacuvaj('ors-pismo', a.getAttribute('data-pismo')); });
   });
 
@@ -877,4 +877,15 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
     k.querySelector('.m').textContent = meseci[t.getMonth()];
     k.querySelector('.g').textContent = t.getFullYear();
   });
+})();
+
+/* Jezik: zatvori padajući meni klikom van njega ili tasterom Esc */
+(function () {
+  var j = document.querySelector('details.jezik');
+  if (!j) return;
+  document.addEventListener('click', function (e) { if (j.open && !j.contains(e.target)) j.open = false; });
+  j.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && j.open) { j.open = false; j.querySelector('summary').focus(); e.stopPropagation(); }
+  });
+  j.addEventListener('focusout', function (e) { if (j.open && e.relatedTarget && !j.contains(e.relatedTarget)) j.open = false; });
 })();

@@ -448,6 +448,44 @@ def medicinska_napomena(ime):
     return ""
 
 
+# Jezici u zaglavlju (padajući meni sa zastavicom). Novi jezik: dodati red ovde i prefiks u PREFIKS.
+# Zastavice: flag-icons (MIT, https://flagicons.lipis.dev/), static/img/zastave/; srpska i španska su
+# pretvorene u malu sliku jer su originalni SVG-ovi sa grbom preteški za zaglavlje.
+JEZICI = [
+    # (pismo, lang, naziv, kratko, zastava)
+    ("lat", "sr-Latn", "Srpski (latinica)", "Lat", "rs.webp"),
+    ("cir", "sr-Cyrl", "Српски (ћирилица)", "Ћир", "rs.webp"),
+    ("en", "en", "English", "EN", "us.svg"),
+    ("de", "de", "Deutsch", "DE", "de.svg"),
+    ("es", "es", "Español", "ES", "es.webp"),
+    ("it", "it", "Italiano", "IT", "it.svg"),
+    ("fr", "fr", "Français", "FR", "fr.svg"),
+]
+STRELICA_DOLE = '<svg class="jezik-strelica" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M4.4 6.2a.75.75 0 0 1 1.06 0L8 8.74l2.54-2.54a.75.75 0 1 1 1.06 1.06l-3.07 3.07a.75.75 0 0 1-1.06 0L4.4 7.26a.75.75 0 0 1 0-1.06Z" fill="currentColor"/></svg>'
+
+
+def jezik_meni(pismo, linkovi):
+    root = "" if pismo == "lat" else "../"
+    zast = lambda z: '<img class="zastavica" src="%sstatic/img/zastave/%s" alt="" width="20" height="15">' % (root, z)
+    aktivni = [j for j in JEZICI if j[0] in PREFIKS]
+    tren = next(j for j in aktivni if j[0] == pismo)
+    stavke = "".join('<li><a href="%s" lang="%s" hreflang="%s" data-pismo="%s" data-notr%s>%s<span>%s</span></a></li>'
+                     % (linkovi[p], lg, lg, p, ' aria-current="true"' if p == pismo else "", zast(z), naz)
+                     for p, lg, naz, _, z in aktivni)
+    oznaka = {"lat": "Jezik", "cir": "Језик", "en": "Language"}.get(pismo, "Jezik")
+    _par(oznaka, oznaka)
+    for x in re.findall(r'<a [^>]*>(.*?)</a>', stavke):
+        _par(x, x)   # nazivi jezika se ne prevode
+    sadrzaj = ('<span class="vidljivo-samo-citacu">%s: </span>%s<span class="sakrij-mob" lang="%s">%s</span><span class="samo-mob" lang="%s">%s</span>%s'
+               % (oznaka, zast(tren[4]), tren[1], tren[2], tren[1], tren[3], STRELICA_DOLE))
+    _par(sadrzaj, sadrzaj)
+    return ('<details class="jezik"><summary data-notr><span class="vidljivo-samo-citacu">%s: </span>%s'
+            '<span class="sakrij-mob" lang="%s">%s</span><span class="samo-mob" lang="%s">%s</span>%s</summary>'
+            '<ul class="jezik-lista" role="list" aria-label="%s">%s</ul></details>'
+            % (oznaka, zast(tren[4]), tren[1], tren[2], tren[1], tren[3], STRELICA_DOLE, oznaka, stavke))
+
+
+
 def stranica_html(meta, telo, ime_fajla, pismo):
     cir = pismo == "cir"
     en = pismo == "en"
@@ -509,11 +547,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
   <span class="helper-tel"><span class="sakrij-mob">Pitajte helpera:</span> <a href="tel:+381603344692" data-notr>060 33 44 692</a></span>
   <div class="alati">
     <button type="button" class="prikaz-dugme" aria-haspopup="dialog" aria-controls="prikaz-prozor" aria-expanded="false" aria-label="Prikaz i pristupačnost">{IKONA_PRISTUPACNOST}<span class="sakrij-mob">Prikaz</span></button>
-    <nav class="pismo" aria-label="Jezik i pismo">
-      <a href="{linkovi['lat']}" lang="sr-Latn" hreflang="sr-Latn" data-pismo="lat" data-notr{' aria-current="true"' if pismo == 'lat' else ''}><span class="sakrij-mob">Latinica</span><span class="samo-mob">Lat</span></a>
-      <a href="{linkovi['cir']}" lang="sr-Cyrl" hreflang="sr-Cyrl" data-pismo="cir" data-notr{' aria-current="true"' if cir else ''}><span class="sakrij-mob">Ћирилица</span><span class="samo-mob">Ћир</span></a>
-      <a href="{linkovi['en']}" lang="en" hreflang="en" data-pismo="en" data-notr{' aria-current="true"' if en else ''}><span class="sakrij-mob">English</span><span class="samo-mob">EN</span></a>
-    </nav>
+    {jezik_meni(pismo, linkovi)}
   </div>
 </div></div>
 {PRIKAZ_PROZOR}
@@ -2915,6 +2949,8 @@ def napravi():
     en = PrevodilacEn(os.path.join(SRC, "prevodi", "en.json"), os.path.join(SRC, "prevodi", "en-nedostaje.json"))
     _par(MED_NAPOMENA, MED_NAPOMENA_EN)
     meni_html(""), mreze_html()  # registruju engleske parove pre učitavanja rečnika
+    for p_ in PREFIKS:
+        jezik_meni(p_, {q: PREFIKS[q] for q in PREFIKS})
     for sr, en_ in EN_PAROVI:  # prevodi koji stoje uz srpski tekst (bolesti)
         ks, vs = kljuc(sr)
         ke, ve = kljuc(en_)
