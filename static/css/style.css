@@ -41,6 +41,7 @@ body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: col
 body > main { flex: 1 0 auto; }
 body > * { flex-shrink: 0; }
 html.veci-tekst { font-size: 131.25%; }
+html.najveci-tekst { font-size: 150%; }
 body {
   margin: 0; background: var(--krem); color: var(--tekst);
   font-family: var(--font); line-height: 1.65; font-weight: 400;
@@ -569,20 +570,6 @@ a.oznaka-roze:hover { background: var(--roze-tamna); color: #fff; }
 .arhiva-lista h2, .arhiva-lista h3, .arhiva-lista p, .srodni a { overflow-wrap: anywhere; }
 .clanak { overflow-wrap: break-word; }
 
-/* ===== Meni „Prikaz“ (veći tekst, font za disleksiju, tamni režim) ===== */
-.prikaz, .prikaz[open] { position: relative; background: none; border: 0; margin: 0; padding: 0; box-shadow: none; }
-.prikaz[open] > summary { border-bottom: 1.5px solid #fff; }
-.prikaz > summary { list-style: none; white-space: nowrap; color: #fff; border: 1.5px solid rgba(255,255,255,.35); border-radius: var(--r-xs); padding: 6px 14px; min-height: 36px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
-.prikaz > summary::-webkit-details-marker { display: none; }
-.prikaz > summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); margin-left: 2px; }
-.prikaz[open] > summary { background: #fff; color: #2B2330; border-color: #fff; }
-.prikaz-panel { position: absolute; z-index: 90; top: calc(100% + 8px); left: 0; width: min(300px, calc(100vw - 32px)); background: var(--bela); color: var(--tekst); border: 1px solid var(--linija); border-radius: var(--r); box-shadow: 0 12px 40px rgba(0,0,0,.25); padding: 10px; display: grid; gap: 6px; }
-.topbar .prikaz-panel button { width: 100%; justify-content: space-between; gap: 12px; color: var(--tekst); border: 1.5px solid var(--linija); background: var(--bela); min-height: 48px; font-size: .95rem; font-weight: 600; text-align: left; }
-.topbar .prikaz-panel button::after { content: ""; flex-shrink: 0; width: 40px; height: 24px; border-radius: 12px; corner-shape: round; background: radial-gradient(circle 8px at 12px 50%, #fff 96%, transparent) no-repeat, #9C8F99; transition: background .15s; }
-.topbar .prikaz-panel button[aria-pressed="true"] { background: var(--rezeda-svetla); color: var(--tekst); border-color: var(--rezeda); }
-.topbar .prikaz-panel button[aria-pressed="true"]::after { background: radial-gradient(circle 8px at 28px 50%, #fff 96%, transparent) no-repeat, #1B735D; }
-.prikaz-panel .disleksija-primer { font-family: "OpenDyslexic", sans-serif; font-weight: 400; font-size: .85rem; }
-
 /* ===== Font za disleksiju (OpenDyslexic, SIL OFL) ===== */
 @font-face { font-family: "OpenDyslexic"; font-style: normal; font-weight: 400; font-display: swap; src: url(../fonts/opendyslexic-latin-400-normal.woff2) format("woff2"); }
 @font-face { font-family: "OpenDyslexic"; font-style: italic; font-weight: 400; font-display: swap; src: url(../fonts/opendyslexic-latin-400-italic.woff2) format("woff2"); }
@@ -715,14 +702,11 @@ details.pitanje p { margin: 0; padding: 0 16px 14px; }
 /* Gornja traka: tiši izgled, jezik i pismo kao jedna segmentirana kontrola */
 .topbar { font-size: .875rem; }
 .topbar .alati { gap: 10px; flex-wrap: nowrap; }
-.prikaz > summary { border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.06); padding: 4px 12px; min-height: 34px; font-weight: 600; transition: background .15s, border-color .15s; }
-.prikaz > summary:hover { background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.35); }
-.prikaz[open] > summary, .prikaz[open] > summary:hover { background: #fff; color: #2B2330; border-color: #fff; }
 .pismo { gap: 2px; padding: 3px; border: 1px solid rgba(255,255,255,.2); border-radius: var(--r-sm); background: rgba(255,255,255,.06); }
 .pismo a { border: 0; border-radius: var(--r-xs); padding: 3px 12px; min-height: 28px; color: rgba(255,255,255,.82); font-weight: 500; transition: background .15s, color .15s; }
 .pismo a:hover { background: rgba(255,255,255,.12); color: #fff; }
 .pismo a[aria-current="true"] { background: #fff; color: #2B2330; font-weight: 600; }
-.pismo a:focus-visible, .prikaz > summary:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.pismo a:focus-visible, .prikaz-dugme:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 
 /* WCAG 2.2 – 2.5.8 Veličina cilja: linkovi u podnožju i putanji najmanje 24 px visine */
 .podnozje li a, .mrvice a { display: inline-block; min-height: 24px; padding-block: 2px; }

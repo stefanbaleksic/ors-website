@@ -78,9 +78,16 @@ Bilo koji statički hosting radi: Netlify, Cloudflare Pages, GitHub Pages ili po
 - `dist/.htaccess` preusmerava stare adrese (`/vesti/832/...`, `/stranica/...`, `/kategorija/...`) na nove, da linkovi sa Fejsbuka i iz Gugla nastave da rade (Apache server).
 - `alati/uvoz_arhive.py` je jednokratni uvoz; ne pokrećite ga ponovo, jer bi pregazio ručne izmene u člancima. Sirovi izvoz je u `alati/`.
 
-## Prikaz: tamni režim, font za disleksiju, veći tekst
-Meni „Aa Prikaz“ u gornjoj traci ima tri prekidača. Izbor se pamti u pregledaču (localStorage).
-- Tamni režim prati podešavanje uređaja dok posetilac sam ne izabere. Boje su tokeni u `static/css/style.css` (blok `html[data-tema="tamna"]`).
+## Prikaz i pristupačnost
+Dugme „Prikaz“ (ikonica pristupačnosti) u gornjoj traci otvara panel sa desne strane (`PRIKAZ_PROZOR` u `build.py`, `<dialog>` sa `showModal()`: fokus ostaje u panelu, Esc zatvara, fokus se vraća na dugme). Grupe:
+- **Tekst:** veličina u tri koraka (A, A+, A++), font za disleksiju, veći razmak (WCAG 1.4.12), poravnanje levo.
+- **Boje:** tamni režim, visok kontrast, istaknuti linkovi.
+- **Kretanje i fokus:** smanji pokrete, veći kursor i jači okvir fokusa.
+- **Čitanje:** lenjir za čitanje, sakrij slike.
+- Dugme „Vrati podrazumevano“ briše sve izbore.
+
+Svaka opcija je klasa na `<html>` (stilovi na dnu `static/css/primer/ors-primer.css`), a izbor se pamti u localStorage (`ors-velicina`, `ors-disleksija`, `ors-razmak`, `ors-levo`, `ors-tema`, `ors-kontrast`, `ors-linkovi`, `ors-mirno`, `ors-kursor`, `ors-lenjir`, `ors-slike`). `TEMA_SKRIPTA` u `<head>` postavlja klase pre crtanja stranice, pa nema treptanja.
+- Tamni režim i „smanji pokrete“ prate podešavanje uređaja dok posetilac sam ne izabere. Boje su tokeni u `static/css/style.css` (blok `html[data-tema="tamna"]`).
 - Font za disleksiju je OpenDyslexic (SIL OFL licenca, `static/fonts/LICENCA-OpenDyslexic.txt`). Fajlovi se učitavaju samo kad je opcija uključena.
 
 ## Engleska verzija (/en/)
