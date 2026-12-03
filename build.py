@@ -2031,7 +2031,13 @@ ORS_ZNAK = ('<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circ
             '<circle cx="22" cy="32" r="22" fill="#fff"/><circle cx="22" cy="32" r="19" fill="#3AB89A"/></svg>')
 
 
+AUTOR_PODRAZUMEVANO_ORS = False   # True: vesti bez upisanog autora prikazuju „ORS“ sa logom udruženja
+
+
 def inicijali(ime):
+    osobe = [o for o in re.split(r"\s+i\s+|,\s*", ime.strip()) if o]
+    if len(osobe) > 1:   # više autora: prvo slovo imena prve dve osobe
+        return "".join(inicijali(o)[0] for o in osobe[:2])
     reci = [r for r in re.split(r"[\s\-]+", re.sub(r"\b(dr|prof|mr|doc)\.?\s+", "", ime.strip(), flags=re.I)) if r[:1].isalpha()]
     return "".join(r[0].upper() for r in (reci[:1] + reci[-1:] if len(reci) > 1 else reci)) or "?"
 
@@ -2040,6 +2046,8 @@ def blok_autora(a):
     """Autor ispod naslova: okrugli avatar, ime i kratka uloga. Bez autora u CMS-u piše udruženje."""
     au = a.get("autor") or {}
     ime = (au.get("ime") or "").strip()
+    if not ime and not AUTOR_PODRAZUMEVANO_ORS:
+        return ""
     if not ime:
         uloga = _par("Udruženje obolelih od reumatskih bolesti Srbije", "Association of Rheumatic Disease Patients of Serbia")
         return ('<div class="autor"><span class="autor-avatar autor-znak">%s</span><div class="autor-tekst">'
@@ -2082,12 +2090,12 @@ def stranica_clanka(a, arhiva, i):
     if uk:
         _par(*uk)
         stari += '<section class="ukratko" aria-labelledby="ukratko-naslov"><h2 id="ukratko-naslov">Ukratko</h2><p>%s</p></section>' % uk[0]
-    telo = ('<div class="wrap sadrzaj-raspored"><article class="tekst clanak"><p class="clanak-meta dateline"><time datetime="%s">%s</time>%s</p>%s%s%s</article>%s</div>'
-            % (a["datum"], lep_datum(a["datum"]), oznake_tema(a["teme"]), stari, telo_clanka(a), navig, bocno))
+    telo = ('<div class="wrap sadrzaj-raspored"><article class="tekst clanak">%s<p class="clanak-meta dateline"><time datetime="%s">%s</time>%s</p>%s%s%s</article>%s</div>'
+            % (blok_autora(a), a["datum"], lep_datum(a["datum"]), oznake_tema(a["teme"]), stari, telo_clanka(a), navig, bocno))
     # Opis za pretraživače: izvod, a ako je prekratak ili prazan (npr. „Kliknite ovde za download“), naslov teksta
     opis = a["izvod"] if len(_bez_html(a.get("izvod") or "")) >= 50 else a["naslov"]
     meta = {"naslov": html.escape(a["naslov"], quote=False), "opis": opis, "meni": "dogadjaji", "datum": a["datum"],
-            "mrvice": [("Događaji i vesti", "dogadjaji.html"), ("Arhiva vesti", "arhiva.html")], "tip": "clanak", "autor": blok_autora(a)}
+            "mrvice": [("Događaji i vesti", "dogadjaji.html"), ("Arhiva vesti", "arhiva.html")], "tip": "clanak"}
     if sum(1 for x in arhiva if x["naslov"].strip() == a["naslov"].strip()) > 1:   # isti naslov kod više tekstova: dodaj datum
         meta["seo_naslov"] = "%s (%s)" % (html.escape(a["naslov"], quote=False), lep_datum(a["datum"]))
     ime = "vest-%d.html" % a["id"]
