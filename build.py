@@ -413,7 +413,7 @@ def dogadjaji_ld(dogadjaji):
 
 def strukturirani_podaci(meta, ime, pismo):
     """JSON-LD za Google. Na srpskoj latinici (glavna verzija): stranica, putanja i, gde postoji, bolest, lek, pitanja ili događaji."""
-    if pismo != "lat" or meta.get("noindex") or ime == "404.html":
+    if pismo != "lat" or meta.get("noindex") or meta.get("greska") or ime == "404.html":
         return ""
     izdavac = {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/"}
     url = "%s/%s" % (SAJT_URL, "" if ime == "index.html" else ime)
@@ -514,7 +514,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{('<base href="/' + PREFIKS[pismo] + '">' + chr(10) + '<meta name="robots" content="noindex">' + chr(10)) if ime_fajla == "404.html" else ""}{('<meta name="robots" content="noindex">' + chr(10)) if meta.get("noindex") else ""}<title>{pun_naslov}</title>
+{('<base href="/' + PREFIKS[pismo] + '">' + chr(10) + '<meta name="robots" content="noindex">' + chr(10)) if ime_fajla == "404.html" or meta.get("greska") else ""}{('<meta name="robots" content="noindex">' + chr(10)) if meta.get("noindex") else ""}<title>{pun_naslov}</title>
 <meta name="description" content="{html.escape(opis)}">
 <meta property="og:title" content="{naslov if ime_fajla != "index.html" else html.escape(pun_naslov)}">
 <meta property="og:description" content="{html.escape(opis)}">
@@ -2984,7 +2984,7 @@ def napravi():
             s = lokalni_storage(s, root, pismo)
             if meta.get("noindex"):  # samo latinica: izbor pisma/jezika vodi na početnu tog pisma
                 s = s.replace('href="cir/%s"' % ime, 'href="cir/"').replace('href="en/%s"' % ime, 'href="en/"')
-            if ime not in ("404.html", "pretraga.html") and not meta.get("noindex") and not (pismo == "en" and fali):
+            if ime not in ("404.html", "pretraga.html") and not meta.get("noindex") and not meta.get("greska") and not (pismo == "en" and fali):
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
                     tekst_pretrage[pismo][ime] = reci_za_pretragu(s)
@@ -2998,7 +2998,7 @@ def napravi():
         return "%s/%s%s" % (SAJT_URL, p, "" if i == "index.html" else i)
     urls = ""
     for i, m, _ in strane:
-        if i == "404.html" or m.get("noindex"):
+        if i == "404.html" or m.get("noindex") or m.get("greska"):
             continue
         verzije = [("sr-Latn", ""), ("sr-Cyrl", "cir/")] + ([("en", "en/")] if i in en_potpune else [])
         alt = "".join('<xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (h, adresa(p, i)) for h, p in verzije)
