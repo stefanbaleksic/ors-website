@@ -297,6 +297,68 @@ PREFIKS = {"lat": "", "cir": "cir/", "en": "en/"}
 OG_ALT = {"lat": "ORS: Niste sami sa reumatskom bolešću", "cir": "ОРС: Нисте сами са реуматском болешћу", "en": "ORS: You are not alone with a rheumatic disease"}
 VERZIJA = {"css": "1", "js": "1"}   # popunjava napravi() (heš sadržaja, da keš odmah vidi izmene)
 
+# Ikonica pristupačnosti (figura u krugu) za dugme „Prikaz“ u gornjoj traci
+IKONA_PRISTUPACNOST = ('<svg class="ikona-pristupacnost" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" '
+                       'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
+                       '<circle cx="12" cy="12" r="10.1"/><circle cx="12" cy="6.9" r="1.35" fill="currentColor" stroke="none"/>'
+                       '<path d="M7 9.6 12 10.6 17 9.6M12 10.6v3.6M12 14.2l-2.6 4.3M12 14.2l2.6 4.3"/></svg>')
+IKONA_ZATVORI = ('<svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94'
+                 'l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22'
+                 'a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"/></svg>')
+
+
+def _prekidac(opcija, ime, opis):
+    return (f'<button type="button" class="pr-prekidac" data-opcija="{opcija}" aria-pressed="false">'
+            f'<span class="pr-ime">{ime}</span><span class="pr-opis">{opis}</span></button>')
+
+
+# Panel „Prikaz i pristupačnost“: otvara se sa desne strane (dialog), stranica ostaje vidljiva pa se efekat vidi odmah.
+# Opcije su klase na <html>; izbor se pamti u localStorage (vidi site.js i TEMA_SKRIPTA).
+PRIKAZ_PROZOR = f"""<dialog class="prikaz-prozor" id="prikaz-prozor" aria-labelledby="pr-naslov">
+  <div class="pr-okvir">
+    <div class="pr-zaglavlje">
+      <h2 id="pr-naslov">Prikaz i pristupačnost</h2>
+      <button type="button" class="pr-zatvori" data-zatvori aria-label="Zatvori podešavanja prikaza">{IKONA_ZATVORI}</button>
+    </div>
+    <div class="pr-telo">
+      <section class="pr-grupa" aria-labelledby="pr-g-tekst">
+        <h3 id="pr-g-tekst">Tekst</h3>
+        <p class="pr-oznaka" id="pr-velicina">Veličina teksta</p>
+        <div class="pr-segment" role="group" aria-labelledby="pr-velicina">
+          <button type="button" data-velicina="0" aria-pressed="true"><span class="pr-a" aria-hidden="true" data-notr>A</span><span class="pr-a-ime">Obična</span></button>
+          <button type="button" data-velicina="1" aria-pressed="false"><span class="pr-a pr-a1" aria-hidden="true" data-notr>A+</span><span class="pr-a-ime">Veća</span></button>
+          <button type="button" data-velicina="2" aria-pressed="false"><span class="pr-a pr-a2" aria-hidden="true" data-notr>A++</span><span class="pr-a-ime">Najveća</span></button>
+        </div>
+        {_prekidac("disleksija", "Font za disleksiju", '<span class="disleksija-primer" data-notr>OpenDyslexic</span>')}
+        {_prekidac("razmak", "Veći razmak", "Više prostora između redova, reči i slova")}
+        {_prekidac("levo", "Poravnanje levo", "Sav tekst poravnat uz levu ivicu")}
+      </section>
+      <section class="pr-grupa" aria-labelledby="pr-g-boje">
+        <h3 id="pr-g-boje">Boje</h3>
+        {_prekidac("tema", "Tamni režim", "Svetla slova na tamnoj pozadini")}
+        {_prekidac("kontrast", "Visok kontrast", "Jače boje teksta i ivica")}
+        {_prekidac("linkovi", "Istaknuti linkovi", "Svi linkovi podvučeni i podebljani")}
+      </section>
+      <section class="pr-grupa" aria-labelledby="pr-g-kretanje">
+        <h3 id="pr-g-kretanje">Kretanje i fokus</h3>
+        {_prekidac("mirno", "Smanji pokrete", "Bez animacija i klizanja, pomaže kod vrtoglavice i migrene")}
+        {_prekidac("kursor", "Veći kursor i jači fokus", "Krupniji pokazivač miša i deblji okvir oko izabranog elementa")}
+      </section>
+      <section class="pr-grupa" aria-labelledby="pr-g-citanje">
+        <h3 id="pr-g-citanje">Čitanje</h3>
+        {_prekidac("lenjir", "Lenjir za čitanje", "Svetla traka prati miš ili prst i ističe red koji čitate")}
+        {_prekidac("slike", "Sakrij slike", "Mirnija stranica i manje podataka na telefonu")}
+        <p class="pr-napomena">Kraći tekstovi jednostavnim rečima: <a href="lako-za-citanje.html">Lako za čitanje</a></p>
+      </section>
+    </div>
+    <div class="pr-podnozje">
+      <button type="button" class="dugme pr-vrati">Vrati podrazumevano</button>
+      <p class="pr-status vidljivo-samo-citacu" role="status"></p>
+      <p class="pr-poruka" hidden>Prikaz je vraćen na podrazumevani.</p>
+    </div>
+  </div>
+</dialog>"""
+
 
 def json_ld():
     d = {"@context": "https://schema.org", "@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "alternateName": "ORS",
@@ -446,15 +508,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <div class="topbar" role="region" aria-label="Brza pomoć i podešavanja"><div class="wrap">
   <span class="helper-tel"><span class="sakrij-mob">Pitajte helpera:</span> <a href="tel:+381603344692" data-notr>060 33 44 692</a></span>
   <div class="alati">
-    <details class="prikaz">
-      <summary><span aria-hidden="true">Aa</span> <span class="sakrij-mob">Prikaz</span><span class="vidljivo-samo-citacu">Podešavanja prikaza</span></summary>
-      <div class="prikaz-panel">
-        <button type="button" class="txt-toggle" aria-pressed="false">Veći tekst</button>
-        <button type="button" class="disleksija-toggle" aria-pressed="false"><span>Font za disleksiju<br><span class="disleksija-primer" data-notr>OpenDyslexic</span></span></button>
-        <button type="button" class="tema-toggle" aria-pressed="false">Tamni režim</button>
-        <button type="button" class="kontrast-toggle" aria-pressed="false">Visok kontrast</button>
-      </div>
-    </details>
+    <button type="button" class="prikaz-dugme" aria-haspopup="dialog" aria-controls="prikaz-prozor" aria-expanded="false" aria-label="Prikaz i pristupačnost">{IKONA_PRISTUPACNOST}<span class="sakrij-mob">Prikaz</span></button>
     <nav class="pismo" aria-label="Jezik i pismo">
       <a href="{linkovi['lat']}" lang="sr-Latn" hreflang="sr-Latn" data-pismo="lat" data-notr{' aria-current="true"' if pismo == 'lat' else ''}><span class="sakrij-mob">Latinica</span><span class="samo-mob">Lat</span></a>
       <a href="{linkovi['cir']}" lang="sr-Cyrl" hreflang="sr-Cyrl" data-pismo="cir" data-notr{' aria-current="true"' if cir else ''}><span class="sakrij-mob">Ћирилица</span><span class="samo-mob">Ћир</span></a>
@@ -462,6 +516,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
     </nav>
   </div>
 </div></div>
+{PRIKAZ_PROZOR}
 <header class="zaglavlje"><div class="wrap">
   {logo(root)}
   <button class="meni-dugme" type="button" aria-expanded="false" aria-controls="glavni-meni"><span class="crte" aria-hidden="true"></span> Meni</button>
@@ -2420,7 +2475,7 @@ STARE_STRANICE = {"O-nama": "o-nama.html", "Clanstvo": "clanstvo.html", "Predsed
 
 
 
-TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,t=localStorage.getItem('ors-tema');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(localStorage.getItem('ors-disleksija')==='1')d.classList.add('disleksija');if(localStorage.getItem('ors-veci-tekst')==='1')d.classList.add('veci-tekst');if(localStorage.getItem('ors-kontrast')==='1')d.classList.add('visok-kontrast')}catch(e){}})()"
+TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList,g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika'};for(var k in o)if(g(k)==='1')c.add(o[k])}catch(e){}})()"
 
 # Bezbednosna zaglavlja (Cloudflare Pages/Workers čitaju _headers; za Apache vidi bezbednost_htaccess)
 def csp():

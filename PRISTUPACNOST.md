@@ -30,7 +30,8 @@ Ako u udruženju postoji član koji svakodnevno koristi čitač ekrana, njegov u
 | 8 | Donacije › izabrati 2.000 din strelicama | Izbor se najavljuje, QR kod ima opis sa iznosom |
 | 9 | Stranica leka, link iz rečnika (npr. „biosimilar“) | Link vodi na objašnjenje u rečniku |
 | 10 | Vest sa videom › „Pustite video“ | Plejer dobija fokus i može da se pokrene tastaturom |
-| 11 | Prikaz › Veći tekst i Tamni režim | Dugmad najavljuju da li su uključena („pritisnuto“) |
+| 11 | Dugme „Prikaz i pristupačnost“ › A+ i Tamni režim | Najavljuje se dijalog „Prikaz i pristupačnost“; dugmad najavljuju da li su uključena („pritisnuto“); Tab ne izlazi iz panela, Esc ga zatvara i fokus se vraća na dugme |
+| 12 | Panel › „Vrati podrazumevano“ | Najavljuje se „Prikaz je vraćen na podrazumevani.“ i sve opcije su isključene |
 
 Zapišite šta je nejasno ili se ne čuje i pošaljite na udruzenje@ors.rs.
 
