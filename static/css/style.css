@@ -725,6 +725,9 @@ details.pitanje p { margin: 0; padding: 0 16px 14px; }
 
 /* WCAG 2.2 – 2.5.8 Veličina cilja: linkovi u podnožju i putanji najmanje 24 px visine */
 .podnozje li a, .mrvice a { display: inline-block; min-height: 24px; padding-block: 2px; }
+/* Dugmad društvenih mreža u podnožju: ikonica centrirana uz tekst, sa razmakom (jače od pravila iznad) */
+.podnozje .mreze li a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 14px 6px 12px; line-height: 1.2; }
+.podnozje .mreze svg { display: block; }
 .podnozje ul li + li { margin-top: 2px; }
 
 .tabela-omot:focus-visible { outline: 3px solid var(--rezeda); outline-offset: 2px; }
