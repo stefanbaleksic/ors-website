@@ -404,7 +404,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
             zaglavlje_str = '<div class="stranica-zaglavlje samo-mrvice"><div class="wrap"><nav class="mrvice breadcrumbs" aria-label="Putanja"><ol>%s</ol></nav></div></div>' % mrv
         else:
           zaglavlje_str = ('<div class="stranica-zaglavlje"><div class="wrap"><nav class="mrvice breadcrumbs" aria-label="Putanja"><ol>%s</ol></nav>'
-                         '<div class="zaglavlje-red"><div><h1>%s</h1>%s%s</div>%s</div></div></div>') % (mrv, naslov, ('<p class="uvod">%s</p>' % meta["uvod"]) if meta.get("uvod") else "",
+                         '<div class="zaglavlje-red"><div><h1>%s</h1>%s%s%s</div>%s</div></div></div>') % (mrv, naslov, ('<p class="uvod">%s</p>' % meta["uvod"]) if meta.get("uvod") else "", meta.get("autor", ""),
                                                                                        citaj_dugme(ime_fajla, pismo, root) if '<article class="tekst' in telo else "", meta.get("ilustracija", ""))
     put = "" if ime_fajla == "index.html" else ime_fajla
     kanon = SAJT_URL + "/" + PREFIKS[pismo] + put
@@ -2027,6 +2027,34 @@ def telo_clanka(a):
     return odgovorne_slike(sl.replace(' loading="lazy"', "") + yt + h + dok + nap)
 
 
+ORS_ZNAK = ('<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="42" cy="32" r="20" fill="#B8188A"/>'
+            '<circle cx="22" cy="32" r="22" fill="#fff"/><circle cx="22" cy="32" r="19" fill="#3AB89A"/></svg>')
+
+
+def inicijali(ime):
+    reci = [r for r in re.split(r"[\s\-]+", re.sub(r"\b(dr|prof|mr|doc)\.?\s+", "", ime.strip(), flags=re.I)) if r[:1].isalpha()]
+    return "".join(r[0].upper() for r in (reci[:1] + reci[-1:] if len(reci) > 1 else reci)) or "?"
+
+
+def blok_autora(a):
+    """Autor ispod naslova: okrugli avatar, ime i kratka uloga. Bez autora u CMS-u piše udruženje."""
+    au = a.get("autor") or {}
+    ime = (au.get("ime") or "").strip()
+    if not ime:
+        uloga = _par("Udruženje obolelih od reumatskih bolesti Srbije", "Association of Rheumatic Disease Patients of Serbia")
+        return ('<div class="autor"><span class="autor-avatar autor-znak">%s</span><div class="autor-tekst">'
+                '<a class="autor-ime" href="o-nama.html">ORS</a><span class="autor-uloga">%s</span></div></div>' % (ORS_ZNAK, uloga))
+    e = lambda t: html.escape(t, quote=True)
+    sl = slika(au["slika"]) if au.get("slika") else ""
+    avatar = ('<img class="autor-avatar" src="%s" alt="" width="44" height="44" loading="lazy" decoding="async">' % sl if sl
+              else '<span class="autor-avatar autor-inicijali" aria-hidden="true">%s</span>' % e(inicijali(ime)))
+    link = (au.get("link") or "").strip()
+    ime_h = ('<a class="autor-ime" href="%s">%s</a>' % (e(link), e(ime))) if link else '<span class="autor-ime">%s</span>' % e(ime)
+    uloga = (au.get("uloga") or "").strip()
+    return '<div class="autor">%s<div class="autor-tekst">%s%s</div></div>' % (
+        avatar, ime_h, ('<span class="autor-uloga">%s</span>' % e(uloga)) if uloga else "")
+
+
 def stranica_clanka(a, arhiva, i):
     tema = a["teme"][0] if a["teme"] else None
     srodni = [x for x in arhiva if x["id"] != a["id"] and tema in x["teme"]][:5]
@@ -2059,7 +2087,7 @@ def stranica_clanka(a, arhiva, i):
     # Opis za pretraživače: izvod, a ako je prekratak ili prazan (npr. „Kliknite ovde za download“), naslov teksta
     opis = a["izvod"] if len(_bez_html(a.get("izvod") or "")) >= 50 else a["naslov"]
     meta = {"naslov": html.escape(a["naslov"], quote=False), "opis": opis, "meni": "dogadjaji", "datum": a["datum"],
-            "mrvice": [("Događaji i vesti", "dogadjaji.html"), ("Arhiva vesti", "arhiva.html")], "tip": "clanak"}
+            "mrvice": [("Događaji i vesti", "dogadjaji.html"), ("Arhiva vesti", "arhiva.html")], "tip": "clanak", "autor": blok_autora(a)}
     if sum(1 for x in arhiva if x["naslov"].strip() == a["naslov"].strip()) > 1:   # isti naslov kod više tekstova: dodaj datum
         meta["seo_naslov"] = "%s (%s)" % (html.escape(a["naslov"], quote=False), lep_datum(a["datum"]))
     ime = "vest-%d.html" % a["id"]
@@ -2067,7 +2095,9 @@ def stranica_clanka(a, arhiva, i):
         meta["og_slika"] = og_slika_za(a["id"], a["slika"])
     clanak_ld = {"@type": "NewsArticle", "headline": _bez_html(a["naslov"])[:110], "datePublished": a["datum"], "inLanguage": "sr-Latn",
                  "mainEntityOfPage": "%s/%s" % (SAJT_URL, ime),
-                 "author": {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/"},
+                 "author": ({"@type": "Person", "name": a["autor"]["ime"].strip(), **({"jobTitle": a["autor"]["uloga"].strip()} if (a["autor"].get("uloga") or "").strip() else {})}
+                            if (a.get("autor") or {}).get("ime", "").strip() else
+                            {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/"}),
                  "publisher": {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/",
                                "logo": {"@type": "ImageObject", "url": SAJT_URL + "/static/img/icon-512.png"}}}
     if a.get("slika"):
