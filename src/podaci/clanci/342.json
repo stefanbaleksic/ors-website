@@ -5,7 +5,7 @@
  "teme": [
   "vesti"
  ],
- "slika": "/static/ors-slike/images/damjanov.jpeg",
+ "slika": "/static/ors-slike/images/damjanov.webp",
  "izvod": "Godišnja skupština ORS-a održana je 24.01.2019. Skupština je počela predavanjem \"Novine u lečenju zapaljenskih reumatskih bolesti\", koje je prof. dr Nemanja Damjanov prezentovao pred punom…",
  "html": "<p>Godišnja skupština ORS-a održana je 24.01.2019. Skupština je počela predavanjem \"Novine u lečenju zapaljenskih reumatskih bolesti\", koje je prof. dr Nemanja Damjanov prezentovao pred punom salom. Nakon prezentacije, usvojeni su Godišnji izveštaj i Finansijski izveštaj za 2018 godinu. Pored toga, usvojen je i Godišnji plan za 2019. godinu. <img src=\"{{ORS-SLIKA:images/damjanov.jpeg}}\" alt=\"\"><img src=\"{{ORS-SLIKA:images/lapcevic.jpeg}}\" alt=\"\"><img src=\"{{ORS-SLIKA:images/VIDEO.02_30_52_19.Still003.jpg}}\" alt=\"\"></p>"
 }

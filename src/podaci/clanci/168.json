@@ -5,7 +5,7 @@
  "teme": [
   "izvestaji"
  ],
- "slika": "/static/ors-slike/images/IMG_8899.jpg",
+ "slika": "/static/ors-slike/images/IMG_8899.webp",
  "izvod": "Generalnoj skupštini ORS-a, koja je održana u utorak 24. januara 2017. godine, prisustvovali su članovi i gosti iz cele Srbije, kojima se zahvaljujemo na dolasku. Usvojen je i Godišnji…",
  "html": "<p>Generalnoj skupštini ORS-a, koja je održana u utorak 24. januara 2017. godine, prisustvovali su članovi i gosti iz cele Srbije, kojima se zahvaljujemo na dolasku. Usvojen je i Godišnji izveštaj 2016, koji možete pročitati ovde: <a href=\"{{ORS-FAJL:files/Godišnji-izveštaj-2016.pdf}}\">Godišnji izveštaj 2016</a>.</p>"
 }

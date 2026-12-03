@@ -5,7 +5,7 @@
  "teme": [
   "vesti"
  ],
- "slika": "/static/ors-slike/images/rodjendan.jpg",
+ "slika": "/static/ors-slike/images/rodjendan.webp",
  "izvod": "",
  "html": "<p><img src=\"{{ORS-SLIKA:images/rodjendan.jpg}}\" alt=\"\"></p>"
 }

@@ -5,7 +5,7 @@
  "teme": [
   "saveti"
  ],
- "slika": "/static/ors-slike/images/injekcija-1.jpg",
+ "slika": "/static/ors-slike/images/injekcija-1.webp",
  "izvod": "Savete i trikove o primeni metotrexata možete pogledati ovde . Hvala Kanadskoj alijansi pacijenata sa artritisom na brošuri. Hvala Mirjani Obradović što je izdvojila svoje vreme i prevela…",
  "html": "<p>Savete i trikove o primeni metotrexata možete pogledati <a href=\"{{ORS-FAJL:files/METOTREKSAT.pdf}}\">ovde</a>.\nHvala Kanadskoj alijansi pacijenata sa artritisom na brošuri. Hvala Mirjani Obradović što je izdvojila svoje vreme i prevela ovu brošuru.</p>"
 }

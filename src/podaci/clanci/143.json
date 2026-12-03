@@ -5,7 +5,7 @@
  "teme": [
   "vesti"
  ],
- "slika": "/static/ors-slike/images/lonely-273629_1920.jpg",
+ "slika": "/static/ors-slike/images/lonely-273629_1920.webp",
  "izvod": "Saznajte koji su novi uslovi za produženu rehabilitaciju, kontraindikacije, postupak i rok za žalbu, lista indikacija za reumatska oboljenja sa dužinom trajanja rehabilitacija u našem novom…",
  "html": "<p>Saznajte koji su novi uslovi za produženu rehabilitaciju, kontraindikacije, postupak i rok za žalbu, lista indikacija za reumatska oboljenja sa dužinom trajanja rehabilitacija u našem novom izveštaju &gt;&gt; <a href=\"{{ORS-FAJL:files/Produzena-rehabilitacija.pdf}}\">Produžena rehabilitacija</a></p>\n<p>Takođe možete pročitati i novi pravilnik o rehabilitaciji &gt;&gt; <a href=\"{{ORS-FAJL:files/pravilnik-rehabilitacija.pdf}}\">Pravilnik rehabilitacija</a></p>"
 }
