@@ -1118,3 +1118,6 @@ html[data-tema="tamna"] .jezik-lista a[aria-current="true"] { background: #3a1f3
 .topbar .jezik[open] > summary, .topbar .jezik > summary:hover { background: rgba(255,255,255,.14); }
 .jezik-lista { z-index: 1000; }
 .topbar details.jezik { background: transparent; border: 0; padding: 0; margin: 0; box-shadow: none; border-radius: 0; }
+
+/* Zaštita od treperenja: <head> sakriva stranicu dok ovaj fajl ne stigne (vidi build.py). */
+html, html[data-tema] { visibility: visible; animation: none; background: none; }
