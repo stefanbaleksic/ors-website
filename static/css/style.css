@@ -713,6 +713,9 @@ details.pitanje p { margin: 0; padding: 0 16px 14px; }
 /* Dugmad društvenih mreža u podnožju: ikonica centrirana uz tekst, sa razmakom (jače od pravila iznad) */
 .podnozje .mreze li a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 14px 6px 12px; line-height: 1.2; }
 .podnozje .mreze svg { display: block; }
+.podnozje .mreze { align-items: flex-end; }
+.podnozje .mreze li, .podnozje .mreze li + li { margin: 0; }   /* bez razmaka iz liste linkova u podnožju: sva dugmad u istoj liniji */
+.podnozje .mreze li a { height: 40px; box-sizing: border-box; }
 .podnozje ul li + li { margin-top: 2px; }
 
 .tabela-omot:focus-visible { outline: 3px solid var(--rezeda); outline-offset: 2px; }
@@ -1078,3 +1081,15 @@ html.bez-skrola { overflow: hidden; }
 .clanak-figura figcaption { font-size: .88rem; color: var(--tekst-2); margin-top: 8px; line-height: 1.45; }
 .clanak-figura.uspravna figcaption { text-align: center; }
 .potpis { margin-top: 1.6em; color: var(--tekst-2); }
+
+/* Kockica sa datumom: uvek dan, mesec i godina, sve iste veličine */
+.dogadjaj .kal { width: 84px; height: 84px; box-sizing: border-box; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; overflow: hidden; }
+.dogadjaj .kal .d { font-size: 1.75rem; line-height: 1; }
+.dogadjaj .kal .m { font-size: .8rem; line-height: 1.1; }
+.dogadjaj .kal .g { display: block; font-size: .75rem; line-height: 1.1; font-weight: 700; opacity: .9; letter-spacing: .04em; }
+.dogadjaj .kada { margin: 0 0 6px; font-size: .9rem; font-weight: 600; color: var(--tekst); }
+@media (max-width: 759px) {
+  .dogadjaj .kal { width: 64px; height: 64px; padding: 6px 2px; }
+  .dogadjaj .kal .d { font-size: 1.35rem; }
+  .dogadjaj .kal .m, .dogadjaj .kal .g { font-size: .7rem; }
+}

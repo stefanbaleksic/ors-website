@@ -853,3 +853,28 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
   okvir.addEventListener('scroll', function () { window.requestAnimationFrame(stanje); }, { passive: true });
   window.addEventListener('resize', stanje); stanje();
 })();
+
+/* Događaji koji se ponavljaju svake nedelje: kockica uvek pokazuje sledeći termin (sajt se ne pravi svaki dan) */
+(function () {
+  var kocke = document.querySelectorAll('.kal[data-dani]');
+  if (!kocke.length) return;
+  var jezik = document.documentElement.lang || 'sr-Latn';
+  var meseci = {
+    'sr-Latn': ['Jan', 'Feb', 'Mar', 'Apr', 'Maj', 'Jun', 'Jul', 'Avg', 'Sep', 'Okt', 'Nov', 'Dec'],
+    'sr-Cyrl': ['Јан', 'Феб', 'Мар', 'Апр', 'Мај', 'Јун', 'Јул', 'Авг', 'Сеп', 'Окт', 'Нов', 'Дец'],
+    'en': ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+  }[jezik] || null;
+  if (!meseci) return;
+  var oznake = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'];
+  Array.prototype.forEach.call(kocke, function (k) {
+    var dani = k.getAttribute('data-dani').split(',').map(function (x) { return oznake.indexOf(x.trim()); });
+    var t = new Date();
+    for (var i = 0; i < 7; i++) {
+      if (dani.indexOf(t.getDay()) !== -1) break;
+      t.setDate(t.getDate() + 1);
+    }
+    k.querySelector('.d').textContent = t.getDate();
+    k.querySelector('.m').textContent = meseci[t.getMonth()];
+    k.querySelector('.g').textContent = t.getFullYear();
+  });
+})();
