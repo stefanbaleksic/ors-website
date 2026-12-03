@@ -1093,3 +1093,28 @@ html.bez-skrola { overflow: hidden; }
   .dogadjaj .kal .d { font-size: 1.35rem; }
   .dogadjaj .kal .m, .dogadjaj .kal .g { font-size: .7rem; }
 }
+
+/* Jezik: padajući meni sa zastavicom (zamenjuje segmentiranu kontrolu .pismo) */
+.jezik { position: relative; }
+.jezik > summary { list-style: none; display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 4px 12px 4px 10px; border: 1px solid rgba(255,255,255,.3); border-radius: var(--r-sm); background: rgba(255,255,255,.06); color: #fff; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.jezik > summary::-webkit-details-marker { display: none; }
+.jezik > summary:hover { background: rgba(255,255,255,.12); }
+.jezik > summary:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.jezik .zastavica { display: block; width: 20px; height: 15px; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.18); flex: none; }
+.jezik-strelica { margin-left: 2px; width: 16px; height: 16px; transition: transform .15s; flex: none; }
+.jezik[open] .jezik-strelica { transform: rotate(180deg); }
+.jezik-lista { position: absolute; right: 0; top: calc(100% + 6px); z-index: 60; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: #fff; color: #1f2328; border: 1px solid #d1d9e0; border-radius: var(--r-sm); box-shadow: 0 8px 24px rgba(31,35,40,.18); }
+.jezik-lista li { margin: 0; }
+.jezik-lista li::before { display: none !important; }
+.jezik-lista a { display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 6px 12px; border-radius: var(--r-xs); color: #1f2328 !important; text-decoration: none; font-weight: 500; }
+.jezik-lista a:hover { background: #f6f8fa; }
+.jezik-lista a:focus-visible { outline: 2px solid #B8188A; outline-offset: -2px; }
+.jezik-lista a[aria-current="true"] { font-weight: 700; background: #fbeaf5; }
+html[data-tema="tamna"] .jezik-lista { background: #1c2128; color: #e6edf3; border-color: #3d444d; }
+html[data-tema="tamna"] .jezik-lista a { color: #e6edf3 !important; }
+html[data-tema="tamna"] .jezik-lista a:hover { background: #262c36; }
+html[data-tema="tamna"] .jezik-lista a[aria-current="true"] { background: #3a1f33; }
+.topbar .jezik > summary, .topbar .jezik[open] > summary { background: rgba(255,255,255,.06); color: #fff; border-color: rgba(255,255,255,.3); }
+.topbar .jezik[open] > summary, .topbar .jezik > summary:hover { background: rgba(255,255,255,.14); }
+.jezik-lista { z-index: 1000; }
+.topbar details.jezik { background: transparent; border: 0; padding: 0; margin: 0; box-shadow: none; border-radius: 0; }
