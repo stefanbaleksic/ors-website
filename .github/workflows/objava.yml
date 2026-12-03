@@ -106,6 +106,16 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: npx --yes wrangler@4 deploy --config objava/wrangler.jsonc
 
+      # Mejl „Sajt je objavljen“ (samo ako su podešeni tajna RESEND_API_KEY i promenljiva OBAVESTI_ADRESE; vidi CMS.md).
+      - name: Obaveštenje o objavi
+        if: ${{ vars.OBJAVA_UKLJUCENA == 'da' && github.ref_name == 'main' && vars.OBAVESTI_ADRESE != '' }}
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          OBAVESTI_ADRESE: ${{ vars.OBAVESTI_ADRESE }}
+          POSLEDNJA_IZMENA: ${{ github.event.head_commit.message }}
+          AUTOR_IZMENE: ${{ github.event.head_commit.author.name }}
+        run: python3 alati/obavesti.py
+
       - name: Objava nacrta na probnu adresu
         if: ${{ vars.OBJAVA_UKLJUCENA == 'da' && github.ref_name == 'nacrt' }}
         env:

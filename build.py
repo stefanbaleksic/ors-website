@@ -22,7 +22,7 @@ import json
 import shutil, os, re, shutil, html, sys
 from urllib.parse import unquote
 from html.parser import HTMLParser
-from datetime import date
+from datetime import date, timedelta
 from ilustracije import ILUSTRACIJE
 from octicons import OCTICONS
 from prevod_en import PrevodilacEn, kljuc
@@ -421,10 +421,10 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <meta property="og:type" content="{"article" if meta.get("tip") == "clanak" else "website"}">
 <meta property="og:site_name" content="ORS">
 <meta property="og:url" content="{kanon}" data-ors-meta>
-<meta property="og:image" content="{SAJT_URL}/static/img/og-{pismo}.jpg">
+<meta property="og:image" content="{SAJT_URL}/{meta["og_slika"] if meta.get("og_slika") else "static/img/og-" + pismo + ".jpg"}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{OG_ALT[pismo]}">
+<meta property="og:image:alt" content="{html.escape(naslov) if meta.get("og_slika") else OG_ALT[pismo]}">
 <meta property="og:locale" content="{'en_US' if en else 'sr_RS'}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="author" content="Udruženje obolelih od reumatskih bolesti Srbije">
@@ -630,6 +630,42 @@ def slika(put):
             if os.path.exists(os.path.join(STATIC, "ors-slike", unquote(p))):
                 return "{{ROOT}}static/ors-slike/" + p
     return "https://www.ors.rs/storage/" + put
+
+
+OG_SLIKE = {}   # ime fajla -> izvorna slika; pravi se na kraju build-a u dist/static/og/
+
+
+def og_slika_za(id_vesti, put):
+    """Adresa naslovne fotografije za deljenje (1200×630) ako je izvorna slika dovoljno velika; inače None (ostaje opšta slika)."""
+    put = _cms_put(put)
+    if not put or put.startswith("http") or not LOKALNE_SLIKE:
+        return None
+    for p in (_bez_sudara(os.path.splitext(put)[0] + ".webp"), _bez_sudara(put)):
+        pun = os.path.join(STATIC, "ors-slike", unquote(p))
+        if os.path.exists(pun):
+            OG_SLIKE["vest-%s.jpg" % id_vesti] = pun
+            return "static/og/vest-%s.jpg" % id_vesti
+    return None
+
+
+def napravi_og_slike():
+    try:
+        from PIL import Image, ImageOps
+    except ImportError:
+        return 0
+    n = 0
+    os.makedirs(os.path.join(DIST, "static", "og"), exist_ok=True)
+    for ime, izvor in OG_SLIKE.items():
+        try:
+            im = ImageOps.exif_transpose(Image.open(izvor)).convert("RGB")
+            if im.width < 600 or im.height < 315:
+                continue
+            im = ImageOps.fit(im, (1200, 630), Image.LANCZOS, centering=(0.5, 0.35))
+            im.save(os.path.join(DIST, "static", "og", ime), "JPEG", quality=80, optimize=True, progressive=True)
+            n += 1
+        except Exception:
+            pass
+    return n
 
 
 def mala_slika(put, sirina=800):
@@ -2014,7 +2050,7 @@ def stranica_clanka(a, arhiva, i):
                "For current information see <a href=\"lekovi.html\">medicines</a>, <a href=\"bolesti.html\">conditions</a> or call a helper.") % g
         _par(sr, en_)
         stari = '<div class="napomena napomena-staro" role="note"><p>%s</p></div>' % sr
-    uk = VESTI_UKRATKO.get(str(a["id"]))
+    uk = VESTI_UKRATKO.get(str(a["id"])) or ([a["ukratko"].strip(), ""] if (a.get("ukratko") or "").strip() else None)
     if uk:
         _par(*uk)
         stari += '<section class="ukratko" aria-labelledby="ukratko-naslov"><h2 id="ukratko-naslov">Ukratko</h2><p>%s</p></section>' % uk[0]
@@ -2027,6 +2063,8 @@ def stranica_clanka(a, arhiva, i):
     if sum(1 for x in arhiva if x["naslov"].strip() == a["naslov"].strip()) > 1:   # isti naslov kod više tekstova: dodaj datum
         meta["seo_naslov"] = "%s (%s)" % (html.escape(a["naslov"], quote=False), lep_datum(a["datum"]))
     ime = "vest-%d.html" % a["id"]
+    if a.get("slika"):
+        meta["og_slika"] = og_slika_za(a["id"], a["slika"])
     clanak_ld = {"@type": "NewsArticle", "headline": _bez_html(a["naslov"])[:110], "datePublished": a["datum"], "inLanguage": "sr-Latn",
                  "mainEntityOfPage": "%s/%s" % (SAJT_URL, ime),
                  "author": {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/"},
@@ -2264,6 +2302,9 @@ def csp():
             "form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests") % sha
 
 
+# Kontakt za prijavu bezbednosnih propusta (RFC 9116); promeniti kad udruženje dobije svoju adresu.
+BEZBEDNOST_KONTAKT = "udruzenje@ors.rs"
+
 ZAGLAVLJA = [
     ("Strict-Transport-Security", "max-age=31536000; includeSubDomains"),
     ("X-Content-Type-Options", "nosniff"),
@@ -2271,6 +2312,7 @@ ZAGLAVLJA = [
     ("Permissions-Policy", "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"),
     ("X-Frame-Options", "DENY"),
     ("Cross-Origin-Opener-Policy", "same-origin"),
+    ("X-Permitted-Cross-Domain-Policies", "none"),
 ]
 
 
@@ -2769,7 +2811,15 @@ def napravi():
     napravi_sw(strane)
     napravi_biltene(arhiva)
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
+        # Botovi koji kopiraju sadržaj za trening AI modela su isključeni; pretraga i običan pristup su dozvoljeni.
+        ai = ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Bytespider", "PerplexityBot", "Applebot-Extended", "Meta-ExternalAgent", "cohere-ai", "Omgilibot", "Diffbot"]
+        f.write("".join("User-agent: %s\nDisallow: /\n\n" % b for b in ai))
         f.write("User-agent: *\nAllow: /\nDisallow: /bilten/\nSitemap: %s/sitemap.xml\n" % SAJT_URL)
+    os.makedirs(os.path.join(DIST, ".well-known"), exist_ok=True)
+    istek = (date.today() + timedelta(days=365)).strftime("%Y-%m-%dT00:00:00.000Z")
+    with open(os.path.join(DIST, ".well-known", "security.txt"), "w") as f:
+        f.write("Contact: mailto:%s\nExpires: %s\nPreferred-Languages: sr, en\nCanonical: %s/.well-known/security.txt\n" % (BEZBEDNOST_KONTAKT, istek, SAJT_URL))
+    napravi_og_slike()
     en.sacuvaj_nedostaje()
     print("Napravljeno %d stranica (latinica, ćirilica, engleski) u %s. Slike: %s" % (len(strane), DIST, "lokalne" if LOKALNE_SLIKE else "sa ors.rs"))
     print("Engleski: %d stranica nije potpuno prevedeno, %d segmenata čeka prevod (src/prevodi/en-nedostaje.json)" % (nepotpune, len(en.nedostaje)))

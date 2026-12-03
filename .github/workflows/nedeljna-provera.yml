@@ -1,0 +1,41 @@
+# Svake nedelje: proverava da li spoljni linkovi sa sajta još rade.
+# Ako neki ne radi, otvara se Issue (vlasnik repozitorijuma dobija mejl); sledeće nedelje se dopisuje u isti Issue.
+name: Nedeljna provera linkova
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"   # ponedeljkom ujutru
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  provera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "pillow>=11" "numpy>=2"
+      - name: Pravljenje sajta (bez dokumenata, samo za proveru linkova)
+        run: python3 build.py
+      - name: Spoljni linkovi
+        id: provera
+        continue-on-error: true
+        run: python3 alati/spoljni-linkovi.py --izlaz izvestaj.md
+      - name: Issue kad neki link ne radi
+        if: ${{ steps.provera.outcome == 'failure' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BROJ=$(gh issue list --state open --label linkovi --json number -q '.[0].number' 2>/dev/null || true)
+          if [ -n "$BROJ" ]; then
+            gh issue comment "$BROJ" --body-file izvestaj.md
+          else
+            gh label create linkovi --color FBCA04 --description "Spoljni linkovi koji ne rade" 2>/dev/null || true
+            gh issue create --title "Spoljni linkovi sa sajta koji ne rade" --label linkovi --body-file izvestaj.md
+          fi
