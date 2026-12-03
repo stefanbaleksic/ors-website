@@ -786,6 +786,18 @@ content:
             type: date
             required: true
           - { name: istaknuto, label: Istakni na početnoj (kartica među vestima na početnoj), type: boolean }
+          - name: autor
+            label: 'Autor teksta (ispod naslova). Ako ostane prazno, piše „ORS“ sa logom udruženja.'
+            type: object
+            required: false
+            fields:
+              - { name: ime, label: 'Ime i prezime (npr. dr Mirjana Lapčević)', type: string }
+              - { name: uloga, label: 'Kratka uloga (npr. Predsednica ORS-a, Psiholog, Helper)', type: string }
+              - name: slika
+                label: 'Fotografija (kvadratna; ako je nema, prikazuju se inicijali)'
+                type: image
+                options: { media: slike }
+              - { name: link, label: 'Link na ime (opciono, npr. o-nama.html)', type: string }
           - name: teme
             label: Teme (prva je glavna; teme po bolesti se dodaju same)
             type: select
