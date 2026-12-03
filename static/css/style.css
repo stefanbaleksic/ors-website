@@ -729,6 +729,9 @@ details.pitanje p { margin: 0; padding: 0 16px 14px; }
 /* Dugmad društvenih mreža u podnožju: ikonica centrirana uz tekst, sa razmakom (jače od pravila iznad) */
 .podnozje .mreze li a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 14px 6px 12px; line-height: 1.2; }
 .podnozje .mreze svg { display: block; }
+.podnozje .mreze { align-items: flex-end; }
+.podnozje .mreze li, .podnozje .mreze li + li { margin: 0; }   /* bez razmaka iz liste linkova u podnožju: sva dugmad u istoj liniji */
+.podnozje .mreze li a { height: 40px; box-sizing: border-box; }
 .podnozje ul li + li { margin-top: 2px; }
 
 .tabela-omot:focus-visible { outline: 3px solid var(--rezeda); outline-offset: 2px; }
