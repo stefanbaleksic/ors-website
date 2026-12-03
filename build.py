@@ -2031,7 +2031,7 @@ ORS_ZNAK = ('<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circ
             '<circle cx="22" cy="32" r="22" fill="#fff"/><circle cx="22" cy="32" r="19" fill="#3AB89A"/></svg>')
 
 
-AUTOR_PODRAZUMEVANO_ORS = False   # True: vesti bez upisanog autora prikazuju „ORS“ sa logom udruženja
+AUTOR_PODRAZUMEVANO_ORS = True   # True: vesti bez upisanog autora prikazuju „ORS“ sa logom udruženja
 
 
 def inicijali(ime):
