@@ -5,7 +5,7 @@
  "teme": [
   "vesti"
  ],
- "slika": "/static/ors-slike/images/mojRA.jpg",
+ "slika": "/static/ors-slike/images/mojRA.webp",
  "izvod": "Ovde se možete više informisati o aplikaciji koju je napravila firma Heliant, lider u oblasti informacionih sistema u zdravstvu.",
  "html": "<p><a href=\"https://heliant.rs/2019/10/15/aplikacija-mojra/\">Ovde</a> se možete više informisati o aplikaciji koju je napravila firma Heliant, lider u oblasti informacionih sistema u zdravstvu.</p>"
 }

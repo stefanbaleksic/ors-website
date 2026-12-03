@@ -5,7 +5,7 @@
  "teme": [
   "saveti"
  ],
- "slika": "/static/ors-slike/images/vitamin-D.jpg",
+ "slika": "/static/ors-slike/images/vitamin-D.webp",
  "izvod": "Ako želite da saznate kako to vitamin D utiče na osteoporozu, klinkite ovde .",
  "html": "<p>Ako želite da saznate kako to vitamin D utiče na osteoporozu, klinkite <a href=\"{{ORS-FAJL:files/Vitamin-D-Brosura-za-pacijente-mart-2014.pdf}}\">ovde</a>.</p>"
 }

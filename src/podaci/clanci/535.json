@@ -5,7 +5,7 @@
  "teme": [
   "vesti"
  ],
- "slika": "/static/ors-slike/posts/December2019/tznhYRqhg8RWjhM6YDmZ.jpg",
+ "slika": "/static/ors-slike/posts/December2019/tznhYRqhg8RWjhM6YDmZ.webp",
  "izvod": "Stručno usavršavanje Predavanje “Medicinska rehabilitacija u stacionarnim medicinskim ustanovama specijalizovanim za rehabilitaciju” Download ppt prezentacije ovde",
  "html": "<h2>Stručno usavršavanje</h2>\n<p><strong>Predavanje “Medicinska rehabilitacija u stacionarnim medicinskim ustanovama specijalizovanim za rehabilitaciju”</strong></p>\n<p>Download ppt prezentacije <a href=\"{{ORS-FAJL:files/rehabilitacija.ppt}}\">ovde</a></p>"
 }

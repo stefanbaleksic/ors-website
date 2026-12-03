@@ -1712,7 +1712,41 @@ def interni_link(link):
 
 
 _alt_put = os.path.join(os.path.dirname(os.path.abspath(__file__)), "src", "podaci", "slike-alt.json")
-SLIKE_ALT = iz_cms("slike-alt.json", json.load(open(_alt_put, encoding="utf-8"))) if os.path.exists(_alt_put) else {}   # CMS: Opisi fotografija
+def _koren(p):
+    """Putanja fotografije bez nastavka: ista slika se poznaje i kad je u podacima .jpg, a u repozitorijumu .webp."""
+    return os.path.splitext(str(p or ""))[0].lstrip("/")
+
+
+class _AltRecnik(dict):
+    """Opisi fotografija. Prvo se traži tačna putanja; ako je nema, traži se ista putanja sa drugim nastavkom
+    (.jpg u starim vestima, .webp u repozitorijumu), ali samo kad je takvo ime jedinstveno."""
+    def __init__(self, d=()):
+        super().__init__(dict(d))
+        po_korenu = {}
+        for k in self:
+            po_korenu.setdefault(_koren(k), []).append(k)
+        self._koren = {kk: v[0] for kk, v in po_korenu.items() if len(v) == 1}
+
+    def _nadji(self, k):
+        if dict.__contains__(self, k):
+            return k
+        return self._koren.get(_koren(k))
+
+    def get(self, k, podr=None):
+        n = self._nadji(k)
+        return dict.__getitem__(self, n) if n is not None else podr
+
+    def __getitem__(self, k):
+        n = self._nadji(k)
+        if n is None:
+            raise KeyError(k)
+        return dict.__getitem__(self, n)
+
+    def __contains__(self, k):
+        return self._nadji(k) is not None
+
+
+SLIKE_ALT = _AltRecnik(iz_cms("slike-alt.json", json.load(open(_alt_put, encoding="utf-8")))) if os.path.exists(_alt_put) else {}   # CMS: Opisi fotografija
 
 
 def razresi_arhivu(h):
@@ -1863,14 +1897,30 @@ def naslovna_kartice(a):
             % (boja, n % 4, TEME.get(tema, ("Vesti",))[0], html.escape(a["naslov"], quote=False)))
 
 
+def u_listi_slika(s, lista):
+    """Tačna putanja, a za .webp (ispravljene putanje, vidi alati/slike-putanje.py) i ista putanja sa drugim nastavkom."""
+    if s in lista:
+        return True
+    if not str(s).lower().endswith(".webp"):
+        return False
+    k = _koren(s)
+    return any(_koren(x) == k for x in lista)
+
+
+def slika_u_html(s, h):
+    if s in h:
+        return True
+    return str(s).lower().endswith(".webp") and bool(re.search(re.escape(_koren(s)) + r"\.[A-Za-z0-9]+", h))
+
+
 def slika_kartice(a):
     if not SLIKE_OPIS and os.path.exists(os.path.join(SRC, "podaci", "slike-opis.json")):
         SLIKE_OPIS.update(ucitaj("slike-opis.json"))
     s = a.get("slika")
-    if not s or s in SLIKE_OPIS.get("logo", []):
+    if not s or u_listi_slika(s, SLIKE_OPIS.get("logo", [])):
         return naslovna_kartice(a)
     m = mala_slika(s)
-    klasa = "vk-grafika" if s in SLIKE_OPIS.get("grafika", []) else ""
+    klasa = "vk-grafika" if u_listi_slika(s, SLIKE_OPIS.get("grafika", [])) else ""
     lok = os.path.join(STATIC, unquote(m.replace("{{ROOT}}static/", ""))) if m.startswith("{{ROOT}}static/") else None
     if klasa and lok and os.path.exists(lok):
         try:
@@ -2008,7 +2058,7 @@ def telo_clanka(a):
     h = razresi_arhivu(a["html"])
     sl = ""
     slika_kartice(a)  # učitava SLIKE_OPIS
-    if a.get("slika") and a["slika"] not in a["html"] and a["slika"] not in SLIKE_OPIS.get("logo", []):
+    if a.get("slika") and not slika_u_html(a["slika"], a["html"]) and not u_listi_slika(a["slika"], SLIKE_OPIS.get("logo", [])):
         sl = '<img class="clanak-slika" src="%s" alt="%s" loading="lazy">' % (
             slika(a["slika"]), html.escape(a.get("slika_opis") or SLIKE_ALT.get(a["slika"], ""), quote=True))
     nap = ""
