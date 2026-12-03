@@ -720,12 +720,20 @@ content:
         format: json
         list: { collapsible: { collapsed: true } }
         fields:
-          - name: dan
-            label: Dan ili datum (krupno, npr. 12 ili Pon)
+          - name: datum
+            label: Datum (za događaj sa tačnim datumom)
+            type: date
+          - name: svake_godine
+            label: Ponavlja se svake godine istog dana (npr. Svetski dan artritisa)
+            type: boolean
+          - name: dani
+            label: Dani u nedelji, za događaje svake nedelje (MO, TU, WE, TH, FR, SA, SU, odvojeni zarezom). Kockica pokazuje sledeći termin.
             type: string
-            required: true
-          - name: mesec
-            label: Mesec ili dodatni dani (npr. Dec ili Sre · Pet)
+          - name: godina
+            label: Samo godina, ako tačan datum još nije poznat (npr. 2027)
+            type: string
+          - name: kada
+            label: Kada i gde, kratko ispod naslova (npr. Utorkom i četvrtkom, od 18 do 19 h)
             type: string
           - name: naslov
             label: Naslov
