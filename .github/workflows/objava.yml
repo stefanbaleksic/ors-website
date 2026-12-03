@@ -67,6 +67,18 @@ jobs:
             git push origin HEAD:${{ github.ref_name }}
           fi
 
+      # Novi autor upisan u vesti ulazi na spisak autora, pa se sledeći put bira sa liste.
+      - name: Spisak autora
+        run: |
+          if [ -n "$(python3 alati/autori-sync.py)" ]; then
+            git config user.name "ORS CMS"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add -A src/podaci/autori
+            git commit -m "Novi autori na spisku"
+            git pull --rebase origin ${{ github.ref_name }} || true
+            git push origin HEAD:${{ github.ref_name }}
+          fi
+
       - name: Naslovne fotografije novih događaja u galeriji
         run: python3 alati/naslovne-galerije.py --nove
 
