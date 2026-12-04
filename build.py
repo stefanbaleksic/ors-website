@@ -313,6 +313,12 @@ def _prekidac(opcija, ime, opis):
             f'<span class="pr-ime">{ime}</span><span class="pr-opis">{opis}</span></button>')
 
 
+def _profil(ime, naslov, opis, poruka):
+    """Brzi izbor u panelu Prikaz: jedno dugme uključuje grupu opcija (spisak je u site.js, PROFILI)."""
+    return (f'<button type="button" class="pr-prekidac pr-profil" data-profil="{ime}" data-label="{poruka}" aria-pressed="false">'
+            f'<span class="pr-ime">{naslov}</span><span class="pr-opis">{opis}</span></button>')
+
+
 # Panel „Prikaz i pristupačnost“: otvara se sa desne strane (dialog), stranica ostaje vidljiva pa se efekat vidi odmah.
 # Opcije su klase na <html>; izbor se pamti u localStorage (vidi site.js i TEMA_SKRIPTA).
 PRIKAZ_PROZOR = f"""<dialog class="prikaz-prozor" id="prikaz-prozor" aria-labelledby="pr-naslov">
@@ -322,6 +328,14 @@ PRIKAZ_PROZOR = f"""<dialog class="prikaz-prozor" id="prikaz-prozor" aria-labell
       <button type="button" class="pr-zatvori" data-zatvori aria-label="Zatvori podešavanja prikaza">{IKONA_ZATVORI}</button>
     </div>
     <div class="pr-telo">
+      <section class="pr-grupa" aria-labelledby="pr-g-profili">
+        <h3 id="pr-g-profili">Brzi izbor</h3>
+        <p class="pr-oznaka pr-oznaka-tiho">Jedan klik uključi više opcija odjednom. Svaku možete posle promeniti i sami.</p>
+        {_profil("vid", "Slabiji vid", "Najveći tekst, visok kontrast, istaknuti linkovi, veći kursor", "Uključen je brzi izbor Slabiji vid.")}
+        {_profil("disleksija", "Disleksija", "Font za disleksiju, veći razmak, poravnanje levo, lenjir", "Uključen je brzi izbor Disleksija.")}
+        {_profil("migrena", "Migrena i vrtoglavica", "Bez pokreta, prigušene boje, bez slika", "Uključen je brzi izbor Migrena i vrtoglavica.")}
+        <p class="pr-poruka-profil" hidden>Brzi izbor je isključen.</p>
+      </section>
       <section class="pr-grupa" aria-labelledby="pr-g-tekst">
         <h3 id="pr-g-tekst">Tekst</h3>
         <p class="pr-oznaka" id="pr-velicina">Veličina teksta</p>
@@ -392,6 +406,13 @@ LANG = {"lat": "sr-Latn", "cir": "sr-Cyrl", "en": "en"}
 # Čitanje naglas (Web Speech API): dugme je skriveno dok site.js ne proveri da pregledač ume da čita
 CITAJ_DUGME = ('<button type="button" class="dugme dugme-obrub dugme-mali citaj-naglas" data-citaj aria-pressed="false" hidden>'
                '<span class="citaj-start">Čitaj naglas</span><span class="citaj-stop" hidden>Zaustavi čitanje</span></button>'
+               '<div class="citaj-kontrole" data-citaj-kontrole hidden>'
+               '<button type="button" class="dugme dugme-obrub dugme-mali" data-citaj-pauza aria-pressed="false" hidden>Pauza</button>'
+               '<span class="citaj-brzina-ime" id="citaj-brzina">Brzina</span>'
+               '<span class="citaj-brzina" role="group" aria-labelledby="citaj-brzina">'
+               '<button type="button" data-brzina="0.75" aria-pressed="false">Sporije</button>'
+               '<button type="button" data-brzina="0.95" aria-pressed="true">Obično</button>'
+               '<button type="button" data-brzina="1.2" aria-pressed="false">Brže</button></span></div>'
                '<button type="button" class="dugme dugme-obrub dugme-mali citanje-dugme" data-citanje-dugme aria-pressed="false" hidden>Režim čitanja</button>'
                '<p id="citaj-napomena" class="citaj-napomena" role="status" hidden>Ovaj uređaj nema srpski, hrvatski ni bosanski glas, pa ne može da čita na srpskom. '
                'U podešavanjima telefona ili računara (Pristupačnost, Izgovor ili Glas) preuzmite srpski ili hrvatski glas, pa pokušajte ponovo.</p>')
@@ -2530,7 +2551,7 @@ STARE_STRANICE = {"O-nama": "o-nama.html", "Clanstvo": "clanstvo.html", "Predsed
 
 
 
-TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList,g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w)}catch(e){}})()"
+TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList,g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno')}catch(e){}})()"
 
 # Bezbednosna zaglavlja (Cloudflare Pages/Workers čitaju _headers; za Apache vidi bezbednost_htaccess)
 def csp():

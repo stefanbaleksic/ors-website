@@ -194,7 +194,7 @@ table th, table td { border-color: var(--borderColor-muted); }
 .podnozje a { color: var(--fgColor-onEmphasis); }
 
 /* ---------- 11. Pokret ---------- */
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+@media (prefers-reduced-motion: reduce) { html:not(.pokreti) *, html:not(.pokreti) *::before, html:not(.pokreti) *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
 /* Font za disleksiju i dalje radi: menja i Primer font tokene */
 html.disleksija { --fontStack-sansSerif: "OpenDyslexic", sans-serif; --fontStack-sansSerifDisplay: "OpenDyslexic", sans-serif; }
@@ -422,7 +422,7 @@ html.visok-kontrast .medij-logo { opacity: 1; }
 html.disleksija .glavni-meni.otvoren { position: fixed; top: var(--visina-zaglavlja, 77px); left: 0; right: 0; bottom: 0; overflow-y: auto; background: var(--bgColor-default, var(--bela)); z-index: 60; }
 html.disleksija.meni-otvoren { overflow: hidden; }
 @keyframes meni-ulaz { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce) { .glavni-meni.otvoren { animation: none; } }
+@media (prefers-reduced-motion: reduce) { html:not(.pokreti) .glavni-meni.otvoren { animation: none; } }
 /* hamburger postaje X kad je meni otvoren */
 .meni-dugme[aria-expanded="true"] .crte { background: transparent; }
 .meni-dugme[aria-expanded="true"] .crte::before { top: 0; transform: rotate(45deg); }
@@ -757,7 +757,7 @@ html[data-tema="tamna"] .app-privatnost{background:#143229;color:#fff}
 .app-pitanja summary::after{content:"";flex:none;width:9px;height:9px;margin-right:4px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .2s}
 .app-pitanja details[open] summary::after{transform:rotate(-135deg)}
 .app-red{margin-bottom:56px}
-@media (prefers-reduced-motion:reduce){.app-pitanja summary::after{transition:none}}
+@media (prefers-reduced-motion:reduce){html:not(.pokreti) .app-pitanja summary::after{transition:none}}
 
 /* Početna: baner za mobilnu aplikaciju */
 .app-baner{background:linear-gradient(120deg,var(--roze-svetla) 0%,var(--bgColor-default) 50%,var(--rezeda-svetla) 100%)}
@@ -896,3 +896,21 @@ html[data-tema="tamna"] .lenjir { box-shadow: 0 0 0 100vmax rgba(0, 0, 0, .5); }
 /* Sakrij slike (logotip i ikonice ostaju) */
 html.bez-slika main :is(img, picture, video, iframe, figure:has(img), .ilustracija, [class*="-slika"], [class*="bez-slike"], .hero-slika) { display: none !important; }
 html.bez-slika .hero .wrap { grid-template-columns: 1fr !important; }
+.pr-oznaka-tiho { font-weight: 400; font-size: .85rem; color: var(--fgColor-muted); }
+
+/* Čitaj naglas: kontrole (pauza, brzina) i isticanje dela koji se čita */
+.citaj-kontrole { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: var(--base-size-16, 16px) 8px 0; vertical-align: top; }
+.citaj-kontrole .dugme { margin: 0; }
+.citaj-brzina { margin-block: -4px; }
+.citaj-kontrole[hidden] { display: none; }
+.citaj-kontrole [data-citaj-pauza][aria-pressed="true"] { background: var(--rezeda-svetla); border-color: var(--rezeda-tamna); }
+.citaj-brzina-ime { font: var(--text-body-shorthand-medium); color: var(--fgColor-muted); }
+.citaj-brzina { display: inline-flex; gap: 2px; padding: 3px; background: var(--controlTrack-bgColor-rest, var(--bgColor-muted)); border: 1px solid var(--borderColor-default); border-radius: var(--borderRadius-medium); }
+.citaj-brzina button { font: var(--text-body-shorthand-medium); color: var(--fgColor-default); background: transparent; border: 1px solid transparent; border-radius: calc(var(--borderRadius-medium) - 2px); min-height: 32px; min-width: 44px; padding: 2px 10px; cursor: pointer; }
+.citaj-brzina button:hover { background: var(--control-transparent-bgColor-hover); }
+.citaj-brzina button[aria-pressed="true"] { background: var(--bgColor-default); border-color: var(--borderColor-default); box-shadow: var(--shadow-resting-small); font-weight: var(--base-text-weight-semibold); }
+.citam-naglas { background: #FFF1B8 !important; color: #2B2330 !important; box-shadow: 0 0 0 4px #FFF1B8; border-radius: 2px; scroll-margin: 120px; }
+html[data-tema="tamna"] .citam-naglas { background: #4A3B00 !important; color: #FFF6D6 !important; box-shadow: 0 0 0 4px #4A3B00; }
+@media (forced-colors: active) { .citam-naglas { outline: 3px solid Highlight; } .citaj-brzina button[aria-pressed="true"] { outline: 2px solid Highlight; } }
+@media print { .citaj-kontrole { display: none !important; } }
+.citaj-naglas, .citanje-dugme { vertical-align: top; }

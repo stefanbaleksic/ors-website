@@ -445,7 +445,7 @@ details > div { padding: 16px 20px 6px; }
     @keyframes pojava { from { translate: 0 12px; } to { translate: 0 0; } }
   }
 }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+@media (prefers-reduced-motion: reduce) { html:not(.pokreti) *, html:not(.pokreti) *::before, html:not(.pokreti) *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
 
 /* ===== Arhiva vesti, teme, članci ===== */
 .pretraga label { display: block; font-weight: 700; margin-bottom: 6px; }
@@ -997,7 +997,7 @@ html.bez-skrola { overflow: hidden; }
 .galerija-mreza a { display: block; border-radius: var(--r-sm); overflow: hidden; border: 1px solid var(--linija); background: var(--bela); }
 .galerija-mreza img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .2s ease; }
 .galerija-mreza a:hover img { transform: scale(1.03); }
-@media (prefers-reduced-motion: reduce) { .galerija-mreza img { transition: none; } .galerija-mreza a:hover img { transform: none; } }
+@media (prefers-reduced-motion: reduce) { html:not(.pokreti) .galerija-mreza img { transition: none; } html:not(.pokreti) .galerija-mreza a:hover img { transform: none; } }
 .galerija-napomena { color: var(--tekst-2); max-width: 44em; margin: 0 0 40px; }
 .galerija-prozor { border: 0; padding: 16px; border-radius: var(--r-sm); background: var(--bela); color: var(--tekst); max-width: min(1100px, 96vw); width: 100%; max-height: 94vh; }
 .galerija-prozor::backdrop { background: rgba(0, 0, 0, .8); }
@@ -1049,7 +1049,7 @@ html.bez-skrola { overflow: hidden; }
 .gal-dalje a span { color: var(--tekst-2); font-size: .88rem; }
 .gal-dalje a:hover strong { text-decoration: underline; }
 .gal-dalje .gal-sledeci { text-align: right; }
-@media (prefers-reduced-motion: reduce) { .gal-niz-okvir { scroll-behavior: auto; } .gal-slika img, .gal-mozaik img { transition: none; } .gal-kartica:hover .gal-slika img, .gal-mozaik a:hover img, .gal-velika a:hover img { transform: none; } }
+@media (prefers-reduced-motion: reduce) { html:not(.pokreti) .gal-niz-okvir { scroll-behavior: auto; } html:not(.pokreti) :is(.gal-slika img, .gal-mozaik img) { transition: none; } html:not(.pokreti) :is(.gal-kartica:hover .gal-slika img, .gal-mozaik a:hover img, .gal-velika a:hover img) { transform: none; } }
 
 /* ---------- Primer članske karte ---------- */
 .clanska-karta-primer { margin: 24px 0 32px; max-width: 420px; }

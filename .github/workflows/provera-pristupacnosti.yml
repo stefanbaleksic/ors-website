@@ -1,0 +1,87 @@
+# Provera pristupačnosti (axe, WCAG 2.2 AA) posle svake izmene na sajtu, npr. vesti sačuvane u Pages CMS-u.
+# Proverava glavne stranice i 8 najnovijih vesti, u svetloj i tamnoj temi. Objavu NE zaustavlja:
+# kad nađe problem, otvara Issue „Problemi sa pristupačnošću“ (vlasnik repozitorijuma dobija mejl),
+# a sledeći put dopisuje u isti Issue. Kad je sve u redu, otvoreni Issue se sam zatvara.
+name: Provera pristupačnosti
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "**.md"
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: pristupacnost-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  axe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Biblioteke
+        run: |
+          pip install "pillow>=11" "numpy>=2"
+          cd alati && npm install --no-save --no-audit --no-fund axe-core@4.10.2 playwright@1.49.1
+          npx playwright install --with-deps chromium
+
+      - name: Pravljenje sajta
+        run: python3 build.py
+
+      - name: Linkovi i pristupačnost
+        id: provera
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python3 alati/provera.py --axe --nove 8 2>&1 | tee izvestaj.txt
+
+      - name: Issue kad ima problema
+        if: ${{ steps.provera.outcome == 'failure' && github.event_name != 'pull_request' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "Automatska provera je posle izmene \`${GITHUB_SHA::7}\` našla probleme sa pristupačnošću ili linkovima."
+            echo "Najčešće je to slika bez opisa ili naslov koji preskače nivo (npr. posle H2 odmah H4)."
+            echo
+            echo '```'
+            grep -E "^  |problema|grešaka" izvestaj.txt | head -80
+            echo '```'
+            echo
+            echo "Ceo izveštaj: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          } > poruka.md
+          BROJ=$(gh issue list --state open --label pristupacnost --json number -q '.[0].number' 2>/dev/null || true)
+          if [ -n "$BROJ" ]; then
+            gh issue comment "$BROJ" --body-file poruka.md
+          else
+            gh label create pristupacnost --color 1B735D --description "Automatska provera pristupačnosti (axe)" 2>/dev/null || true
+            gh issue create --title "Problemi sa pristupačnošću na sajtu" --label pristupacnost --body-file poruka.md
+          fi
+
+      - name: Zatvori Issue kad je sve u redu
+        if: ${{ steps.provera.outcome == 'success' && github.event_name != 'pull_request' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BROJ=$(gh issue list --state open --label pristupacnost --json number -q '.[0].number' 2>/dev/null || true)
+          if [ -n "$BROJ" ]; then gh issue close "$BROJ" --comment "Provera posle izmene \`${GITHUB_SHA::7}\` je prošla bez problema."; fi
+
+      - name: Rezultat na pull request-u
+        if: ${{ steps.provera.outcome == 'failure' && github.event_name == 'pull_request' }}
+        run: exit 1
