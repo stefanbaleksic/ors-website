@@ -1,0 +1,5 @@
+/* Lenjir za čitanje: svetla traka, ostatak ekrana blago zatamnjen */
+.lenjir { position: fixed; left: 0; right: 0; top: 0; height: 3.2em; z-index: 2147483000; pointer-events: none; border-block: 2px solid var(--brand-color-primary);
+  box-shadow: 0 0 0 100vmax rgba(15, 20, 28, .32); will-change: transform; }
+
+html[data-tema="tamna"] .lenjir { box-shadow: 0 0 0 100vmax rgba(0, 0, 0, .5); }

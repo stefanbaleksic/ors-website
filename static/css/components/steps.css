@@ -1,0 +1,44 @@
+.koraci { list-style: none; counter-reset: k; padding: 0; display: grid; gap: 14px; }
+
+.koraci > li { counter-increment: k; position: relative; padding: 18px 20px 18px 74px; background: var(--bg-color-surface); border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large); margin: 0; }
+
+.koraci > li::before { content: counter(k); position: absolute; left: 18px; top: 16px; width: 40px; height: 40px; border-radius: 50%; background: var(--brand-color-primary); color: #fff; font-weight: 700; display: grid; place-items: center; }
+
+.koraci > li:nth-child(even)::before { background: var(--brand-color-secondary-strong); }
+
+.koraci h3, .tekst .koraci h3 { margin: 0 0 4px; font-size: 1.08rem; }
+
+.koraci p { margin: 0; color: var(--fg-color-content-muted); }
+
+@supports (corner-shape: squircle) {
+  .koraci > li::before { corner-shape: round; }
+}
+
+html[data-tema="tamna"] .koraci > li::before { background: #B8188A; }
+
+.koraci { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; counter-reset: korak; }
+
+@media (min-width: 860px) {
+  .koraci { grid-template-columns: repeat(3, 1fr); }
+}
+
+.koraci > li { margin: 0; position: relative; background: var(--pozadina, var(--bg-color-surface)); border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large); padding: 22px 20px 20px 72px; counter-increment: korak; }
+
+.koraci > li::before { content: counter(korak) !important; position: absolute; left: 20px; top: 20px; width: 38px; height: 38px; border-radius: 50%; display: grid !important; place-items: center; background: var(--brand-color-secondary-strong) !important; color: #fff; font-weight: 800; font-family: var(--font-family-display); }
+
+.koraci > li:nth-child(2)::before { background: var(--brand-color-primary) !important; }
+
+.koraci h3, .tekst .koraci h3 { margin: 0 0 6px; font-size: 1.1rem; }
+
+.koraci p { margin: 0 0 10px; color: var(--fg-color-content-muted); }
+
+.koraci .veze { display: flex; flex-wrap: wrap; gap: 6px 16px; font-weight: 700; margin: 0; }
+
+/* numerisane tačke sa naslovom (vodič T2T) */
+.tacke-lista { padding-left: 1.6em; }
+
+.tacke-lista > li { margin: 0 0 var(--space-6, 24px); padding-left: .25em; }
+
+.tacke-lista > li::marker { font-weight: 600; color: var(--fg-color-accent); }
+
+.tacke-lista > li > h3 { margin-top: 0; font-size: var(--font-size-title-small, 1rem); }

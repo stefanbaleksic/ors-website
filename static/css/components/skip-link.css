@@ -1,0 +1,5 @@
+.skip { position: absolute; left: -9999px; top: 0; background: var(--bg-color-surface-emphasis); color: #fff; padding: 12px 18px; z-index: 100; }
+
+.skip:focus { left: 8px; top: 8px; color: #fff; }
+
+.vidljivo-samo-citacu { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

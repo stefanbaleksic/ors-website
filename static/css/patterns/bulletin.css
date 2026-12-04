@@ -1,0 +1,18 @@
+.bilten-mesec h3 { font-size: 1.05rem; margin: 18px 0 6px; }
+
+/* Mesečni bilten */
+.bilten-mesec + .bilten-mesec { margin-top: var(--space-10, 2.5rem); }
+
+.bilten-broj { color: var(--fg-color-muted); margin: 0 0 .75rem; }
+
+.bilten-lista { list-style: none; padding: 0; margin: 0; }
+
+.bilten-lista li { padding: .9rem 0; border-top: 1px solid var(--border-color-muted, #d8dee4); }
+
+.bilten-lista a { font-weight: 600; }
+
+.bilten-lista time { display: block; font-size: .9rem; color: var(--fg-color-muted); margin-top: .2rem; }
+
+.bilten-lista p { margin: .35rem 0 0; }
+
+.bilten-lista li::before { display: none; }

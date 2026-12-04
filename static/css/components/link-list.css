@@ -1,0 +1,37 @@
+.srodni { list-style: none; margin: 0 0 12px; padding: 0; }
+
+.srodni li { margin: 0; padding: 10px 0; border-bottom: 1px solid var(--border-color-surface); }
+
+.srodni li::before { display: none; }
+
+.srodni li a { display: block; font-weight: 600; text-decoration: none; color: var(--fg-color-content); line-height: 1.35; }
+
+.srodni li a:hover { color: var(--brand-color-primary-strong); text-decoration: underline; }
+
+.srodni time { font-size: .82rem; color: var(--fg-color-content-muted); }
+
+.srodni a { overflow-wrap: anywhere; }
+
+/* ---------- korisni linkovi i česta pitanja na stranicama bolesti ---------- */
+.korisni-linkovi { margin-top: 36px; }
+
+.korisni-linkovi ul { list-style: none; padding: 0; display: grid; gap: 10px; }
+
+.korisni-linkovi li { margin: 0; padding: 14px 16px; border: 1.5px solid var(--border-color-surface); border-radius: var(--border-radius-medium); background: var(--bg-color-surface); display: flex; flex-direction: column; gap: 2px; }
+
+.korisni-linkovi li::before { display: none; }
+
+.korisni-linkovi li a { font-weight: 700; }
+
+.korisni-linkovi li.spolja a::after { content: " ↗"; font-weight: 400; }
+
+.korisni-linkovi li span { color: var(--fg-color-content-muted); font-size: .92rem; }
+
+.korisni-linkovi li {
+  border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
+}
+
+/* Istaknuti linkovi */
+html.istaknuti-linkovi :is(main, .podnozje, .mrvice) a:not(.dugme) { text-decoration-line: underline !important; text-decoration-thickness: 2px !important; text-underline-offset: .22em !important; font-weight: 700 !important; }
+
+html.istaknuti-linkovi main a:not(.dugme):hover { background: var(--brand-color-secondary-muted); }

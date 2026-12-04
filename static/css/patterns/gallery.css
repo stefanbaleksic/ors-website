@@ -1,0 +1,101 @@
+/* ---------- Galerija ---------- */
+.galerija { padding: 8px 0 16px; }
+
+.galerija-dogadjaj { margin: 0 0 40px; }
+
+.galerija-dogadjaj h2 { margin-bottom: 4px; }
+
+.galerija-meta { color: var(--fg-color-content-muted); margin: 0 0 8px; }
+
+.galerija-dogadjaj > p:not(.galerija-meta) { max-width: 44em; }
+
+.galerija-mreza { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); }
+
+.galerija-mreza li { margin: 0; }
+
+.galerija-mreza li::before { display: none !important; }
+
+.galerija-mreza a { display: block; border-radius: var(--border-radius-medium); overflow: hidden; border: 1px solid var(--border-color-surface); background: var(--bg-color-surface); }
+
+.galerija-mreza img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .2s ease; }
+
+.galerija-mreza a:hover img { transform: scale(1.03); }
+
+.galerija-napomena { color: var(--fg-color-content-muted); max-width: 44em; margin: 0 0 40px; }
+
+.galerija-prozor { border: 0; padding: 16px; border-radius: var(--border-radius-medium); background: var(--bg-color-surface); color: var(--fg-color-content); max-width: min(1100px, 96vw); width: 100%; max-height: 94vh; }
+
+.galerija-prozor::backdrop { background: rgba(0, 0, 0, .8); }
+
+.galerija-prozor figure { margin: 0; }
+
+.galerija-prozor img { display: block; max-width: 100%; max-height: 72vh; margin: 0 auto; height: auto; }
+
+.galerija-prozor figcaption { margin-top: 10px; color: var(--fg-color-content-muted); }
+
+.galerija-kontrole { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
+
+.galerija-kontrole .galerija-broj { margin-right: auto; order: -1; font-weight: 600; }
+
+/* ---------- Galerija: niz događaja i stranica događaja ---------- */
+.gal-traka { margin: 32px 0 32px; }
+
+.gal-zaglavlje { display: flex; justify-content: space-between; align-items: end; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+
+.gal-zaglavlje h2 { margin: 0; }
+
+.gal-strelice { display: flex; gap: 8px; }
+
+.gal-strelice .dugme:disabled { opacity: .45; cursor: default; }
+
+.gal-niz-okvir { overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 0; padding: 4px 0 16px; margin: 0; scrollbar-width: thin; scrollbar-color: var(--brand-color-primary) transparent; scroll-behavior: smooth; border-radius: var(--border-radius-medium); }
+
+.gal-niz-okvir:focus-visible { outline: 2px solid var(--brand-color-primary); outline-offset: 2px; }
+
+.gal-niz { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; }
+
+.gal-niz > li { flex: 0 0 clamp(270px, 36vw, 440px); margin: 0; scroll-snap-align: start; }
+
+.gal-niz > li::before { display: none !important; }
+
+.gal-kartica { display: grid; gap: 8px; text-decoration: none; color: var(--fg-color-content); }
+
+.gal-slika { display: block; overflow: hidden; border-radius: var(--border-radius-medium); background: var(--border-color-surface); aspect-ratio: 3 / 2; }
+
+.gal-slika img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+
+.gal-kartica:hover .gal-slika img, .gal-kartica:focus-visible .gal-slika img { transform: scale(1.04); }
+
+.gal-datum { color: var(--fg-color-content-muted); font-size: .9rem; margin-top: 4px; }
+
+.gal-naslov { font-family: var(--font-family-display); font-size: 1.2rem; line-height: 1.3; }
+
+.gal-kartica:hover .gal-naslov, .gal-kartica:focus-visible .gal-naslov { text-decoration: underline; text-underline-offset: 3px; }
+
+.gal-meta { color: var(--fg-color-content-muted); margin: 24px 0 16px; }
+
+.gal-velika { margin: 0 0 20px; }
+
+.gal-velika a, .gal-mozaik a { display: block; overflow: hidden; border-radius: var(--border-radius-medium); }
+
+.gal-velika img { display: block; width: 100%; height: auto; max-height: 78vh; object-fit: cover; }
+
+.gal-mozaik { list-style: none; margin: 0 0 32px; padding: 0; columns: 2 280px; column-gap: 20px; }
+
+.gal-mozaik li { margin: 0 0 20px; break-inside: avoid; }
+
+.gal-mozaik li::before { display: none !important; }
+
+.gal-mozaik img { display: block; width: 100%; height: auto; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
+
+.gal-mozaik a:hover img, .gal-velika a:hover img { transform: scale(1.02); }
+
+.gal-dalje { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); border-top: 1px solid var(--border-color-surface); padding: 20px 0 40px; }
+
+.gal-dalje a { display: grid; gap: 2px; text-decoration: none; color: var(--fg-color-content); padding: 12px 16px; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); }
+
+.gal-dalje a span { color: var(--fg-color-content-muted); font-size: .88rem; }
+
+.gal-dalje a:hover strong { text-decoration: underline; }
+
+.gal-dalje .gal-sledeci { text-align: right; }

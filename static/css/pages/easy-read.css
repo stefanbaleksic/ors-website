@@ -1,0 +1,8 @@
+/* lako za čitanje: veća slova, više vazduha, jedna misao po redu */
+.lako-citanje { font-size: 1.25rem; line-height: 1.7; }
+
+.lako-citanje h2 { font-size: 1.6rem; margin-top: 2.5rem; }
+
+.lako-citanje li { margin-bottom: .6em; }
+
+.lako-citanje p a { font-weight: 600; }

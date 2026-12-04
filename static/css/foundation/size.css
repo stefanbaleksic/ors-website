@@ -1,0 +1,12 @@
+/* Veličine kontrola (GitHub Primer) i širina sadržaja. */
+:root {
+  --control-small-size: 1.75rem;              /* 28 px */
+  --control-medium-size: 2rem;                /* 32 px */
+  --control-large-size: 2.5rem;               /* 40 px */
+  --control-min-target-coarse: 2.75rem;       /* 44 px: najmanja meta na dodir */
+  --control-small-padding-inline-normal: 0.75rem;
+  --control-medium-padding-inline-normal: 0.75rem;
+  --control-large-padding-inline-normal: 0.75rem;
+  --control-large-gap: 0.5rem;
+  --container-width: 1280px;
+}

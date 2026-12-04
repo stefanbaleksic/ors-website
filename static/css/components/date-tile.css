@@ -1,0 +1,15 @@
+.datum { font-size: .85rem; color: var(--fg-color-content-muted); font-weight: 600; }
+
+.dani { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+
+.dani li { margin: 0; }
+
+.dani li::before { display: none !important; }
+
+.dani a { display: grid; gap: 4px; height: 100%; padding: 14px 16px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-surface); background: var(--pozadina, var(--bg-color-surface)); text-decoration: none; color: var(--fg-color-content); }
+
+.dani a:hover { border-color: var(--brand-color-secondary-strong); }
+
+.dani .datum-dan { font-size: .82rem; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: var(--brand-color-primary-strong); }
+
+.dani strong { font-size: 1.02rem; }

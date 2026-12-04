@@ -1,0 +1,29 @@
+details { background: var(--bg-color-surface); border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); margin-bottom: 10px; }
+
+summary { cursor: pointer; padding: 16px 20px; font-weight: 700; min-height: 52px; list-style-position: outside; }
+
+details[open] summary { border-bottom: 1px solid var(--border-color-surface); }
+
+details > div { padding: 16px 20px 6px; }
+
+details.pitanje { border: 1.5px solid var(--border-color-surface); border-radius: var(--border-radius-medium); background: var(--bg-color-surface); margin: 10px 0; padding: 0; }
+
+details.pitanje summary { cursor: pointer; padding: 14px 16px; font-weight: 700; }
+
+details.pitanje p { margin: 0; padding: 0 16px 14px; }
+
+details.pitanje {
+  border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
+}
+
+details.pitanje summary { font-weight: var(--font-weight-semibold); }
+
+details.pitanje[open] summary { border-bottom: 1px solid var(--border-color-muted); }
+
+.pitanja-pocetna { display: grid; gap: 10px; max-width: 52rem; }
+
+.pitanja-pocetna details.pitanje { margin: 0; }
+
+.pitanja-pocetna details.pitanje summary { list-style-position: inside; }
+
+.otvori-sve { margin-top: 4px; }

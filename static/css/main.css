@@ -1,0 +1,104 @@
+/* ORS: ulazni fajl stilova. build.py spaja sve fajlove ovim redom u jedan umanjen static/css/style.css.
+   Svaki sloj sme da koristi samo slojeve iznad sebe. Struktura: dokument „CSS struktura ORS sajta“. */
+
+/* 1. Foundation: samo tokeni (custom properties), bez selektora za elemente */
+@import "foundation/color-primitive.css";
+@import "foundation/color-semantic.css";
+@import "foundation/color-dark.css";
+@import "foundation/color-contrast.css";
+@import "foundation/typography.css";
+@import "foundation/spacing.css";
+@import "foundation/radius.css";
+@import "foundation/shadow.css";
+@import "foundation/size.css";
+@import "foundation/icons.css";
+
+/* 2. Base: elementi bez klasa (body, naslovi, linkovi, fokus) */
+@import "base/base.css";
+
+/* 3. Layout: širina sadržaja, sekcije, mreže */
+@import "layout/layout.css";
+
+/* 4. Components: jedna komponenta = jedan fajl */
+@import "components/skip-link.css";
+@import "components/icon-button.css";
+@import "components/button.css";
+@import "components/card.css";
+@import "components/label.css";
+@import "components/date-tile.css";
+@import "components/stat.css";
+@import "components/blockquote.css";
+@import "components/avatar.css";
+@import "components/breadcrumbs.css";
+@import "components/nav-list.css";
+@import "components/banner.css";
+@import "components/steps.css";
+@import "components/accordion.css";
+@import "components/person-card.css";
+@import "components/document-card.css";
+@import "components/checkbox.css";
+@import "components/table.css";
+@import "components/carousel.css";
+@import "components/text-input.css";
+@import "components/news-card.css";
+@import "components/video-embed.css";
+@import "components/link.css";
+@import "components/pagination.css";
+@import "components/link-list.css";
+@import "components/illustration.css";
+@import "components/social-links.css";
+@import "components/floating-call.css";
+@import "components/form-control.css";
+@import "components/read-aloud.css";
+@import "components/segmented-control.css";
+@import "components/toggle-switch.css";
+
+/* 5. Patterns: veći delovi stranice sastavljeni od komponenti */
+@import "patterns/cookie-banner.css";
+@import "patterns/header.css";
+@import "patterns/language-menu.css";
+@import "patterns/hero.css";
+@import "patterns/home.css";
+@import "patterns/disease-list.css";
+@import "patterns/event-list.css";
+@import "patterns/cta-band.css";
+@import "patterns/page-header.css";
+@import "patterns/article.css";
+@import "patterns/sidebar.css";
+@import "patterns/contact-map.css";
+@import "patterns/donation.css";
+@import "patterns/footer.css";
+@import "patterns/search-dialog.css";
+@import "patterns/news-archive.css";
+@import "patterns/logo-strip.css";
+@import "patterns/display-panel.css";
+@import "patterns/gallery.css";
+@import "patterns/membership-card.css";
+@import "patterns/brochure.css";
+@import "patterns/bulletin.css";
+
+/* 6. Pages: stranice sa sasvim svojim izgledom */
+@import "pages/media-kit.css";
+@import "pages/components-page.css";
+@import "pages/symptom-diary.css";
+@import "pages/easy-read.css";
+@import "pages/exercises.css";
+@import "pages/nutrition-guide.css";
+@import "pages/mobile-app.css";
+
+/* 7. Modes: režimi iz panela Prikaz */
+@import "modes/text-spacing.css";
+@import "modes/reduced-motion.css";
+@import "modes/dyslexia.css";
+@import "modes/reading-mode.css";
+@import "modes/vision-filters.css";
+@import "modes/high-contrast.css";
+@import "modes/cursor-focus.css";
+@import "modes/reading-ruler.css";
+@import "modes/hide-images.css";
+
+/* 8. Utilities: pomoćne klase */
+@import "utilities/utilities.css";
+
+/* 9. Štampa: uvek poslednja */
+@import "patterns/print.css";

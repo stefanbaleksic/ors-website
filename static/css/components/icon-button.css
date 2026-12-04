@@ -1,0 +1,53 @@
+.meni-dugme {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 8px; font: inherit; font-weight: 600;
+  border: 2px solid var(--border-color-surface); background: var(--bg-color-surface); color: var(--fg-color-content); border-radius: var(--border-radius-medium); padding: 10px 18px; min-height: 48px; cursor: pointer;
+}
+
+.meni-dugme .crte, .meni-dugme .crte::before, .meni-dugme .crte::after { display: block; width: 18px; height: 2px; background: currentColor; border-radius: 2px; position: relative; }
+
+.meni-dugme .crte::before, .meni-dugme .crte::after { content: ""; position: absolute; left: 0; }
+
+.meni-dugme .crte::before { top: -6px; }
+
+.meni-dugme .crte::after { top: 6px; }
+
+@media (min-width: 1180px) {
+  .meni-dugme { display: none; }
+}
+
+/* ---------- Pretraga u zaglavlju ---------- */
+.trazi-dugme { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; min-width: 48px; padding: 0 12px; border: 2px solid var(--border-color-surface); border-radius: var(--border-radius-medium); color: var(--fg-color-content); background: transparent; text-decoration: none; font-weight: 600; flex-shrink: 0; }
+
+.trazi-dugme svg { width: 18px; height: 18px; }
+
+.trazi-dugme:hover, .trazi-dugme[aria-expanded="true"] { background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
+
+.trazi-dugme .trazi-tekst { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (min-width: 520px) and (max-width: 1179px), (min-width: 1440px) {
+  .trazi-dugme .trazi-tekst { position: static; width: auto; height: auto; clip: auto; }
+}
+
+@media (min-width: 1180px) {
+  .trazi-dugme { border-color: transparent; }
+}
+
+.pp-zatvori { flex: none; font: inherit; font-size: .8rem; font-weight: 600; color: var(--fg-color-content-muted); background: transparent; border: 1px solid var(--border-color-surface); border-radius: 6px; padding: 4px 8px; min-height: 32px; min-width: 44px; cursor: pointer; }
+
+@media (pointer: coarse) {
+  .meni-dugme { min-height: var(--control-min-target-coarse); }
+}
+
+/* hamburger postaje X kad je meni otvoren */
+.meni-dugme[aria-expanded="true"] .crte { background: transparent; }
+
+.meni-dugme[aria-expanded="true"] .crte::before { top: 0; transform: rotate(45deg); }
+
+.meni-dugme[aria-expanded="true"] .crte::after { top: 0; transform: rotate(-45deg); }
+
+.meni-dugme .crte::before, .meni-dugme .crte::after { transition: transform .15s ease, top .15s ease; }
+
+.pr-zatvori { display: inline-grid; place-items: center; width: var(--control-medium-size, 32px); height: var(--control-medium-size, 32px); min-width: 40px; min-height: 40px; border: 0; border-radius: var(--border-radius-medium);
+  background: transparent; color: var(--fg-color-muted); cursor: pointer; }
+
+.pr-zatvori:hover { background: var(--control-transparent-bg-color-hover); color: var(--fg-color-default); }
