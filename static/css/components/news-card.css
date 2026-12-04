@@ -72,7 +72,7 @@
 /* Naslovne za tekstove bez fotografije: boja teme, motiv dva kruga i naslov (27. 11.) */
 .vk-slika:has(.vk-naslovna){ container-type: inline-size; }
 
-.vk-naslovna{ --a: #E3F4EE; --b: #1B735D; --k1: #3AB89A; --k2: #B8188A; display: flex !important; flex-direction: column; justify-content: flex-end; gap: 6px; padding: 16px 18px; box-sizing: border-box; background: var(--a) !important; color: var(--b); overflow: hidden; min-height: 100%; }
+.vk-naslovna{ --a: var(--category-default-bg-color); --b: var(--category-default-fg-color); --k1: var(--category-default-accent-color); --k2: var(--category-default-accent-2-color); display: flex !important; flex-direction: column; justify-content: flex-end; gap: 6px; padding: 16px 18px; box-sizing: border-box; background: var(--a) !important; color: var(--b); overflow: hidden; min-height: 100%; }
 
 .vk-naslovna > span:nth-child(1), .vk-naslovna > span:nth-child(2){ position: absolute; width: 58%; aspect-ratio: 1; border-radius: 50%; top: auto; transform: none; opacity: .22; mix-blend-mode: normal; }
 
@@ -96,35 +96,23 @@
 
 .vkn-naslov{ position: relative; font-family: var(--font-family-display, inherit); font-weight: 700; line-height: 1.2; font-size: clamp(1rem, 7cqi, 1.45rem); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; text-wrap: balance; }
 
-.vk-boja-0{ --a: #DDF3EC; --b: #145A48; }
+.vk-boja-0{ --a: var(--category-0-bg-color); --b: var(--category-0-fg-color); }
 
-.vk-boja-1{ --a: #E6F0FA; --b: #1D4E89; --k1: #4A90D9; }
+.vk-boja-1{ --a: var(--category-1-bg-color); --b: var(--category-1-fg-color); --k1: var(--category-1-accent-color); }
 
-.vk-boja-2{ --a: #EFEAF8; --b: #4B2E83; --k1: #8D6BD1; }
+.vk-boja-2{ --a: var(--category-2-bg-color); --b: var(--category-2-fg-color); --k1: var(--category-2-accent-color); }
 
-.vk-boja-3{ --a: #FBE6F3; --b: #8A1068; --k1: #E07BBF; }
+.vk-boja-3{ --a: var(--category-3-bg-color); --b: var(--category-3-fg-color); --k1: var(--category-3-accent-color); }
 
-.vk-boja-4{ --a: #FFF1DF; --b: #7A4300; --k1: #F0A23B; }
+.vk-boja-4{ --a: var(--category-4-bg-color); --b: var(--category-4-fg-color); --k1: var(--category-4-accent-color); }
 
-.vk-boja-5{ --a: #E3F4EE; --b: #1B735D; }
+.vk-boja-5{ --a: var(--category-5-bg-color); --b: var(--category-5-fg-color); }
 
-.vk-boja-6{ --a: #E3ECFB; --b: #1F3F86; --k1: #5B84E0; --k2: #F2C94C; }
+.vk-boja-6{ --a: var(--category-6-bg-color); --b: var(--category-6-fg-color); --k1: var(--category-6-accent-color); --k2: var(--category-6-accent-2-color); }
 
-.vk-boja-7{ --a: #E8F5F9; --b: #0F5568; --k1: #3BA6C4; }
+.vk-boja-7{ --a: var(--category-7-bg-color); --b: var(--category-7-fg-color); --k1: var(--category-7-accent-color); }
 
-.vk-boja-8{ --a: #F1EFE9; --b: #4A4031; --k1: #B59B6A; }
-
-html[data-tema="tamna"] .vk-naslovna{ --a: #1d2a27; --b: #CFEFE5; }
-
-html[data-tema="tamna"] .vk-boja-1, html[data-tema="tamna"] .vk-boja-6{ --a: #1a2436; --b: #CFE0FA; }
-
-html[data-tema="tamna"] .vk-boja-2{ --a: #251f33; --b: #E2D8F7; }
-
-html[data-tema="tamna"] .vk-boja-3{ --a: #33192b; --b: #F7D4EA; }
-
-html[data-tema="tamna"] .vk-boja-4, html[data-tema="tamna"] .vk-boja-8{ --a: #2e2618; --b: #F6E3C6; }
-
-html[data-tema="tamna"] .vk-boja-7{ --a: #172b31; --b: #CDEDF5; }
+.vk-boja-8{ --a: var(--category-8-bg-color); --b: var(--category-8-fg-color); --k1: var(--category-8-accent-color); }
 
 @media (forced-colors: active) {
   .vk-naslovna > span:nth-child(-n+2){ display: none; }

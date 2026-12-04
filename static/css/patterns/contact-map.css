@@ -32,7 +32,7 @@
 
 .mapa-podruznica svg{ width: 100%; height: auto; display: block; border-radius: var(--border-radius-large); border: 1px solid var(--border-color-default); overflow: hidden; }
 
-.mapa-podruznica{ --m-more: #eef4f8; --m-sused: #f6f7f8; --m-granica: #c9d1d9; --m-srb: #e3f4ee; --m-srb-ivica: #2f9a80; --m-reka: #9cc7e4; }
+.mapa-podruznica{ --m-more: var(--map-sea-color); --m-sused: var(--map-neighbor-color); --m-granica: var(--map-border-color); --m-srb: var(--map-serbia-color); --m-srb-ivica: var(--map-serbia-border-color); --m-reka: var(--map-river-color); }
 
 .mapa-more{ fill: var(--m-more); }
 
@@ -43,12 +43,6 @@
 .mapa-srbija{ fill: var(--m-srb); stroke: var(--m-srb-ivica); stroke-width: 1.6; stroke-linejoin: round; }
 
 .mapa-reka{ fill: none; stroke: var(--m-reka); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .mapa-podruznica{ --m-more: #0f1a22; --m-sused: #161b22; --m-granica: #3d444d; --m-srb: #173a31; --m-srb-ivica: #3ab89a; --m-reka: #2f5f80; }
-}
-
-:root[data-theme="dark"] .mapa-podruznica{ --m-more: #0f1a22; --m-sused: #161b22; --m-granica: #3d444d; --m-srb: #173a31; --m-srb-ivica: #3ab89a; --m-reka: #2f5f80; }
 
 .mapa-podruznica a{ cursor: pointer; }
 
