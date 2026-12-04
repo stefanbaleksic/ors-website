@@ -19,11 +19,11 @@
 
 .stranica-zaglavlje .ilustracija{ width: 104px; height: 104px; flex-shrink: 0; }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .stranica-zaglavlje .ilustracija{ width: 180px; height: 180px; margin-right: 24px; }
 }
 
-@media (max-width: 759px) {
+@media (max-width: 767.98px) {
   .stranica-zaglavlje .ilustracija{ width: 84px; height: 84px; }
 }
 

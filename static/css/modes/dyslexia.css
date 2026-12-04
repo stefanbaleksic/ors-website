@@ -24,7 +24,7 @@ html.disleksija .glavni-meni a{ font-size: .95rem; }
 html.disleksija .logo .ime{ font-family: var(--font-family-display); }
 
 /* Font za disleksiju je širi: glavni meni prelazi u dugme „Meni“ do 1600px */
-@media (min-width: 1180px) and (max-width: 1599px) {
+@media (min-width: 1280px) and (max-width: 1599px) {
   html.disleksija .meni-dugme{ display: inline-flex; }
   html.disleksija .glavni-meni{ display: none; position: absolute; }
   html.disleksija .glavni-meni.otvoren{ display: block; }

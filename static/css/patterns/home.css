@@ -1,7 +1,7 @@
 /* ---------- Tri ulaza ---------- */
 .ulazi{ display: grid; gap: 16px; }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .ulazi{ grid-template-columns: repeat(3, 1fr); gap: 20px; }
 }
 
@@ -33,7 +33,7 @@
 }
 
 /* ---------- Početna na telefonu ---------- */
-@media (max-width: 759px) {
+@media (max-width: 767.98px) {
   .ulaz{ display: grid; grid-template-columns: 48px 1fr; column-gap: 14px; row-gap: 2px; padding: 16px 18px; }
   .ulaz .ikona{ width: 48px; height: 48px; margin: 0; grid-row: span 3; }
   .ulaz .ikona svg{ width: 24px; height: 24px; }
@@ -45,7 +45,7 @@
 
 .pocetna-pretraga{ padding: 32px 0 4px; }
 
-.pocetna-pretraga form{ display: grid; gap: 8px; max-width: 760px; margin: 0 auto; position: relative; }
+.pocetna-pretraga form{ display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; max-width: 760px; margin: 0 auto; position: relative; }
 
 .pocetna-pretraga label{ font-weight: 700; font-size: 1.05rem; font-family: var(--font-family-display); }
 
@@ -59,11 +59,11 @@
 
 .pocetna-pretraga .pomoc{ font-size: .88rem; color: var(--fg-color-muted); margin: 0; }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .ulazi.ulazi-4{ grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (min-width: 1100px) {
+@media (min-width: 1012px) {
   .ulazi.ulazi-4{ grid-template-columns: repeat(4, 1fr); }
 }
 
@@ -71,7 +71,7 @@
 
 .mediji{ list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .mediji{ grid-template-columns: 1fr 1fr; }
 }
 
@@ -146,7 +146,7 @@
 
 .brzo-mreza{ display: grid; gap: 16px; }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .brzo-mreza{ grid-template-columns: 1fr 1fr; gap: 20px; }
 }
 
@@ -164,7 +164,7 @@
 
 .preporuka{ display: grid; gap: 0; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); overflow: hidden; background: var(--pozadina, var(--bg-color-default)); }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .preporuka{ grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
 }
 

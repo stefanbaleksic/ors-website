@@ -20,7 +20,7 @@ body:has(.kolacici:not([hidden])) .podnozje{ padding-bottom: calc(24px + var(--k
 
 .kol-podesavanja fieldset{ border: 0; padding: 0; margin: 4px 0 14px; display: grid; gap: 8px; }
 
-@media (min-width: 640px) {
+@media (min-width: 768px) {
   .kolacici{ left: 24px; bottom: 24px; }
 }
 

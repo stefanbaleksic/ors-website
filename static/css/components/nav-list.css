@@ -1,6 +1,6 @@
 .sadrzaj-raspored{ display: grid; gap: 32px; padding-top: 36px; padding-bottom: 56px; }
 
-@media (min-width: 980px) {
+@media (min-width: 1012px) {
   .sadrzaj-raspored{ grid-template-columns: minmax(0, 1fr) 320px; gap: 48px; padding-top: 52px; padding-bottom: 80px; }
 }
 
@@ -14,7 +14,7 @@
 
 .sadrzaj-raspored > *{ min-width: 0; }
 
-@media (min-width: 980px) {
+@media (min-width: 1012px) {
   .sadrzaj-raspored .bolesti-lista{ grid-template-columns: repeat(2, 1fr); }
 }
 

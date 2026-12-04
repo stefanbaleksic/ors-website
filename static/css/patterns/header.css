@@ -20,7 +20,7 @@
 
 .topbar .sakrij-mob{ display: none; }
 
-@media (min-width: 720px) {
+@media (min-width: 768px) {
   .topbar .sakrij-mob{ display: inline; }
   .topbar .samo-mob{ display: none; }
 }
@@ -40,7 +40,7 @@
 
 .logo .pun{ display: none; font-size: .72rem; line-height: 1.25; color: var(--brand-color-primary); max-width: 170px; font-weight: 500; }
 
-@media (min-width: 420px) {
+@media (min-width: 544px) {
   .logo .pun{ display: block; }
 }
 
@@ -60,7 +60,7 @@
 
 .zaglavlje .cta{ display: none; gap: 10px; }
 
-@media (min-width: 1180px) {
+@media (min-width: 1280px) {
   .glavni-meni{ display: block; position: static; box-shadow: none; border: 0; margin-left: auto; }
   .glavni-meni ul{ display: flex; padding: 0; gap: 2px; }
   :where(.glavni-meni) a{ min-height: 48px; font-size: .95rem; padding: 0 12px; }
@@ -68,7 +68,7 @@
   .zaglavlje .cta{ display: flex; }
 }
 
-@media (min-width: 1180px) and (max-width: 1679px) {
+@media (min-width: 1280px) and (max-width: 1679px) {
   .zaglavlje .logo .pun{ display: none; }
 }
 
@@ -81,7 +81,7 @@
 
 .zaglavlje-red > div{ min-width: 0; }
 
-@media (max-width: 759px) {
+@media (max-width: 767.98px) {
   .zaglavlje-red{ flex-direction: column-reverse; align-items: flex-start; gap: 6px; }
 }
 
@@ -103,7 +103,7 @@
 
 .glavni-meni .podmeni a{ min-height: 44px; font-size: 1rem; font-weight: 500; }
 
-@media (min-width: 1180px) {
+@media (min-width: 1280px) {
   .zaglavlje .wrap{ gap: 12px; }
   .glavni-meni{ flex: 1; margin-left: 0; display: flex; justify-content: center; }
   .glavni-meni > ul{ gap: 0; align-items: center; }
@@ -112,7 +112,7 @@
   .glavni-meni .ima-pod{ display: flex; position: relative; }
 }
 
-@media (min-width: 1180px) {
+@media (min-width: 1280px) {
   .glavni-meni .podmeni{ position: absolute; top: calc(100% + 6px); left: 0; min-width: 260px; margin: 0; padding: 8px; border: 1px solid var(--border-color-default); border-left: 1px solid var(--border-color-default);
     background: var(--bg-color-default); border-radius: var(--border-radius-medium); box-shadow: var(--shadow-surface); z-index: 60; }
   .glavni-meni .podmeni::before{ content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
@@ -120,7 +120,7 @@
   .zaglavlje .cta{ align-items: center; gap: 8px; }
 }
 
-@media (min-width: 1180px) and (hover: hover) and (pointer: fine) {
+@media (min-width: 1280px) and (hover: hover) and (pointer: fine) {
   .glavni-meni .ima-pod:hover > .podmeni{ display: block; }
   .glavni-meni .ima-pod.zatvoren-esc:hover > .podmeni{ display: none; }
 }
@@ -128,7 +128,7 @@
 body:has(.glavni-meni.otvoren) .poziv-helper{ display: none; }
 
 /* ćirilica je šira: meni malo sitniji, da stane u širinu sadržaja */
-@media (min-width: 1180px) {
+@media (min-width: 1280px) {
   html[lang="sr-Cyrl"] .glavni-meni .meni-link{ font-size: .84rem; }
 }
 
@@ -168,7 +168,7 @@ body:has(.glavni-meni.otvoren) .poziv-helper{ display: none; }
 .glavni-meni .podmeni a:hover{ background: var(--control-transparent-bg-color-hover); color: var(--fg-color-default); }
 
 /* ---------- Mobilni meni preko cele stranice (26. 11.) ---------- */
-@media (max-width: 1179.98px) {
+@media (max-width: 1279.98px) {
   .glavni-meni.otvoren{ position: fixed; top: var(--visina-zaglavlja, 77px); left: 0; right: 0; bottom: 0; overflow-y: auto; overscroll-behavior: contain;
     background: var(--bg-color-default); border: 0; box-shadow: none; z-index: 60; animation: meni-ulaz .18s ease-out; }
   .glavni-meni.otvoren > ul{ max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
@@ -180,16 +180,24 @@ body:has(.glavni-meni.otvoren) .poziv-helper{ display: none; }
 }
 
 /* Otvoren meni u punoj širini sadržaja, poravnat sa logotipom i dugmetom Meni (27. 11.) */
-@media (max-width: 1179.98px) {
+@media (max-width: 1279.98px) {
   .glavni-meni.otvoren > ul{ max-width: var(--container-width); padding: 16px 16px 8px; }
   .glavni-meni.otvoren .cta-mob{ max-width: var(--container-width); margin: 0 auto; padding: 16px 16px 40px; display: flex; gap: 10px; flex-wrap: wrap; }
 }
 
-@media (max-width: 1179.98px) and (min-width: 720px) {
+@media (max-width: 1279.98px) and (min-width: 768px) {
   .glavni-meni.otvoren > ul, .glavni-meni.otvoren .cta-mob{ padding-left: 28px; padding-right: 28px; }
 }
 
-@media (max-width: 559.98px) {
+@media (max-width: 543.98px) {
   .glavni-meni.otvoren .cta-mob{ display: grid; grid-template-columns: 1fr; gap: 10px; }
   .glavni-meni.otvoren .cta-mob .dugme{ width: 100%; justify-content: center; text-align: center; min-height: 48px; }
+}
+
+/* Uzan ekran (do 543px, i 320 px za WCAG 1.4.10): zaglavlje bez horizontalnog skrola */
+@media (max-width: 543.98px) {
+  .zaglavlje .wrap{ gap: 8px; }
+  .logo{ gap: 6px; }
+  .logo svg{ width: 56px; }
+  .meni-dugme{ padding: 10px 12px; }
 }

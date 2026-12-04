@@ -466,10 +466,10 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
       if (e.key === 'Escape') { li.classList.remove('otvoren'); li.classList.add('zatvoren-esc'); b.setAttribute('aria-expanded', 'false'); b.focus(); e.stopPropagation(); }
     });
     li.addEventListener('focusout', function (e) {
-      if (!li.contains(e.relatedTarget) && window.matchMedia('(min-width: 1180px)').matches) { li.classList.remove('otvoren'); b.setAttribute('aria-expanded', 'false'); }
+      if (!li.contains(e.relatedTarget) && window.matchMedia('(min-width: 1280px)').matches) { li.classList.remove('otvoren'); b.setAttribute('aria-expanded', 'false'); }
     });
   });
-  document.addEventListener('click', function (e) { if (!e.target.closest('.ima-pod') && window.matchMedia('(min-width: 1180px)').matches) zatvoriSve(null); });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.ima-pod') && window.matchMedia('(min-width: 1280px)').matches) zatvoriSve(null); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { document.querySelectorAll('.ima-pod:hover').forEach(function (li) { li.classList.add('zatvoren-esc'); }); } });
 })();
 

@@ -23,7 +23,7 @@
 
 .hero-slika figcaption{ font-size: .8rem; color: var(--fg-color-muted); margin-top: 8px; text-align: right; }
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .hero .wrap{ grid-template-columns: 1.1fr .9fr; padding-top: 64px; padding-bottom: 72px; gap: 56px; }
 }
 

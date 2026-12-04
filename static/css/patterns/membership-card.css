@@ -36,7 +36,7 @@
 
 .clanska-karta-primer figcaption{ color: var(--fg-color-muted); font-size: .9rem; margin-top: 10px; }
 
-@media (max-width: 380px) {
+@media (max-width: 543.98px) {
   .clanska-karta{ padding: 14px; }
   .ck-foto{ width: 58px; }
   .ck-podaci strong{ font-size: 1rem; }

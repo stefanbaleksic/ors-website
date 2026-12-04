@@ -1,7 +1,7 @@
 /* ---------- Brojke ---------- */
 .brojke{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 
-@media (min-width: 860px) {
+@media (min-width: 768px) {
   .brojke{ grid-template-columns: repeat(4, 1fr); }
 }
 

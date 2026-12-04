@@ -1,6 +1,6 @@
 .wrap{ width: 100%; max-width: var(--container-width); margin: 0 auto; padding: 0 16px; }
 
-@media (min-width: 720px) {
+@media (min-width: 768px) {
   .wrap{ padding: 0 28px; }
 }
 
@@ -13,7 +13,7 @@
 
 .sekcija-rezeda{ background: var(--brand-color-secondary-muted); }
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .sekcija{ padding: 72px 0; }
 }
 
@@ -24,11 +24,11 @@
 /* ---------- Kartice ---------- */
 .mreza{ display: grid; gap: 18px; grid-template-columns: 1fr; }
 
-@media (min-width: 640px) {
+@media (min-width: 768px) {
   .mreza-2, .mreza-3, .mreza-4{ grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (min-width: 980px) {
+@media (min-width: 1012px) {
   .mreza-3{ grid-template-columns: repeat(3, 1fr); }
   .mreza-4{ grid-template-columns: repeat(4, 1fr); }
 }

@@ -11,7 +11,7 @@
 
 .meni-dugme .crte::after{ top: 6px; }
 
-@media (min-width: 1180px) {
+@media (min-width: 1280px) {
   .meni-dugme{ display: none; }
 }
 
@@ -24,11 +24,11 @@
 
 .trazi-dugme .trazi-tekst{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-@media (min-width: 520px) and (max-width: 1179px), (min-width: 1440px) {
+@media (min-width: 768px) and (max-width: 1279.98px), (min-width: 1440px) {
   .trazi-dugme .trazi-tekst{ position: static; width: auto; height: auto; clip: auto; }
 }
 
-@media (min-width: 1180px) {
+@media (min-width: 1280px) {
   .trazi-dugme{ border-color: transparent; }
 }
 

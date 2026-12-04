@@ -3,7 +3,7 @@
 
 .uplatnica dl{ display: grid; grid-template-columns: 1fr; gap: 4px 16px; margin: 0; }
 
-@media (min-width: 560px) {
+@media (min-width: 544px) {
   .uplatnica dl{ grid-template-columns: max-content 1fr; }
 }
 
@@ -20,7 +20,7 @@
 
 .ips-qr figcaption{ font-size: .85rem; color: var(--fg-color-muted); margin-top: 8px; line-height: 1.4; }
 
-@media (max-width: 640px) {
+@media (max-width: 767.98px) {
   .uplata-sa-qr{ grid-template-columns: 1fr; }
   .ips-qr{ justify-self: center; }
 }
@@ -41,7 +41,7 @@
 
 .iznosi{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
-@media (max-width: 520px) {
+@media (max-width: 543.98px) {
   .iznosi{ grid-template-columns: 1fr; }
 }
 

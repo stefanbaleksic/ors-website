@@ -20,11 +20,11 @@
 
 .arhiva-lista{ list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; grid-template-columns: 1fr; }
 
-@media (min-width: 620px) {
+@media (min-width: 768px) {
   .arhiva-lista{ grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (min-width: 1000px) {
+@media (min-width: 1012px) {
   .arhiva-lista{ grid-template-columns: repeat(3, 1fr); }
 }
 
@@ -44,7 +44,7 @@
 
 .arhiva-raspored .teme-sve{ margin-bottom: 32px; padding: 20px; background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); }
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .arhiva-raspored .teme-sve{ grid-template-columns: repeat(3, 1fr); }
 }
 

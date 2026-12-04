@@ -1,11 +1,11 @@
 /* Bolesti lista */
 .bolesti-lista{ display: grid; gap: 12px; list-style: none; padding: 0; grid-auto-rows: 1fr; }
 
-@media (min-width: 640px) {
+@media (min-width: 768px) {
   .bolesti-lista{ grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (min-width: 980px) {
+@media (min-width: 1012px) {
   .bolesti-lista{ grid-template-columns: repeat(3, 1fr); }
 }
 

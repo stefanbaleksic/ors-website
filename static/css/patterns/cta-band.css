@@ -11,7 +11,7 @@
 
 .cta-traka .dugmad{ display: flex; gap: 12px; flex-wrap: wrap; }
 
-@media (min-width: 860px) {
+@media (min-width: 768px) {
   .cta-traka{ grid-template-columns: 1.4fr 1fr; align-items: center; padding: 44px 48px; }
   .cta-traka .dugmad{ justify-content: flex-end; }
 }
@@ -32,7 +32,7 @@ html[data-tema="tamna"] .cta-traka{ background: var(--brand-color-primary-emphas
 
 .podrzi-link:hover{ text-decoration: underline; text-underline-offset: 3px; }
 
-@media (min-width: 1180px) {
+@media (min-width: 1280px) {
   html[lang="sr-Cyrl"] .podrzi-link{ font-size: .84rem; }
 }
 

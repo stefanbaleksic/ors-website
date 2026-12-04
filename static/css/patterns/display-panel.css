@@ -43,7 +43,7 @@
 
 .prikaz-dugme .ikona-pristupacnost{ width: 20px; height: 20px; flex: none; }
 
-@media (max-width: 719px) {
+@media (max-width: 767.98px) {
   .prikaz-dugme{ padding: 4px 7px; }
 }
 
@@ -88,7 +88,7 @@
 
 .pr-status{ margin: 0; }
 
-@media (max-width: 480px) {
+@media (max-width: 543.98px) {
   .prikaz-prozor{ border-radius: 0; border-left: 0; }
   .pr-telo, .pr-zaglavlje{ padding-left: 16px; padding-right: 16px; }
 }

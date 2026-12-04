@@ -10,7 +10,7 @@
 /* Ljudi */
 .ljudi{ list-style: none; padding: 0; display: grid; gap: 12px; }
 
-@media (min-width: 640px) {
+@media (min-width: 768px) {
   .ljudi{ grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -27,7 +27,7 @@
 /* ---------- kartice osoba (helperi, grupe) ---------- */
 .osobe{ display: grid; gap: 18px; grid-template-columns: 1fr; margin: 18px 0 8px; }
 
-@media (min-width: 560px) {
+@media (min-width: 544px) {
   .osobe{ grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -81,7 +81,7 @@
 
 .portret img{ display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--border-radius-medium); }
 
-@media (max-width: 520px) {
+@media (max-width: 543.98px) {
   .portret{ float: none; width: 140px; margin: 0 0 14px; }
 }
 
@@ -93,7 +93,7 @@
 
 .zajednica-foto{ display: grid; gap: 16px; margin-top: 32px; }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .zajednica-foto{ grid-template-columns: 1fr 1fr; }
 }
 

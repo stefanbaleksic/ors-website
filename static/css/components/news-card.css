@@ -22,7 +22,7 @@
 
 .vest-siroka{ scroll-margin-top: 90px; }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .vest-siroka{ flex-direction: row; }
   .vest-siroka .vk-slika{ flex: 0 0 300px; aspect-ratio: auto; min-height: 200px; }
 }
@@ -45,7 +45,7 @@
 
 .vest-siroka .vk-telo{ padding: 20px 22px 22px; }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .vest-siroka .vk-telo{ padding: 24px 32px 26px; }
 }
 

@@ -8,6 +8,6 @@
 
 .clanak-nav .noviji{ text-align: right; }
 
-@media (min-width: 720px) {
+@media (min-width: 768px) {
   .clanak-nav{ grid-template-columns: 1fr 1fr; }
 }

@@ -5,15 +5,15 @@
 
 .podnozje .kolone{ display: grid; gap: 28px; }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .podnozje .kolone{ grid-template-columns: repeat(2, 1fr); }
 }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .podnozje .kolone > div:first-child{ grid-column: 1 / -1; max-width: 560px; }
 }
 
-@media (min-width: 1060px) {
+@media (min-width: 1012px) {
   .podnozje .kolone{ grid-template-columns: repeat(3, 1fr); }
 }
 

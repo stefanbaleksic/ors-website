@@ -2,7 +2,7 @@ html[data-tema="tamna"] .ilustracija{ filter: brightness(.88) saturate(.9); }
 
 .ilustracija .il-paneli{ display: grid; gap: 16px; grid-template-columns: 1fr; }
 
-@media (min-width: 560px) {
+@media (min-width: 544px) {
   .ilustracija.il-3 .il-paneli{ grid-template-columns: repeat(3, 1fr); }
 }
 
@@ -12,7 +12,7 @@ html[data-tema="tamna"] .ilustracija{ filter: brightness(.88) saturate(.9); }
 
 .ilustracija .il-raspored{ display: grid; gap: 16px; align-items: center; }
 
-@media (min-width: 560px) {
+@media (min-width: 544px) {
   .ilustracija .il-raspored{ grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 }
 

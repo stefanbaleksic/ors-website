@@ -18,7 +18,7 @@ html[data-tema="tamna"] .koraci > li::before{ background: var(--brand-color-prim
 
 .koraci{ list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; counter-reset: korak; }
 
-@media (min-width: 860px) {
+@media (min-width: 768px) {
   .koraci{ grid-template-columns: repeat(3, 1fr); }
 }
 

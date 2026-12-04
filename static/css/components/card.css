@@ -65,7 +65,7 @@
 
 .istaknuto-tekst .dugmad{ display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .istaknuto-dogadjaj .wrap{ grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; }
 }
 

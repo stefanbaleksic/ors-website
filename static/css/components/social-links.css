@@ -27,6 +27,6 @@
 
 .pratite p{ margin: 0; color: var(--fg-color-muted); }
 
-@media (min-width: 860px) {
+@media (min-width: 768px) {
   .pratite{ grid-template-columns: 1fr auto; }
 }

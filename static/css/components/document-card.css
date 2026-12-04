@@ -17,7 +17,7 @@
 
 .fajlovi-svi li{ margin: 0 0 10px; }
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .fajlovi-svi{ columns: 2; column-gap: 24px; }
   .fajlovi-svi li{ break-inside: avoid; }
 }
@@ -51,7 +51,7 @@
 
 .fajlovi-svi{ display: grid !important; columns: auto !important; grid-template-columns: 1fr; gap: 12px; }
 
-@media (min-width: 760px) {
+@media (min-width: 768px) {
   .fajlovi-svi{ grid-template-columns: 1fr 1fr; }
 }
 
@@ -68,7 +68,7 @@
 /* Kartice brošura po uzoru na vodic-ishrana: 2 kolone, velika slika gore, naslov, opis, dugmad */
 .materijali-kartice{ grid-template-columns: 1fr; gap: 16px; }
 
-@media (min-width: 640px) {
+@media (min-width: 768px) {
   .materijali-kartice{ grid-template-columns: 1fr 1fr; }
 }
 

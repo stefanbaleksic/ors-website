@@ -17,7 +17,7 @@
 
 .dogadjaj .kal{ font-family: var(--font-family-display); font-weight: 800; }
 
-@media (max-width: 759px) {
+@media (max-width: 767.98px) {
   .dogadjaji .dogadjaj{ grid-template-columns: 64px 1fr; gap: 12px; padding: 12px; }
   .dogadjaj .kal .d{ font-size: 1.25rem; }
 }
@@ -43,7 +43,7 @@ html[data-tema="tamna"] .dogadjaj.rezeda .kal{ background: var(--brand-color-sec
 
 .dogadjaj .kada{ margin: 0 0 6px; font-size: .9rem; font-weight: 600; color: var(--fg-color-default); }
 
-@media (max-width: 759px) {
+@media (max-width: 767.98px) {
   .dogadjaj .kal{ width: 64px; height: 64px; padding: 6px 2px; }
   .dogadjaj .kal .d{ font-size: 1.35rem; }
   .dogadjaj .kal .m, .dogadjaj .kal .g{ font-size: .7rem; }

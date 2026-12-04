@@ -10,7 +10,7 @@
 
 .ps-niz img{ display: block; max-width: none; border: 0; border-radius: 0; background: none; opacity: 1; }
 
-@media (max-width: 640px) {
+@media (max-width: 767.98px) {
   .ps-niz{ gap: 44px; padding-right: 44px !important; }
   .ps-niz img{ zoom: .8; }
 }
@@ -151,7 +151,7 @@ html[data-tema="tamna"] .app-privatnost{background:var(--brand-color-secondary-m
 
 .app-poziv-dugmad{display:flex;flex-wrap:wrap;gap:12px}
 
-@media (max-width:900px) {
+@media (max-width: 1011.98px) {
   .app-hero-red{grid-template-columns:1fr;gap:8px}
   .app-hero-tekst{padding-bottom:8px}
   .app-hero-telefoni{padding:8px 0 24px}
@@ -163,7 +163,7 @@ html[data-tema="tamna"] .app-privatnost{background:var(--brand-color-secondary-m
   .app-red-slika img{width:200px}
 }
 
-@media (max-width:600px) {
+@media (max-width: 543.98px) {
   .app-kartice{grid-template-columns:1fr}
   .app-kvacice{grid-template-columns:1fr}
   .app-privatnost-red{flex-direction:column}
@@ -196,7 +196,7 @@ html[data-tema="tamna"] .app-privatnost{background:var(--brand-color-secondary-m
 
 html[data-tema="tamna"] .app-baner-slika .tel-tamna{display:block}
 
-@media (max-width:900px) {
+@media (max-width: 1011.98px) {
   .app-baner-red{grid-template-columns:1fr;gap:8px}
 }
 

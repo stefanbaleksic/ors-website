@@ -46,7 +46,7 @@ html[data-tema="tamna"] .dugme-belo{ background: var(--fg-color-white); color: v
 
 .pod-dugme[aria-expanded="true"] svg{ rotate: 180deg; }
 
-@media (min-width: 1180px) {
+@media (min-width: 1280px) {
   .pod-dugme svg{ width: 16px; height: 16px; }
 }
 
