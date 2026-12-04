@@ -1026,16 +1026,20 @@ _MK_BR = iter(range(1, 100000))
 _BROSURE_OPISI = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "src", "podaci", "brosure-opisi.json"), encoding="utf-8"))
 
 
+_CIR_LAT_NASLOVNE = {'а': 'a', 'б': 'b', 'в': 'v', 'г': 'g', 'д': 'd', 'ђ': 'dj', 'е': 'e', 'ж': 'z', 'з': 'z', 'и': 'i', 'ј': 'j', 'к': 'k', 'л': 'l', 'љ': 'lj', 'м': 'm', 'н': 'n', 'њ': 'nj', 'о': 'o', 'п': 'p', 'р': 'r', 'с': 's', 'т': 't', 'ћ': 'c', 'у': 'u', 'ф': 'f', 'х': 'h', 'ц': 'c', 'ч': 'c', 'џ': 'dz', 'ш': 's', 'А': 'A', 'Б': 'B', 'В': 'V', 'Г': 'G', 'Д': 'D', 'Ђ': 'Dj', 'Е': 'E', 'Ж': 'Z', 'З': 'Z', 'И': 'I', 'Ј': 'J', 'К': 'K', 'Л': 'L', 'Љ': 'Lj', 'М': 'M', 'Н': 'N', 'Њ': 'Nj', 'О': 'O', 'П': 'P', 'Р': 'R', 'С': 'S', 'Т': 'T', 'Ћ': 'C', 'У': 'U', 'Ф': 'F', 'Х': 'H', 'Ц': 'C', 'Ч': 'C', 'Џ': 'Dz', 'Ш': 'S'}
+
+
 def ime_naslovne(pdf):
     """Ime sličice prve strane brošure (isto kao u alati/brosure-naslovne.py)."""
     import unicodedata
     n = unquote(re.sub(r"[?#].*$", "", pdf).rstrip("}").split("/")[-1])
+    n = ''.join(_CIR_LAT_NASLOVNE.get(c, c) for c in n)  # ćirilična imena fajlova
     n = unicodedata.normalize("NFKD", os.path.splitext(n)[0]).replace("đ", "dj").replace("Đ", "Dj")
     n = "".join(c for c in n if not unicodedata.combining(c)).lower()
     return re.sub(r"[^a-z0-9]+", "-", n).strip("-")
 
 
-def kartica_materijala(naslov, pdf=None, strana=None, kompaktno=False):
+def kartica_materijala(naslov, pdf=None, strana=None, kompaktno=False, tip="PDF"):
     hid = "mk-%d" % next(_MK_BR)
     slika = ""
     if pdf:
@@ -1046,13 +1050,13 @@ def kartica_materijala(naslov, pdf=None, strana=None, kompaktno=False):
             slika = ('<span class="mk-slika"><img src="{{ROOT}}static/img/brosure/%s.webp" alt="" width="%d" height="%d" loading="lazy" decoding="async"></span>'
                      % (ime_naslovne(pdf), w, h))
     if not slika:
-        slika = '<span class="mk-slika mk-bez-slike" aria-hidden="true">PDF</span>'
+        slika = '<span class="mk-slika mk-bez-slike" aria-hidden="true">%s</span>' % tip
     opis = "" if kompaktno else _BROSURE_OPISI.get(ime_naslovne(pdf), "") if pdf else ""
     akcije = []
     if strana:
         akcije.append('<a class="dugme dugme-mali" href="%s" aria-describedby="%s">Čitajte na sajtu</a>' % (strana, hid))
     if pdf:
-        akcije.append('<a class="dugme dugme-obrub dugme-mali" href="%s" aria-describedby="%s">%s</a>' % (pdf, hid, "PDF" if strana else "Preuzmite PDF"))
+        akcije.append('<a class="dugme dugme-obrub dugme-mali" href="%s" aria-describedby="%s">%s</a>' % (pdf, hid, tip if strana else "Preuzmite " + tip))
     return ('<li class="mk%s">%s<div class="mk-telo"><h3 class="mk-naslov" id="%s">%s</h3>%s<p class="mk-akcije">%s</p></div></li>'
             % (" mk-kompaktno" if kompaktno else "", slika, hid, naslov, ('<p class="mk-opis">%s</p>' % opis) if opis else "", "".join(akcije)))
 
@@ -2496,15 +2500,19 @@ def lista_fajlova(fajlovi):
     grupe = {}
     for n, f in sorted(lista, key=lambda x: x[0].lower()):
         ext = (os.path.splitext(unquote(f["put"]))[1][1:] or "fajl").upper()
-        li = '<li><a href="%s" title="%s"><span class="tip">%s</span><span class="fajl-naslov">%s</span></a></li>' % (fajl(f["put"]), html.escape(n), html.escape(ext), html.escape(n))
-        grupe.setdefault(grupa_fajla(n, ext), []).append(li)
+        gid = grupa_fajla(n, ext)
+        if gid == "udruzenje":   # dokumenti o udruženju ostaju lista linkova, bez naslovnica
+            li = '<li><a href="%s" title="%s"><span class="tip">%s</span><span class="fajl-naslov">%s</span></a></li>' % (fajl(f["put"]), html.escape(n), html.escape(ext), html.escape(n))
+        else:   # kartica sa sličicom prve strane (alati/dokumenti-naslovne.py)
+            li = kartica_materijala(html.escape(n), pdf=fajl(f["put"]), tip=html.escape(ext))
+        grupe.setdefault(gid, []).append(li)
     delovi = ""
     for i, (gid, gnaslov) in enumerate(GRUPE_FAJLOVA):
         if gid not in grupe:
             continue
         otv = " open data-otvoreno" if not delovi else ""
         delovi += ('<details class="arhiva-godina fajlovi-grupa" id="dok-%s"%s><summary><span class="ag-god">%s</span><span class="ag-broj">%d</span></summary>'
-                   '<ul class="fajlovi fajlovi-svi">%s</ul></details>') % (gid, otv, gnaslov, len(grupe[gid]), "".join(grupe[gid]))
+                   '<ul class="%s">%s</ul></details>') % (gid, otv, gnaslov, len(grupe[gid]), "fajlovi fajlovi-svi" if gid == "udruzenje" else "materijali-kartice fajlovi-kartice", "".join(grupe[gid]))
     return ('<div class="pretraga pretraga-fajlovi"><label for="trazi-fajl">Pretražite %d dokumenata</label><input id="trazi-fajl" type="search" data-pretraga="fajlovi" placeholder="npr. biološki lekovi, banja, ishrana" autocomplete="off">'
             '<p class="pretraga-nema" hidden>Nema dokumenata za ovu pretragu.</p></div>%s') % (len(lista), delovi)
 

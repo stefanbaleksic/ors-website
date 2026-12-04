@@ -247,7 +247,7 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
     var fTema = okvir && okvir.querySelector('[data-filter-tema]');
     var fGod = okvir && okvir.querySelector('[data-filter-godina]');
     var koren = polje.closest('main') || document;
-    var stavke = Array.prototype.slice.call(koren.querySelectorAll(fajlovi ? '.fajlovi-svi li' : '.arhiva-lista > li'));
+    var stavke = Array.prototype.slice.call(koren.querySelectorAll(fajlovi ? '.fajlovi-svi > li, .fajlovi-kartice > li' : '.arhiva-lista > li'));
     var tekst = stavke.map(function (li) { return normalizuj(li.textContent); });
     /* Arhiva: traži i u celom tekstu vesti (indeks se učitava pri prvom kucanju) */
     var punTekst = null;
@@ -265,7 +265,7 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
       }, { once: true });
     }
     var godine = Array.prototype.slice.call(koren.querySelectorAll('details.arhiva-godina'));
-    var listaLi = fajlovi ? '.fajlovi-svi > li:not([hidden])' : '.arhiva-lista > li:not([hidden])';
+    var listaLi = fajlovi ? '.fajlovi-svi > li:not([hidden]), .fajlovi-kartice > li:not([hidden])' : '.arhiva-lista > li:not([hidden])';
     var tajmer;
     function primeni() {
       var reci = normalizuj(polje.value).trim().split(' ').filter(Boolean);
