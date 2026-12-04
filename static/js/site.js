@@ -65,7 +65,7 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
     disleksija: ['disleksija', 'ors-disleksija'], kontrast: ['visok-kontrast', 'ors-kontrast'],
     razmak: ['razmak', 'ors-razmak'], levo: ['levo', 'ors-levo'], linkovi: ['istaknuti-linkovi', 'ors-linkovi'],
     mirno: ['mirno', 'ors-mirno'], kursor: ['veliki-kursor', 'ors-kursor'],
-    lenjir: ['lenjir-ukljucen', 'ors-lenjir'], slike: ['bez-slika', 'ors-slike']
+    lenjir: ['lenjir-ukljucen', 'ors-lenjir'], slike: ['bez-slika', 'ors-slike'], citanje: ['rezim-citanja', 'ors-citanje']
   };
   var prozorP = document.getElementById('prikaz-prozor'), lenjirEl = null;
   function dugmeOpcije(ime) { return prozorP ? prozorP.querySelector('[data-opcija="' + ime + '"]') : null; }
@@ -74,7 +74,36 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
     html.classList.toggle(OPCIJE[ime][0], da); oznaciDugme(ime, da);
     if (pamti) sacuvaj(OPCIJE[ime][1], da ? '1' : '0');
     if (ime === 'lenjir') lenjir(da);
+    if (ime === 'citanje') document.querySelectorAll('[data-citanje-dugme]').forEach(function (b) { b.setAttribute('aria-pressed', da ? 'true' : 'false'); });
   }
+  /* Režim čitanja: dugme pored „Čitaj naglas“ i dugme za izlaz u gornjoj traci */
+  document.querySelectorAll('[data-citanje-dugme]').forEach(function (b) {
+    b.hidden = false;
+    b.setAttribute('aria-pressed', html.classList.contains('rezim-citanja') ? 'true' : 'false');
+    b.addEventListener('click', function () { postaviOpciju('citanje', !html.classList.contains('rezim-citanja'), true); });
+  });
+  document.querySelectorAll('[data-citanje-izlaz]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      postaviOpciju('citanje', false, true);
+      var g = document.getElementById('sadrzaj'); if (g) { g.setAttribute('tabindex', '-1'); g.focus(); }
+    });
+  });
+  /* Režimi vida: jedan filter boja za celu stranicu */
+  var VIDOVI = ['sivo', 'prigusene', 'tople', 'jace', 'crveno-zelena', 'plavo-zuta'];
+  function postaviVid(v, pamti) {
+    if (VIDOVI.indexOf(v) < 0) v = '';
+    VIDOVI.forEach(function (x) { html.classList.toggle('vid-' + x, x === v); });
+    if (prozorP) prozorP.querySelectorAll('[data-vid]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-vid') === v ? 'true' : 'false'); });
+    if (pamti) { if (v) sacuvaj('ors-vid', v); else try { localStorage.removeItem('ors-vid'); } catch (x) {} }
+  }
+  postaviVid(procitaj('ors-vid') || '', false);
+  /* Prijava problema: mejl sa adresom stranice */
+  document.querySelectorAll('[data-prijava]').forEach(function (a) {
+    var en = html.lang === 'en', cir = html.lang === 'sr-Cyrl';
+    var tema = en ? 'Accessibility problem on the ORS website' : cir ? 'Проблем са приступачношћу сајта' : 'Problem sa pristupačnošću sajta';
+    var telo = (en ? 'Page: ' : cir ? 'Страница: ' : 'Stranica: ') + location.href + '\n\n' + (en ? 'What I cannot read or use:' : cir ? 'Шта не могу да прочитам или користим:' : 'Šta ne mogu da pročitam ili koristim:') + '\n';
+    a.href = 'mailto:udruzenje@ors.rs?subject=' + encodeURIComponent(tema) + '&body=' + encodeURIComponent(telo);
+  });
   /* sistemsko „smanji pokrete“ važi dok posetilac sam ne izabere */
   var mqPokret = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
   Object.keys(OPCIJE).forEach(function (ime) {
@@ -138,13 +167,14 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
       var b = e.target.closest('button'); if (!b) return;
       if (b.hasAttribute('data-zatvori')) prozorP.close();
       else if (b.hasAttribute('data-velicina')) postaviVelicinu(+b.getAttribute('data-velicina'), true);
+      else if (b.hasAttribute('data-vid')) postaviVid(b.getAttribute('data-vid'), true);
       else if (b.getAttribute('data-opcija') === 'tema') { var t = html.getAttribute('data-tema') !== 'tamna'; postaviTemu(t); sacuvaj('ors-tema', t ? 'tamna' : 'svetla'); }
       else if (b.hasAttribute('data-opcija')) { var ime = b.getAttribute('data-opcija'); postaviOpciju(ime, b.getAttribute('aria-pressed') !== 'true', true); }
       else if (b.classList.contains('pr-vrati')) {
         Object.keys(OPCIJE).forEach(function (ime) { postaviOpciju(ime, false, false); try { localStorage.removeItem(OPCIJE[ime][1]); } catch (x) {} });
         if (mqPokret && mqPokret.matches) oznaciDugme('mirno', true);
         try { localStorage.removeItem('ors-velicina'); localStorage.removeItem('ors-veci-tekst'); localStorage.removeItem('ors-tema'); } catch (x) {}
-        postaviVelicinu(0, false); postaviTemu(!!(mq && mq.matches));
+        postaviVelicinu(0, false); postaviTemu(!!(mq && mq.matches)); postaviVid('', true);
         if (statusP && porukaP) { statusP.textContent = ''; setTimeout(function () { statusP.textContent = porukaP.textContent; }, 50); }
       }
     });
