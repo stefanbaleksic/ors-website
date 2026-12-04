@@ -1,0 +1,78 @@
+{
+  "naslov": "Metotreksat: primena injekcijom",
+  "meni": "bolesti",
+  "opis": "Kako se metotreksat u injekcijama propisuje i daje na teret osiguranja, u domu zdravlja ili kod kuće, i kome se obratiti.",
+  "uvod": "Tekst dokumenta o parenteralnoj primeni metotreksata, prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 4. 12. 2026: tekst preuzet iz PDF-a (deo OCR-om), čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:files/MTX-parenteralna-primena.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Injekcije metotreksata u domu zdravlja",
+      "nivo": "2",
+      "id": "dom-zdravlja",
+      "u_sadrzaju": "Injekcije metotreksata u domu zdravlja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Metotreksat je lek koji se nalazi na važećoj Listi lekova koji se propisuju i izdaju na teret sredstava obaveznog zdravstvenog osiguranja, i to:</p>\n<ul>\n<li>metotreksat kao METOJECT u tri jačine, METHOTREXAT EBEWE u pet jačina, REMIANZA u pet jačina i METHOTREXATE PFIZER u dve jačine leka, na B listi, bez posebnih ograničenja (u smislu indikacije i bez napomene u propisivanju).</li>\n</ul>\n<p>Imajući u vidu da se lek metotreksat nalazi na B Listi lekova koji se propisuju i izdaju na teret sredstava obaveznog zdravstvenog osiguranja (lekovi koji se primenjuju u toku ambulantnog odnosno bolničkog lečenja u zdravstvenim ustanovama), utvrđeni su kao pravo iz obaveznog zdravstvenog osiguranja i kao takvi se mogu primenjivati i u toku ambulantnog lečenja u zdravstvenim ustanovama, tj. njihova primena nije uslovljena bolničkim lečenjem ili primenom u bolničkim uslovima.</p>\n<p>Pravo na lekove i medicinska sredstva definisano je Zakonom o zdravstvenom osiguranju, važećim Pravilnikom o načinu i postupku ostvarivanja prava iz obaveznog zdravstvenog osiguranja (čl. 71–79) i važećim Pravilnikom o sadržaju i obimu prava na zdravstvenu zaštitu iz obaveznog zdravstvenog osiguranja i o participaciji za 2017. godinu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta treba da uradite",
+      "nivo": "2",
+      "id": "postupak",
+      "u_sadrzaju": "Šta treba da uradite"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pacijenti kojima je reumatolog zbog želudačno-crevne nepodnošljivosti tableta metotreksata u izveštaju predložio parenteralnu primenu metotreksata (intramuskularna ili potkožna primena) treba da se obrate izabranom lekaru opšte medicine u domu zdravlja ili izabranom pedijatru u domu zdravlja (ako se radi o deci), koji treba predložene injekcije metotreksata da napiše na nalog. Pacijent sa nalogom odlazi kod medicinske sestre koja radi u intervenciji i ona je dužna da odmah trebuje injekcije metotreksata za tog pacijenta kako je na nalogu napisano.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Ako ne možete da ostvarite ovo pravo",
+      "nivo": "2",
+      "id": "prigovor",
+      "u_sadrzaju": "Ako ne možete da ostvarite ovo pravo"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U slučaju nemogućnosti ostvarivanja ovog prava na nivou doma zdravlja, osigurano lice se može obratiti zaštitniku prava osiguranih lica, a prijave i žalbe u vezi sa ostvarivanjem prava iz obaveznog zdravstvenog osiguranja osigurana lica mogu dostaviti i Sektoru za kontrolu RFZO putem e-pošte prijave.osiguranika@rfzo.rs, faksa 011/2053-885 ili SMS poruke na broj telefona 064/852-2653.</p>\n<p>Prim. dr Mirjana Lapčević, specijalista opšte medicine, predsednica Republičke stručne komisije za primarnu zdravstvenu zaštitu, predsednica Udruženja obolelih od reumatskih bolesti Srbije (ORS)</p>\n<p>Prof. dr Nemanja Damjanov, specijalista internista reumatolog, predsednik Republičke stručne komisije za reumatologiju, direktor Instituta za reumatologiju</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/MTX-parenteralna-primena.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa slikama i ilustracijama.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-metotreksat.html\">Metotreksat: brošura</a></p>\n<p><a href=\"vodic-hemijski-lekovi.html\">Hemijski lekovi koji menjaju tok RA</a></p>"
+    }
+  ]
+}

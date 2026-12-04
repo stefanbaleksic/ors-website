@@ -1,0 +1,389 @@
+{
+  "naslov": "Imunizacija imunokompromitovanih pacijenata",
+  "meni": "bolesti",
+  "opis": "Tekst brošure o vakcinaciji osoba sa oslabljenim imunitetom, nastale u vreme pandemije kovida 19: vakcine, terapija i najčešća pitanja.",
+  "uvod": "Tekst brošure „Imunizacija imunokompromitovanih pacijenata“ (ORS, Zajedno za novi život i LIPA), prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 4. 12. 2026: tekst preuzet iz PDF-a (deo OCR-om), čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Brošura je nastala u vreme pandemije kovida 19. Preporuke o vakcinama proverite sa svojim lekarom. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:brosure/Iunizacija%20imunokompromitovanih%20pacijenata%20final.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "O brošuri",
+      "nivo": "2",
+      "id": "o-brosuri",
+      "u_sadrzaju": "O brošuri"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ova brošura je namenjena posebno osetljivim grupama pacijenata koje imaju oslabljen imunitet, imunokompromitovanim pacijentima</p>\n<p>Želimo da vam predstavimo novu formu brošure koja će pomoći pacijentima i njihovim porodicama da lakše prebrode sve poteškoće koje mogu nastati kao posledica zaražavanja SARS-CoV-2 virusom.</p>\n<p>Ona predstavlja rezultat dugogodišnjeg rada i napora udruženja pacijenata, koja okupljaju ove pacijente: Udruženje obolelih od reumatskih bolesti Srbije - ORS, Udruženje transplantiranih i onih koji čekaju transplantaciju organa - Zajedno za novi život i Udruženje obolelih od limfoma, HLL i MPN - LIPA.</p>\n<p>Svrha ove brošure je pokušaj da edukujemo pacijente o tome koje su terapijske opcije dostupne kada govorimo o prevenciji i zaštiti protiv virusa, kao i da odgovorimo na najčešća pitanja koja ovi pacijenti imaju kada govorimo o virusu i zaštiti protiv njega. Verujemo da će vam saveti i preporuke navedeni u ovoj brošuri u tome i pomoći.</p>\n<p>Želimo da se zahvalimo svima koji su uzeli učešće u stvaranju ove brošure zbog iskazane vizije, kreativnosti, upornosti, nesebične podrške i stručnih saveta koje su nam dali u toku izrade i pisanja brošure.</p>\n<p>Već tri godine živimo sa virusom SARS-CoV-2 i dobar deo populacije je već stekao zaštitu. Međutim, posebno osetljive grupe pacijenata, imunokompromitovane i imunosuprimirane osobe, koji čine 3% svetske populacije, su i dalje u znatno većem riziku od zaražavanja zbog slabijeg odgovora na imunizaciju vakcinacijom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Uvod",
+      "nivo": "2",
+      "id": "uvod",
+      "u_sadrzaju": "Uvod"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Imunokompromitovani pacijenti su posebno osetljive grupe pacijenata koje imaju oslabljen imunitet. To su pacijenti u procesu aktivne hemioterapije, hematoonkološki bolesnici, pacijenti na dijalizi i sa hroničnom bubrežnom bolešću, pacijenti koji primaju imunosupresivnu terapiju, oni koji imaju primarne imunodeficijencije, transplantirani pacijenti, kao i oboleli od hroničnih artritisa (HA) i sistemske bolesti vezivnog tkiva (SBVT) sa aktivnom bolešću, ili na terapiji visokim/pulsnim dozama glukokortikoida, ili na terapiji rituximabom – koji su, u odnosu na opštu populaciju ranjiviji.</p>\n<p>Statistike pokazuju da više od 40% hospitalizovanih s probojnim infekcijama i nakon vakcinacije čine, upravo, imunokompromitovani pacijenti. Ove posebno osetljive grupe pacijenata u pandemiji su dodatno ugrožene, zato što zaraza virusom i razvoj težeg oblika bolesti ujedno menja tok lečenja primarne bolesti, zahtevajući prilagođenje plana lečenja novim situacijama i, vrlo često, odlaganju lečenja. Na žalost, za imunokompromitovane pacijente pandemija se još uvek nije završila. U tri godine pandemije, većina populacije se vratila na staru normalnost, a upravo je popuštanje mera i opuštenost u socijalnim kontaktima za imunokompromitovane osobe donelo značajan rizik, jer što je ostatak društva opušteniji, to imunokompromitovani pacijenti i njihovi lekari moraju biti oprezniji.</p>\n<p>Virus je i dalje u populaciji, i dok je za zdrave osobe, ukoliko su vakcinisani i/ili preležali virus, ova bolest sada ne toliko ozbiljna, za bolesnike s teško oštećenim imunitetom, to je i dalje vrlo opasna bolest. U cilju maksimalne moguće zaštite zdravlja imunokompromitovanih pacijenata, svi zajedno se moramo zalagati za dostupnost novih mogućnosti prevencije i lečenja terapijama koje pružaju dugotrajnu zaštitu, kako bi im pružili adekvatnu zaštitu od zaraze i koegzistencije sa virusom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Imunokompromitovani pacijenti",
+      "nivo": "2",
+      "id": "imunokompromitovani-pacijenti",
+      "u_sadrzaju": "Imunokompromitovani pacijenti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Iako su dostupne visoko efikasne vakcine protiv COVID-19 virusa, imunokompromitovani pacijenti su u riziku od neadekvatnog odgovora na vakcinu, te ne reaguju kao ostatak populacije sa normalnim imunitetom. Ovi pacijenti su u većem riziku od zaraze SARS-CoV-2 virusom, hospitalizacije zbog infekcije, lečenja na intenzivnoj nezi i bolničke smrtnosti, te su pod većim rizikom od širenja infekcije na ostale članove porodica. Ove osobe su takođe u povišenom riziku od razvijanja teškog oblika infekcije SARS-CoV-2 virusom, pre svega hematoonkološki i transplantirani pacijenti, kao i oboleli od hronični artritisi (HA) i sistemske bolesti vezivnog tkiva (SBVT) sa aktivnom bolešću, ili na terapiji visokim/pulsnim dozama glukokortikoida, ili na terapiji rituximabom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako da znam da li spadam u imunokompromitovane osobe?",
+      "nivo": "3",
+      "id": "kako-da-znam-da-li-spadam-u-imunokomprom"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Imunokompromitovane osobe su one koje:</p>\n<ul>\n<li>imaju umerenu ili tešku primarnu imunodeficijenciju;</li>\n<li>su u aktivnom procesu lečenja za solidne tumore i hematološke malignitete;</li>\n<li>Imali transplantaciju organa ili primate imunosupresivnu terapiju</li>\n<li>Imate uznapredovalu ili nelečenu HIV infekciju</li>\n<li>Na aktivnom lečenju sa visokim dozama kortikosteroida ili drugih imunosupresivnih lekova, koji mogu da oslabe vaš imuni sistem</li>\n<li>Imali transplantaciju matičnih ćelija pre manje od dve godine</li>\n</ul>\n<p>Treba istaći da su hematoonkološki pacijenti jedna od najugroženijih grupa pacijenata u pandemiji izazvanoj SARS-CoV-2 virusom, obzirom da je njihov nivo aktivacije imunološkog sistema protiv raznih uzročnika na vrlo niskom nivou.</p>\n<p>Pokazalo se da kod ovih pacijenata imunološki sistem vrlo slabo reaguje na vakcinu koja je izbor broj jedan kada govorimo o zaštiti protiv COVID-19 infekcije i ne stvara se dovoljan nivo antitela koji može da se odupre infekciji.</p>\n<p>Takodje, pokazano je kako u literaturi, a tako i kod nas na klinikama da je tokom pandemije svaki treći pacijent, koji je pored svoje osnovne bolesti dobio i COVID-19 infekciju, završio sa letalnim ishodom ili zbog virusa ili zbog komplikacija svoje bolesti.</p>\n<p>Treba istaći da je adekvatna zaštita ovakvih pacijenata vrlo važna zato što hematološki pacijenti slabije reaguju na vakcinu protiv SARS-CoV-2 virusa. Skoro polovina njih ne stvori adekvatan nivo antitela nakon vakcinacije koji im obzbedjuje zaštitu protiv COVID-19 infekcije.</p>\n<p>Pored vakcinacije koja je vrlo značajna i na prvom mestu kada govorimo o prevenciji stanovništva protiv virusa, profilaksa lekom monoklonskim antitelima koji predstavljaju pasivan oblik imunizacije (davanje leka koji sadrži već stvorena antitela) kod ove ugrožene skupine je od vitalnog značaja.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Reč struke",
+      "nivo": "2",
+      "id": "rec-struke",
+      "u_sadrzaju": "Reč struke"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Hematolog",
+      "nivo": "3",
+      "id": "hematolog"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Aktivna i pasivna imunizacija su od posebne važnosti za Imunokompromitovane osobe jer je njihov imunski sistem oslabljen te su podložniji težim oblicima COVID-19.</p>\n<p>Aktivna imunizacija, tj. vakcinacija, je efikasniji vid imunizacije i oslanja se na imunski sistem imunokompromitovanog pacijenta, pa mogućnost primene zavisi od faze lečenja pacijenta. Zato postoji i pasivna imunizacija, koja se ne oslanja na imunski sistem pacijenta već se sastoji od preformiranih antitela koja su usmerena protiv virusa SARS-CoV-2, ali je njen efekat kraći i postoji dok se antitela ne izgube iz organizma. Ordinirajući lekar bi trebalo da posavetuje pacijenta u kom trenutku lečenja je adekvatnija primena aktivne ili pasivne imunizacije.</p>\n<p>dr Andrej Pešić</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Gastroenterohepatolog",
+      "nivo": "3",
+      "id": "gastroenterohepatolog"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U početku pandemije, vladala je velika bojazan kako će se infekcija COVID-19 odraziti na transplantirane pacijente i pacijente na listama čekanja za transplantaciju organa.</p>\n<p>Shodno tome, u većini zemalja je obustavljen transplantacioni program. Vremenom je ustanovljeno, da pacijenti kod kojih je prošlo više od tri meseca nakon transplantacije i koji uzimaju imunosupresive iz grupe calcineurinskih inhibitora (CNI) tacrolimus ili ciklosporin, ne razvijaju teže kliničke slike prilikom infekcije COVID-19. Naime, CNI sprečavaju sintezu interleukina, proinflamatornih citokina, čime prekidaju začarni krug pokrenut virusom i sprečavaju nastanak sistemske inflamacije i/ili citokinske oluje. I svi naši pacijenti, imali su blažu kliničku sliku, u večini slučajeva bez upale pluća. Navedene činjenica, ni u kom slučaju ne opovrgavaju apsolutnu potrebu za vakcinacijom protiv COVID-19.</p>\n<p>Prof. dr Đorđe Ćulafić</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Reumatolog: imunizacija bolesnika sa hroničnim artritisima i sistemskim bolestima vezivnog tkiva protiv SARS-CoV-2",
+      "nivo": "3",
+      "id": "reumatolog-imunizacija-bolesnika-sa-hron"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Hronični artritisi (HA) i sistemske bolesti vezivnog tkiva (SBVT) su u patogenetskom smislu autoimune bolesti. Zbog poremećaja imunog odgovora, ali i imunosupresivne terapije koja se primenjuje u lečenju, osobe koje boluju od ovih bolesti su skloni infekcijama, uključujući infekciju SARS-CoV-2. Zbog toga se svim bolesnicima sa HA i SBVT preporučuje aktivna, a u slučajevima kada je to neophodno i pasivna imunizacija protiv SARS-CoV-2.</p>\n<p>Uočeno je da aktivna imunizacija (vakcinacija) protiv Kovida može kod nekih bolesnika (oko 10%) da dovede do prolaznog pogoršanja bolesti, zbog podsticanja imunskog odgovora. Zbog toga se aktivna imunizacija (vakcinacija) ne preporučuje dok bolest nije dobro kontrolisana, tj. dok je aktivna. Imunosupresivni lekovi i glukokortikoidi mogu da smanje odgovor bolesnika na primenjenu vakcinu, kako u smislu jačine tako i trajanja imunskog odgovora.</p>\n<p>Ipak ovi bolesnici treba da se vakcinišu, jer je bolje imati bilo kakvu, nego nikakvu otpornost. Posebno treba biti obazriv kod bolesnika na terapiji rituximabom, koji deluje tako što dovodi do deplecije B-limfocita.</p>\n<p>Vakcinaciju treba sprovesti pre započinjanja terapije ovim lekom ili neposredno pred naredni ciklus. Kod bolesnika kod kojih se ne preporučuje aktivna imunizacija protiv SARS-CoV-2, a to su bolesnici sa aktivnom bolešću, ili na terapiji visokim/pulsnim dozama glukokortikoida, ili na terapiji rituximabom, preporučuje se primena pasivne imunizacije monoklonskim antitelima.</p>\n<p>Doc. dr Predrag Ostojić - reumatolog predsednik Udruženja reumatologa Srbije</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Podrška imunokompromitovanim pacijentima",
+      "nivo": "2",
+      "id": "podrska-imunokompromitovanim-pacijentima",
+      "u_sadrzaju": "Podrška imunokompromitovanim pacijentima"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Udruženje obolelih od reumatskih bolesti Republike Srbije (ORS)",
+      "nivo": "3",
+      "id": "udruzenje-obolelih-od-reumatskih-bolesti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Udruženje tokom pandemije COVID-19 obaveštavalo je obolele od reumatskih bolesti putem sajta www.ors.rs i društvenih mreža o preporukama Kriznog štaba, Udruženja reumatologa Srbije, Evropske alijanse za borbu protiv reumatizma (EULAR) i Američkog koledža za reumatologiju (ACR). U poređenju sa opštom populacijom za sve pacijente sa Hroničnim artritisima (HA) i sistemskim bolestima vezivnog tkiva (SBVT) važi:</p>\n<ul>\n<li>imaju veći rizik od komplikovanih virusnih infekcija,</li>\n<li>starost i pol dodatno povećavaju rizik od hospitalnog lečenja COVID-19,</li>\n<li>Imaju lošije ishode povezane sa COVID-19,</li>\n<li>različiti faktori rizika koji se odnose na samu bolest ili primenjenu terapiju, mogu pojedine pacijente svrstati u kategoriju bolesnika s većim rizikom od COVID-19, zbog čega im treba dati prioritet za vakcinaciju,</li>\n<li>osim poznatih alergija na komponente vakcine, nema dodatnih kontraindikacija za vakcinaciju protiv COVID-19,</li>\n<li>očekivani odgovor na vakcinaciju protiv COVID-19 za mnoge pacijent sa HA i SBVT koji se leče imunomodulatornom sistemskom terapijom će verovatno biti smanjen (jačina odgovora i trajanje).</li>\n</ul>\n<p>U online istraživanju ORS-a novembra 2022. godine anketu je popunilo 176 (70,6% Ž) obolelih od HA i SBVT.</p>\n<p>Da koriste kortikosteroide izjavilo je 29% anketiranih, 16% imunosupresivnu terapiju, 73,3% sintetičke lekove koji menjaju tok bolesti (sDMARD), 60% koristi biološke lekove koji menjaju tok bolesti (bDMARD), 44,3% uz bDMARD koristi MTX. Kovid je preležalo 67% anketiranih, 31,6% dva puta. Blag oblik imalo je 53,8%, a težak 7,7%. Bolnički je lečeno 16,8%. Protiv COVID-19 vakcinisano je 69,4%, tri doze vakcine primilo je 54,1%, a o pasivnoj imunizaciji informisano je 37,1% anketiranih.</p>\n<p><strong>Problemi sa kojima su se oboleli od HA i SBVT susretali tokom pandemije COVID-19 (broj odgovora):</strong></p>\n<ul>\n<li>nedostupnost izabranog lekara opšte medicine (ILOM) da mi zakaže pregled kod reumatologa: 22</li>\n<li>nedostupnost mog reumatologa kada dođe do pogoršanja mog artritisa: 45</li>\n<li>ILOM ne može da pronađe termin kod reumatologa: 42</li>\n<li>referentni centar za lečenje artritisa privremeno je pretvoren u kovid bolnicu: 56</li>\n<li>nedostupnost reumatologa kod koga se već duže lečim za kontrolne preglede (nije na svom radnom mestu): 33</li>\n<li>drugi razlozi: 40</li>\n</ul>\n<p>U svim referentnim centrima za biološku terapiju (Institut za reumatologiju u Beogradu, Institut Niška Banja, KC Kragujevac, KC Vojvodine, Jodna Banja u Novom Sadu) radili su HELPERI (pomoćnici pacijentima). Od 176 anketiranih, svaki četvrti koristio je usluge HELPER-a, a svaki peti je koristio Online savetovalište za obolele od artritisa.</p>\n<p>ORS je osnovan 2007. godine u Beogradu, broji 2521 člana. Od 2009. godine ORS je član EULAR-a, član AGORA-e (Platforma organizacija obolelih od reumatskih bolesti Južne Evrope) 2012. godine. ORS je član Svetske alijanse pacijenata (WHO) i Globalne RA mreže. ORS ima Centralnu kancelariju u Beogradu, podružnice u Niškoj Banji, Novom Sadu, Kragujevcu, Užicu. Naša misija je pomoć obolelima od reumatskih bolesti i borba za bolju dostupnost inovativne terapije kroz saradnju sa reumatolozima i državnim institucijama u Srbiji. Edukujemo članove ORS-a o značaju prevencije, rane dijagnoze, samokontrole i samopomoći. Uradili smo više nacionalnih i međunarodnih projekata, 2019. godine za projekat „Ne odlaži - Uoči rano“ dobili smo u Pragu prvu nagradu EULAR-a. Od 2013. godine organizujemo zajednički kongres sa Udruženjem reumatologa Srbije (UReS).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Udruženje obolelih od limfoma i hronične limfocitne leukemije LIPA",
+      "nivo": "3",
+      "id": "udruzenje-obolelih-od-limfoma-i-hronicne"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Živeti sa limfomom i HLL je vrlo teško i znači suočavanje sa mnogim problemima i izazovima.</p>\n<p>COVID-19 je dodao još jedan sloj anksioznosti, straha i nesigurnosti kod pacijenata i njihovih članova porodica.</p>\n<p>Zato je Udruženje obolelih od limfoma i hronične limfocitne leukemije LIPA svojim pacijentima u toku pandemije svakodnevno pružalo relevantne informacije putem sajta www.lipa.org.rs, blisko sarađivalo sa strukovnim Udruženjem Srpskom limfomskom grupom i srodnim udruženjima pacijenata u Evropi i svetu.</p>\n<p>Prateći uputstva i mišljenja naših hematologa među prvima smo našim pacijentima obezbedili vodiče koji se tiču aktivne imunizacije, vršeći stalnu edukaciju naših pacijenata o merama i pravilima koja bi trebalo poštovati kako bi imali adekvatnu zaštitu.</p>\n<p>LIPA je osnovana 2006. godine u Beogradu. Od male grupe za podršku pacijentima, prerasli smo u veliko, nacionalno Udruženje, koje ima preko 1500 članova. Radimo svakodnevno na pružanju podrške našim pacijentima, edukaciji, borbi za bolju dostupnost terapija kroz saradnju sa relevantnim činiocima zdravstvenog sistema u Srbiji. Naš rad je prepoznat i na svetskom nivou.</p>\n<p>LIPA je 2021. godine dobila nagradu Karen Van Rassel Leadership Award, kao najbolje Udruženje obolelih od limfoma i HLL na svetu. Više informacija o našem radu i aktivnostima možete pronaći na www.lipa.org.rs.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Udruženje „Zajedno za novi život“",
+      "nivo": "3",
+      "id": "udruzenje-zajedno-za-novi-zivot"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U imunokompromitovanu grupu pacijenata spadaju pacijenti na dijalizi, pacijenti na listama čekanja za transplantaciju bubrega, jetre, pankreasa, pluća i srca, i transplantirani pacijenti.</p>\n<p>Preživljavanje transplantiranih pacijenata i grafta zavisi od optimalnog balansa između supresije imunog odgovora nepoželjne, infektivne agense. Poremećaj balansa dovodi do odbacivanja grafta ili prevelike imunosupresije ili neželjenih efekata imunosupresivne terapije.</p>\n<p>Tokom pandemije COVID-19 pacijenti iz ove grupe imali su ograničenja u korišćenju preventivne terapije zbog dijalize ili imunosupresije koju već uzimaju. Pacijenti sa HBI i AIBB na imunosupresiji imali su selektivna ili potpuna ograničenja u korišćenju antipiretika, analgetika i aminoglikozida, što je dodatno uticalo na zaštitu imuniteta.</p>\n<p>Ovi pacijenti, a posebno pacijenti na dijalizi, spadaju u kategoriju pacijenata sa povećanim rizikom od težeg oblika zaražavanja i smrtnog ishoda.</p>\n<p>Imunizacija tokom pandemije je bila preporuka od strane svih lekara iz ovih oblasti, a prema podacima koje imamo najveći broj njih je imunizovan.</p>\n<p>I pored imunizacije, veliki broj ovih pacijenata je bio zaražen virusom SARS-CoV-2, imajući lakšu do srednje tešku kliničku sliku.</p>\n<p>Udruženje transplantiranih pacijenata i pacijenata kojima je potrebna transplantacija „Zajedno za novi život„ osnovano je 2017. godine radi ostvarivanja ciljeva u oblasti zaštite socijalnih, zdravstvenih i ljudskih prava transplantiranih i pacijenata koji čekaju na transplantaciju organa, kao i edukaciju stanovništva o značaju doniranja organa. Od drugih nas izdvaja to što okupljamo transplantirane pacijente i pacijente sa lista čekanja za transplantaciju organa bez obzira na organ koji čekaju, ali i sam broj članova, pretežno iz RS, ali i regiona. Udruženje je član “Seen Transplant-a\", mreže udruženja transplantiranih Jugoistočne Evrope. Pokrenuli smo Nacionalnu kampanju „Još si mi trag“ sa ciljem vraćanja teme važnosti doniranja organa u fokus javnosti i povećanje broja kadaveričnih transplantacija. Naša misija je da što više ljudi u Srbiji dočeka transplantaciju organa.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pitanja: transplantirani pacijenti",
+      "nivo": "2",
+      "id": "pitanja-transplantirani-pacijenti",
+      "u_sadrzaju": "Pitanja: transplantirani pacijenti"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li je preporučena imunizacija pacijenata sa oboljenjima jetre koji se nalaze na listi za transplantaciju kao i pacijenata sa transplantiranom jetrom?",
+      "nivo": "3",
+      "id": "da-li-je-preporucena-imunizacija-pacijen"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Svim bolesnicima sa oboljenjima jetre, uključujući i one na imunosupresivnoj terapiji (u okviru lečenja osnovne bolesti ili nakon transplantacije jetre) savetuje se vakcijacija u sklopu prevencije COVID-19 infekcije.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li pacijenti sa ovim oboljenjima (pitanje 1) iz nekog razloga treba da izbegavaju određenu vrstu vakcine ili revakcinaciju?",
+      "nivo": "3",
+      "id": "da-li-pacijenti-sa-ovim-oboljenjima-pita"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Zvanične preporuke idu u prilog činjenice da je ovu grupu pacijenata najbolje imunizovati sa mRNK vakcinama</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Postoji li opšte propisana terapija u slučaju zaražavanja SARS-CoV-2 koju bi gore navedeni pacijenti trebalo da izbegavaju, zašto i kojom terapijom bi mogla da bude zamenjena?",
+      "nivo": "3",
+      "id": "postoji-li-opste-propisana-terapija-u-sl"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Bolesnici sa cirozom jetre, kao i transplantirani, lečeni su po zvaničnom i aktuelno važećem protokolu za lečenje COVID19. Svakako, kod ovih bolesnike neophodan je detaljan monitoring (praćenje hepatograma i sintetske funkcije jetre, kao i koncentracije lekova). Naročita opreznost je potrebna kod primene antivirusnih lekova obzirom da se neki od njih metabolišu putem citohroma P450 (put kojim se metabolišu i imunosupresivi).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li se i kako koriguje imunosupresivna terapija u slučaju zaražavanja virusom SARS-CoV-2?",
+      "nivo": "3",
+      "id": "da-li-se-i-kako-koriguje-imunosupresivna"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Korekcija terapije nije neophodna, ali obzirom da bilo koja inflamacija može da izmeni metabolizam lekova, neophodan je detaljniji monitoring koncentracije imunosupresivnih lekova radi pravovremene korekcije doze, kao i blagovremene reakcije u slučaju ispoljavanja potencijalnih neželjenih efekata.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Dolazi li do nekih promena kod bolesnika u terminalnoj fazi bolesti ako dođe do zaražavanja virusom SARS-CoV-2?",
+      "nivo": "3",
+      "id": "dolazi-li-do-nekih-promena-kod-bolesnika"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Bilo koja infekcija, uključujući i Sars Cov2 može da dovede do pogoršanja osnovne bolesti, te je ovim bolesnicima neophodan detaljniji monitoring. Značajan je podatak da su transplantirani bolesnici češće bili hospitalizovani, najpre zbog predostrožnosti, ali ipak brojne studije su pokazale da rizik od hospitalizacije u jedinicama intenzivne nege, stavljanja na mehaničku ventilaciju i smrtnog ishoda nije bio veći kod transplantiranih bolesnika u odnosu na opštu populaciju.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li postoje neželjeni efekti imunizacije kod ove grupe pacijenata?",
+      "nivo": "3",
+      "id": "da-li-postoje-nezeljeni-efekti-imunizaci"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Neželjena dejstva imunizacije su kao i kod opšte populacije, bez specifičnosti za imunokompromitovane pacijente.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pitanja: pacijenti sa hematološkim malignitetima",
+      "nivo": "2",
+      "id": "pitanja-pacijenti-sa-hematoloskim-malign",
+      "u_sadrzaju": "Pitanja: pacijenti sa hematološkim malignitetima"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je COVID-19?",
+      "nivo": "3",
+      "id": "sta-je-covid-19"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>COVID-19 je bolest koju izaziva novi koronavirus, nazvan SARS-CoV-2 virus, koji se prvi put pojavio u Kini 2019. godine. Virus se uglavnom prenosi kapljičnim putem pri kijanju i kašljanju. Prosečan period inkubacije je 5-6 dana, sa maksimalnim periodom do 14 dana. Osoba je najzaraznija kada ima simptome kao što su: povišena temperatura, kašalj, kijanje, ali neke osobe mogu preneti virus iako su asimptomatske, odnosno nemaju izražene simptome. Bolest može da varira od veoma blage (čak i bez prijavljenih simptoma) do teške, uključujući bolest koja je rezultirala smrću. Starije osobe i osobe sa teškim, dugotrajnim (hroničnim) zdravstvenim stanjima kao što su bolesti srca, plućne bolesti i dijabetes, onkološki bolesnici i imunokompromitovane osobe, izložene su većem riziku da budu hospitalizovane zbog bolesti COVID-19.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li se kod imunokompromitovanih pacijenata može primeniti i SARS-CoV-2 vakcina i vakcina protiv gripa?",
+      "nivo": "3",
+      "id": "da-li-se-kod-imunokompromitovanih-pacije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Preporučuje se da se kod imunokompromitovanih pacijenata primeni i vakcina protiv gripa u cilju smanjenja mogućnosti za razvoj dvostruke infekcije.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li imunokompromitovani pacijenti, koji su preležali COVID-19, treba da se vakcinišu?",
+      "nivo": "3",
+      "id": "da-li-imunokompromitovani-pacijenti-koji"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Podatak da su osobe prethodno bile SARS-CoV-2 pozitivne ne bi trebalo da utiče na odluku o vakcinaciji zato što imunitet nakon toga može biti nedovoljan pogotovu kod imunokompromitovanih pacijenata.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li postoji neka vakcina koja se ne preporučuje hematoonkološkim pacijentima?",
+      "nivo": "3",
+      "id": "da-li-postoji-neka-vakcina-koja-se-ne-pr"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ono što se striktno ne preporučuje kod pacijenata sa limfomima i hroničnom limfocitnom leukemijom je primena živih atenuiranih vakcina i vektorskih vakcina sa replikativnom komponentom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li postoje novi lekovi koji se koriste u prevenciji COVID-19?",
+      "nivo": "3",
+      "id": "da-li-postoje-novi-lekovi-koji-se-korist"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pored vakcinacije koja je vrlo značajna i na prvom mestu kada govorimo o prevenciji stanovništva protiv Covid-a, profilaksa lekom monoklonskim antitelima koji predstavljaju pasivan oblik imunizacije (davanje leka koji sadrži već stvorena antitela) kod ove ugrožene skupine je od vitalnog značaja.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pitanja: pacijenti sa artritisom koji koriste lekove koji utiču na imuni sistem",
+      "nivo": "2",
+      "id": "pitanja-pacijenti-sa-artritisom-koji-kor",
+      "u_sadrzaju": "Pitanja: pacijenti sa artritisom koji koriste lekove…"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li moram hitno da se vakcinišem?",
+      "nivo": "3",
+      "id": "da-li-moram-hitno-da-se-vakcinisem"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Zemlje imaju potpuno drugačija pravila. U mnogim zemljama su u ovom trenutku starost stanovnika i osoblje u domovima za negu na vrhu liste svojih prioriteta.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li mi je jedna vakcina bolja od druge?",
+      "nivo": "3",
+      "id": "da-li-mi-je-jedna-vakcina-bolja-od-druge"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Prerano je reći; sa sadašnjim informacijama, vakcinacija bilo kojom vakcinom je bolja od ne vakcinacije.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Imao sam COVID-19 i oporavio sam se od njega. Da li treba da se vakcinišem?",
+      "nivo": "3",
+      "id": "imao-sam-covid-19-i-oporavio-sam-se-od-n"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Trenutno nema podataka; ali se vakcinacija nakon COVID-19 smatra sigurnom i potencijalno pruža dodatnu zaštitu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li mogu da se vakcinišem ako uzmem svoje antireumatične ili imunosupresivne lekove?",
+      "nivo": "3",
+      "id": "da-li-mogu-da-se-vakcinisem-ako-uzmem-sv"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Da možete. Jedini izuzetak mogao bi biti Rituksimab; u slučaju da koristite Rituksimab, obratite se svom reumatologu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li vakcine ometaju moje lekove?",
+      "nivo": "3",
+      "id": "da-li-vakcine-ometaju-moje-lekove"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koga treba da konsultujem pre vakcinacije - mog ILOM-a ili mog reumatologa?",
+      "nivo": "3",
+      "id": "koga-treba-da-konsultujem-pre-vakcinacij"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ako imate konkretna pitanja, vaš reumatolog bi bio preferirani izvor informacija.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji su podaci potrebni za donošenje ispravne odluke?",
+      "nivo": "3",
+      "id": "koji-su-podaci-potrebni-za-donosenje-isp"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Znanje o aktivnosti bolesti, lekovima koje koristite i mogućim popratnim bolestima.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je sa neželjenim efektima?",
+      "nivo": "3",
+      "id": "sta-je-sa-nezeljenim-efektima"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Prilično je rano za konačan odgovor, ali do sada su testirane vakcine izuzetno sigurne, uporedive sa onima koje znamo iz vakcinacije protiv gripa.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta da radim u slučaju upale?",
+      "nivo": "3",
+      "id": "sta-da-radim-u-slucaju-upale"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Odložite vakcinaciju do smirivanja upale. Potom se posavetujte sa svojim reumatologom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "U slučaju da imam zabrinjavajuće nuspojave?",
+      "nivo": "3",
+      "id": "u-slucaju-da-imam-zabrinjavajuce-nuspoja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ovo je malo verovatno, ali kontaktirajte svog reumatologa.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:brosure/Iunizacija%20imunokompromitovanih%20pacijenata%20final.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa slikama i ilustracijama.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-glukokortikoidi.html\">Glukokortikoidi</a></p>\n<p><a href=\"vodic-bioloski-lekovi.html\">Biološki lekovi</a></p>"
+    }
+  ]
+}

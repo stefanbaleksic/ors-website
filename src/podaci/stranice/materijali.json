@@ -42,6 +42,36 @@
           "naslov": "Test rizika za osteoporozu za jedan minut",
           "link": "https://www.ors.rs/storage/files/1.minute.risk_.test-SRP.pdf",
           "tip": "PDF"
+        },
+        {
+          "naslov": "Hronični artritisi: brošura za pacijente (2024)</a> · <a href=\"vodic-artritis.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:brosure/Artritis%20brosura%20final.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Reumatoidni artritis: vodič za bolesnike</a> · <a href=\"vodic-reumatoidni-artritis.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/Reumatoidni-artritis-vodic.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Vodič za bolesnike sa ankilozirajućim spondilitisom</a> · <a href=\"vodic-ankilozirajuci-spondilitis.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/VODI%C4%8C-ZA-BOLESNIKE-SA-ANKILOZIRAJU%C4%86IM-SPONDILITISOM.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Sistemska skleroza: priručnik za bolesnike</a> · <a href=\"vodic-sistemska-skleroza.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:brosure/Skleroza%20brosura%20final.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "10 koraka za dobar život sa artritisom</a> · <a href=\"vodic-10-koraka.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/10_koraka.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Torba sa alatom protiv bola</a> · <a href=\"vodic-torba-protiv-bola.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/Torba-sa-alatom-protiv-bola.pptx.pdf}}",
+          "tip": "PDF"
         }
       ]
     },
@@ -64,18 +94,48 @@
           "tip": "PDF"
         },
         {
-          "naslov": "Metotreksat: primena injekcijom",
+          "naslov": "Metotreksat: primena injekcijom</a> · <a href=\"vodic-mtx-injekcije.html\">čitajte na sajtu",
           "link": "https://www.ors.rs/storage/files/MTX-parenteralna-primena.pdf",
           "tip": "PDF"
         },
         {
-          "naslov": "Biološki lekovi",
+          "naslov": "Biološki lekovi</a> · <a href=\"vodic-bioloski-lekovi.html\">čitajte na sajtu",
           "link": "https://www.ors.rs/storage/files/Bioloski_lekovi.pdf",
           "tip": "PDF"
         },
         {
-          "naslov": "Biosimilari",
+          "naslov": "Biosimilari</a> · <a href=\"vodic-biosimilari.html\">čitajte na sajtu",
           "link": "https://www.ors.rs/storage/files/BIOSIMILARI.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Glukokortikoidi u reumatoidnom artritisu</a> · <a href=\"vodic-glukokortikoidi.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/Glukokortikoidi.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Hemijski lekovi koji menjaju tok reumatoidnog artritisa</a> · <a href=\"vodic-hemijski-lekovi.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/Hemijski_lekovi.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Reproduktivno zdravlje i reumatske bolesti</a> · <a href=\"vodic-reproduktivno-zdravlje.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:brosure/Brosura%20A5%20-%20REPRODUKTIVNO%20ZDRAVLJE%20I%20REUMATSKE%20BOLESTI%20-%20WEB.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Imunizacija imunokompromitovanih pacijenata</a> · <a href=\"vodic-imunizacija.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:brosure/Iunizacija%20imunokompromitovanih%20pacijenata%20final.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Prevencija malignih bolesti kod obolelih od RA</a> · <a href=\"vodic-prevencija.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/Vodic_za_prevenciju.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Kako unaprediti komunikaciju lekar – bolesnik</a> · <a href=\"vodic-komunikacija.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/Kako-unaprediti-komunikaciju-lekar-bolesnik.pdf}}",
           "tip": "PDF"
         }
       ]
@@ -94,13 +154,18 @@
           "tip": "PDF"
         },
         {
-          "naslov": "Ishrana i artritis",
+          "naslov": "Ishrana i artritis</a> · <a href=\"vodic-ishrana-artritis.html\">čitajte na sajtu",
           "link": "https://www.ors.rs/storage/files/Jagoda%20Jorga%20-%20Ishrana%20i%20artritis.pdf",
           "tip": "PDF"
         },
         {
           "naslov": "Artritis traži vežbanje (letak)</a> · <a href=\"vezbe-za-zglobove.html\">čitajte na sajtu",
           "link": "https://www.ors.rs/storage/files/Letak_Artritis_trazi_vezbanje.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Reumatoidni artritis i vežbe</a> · <a href=\"vodic-ra-vezbe.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/Reumatoidni-artritis-i-vezbe-1.pdf}}",
           "tip": "PDF"
         }
       ]

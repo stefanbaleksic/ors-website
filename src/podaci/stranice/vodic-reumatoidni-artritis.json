@@ -1,0 +1,252 @@
+{
+  "naslov": "Reumatoidni artritis: vodič za bolesnike",
+  "meni": "bolesti",
+  "opis": "Tekst vodiča za bolesnike sa reumatoidnim artritisom: šta je RA, simptomi, dijagnoza, lečenje i život sa bolešću.",
+  "uvod": "Tekst vodiča „Reumatoidni artritis: vodič za bolesnike“, prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 4. 12. 2026: tekst preuzet iz PDF-a (deo OCR-om), čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:files/Reumatoidni-artritis-vodic.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je reumatoidni artritis?",
+      "nivo": "2",
+      "id": "sta-je-reumatoidni-artritis",
+      "u_sadrzaju": "Šta je reumatoidni artritis?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Reumatoidni artritis je hronična zapaljenska bolest, koja zahvata zglobove, ali često i unutrašnje organe, nervni sistem i kožu. Ova bolest počinje u opni koja oblaže unutrašnjost zgloba (sinovijalna membrana) - i koja obezbeđuje stvaranje zglobne tečnosti i ishranu zglobne hrskavice. Kao posledica dolazi do stvaranja panusa – umnoženog tkiva zapaljene sinovijalne membrane koji tokom bolesti „razjeda“ zglobnu hrskavicu, zglobne okrajke kostiju, ali i sve ostale strukture zgloba. Najznačajniji simptomi i znaci bolesti su bol, dugotrajna jutarnja ukočenost i deformacije zglobova.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koliko se često reumatoidni artritis javlja?",
+      "nivo": "2",
+      "id": "koliko-se-cesto-reumatoidni-artritis-jav",
+      "u_sadrzaju": "Koliko se često reumatoidni artritis javlja?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>To je široko rasprostranjena bolest, a prisutna je u skoro svakog stotog stanovnika na zemaljskoj kugli. Češće se javlja kod žena, a naročito u periodu između četvrte i šeste decenije života.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji su uzroci nastanka ove bolesti?",
+      "nivo": "2",
+      "id": "koji-su-uzroci-nastanka-ove-bolesti",
+      "u_sadrzaju": "Koji su uzroci nastanka ove bolesti?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Uzrok reumatoidnog artritisa je još uvek nepoznat. Pretpostavlja se da kod genetski predisponirane jedinke pod uticajem faktora spoljne sredine bakterija ili virusa dolazi do pojave bolesti. Medjutim direktnih dokaza za ovu tvrdnju još uvek nemamo. Takođe, utvrđeno je i da ukoliko je bolest prisutna u jednog blizanca postoji 30% verovatnoće da će se kroz koju godinu ispoljiti i u drugog. Osim toga, značajna uloga u progresiji bolesti se pripisuje i stresnim situacijama i lošim navikama kao što je pušenje. Kada smo pomenuli važnost hormonalnih faktora odnosno češće oboljevanje žena, postoji i povećan rizik za ispoljavanje ovog oboljenja u prva tri meseca posle porođaja.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako nastaje zapaljenje zglobova?",
+      "nivo": "2",
+      "id": "kako-nastaje-zapaljenje-zglobova",
+      "u_sadrzaju": "Kako nastaje zapaljenje zglobova?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pretpostavlja se da u zglobu odnosno u sinovijalnoj membrani dolazi do reakcije između stranog agensa – antigena (deo neke bakterije ili virusa) i najznačajnijih ćelija imunološkog sistema jedinke, T- i B-limfocita. U sadejstvu sa drugim imunološki aktivnim ćelijama (makrofagi i fibroblasti) dolazi do stvaranja supstancija koje omogućuju njihovu dalju komunikaciju, a istovremeno i započinju proces zapaljenja. One se nazivaju citokini a među njima su najznačajniji TNF alfa, interleukin 1 i interleukin 6. Oni i brojni drugi faktori podstiču zapaljenje, širenje i stvaranje novih krvnih sudova, otok tkiva, lokalno nagomilavanje ćelija, što sve zajedno, kao krajnji ishod ima stvaranje tzv. granulacionog tkiva - panusa i trajno oštećenje zgloba. Sa boljim poznavanjem mehanizama oštećenja tkiva u reumatoidnom artritisu počela su i ispitivanja tzv. bioloških lekova, kojima bi se moglo delovati na najvažnije ćelije i procese zapaljenja u terapijske svrhe.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je odlika početka bolesti?",
+      "nivo": "2",
+      "id": "sta-je-odlika-pocetka-bolesti",
+      "u_sadrzaju": "Šta je odlika početka bolesti?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Tipično, reumatoidni artritis počinje podmuklo, sa sporim razvojem simptoma i znakova, što može trajati nedeljama pa i mesecima. Najčešće prve tegobe koju osete oboleli su jutarnja ukočenost jednog ili više zglobova, praćeni bolom prilikom pokreta. Broj zahvaćenih zglobova je različit, ali je obično veći od pet. U početku broj zahvaćenih zglobova može biti i manji, ali se kasnije umnožava.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji su zglobovi najčešće zahvaćeni?",
+      "nivo": "2",
+      "id": "koji-su-zglobovi-najcesce-zahvaceni",
+      "u_sadrzaju": "Koji su zglobovi najčešće zahvaćeni?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U RA, najčešće su zahvaćeni zglobovi šaka i stopala. Nešto ređe laktovi, kolena i skočni zglobovi, a još ređe ramena i kukovi. Važna odlika RA je da je zahvaćenost zglobova simetrična, tj. da su zahvaćeni zglobovi obe ruke ili oba kolena. Jutarnja ukočenost, koja traje duže od 1h, predstavlja možda i najznačajniju odliku bolesti koja reumatoidni artritis razlikuje od drugih zapaljenskih reumatskih bolesti. Mogu biti prisutni i opšti simptomi zapaljenske bolesti: gubitak apetita, telesno propadanje i povišena telesna temperatura.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako prepoznati RA?",
+      "nivo": "2",
+      "id": "kako-prepoznati-ra",
+      "u_sadrzaju": "Kako prepoznati RA?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ako osećate bolove naročito u malim zglobovima šaka i stopala i jutarnju ukočenost koja traje duže od jednog sata obavezno potražite pomoć Vašeg lekara opšte medicine. Nakon što ste lekaru objasnili tegobe, lekar će pri pregledu posebnu pažnju obratiti na znake zapaljenja zglobova – artritisa. Otok, bol i poremećaj funkcije zgloba su sasvim dovoljni znaci za dijagnozu artritisa. Naročito značajan podatak je postojanje simetričnog artritisa – odnosno postojanja artritisa na istim zglobovima npr. obe ruke ili oba kolena. Znaci artritisa mogu postojati na sitnim zglobovima šaka, ručja, lakatnim zglobovima, kolenima, člancima... Bol pri pasivnim pokretima zgloba, smatramo mogućim znakom zapaljenja u zglobu. U uznapredovaloj bolesti mogu se naći deformiteti i ograničenja pokreta zgloba. Posebno značajan znak za ranu dijagnozu bolesti je bol u malim zglobovima prstiju šake pri rukovanju ili znak stezanja. Treba napomenuti da definitivnu dijagnozu bolesti treba da postavi reumatolog koji potom i započinje terapiju.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta podrazumevamo pod vanzglobnim manifestacijama bolesti?",
+      "nivo": "2",
+      "id": "sta-podrazumevamo-pod-vanzglobnim-manife",
+      "u_sadrzaju": "Šta podrazumevamo pod vanzglobnim manifestacijama bolesti?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Iako su zglobovi uvek u fokusu pregleda, treba napomenuti da i drugi organski sistemi takođe mogu biti zahvaćeni. To se dešava uglavnom kod seropozitivnih (bolesnika sa reumatoidnim faktorom), i češće kod muškaraca. Najčešće vanzglobne manifestacije su sledeće:</p>\n<ul>\n<li><strong>Reumatoidni čvorići</strong> kao najkarakterističnija manifestacija javljaju se u oko 20-30% obolelih. Najčešće se javljaju na spoljašnjim stranama ruku i laktovima.</li>\n<li><strong>Oštećenje srca i pluća:</strong> moguća je zahvaćenost plućne maramice, fibroza pluća, a simptomi su slični ostalim plućnim bolestima.</li>\n<li><strong>Očne manifestacije:</strong> zahvaćena je rožnjača i konjunktiva oka (keratokonjunktivitis); bolesnik može imati osećaj suvoće očiju, uz bol i crvenilo zahvaćenog oka.</li>\n</ul>\n<p>Od brojnih drugih komplikacija navodimo i moguće neurološke tegobe, uvećanje slezine uz smanjenje broja leukocita (Feltijev sindrom), što može biti praćeno infektivnim komplikacijama. Oko 10-15% bolesnika razvije tzv. sekundarni Sjegrenov sindrom, češće kod osoba ženskog pola, koji karakteriše hronično zapaljenje pljuvačnih i suznih žlezda. Ovo rezultira smanjenim lučenjem pljuvačke i suza. Moguća je suvoća i iritacija gotovo svih sluzokoža.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta se vidi na radiografijama kostiju i zglobova?",
+      "nivo": "2",
+      "id": "sta-se-vidi-na-radiografijama-kostiju-i",
+      "u_sadrzaju": "Šta se vidi na radiografijama kostiju i zglobova?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Smanjenje koštane gustine zglobnih okrajaka kostiju, tzv. jukstaartikularna osteoporoza, rani znak RA,</li>\n<li>Otok okolozglobnog mekog tkiva,</li>\n<li>Pojava koštanih cista i uzura (defekata kostiju),</li>\n<li>Potpuno srašćivanje zglobnih površina – afunkcija zgloba (ankiloza).</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je reumatoidni faktor?",
+      "nivo": "2",
+      "id": "sta-je-reumatoidni-faktor",
+      "u_sadrzaju": "Šta je reumatoidni faktor?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>To je antitelo prema sopstvenim antitelima iz klase imunoglobulina M. Predstavlja obeležje bolesti jer se javlja kod oko 70% bolesnika. Danas se zna i primenjuje u kliničkoj praksi i odredjivanje još jednog antitela prema tzv. cikličnom citrulisanom peptidu (CCP-RA) koje je prisutno u krvi gotovo svih obolelih.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kakvi su prognoza i tok RA?",
+      "nivo": "2",
+      "id": "kakvi-su-prognoza-i-tok-ra",
+      "u_sadrzaju": "Kakvi su prognoza i tok RA?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Tok RA često nije lako predvideti. Na osnovu praćenja kliničkih, laboratorijskih i radioloških karakteristika bolesti zapaženo je sledeće:</p>\n<ul>\n<li>određeni stepen invaliditeta, unutar 10 godina od početka bolesti, prisutan je u oko dve trećine obolelih,</li>\n<li>prosečna dužina života je kod obolelih muškaraca kraća za oko 7 godina u odnosu na zdrave, dok je kod žena očekivano skraćenje dužine života 3 godine,</li>\n<li>u velikim studijama, koje su obuhvatile više od 5000 obolelih u četiri centra, pokazano je da je mortalitet ovih bolesnika gotovo dva puta veći od populacije zdravih osoba a najčešći uzroci smrti su manifestacije rane ateroskleroze (šlog i infarkt srca),</li>\n<li>naročito su ugroženi bolesnici sa izraženijim znacima bolesti, vanzglobnim manifestacijama, manjim funkcionalnim kapacitetom, nižim socioekonomskim statusom i lošijom edukacijom.</li>\n</ul>\n<p>Jednom reči može se zaključiti da reumatoidni artritis dovodi do invalidnosti i skraćuje život obolelih.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kakve su mogućnosti za izlečenje reumatoidnog artritisa?",
+      "nivo": "2",
+      "id": "kakve-su-mogucnosti-za-izlecenje-reumato",
+      "u_sadrzaju": "Kakve su mogućnosti za izlečenje reumatoidnog artritisa?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>S obzirom da još uvek ne znamo uzrok bolesti ne postoji ni terapija koja bi ovaj uzrok otklonila. Međutim mnogo više napretka je postignuto na polju poznavanja razvoja bolesti pa nije ni čudo što nam iz tih saznanja potiču i najveća dostignuća u terapiji reumatoidnog artritisa danas. Cilj lekara reumatologa je da bolesnicima omogući što komforniji život, uz maksimalno smanjenje bola, smanjenje stepena deformiteta zglobova, odnosno sprečavanje ili smanjenje stepena invaliditeta i naravno pun životni vek.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koje su odlike terapije RA?",
+      "nivo": "2",
+      "id": "koje-su-odlike-terapije-ra",
+      "u_sadrzaju": "Koje su odlike terapije RA?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U osnovi terapija se može podeliti na nefarmakološku koja obuhvata program dozirane fizičke aktivnosti, dijetu, redukciju stresa, dobro poznavanje sopstvene bolesti i farmakološku koja je bazirana na upotrebi lekova. Postoje tri različite grupe lekova koji se uobičajeno koriste u terapiji reumatoidnog artritisa najčešće istovremeno zbog međusobnog potenciranja korisnih efekata. Tu je grupa dobro poznatih nesteroidnih antinflamatornih lekova, zatim glukokortikoidi, kao i posebna grupa lekova koji su u stanju da promene tok same bolesti na bolje.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li se lekovima može uticati na tok reumatoidnog artritisa?",
+      "nivo": "2",
+      "id": "da-li-se-lekovima-moze-uticati-na-tok-re",
+      "u_sadrzaju": "Da li se lekovima može uticati na tok reumatoidnog…"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Može. Lekovi koji mogu da menjaju tok bolesti imaju ogroman značaj jer osim što ublažavaju simptome, mogu i značajno promeniti tok same bolesti, odnosno usporiti progresiju zglobnih promena. Pošto je sasvim jasno da zglobne promene nastaju već rano u početku bolesti, danas insistiramo na ranoj i agresivnoj terapiji lekovima iz ove grupe. U ovu grupu lekova spadaju:</p>\n<ul>\n<li>metotreksat,</li>\n<li>hlorokvin,</li>\n<li>sulfasalazin,</li>\n<li>soli zlata,</li>\n<li>citotoksični agensi – azatioprin, ciklofosfamid, ciklosporin A,</li>\n<li>leflunomid.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji se od pomenutih lekova najčešće danas upotrebljava?",
+      "nivo": "2",
+      "id": "koji-se-od-pomenutih-lekova-najcesce-dan",
+      "u_sadrzaju": "Koji se od pomenutih lekova najčešće danas upotrebljava?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Od lekova koji menjaju tok bolesti, najčešće se upotrebljava metotreksat. On se ubraja se u tzv. lekove prve linije u lečenju RA, s obzirom na relativno brz početak dejstva (4-6 nedelja), jednostavnu primenu (10-25mg jednom nedeljno uz 1 tabletu folne kiseline sutradan), relativnu pristupačnost i dobre rezultate lečenja. Ograničenja se odnose na bolesnike sa oštećenjem jetre, poremećajem funkcije bubrega, smanjenim brojem uobličenih elemenata krvi (obzirom na potencijalno toksične efekte na koštanu srž). Ozbiljni neželjeni efekti su retki, a pominju se plućna fibroza, oštećenje jetre, već pomuniti efekti na koštanu srž. Neophodna je tokom terapije kontrola krvne slike i enzima jetre u početku dvonedeljno a kasnije na 6 do 8 nedelja. U slučaju porasta vrednosti enzima jetre AST i ALT na vrednosti više od trostrukih normalni treba obustaviti lek. Metotreksat danas možemo primeniti i u kombinaciji sa hlorokvinom, sulfasalazinom i leflunomidom, ali i biološkim lekovima.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta se podrazumeva pod pojmom biološke terapije reumatoidnog artritisa?",
+      "nivo": "2",
+      "id": "sta-se-podrazumeva-pod-pojmom-bioloske-t",
+      "u_sadrzaju": "Šta se podrazumeva pod pojmom biološke terapije…"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Posebno treba napomenuti grupu bioloških lekova, koji su nastali razumevanjem procesa koji se dešavaju u samoj bolesti i koji imaju za cilj, da modifikuju dejstvo pojedinih bioloških produkata (citokina), koji se oslobađaju tokom promenjenog imunološkog odgovora. Do sada je već sintetisan veći broj ovakvih lekova kao npr. monoklonsko antitelo usmereno ka B limfocitima (rituksimab) i inhibitori TNF-alfa (etanercept, infliksimab, ili adalimumab kao jedan od najnovijih predstavnika ove grupe) i interleukina 1 (anakinra). Postoje ozbiljna klinička ispitivanja koja su dokazala kliničko i radiografsko usporenje progresije bolesti kod ovako lečenih bolesnika. Biološki lekovi su napravili pravu revoluciju u lečenju reumatoidnog artritisa jer u velikog broja bolesnika skoro potpuno mogu uvesti bolest u mirnu fazuremisiju. Neželjeni efekti bili su retki, a najčešći problemi su se odnosili na burne lokalne reakcije na mestu aplikacije leka, prilikom potkožne primene i reakcije u toku infuzije. Smatra se da bolesnici koji primaju ove lekove moraju češće da budu kontrolisani u smislu razvoja infekcija, obzirom na uzimanje lekova koji slabe imunološki odgovor.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Glukokortikoidi",
+      "nivo": "3",
+      "id": "glukokortikoidi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ovi lekovi takođe deluju antizapaljenski, ali u stanju su i da modulišu stepen imunološkog odgovora. Osim sistemskog davanja, mogu se davati i lokalno u vidu injekcije u sam oboleli zglob. Zbog svog brzog dejstva, kao i smanjenja tegoba, mogu se koristiti kao tzv. terapija premošćavanja, dok drugi lekovi ne počnu da deluju, ali i kao kontinuirana terapija kod obolelih koji nemaju dobru kontrolu bolesti. I ovi lekovi ubrzo po uzimanju dovode do umanjenja subjektivnih tegoba. Međutim posebno treba naglasiti brojne neželjene efekte tokom hronične primene i malih doza kao odraz jatrogenog hiperkorticizma (uvećanje telesne težine, karakteristično nagomilavanje masnog tkiva u predelu vrata i lica, kao i trupa, ali ne i na ekstremitetima, smanjenje koštane gustine - osteoporoza, povećanje vrednosti krvnog pritiska). Stoga se zaista može reći da su glukokortikoidi u reumatoidnom artritisu „dobre sluge, ali zli gospodari“. Iako se smatra da ovi lekovi ne utiču na tok bolesti, neke skorije studije ukazuju da bi u malim dozama mogli usporavati razvoj erozivnih promena na zglobovima. Takodje treba napomenuti da se glukokortikoidi mogu davati lokalno u zglob putem intraartikularnih injekcija radi smirivanja zapaljenja.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Nesteroidni antiinflamatorni lekovi",
+      "nivo": "3",
+      "id": "nesteroidni-antiinflamatorni-lekovi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Najstariji lek iz ove grupe je svakako acetilsalicilna kiselina (Aspirin), koji je ekonomičan i efikasan, ali i poznat po neželjenim efektima, pre svega na sluzokožu želuca. Iz tih razloga razvijene su nove klase ovih lekova, koji ne remete sintezu faktora zaštite sluznice želuca (prostaglandina), a i dalje imaju tražene efekte. Doza se individualno određuje, veća je ukoliko je i aktivnost bolesti izraženija, ali treba voditi računa i o neželjenim efektima..</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Na koji još način može da se olakša bolesnicima sa reumatoidnim artritisom?",
+      "nivo": "2",
+      "id": "na-koji-jos-nacin-moze-da-se-olaksa-bole",
+      "u_sadrzaju": "Na koji još način može da se olakša bolesnicima sa…"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Procedure fizikalne terapije su sastavni deo lečenja bolesnika sa reumatoidnim artritisom kako u aktivnoj tako i u fazi smirene bolesti -remisije. Primarni cilj je očuvanje funkcije zglobova u najvećem mogućem stepenu. U okolnostima kada nepovratno dođe do oštećenja pre svega velikih tzv. nosećih zglobova kukova i kolena ortopedska hirurgija putem ugradnje veštačkih zglobova sve više omogućuje ovim bolesnicima kvalitetan život.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Reumatoidni-artritis-vodic.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa slikama i ilustracijama.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"bolest-reumatoidni-artritis.html\">Reumatoidni artritis</a></p>\n<p><a href=\"vodic-ra-vezbe.html\">Reumatoidni artritis i vežbe</a></p>"
+    }
+  ]
+}

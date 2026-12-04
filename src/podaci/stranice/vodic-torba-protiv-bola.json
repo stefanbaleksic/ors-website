@@ -1,0 +1,415 @@
+{
+  "naslov": "Torba sa alatom protiv bola",
+  "meni": "bolesti",
+  "opis": "Dvanaest alata za život sa hroničnim bolom: prihvatanje, tempo, prioriteti, opuštanje, kretanje, dnevnik i plan B.",
+  "uvod": "Tekst brošure „Torba sa alatom protiv bola“, prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 4. 12. 2026: tekst preuzet iz PDF-a (deo OCR-om), čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:files/Torba-sa-alatom-protiv-bola.pptx.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pregled alata",
+      "nivo": "2",
+      "id": "alati",
+      "u_sadrzaju": "Pregled alata"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Alat 1: Prihvatanje bola</li>\n<li>Alat 2: Samoinicijativa</li>\n<li>Alat 3: Pravi tempo</li>\n<li>Alat 4: Prioriteti</li>\n<li>Alat 5: Ciljevi i plan delovanja</li>\n<li>Alat 6: Strpljenje</li>\n<li>Alat 7: Opuštanje</li>\n<li>Alat 8: Kretanje</li>\n<li>Alat 9: Dnevnik</li>\n<li>Alat 10: Plan B</li>\n<li>Alat 11: Timski rad</li>\n<li>Alat 12: Posledice</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "U začaranom krugu bola",
+      "nivo": "2",
+      "id": "zacarani-krug",
+      "u_sadrzaju": "U začaranom krugu bola"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Stalan bol</li>\n<li>Otežana i ograničena pokretljivost, briga o novcu (neprestano razmišljanje o ovim problemima vodi ka negativnim mislima i neprestanom strahu za budućnost)</li>\n<li>Promene raspoloženja, depresija, strah, frustracije</li>\n<li>Problemi u odnosima sa ljudima</li>\n<li>Smetnje kod spavanja</li>\n<li>Sve duža lista onoga što se više ne može raditi, smanjivanje aktivnosti (što vodi gubitku mišićne mase)</li>\n<li>Ukočenost zglobova, gubitak mentalne i fizičke snage</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Osećate li se kao da ste u začaranom krugu bola?",
+      "nivo": "3",
+      "id": "osecate-li-se-kao-da-ste-u-zacaranom-kru"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Da li imate više loših nego dobrih dana?</li>\n<li>Da li često radite više od onoga što realno možete da uradite?</li>\n<li>Da li sve radite kao i obično, a ipak osećate da sve teže ispunjavate obaveze?</li>\n</ul>\n<p>Ako je Vaš odgovor na ova pitanja NE, na sreću ne morate da čitate dalje. Ako Vaš odgovor na ova pitanja glasi DA, onda Vam ova torba sa alatima protiv bola može biti od koristi. Od ključne je važnosti da priručnik pročitate do kraja.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Dugotrajni (ili hronični) bol",
+      "nivo": "3",
+      "id": "dugotrajni-ili-hronicni-bol"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Traje duže od 3 meseca i jedva da reaguje na medicinske tretmane. Može naročito da ograniči svakodnevne aktivnosti. Sa njim živite, ali je s vremena na vreme vrlo frustrirajući. Bol ne utiče samo fizički na pacijenta, već i na njegove odnose sa porodicom, prijateljima i kolegama na poslu.</p>\n<p>Ljudi sa upornim bolom ponekad od lekara čuju: „Na žalost, Vi patite od hroničnog bolnog sindroma i morate da naučite da živite sa tim.“</p>\n<p>Vaš lekar je verovatno preduzeo sve da pomogne. Ipak, kod hroničnog bola mnogo toga je na Vama, mnogo toga treba da upravo Vi uradite, i tu nastupaju alati. Popričajte sa lekarom, porodicom, prijateljima i kolegama, potražite njihovu podršku.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li ste postali „ja-ne-mogu“ osoba?",
+      "nivo": "3",
+      "id": "da-li-ste-postali-ja-ne-mogu-osoba"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>„Ja-ne-mogu“ osoba je ona osoba koja je ranije ispunjavala sijaset svakodnevnih aktivnosti (poslovne, kućne, vrtlarske, sportske, putovanja, posete bioskopu, odlasci u restorane, izleti sa porodicom), ali sada zbog bolova mora da ih napusti. Kada se to desi, opada samopouzdanje.</p>\n<p>Da li Vam je to poznato? Ako ste došli do ove tačke, krajnje je vreme da stanete i da uradite nešto povodom toga. Kroz primenu i korišćenje alata iz ove torbe možete ponovo postati „ja-mogu“ osoba. Ponekad je potrebno da prođe vreme do boljitka, ali zato imajte strpljenja.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Najčešće postavljana pitanja",
+      "nivo": "2",
+      "id": "pitanja",
+      "u_sadrzaju": "Najčešće postavljana pitanja"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li puno ljudi ima hronične bolove?",
+      "nivo": "3",
+      "id": "da-li-puno-ljudi-ima-hronicne-bolove"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Da, niste sami.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zašto moram da naučim da živim sa bolom? Idem kod lekara, zar ne može on da pomogne?",
+      "nivo": "3",
+      "id": "zasto-moram-da-naucim-da-zivim-sa-bolom"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Mnogi ljudi sa hroničnim bolom traže od svojih lekara lek, pomoć i podršku. Da li ste nekada izračunali koliko ste časova u toku jedne godine proveli u razgovoru sa svojim lekarom?</p>\n<p>Računa se da ljudi o zdravstvenim problemima (uključujući i hronični bol) u proseku razgovaraju sa svojim lekarom nešto manje od 3 sata godišnje. Ostalih 8.733 sati su okrenuti sebi i sami brinu o sebi. Zato je najvažnije da steknu veštine uz pomoć kojih mogu da upravljaju svojim bolom i da ih primenjuju u svakodnevnom životu.</p>\n<p>Neophodno je i važno postati aktivan za zdravo upravljanje bolom. Držanje bola pod kontrolom sigurno nije samo zadatak lekara, psihoterapeuta, službe za negu i pomoć ili drugih ljudi. Vi lično morate preuzeti centralnu ulogu. Terapija bola je timski posao.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako mogu aktivno da učestvujem i šta treba da promenim u ponašanju?",
+      "nivo": "3",
+      "id": "kako-mogu-aktivno-da-ucestvujem-i-sta-tr"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Treba da upoznate niz stručnjaka i sadržaj alata priloženih u ovom priručniku. Ljudi sa hroničnim bolom zaista treba da upoznaju različite mogućnosti i pristupe da bi uspešno upravljali bolom.</p>\n<p>Vi ne morate da koristite sve predložene alate. Odaberite one koji su Vama najpogodniji i najkorisniji. Suočavanje sa dugotrajnim bolom nije toliko teško koliko Vam se sada čini.</p>\n<p>Hajde da počnemo sa prvim alatom iz Vaše torbe za alat protiv bola.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 1: Prihvatanje bola",
+      "nivo": "2",
+      "id": "alat-1",
+      "u_sadrzaju": "Alat 1: Prihvatanje bola"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Morate prihvatiti Vaš bol.</strong> Prihvatanje bola je prvi i najvažniji alat u Vašoj torbi.</p>\n<p>Prihvatiti bol ne znači napustiti ga, već ga upoznati da biste mogli lično da preuzmete upravljanje i kontrolu nad njim. Ovo prihvatanje je isto što i otvaranje vrata: ulazite u jedan prostor u kome Vas čekaju mogućnosti da pomognete sebi.</p>\n<p>Ključ koji Vam je potreban za otvaranje ovog prostora nije ni toliko veliki ni tako težak. Potrebna Vam je samo volja, spremnost da ga koristite i da pristupite životu na drugačiji način nego pre. Okružite se timom ljudi koji će Vam na putu borbe sa Vašim bolom pružiti više podrške.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 2: Samoinicijativa",
+      "nivo": "2",
+      "id": "alat-2",
+      "u_sadrzaju": "Alat 2: Samoinicijativa"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Za uspešno suočavanje sa bolom potrebna Vam je pomoć i podrška drugih ljudi.</strong></p>\n<p>Preuzmite inicijativu, zamolite medicinske stručnjake koji brinu o Vama (lekar, fizioterapeut, medicinska sestra itd.), prijatelje, članove porodice i kolege s posla da sa Vama zajedno, kao tim, rade na upravljanju Vašim bolom.</p>\n<p>Na primer, fizioterapeut može da Vam pokaže dodatne vežbe koje samostalno možete izvoditi; članovi porodice i prijatelji mogu pomoći u domaćinstvu da biste izbegli naprezanje.</p>\n<p>Raspitajte se da li u okolini postoji grupa za samopomoć kojoj se možete priključiti, koja Vam može pojasniti strategiju.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 3: Pravi tempo",
+      "nivo": "2",
+      "id": "alat-3",
+      "u_sadrzaju": "Alat 3: Pravi tempo"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Radite stvari postepeno.</strong></p>\n<p>Da li mislite da ste zatvorenik začaranog kruga bola? Imate tendenciju da ili radite previše stvari odjednom ili da se povučete, postanete pasivni i izgubite fizičku i mentalnu kondiciju. Vaš posao, kao i svakodnevne aktivnosti poput kućnih poslova, morate da počnete da delite, jer je presudan alat za kontrolu Vašeg bola upravo taj da odredite pravi tempo.</p>\n<p>Pronaći pravi tempo takođe znači napraviti pauzu pre nego što Vaš organizam to zatraži.</p>\n<p>Kako da se uvek setite ove strategije? U osnovi, najbolje je da podelite svoje zadatke i obaveze i da ne pokušavate da postignete sve odjednom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 4: Prioriteti",
+      "nivo": "2",
+      "id": "alat-4",
+      "u_sadrzaju": "Alat 4: Prioriteti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Naučite da postavljate prioritete i planirate Vaše dane.</strong></p>\n<p>Najvažniji korak na putu ka životu u kome Vi držite bol pod kontrolom, a ne bol Vas, jeste: postaviti prioritete i planirati dan.</p>\n<p>Počnite sa spiskom svega što treba da uradite u toku dana. Zatim razmislite koji su zadaci i obaveze važniji i kako možete da ih podelite na različite dane. Na primer:</p>\n<ul>\n<li>Zadaci: kupovina, usisavanje, sportske aktivnosti, viđenje sa prijateljima</li>\n<li>Prioriteti: 1. kupovina, 2. sport, 3. čišćenje kuće, 4. prijatelji</li>\n</ul>\n<p>Plan:</p>\n<ul>\n<li>Ponedeljak pre podne: kupovina (samo za 2 naredna dana)</li>\n<li>Ponedeljak posle podne: plivanje</li>\n<li>Utorak pre podne: sređivanje spavaće sobe, kratke lagane vežbe istezanja za leđa</li>\n<li>Utorak posle podne: naći se sa prijateljicom na kafi, postaviti naredni plan aktivnosti</li>\n</ul>\n<p>Svaka aktivnost može biti fleksibilna. Zapamtite, svet ne počiva na Vašim leđima i neće nestati ako nešto odložite.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 5: Ciljevi i plan akcije",
+      "nivo": "2",
+      "id": "alat-5",
+      "u_sadrzaju": "Alat 5: Ciljevi i plan akcije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Odredite svoje ciljeve i način na koji želite da ih postignete.</strong> To je prvi korak koji će Vam pomoći da poboljšate sadašnju situaciju.</p>\n<p>Baš kao što je u trci potrebno dotrčati do cilja ili u fudbalu postići gol, potreban Vam je cilj na kome treba da radite, nešto što Vas vodi, zbog čega stremite novom danu i idete napred.</p>\n<p>Da biste izbegli razočaranje, neophodno je da postavite realne ciljeve, na primer: ponovo ćete organizovati druženje kod kuće i skuvati nešto. Sledeći korak je da izradite plan za postizanje cilja. Plan treba da bude skup jednostavnih aktivnosti i može biti podeljen na sate, dane ili nedelje.</p>\n<p>Ako niste sigurni u realnost i izvodljivost Vašeg plana, pokušajte da cilju pristupite putem drugačijih aktivnosti, i naravno, uvek se posavetujte sa lekarom, fizioterapeutom i bližnjima.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Prevazići bol ili upravljati bolom?",
+      "nivo": "3",
+      "id": "prevazici-bol-ili-upravljati-bolom"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Prevazići dugotrajni bol liči na kockanje! Previše radite u toku dobrog dana (dana kada se osećate dobro), a ako imate sreće, i sledećeg dana ste dobro. Najčešće ste, ipak, danima u krevetu. Upravljati bolom znači planirati aktivnosti i uredno ih se pridržavati, tako da se nepokretnost i naknadni zamor izbegnu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 6: Strpljenje",
+      "nivo": "2",
+      "id": "alat-6",
+      "u_sadrzaju": "Alat 6: Strpljenje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Imajte strpljenja.</strong></p>\n<p>Ponekad sve ovo traje i po nekoliko nedelja ili meseci dok promene ne postanu očigledne, npr. osetićete da ste bolje raspoloženi i veseliji zbog značajnog povećanja fizičke i, naravno, mentalne kondicije.</p>\n<p>Sa poboljšanjem stanja i blagostanjem dobićete želju da ono potraje i da aktivnosti koje prethodno niste mogli da obavljate ponovo počnete da upražnjavate. Odolite iskušenju da odjednom uradite previše, jer to povećava opasnost od neuspeha. Pravilo „jedno po jedno“ i dalje važi.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 7: Opuštanje",
+      "nivo": "2",
+      "id": "alat-7",
+      "u_sadrzaju": "Alat 7: Opuštanje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Naučite da se opustite.</strong></p>\n<p>Tehnike opuštanja su vrlo važne, jer sa jedne strane napregnuti mišići prave problem, a sa druge strane popušta Vaša psiha.</p>\n<p>Možete se opuštati na više načina: čitanjem, slušanjem muzike, radom u bašti, sa prijateljima, pomoću pravilnog abdominalnog disanja (pitajte lekara da Vam pokaže), meditiranjem, plesom ili šetnjom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 8: Kretanje",
+      "nivo": "2",
+      "id": "alat-8",
+      "u_sadrzaju": "Alat 8: Kretanje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Radite vežbe istezanja i krećite se.</strong></p>\n<p>Mnogi ljudi sa dugotrajnim bolom zaziru od sportskih aktivnosti jer se plaše da bi se bolovi zbog toga mogli pojačati. Ako se vežbe pravilno izvode, ovaj strah je nepotreban. Redovne i pravilne vežbe istezanja i kretanja mogu da ublaže teškoće. Telo se tako priprema za druge aktivnosti. Sport jača mišiće i poboljšava opšte stanje tela i duše.</p>\n<p>Imajte uvek na umu: početak treba da bude lagan, a potom postepeno i pažljivo pojačavajte tempo.</p>\n<p>Imajte na umu da su retko korišćeni i uspavani mišići bolniji od mišića koji se redovno koriste. Razgovarajte sa Vašim fizioterapeutom ili fitnes trenerom o vežbama istezanja i jačanja koje Vi možete redovno i pravilno upražnjavati, bez opasnosti da se povredite.</p>\n<p>Pri tome ne jačate samo mišiće i zglobove, nego i samopouzdanje. Plivanje ili trčanje u bazenu su takođe dobre vežbe za bolne zglobove.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 9: Dnevnik",
+      "nivo": "2",
+      "id": "alat-9",
+      "u_sadrzaju": "Alat 9: Dnevnik"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Vodite dnevnik i planirajte korake.</strong></p>\n<p>Dnevnik u koji ćete zapisivati svoje aktivnosti olakšava preglednost Vašeg napredovanja. Zabeležite koje ste uspehe u upravljanju bolom uspeli da postignete. Zapisivanje stvari koje nisu funkcionisale može takođe biti od pomoći. Često se više nauči iz grešaka nego iz uspeha.</p>\n<p>Potrudite se da svakodnevno unesete ponešto u Vaš dnevnik. Tako možete dokumentovano pratiti kako ste savladali veštinu upravljanja svojim bolom. Ovo će sigurno pozitivno delovati na Vaše samopouzdanje.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 10: Plan B",
+      "nivo": "2",
+      "id": "alat-10",
+      "u_sadrzaju": "Alat 10: Plan B"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Napravite plan B u slučaju neuspeha ili ponovnog javljanja bolova.</strong></p>\n<p>Da li je moguće sprovoditi sve ove alate, a da nemate recidive ili ne osetite neuspeh? Odgovor je NE.</p>\n<p>Zato je korisno da napravite plan koji Vam može pomoći u nošenju sa neuspehom ili preprekama. Posavetujte se sa Vašim lekarom ili drugim ljudima iz Vašeg okruženja ako ste nesigurni ili Vam je potrebna pomoć i podrška pri izradi ovog plana.</p>\n<p>Ako ste doživeli neuspeh, uvek zapišite šta ga je pokrenulo i šta Vam je pomoglo da ga savladate. Ova informacija Vam može pomoći da izbegnete novi neuspeh, odnosno da bolje upravljate uspehom. Savete za prevazilaženje neuspeha pročitajte u delu <a href=\"#neuspeh\">Saveti kod neuspeha</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 11: Timski rad",
+      "nivo": "2",
+      "id": "alat-11",
+      "u_sadrzaju": "Alat 11: Timski rad"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Radite zajedno sa svojim lekarom.</strong></p>\n<p>Timski rad je imperativ. Zamislite kako bi izgledalo da jedan sportski tim igra utakmicu bez zajedničke taktike.</p>\n<p>Kao što već znate, upravljanje bolom je teško. Nerealno je očekivati od lekara da sam reši ovaj problem. U ovoj igri Vi igrate glavnu ulogu.</p>\n<p>Vaše planove za svakodnevne aktivnosti, za postizanje ciljeva i postupke za prevladavanje neuspeha treba da podelite sa drugim ljudima koji brinu o Vašem zdravlju, a isto tako i sa porodicom i prijateljima. Sve uključene osobe na taj način mogu bolje da razumeju Vaš put do upravljanja bolom, da Vas podrže i da se zajedno sa Vama raduju Vašem uspehu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Alat 12: Posledice",
+      "nivo": "2",
+      "id": "alat-12",
+      "u_sadrzaju": "Alat 12: Posledice"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Svakoga dana dosledno primenjujte alate od 1 do 11.</strong></p>\n<p>Mnogi ljudi smatraju da je teško biti trajno dosledan. Možda se pitate: „Da li zaista moram svakodnevno da sprovodim alate od 1 do 11?“ Odgovor je DA, svakodnevno. Stvarno svakoga dana? Jednostavan odgovor je DA! Kao što ljudi sa dijabetesom uzimaju svoje lekove i moraju da se pridržavaju dijete, i Vi morate svakodnevno da ispunjavate svoje zadatke u sopstvenom lečenju.</p>\n<p>Možda neke od alata ne možete da primenite. Uzmite za primer automehaničara. Za Vas je, kao i za njega, korisno da imate više različitih alata pri ruci:</p>\n<ul>\n<li>prihvatanje bola,</li>\n<li>samoinicijativa,</li>\n<li>postavljanje prioriteta,</li>\n<li>postepen pristup,</li>\n<li>ciljevi i plan akcije,</li>\n<li>tehnike opuštanja,</li>\n<li>kretanje,</li>\n<li>dnevnik,</li>\n<li>plan B itd.</li>\n</ul>\n<p>i da izaberete kojim alatima ćete se koristiti. Nije tako teško!</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Predlozi za svakodnevni rad",
+      "nivo": "2",
+      "id": "svakodnevno",
+      "u_sadrzaju": "Predlozi za svakodnevni rad"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Vaš cilj je da za sprovođenje svih svakodnevnih aktivnosti i obavljanje zadataka imate poseban pristup. Potrebno je isto tako da Vam alat br. 4 uvek bude „spreman“.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Peglanje",
+      "nivo": "3",
+      "id": "peglanje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Umesto da jednom nedeljno peglate punu korpu opranog veša, pokušajte da više puta u toku sedmice peglate manje količine. Dakle:</p>\n<ul>\n<li>Nemojte peglati mnogo veša odjednom.</li>\n<li>Ne morate peglati svaki komad donjeg veša (npr. potkošulje).</li>\n<li>Veš koji nije hitno ispeglati peglajte nešto kasnije.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kupovina",
+      "nivo": "3",
+      "id": "kupovina"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Radije idite više puta nedeljno u kupovinu umesto jednom u veliku. Takođe je preporučljivo da idete u zajedničku kupovinu sa prijateljima, jer tako izbegavate da sami vučete teške torbe ili sanduke sa pićem do kola.</p>\n<p>Ovo su samo primeri kako da sebi olakšate; uvek možete improvizovati.</p>\n<p>Sigurno postoji još svakodnevnih aktivnosti i zadataka koje je poželjno da isplanirate pre nego što počnete da ih obavljate. Ako mislite o njima pre nego što počnete, imate više šanse da ih izvedete bez opterećenja, razočaranja ili, naravno, povratka bolova. Najzad, uspešnim savladavanjem zadataka raste i Vaše zadovoljstvo i samopouzdanje.</p>\n<p>Imajte uvek na umu: postepen pristup takođe znači i praviti pauzu pre nego što to od Vas zatraži Vaše telo.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Saveti kod neuspeha",
+      "nivo": "2",
+      "id": "neuspeh",
+      "u_sadrzaju": "Saveti kod neuspeha"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Očekivanje da nećete imati neuspehe i nove bolove je nerealno.</p>\n<p>Ljudi koji imaju tendenciju da sebi nametnu mnogo toga često upadaju nazad u svoje stare navike. Zato što se preopterećuju, doživljavaju neuspeh. Trebalo bi da izbegavate upadanje u paniku, što se, između ostalog, dešava mnogim ljudima. Rešenje može biti i pripremljen plan u kome ste već utvrdili postupke za slučaj bolova ili neuspeha: naš alat br. 10.</p>\n<p>Okidač za neuspeh je najčešće prevelika količina aktivnosti, koja za Vas predstavlja preopterećenje. Ovo se dešava kada je potrebno odjednom uraditi previše; tada je pritisak spolja veliki i zaboravlja se na problem sa bolom. Ne brinite! Ovo se dešava svakome.</p>\n<p>Ako niste sigurni kako treba da napravite svoj sopstveni plan B, pitajte svog lekara ili druge ljude koji se staraju o Vašem zdravlju.</p>\n<p>Dok traju bolovi, preporučuje se sledeće:</p>\n<ul>\n<li>mirujte, savesno uzimajte lekove, budite umereno aktivni, tj. do granice bola;</li>\n<li>pokušajte da izbegnete hitne obaveze i da ih odložite za vreme kada se osećate bolje, jer užurbanost i tenzija povećavaju Vaše bolove;</li>\n<li>podelite zadatke koje želite da obavite na (još) manje radne korake (vidite alat br. 4);</li>\n<li>pravite dovoljno duge pauze i opuštajte se;</li>\n<li>ne budite previše ponosni da zamolite druge za pomoć.</li>\n</ul>\n<p>Sposobnost da normalno i dobro živite sa dugotrajnim bolom se mora naučiti. Nemojte se obeshrabriti, jer je ovo moguće!</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Mirovanje",
+      "nivo": "3",
+      "id": "mirovanje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Stavite na papir Vaše dnevne radne aktivnosti i opterećenja, lezite malo i odmorite se, ali ne predugo, jer predugo ostajanje u krevetu izaziva brže slabljenje mišića. Na ovaj način dnevno izgubite oko 1% mišićne snage. Međutim, ako ostanete aktivni i pokretljivi, to ubrzava oporavak.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Redovno uzimanje lekova",
+      "nivo": "3",
+      "id": "redovno-uzimanje-lekova"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pridržavajte se propisane terapije u pogledu doze, vremena i dužine uzimanja prema uputstvu lekara ili farmaceuta.</p>\n<p>Ako morate redovno da uzimate lekove, preporučljivo je da imate podsetnik, kako ih ne biste zaboravili. Mnogim ljudima se jednostavno dešava da zaborave da ih uzmu, što može biti uzrok povratka bolova. Napravite sebi podsetnik (npr. nalepnicu), upotrebite alarm sata ili telefona ili zamolite nekoga da Vas podseti da treba da uzmete lekove.</p>\n<p>Molimo Vas da uvek imate na umu da uzimanjem lekova maskirate mišićni i koštani bol (leđa, vrat, ruke, kukovi...), što Vas može obmanuti i navesti da se preopteretite, misleći da se osećate bolje.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pomoć kod povratka bola u mišićima i kostima (leđa, vrat, ruke, kukovi)",
+      "nivo": "3",
+      "id": "pomoc-kod-povratka-bola-u-misicima-i-kos"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Za oslobađanje od akutnih bolova možete tokom prva 2 dana koristiti kocke leda umotane u vlažan peškir ili krpu i stavljati ih na svakih sat vremena po 5 minuta. Pri tome pazite da između leda i kože bude tkanina (odeća, peškir), kako bi se izbegle povrede kože.</p>\n<p>Ljudi sa reumatskim tegobama su ranije više voleli da koriste toplotu. U tom slučaju se preporučuju grejni jastučići, termofor ili nešto slično. Ovde treba paziti da ne dođe do pregrevanja. Osnovno je: „Vi odlučujete šta Vam odgovara.“ Ako niste sasvim sigurni, pitajte lekara za savet.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pravi stepen opuštanja",
+      "nivo": "3",
+      "id": "pravi-stepen-opustanja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Alat br. 7, odnosno opuštanje, još je jedna dobra opcija za prevazilaženje neuspeha ili pojave iznenadnog bola. Vi sami najbolje znate šta opuštanje za Vas znači, zato to i primenite. Prihvatite situaciju i činjenicu da imate bol. On će proći isto tako kao što je i došao.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Prava mera kretanja",
+      "nivo": "3",
+      "id": "prava-mera-kretanja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Kada se javi bol, trebalo bi posle početne faze mirovanja (1–2 dana) bezuslovno primeniti alat br. 8, tj. kretanje i trening. Prvo pažljivo izvodite vežbe istezanja i lagane sportske aktivnosti (kratku šetnju ili odlazak na fitnes). Ovo je korisno jer Vas brzo vraća u stanje uobičajene pokretljivosti.</p>\n<p>Možda izgleda neobično da u ovakvoj situaciji budete aktivni, ali nije tako! Aktivnost je deo sopstvene životne odgovornosti u prevladavanju bola.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Saveti za telesno blagostanje",
+      "nivo": "2",
+      "id": "blagostanje",
+      "u_sadrzaju": "Saveti za telesno blagostanje"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Razne sportske grupe",
+      "nivo": "3",
+      "id": "razne-sportske-grupe"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ima mnogo sportskih aktivnosti koje mogu doprineti Vašem boljitku. Mnogi fitnes centri, sportska društva, kao i male grupe koje vode edukovani treneri, sigurno imaju ovakve kurseve u svom programu. Najpoznatiji i najdelotvorniji su:</p>\n<ul>\n<li>joga,</li>\n<li>tai či,</li>\n<li>pilates.</li>\n</ul>\n<p>Uvek pitajte da li polaznici kursa koji imaju hronični bol mogu da imaju nadzor odgovarajućeg kvalifikovanog trenera. Vaš trener treba da Vas nauči i motiviše da vežbe izvodite primerenim tempom i da radite samo one koje Vam čine dobro.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zdravo upravljanje Vašim telom",
+      "nivo": "3",
+      "id": "zdravo-upravljanje-vasim-telom"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Vrlo je važno da osluškujete svoje telo i pazite na njega. Mislite o tome na ovaj način:</p>\n<ul>\n<li>Mirujte onda kada telo to od Vas traži.</li>\n<li>Hranite se zdravo.</li>\n<li>Dovoljno spavajte, ali samo noću (spavanje u toku dana treba izbegavati, ako je moguće).</li>\n<li>Imajte vremena u toku dana za telesnu higijenu.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "15 dobrih razloga zašto je telesna vežba dobra za Vas",
+      "nivo": "3",
+      "id": "15-dobrih-razloga-zasto-je-telesna-vezba"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Vežbanje, jačanje i istrajnost:</p>\n<ul>\n<li>poboljšavaju i održavaju opšte blagostanje,</li>\n<li>jačaju muskulaturu,</li>\n<li>povećavaju performanse kardiovaskularnog sistema (srce, pluća, krvni sudovi),</li>\n<li>poboljšavaju pokretljivost,</li>\n<li>poboljšavaju koordinaciju i osećaj ravnoteže,</li>\n<li>povećavaju izdržljivost i istrajnost,</li>\n<li>olakšavaju kontrolu težine,</li>\n<li>pomažu u sprečavanju ukočenosti zglobova,</li>\n<li>povećavaju sposobnost tela da izgradi sopstvene prirodne blokatore bola (endorfine) u nervnom sistemu, što podržava kontrolu nad bolom,</li>\n<li>otklanjaju smetnje kod spavanja,</li>\n<li>smanjuju umor, a povećavaju energiju,</li>\n<li>snižavaju prenapregnutost mišića, stres i frustracije,</li>\n<li>pomažu u neutralisanju depresije i anksioznosti,</li>\n<li>podržavaju pozitivan životni stav,</li>\n<li>često olakšavaju upoznavanje sa drugim ljudima.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Konzumiranje vode čini čuda",
+      "nivo": "3",
+      "id": "konzumiranje-vode-cini-cuda"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Važno je za svakog čoveka da pije dovoljno vode, a ako se bavite sportom, utoliko je važnije. Obratite pažnju da pijete više vode nakon sportskih aktivnosti.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Torba-sa-alatom-protiv-bola.pptx.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa slikama i ilustracijama.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"podrska.html\">Podrška ORS-a</a></p>"
+    }
+  ]
+}

@@ -26,6 +26,18 @@
    {
     "tekst": "Artritis traži vežbanje (čitajte na sajtu)",
     "link": "vezbe-za-zglobove.html"
+   },
+   {
+    "tekst": "Reumatoidni artritis: vodič za bolesnike (čitajte na sajtu)",
+    "link": "vodic-reumatoidni-artritis.html"
+   },
+   {
+    "tekst": "Hronični artritisi, ORS 2024 (čitajte na sajtu)",
+    "link": "vodic-artritis.html"
+   },
+   {
+    "tekst": "Reumatoidni artritis i vežbe (čitajte na sajtu)",
+    "link": "vodic-ra-vezbe.html"
    }
   ],
   "kratko_en": "Rheumatoid arthritis",
@@ -111,7 +123,13 @@
     "sr": "Sistemska skleroza ili sklerodermija: Rejnoov fenomen, zadebljanje kože, zahvatanje pluća i drugih organa, kontrole i lečenje. Grupa ORS-a.",
     "en": "Systemic sclerosis or scleroderma: Raynaud's phenomenon, skin thickening, lung and organ involvement, check-ups and treatment. The ORS group."
    }
-  }
+  },
+  "materijali": [
+   {
+    "tekst": "Sistemska skleroza: priručnik za bolesnike (čitajte na sajtu)",
+    "link": "vodic-sistemska-skleroza.html"
+   }
+  ]
  },
  {
   "slug": "aksijalni-spondiloartritis",
@@ -131,6 +149,14 @@
    {
     "tekst": "Aksijalni spondiloartritis: brošura (čitajte na sajtu)",
     "link": "vest-631.html"
+   },
+   {
+    "tekst": "Vodič za bolesnike sa ankilozirajućim spondilitisom (čitajte na sajtu)",
+    "link": "vodic-ankilozirajuci-spondilitis.html"
+   },
+   {
+    "tekst": "Hronični artritisi, ORS 2024 (čitajte na sajtu)",
+    "link": "vodic-artritis.html"
    }
   ],
   "kratko_ime": "Aksijalni spondiloartritis",
@@ -176,7 +202,13 @@
     "sr": "Psorijazni artritis kod osoba sa psorijazom: bol i otok zglobova i prstiju, zahvatanje kičme, dijagnoza, lečenje i saveti za svaki dan.",
     "en": "Psoriatic arthritis in people with psoriasis: painful, swollen joints and fingers, spine involvement, diagnosis, treatment and everyday tips."
    }
-  }
+  },
+  "materijali": [
+   {
+    "tekst": "Hronični artritisi, ORS 2024 (čitajte na sajtu)",
+    "link": "vodic-artritis.html"
+   }
+  ]
  },
  {
   "slug": "fibromijalgija",
