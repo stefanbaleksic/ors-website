@@ -1204,3 +1204,17 @@ html.vid-plavo-zuta { filter: url(#vid-plavo-zuta); }
 
 /* Kontakt: izbor grada se prikazuje od prvog iscrtavanja kad JavaScript radi, pa se sadržaj ispod ne pomera (CLS) */
 html.js [data-izbor-grada][hidden] { display: block !important; }
+
+/* Pretplata na kalendar (ispod svih događaja) i stranica Novo na sajtu */
+.kal-pretplata { margin-top: 28px; }
+.kal-pretplata .kal-adresa { margin-top: 6px; font-size: .88rem; }
+.kal-pretplata code { overflow-wrap: anywhere; user-select: all; }
+.bilten-mesec h3 { font-size: 1.05rem; margin: 18px 0 6px; }
+
+/* Za medije: logo i boje */
+.mediji-logo, .mediji-boje { list-style: none; padding: 0; margin: 12px 0 18px; display: flex; flex-wrap: wrap; gap: 16px; }
+.mediji-logo li { flex: 1 1 220px; border: 1px solid var(--linija); border-radius: var(--r); padding: 18px; background: var(--bela); }
+.mediji-logo img { display: block; max-width: 100%; height: 120px; width: auto; margin: 0 auto 12px; object-fit: contain; }
+.mediji-logo p { margin: 0; text-align: center; }
+.mediji-boje li { display: flex; align-items: center; gap: 10px; flex: 1 1 200px; }
+.boja-uzorak { width: 44px; height: 44px; border-radius: var(--r-sm); flex: none; border: 1px solid var(--linija); }

@@ -221,12 +221,12 @@ MENI = [("bolesti", "Bolesti", "bolesti.html", [
             ("Psihološki kutak", "podrska.html#psiholoski-kutak"), ("Kurs samopomoći", "podrska.html#kurs-samopomoci"),
             ("Vežbe za članove", "podrska.html#vezbe"), ("Prava pacijenata", "prava-pacijenata.html"), ("Najčešća pitanja", "cesta-pitanja.html"), ("Svakodnevni život", "svakodnevni-zivot.html"), ("Za porodicu i prijatelje", "porodica.html"), ("Lako za čitanje", "lako-za-citanje.html")]),
         ("dogadjaji", "Vesti", "dogadjaji.html", [
-            ("Kalendar događaja", "dogadjaji.html"), ("Najnovije vesti", "vesti.html"), ("Mesečni bilten", "bilten.html"), ("Arhiva od 2015.", "arhiva.html"),
+            ("Kalendar događaja", "dogadjaji.html"), ("Najnovije vesti", "vesti.html"), ("Mesečni bilten", "bilten.html"), ("Novo na sajtu", "novo-na-sajtu.html"), ("Arhiva od 2015.", "arhiva.html"),
             ("Galerija", "galerija.html"), ("Kongres UReS/ORS", "tema-kongres.html"), ("EULAR i Evropa", "tema-eular.html")]),
         ("projekti", "Projekti", "projekti.html", []),
         ("o-nama", "O nama", "o-nama.html", [
             ("Ko smo mi", "o-nama.html#ko-smo-mi"), ("Misija, vizija i ciljevi", "o-nama.html#misija"), ("Naš tim", "o-nama.html#ljudi"), ("Partneri i donatori", "o-nama.html#partneri"),
-            ("Izveštaji o radu", "o-nama.html#izvestaji"), ("Članstvo", "clanstvo.html"), ("Kontakt i podružnice", "kontakt.html")])]
+            ("Izveštaji o radu", "o-nama.html#izvestaji"), ("Članstvo", "clanstvo.html"), ("Kontakt i podružnice", "kontakt.html"), ("Za medije", "za-medije.html")])]
 
 # Profili ORS-a na društvenim mrežama. Dodajte red kad udruženje otvori novi profil (npr. X, Threads, TikTok).
 MREZE = [
@@ -657,11 +657,13 @@ def stranica_html(meta, telo, ime_fajla, pismo):
       <li><a href="donacije.html">Podrži nas</a></li>
       <li><a href="projekti.html">Projekti</a></li>
       <li><a href="o-nama.html#izvestaji">Izveštaji o radu</a></li>
-      <li><a href="kontakt.html#podruznice">Podružnice</a></li></ul></div>
+      <li><a href="kontakt.html#podruznice">Podružnice</a></li>
+      <li><a href="za-medije.html">Za medije</a></li></ul></div>
     <div><h2>Vesti i događaji</h2><ul>
       <li><a href="dogadjaji.html">Kalendar događaja</a></li>
       <li><a href="vesti.html">Najnovije vesti</a></li>
       <li><a href="arhiva.html">Arhiva od 2015.</a></li>
+      <li><a href="novo-na-sajtu.html">Novo na sajtu</a></li>
       <li><a href="galerija.html">Galerija</a></li>
       <li><a href="tema-kongres.html">Kongres UReS/ORS</a></li>
       <li><a href="tema-eular.html">EULAR i Evropa</a></li></ul></div>
@@ -1166,6 +1168,22 @@ def lista_dogadjaja(dog):
         out.append('<li class="dogadjaj%s">%s<div><h3>%s</h3>%s<p>%s</p>%s</div></li>'
                    % (" rezeda" if i % 2 else "", kocka, d["naslov"], kada, d.get("opis", ""), kal))
     return '<ul class="dogadjaji">%s</ul>' % "".join(out)
+
+
+def pretplata_kalendar():
+    """Okvir ispod svih događaja: pretplata na zajednički kalendar static/kalendar/ors.ics (site.js pravi webcal:// link)."""
+    for t in (("Svi događaji u vašem kalendaru", "All events in your calendar"),
+              ("Pretplatite se jednom i događaji udruženja stižu sami u kalendar na telefonu ili računaru. Kada dodamo novi događaj, pojaviće se i kod vas.",
+               "Subscribe once and the association's events arrive automatically in the calendar on your phone or computer. When we add a new event, it will appear for you too."),
+              ("Pretplatite se na kalendar", "Subscribe to the calendar"),
+              ("Google kalendar: Ostali kalendari › + › Sa URL-a, pa nalepite adresu", "Google Calendar: Other calendars › + › From URL, then paste the address"),
+              ("Adresa kalendara:", "Calendar address:")):
+        _par(*t)
+    return ('<div class="okvir kal-pretplata"><h2>Svi događaji u vašem kalendaru</h2>'
+            '<p>Pretplatite se jednom i događaji udruženja stižu sami u kalendar na telefonu ili računaru. Kada dodamo novi događaj, pojaviće se i kod vas.</p>'
+            '<p class="dodaj-kal"><a href="{{ROOT}}static/kalendar/ors.ics" data-webcal>{{IKONA:kalendar}}Pretplatite se na kalendar</a></p>'
+            '<p class="kal-adresa"><span>Adresa kalendara:</span> <code data-kal-adresa data-notr>%s/static/kalendar/ors.ics</code></p>'
+            '<p class="kal-adresa">Google kalendar: Ostali kalendari › + › Sa URL-a, pa nalepite adresu</p></div>') % SAJT_URL
 
 
 def lista_bolesti(bolesti):
@@ -2046,6 +2064,57 @@ def napravi_biltene(arhiva, dana=400):
             f.write(h)
 
 
+def napravi_mesecne_biltene(arhiva, broj_meseci=13):
+    """dist/bilten/mesec-GGGG-MM.html: mesečni bilten (mejl) sa svim vestima tog meseca, sam se sastavlja iz arhive.
+    Šalje ga .github/workflows/mesecni-bilten.yml (alati/bilten-mesec.py) prvog dana u mesecu, za prethodni mesec."""
+    put = os.path.join(SRC, "sabloni", "bilten.html")
+    if not os.path.exists(put):
+        return
+    sablon = re.sub(r"^\s*<!--.*?-->\s*", "", open(put, encoding="utf-8").read(), flags=re.S)
+    a_ = BILTEN_ADRESA
+    meseci = {}
+    for a in arhiva:
+        meseci.setdefault(a["datum"][:7], []).append(a)
+    os.makedirs(os.path.join(DIST, "bilten"), exist_ok=True)
+    f_ = "font-family:Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;"
+    for k in sorted(meseci, reverse=True)[:broj_meseci]:
+        vesti = sorted(meseci[k], key=lambda a: a["datum"])
+        g, m = int(k[:4]), int(k[5:])
+        mesec = "%s %d." % (MESECI_NOM[m - 1], g)
+        br = len(vesti)
+        rec = "tekst" if br % 10 == 1 and br % 100 != 11 else ("teksta" if br % 10 in (2, 3, 4) and br % 100 not in (12, 13, 14) else "tekstova")
+        prva = next((a for a in reversed(vesti) if a.get("slika")), None)
+        sl = ""
+        if prva:
+            sl = ('<div style="height:22px;line-height:22px;font-size:22px;">&nbsp;</div><a href="%svest-%d.html" target="_blank"><img src="%s" width="520" alt="%s" class="fluid" '
+                  'style="width:100%%;max-width:520px;height:auto;border-radius:14px;"></a>' % (
+                      a_, prva["id"], mejl_slika(slika(prva["slika"]), a_), html.escape(prva.get("slika_opis") or SLIKE_ALT.get(prva["slika"], ""), quote=True)))
+        tekst = ""
+        for a in reversed(vesti):
+            link = a_ + "vest-%d.html" % a["id"]
+            izvod = _bez_html(a.get("izvod", ""))
+            izvod = izvod[:220].rsplit(" ", 1)[0] + "…" if len(izvod) > 220 else izvod
+            tekst += ('<p class="tx2" style="margin:0 0 2px 0;%sfont-size:13px;line-height:18px;color:#5A5060;">%d. %s %d.</p>'
+                      '<h2 class="tx" style="margin:0 0 6px 0;%sfont-size:20px;line-height:26px;font-weight:800;color:#2B2330;"><a href="%s" target="_blank" style="color:#2B2330;text-decoration:none;">%s</a></h2>'
+                      '<p class="tx2" style="margin:0 0 6px 0;%sfont-size:16px;line-height:24px;color:#5A5060;">%s</p>'
+                      '<p style="margin:0 0 24px 0;%sfont-size:15px;line-height:22px;"><a href="%s" target="_blank" style="color:#B8188A;font-weight:700;text-decoration:underline;">Pročitajte ceo tekst</a></p>') % (
+                f_, int(a["datum"][8:10]), MESECI_GEN_SR[m - 1], g, f_, link, html.escape(_bez_html(a["naslov"]), quote=False), f_, html.escape(izvod, quote=False), f_, link)
+        zamene = {
+            "{{NASLOV_CIST}}": "Bilten ORS-a: %s" % mesec, "{{PREDNASLOV}}": "Vesti Udruženja obolelih od reumatskih bolesti Srbije iz %s %d.: %d %s." % (MESECI_GEN_SR[m - 1], g, br, rec),
+            "{{ADRESA}}": a_, "{{ADRESA_TEKST}}": re.sub(r"^https?://|/$", "", a_), "{{TEMA}}": "Mesečni bilten",
+            "{{DATUM}}": mesec, "{{NASLOV}}": "Šta je novo u udruženju: %s" % mesec,
+            "{{IZVOD}}": "U %s %d. objavili smo %d %s. Ovde su ukratko, a ceo tekst je na sajtu." % (MESECI_LOK[m - 1], g, br, rec),
+            "{{SLIKA}}": sl, "{{LINK}}": a_ + "bilten.html#m" + k, "{{TEKST}}": tekst,
+        }
+        h = sablon
+        for x, v in zamene.items():
+            h = h.replace(x, v)
+        h = h.replace(">Pročitajte na sajtu<", ">Sve vesti meseca na sajtu<")
+        with open(os.path.join(DIST, "bilten", "mesec-%s.html" % k), "w", encoding="utf-8") as f:
+            f.write(h)
+
+
+MESECI_LOK = ["januaru", "februaru", "martu", "aprilu", "maju", "junu", "julu", "avgustu", "septembru", "oktobru", "novembru", "decembru"]
 MESECI_GEN_SR = ["januara", "februara", "marta", "aprila", "maja", "juna", "jula", "avgusta", "septembra", "oktobra", "novembra", "decembra"]
 
 
@@ -2520,7 +2589,7 @@ def zameni_oznake(s, ctx):
     s = s.replace("{{VESTI:3}}", kartice_vesti(ctx["vesti"][:3]))
     s = s.replace("{{VESTI:SVE}}", kartice_vesti(ctx["vesti"]))
     s = s.replace("{{DOGADJAJI:3}}", lista_dogadjaja(ctx["dogadjaji"][:3]))
-    s = s.replace("{{DOGADJAJI:SVE}}", lista_dogadjaja(ctx["dogadjaji"]))
+    s = s.replace("{{DOGADJAJI:SVE}}", lista_dogadjaja(ctx["dogadjaji"]) + pretplata_kalendar())
     s = s.replace("{{BOLESTI}}", lista_bolesti(ctx["bolesti"]))
     cipovi = ""
     for b in ctx["bolesti"]:
@@ -2738,28 +2807,91 @@ def stranica_biltena(arhiva, broj_meseci=12):
     return meta, '<div class="wrap sadrzaj-raspored"><div class="tekst bilten">%s</div>%s</div>' % (telo, bocno)
 
 
-def napravi_rss(arhiva, pismo="lat", broj=30):
-    """RSS 2.0 izvor sa poslednjih 30 vesti (latinica i ćirilica)."""
+def stranica_novo(arhiva, broj_meseci=12):
+    """„Novo na sajtu“: izmene na sajtu (src/podaci/novo-na-sajtu.json, CMS) i nove vesti, po mesecima."""
+    izmene = ucitaj("novo-na-sajtu.json")
+    po_mesecu = {}
+    for x in izmene:
+        po_mesecu.setdefault(x["datum"][:7], ([], []))[0].append(x)
+        _par(x["naslov"], x.get("naslov_en", ""))
+        _par(x.get("opis", ""), x.get("opis_en", ""))
+    for a in arhiva:
+        po_mesecu.setdefault(a["datum"][:7], ([], []))[1].append(a)
+    for t in (("Izmene na sajtu", "Changes to the website"), ("Nove vesti", "New articles"), ("Ceo mesec u biltenu", "The whole month in the bulletin"),
+              ("Na ovoj stranici", "On this page"), ("Pratite preko RSS-a", "Follow via RSS"), ("RSS izvor", "RSS feed"),
+              ("Novi tekstovi stižu sami u vaš čitač vesti (npr. Feedly, Inoreader ili aplikaciju za podkaste i vesti na telefonu).",
+               "New articles arrive automatically in your feed reader (e.g. Feedly, Inoreader or a news app on your phone)."),
+              ("Novo na sajtu", "What's new on the website"), ("Pogledajte", "Take a look")):
+        _par(*t)
+    sadrzaj, telo = [], ""
+    for k in sorted(po_mesecu, reverse=True)[:broj_meseci]:
+        izm, vesti = po_mesecu[k]
+        g, m = int(k[:4]), int(k[5:])
+        naslov = "%s %d." % (MESECI_NOM[m - 1].capitalize(), g)
+        _par(naslov, "%s %d" % (MESECI_NOM_EN[m - 1], g))
+        sadrzaj.append('<li><a href="#n%s">%s</a></li>' % (k, naslov))
+        telo += '<section class="bilten-mesec" aria-labelledby="n%s"><h2 id="n%s">%s</h2>' % (k, k, naslov)
+        if izm:
+            telo += '<h3>Izmene na sajtu</h3><ul class="bilten-lista">'
+            for x in izm:
+                link = (' <a href="%s">Pogledajte</a>' % x["link"]) if x.get("link") else ""
+                telo += '<li><strong>%s</strong><time datetime="%s">%s</time><p>%s</p>%s</li>' % (
+                    html.escape(x["naslov"], quote=False), x["datum"], lep_datum(x["datum"]), html.escape(x.get("opis", ""), quote=False), link)
+            telo += "</ul>"
+        if vesti:
+            telo += '<h3>Nove vesti</h3><ul class="bilten-lista">'
+            for a in vesti:
+                telo += '<li data-vest="%d"><a href="%s">%s</a><time datetime="%s">%s</time></li>' % (
+                    a["id"], VEST_LINK[a["id"]], html.escape(a["naslov"], quote=False), a["datum"], lep_datum(a["datum"]))
+            telo += '</ul><p><a href="bilten.html#m%s">Ceo mesec u biltenu</a></p>' % k
+        telo += "</section>"
+    bocno = ('<aside class="bocno sidebar"><div class="okvir"><h2>Na ovoj stranici</h2><ul class="sadrzaj-stranice">%s</ul></div>'
+             '<div class="okvir"><h2>Pratite preko RSS-a</h2><p>Novi tekstovi stižu sami u vaš čitač vesti (npr. Feedly, Inoreader ili aplikaciju za podkaste i vesti na telefonu).</p>'
+             '<a class="dugme dugme-obrub dugme-mali" href="rss.xml">RSS izvor</a></div></aside>') % "".join(sadrzaj)
+    meta = {"naslov": "Novo na sajtu", "meni": "dogadjaji", "mrvice": [("Događaji i vesti", "dogadjaji.html")],
+            "opis": "Šta je novo na sajtu Udruženja obolelih od reumatskih bolesti Srbije: nove stranice, mogućnosti i vesti, mesec po mesec.",
+            "uvod": "Nove stranice, nove mogućnosti i nove vesti, mesec po mesec."}
+    _par(meta["opis"], "What's new on the website of the Association of People with Rheumatic Diseases of Serbia: new pages, features and news, month by month.")
+    _par(meta["uvod"], "New pages, new features and new articles, month by month.")
+    return meta, '<div class="wrap sadrzaj-raspored"><div class="tekst bilten">%s</div>%s</div>' % (telo, bocno)
+
+
+def napravi_rss(arhiva, pismo="lat", broj=30, en=None):
+    """RSS 2.0 izvor sa poslednjih 30 vesti: latinica, ćirilica i engleski (samo prevedene vesti, prevodilac `en`)."""
     from email.utils import format_datetime
     from datetime import datetime, timezone
-    pre = "" if pismo == "lat" else "cir/"
+    pre = PREFIKS[pismo]
     naslov_k = "ORS: vesti udruženja"
-    stavke = ""
-    for a in arhiva[:broj]:
+    stavke, n_st = "", 0
+    for a in arhiva:
+        if n_st == broj:
+            break
         url = "%s/%s%s" % (SAJT_URL, pre, VEST_LINK[a["id"]])
         dt = datetime.strptime(a["datum"], "%Y-%m-%d").replace(hour=9, tzinfo=timezone.utc)
         n, iz = a["naslov"], a.get("izvod", "")
         if pismo == "cir":
             n, iz = prevedi_html(n), prevedi_html(iz)
+        elif pismo == "en":
+            if a["id"] not in EN_VESTI:
+                continue
+            n, ok = en._prevedi(html.escape(n, quote=False), "rss.xml")
+            if not ok:
+                continue
+            n = html.unescape(n)
+            iz_en, ok = en._prevedi(html.escape(iz, quote=False), "rss.xml") if iz else ("", True)
+            iz = html.unescape(iz_en) if ok else ""
+        n_st += 1
         stavke += "<item><title>%s</title><link>%s</link><guid isPermaLink=\"true\">%s</guid><pubDate>%s</pubDate><description>%s</description></item>" % (
             html.escape(n), url, url, format_datetime(dt), html.escape(iz))
     opis = "Vesti Udruženja obolelih od reumatskih bolesti Srbije"
     if pismo == "cir":
         naslov_k, opis = prevedi_html(naslov_k), prevedi_html(opis)
+    elif pismo == "en":
+        naslov_k, opis = "ORS: association news", "News from the Association of People with Rheumatic Diseases of Serbia"
     x = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
          '<title>%s</title><link>%s/%s</link><description>%s</description><language>%s</language>'
          '<atom:link href="%s/%srss.xml" rel="self" type="application/rss+xml"/>%s</channel></rss>') % (
-        html.escape(naslov_k), SAJT_URL, pre, html.escape(opis), "sr-Latn" if pismo == "lat" else "sr-Cyrl", SAJT_URL, pre, stavke)
+        html.escape(naslov_k), SAJT_URL, pre, html.escape(opis), {"lat": "sr-Latn", "cir": "sr-Cyrl", "en": "en"}[pismo], SAJT_URL, pre, stavke)
     with open(os.path.join(DIST, PREFIKS[pismo], "rss.xml"), "w", encoding="utf-8") as f:
         f.write(x)
 
@@ -2783,6 +2915,69 @@ def prevedi_ascii(t):
     for a, b in (("č", "c"), ("ć", "c"), ("š", "s"), ("ž", "z"), ("đ", "dj")):
         t = t.replace(a, b)
     return t
+
+
+def _ics_red(r):
+    """Prelomi red .ics fajla na 75 bajtova (RFC 5545)."""
+    b, out = r.encode("utf-8"), []
+    while len(b) > 75:
+        i = 75 if not out else 74
+        while (b[i] & 0xC0) == 0x80:
+            i -= 1
+        out.append(b[:i].decode("utf-8"))
+        b = b[i:]
+    out.append(b.decode("utf-8"))
+    return "\r\n ".join(out)
+
+
+def napravi_kalendar_sve(dogadjaji):
+    """static/kalendar/ors.ics: svi događaji u jednom kalendaru za pretplatu (nedeljni, godišnji i oni sa tačnim datumom)."""
+    esc = lambda t: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;").strip()
+    danas = date.today()
+    stamp = "DTSTAMP:%sT000000Z" % danas.strftime("%Y%m%d")
+    r = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ORS//Kalendar//SR", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+         "X-WR-CALNAME:ORS: događaji udruženja", "X-WR-TIMEZONE:Europe/Belgrade",
+         "X-WR-CALDESC:Događaji Udruženja obolelih od reumatskih bolesti Srbije", "REFRESH-INTERVAL;VALUE=DURATION:P1D",
+         "X-PUBLISHED-TTL:P1D",
+         "BEGIN:VTIMEZONE", "TZID:Europe/Belgrade",
+         "BEGIN:DAYLIGHT", "TZOFFSETFROM:+0100", "TZOFFSETTO:+0200", "TZNAME:CEST", "DTSTART:19700329T020000",
+         "RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU", "END:DAYLIGHT",
+         "BEGIN:STANDARD", "TZOFFSETFROM:+0200", "TZOFFSETTO:+0100", "TZNAME:CET", "DTSTART:19701025T030000",
+         "RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU", "END:STANDARD", "END:VTIMEZONE"]
+    n = 0
+    for d in dogadjaji:
+        k = d.get("ics") or {}
+        naslov = esc(k.get("naslov") or d["naslov"])
+        opis = esc(" ".join(x if x.rstrip()[-1:] in ".!?" else x.rstrip() + "." for x in (d.get("kada", ""), k.get("opis") or d.get("opis", "")) if x.strip()))
+        ime = k.get("ime") or re.sub(r"[^a-z0-9]+", "-", prevedi_ascii(re.sub(r"<[^>]+>", "", d["naslov"]).lower())).strip("-")
+        if k.get("godisnje"):
+            god = danas.year - 1   # i prošlogodišnji, da kalendar ne bude prazan posle datuma
+            dan = date(god, int(k["godisnje"][:2]), int(k["godisnje"][2:]))
+            vreme = ["DTSTART;VALUE=DATE:%s" % dan.strftime("%Y%m%d"), "DTEND;VALUE=DATE:%s" % date.fromordinal(dan.toordinal() + 1).strftime("%Y%m%d"),
+                     "RRULE:FREQ=YEARLY"]
+        elif k.get("dani") and k.get("od"):
+            prvi = min(DANI_ICS.index(x) for x in k["dani"].split(","))
+            dan = date.fromordinal(danas.toordinal() - 7 * 4 + ((prvi - danas.weekday()) % 7)).strftime("%Y%m%d")
+            vreme = ["DTSTART;TZID=Europe/Belgrade:%sT%s00" % (dan, k["od"]), "DTEND;TZID=Europe/Belgrade:%sT%s00" % (dan, k["do"]),
+                     "RRULE:FREQ=WEEKLY;BYDAY=%s" % k["dani"]]
+        elif d.get("datum") and not d.get("svake_godine"):
+            dan = date.fromisoformat(d["datum"][:10])
+            vreme = ["DTSTART;VALUE=DATE:%s" % dan.strftime("%Y%m%d"), "DTEND;VALUE=DATE:%s" % date.fromordinal(dan.toordinal() + 1).strftime("%Y%m%d")]
+        else:
+            continue   # bez tačnog termina (npr. samo godina ili dežurstvo bez satnice)
+        r += ["BEGIN:VEVENT", "UID:%s@ors.rs" % ime, stamp] + vreme + ["SUMMARY:%s" % naslov]
+        if k.get("mesto"):
+            r.append("LOCATION:%s" % esc(k["mesto"]))
+        if opis:
+            r.append("DESCRIPTION:%s" % opis)
+        r += ["URL:%s/dogadjaji.html" % SAJT_URL, "END:VEVENT"]
+        n += 1
+    r.append("END:VCALENDAR")
+    fasc = os.path.join(DIST, "static", "kalendar")
+    os.makedirs(fasc, exist_ok=True)
+    with open(os.path.join(fasc, "ors.ics"), "w", encoding="utf-8", newline="") as f:
+        f.write("\r\n".join(_ics_red(x) for x in r) + "\r\n")
+    return n
 
 
 def napravi_kalendar(dogadjaji):
@@ -2986,6 +3181,8 @@ def napravi():
         strane.append(("bolest-%s.html" % b["slug"], meta, telo))
     meta, telo = stranica_biltena(arhiva)
     strane.append(("bilten.html", meta, telo))
+    meta, telo = stranica_novo(arhiva)
+    strane.append(("novo-na-sajtu.html", meta, telo))
     if KOMPAKTNO:
         for g in sorted({a["datum"][:4] for a in arhiva}, reverse=True):
             meta, telo = stranica_godine(g, [a for a in arhiva if a["datum"][:4] == g])
@@ -3076,9 +3273,10 @@ def napravi():
         with open(os.path.join(DIST, PREFIKS[pismo], "pretraga-tekst.json"), "w", encoding="utf-8") as f:
             json.dump(mapa, f, ensure_ascii=False, separators=(",", ":"))
     napravi_kalendar(ctx["dogadjaji"])
+    napravi_kalendar_sve(ctx["dogadjaji"])
     napravi_rss(ARHIVA, "lat")
     napravi_rss(ARHIVA, "cir")
-    shutil.copyfile(os.path.join(DIST, "rss.xml"), os.path.join(DIST, "en", "rss.xml"))  # engleske stranice vode na latinični izvor
+    napravi_rss(ARHIVA, "en", en=en)
     with open(os.path.join(DIST, "manifest.webmanifest"), "w", encoding="utf-8") as f:
         json.dump({"name": "ORS — Udruženje obolelih od reumatskih bolesti Srbije", "short_name": "ORS", "lang": "sr-Latn",
                    "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#FFFFFF", "theme_color": "#B8188A",
@@ -3088,6 +3286,7 @@ def napravi():
                   f, ensure_ascii=False)
     napravi_sw(strane)
     napravi_biltene(arhiva)
+    napravi_mesecne_biltene(arhiva)
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
         # Botovi koji kopiraju sadržaj za trening AI modela su isključeni; pretraga i običan pristup su dozvoljeni.
         ai = ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Bytespider", "PerplexityBot", "Applebot-Extended", "Meta-ExternalAgent", "cohere-ai", "Omgilibot", "Diffbot"]

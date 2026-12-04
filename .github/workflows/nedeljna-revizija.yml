@@ -1,0 +1,70 @@
+# Jednom nedeljno: provera SVIH stranica (tri pisma, svetla i tamna tema) na pristupačnost (axe, WCAG 2.2 AA)
+# i brzinu (težina, zahtevi, CLS, LCP). Provera posle svake izmene (provera-pristupacnosti.yml) gleda samo
+# glavne stranice; ova hvata i ono što se promeni u starim vestima ili brošurama.
+# Kad nađe problem, otvara Issue „Nedeljna provera sajta“ (vlasnik dobija mejl), sledeći put dopisuje u isti;
+# kad je sve u redu, otvoreni Issue se sam zatvara.
+name: Nedeljna provera pristupačnosti i brzine
+
+on:
+  schedule:
+    - cron: "41 3 * * 0"   # nedeljom rano ujutru
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  revizija:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Biblioteke
+        run: |
+          pip install "pillow>=11" "numpy>=2"
+          cd alati && npm install --no-save --no-audit --no-fund axe-core@4.10.2 playwright@1.49.1
+          npx playwright install --with-deps chromium
+
+      - name: Pravljenje sajta
+        run: python3 build.py
+
+      - name: Provera svih stranica
+        id: provera
+        continue-on-error: true
+        run: |
+          (cd dist && python3 -m http.server 8766 >/dev/null 2>&1 &)
+          sleep 2
+          cd alati && node nedeljna-revizija.js http://localhost:8766/ ../dist ../izvestaj.md
+
+      - name: Issue kad ima problema
+        if: ${{ steps.provera.outcome == 'failure' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "" >> izvestaj.md
+          echo "Ceo zapis: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" >> izvestaj.md
+          BROJ=$(gh issue list --state open --label nedeljna-provera --json number -q '.[0].number' 2>/dev/null || true)
+          if [ -n "$BROJ" ]; then
+            gh issue comment "$BROJ" --body-file izvestaj.md
+          else
+            gh label create nedeljna-provera --color 1B735D --description "Nedeljna provera pristupačnosti i brzine svih stranica" 2>/dev/null || true
+            gh issue create --title "Nedeljna provera sajta: pristupačnost i brzina" --label nedeljna-provera --body-file izvestaj.md
+          fi
+
+      - name: Zatvori Issue kad je sve u redu
+        if: ${{ steps.provera.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BROJ=$(gh issue list --state open --label nedeljna-provera --json number -q '.[0].number' 2>/dev/null || true)
+          if [ -n "$BROJ" ]; then gh issue close "$BROJ" --comment "Nedeljna provera je prošla bez problema."; fi

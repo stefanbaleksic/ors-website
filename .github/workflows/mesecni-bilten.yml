@@ -1,0 +1,43 @@
+# Mesečni bilten: prvog dana u mesecu sastavi mejl od svih vesti iz prethodnog meseca i pošalje ga.
+# Dok promenljiva BILTEN_ADRESE nije podešena, bilten ide samo na OBAVESTI_ADRESE, kao pregled.
+# Ručno pokretanje (Actions › Mesečni bilten › Run workflow) uvek šalje samo pregled, osim ako se izabere „pravo slanje“.
+# Uputstvo i podešavanja: vrh fajla alati/bilten-mesec.py.
+name: Mesečni bilten
+
+on:
+  schedule:
+    - cron: "0 7 1 * *"   # 1. u mesecu, 8 h po zimskom vremenu
+  workflow_dispatch:
+    inputs:
+      mesec:
+        description: "Mesec (GGGG-MM); prazno = prethodni mesec"
+        required: false
+      pravo_slanje:
+        description: "Pošalji svim primaocima (BILTEN_ADRESE), ne samo pregled"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  bilten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "pillow>=11" "numpy>=2"
+      - name: Pravljenje sajta (zbog biltena)
+        run: python3 build.py
+      - name: Slanje
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          BILTEN_ADRESE: ${{ vars.BILTEN_ADRESE }}
+          OBAVESTI_ADRESE: ${{ vars.OBAVESTI_ADRESE }}
+          BILTEN_OD: ${{ vars.BILTEN_OD }}
+          MESEC: ${{ inputs.mesec }}
+          PROBNO: ${{ github.event_name == 'workflow_dispatch' && !inputs.pravo_slanje && '--probno' || '' }}
+        run: python3 alati/bilten-mesec.py $MESEC $PROBNO

@@ -823,6 +823,7 @@ q: Da li će se pogoršavati sa godinama?
 a: Fibromijalgija ne oštećuje telo i obično ne napreduje. Kod mnogih se tegobe vremenom smanje uz redovnu aktivnost i dobar san.
 = Fibromyalgia does not damage the body and usually does not progress. For many people symptoms ease over time with regular activity and good sleep.
 
+link: https://www.novosti.rs/dr-novosti/vesti/1653471/sve-boli-nije-umisljena-bolest-obratite-paznju-simptome-mozda-imate-fibromialgiju | Večernje novosti: „Sve me boli“ nije umišljena bolest | Večernje novosti: “Everything hurts” is not an imaginary illness | Intervju sa dr Mirjanom Lapčević, predsednicom ORS-a (novembar 2026.) | Interview with Dr Mirjana Lapčević, president of ORS (in Serbian, November 2026)
 link: https://www.nhs.uk/conditions/fibromyalgia/ | NHS: Fibromijalgija | NHS: Fibromyalgia | Simptomi, lečenje i samopomoć (na engleskom) | Symptoms, treatment and self-help
 link: https://medlineplus.gov/fibromyalgia.html | MedlinePlus: Fibromijalgija | MedlinePlus: Fibromyalgia | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
 link: https://www.versusarthritis.org/ | Versus Arthritis | Versus Arthritis | Saveti za vežbe i upravljanje umorom (na engleskom) | Advice on exercise and managing fatigue

@@ -1,0 +1,84 @@
+{
+  "naslov": "Za medije",
+  "meni": "o-nama",
+  "opis": "Logo, boje, kratak opis Udruženja obolelih od reumatskih bolesti Srbije (ORS) i kontakt za novinare.",
+  "uvod": "Pišete o reumatskim bolestima ili o udruženju? Ovde su logo, boje, kratak opis i kontakt za medije.",
+  "mrvice": [
+    {
+      "tekst": "O nama",
+      "link": "o-nama.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    }
+  ],
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Kontakt za medije",
+      "nivo": "2",
+      "id": "kontakt",
+      "u_sadrzaju": "Kontakt za medije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Za izjave, gostovanja i sagovornike pišite na <a href=\"mailto:udruzenje@ors.rs?subject=Za%20medije\">udruzenje@ors.rs</a>, sa naznakom „Za medije“ u naslovu poruke. Odgovaramo u najkraćem roku i pomažemo da nađete sagovornika: člana udruženja koji živi sa bolešću ili stručnjaka.</p>\n<p>Telefon (radnim danima od 8 do 12 h): <a href=\"tel:+381603344692\" data-notr>060 33 44 692</a></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kratak opis udruženja",
+      "nivo": "2",
+      "id": "opis",
+      "u_sadrzaju": "Kratak opis"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Udruženje obolelih od reumatskih bolesti Srbije (ORS) je nestranačko, nevladino i neprofitno udruženje, osnovano 2007. godine. Okuplja više od 3.150 članova: ljude sa reumatskim bolestima, njihove porodice i sve koji žele da pomognu. Pored Beograda, ima podružnice u Novom Sadu, Nišu, Užicu i Kragujevcu. Član je evropske organizacije EULAR od 2009. godine i jedan od osnivača saveza AGORA (2011).</p>\n<p>Udruženje pomaže članovima kroz helpere, grupe podrške, vežbe i edukaciju, i zalaže se za bolji položaj pacijenata i bolje lečenje reumatskih bolesti u Srbiji.</p>\n<p>Kada navodite udruženje, puno ime je <strong>Udruženje obolelih od reumatskih bolesti Srbije</strong>, a skraćeno <strong data-notr>ORS</strong>. Više o radu udruženja je na stranici <a href=\"o-nama.html\">O nama</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Logo",
+      "nivo": "2",
+      "id": "logo",
+      "u_sadrzaju": "Logo"
+    },
+    {
+      "_block": "html",
+      "kod": "<ul class=\"mediji-logo\">\n  <li><img src=\"{{ROOT}}static/img/za-medije/ors-logo.png\" width=\"200\" height=\"120\" alt=\"Logo ORS-a\" loading=\"lazy\"><p><a href=\"{{ROOT}}static/img/za-medije/ors-logo.png\" download>Logo sa nazivom (PNG)</a></p></li>\n  <li><img src=\"{{ROOT}}static/img/za-medije/ors-znak.svg\" width=\"120\" height=\"120\" alt=\"Znak ORS-a: roze i rezeda krug\" loading=\"lazy\"><p><a href=\"{{ROOT}}static/img/za-medije/ors-znak.svg\" download>Znak (SVG, vektor)</a> · <a href=\"{{ROOT}}static/img/za-medije/ors-znak-512.png\" download>PNG</a></p></li>\n</ul>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Logo koristite u izvornim bojama, bez menjanja oblika, i ostavite oko njega malo praznog prostora. Za štampu u većoj rezoluciji ili originalni vektorski logo sa nazivom pišite nam na <a href=\"mailto:udruzenje@ors.rs?subject=Za%20medije%3A%20logo\">udruzenje@ors.rs</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Boje i slova",
+      "nivo": "2",
+      "id": "boje",
+      "u_sadrzaju": "Boje i slova"
+    },
+    {
+      "_block": "html",
+      "kod": "<ul class=\"mediji-boje\">\n  <li><span class=\"boja-uzorak\" style=\"background:#B8188A\" aria-hidden=\"true\"></span><strong>Roze</strong> <code data-notr>#B8188A</code></li>\n  <li><span class=\"boja-uzorak\" style=\"background:#3AB89A\" aria-hidden=\"true\"></span><strong>Rezeda</strong> <code data-notr>#3AB89A</code></li>\n  <li><span class=\"boja-uzorak\" style=\"background:#1B735D\" aria-hidden=\"true\"></span><strong>Tamna rezeda, za tekst</strong> <code data-notr>#1B735D</code></li>\n</ul>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Na sajtu koristimo slova <span data-notr>Manrope</span> za naslove i <span data-notr>Golos Text</span> za tekst. Oba su besplatna i imaju latinicu i ćirilicu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Fotografije",
+      "nivo": "2",
+      "id": "fotografije",
+      "u_sadrzaju": "Fotografije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Fotografije sa događaja udruženja su u <a href=\"galerija.html\">Galeriji</a>. Pre objavljivanja nam se javite: na mnogima su naši članovi, pa proveravamo da li se slažu.</p>"
+    }
+  ]
+}
