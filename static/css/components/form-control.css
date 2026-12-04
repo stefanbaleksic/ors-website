@@ -1,39 +1,39 @@
 /* ---- obrazac za prijavu (26. 11.) ---- */
-.obrazac { background: var(--bg-color-muted); border-radius: var(--border-radius-large); padding: 22px 24px; display: grid; gap: 16px; margin-top: 12px; }
+.obrazac{ background: var(--bg-color-muted); border-radius: var(--border-radius-large); padding: 22px 24px; display: grid; gap: 16px; margin-top: 12px; }
 
-.obrazac .greska { color: var(--brand-color-primary-strong); font-weight: 700; margin: 0; font-size: .92rem; }
+.obrazac .greska{ color: var(--brand-color-primary-strong); font-weight: 700; margin: 0; font-size: .92rem; }
 
-.obrazac .pomoc { margin: 0; font-size: .9rem; color: var(--fg-color-muted); }
+.obrazac .pomoc{ margin: 0; font-size: .9rem; color: var(--fg-color-muted); }
 
-.obrazac p { margin: 0; }
+.obrazac p{ margin: 0; }
 
-.obrazac-status { display: grid; gap: 10px; background: var(--brand-color-secondary-muted); border-radius: var(--border-radius-medium); padding: 16px; }
+.obrazac-status{ display: grid; gap: 10px; background: var(--brand-color-secondary-muted); border-radius: var(--border-radius-medium); padding: 16px; }
 
-.obrazac { background: var(--bg-color-default); border: 1.5px solid var(--border-color-default); }
+.obrazac{ background: var(--bg-color-default); border: 1.5px solid var(--border-color-default); }
 
-.pomoc { font: var(--font-body-medium); color: var(--fg-color-muted); }
+.pomoc{ font: var(--font-body-medium); color: var(--fg-color-muted); }
 
-.obrazac .polje-red label { font: var(--font-body-medium); font-weight: var(--font-weight-semibold); }
+.obrazac .polje-red label{ font: var(--font-body-medium); font-weight: var(--font-weight-semibold); }
 
-.obrazac .greska { display: flex; gap: 6px; align-items: center; color: var(--fg-color-danger); font: var(--font-body-medium); font-weight: var(--font-weight-semibold); }
+.obrazac .greska{ display: flex; gap: 6px; align-items: center; color: var(--fg-color-danger); font: var(--font-body-medium); font-weight: var(--font-weight-semibold); }
 
-.obrazac .greska::before { content: ""; width: 16px; height: 16px; flex: none; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.47.22A.749.749 0 0 1 5 0h6c.199 0 .389.079.53.22l4.25 4.25c.141.14.22.331.22.53v6a.749.749 0 0 1-.22.53l-4.25 4.25A.749.749 0 0 1 11 16H5a.749.749 0 0 1-.53-.22L.22 11.53A.749.749 0 0 1 0 11V5c0-.199.079-.389.22-.53Zm.84 1.28L1.5 5.31v5.38l3.81 3.81h5.38l3.81-3.81V5.31L10.69 1.5ZM8 4a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.47.22A.749.749 0 0 1 5 0h6c.199 0 .389.079.53.22l4.25 4.25c.141.14.22.331.22.53v6a.749.749 0 0 1-.22.53l-4.25 4.25A.749.749 0 0 1 11 16H5a.749.749 0 0 1-.53-.22L.22 11.53A.749.749 0 0 1 0 11V5c0-.199.079-.389.22-.53Zm.84 1.28L1.5 5.31v5.38l3.81 3.81h5.38l3.81-3.81V5.31L10.69 1.5ZM8 4a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z'/%3E%3C/svg%3E") center / contain no-repeat; }
+.obrazac .greska::before{ content: ""; width: 16px; height: 16px; flex: none; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.47.22A.749.749 0 0 1 5 0h6c.199 0 .389.079.53.22l4.25 4.25c.141.14.22.331.22.53v6a.749.749 0 0 1-.22.53l-4.25 4.25A.749.749 0 0 1 11 16H5a.749.749 0 0 1-.53-.22L.22 11.53A.749.749 0 0 1 0 11V5c0-.199.079-.389.22-.53Zm.84 1.28L1.5 5.31v5.38l3.81 3.81h5.38l3.81-3.81V5.31L10.69 1.5ZM8 4a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.47.22A.749.749 0 0 1 5 0h6c.199 0 .389.079.53.22l4.25 4.25c.141.14.22.331.22.53v6a.749.749 0 0 1-.22.53l-4.25 4.25A.749.749 0 0 1 11 16H5a.749.749 0 0 1-.53-.22L.22 11.53A.749.749 0 0 1 0 11V5c0-.199.079-.389.22-.53Zm.84 1.28L1.5 5.31v5.38l3.81 3.81h5.38l3.81-3.81V5.31L10.69 1.5ZM8 4a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z'/%3E%3C/svg%3E") center / contain no-repeat; }
 
-.obrazac { background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: none; }
+.obrazac{ background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: none; }
 
-.obrazac-status { background: var(--bg-color-success-muted); border: 1px solid var(--border-color-success-muted); border-radius: var(--border-radius-medium); }
+.obrazac-status{ background: var(--bg-color-success-muted); border: 1px solid var(--border-color-success-muted); border-radius: var(--border-radius-medium); }
 
-.obrazac .polje-potvrda label { font: var(--font-body-medium); font-weight: var(--font-weight-normal); }
+.obrazac .polje-potvrda label{ font: var(--font-body-medium); font-weight: var(--font-weight-normal); }
 
 /* Spisak grešaka na vrhu obrasca (Primer Banner, kritičan) */
-.greske-sazetak { background: var(--bg-color-danger-muted); border: 1px solid var(--border-color-danger-muted); border-radius: var(--border-radius-large); padding: 12px 16px; }
+.greske-sazetak{ background: var(--bg-color-danger-muted); border: 1px solid var(--border-color-danger-muted); border-radius: var(--border-radius-large); padding: 12px 16px; }
 
-.greske-sazetak h3, .tekst .greske-sazetak h3 { font-size: var(--font-size-title-small); margin: 0 0 4px; color: var(--fg-color-default); }
+.greske-sazetak h3, .tekst .greske-sazetak h3{ font-size: var(--font-size-title-small); margin: 0 0 4px; color: var(--fg-color-default); }
 
-.greske-sazetak p { margin: 0 0 4px; font: var(--font-body-medium); }
+.greske-sazetak p{ margin: 0 0 4px; font: var(--font-body-medium); }
 
-.greske-sazetak ul { margin: 0; padding-left: 1.2em; font: var(--font-body-medium); }
+.greske-sazetak ul{ margin: 0; padding-left: 1.2em; font: var(--font-body-medium); }
 
-.greske-sazetak a { color: var(--fg-color-danger); font-weight: var(--font-weight-semibold); }
+.greske-sazetak a{ color: var(--fg-color-danger); font-weight: var(--font-weight-semibold); }
 
-.greske-sazetak:focus-visible { outline: 2px solid var(--focus-outline-color); outline-offset: 2px; }
+.greske-sazetak:focus-visible{ outline: 2px solid var(--focus-outline-color); outline-offset: 2px; }

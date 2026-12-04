@@ -1,15 +1,15 @@
-.datum { font-size: .85rem; color: var(--fg-color-muted); font-weight: 600; }
+.datum{ font-size: .85rem; color: var(--fg-color-muted); font-weight: 600; }
 
-.dani { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.dani{ list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
 
-.dani li { margin: 0; }
+.dani li{ margin: 0; }
 
-.dani li::before { display: none !important; }
+.dani li::before{ display: none !important; }
 
-.dani a { display: grid; gap: 4px; height: 100%; padding: 14px 16px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); background: var(--pozadina, var(--bg-color-default)); text-decoration: none; color: var(--fg-color-default); }
+.dani a{ display: grid; gap: 4px; height: 100%; padding: 14px 16px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); background: var(--pozadina, var(--bg-color-default)); text-decoration: none; color: var(--fg-color-default); }
 
-.dani a:hover { border-color: var(--brand-color-secondary-strong); }
+.dani a:hover{ border-color: var(--brand-color-secondary-strong); }
 
-.dani .datum-dan { font-size: .82rem; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: var(--brand-color-primary-strong); }
+.dani .datum-dan{ font-size: .82rem; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: var(--brand-color-primary-strong); }
 
-.dani strong { font-size: 1.02rem; }
+.dani strong{ font-size: 1.02rem; }

@@ -1,74 +1,74 @@
 /* Bolesti lista */
-.bolesti-lista { display: grid; gap: 12px; list-style: none; padding: 0; grid-auto-rows: 1fr; }
+.bolesti-lista{ display: grid; gap: 12px; list-style: none; padding: 0; grid-auto-rows: 1fr; }
 
 @media (min-width: 640px) {
-  .bolesti-lista { grid-template-columns: repeat(2, 1fr); }
+  .bolesti-lista{ grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (min-width: 980px) {
-  .bolesti-lista { grid-template-columns: repeat(3, 1fr); }
+  .bolesti-lista{ grid-template-columns: repeat(3, 1fr); }
 }
 
-.bolesti-lista li { margin: 0; display: flex; }
+.bolesti-lista li{ margin: 0; display: flex; }
 
-.bolesti-lista li > a { flex: 1; height: 100%; box-sizing: border-box; }
+.bolesti-lista li > a{ flex: 1; height: 100%; box-sizing: border-box; }
 
-.bolesti-lista a {
+.bolesti-lista a{
   display: flex; flex-direction: column; gap: 2px; padding: 18px 20px; min-height: 64px; background: var(--bg-color-default); border: 2px solid var(--border-color-default);
   border-radius: var(--border-radius-medium); text-decoration: none; color: var(--fg-color-default); font-weight: 700;
 }
 
-.bolesti-lista a span { font-weight: 400; color: var(--fg-color-muted); font-size: .92rem; }
+.bolesti-lista a span{ font-weight: 400; color: var(--fg-color-muted); font-size: .92rem; }
 
-.bolesti-lista a:hover { border-color: var(--brand-color-secondary); }
+.bolesti-lista a:hover{ border-color: var(--brand-color-secondary); }
 
-.bolesti-lista a { flex-direction: row; align-items: center; gap: 14px; }
+.bolesti-lista a{ flex-direction: row; align-items: center; gap: 14px; }
 
-.bolesti-lista a > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.bolesti-lista a > div{ display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 
-.bolesti-lista .ilustracija { width: 64px; height: 64px; flex-shrink: 0; }
+.bolesti-lista .ilustracija{ width: 64px; height: 64px; flex-shrink: 0; }
 
-.bolesti-lista a { transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.bolesti-lista a{ transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
 
-.bolesti-lista a:hover { transform: translateY(-2px); box-shadow: var(--shadow-surface); }
+.bolesti-lista a:hover{ transform: translateY(-2px); box-shadow: var(--shadow-surface); }
 
-html[data-tema="tamna"] .bolesti-lista svg { filter: brightness(.88) saturate(.9); }
+html[data-tema="tamna"] .bolesti-lista svg{ filter: brightness(.88) saturate(.9); }
 
-.bolesti-cipovi-naslov { margin: 28px 0 10px; font-size: 1.05rem; }
+.bolesti-cipovi-naslov{ margin: 28px 0 10px; font-size: 1.05rem; }
 
-.bolesti-cipovi { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.bolesti-cipovi{ list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 
-.bolesti-cipovi li { margin: 0; }
+.bolesti-cipovi li{ margin: 0; }
 
-.bolesti-cipovi li::before { display: none !important; }
+.bolesti-cipovi li::before{ display: none !important; }
 
-.bolesti-cipovi a { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 4px 14px 4px 6px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); background: var(--bg-color-default); color: var(--fg-color-default); text-decoration: none; font-weight: 600; font-size: .95rem; }
+.bolesti-cipovi a{ display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 4px 14px 4px 6px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); background: var(--bg-color-default); color: var(--fg-color-default); text-decoration: none; font-weight: 600; font-size: .95rem; }
 
-.bolesti-cipovi a svg { width: 38px; height: 38px; flex-shrink: 0; }
+.bolesti-cipovi a svg{ width: 38px; height: 38px; flex-shrink: 0; }
 
-.bolesti-cipovi a:hover { border-color: var(--brand-color-secondary-strong); }
+.bolesti-cipovi a:hover{ border-color: var(--brand-color-secondary-strong); }
 
 /* ---------- Lekovi ---------- */
-.lekovi-grupa { margin-top: 1.6em; }
+.lekovi-grupa{ margin-top: 1.6em; }
 
-.lekovi-mreza { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.lekovi-mreza{ list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 
-.lekovi-mreza li { margin: 0; }
+.lekovi-mreza li{ margin: 0; }
 
-.lekovi-mreza li::before { display: none !important; }
+.lekovi-mreza li::before{ display: none !important; }
 
-.lekovi-mreza a { display: grid; gap: 2px; height: 100%; padding: 14px 16px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); text-decoration: none; color: var(--fg-color-default); }
+.lekovi-mreza a{ display: grid; gap: 2px; height: 100%; padding: 14px 16px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); text-decoration: none; color: var(--fg-color-default); }
 
-.lekovi-mreza a:hover { border-color: var(--brand-color-primary); }
+.lekovi-mreza a:hover{ border-color: var(--brand-color-primary); }
 
-.lekovi-mreza strong { font-size: 1.05rem; color: var(--brand-color-primary-strong); }
+.lekovi-mreza strong{ font-size: 1.05rem; color: var(--brand-color-primary-strong); }
 
-.lekovi-mreza .brend { font-weight: 600; }
+.lekovi-mreza .brend{ font-weight: 600; }
 
-.lekovi-mreza .grupa, .lekovi-mreza .nacin { font-size: .86rem; color: var(--fg-color-muted); }
+.lekovi-mreza .grupa, .lekovi-mreza .nacin{ font-size: .86rem; color: var(--fg-color-muted); }
 
-.lekovi-mreza a, .bolesti-cipovi a, .bolesti-lista a {
+.lekovi-mreza a, .bolesti-cipovi a, .bolesti-lista a{
   border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
 }
 
-.lekovi-mreza a:hover, .bolesti-cipovi a:hover, .bolesti-lista a:hover { border-color: var(--border-color-emphasis) !important; transform: none !important; }
+.lekovi-mreza a:hover, .bolesti-cipovi a:hover, .bolesti-lista a:hover{ border-color: var(--border-color-emphasis) !important; transform: none !important; }

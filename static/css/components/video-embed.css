@@ -1,19 +1,19 @@
-.yt-plejeri { margin: 8px 0 4px; max-width: 720px; }
+.yt-plejeri{ margin: 8px 0 4px; max-width: 720px; }
 
-.yt-plejeri.vise { max-width: none; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.yt-plejeri.vise{ max-width: none; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 
-.yt-plejer { position: relative; aspect-ratio: 16 / 9; width: 100%; border-radius: var(--border-radius-medium); overflow: hidden; background: #000; }
+.yt-plejer{ position: relative; aspect-ratio: 16 / 9; width: 100%; border-radius: var(--border-radius-medium); overflow: hidden; background: #000; }
 
-.yt-fasada { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #fff; text-decoration: none; background: radial-gradient(circle at 30% 30%, #2A8A72, #14463B 70%); font-weight: 700; }
+.yt-fasada{ position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: var(--fg-color-white); text-decoration: none; background: radial-gradient(circle at 30% 30%, #2A8A72, #14463B 70%); font-weight: 700; }
 
-.yt-fasada:hover, .yt-fasada:focus-visible { color: #fff; background: radial-gradient(circle at 30% 30%, #31A086, #17534A 70%); }
+.yt-fasada:hover, .yt-fasada:focus-visible{ color: var(--fg-color-white); background: radial-gradient(circle at 30% 30%, #31A086, #17534A 70%); }
 
-.yt-dugme { width: 68px; height: 48px; border-radius: 14px; background: #B8188A; position: relative; transition: transform .15s ease; }
+.yt-dugme{ width: 68px; height: 48px; border-radius: 14px; background: var(--brand-color-primary-emphasis); position: relative; transition: transform .15s ease; }
 
-.yt-dugme::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-35%, -50%); border-style: solid; border-width: 11px 0 11px 18px; border-color: transparent transparent transparent #fff; }
+.yt-dugme::after{ content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-35%, -50%); border-style: solid; border-width: 11px 0 11px 18px; border-color: transparent transparent transparent var(--fg-color-white); }
 
-.yt-fasada:hover .yt-dugme { transform: scale(1.06); }
+.yt-fasada:hover .yt-dugme{ transform: scale(1.06); }
 
-.yt-izvor { position: absolute; right: 12px; bottom: 10px; font-size: .75rem; opacity: .8; font-weight: 600; }
+.yt-izvor{ position: absolute; right: 12px; bottom: 10px; font-size: .75rem; opacity: .8; font-weight: 600; }
 
-.yt-plejer iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt-plejer iframe{ position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }

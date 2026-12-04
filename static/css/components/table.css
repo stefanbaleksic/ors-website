@@ -1,58 +1,58 @@
 /* Tabele */
-.tabela-omot { overflow-x: auto; margin: 1em 0 1.4em; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); }
+.tabela-omot{ overflow-x: auto; margin: 1em 0 1.4em; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); }
 
-.tabela-omot table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .95rem; }
+.tabela-omot table{ border-collapse: collapse; width: 100%; min-width: 560px; font-size: .95rem; }
 
-.tabela-omot th, .tabela-omot td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border-color-default); vertical-align: top; }
+.tabela-omot th, .tabela-omot td{ text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border-color-default); vertical-align: top; }
 
-.tabela-omot th { background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); font-weight: 700; }
+.tabela-omot th{ background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); font-weight: 700; }
 
-.tabela-omot tr:last-child td { border-bottom: 0; }
+.tabela-omot tr:last-child td{ border-bottom: 0; }
 
-.tabela-omot td[rowspan] { background: var(--brand-color-secondary-muted); font-weight: 700; color: var(--brand-color-secondary-strong); }
+.tabela-omot td[rowspan]{ background: var(--brand-color-secondary-muted); font-weight: 700; color: var(--brand-color-secondary-strong); }
 
-.tabela-omot:focus-visible { outline: 3px solid var(--brand-color-secondary); outline-offset: 2px; }
+.tabela-omot:focus-visible{ outline: 3px solid var(--brand-color-secondary); outline-offset: 2px; }
 
 /* Program kursa samopomoći */
-.kurs-tabela { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.kurs-tabela{ width: 100%; border-collapse: collapse; font-size: .95rem; }
 
-.kurs-tabela caption { text-align: left; font-weight: 700; padding: 12px 16px 8px; }
+.kurs-tabela caption{ text-align: left; font-weight: 700; padding: 12px 16px 8px; }
 
-.kurs-tabela th, .kurs-tabela td { padding: 9px 12px; border-bottom: 1px solid var(--border-color-default); }
+.kurs-tabela th, .kurs-tabela td{ padding: 9px 12px; border-bottom: 1px solid var(--border-color-default); }
 
-.kurs-tabela thead th { background: var(--brand-color-secondary-muted); text-align: center; font-weight: 700; white-space: nowrap; }
+.kurs-tabela thead th{ background: var(--brand-color-secondary-muted); text-align: center; font-weight: 700; white-space: nowrap; }
 
-.kurs-tabela thead th:first-child { text-align: left; }
+.kurs-tabela thead th:first-child{ text-align: left; }
 
-.kurs-tabela tbody th { text-align: left; font-weight: 500; min-width: 200px; }
+.kurs-tabela tbody th{ text-align: left; font-weight: 500; min-width: 200px; }
 
-.kurs-tabela td { text-align: center; width: 9%; }
+.kurs-tabela td{ text-align: center; width: 9%; }
 
-.kurs-tabela .kurs-da { color: var(--brand-color-secondary-strong); font-weight: 700; font-size: 1.1rem; }
+.kurs-tabela .kurs-da{ color: var(--brand-color-secondary-strong); font-weight: 700; font-size: 1.1rem; }
 
-.kurs-tabela tbody tr:nth-child(even) { background: color-mix(in srgb, var(--brand-color-secondary-muted) 35%, transparent); }
+.kurs-tabela tbody tr:nth-child(even){ background: color-mix(in srgb, var(--brand-color-secondary-muted) 35%, transparent); }
 
-.kurs-tabela tbody tr:last-child th, .kurs-tabela tbody tr:last-child td { border-bottom: 0; }
+.kurs-tabela tbody tr:last-child th, .kurs-tabela tbody tr:last-child td{ border-bottom: 0; }
 
 /* ---------- 9. Tabele (Primer DataTable) ---------- */
-.tabela-omot { border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); }
+.tabela-omot{ border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); }
 
-table th { background: var(--bg-color-muted); font-weight: var(--font-weight-semibold); }
+table th{ background: var(--bg-color-muted); font-weight: var(--font-weight-semibold); }
 
-table th, table td { border-color: var(--border-color-muted); }
+table th, table td{ border-color: var(--border-color-muted); }
 
-.tabela-za-upis td { height: 2.6em; }
+.tabela-za-upis td{ height: 2.6em; }
 
 /* Uske tabele u vodičima: bez horizontalnog skrolovanja, naslov tabele levo */
-.tabela-omot table.uska { min-width: 0; }
+.tabela-omot table.uska{ min-width: 0; }
 
-.tabela-omot caption { caption-side: top; text-align: left; padding: 12px 16px 8px; font-weight: var(--font-weight-semibold, 600); }
+.tabela-omot caption{ caption-side: top; text-align: left; padding: 12px 16px 8px; font-weight: var(--font-weight-semibold); }
 
 @media (max-width: 560px) {
-  .tabela-omot table.slozena thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-  .tabela-omot table.slozena tr { display: block; padding: 10px 0; border-top: 1px solid var(--border-color-muted); }
-  .tabela-omot table.slozena td { display: block; border: 0; padding: 2px 16px; }
-  .tabela-omot table.slozena td::before { content: attr(data-label) ":\00a0"; font-weight: var(--font-weight-semibold, 600); }
-  .tabela-omot table.slozena td:first-child { font-weight: var(--font-weight-semibold, 600); color: var(--fg-color-accent, inherit); }
-  .tabela-omot table.slozena td:first-child::before { content: none; }
+  .tabela-omot table.slozena thead{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .tabela-omot table.slozena tr{ display: block; padding: 10px 0; border-top: 1px solid var(--border-color-muted); }
+  .tabela-omot table.slozena td{ display: block; border: 0; padding: 2px 16px; }
+  .tabela-omot table.slozena td::before{ content: attr(data-label) ":\00a0"; font-weight: var(--font-weight-semibold); }
+  .tabela-omot table.slozena td:first-child{ font-weight: var(--font-weight-semibold); color: var(--fg-color-accent, inherit); }
+  .tabela-omot table.slozena td:first-child::before{ content: none; }
 }

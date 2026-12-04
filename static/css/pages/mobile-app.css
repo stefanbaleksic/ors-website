@@ -1,25 +1,25 @@
 @keyframes ps-traka { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
-.ps-staza { display: flex; width: max-content; animation: ps-traka 60s linear infinite; }
+.ps-staza{ display: flex; width: max-content; animation: ps-traka 60s linear infinite; }
 
-.ps-niz { list-style: none !important; margin: 0 !important; padding: 0 64px 0 0 !important; display: flex; flex-wrap: nowrap; align-items: center; gap: 64px; flex: none; }
+.ps-niz{ list-style: none !important; margin: 0 !important; padding: 0 64px 0 0 !important; display: flex; flex-wrap: nowrap; align-items: center; gap: 64px; flex: none; }
 
-.ps-niz > li { margin: 0 !important; padding: 0 !important; flex: none; display: flex; align-items: center; height: 72px; }
+.ps-niz > li{ margin: 0 !important; padding: 0 !important; flex: none; display: flex; align-items: center; height: 72px; }
 
-.ps-niz > li::before { display: none !important; }
+.ps-niz > li::before{ display: none !important; }
 
-.ps-niz img { display: block; max-width: none; border: 0; border-radius: 0; background: none; opacity: 1; }
+.ps-niz img{ display: block; max-width: none; border: 0; border-radius: 0; background: none; opacity: 1; }
 
 @media (max-width: 640px) {
-  .ps-niz { gap: 44px; padding-right: 44px !important; }
-  .ps-niz img { zoom: .8; }
+  .ps-niz{ gap: 44px; padding-right: 44px !important; }
+  .ps-niz img{ zoom: .8; }
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .ps-niz img { filter: invert(1); opacity: 1; }
+  :root:not([data-theme="light"]) .ps-niz img{ filter: invert(1); opacity: 1; }
 }
 
-:root[data-theme="dark"] .ps-niz img { filter: invert(1); opacity: 1; }
+:root[data-theme="dark"] .ps-niz img{ filter: invert(1); opacity: 1; }
 
 .app-hero{background:linear-gradient(135deg,var(--brand-color-primary-muted) 0%,var(--bg-color-default) 55%,var(--brand-color-secondary-muted) 100%);overflow:hidden}
 
@@ -37,7 +37,7 @@
 
 .app-prodavnice{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}
 
-.app-znak{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:10px;background:#111;color:#fff;line-height:1.15;font-weight:600;font-size:1.05rem}
+.app-znak{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:10px;background:#111;color:var(--fg-color-white);line-height:1.15;font-weight:600;font-size:1.05rem}
 
 .app-znak small{display:block;font-weight:400;font-size:.75rem;color:inherit}
 
@@ -119,15 +119,15 @@ html[data-tema="tamna"] .app-hero-telefoni .tel-tamna{display:block}
 
 .app-niz:focus-visible{outline:2px solid var(--fg-color-accent);outline-offset:2px;border-radius:8px}
 
-.app-privatnost{background:var(--brand-color-secondary-strong);color:#fff}
+.app-privatnost{background:var(--brand-color-secondary-strong);color:var(--fg-color-white)}
 
-html[data-tema="tamna"] .app-privatnost{background:#143229;color:#fff}
+html[data-tema="tamna"] .app-privatnost{background:var(--brand-color-secondary-muted);color:var(--fg-color-white)}
 
 .app-privatnost-red{display:flex;gap:24px;align-items:flex-start;padding-top:48px;padding-bottom:48px}
 
-.app-privatnost h2{color:#fff;margin:0 0 12px;font-size:clamp(1.5rem,3vw,2rem)}
+.app-privatnost h2{color:var(--fg-color-white);margin:0 0 12px;font-size:clamp(1.5rem,3vw,2rem)}
 
-.app-ikona-velika{width:64px;height:64px;flex:none;background:rgba(255,255,255,.15);color:#fff;border-radius:16px}
+.app-ikona-velika{width:64px;height:64px;flex:none;background:rgba(255,255,255,.15);color:var(--fg-color-white);border-radius:16px}
 
 .app-kvacice{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}
 

@@ -1,68 +1,68 @@
 /* ---------- Dugmad ---------- */
-.dugme {
+.dugme{
   display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 24px;
   border-radius: var(--border-radius-medium); font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; border: 2px solid transparent; line-height: 1.2; text-align: center; white-space: nowrap;
 }
 
-.dugme-roze { background: var(--brand-color-primary); color: #fff; }
+.dugme-roze{ background: var(--brand-color-primary); color: var(--fg-color-white); }
 
-.dugme-roze:hover { background: var(--brand-color-primary-strong); color: #fff; }
+.dugme-roze:hover{ background: var(--brand-color-primary-strong); color: var(--fg-color-white); }
 
-.dugme-rezeda { background: var(--brand-color-secondary-strong); color: #fff; }
+.dugme-rezeda{ background: var(--brand-color-secondary-strong); color: var(--fg-color-white); }
 
-.dugme-rezeda:hover { background: #135646; color: #fff; }
+.dugme-rezeda:hover{ background: #135646; color: var(--fg-color-white); }
 
-.dugme-obrub { background: transparent; color: var(--brand-color-primary-strong); border-color: var(--brand-color-primary); }
+.dugme-obrub{ background: transparent; color: var(--brand-color-primary-strong); border-color: var(--brand-color-primary); }
 
-.dugme-obrub:hover { background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
+.dugme-obrub:hover{ background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
 
-.dugme-belo { background: #fff; color: var(--brand-color-primary-strong); }
+.dugme-belo{ background: var(--fg-color-white); color: var(--brand-color-primary-strong); }
 
-.dugme-belo:hover { background: var(--brand-color-primary-muted); }
+.dugme-belo:hover{ background: var(--brand-color-primary-muted); }
 
-.dugme-mali { min-height: 44px; padding: 0 18px; font-size: .92rem; }
+.dugme-mali{ min-height: 44px; padding: 0 18px; font-size: .92rem; }
 
-.kopiraj { font: inherit; font-size: .8rem; font-weight: 700; margin-left: 8px; border: 1.5px solid var(--border-color-default); background: var(--bg-color-muted); border-radius: var(--border-radius-medium); padding: 4px 12px; min-height: 36px; cursor: pointer; color: var(--fg-color-default); }
+.kopiraj{ font: inherit; font-size: .8rem; font-weight: 700; margin-left: 8px; border: 1.5px solid var(--border-color-default); background: var(--bg-color-muted); border-radius: var(--border-radius-medium); padding: 4px 12px; min-height: 36px; cursor: pointer; color: var(--fg-color-default); }
 
-.link-dugme { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.link-dugme{ background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
 
-.link-dugme:hover { text-decoration-thickness: 2px; }
+.link-dugme:hover{ text-decoration-thickness: 2px; }
 
-.dugme { transition: background-color .15s ease, color .15s ease, transform .15s ease; }
+.dugme{ transition: background-color .15s ease, color .15s ease, transform .15s ease; }
 
-.dugme:active { transform: translateY(1px); }
+.dugme:active{ transform: translateY(1px); }
 
-html[data-tema="tamna"] .dugme-roze { background: #B8188A; color: #fff; }
+html[data-tema="tamna"] .dugme-roze{ background: var(--brand-color-primary-emphasis); color: var(--fg-color-white); }
 
-html[data-tema="tamna"] .dugme-roze:hover { background: #9C1475; color: #fff; }
+html[data-tema="tamna"] .dugme-roze:hover{ background: #9C1475; color: var(--fg-color-white); }
 
-html[data-tema="tamna"] .dugme-rezeda { background: #1B735D; color: #fff; }
+html[data-tema="tamna"] .dugme-rezeda{ background: var(--brand-color-secondary-emphasis); color: var(--fg-color-white); }
 
-html[data-tema="tamna"] .dugme-rezeda:hover { background: #15604D; color: #fff; }
+html[data-tema="tamna"] .dugme-rezeda:hover{ background: #15604D; color: var(--fg-color-white); }
 
-html[data-tema="tamna"] .dugme-belo { background: #fff; color: #8E0F69; }
+html[data-tema="tamna"] .dugme-belo{ background: var(--fg-color-white); color: var(--brand-color-primary-emphasis-strong); }
 
-.pod-dugme svg { width: 20px; height: 20px; transition: rotate .2s ease; }
+.pod-dugme svg{ width: 20px; height: 20px; transition: rotate .2s ease; }
 
-.pod-dugme[aria-expanded="true"] svg { rotate: 180deg; }
+.pod-dugme[aria-expanded="true"] svg{ rotate: 180deg; }
 
 @media (min-width: 1180px) {
-  .pod-dugme svg { width: 16px; height: 16px; }
+  .pod-dugme svg{ width: 16px; height: 16px; }
 }
 
-.dugme-na-roze { color: #fff !important; border-color: #fff !important; }
+.dugme-na-roze{ color: var(--fg-color-white) !important; border-color: var(--fg-color-white) !important; }
 
-.dugme.citanje-dugme[aria-pressed="true"] { background: var(--brand-color-primary-muted); border-color: var(--brand-color-primary); }
+.dugme.citanje-dugme[aria-pressed="true"]{ background: var(--brand-color-primary-muted); border-color: var(--brand-color-primary); }
 
 /* ---------- Štampa i PDF za brošure i bolesti ---------- */
-.stampa-dugme::before { content: ""; width: 16px; height: 16px; margin-right: 8px; background: currentColor;
+.stampa-dugme::before{ content: ""; width: 16px; height: 16px; margin-right: 8px; background: currentColor;
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 1a2 2 0 0 0-2 2v1h1.5V3a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 .5.5v1H13V3a2 2 0 0 0-2-2H5ZM1.75 5A1.75 1.75 0 0 0 0 6.75v4.5C0 12.216.784 13 1.75 13H3v1.25c0 .414.336.75.75.75h8.5a.75.75 0 0 0 .75-.75V13h1.25A1.75 1.75 0 0 0 16 11.25v-4.5A1.75 1.75 0 0 0 14.25 5H1.75ZM4.5 10.5h7v3h-7v-3Z'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 1a2 2 0 0 0-2 2v1h1.5V3a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 .5.5v1H13V3a2 2 0 0 0-2-2H5ZM1.75 5A1.75 1.75 0 0 0 0 6.75v4.5C0 12.216.784 13 1.75 13H3v1.25c0 .414.336.75.75.75h8.5a.75.75 0 0 0 .75-.75V13h1.25A1.75 1.75 0 0 0 16 11.25v-4.5A1.75 1.75 0 0 0 14.25 5H1.75ZM4.5 10.5h7v3h-7v-3Z'/%3E%3C/svg%3E") center / contain no-repeat; }
 
-.stampa-dugme { margin-top: var(--space-4, 16px); margin-left: 8px; }
+.stampa-dugme{ margin-top: var(--space-4); margin-left: 8px; }
 
 /* ---------- 4. Dugmad (Primer Button) ---------- */
-.dugme, button.dugme, a.dugme {
+.dugme, button.dugme, a.dugme{
   display: inline-flex; align-items: center; justify-content: center; gap: var(--control-large-gap);
   min-height: var(--control-large-size); padding: 0 var(--control-large-padding-inline-normal);
   font: var(--font-body-medium); font-size: 1rem; font-weight: var(--font-weight-semibold); line-height: 1;
@@ -71,37 +71,37 @@ html[data-tema="tamna"] .dugme-belo { background: #fff; color: #8E0F69; }
   box-shadow: var(--shadow-resting-xsmall); text-decoration: none !important; transition: background-color 80ms; transform: none !important;
 }
 
-.dugme:hover { background: var(--button-default-bg-color-hover); color: var(--button-default-fg-color-rest); }
+.dugme:hover{ background: var(--button-default-bg-color-hover); color: var(--button-default-fg-color-rest); }
 
-.dugme:active { background: var(--button-default-bg-color-active); }
+.dugme:active{ background: var(--button-default-bg-color-active); }
 
-.dugme.dugme-mali { min-height: var(--control-medium-size); padding: 0 var(--control-medium-padding-inline-normal); font-size: var(--font-size-body-medium); }
+.dugme.dugme-mali{ min-height: var(--control-medium-size); padding: 0 var(--control-medium-padding-inline-normal); font-size: var(--font-size-body-medium); }
 
-.dugme.dugme-roze, html[data-tema="tamna"] .dugme.dugme-roze { background: var(--button-primary-bg-color-rest); border-color: var(--button-primary-border-color-rest); color: var(--button-primary-fg-color-rest); box-shadow: var(--shadow-resting-small); }
+.dugme.dugme-roze, html[data-tema="tamna"] .dugme.dugme-roze{ background: var(--button-primary-bg-color-rest); border-color: var(--button-primary-border-color-rest); color: var(--button-primary-fg-color-rest); box-shadow: var(--shadow-resting-small); }
 
-.dugme.dugme-roze:hover, html[data-tema="tamna"] .dugme.dugme-roze:hover { background: var(--button-primary-bg-color-hover); color: #fff; }
+.dugme.dugme-roze:hover, html[data-tema="tamna"] .dugme.dugme-roze:hover{ background: var(--button-primary-bg-color-hover); color: var(--fg-color-white); }
 
-.dugme.dugme-roze:active { background: var(--button-primary-bg-color-active); }
+.dugme.dugme-roze:active{ background: var(--button-primary-bg-color-active); }
 
-.dugme.dugme-rezeda, html[data-tema="tamna"] .dugme.dugme-rezeda { background: var(--brand-color-secondary-strong); border-color: transparent; color: #fff; }
+.dugme.dugme-rezeda, html[data-tema="tamna"] .dugme.dugme-rezeda{ background: var(--brand-color-secondary-strong); border-color: transparent; color: var(--fg-color-white); }
 
-html[data-tema="tamna"] .dugme.dugme-rezeda { background: #1B735D; }
+html[data-tema="tamna"] .dugme.dugme-rezeda{ background: var(--brand-color-secondary-emphasis); }
 
-.dugme.dugme-rezeda:hover { background: #15604D; color: #fff; }
+.dugme.dugme-rezeda:hover{ background: #15604D; color: var(--fg-color-white); }
 
-.dugme.dugme-obrub { background: var(--button-default-bg-color-rest); color: var(--button-default-fg-color-rest); border-color: var(--button-default-border-color-rest); }
+.dugme.dugme-obrub{ background: var(--button-default-bg-color-rest); color: var(--button-default-fg-color-rest); border-color: var(--button-default-border-color-rest); }
 
-.dugme.dugme-belo, html[data-tema="tamna"] .dugme.dugme-belo { background: #fff; color: #8E0F69; border-color: transparent; }
+.dugme.dugme-belo, html[data-tema="tamna"] .dugme.dugme-belo{ background: var(--fg-color-white); color: var(--brand-color-primary-emphasis-strong); border-color: transparent; }
 
-.dugme.dugme-na-roze { background: transparent; color: #fff; border-color: rgba(255,255,255,.7); box-shadow: none; }
+.dugme.dugme-na-roze{ background: transparent; color: var(--fg-color-white); border-color: rgba(255,255,255,.7); box-shadow: none; }
 
-.dugme.dugme-na-roze:hover { background: rgba(255,255,255,.12); color: #fff; }
+.dugme.dugme-na-roze:hover{ background: rgba(255,255,255,.12); color: var(--fg-color-white); }
 
-.kopiraj { min-height: var(--control-small-size); padding: 0 var(--control-small-padding-inline-normal); font: var(--font-body-small); font-weight: var(--font-weight-semibold); border-radius: var(--border-radius-medium); border: 1px solid var(--button-default-border-color-rest); background: var(--button-default-bg-color-rest); color: var(--button-default-fg-color-rest); }
+.kopiraj{ min-height: var(--control-small-size); padding: 0 var(--control-small-padding-inline-normal); font: var(--font-body-small); font-weight: var(--font-weight-semibold); border-radius: var(--border-radius-medium); border: 1px solid var(--button-default-border-color-rest); background: var(--button-default-bg-color-rest); color: var(--button-default-fg-color-rest); }
 
 /* Primer: na dodir najmanje 44 px za kontrole */
 @media (pointer: coarse) {
-  .dugme, .dugme-mali, .pod-dugme, .kopiraj { min-height: var(--control-min-target-coarse); }
+  .dugme, .dugme-mali, .pod-dugme, .kopiraj{ min-height: var(--control-min-target-coarse); }
 }
 
-.dugmad-zaglavlje { display: flex; gap: 8px; flex-wrap: wrap; }
+.dugmad-zaglavlje{ display: flex; gap: 8px; flex-wrap: wrap; }

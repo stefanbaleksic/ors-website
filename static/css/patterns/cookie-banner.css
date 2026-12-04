@@ -1,29 +1,29 @@
-html:has(.kolacici:not([hidden])) { scroll-padding-bottom: var(--kolacici-h, 260px); }
+html:has(.kolacici:not([hidden])){ scroll-padding-bottom: var(--kolacici-h, 260px); }
 
 /* Traka za kolačiće: prostor ispod sadržaja dobija podnožje (iste boje), pa ispod podnožja nikad nema praznine */
-body:has(.kolacici:not([hidden])) .podnozje { padding-bottom: calc(24px + var(--kolacici-h, 260px)); }
+body:has(.kolacici:not([hidden])) .podnozje{ padding-bottom: calc(24px + var(--kolacici-h, 260px)); }
 
 /* ---------- Kolačići ---------- */
-.kolacici { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 80; background: var(--bg-color-default); border-radius: var(--border-radius-large); box-shadow: 0 12px 40px rgba(43,35,48,.25); padding: 20px; max-width: 560px; border: 1px solid var(--border-color-default); }
+.kolacici{ position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 80; background: var(--bg-color-default); border-radius: var(--border-radius-large); box-shadow: 0 12px 40px rgba(43,35,48,.25); padding: 20px; max-width: 560px; border: 1px solid var(--border-color-default); }
 
-.kolacici[hidden] { display: none; }
+.kolacici[hidden]{ display: none; }
 
-.kolacici h2 { font-size: 1.1rem; margin-bottom: 6px; }
+.kolacici h2{ font-size: 1.1rem; margin-bottom: 6px; }
 
-.kolacici p { font-size: .93rem; color: var(--fg-color-muted); }
+.kolacici p{ font-size: .93rem; color: var(--fg-color-muted); }
 
-.kolacici .dugmad { display: flex; gap: 10px; flex-wrap: wrap; }
+.kolacici .dugmad{ display: flex; gap: 10px; flex-wrap: wrap; }
 
-.kolacici { max-height: calc(100vh - 24px); overflow-y: auto; }
+.kolacici{ max-height: calc(100vh - 24px); overflow-y: auto; }
 
-.kolacici h2:focus { outline: none; }
+.kolacici h2:focus{ outline: none; }
 
-.kol-podesavanja fieldset { border: 0; padding: 0; margin: 4px 0 14px; display: grid; gap: 8px; }
+.kol-podesavanja fieldset{ border: 0; padding: 0; margin: 4px 0 14px; display: grid; gap: 8px; }
 
 @media (min-width: 640px) {
-  .kolacici { left: 24px; bottom: 24px; }
+  .kolacici{ left: 24px; bottom: 24px; }
 }
 
-html[data-tema="tamna"] .kolacici { box-shadow: 0 12px 40px rgba(0,0,0,.6); }
+html[data-tema="tamna"] .kolacici{ box-shadow: 0 12px 40px rgba(0,0,0,.6); }
 
-.kolacici { border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: var(--shadow-floating-large); background: var(--overlay-bg-color, var(--bg-color-default)); }
+.kolacici{ border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: var(--shadow-floating-large); background: var(--overlay-bg-color); }

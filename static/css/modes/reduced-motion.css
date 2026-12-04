@@ -1,45 +1,45 @@
 @media (prefers-reduced-motion: reduce) {
-  html:not(.pokreti) *, html:not(.pokreti) *::before, html:not(.pokreti) *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  html:not(.pokreti) *, html:not(.pokreti) *::before, html:not(.pokreti) *::after{ transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html:not(.pokreti) .galerija-mreza img { transition: none; }
-  html:not(.pokreti) .galerija-mreza a:hover img { transform: none; }
+  html:not(.pokreti) .galerija-mreza img{ transition: none; }
+  html:not(.pokreti) .galerija-mreza a:hover img{ transform: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html:not(.pokreti) .gal-niz-okvir { scroll-behavior: auto; }
-  html:not(.pokreti) :is(.gal-slika img, .gal-mozaik img) { transition: none; }
-  html:not(.pokreti) :is(.gal-kartica:hover .gal-slika img, .gal-mozaik a:hover img, .gal-velika a:hover img) { transform: none; }
+  html:not(.pokreti) .gal-niz-okvir{ scroll-behavior: auto; }
+  html:not(.pokreti) :is(.gal-slika img, .gal-mozaik img){ transition: none; }
+  html:not(.pokreti) :is(.gal-kartica:hover .gal-slika img, .gal-mozaik a:hover img, .gal-velika a:hover img){ transform: none; }
 }
 
 /* ---------- 11. Pokret ---------- */
 @media (prefers-reduced-motion: reduce) {
-  html:not(.pokreti) *, html:not(.pokreti) *::before, html:not(.pokreti) *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  html:not(.pokreti) *, html:not(.pokreti) *::before, html:not(.pokreti) *::after{ animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html:not(.pokreti) .glavni-meni.otvoren { animation: none; }
+  html:not(.pokreti) .glavni-meni.otvoren{ animation: none; }
 }
 
 /* Smanji pokrete (sistemsko podešavanje ili panel Prikaz): traka stoji, a logotipi se prelamaju u redove */
-html.mirno .partneri-slajder { -webkit-mask-image: none; mask-image: none; }
+html.mirno .partneri-slajder{ -webkit-mask-image: none; mask-image: none; }
 
-html.mirno .ps-staza { width: auto; }
+html.mirno .ps-staza{ width: auto; }
 
-html.mirno .ps-niz { flex-wrap: wrap; justify-content: center; gap: 24px 56px; padding: 0 !important; flex: 1; }
+html.mirno .ps-niz{ flex-wrap: wrap; justify-content: center; gap: 24px 56px; padding: 0 !important; flex: 1; }
 
-html.mirno .ps-kopija { display: none; }
+html.mirno .ps-kopija{ display: none; }
 
 @media (prefers-reduced-motion:reduce) {
   html:not(.pokreti) .app-pitanja summary::after{transition:none}
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  html:not(.mirno) .prikaz-prozor[open] { animation: pr-uvod .2s cubic-bezier(.2,.7,.2,1); }
+  html:not(.mirno) .prikaz-prozor[open]{ animation: pr-uvod .2s cubic-bezier(.2,.7,.2,1); }
 }
 
 /* Smanji pokrete (kao sistemsko „reduce motion“) */
-html.mirno { scroll-behavior: auto !important; }
+html.mirno{ scroll-behavior: auto !important; }
 
-html.mirno *, html.mirno *::before, html.mirno *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+html.mirno *, html.mirno *::before, html.mirno *::after{ transition: none !important; animation: none !important; scroll-behavior: auto !important; }

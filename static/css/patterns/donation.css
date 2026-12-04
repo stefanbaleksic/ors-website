@@ -1,54 +1,54 @@
 /* Uplatnica */
-.uplatnica { background: var(--bg-color-default); border: 2px dashed var(--brand-color-secondary); border-radius: var(--border-radius-large); padding: 22px; }
+.uplatnica{ background: var(--bg-color-default); border: 2px dashed var(--brand-color-secondary); border-radius: var(--border-radius-large); padding: 22px; }
 
-.uplatnica dl { display: grid; grid-template-columns: 1fr; gap: 4px 16px; margin: 0; }
+.uplatnica dl{ display: grid; grid-template-columns: 1fr; gap: 4px 16px; margin: 0; }
 
 @media (min-width: 560px) {
-  .uplatnica dl { grid-template-columns: max-content 1fr; }
+  .uplatnica dl{ grid-template-columns: max-content 1fr; }
 }
 
-.uplatnica dt { color: var(--fg-color-muted); font-size: .92rem; }
+.uplatnica dt{ color: var(--fg-color-muted); font-size: .92rem; }
 
-.uplatnica dd { margin: 0 0 8px; font-weight: 700; }
+.uplatnica dd{ margin: 0 0 8px; font-weight: 700; }
 
 /* ---- IPS QR i iznosi donacije (26. 11.) ---- */
-.uplata-sa-qr { display: grid; grid-template-columns: 1fr auto; gap: 20px 28px; align-items: center; }
+.uplata-sa-qr{ display: grid; grid-template-columns: 1fr auto; gap: 20px 28px; align-items: center; }
 
-.ips-qr { margin: 0; width: 200px; text-align: center; }
+.ips-qr{ margin: 0; width: 200px; text-align: center; }
 
-.ips-qr img { display: block; width: 200px; height: 200px; background: #fff; padding: 8px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); box-sizing: border-box; }
+.ips-qr img{ display: block; width: 200px; height: 200px; background: var(--fg-color-white); padding: 8px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); box-sizing: border-box; }
 
-.ips-qr figcaption { font-size: .85rem; color: var(--fg-color-muted); margin-top: 8px; line-height: 1.4; }
+.ips-qr figcaption{ font-size: .85rem; color: var(--fg-color-muted); margin-top: 8px; line-height: 1.4; }
 
 @media (max-width: 640px) {
-  .uplata-sa-qr { grid-template-columns: 1fr; }
-  .ips-qr { justify-self: center; }
+  .uplata-sa-qr{ grid-template-columns: 1fr; }
+  .ips-qr{ justify-self: center; }
 }
 
-.iznosi { border: 0; padding: 0; margin: 0 0 8px; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.iznosi{ border: 0; padding: 0; margin: 0 0 8px; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
 
-.iznos { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border: 2px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); cursor: pointer; }
+.iznos{ position: relative; display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border: 2px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); cursor: pointer; }
 
-.iznos input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.iznos input{ position: absolute; opacity: 0; width: 1px; height: 1px; }
 
-.iznos-broj { font-family: var(--font-family-display); font-weight: 800; font-size: 1.25rem; color: var(--brand-color-primary-strong); }
+.iznos-broj{ font-family: var(--font-family-display); font-weight: 800; font-size: 1.25rem; color: var(--brand-color-primary-strong); }
 
-.iznos-opis { font-size: .93rem; line-height: 1.45; }
+.iznos-opis{ font-size: .93rem; line-height: 1.45; }
 
-.iznos:has(input:checked) { border-color: var(--brand-color-primary); background: var(--brand-color-primary-muted); }
+.iznos:has(input:checked){ border-color: var(--brand-color-primary); background: var(--brand-color-primary-muted); }
 
-.iznos:has(input:focus-visible) { outline: 3px solid var(--brand-color-secondary-strong); outline-offset: 2px; }
+.iznos:has(input:focus-visible){ outline: 3px solid var(--brand-color-secondary-strong); outline-offset: 2px; }
 
-.iznosi { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.iznosi{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 @media (max-width: 520px) {
-  .iznosi { grid-template-columns: 1fr; }
+  .iznosi{ grid-template-columns: 1fr; }
 }
 
-.iznos, .uplatnica {
+.iznos, .uplatnica{
   border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
 }
 
-.uplatnica { border-style: solid !important; }
+.uplatnica{ border-style: solid !important; }
 
-.iznos:has(input:checked) { border-color: var(--brand-color-primary) !important; box-shadow: inset 0 0 0 1px var(--brand-color-primary) !important; background: var(--brand-color-primary-muted); }
+.iznos:has(input:checked){ border-color: var(--brand-color-primary) !important; box-shadow: inset 0 0 0 1px var(--brand-color-primary) !important; background: var(--brand-color-primary-muted); }

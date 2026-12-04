@@ -22,6 +22,10 @@
   --border-color-notice: var(--color-yellow-7);
   --border-color-success-muted: var(--color-green-3-a40);
   --brand-color-primary: var(--color-pink-5);
+  /* -emphasis: iste u svim temama, za površine sa belim tekstom (dugmad, kockice, kartice) */
+  --brand-color-primary-emphasis: var(--color-pink-5);
+  --brand-color-primary-emphasis-strong: var(--color-pink-7);
+  --brand-color-secondary-emphasis: var(--color-teal-7);
   --brand-color-primary-muted: var(--color-pink-0);
   --brand-color-primary-strong: var(--color-pink-7);
   --brand-color-secondary: var(--color-teal-5);

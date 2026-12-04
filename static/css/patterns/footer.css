@@ -1,109 +1,109 @@
 /* ---------- Podnožje ---------- */
-.podnozje { background: var(--bg-color-emphasis); color: #E9E1E7; padding: 48px 0 24px; margin-top: 0; }
+.podnozje{ background: var(--bg-color-emphasis); color: #E9E1E7; padding: 48px 0 24px; margin-top: 0; }
 
-.podnozje a { color: #fff; }
+.podnozje a{ color: var(--fg-color-white); }
 
-.podnozje .kolone { display: grid; gap: 28px; }
+.podnozje .kolone{ display: grid; gap: 28px; }
 
 @media (min-width: 760px) {
-  .podnozje .kolone { grid-template-columns: repeat(2, 1fr); }
+  .podnozje .kolone{ grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (min-width: 760px) {
-  .podnozje .kolone > div:first-child { grid-column: 1 / -1; max-width: 560px; }
+  .podnozje .kolone > div:first-child{ grid-column: 1 / -1; max-width: 560px; }
 }
 
 @media (min-width: 1060px) {
-  .podnozje .kolone { grid-template-columns: repeat(3, 1fr); }
+  .podnozje .kolone{ grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (min-width: 1280px) {
-  .podnozje .kolone { grid-template-columns: repeat(6, 1fr); }
-  .podnozje .kolone > div:first-child { grid-column: 1 / -1; }
+  .podnozje .kolone{ grid-template-columns: repeat(6, 1fr); }
+  .podnozje .kolone > div:first-child{ grid-column: 1 / -1; }
 }
 
-.podnozje .hitno { font-weight: 700; }
+.podnozje .hitno{ font-weight: 700; }
 
-.podnozje h2 { color: #fff; font-size: 1rem; margin-bottom: 12px; }
+.podnozje h2{ color: var(--fg-color-white); font-size: 1rem; margin-bottom: 12px; }
 
-.podnozje ul { list-style: none; padding: 0; margin: 0; }
+.podnozje ul{ list-style: none; padding: 0; margin: 0; }
 
-:where(.podnozje) li { margin-bottom: 8px; }
+:where(.podnozje) li{ margin-bottom: 8px; }
 
-.podnozje .logo { color: #fff; margin-bottom: 12px; }
+.podnozje .logo{ color: var(--fg-color-white); margin-bottom: 12px; }
 
-.podnozje .logo .pun { display: block; color: #F3D3E8; }
+.podnozje .logo .pun{ display: block; color: #F3D3E8; }
 
-.podnozje .dno { border-top: 1px solid rgba(255,255,255,.15); margin-top: 36px; padding-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; font-size: .88rem; }
+.podnozje .dno{ border-top: 1px solid rgba(255,255,255,.15); margin-top: 36px; padding-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; font-size: .88rem; }
 
-.podnozje .dno button { font: inherit; color: #fff; background: none; border: 0; text-decoration: underline; cursor: pointer; padding: 0; min-height: 36px; }
+.podnozje .dno button{ font: inherit; color: var(--fg-color-white); background: none; border: 0; text-decoration: underline; cursor: pointer; padding: 0; min-height: 36px; }
 
-.na-vrh { font-size: .9rem; margin-top: 16px; }
+.na-vrh{ font-size: .9rem; margin-top: 16px; }
 
 /* WCAG 2.2 – 2.5.8 Veličina cilja: linkovi u podnožju i putanji najmanje 24 px visine */
-.podnozje li a { display: inline-block; min-height: 24px; padding-block: 2px; }
+.podnozje li a{ display: inline-block; min-height: 24px; padding-block: 2px; }
 
 /* Dugmad društvenih mreža u podnožju: ikonica centrirana uz tekst, sa razmakom (jače od pravila iznad) */
-.podnozje .mreze li a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 14px 6px 12px; line-height: 1.2; }
+.podnozje .mreze li a{ display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 14px 6px 12px; line-height: 1.2; }
 
-.podnozje .mreze svg { display: block; }
+.podnozje .mreze svg{ display: block; }
 
-.podnozje .mreze { align-items: flex-end; }
+.podnozje .mreze{ align-items: flex-end; }
 
-.podnozje .mreze li, .podnozje .mreze li + li { margin: 0; }
+.podnozje .mreze li, .podnozje .mreze li + li{ margin: 0; }
 
 /* bez razmaka iz liste linkova u podnožju: sva dugmad u istoj liniji */
-.podnozje .mreze li a { height: 40px; box-sizing: border-box; }
+.podnozje .mreze li a{ height: 40px; box-sizing: border-box; }
 
-.podnozje ul li + li { margin-top: 2px; }
+.podnozje ul li + li{ margin-top: 2px; }
 
-.podnozje .mreze { margin-top: 8px; }
+.podnozje .mreze{ margin-top: 8px; }
 
-.podnozje .mreze svg { width: 20px !important; height: 20px !important; }
+.podnozje .mreze svg{ width: 20px !important; height: 20px !important; }
 
-.podnozje .mreze a { font-size: .95rem; }
+.podnozje .mreze a{ font-size: .95rem; }
 
 /* ---------- Prikaz i Jezik ponovljeni u futeru ---------- */
-.podnozje-alati { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; flex-basis: 100%; }
+.podnozje-alati{ display: flex; flex-wrap: wrap; align-items: center; gap: 8px; flex-basis: 100%; }
 
-.podnozje .dno .prikaz-dugme, .podnozje .jezik > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 12px 4px 10px; font: inherit; font-size: .9rem; font-weight: 600; text-decoration: none; white-space: nowrap; cursor: pointer;
-  color: var(--fg-color-default, #1f2328); background: var(--bg-color-default, #fff); border: 1px solid var(--border-color-default, #d1d9e0); border-radius: var(--border-radius-medium); }
+.podnozje .dno .prikaz-dugme, .podnozje .jezik > summary{ display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 12px 4px 10px; font: inherit; font-size: .9rem; font-weight: 600; text-decoration: none; white-space: nowrap; cursor: pointer;
+  color: var(--fg-color-default); background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); }
 
-.podnozje .dno .prikaz-dugme:hover, .podnozje .jezik > summary:hover, .podnozje .jezik[open] > summary { background: var(--bg-color-muted, #f6f8fa); }
+.podnozje .dno .prikaz-dugme:hover, .podnozje .jezik > summary:hover, .podnozje .jezik[open] > summary{ background: var(--bg-color-muted); }
 
-.podnozje .dno .prikaz-dugme[aria-expanded="true"] { background: var(--bg-color-muted, #f6f8fa); color: var(--fg-color-default, #1f2328); }
+.podnozje .dno .prikaz-dugme[aria-expanded="true"]{ background: var(--bg-color-muted); color: var(--fg-color-default); }
 
-.podnozje .dno .prikaz-dugme:focus-visible, .podnozje .jezik > summary:focus-visible { outline: 2px solid var(--brand-color-primary, #B8188A); outline-offset: 2px; }
+.podnozje .dno .prikaz-dugme:focus-visible, .podnozje .jezik > summary:focus-visible{ outline: 2px solid var(--brand-color-primary); outline-offset: 2px; }
 
-.podnozje details.jezik { background: transparent; border: 0; padding: 0; margin: 0; box-shadow: none; border-radius: 0; }
+.podnozje details.jezik{ background: transparent; border: 0; padding: 0; margin: 0; box-shadow: none; border-radius: 0; }
 
-.podnozje .jezik-gore .jezik-lista { top: auto; bottom: calc(100% + 6px); left: 0; right: auto; }
+.podnozje .jezik-gore .jezik-lista{ top: auto; bottom: calc(100% + 6px); left: 0; right: auto; }
 
-.podnozje .jezik-lista li + li { margin-top: 0; }
+.podnozje .jezik-lista li + li{ margin-top: 0; }
 
-.podnozje .jezik-lista a { display: flex; }
+.podnozje .jezik-lista a{ display: flex; }
 
-html[data-tema="tamna"] .podnozje .dno .prikaz-dugme, html[data-tema="tamna"] .podnozje .jezik > summary { color: #e6edf3; background: #151b23; border-color: #3d444d; }
+html[data-tema="tamna"] .podnozje .dno .prikaz-dugme, html[data-tema="tamna"] .podnozje .jezik > summary{ color: #e6edf3; background: #151b23; border-color: #3d444d; }
 
-html[data-tema="tamna"] .podnozje .dno .prikaz-dugme:hover, html[data-tema="tamna"] .podnozje .jezik > summary:hover, html[data-tema="tamna"] .podnozje .jezik[open] > summary { background: #262c36; }
+html[data-tema="tamna"] .podnozje .dno .prikaz-dugme:hover, html[data-tema="tamna"] .podnozje .jezik > summary:hover, html[data-tema="tamna"] .podnozje .jezik[open] > summary{ background: #262c36; }
 
-.podnozje .jezik .samo-mob { display: none; }
+.podnozje .jezik .samo-mob{ display: none; }
 
-.podnozje .prijava-problema { display: inline-flex; align-items: center; min-height: 40px; padding: 4px 4px; font-size: .9rem; font-weight: 600; }
+.podnozje .prijava-problema{ display: inline-flex; align-items: center; min-height: 40px; padding: 4px 4px; font-size: .9rem; font-weight: 600; }
 
-.podnozje { background: var(--bg-color-emphasis); color: var(--fg-color-on-emphasis); }
+.podnozje{ background: var(--bg-color-emphasis); color: var(--fg-color-on-emphasis); }
 
-.podnozje a { color: var(--fg-color-on-emphasis); }
+.podnozje a{ color: var(--fg-color-on-emphasis); }
 
 /* Futer prati temu: svetao na svetloj, taman na tamnoj */
-html:not([data-tema="tamna"]) .podnozje { background: var(--bg-color-muted, #f6f8fa); color: var(--fg-color-default, #1f2328); border-top: 1px solid var(--border-color-default, #d1d9e0); }
+html:not([data-tema="tamna"]) .podnozje{ background: var(--bg-color-muted); color: var(--fg-color-default); border-top: 1px solid var(--border-color-default); }
 
-html:not([data-tema="tamna"]) .podnozje a, html:not([data-tema="tamna"]) .podnozje h2, html:not([data-tema="tamna"]) .podnozje .logo, html:not([data-tema="tamna"]) .podnozje .dno button { color: var(--fg-color-default, #1f2328); }
+html:not([data-tema="tamna"]) .podnozje a, html:not([data-tema="tamna"]) .podnozje h2, html:not([data-tema="tamna"]) .podnozje .logo, html:not([data-tema="tamna"]) .podnozje .dno button{ color: var(--fg-color-default); }
 
-html:not([data-tema="tamna"]) .podnozje li a:hover { color: var(--fg-color-accent, #0969da); }
+html:not([data-tema="tamna"]) .podnozje li a:hover{ color: var(--fg-color-accent); }
 
-html:not([data-tema="tamna"]) .podnozje .logo .pun { color: #8f1069; }
+html:not([data-tema="tamna"]) .podnozje .logo .pun{ color: #8f1069; }
 
-html:not([data-tema="tamna"]) .podnozje p, html:not([data-tema="tamna"]) .podnozje .dno { color: var(--fg-color-muted, #59636e); }
+html:not([data-tema="tamna"]) .podnozje p, html:not([data-tema="tamna"]) .podnozje .dno{ color: var(--fg-color-muted); }
 
-html:not([data-tema="tamna"]) .podnozje .dno { border-top-color: var(--border-color-default, #d1d9e0); }
+html:not([data-tema="tamna"]) .podnozje .dno{ border-top-color: var(--border-color-default); }

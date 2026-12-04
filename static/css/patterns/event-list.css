@@ -1,61 +1,61 @@
 /* ---------- Događaji ---------- */
-.dogadjaji { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.dogadjaji{ list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
 
-.dogadjaj { display: grid; grid-template-columns: 84px 1fr; gap: 16px; align-items: start; background: var(--bg-color-default); border-radius: var(--border-radius-large); padding: 16px; border: 1px solid var(--border-color-default); margin: 0; }
+.dogadjaj{ display: grid; grid-template-columns: 84px 1fr; gap: 16px; align-items: start; background: var(--bg-color-default); border-radius: var(--border-radius-large); padding: 16px; border: 1px solid var(--border-color-default); margin: 0; }
 
-.dogadjaj .kal { background: var(--brand-color-primary); color: #fff; border-radius: var(--border-radius-medium); text-align: center; padding: 10px 4px; font-weight: 700; line-height: 1.1; }
+.dogadjaj .kal{ background: var(--brand-color-primary); color: var(--fg-color-white); border-radius: var(--border-radius-medium); text-align: center; padding: 10px 4px; font-weight: 700; line-height: 1.1; }
 
-.dogadjaj .kal .d { display: block; font-size: 1.6rem; }
+.dogadjaj .kal .d{ display: block; font-size: 1.6rem; }
 
-.dogadjaj .kal .m { display: block; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+.dogadjaj .kal .m{ display: block; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
 
-.dogadjaj.rezeda .kal { background: var(--brand-color-secondary-strong); }
+.dogadjaj.rezeda .kal{ background: var(--brand-color-secondary-strong); }
 
-.dogadjaj h3 { font-size: 1.05rem; margin: 0 0 4px; }
+.dogadjaj h3{ font-size: 1.05rem; margin: 0 0 4px; }
 
-.dogadjaj p { margin: 0; color: var(--fg-color-muted); font-size: .95rem; }
+.dogadjaj p{ margin: 0; color: var(--fg-color-muted); font-size: .95rem; }
 
-.dogadjaj .kal { font-family: var(--font-family-display); font-weight: 800; }
+.dogadjaj .kal{ font-family: var(--font-family-display); font-weight: 800; }
 
 @media (max-width: 759px) {
-  .dogadjaji .dogadjaj { grid-template-columns: 64px 1fr; gap: 12px; padding: 12px; }
-  .dogadjaj .kal .d { font-size: 1.25rem; }
+  .dogadjaji .dogadjaj{ grid-template-columns: 64px 1fr; gap: 12px; padding: 12px; }
+  .dogadjaj .kal .d{ font-size: 1.25rem; }
 }
 
-html[data-tema="tamna"] .dogadjaj .kal { background: #B8188A; }
+html[data-tema="tamna"] .dogadjaj .kal{ background: var(--brand-color-primary-emphasis); }
 
-html[data-tema="tamna"] .dogadjaj.rezeda .kal { background: #1B735D; }
+html[data-tema="tamna"] .dogadjaj.rezeda .kal{ background: var(--brand-color-secondary-emphasis); }
 
-.dodaj-kal { margin: 10px 0 0 !important; font-size: .92rem !important; }
+.dodaj-kal{ margin: 10px 0 0 !important; font-size: .92rem !important; }
 
-.dodaj-kal a { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; min-height: 32px; }
+.dodaj-kal a{ display: inline-flex; align-items: center; gap: 6px; font-weight: 700; min-height: 32px; }
 
-.dodaj-kal svg { width: 18px; height: 18px; }
+.dodaj-kal svg{ width: 18px; height: 18px; }
 
 /* Kockica sa datumom: uvek dan, mesec i godina, sve iste veličine */
-.dogadjaj .kal { width: 84px; height: 84px; box-sizing: border-box; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; overflow: hidden; }
+.dogadjaj .kal{ width: 84px; height: 84px; box-sizing: border-box; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; overflow: hidden; }
 
-.dogadjaj .kal .d { font-size: 1.75rem; line-height: 1; }
+.dogadjaj .kal .d{ font-size: 1.75rem; line-height: 1; }
 
-.dogadjaj .kal .m { font-size: .8rem; line-height: 1.1; }
+.dogadjaj .kal .m{ font-size: .8rem; line-height: 1.1; }
 
-.dogadjaj .kal .g { display: block; font-size: .75rem; line-height: 1.1; font-weight: 700; opacity: .9; letter-spacing: .04em; }
+.dogadjaj .kal .g{ display: block; font-size: .75rem; line-height: 1.1; font-weight: 700; opacity: .9; letter-spacing: .04em; }
 
-.dogadjaj .kada { margin: 0 0 6px; font-size: .9rem; font-weight: 600; color: var(--fg-color-default); }
+.dogadjaj .kada{ margin: 0 0 6px; font-size: .9rem; font-weight: 600; color: var(--fg-color-default); }
 
 @media (max-width: 759px) {
-  .dogadjaj .kal { width: 64px; height: 64px; padding: 6px 2px; }
-  .dogadjaj .kal .d { font-size: 1.35rem; }
-  .dogadjaj .kal .m, .dogadjaj .kal .g { font-size: .7rem; }
+  .dogadjaj .kal{ width: 64px; height: 64px; padding: 6px 2px; }
+  .dogadjaj .kal .d{ font-size: 1.35rem; }
+  .dogadjaj .kal .m, .dogadjaj .kal .g{ font-size: .7rem; }
 }
 
 /* Pretplata na kalendar (ispod svih događaja) i stranica Novo na sajtu */
-.kal-pretplata { margin-top: 28px; }
+.kal-pretplata{ margin-top: 28px; }
 
-.kal-pretplata .kal-adresa { margin-top: 6px; font-size: .88rem; }
+.kal-pretplata .kal-adresa{ margin-top: 6px; font-size: .88rem; }
 
-.kal-pretplata code { overflow-wrap: anywhere; user-select: all; }
+.kal-pretplata code{ overflow-wrap: anywhere; user-select: all; }
 
-.dogadjaj {
+.dogadjaj{
   border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
 }

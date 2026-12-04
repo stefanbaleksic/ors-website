@@ -1,16 +1,16 @@
 /* ---------- Brojke ---------- */
-.brojke { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.brojke{ display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 
 @media (min-width: 860px) {
-  .brojke { grid-template-columns: repeat(4, 1fr); }
+  .brojke{ grid-template-columns: repeat(4, 1fr); }
 }
 
-.brojka { background: var(--bg-color-default); border-radius: var(--border-radius-large); padding: 20px; text-align: center; border: 1px solid var(--border-color-default); }
+.brojka{ background: var(--bg-color-default); border-radius: var(--border-radius-large); padding: 20px; text-align: center; border: 1px solid var(--border-color-default); }
 
-.brojka b { display: block; font-size: clamp(1.8rem, 4vw, 2.4rem); color: var(--brand-color-primary); line-height: 1.1; }
+.brojka b{ display: block; font-size: clamp(1.8rem, 4vw, 2.4rem); color: var(--brand-color-primary); line-height: 1.1; }
 
-.brojka:nth-child(even) b { color: var(--brand-color-secondary-strong); }
+.brojka:nth-child(even) b{ color: var(--brand-color-secondary-strong); }
 
-.brojka span { color: var(--fg-color-muted); font-size: .92rem; }
+.brojka span{ color: var(--fg-color-muted); font-size: .92rem; }
 
-.brojka b { font-family: var(--font-family-display); font-weight: 800; }
+.brojka b{ font-family: var(--font-family-display); font-weight: 800; }

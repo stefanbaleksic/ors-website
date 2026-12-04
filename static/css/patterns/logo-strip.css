@@ -1,51 +1,51 @@
-.partner-slika { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--border-color-default); }
+.partner-slika{ display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--border-color-default); }
 
-.partner-slika.partner-logo { object-fit: contain; background: #fff; }
+.partner-slika.partner-logo{ object-fit: contain; background: var(--fg-color-white); }
 
-.partner-telo { padding: 14px 18px 16px; display: flex; flex-direction: column; flex: 1; }
+.partner-telo{ padding: 14px 18px 16px; display: flex; flex-direction: column; flex: 1; }
 
-#ljudi ~ h3 { clear: both; }
+#ljudi ~ h3{ clear: both; }
 
 /* Donatori: jednobojni SVG logotipi, boja prati temu (currentColor) */
-.donatori { list-style: none; padding: 0; margin: 12px 0 16px; display: flex; flex-wrap: wrap; gap: 12px; }
+.donatori{ list-style: none; padding: 0; margin: 12px 0 16px; display: flex; flex-wrap: wrap; gap: 12px; }
 
-.donatori li { margin: 0; padding: 22px 28px; background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); display: flex; align-items: center; justify-content: center; flex: 1 1 200px; max-width: 280px; }
+.donatori li{ margin: 0; padding: 22px 28px; background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); display: flex; align-items: center; justify-content: center; flex: 1 1 200px; max-width: 280px; }
 
-.donatori li::before { display: none; }
+.donatori li::before{ display: none; }
 
-.donator-logo { display: block; width: 100%; max-width: 180px; max-height: 40px; color: var(--fg-color-default); opacity: .85; background: currentColor; -webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.donator-logo{ display: block; width: 100%; max-width: 180px; max-height: 40px; color: var(--fg-color-default); opacity: .85; background: currentColor; -webkit-mask-position: center; mask-position: center; -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
 
-.partneri-traka { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.partneri-traka{ list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
 
-.partneri-traka li { margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: .9rem; color: var(--fg-color-muted); }
+.partneri-traka li{ margin: 0; display: flex; flex-direction: column; gap: 8px; font-size: .9rem; color: var(--fg-color-muted); }
 
-.partneri-traka li::before { display: none !important; }
+.partneri-traka li::before{ display: none !important; }
 
-.partneri-traka img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--border-radius-medium, 8px); border: 1px solid var(--border-color-default); filter: grayscale(1); opacity: .85; }
+.partneri-traka img{ width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); filter: grayscale(1); opacity: .85; }
 
-.partneri-traka img.partner-logo { object-fit: contain; background: #fff; padding: 8px; }
+.partneri-traka img.partner-logo{ object-fit: contain; background: var(--fg-color-white); padding: 8px; }
 
 /* Sarađujemo sa: jednobojni logotipi iste veličine */
-.partneri-traka .partner-znak { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; min-height: 0; overflow: hidden; background: #fff; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium, 8px); }
+.partneri-traka .partner-znak{ position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; min-height: 0; overflow: hidden; background: var(--fg-color-white); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); }
 
-.partneri-traka .partner-znak img { position: absolute; inset: 9px 12px; width: calc(100% - 24px); height: calc(100% - 18px); aspect-ratio: auto; object-fit: contain; border: 0; border-radius: 0; padding: 0; background: none; filter: none; opacity: .78; mix-blend-mode: normal; transition: opacity .2s; }
+.partneri-traka .partner-znak img{ position: absolute; inset: 9px 12px; width: calc(100% - 24px); height: calc(100% - 18px); aspect-ratio: auto; object-fit: contain; border: 0; border-radius: 0; padding: 0; background: none; filter: none; opacity: .78; mix-blend-mode: normal; transition: opacity .2s; }
 
-.partneri-traka li:hover .partner-znak img { opacity: 1; }
+.partneri-traka li:hover .partner-znak img{ opacity: 1; }
 
-.partneri-traka .partner-znak-tekst { flex-direction: column; padding: 12px; gap: 2px; color: #59636e; text-align: center; font-family: var(--font-family-display, inherit); line-height: 1.15; }
+.partneri-traka .partner-znak-tekst{ flex-direction: column; padding: 12px; gap: 2px; color: var(--fg-color-muted); text-align: center; font-family: var(--font-family-display, inherit); line-height: 1.15; }
 
-.partneri-traka .partner-znak-tekst b { font-size: .95rem; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; }
+.partneri-traka .partner-znak-tekst b{ font-size: .95rem; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; }
 
-.partneri-traka .partner-znak-tekst small { font-size: .8rem; font-weight: 600; letter-spacing: .25em; text-transform: uppercase; }
+.partneri-traka .partner-znak-tekst small{ font-size: .8rem; font-weight: 600; letter-spacing: .25em; text-transform: uppercase; }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .partneri-traka .partner-znak { background: #e6edf3; border-color: transparent; }
+  :root:not([data-theme="light"]) .partneri-traka .partner-znak{ background: #e6edf3; border-color: transparent; }
 }
 
-:root[data-theme="dark"] .partneri-traka .partner-znak { background: #e6edf3; border-color: transparent; }
+:root[data-theme="dark"] .partneri-traka .partner-znak{ background: #e6edf3; border-color: transparent; }
 
-.partneri-traka .partner-znak-tekst b, .partneri-traka .partner-znak-tekst small { color: #59636e !important; }
+.partneri-traka .partner-znak-tekst b, .partneri-traka .partner-znak-tekst small{ color: var(--fg-color-muted) !important; }
 
 /* Sarađujemo sa: logotipi u jednom redu koji neprekidno klize (bez zaustavljanja i efekata na prelaz mišem).
    Niz je u HTML-u dva puta (drugi aria-hidden), pa pomeranje za pola staze daje beskrajnu traku. */
-.partneri-slajder { overflow: hidden; margin-top: 8px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.partneri-slajder{ overflow: hidden; margin-top: 8px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
