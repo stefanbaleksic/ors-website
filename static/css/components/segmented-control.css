@@ -1,0 +1,15 @@
+/* Veličina teksta: Primer SegmentedControl */
+.pr-segment { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; padding: 3px; background: var(--control-track-bg-color-rest, var(--bg-color-muted)); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); margin-bottom: 4px; }
+
+.pr-segment button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; min-height: 56px; padding: 6px 4px; font: inherit; line-height: 1.2; color: var(--fg-color-default);
+  background: transparent; border: 1px solid transparent; border-radius: calc(var(--border-radius-medium) - 2px); cursor: pointer; }
+
+.pr-segment button:hover { background: var(--control-transparent-bg-color-hover); }
+
+.pr-segment button[aria-pressed="true"] { background: var(--bg-color-default); border-color: var(--border-color-default); box-shadow: var(--shadow-resting-small); font-weight: var(--font-weight-semibold); }
+
+.pr-segment button[aria-pressed="true"] .pr-a-ime { color: var(--fg-color-default); }
+
+@media (forced-colors: active) {
+  .pr-segment button[aria-pressed="true"] { outline: 2px solid Highlight; }
+}

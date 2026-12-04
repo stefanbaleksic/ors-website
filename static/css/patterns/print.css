@@ -1,0 +1,55 @@
+@media print { .citanje-dugme, .izlaz-citanja { display: none !important; } }
+
+@media print {
+  .stampa-izvor { margin: 0 0 1.2em; padding-bottom: .6em; border-bottom: 1px solid #000; font-size: 9pt; } .stampa-izvor p { margin: 0; }
+  .naslov-stranice h1 { font-size: 20pt; }
+  details.vise > summary { display: none !important; }
+  .brosura-slika { break-inside: avoid; }
+  .brosura-slika img { max-height: 9cm !important; }
+  .brosura-slika figcaption { color: #000 !important; font-size: 9pt; }
+  .napomena { border: 1px solid #000 !important; background: none !important; break-inside: avoid; }
+  .citaj-kontrole, .citaj-napomena, .stampa-dugme { display: none !important; }
+}
+
+@media print {
+  .skip, .kolacici, .topbar, .zaglavlje, .podnozje, .mrvice, aside.bocno, .ne-stampaj, .prevod-napomena, [class*="asistent"], .naslov-stranice p { display: none !important; }
+  body { background: #fff !important; color: #000 !important; font-size: 11pt; }
+  .sadrzaj-raspored { display: block !important; }
+  .tabela-omot { overflow: visible !important; border: 0 !important; }
+  .tabela-za-upis, .tabela-za-upis th, .tabela-za-upis td { border: 1px solid #000 !important; }
+  .tabela-omot table { min-width: 0 !important; }
+  .linija { border-bottom-color: #000 !important; }
+  a { color: #000 !important; text-decoration: none !important; }
+  h2 { break-after: avoid; } table, .listic { break-inside: avoid; }
+  .stampa-podnozje { display: block; margin-top: 2em; font-size: 9pt; }
+  .listic { page-break-after: always; border: 0; padding: 0; }
+  .listic img { width: 4cm; height: 4cm; }
+}
+
+@media print { .citaj-naglas { display: none !important; } }
+
+/* opšta štampa: spoljni linkovi dobijaju adresu, bez sakrivenih elemenata */
+@media print {
+  @page { margin: 1.6cm; }
+  article.tekst a[href^="http"]:not([href*="ors.rs"])::after { content: " (" attr(href) ")"; font-size: 9pt; word-break: break-all; }
+  article.tekst a[href^="mailto:"]::after { content: " (" attr(href) ")"; font-size: 9pt; }
+  details { display: block; } details > summary { list-style: none; font-weight: 600; }
+  details:not([open]) > *:not(summary) { display: block !important; }
+  img { max-width: 100% !important; break-inside: avoid; }
+  h1, h2, h3 { color: #000 !important; break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .dugme, button, video, iframe { display: none !important; }
+}
+
+/* dnevnik simptoma: štampa na položenom papiru, ćelije za upis dovoljno visoke */
+@page polozeno { size: A4 landscape; margin: 1.2cm; }
+
+@media print { .dnevnik { page: polozeno; } .dnevnik .tabela-za-upis td { height: 1.6cm; } }
+
+@media print { .vezba { break-inside: avoid; } .vezba-crtez { background: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+
+@media print { .ishrana-pregled, .otvori-sve, .superhrana-izbor { display: none !important; } .hrana-kartica { border: 0; } }
+
+@media print { .lenjir { display: none; } }
+
+@media print { .citaj-kontrole { display: none !important; } }

@@ -1,0 +1,13 @@
+.clanak-nav { display: grid; gap: 12px; margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--border-color-surface); }
+
+.clanak-nav a { display: block; padding: 14px 16px; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); text-decoration: none; color: var(--fg-color-content); font-weight: 600; background: var(--bg-color-surface); }
+
+.clanak-nav a:hover { border-color: var(--brand-color-primary); }
+
+.clanak-nav span { display: block; font-size: .82rem; color: var(--fg-color-content-muted); font-weight: 600; margin-bottom: 2px; }
+
+.clanak-nav .noviji { text-align: right; }
+
+@media (min-width: 720px) {
+  .clanak-nav { grid-template-columns: 1fr 1fr; }
+}

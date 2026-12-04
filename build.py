@@ -209,7 +209,7 @@ def prevedi_html(s):
     return "".join(p.out)
 
 # ---------------------------------------------------------------- delovi izgleda
-ZNAK = """<svg viewBox="0 0 128 78" aria-hidden="true" focusable="false"><circle cx="86" cy="32" r="28" fill="#B8188A"/><circle cx="34" cy="32" r="33" style="fill:var(--bela)"/><circle cx="34" cy="32" r="29" fill="#3AB89A"/><path d="M8 60 L13 74 Q60 56 126 58" fill="none" stroke="#B8188A" stroke-width="3" stroke-linecap="round"/></svg>"""
+ZNAK = """<svg viewBox="0 0 128 78" aria-hidden="true" focusable="false"><circle cx="86" cy="32" r="28" fill="#B8188A"/><circle cx="34" cy="32" r="33" style="fill:var(--bg-color-surface)"/><circle cx="34" cy="32" r="29" fill="#3AB89A"/><path d="M8 60 L13 74 Q60 56 126 58" fill="none" stroke="#B8188A" stroke-width="3" stroke-linecap="round"/></svg>"""
 
 MENI = [("bolesti", "Bolesti", "bolesti.html", [
             ("Sve bolesti A–Ž", "bolesti.html"), ("Reumatoidni artritis", "bolest-reumatoidni-artritis.html"), ("Lupus", "bolest-lupus.html"),
@@ -3076,14 +3076,27 @@ self.addEventListener('fetch', e => {
         f.write(sw)
 
 
+def _tokeni_van_css():
+    """Tokeni koje koriste HTML i JS (inline style, SVG), da ih čišćenje ne izbaci."""
+    nadjeni = set()
+    izvori = [os.path.join(KOREN, f) for f in ("build.py", "blokovi.py", "ilustracije.py")]
+    for d in (os.path.join(KOREN, "src"), os.path.join(STATIC, "js")):
+        for kor, _, fajlovi in os.walk(d):
+            izvori += [os.path.join(kor, f) for f in fajlovi if f.endswith((".html", ".json", ".js", ".txt"))]
+    for put in izvori:
+        if os.path.exists(put):
+            nadjeni.update(re.findall(r"var\(\s*(--[\w-]+)", open(put, encoding="utf-8").read()))
+    return nadjeni
+
+
 def _bez_nekoriscenih_tokena(css):
-    """Primer primitives definiše stotine tokena. Ostaju samo oni koje neko pravilo ili drugi korišćeni token stvarno koristi."""
+    """Primer primitives definiše stotine tokena. Ostaju samo oni koje neko pravilo, drugi korišćeni token ili HTML/JS stvarno koristi."""
     deklaracija = re.compile(r"(?<![\w-])(--[\w-]+)\s*:([^;{}]*)(;|(?=}))")
     vrednosti = {}
     for m in deklaracija.finditer(css):
         vrednosti.setdefault(m.group(1), []).append(m.group(2))
     van_tokena = deklaracija.sub("", css)
-    potrebni = set(re.findall(r"var\(\s*(--[\w-]+)", van_tokena))
+    potrebni = set(re.findall(r"var\(\s*(--[\w-]+)", van_tokena)) | _tokeni_van_css()
     novi = set(potrebni)
     while novi:
         dalje = set()
@@ -3096,19 +3109,22 @@ def _bez_nekoriscenih_tokena(css):
     return re.sub(r"[^{}]+\{\s*\}", "", css)  # prazni blokovi
 
 
+def spoji_css(put):
+    """Vrati CSS fajla sa razrešenim @import "..." redovima (redosled iz static/css/main.css)."""
+    css = open(put, encoding="utf-8").read()
+    return re.sub(r'@import\s+"([^"]+)";', lambda m: spoji_css(os.path.join(os.path.dirname(put), m.group(1))), css)
+
+
 def pripremi_statiku():
-    """Spaja fonts.css i style.css u jedan umanjen fajl, umanjuje site.js i računa verzije za keš."""
+    """Spaja sve CSS fajlove iz static/css/main.css u jedan umanjen style.css, umanjuje site.js i računa verzije za keš."""
     import hashlib
     css_d = os.path.join(DIST, "static", "css")
-    # Primer proba: bez Golos/Manrope (Primer koristi sistemski font); posle style.css idu Primer tokeni i komponente
-    css = "\n".join(open(os.path.join(css_d, *f), encoding="utf-8").read() for f in (("style.css",), ("primer", "primitives.css"), ("primer", "ors-primer.css")))
-    css = _min_css(_bez_nekoriscenih_tokena(css))
+    css = _min_css(_bez_nekoriscenih_tokena(spoji_css(os.path.join(STATIC, "css", "main.css"))))
+    # izvorni delovi su spojeni u style.css, pa ne idu na server
+    shutil.rmtree(css_d, ignore_errors=True)
+    os.makedirs(css_d)
     with open(os.path.join(css_d, "style.css"), "w", encoding="utf-8") as f:
         f.write(css)
-    # izvorni delovi su spojeni u style.css, pa ne idu na server
-    shutil.rmtree(os.path.join(css_d, "primer"), ignore_errors=True)
-    if os.path.exists(os.path.join(css_d, "fonts.css")):
-        os.remove(os.path.join(css_d, "fonts.css"))
     js_p = os.path.join(DIST, "static", "js", "site.js")
     js = _min_js(open(js_p, encoding="utf-8").read())
     with open(js_p, "w", encoding="utf-8") as f:

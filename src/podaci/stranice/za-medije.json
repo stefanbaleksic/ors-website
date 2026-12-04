@@ -67,7 +67,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Na sajtu koristimo slova <span data-notr>Manrope</span> za naslove i <span data-notr>Golos Text</span> za tekst. Oba su besplatna i imaju latinicu i ćirilicu.</p>"
+      "sadrzaj": "<p>Sajt koristi sistemska slova uređaja (kao GitHub Primer): na Windows-u <span data-notr>Segoe UI</span>, na Apple uređajima <span data-notr>San Francisco</span>, na Androidu <span data-notr>Noto Sans</span>. Sva imaju latinicu i ćirilicu, a ništa se ne preuzima.</p>"
     },
     {
       "_block": "naslov",

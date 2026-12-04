@@ -1,0 +1,29 @@
+/* Slova. Sajt koristi sistemska slova uređaja (GitHub Primer); panel Prikaz > Font za disleksiju menja samo porodice. */
+:root {
+  --font-family-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+  --font-family-display: var(--font-family-sans);
+  --font-family-mono: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --font-size-body-small: 0.75rem;     /* 12 px */
+  --font-size-body-medium: 0.875rem;   /* 14 px */
+  --font-size-body-large: 1rem;        /* 16 px, osnovni tekst */
+  --font-size-title-small: 1rem;
+  --font-size-title-medium: 1.25rem;
+  --font-size-title-large: 2rem;
+  --font-size-code-inline: 0.9285em;
+
+  --line-height-body-small: 1.6666;
+  --line-height-body-medium: 1.4285;
+  --line-height-body-large: 1.5;
+
+  /* skraćeni zapis za svojstvo font: debljina, veličina / prored, porodica */
+  --font-body-small: var(--font-weight-normal) var(--font-size-body-small) / var(--line-height-body-small) var(--font-family-sans);
+  --font-body-medium: var(--font-weight-normal) var(--font-size-body-medium) / var(--line-height-body-medium) var(--font-family-sans);
+  --font-body-large: var(--font-weight-normal) var(--font-size-body-large) / var(--line-height-body-large) var(--font-family-sans);
+  --font-code-inline: var(--font-weight-normal) var(--font-size-code-inline) var(--font-family-mono);
+}
