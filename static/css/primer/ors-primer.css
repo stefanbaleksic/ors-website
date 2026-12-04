@@ -814,7 +814,7 @@ html.najveci-tekst { font-size: 137.5%; }
 
 /* Dialog: celu visinu, uz desnu ivicu; pozadina stranice samo blago zatamnjena da se promene vide odmah */
 .prikaz-prozor { position: fixed; inset: 0 0 0 auto; margin: 0; height: 100dvh; max-height: 100dvh; width: min(400px, 100vw); max-width: 100vw; padding: 0; border: 0;
-  border-left: 1px solid var(--borderColor-default); border-radius: var(--borderRadius-large) 0 0 var(--borderRadius-large);
+  border-left: 1px solid var(--borderColor-default); border-radius: 0;
   background: var(--overlay-bgColor, var(--bgColor-default)); color: var(--fgColor-default); box-shadow: var(--shadow-floating-large); overflow: hidden; }
 .prikaz-prozor[open] { display: block; }
 .prikaz-prozor::backdrop { background: rgba(15, 20, 28, .18); }
