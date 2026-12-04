@@ -1,0 +1,14 @@
+.mrvice { font-size: .88rem; margin-bottom: 14px; color: var(--fg-color-content-muted); }
+
+.mrvice ol { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+
+.mrvice li { margin: 0; }
+
+.mrvice li + li::before { content: "›"; margin-right: 6px; color: var(--fg-color-content-muted); }
+
+.mrvice a { display: inline-block; min-height: 24px; padding-block: 2px; }
+
+/* Mrvice: Primer Breadcrumbs, razdelnik "/" */
+.mrvice ol li + li::before { content: "/"; color: var(--fg-color-muted); background: none; width: auto; height: auto; margin: 0 6px; }
+
+.mrvice { font: var(--font-body-medium); }

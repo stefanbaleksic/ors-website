@@ -1,0 +1,196 @@
+/* Autor teksta ispod naslova vesti: okrugli avatar, ime, kratka uloga */
+.autor { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; line-height: 1.3; }
+
+.clanak img.autor-avatar { flex: none; width: 44px; height: 44px; margin: 0; border-radius: 50%; corner-shape: round; object-fit: cover; background: var(--bg-color-surface); box-shadow: 0 0 0 1px var(--border-color-surface); }
+
+/* avatar je uvek krug: pravila za slike u članku (.clanak img) i squircle uglovi ne važe za njega */
+.autor-znak { display: grid; place-items: center; }
+
+.autor-znak svg { width: 30px; height: 30px; }
+
+.autor-tekst { display: flex; flex-direction: column; min-width: 0; }
+
+.autor-ime { font-weight: 600; font-size: 1rem; color: var(--fg-color-content); }
+
+a.autor-ime { color: var(--brand-color-primary-strong); text-decoration: none; }
+
+a.autor-ime:hover { text-decoration: underline; color: var(--brand-color-primary); }
+
+.autor-uloga { font-size: .88rem; color: var(--fg-color-content-muted); }
+
+.tekst { max-width: 46em; }
+
+.tekst h2 { margin-top: 1.6em; font-size: 1.55rem; }
+
+.tekst h2:first-child { margin-top: 0; }
+
+.tekst h3 { margin-top: 1.3em; }
+
+.tekst ul li::marker { color: var(--brand-color-primary); }
+
+/* ---------- Motiv dva kruga: oznake u listama ---------- */
+.tekst ul:not([class]) { list-style: none; padding-left: 0; }
+
+.tekst ul:not([class]) > li { position: relative; padding-left: 26px; }
+
+.tekst ul:not([class]) > li::before {
+  content: ""; position: absolute; left: 0; top: .62em; width: 16px; height: 9px;
+  background: radial-gradient(circle at 4.5px 50%, var(--brand-color-secondary) 0 4px, transparent 4.5px), radial-gradient(circle at 11.5px 50%, var(--brand-color-primary) 0 4px, transparent 4.5px);
+}
+
+.clanak .yt-plejeri { margin: 0 0 20px; }
+
+.clanak-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+.tekst-siri { min-width: 0; }
+
+.clanak-meta { margin: 0 0 20px; color: var(--fg-color-content-muted); font-weight: 600; }
+
+.clanak-meta time { margin-right: 8px; }
+
+.clanak img { max-width: 100%; height: auto; border-radius: var(--border-radius-large); margin: 8px 0 16px; }
+
+.clanak .clanak-slika { width: 100%; max-height: 520px; object-fit: cover; }
+
+.clanak a { overflow-wrap: anywhere; }
+
+.clanak blockquote { margin: 20px 0; padding: 4px 0 4px 20px; border-left: 4px solid var(--brand-color-secondary); color: var(--fg-color-content-muted); }
+
+.clanak table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+
+.clanak td, .clanak th { border: 1px solid var(--border-color-surface); padding: 8px 10px; vertical-align: top; text-align: left; }
+
+.clanak-u-nizu { padding-bottom: 32px; margin-bottom: 32px; border-bottom: 2px solid var(--brand-color-primary-muted); scroll-margin-top: 90px; }
+
+.slika-sadrzaj { max-width: 100%; height: auto; border-radius: var(--border-radius-large); margin: 8px 0 16px; border: 1px solid var(--border-color-surface); }
+
+.tekst blockquote.citat-kratak { margin: 16px 0 24px; padding: 4px 0 4px 20px; border-left: 4px solid var(--brand-color-secondary); color: var(--fg-color-content-muted); font-style: italic; }
+
+.clanak { overflow-wrap: break-word; }
+
+a.pojam { text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px; color: inherit; }
+
+a.pojam:hover { color: var(--brand-color-primary-strong); text-decoration-style: solid; }
+
+dl.recnik { margin: 0; }
+
+dl.recnik > div { padding: 16px 0; border-bottom: 1px solid var(--border-color-surface); scroll-margin-top: 110px; }
+
+dl.recnik > div:target { background: var(--brand-color-primary-muted); padding-left: 14px; padding-right: 14px; border-radius: var(--border-radius-medium); }
+
+dl.recnik dt { font-family: var(--font-family-display); font-weight: 800; font-size: 1.1rem; margin-bottom: 4px; }
+
+dl.recnik dd { margin: 0; }
+
+/* Fotografije sa potpisom u tekstu vesti */
+.clanak-figura { margin: 1.4em 0; }
+
+.clanak-figura img { display: block; width: 100%; height: auto; border-radius: var(--border-radius-medium); }
+
+.clanak-figura.uspravna img { width: auto; max-width: 100%; max-height: 80vh; margin: 0 auto; }
+
+.clanak-figura figcaption { font-size: .88rem; color: var(--fg-color-content-muted); margin-top: 8px; line-height: 1.45; }
+
+.clanak-figura.uspravna figcaption { text-align: center; }
+
+.potpis { margin-top: 1.6em; color: var(--fg-color-content-muted); }
+
+.tekst a { text-decoration-line: underline; }
+
+/* Dvokolonske kratke liste (npr. kvalifikacije u priručniku) */
+.tekst ul.kolone-2 { columns: 2 16rem; column-gap: 2rem; }
+
+.tekst ul.kolone-2 li { break-inside: avoid; }
+
+.tekst .bilten-lista li { padding-left: 0; }
+
+/* Priručnik o ishrani: preporučene porcije, spisak namirnica, potpis, literatura */
+.tekst p.namirnice { color: var(--fg-color-muted); font-style: italic; margin-top: -4px; }
+
+.tekst ul.preporuka { list-style: none; padding: 12px 16px; margin: 0 0 16px; border-left: 4px solid var(--brand-color-secondary, #3AB89A); background: var(--bg-color-muted); border-radius: 6px; }
+
+.tekst ul.preporuka li { margin: 2px 0; }
+
+.tekst p.potpis { text-align: right; font-style: italic; }
+
+.tekst ol.literatura { font-size: 0.9em; overflow-wrap: anywhere; }
+
+.tekst details.vise { margin: 4px 0 20px; }
+
+.tekst details.vise > summary { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; font-weight: 600; color: var(--fg-color-accent); padding: 6px 12px; border: 1px solid var(--border-color-default); border-radius: 6px; background: var(--bg-color-default); }
+
+.tekst details.vise > summary::-webkit-details-marker { display: none; }
+
+.tekst details.vise > summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .15s; }
+
+.tekst details.vise[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
+
+.tekst details.vise > summary:hover { border-color: var(--border-color-emphasis); }
+
+.tekst details.vise[open] > summary { margin-bottom: 12px; }
+
+.tekst .hrana-slika { margin: 12px 0 16px; }
+
+.tekst .hrana-slika img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 0; }
+
+.tekst .hrana-slika-siroka img { aspect-ratio: 21 / 9; border-radius: var(--border-radius-large); }
+
+.tekst .hrana-slika figcaption { font-size: .8rem; color: var(--fg-color-muted); padding: 4px 0 0; }
+
+.tekst ul.saveti-mreza { list-style: none; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+
+.tekst ul.saveti-mreza > li { margin: 0; padding: 12px 16px; border: 1px solid var(--border-color-default); border-left: 4px solid var(--brand-color-secondary, #3AB89A); border-radius: 6px; background: var(--bg-color-default); }
+
+.tekst ul.saveti-mreza > li:has(ul) { grid-column: 1 / -1; }
+
+.tekst ul.saveti-mreza > li ul { margin: 8px 0 0; padding-left: 1.2em; list-style: disc; }
+
+.tekst ul.saveti-mreza > li::before { display: none !important; content: none !important; }
+
+.tekst ul.saveti-mreza > li { padding-left: 0; }
+
+.tekst ul.saveti-mreza > li { padding: 12px 16px; }
+
+.tekst details.vise { background: transparent; border: 0; border-radius: 0; }
+
+.tekst details.vise[open] > summary { border-bottom: 1px solid var(--border-color-default); }
+
+.tekst details.vise > summary { padding: 6px 12px; min-height: 0; }
+
+.tekst .ishrana-pregled ul { padding-left: 0; margin-left: 0; }
+
+.tekst .ishrana-pregled ul, .tekst ul.superhrana-izbor { padding-left: 0 !important; margin-left: 0 !important; }
+
+.tekst .ishrana-pregled li, .tekst ul.superhrana-izbor li { padding-left: 0 !important; }
+
+.tekst .hrana-kartica .hrana-slika img { aspect-ratio: 2 / 1; }
+
+/* Vodič za osteoporozu: oznaka dodatka i mitovi */
+.tekst .dodatak-oznaka { display: inline-block; margin: -4px 0 14px; padding: 2px 10px; font-size: .8rem; font-weight: 600; color: var(--fg-color-attention, #7d4e00); background: var(--bg-color-attention-muted, #fff8c5); border: 1px solid var(--border-color-attention-muted, #d4a72c66); border-radius: 6px; }
+
+.tekst dl.mitovi { margin: 0 0 1.5em; display: grid; gap: 10px; }
+
+.tekst dl.mitovi dt { margin: 0; font-weight: 700; }
+
+.tekst dl.mitovi dd { margin: 0 0 8px; padding: 0 0 12px 14px; border-left: 3px solid var(--brand-color-secondary, #3AB89A); border-bottom: 1px solid var(--border-color-surface); }
+
+.tekst .mk-naslov { margin: 0 !important; font-size: 1rem; line-height: 1.35; font-weight: 600; }
+
+.tekst .mk-opis { margin: 0 !important; color: var(--fg-color-muted, #59636e); font-size: .9375rem; line-height: 1.5; }
+
+/* Originalne ilustracije ORS na stranicama bolesti (natpisi u HTML-u) */
+.tekst .ilustracija { margin: 16px 0 24px; padding: 16px; background: var(--bg-color-default, #fff); border: 1px solid var(--border-color-default, #d1d9e0); border-radius: var(--border-radius-large, 12px); }
+
+.tekst .ilustracija .il-naslov { margin: 10px 0 4px !important; font-weight: 700; font-size: 1rem; }
+
+.tekst .ilustracija .il-opis { margin: 0 !important; font-size: .9375rem; line-height: 1.5; color: var(--fg-color-muted, #59636e); }
+
+.tekst .ilustracija .il-stavke { margin: 0 !important; padding: 0 !important; list-style: none !important; counter-reset: il; display: grid; gap: 10px; }
+
+.tekst .ilustracija .il-stavke li { counter-increment: il; position: relative; margin: 0 !important; padding: 2px 0 0 38px !important; font-size: .9375rem; line-height: 1.5; }
+
+.tekst .ilustracija .il-stavke li::before { content: counter(il); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: #B8188A; color: #fff; font-weight: 700; font-size: .875rem; display: flex !important; align-items: center; justify-content: center; }
+
+.tekst .ilustracija .il-stavke li.il-rezeda::before { background: #1F7A63; }
+
+.tekst .ilustracija figcaption { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border-color-default, #d1d9e0); font-size: .875rem; color: var(--fg-color-muted, #59636e); }

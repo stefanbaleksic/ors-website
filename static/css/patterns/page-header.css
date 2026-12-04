@@ -1,0 +1,38 @@
+/* ---------- Unutrašnje stranice ---------- */
+.stranica-zaglavlje { background: var(--bg-color-surface); border-bottom: 1px solid var(--border-color-surface); padding: 28px 0 32px; position: relative; overflow: hidden; }
+
+.stranica-zaglavlje::before, .stranica-zaglavlje::after { content: ""; position: absolute; aspect-ratio: 1; border-radius: 50%; }
+
+.stranica-zaglavlje::before { width: 220px; background: var(--brand-color-secondary-muted); right: 40px; top: -110px; }
+
+.stranica-zaglavlje::after { width: 200px; background: var(--brand-color-primary-muted); right: -70px; top: -70px; opacity: .85; }
+
+.stranica-zaglavlje .wrap { position: relative; z-index: 1; }
+
+.stranica-zaglavlje h1 { margin-bottom: 10px; }
+
+.stranica-zaglavlje .uvod { font-size: 1.12rem; color: var(--fg-color-content-muted); max-width: 44em; margin: 0; }
+
+@supports (corner-shape: squircle) {
+  .stranica-zaglavlje::before, .stranica-zaglavlje::after { corner-shape: round; }
+}
+
+.stranica-zaglavlje .ilustracija { width: 104px; height: 104px; flex-shrink: 0; }
+
+@media (min-width: 760px) {
+  .stranica-zaglavlje .ilustracija { width: 180px; height: 180px; margin-right: 24px; }
+}
+
+@media (max-width: 759px) {
+  .stranica-zaglavlje .ilustracija { width: 84px; height: 84px; }
+}
+
+p.uvod, .uvod { color: var(--fg-color-muted); font-size: 1.125rem; }
+
+/* Zaglavlje stranice: bez dekorativnih krugova, Primer PageHeader */
+.stranica-zaglavlje { background: var(--bg-color-default); border-bottom: 1px solid var(--border-color-default); }
+
+.stranica-zaglavlje::before, .stranica-zaglavlje::after { display: none !important; }
+
+/* Mobilna aplikacija (landing) */
+.stranica-zaglavlje.samo-mrvice{padding-bottom:0;border-bottom:0}

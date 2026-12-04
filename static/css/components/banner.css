@@ -1,0 +1,48 @@
+.napomena { background: var(--bg-color-notice); border-left: 5px solid var(--border-color-notice); padding: 16px 18px; border-radius: 0 var(--border-radius-medium) var(--border-radius-medium) 0; font-size: .95rem; margin: 1.4em 0; }
+
+.napomena p:last-child { margin: 0; }
+
+.prevod-napomena { background: var(--bg-color-warning-muted); color: var(--fg-color-warning); font-weight: 600; font-size: .92rem; padding: 10px 0; }
+
+.lek-ukratko { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin: 0 0 1.6em; padding: 0; }
+
+.lek-ukratko > div { padding: 14px 16px; border-radius: var(--border-radius-medium); background: var(--brand-color-secondary-muted); }
+
+.lek-ukratko dt { font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .03em; color: var(--brand-color-secondary-strong); }
+
+.lek-ukratko dd { margin: 4px 0 0; font-weight: 600; }
+
+.napomena-upozorenje { border-left: 4px solid var(--brand-color-primary); background: var(--brand-color-primary-muted); }
+
+/* ---- medicinska napomena, rečnik (26. 11.) ---- */
+.med-napomena { background: var(--bg-color-surface-muted); border-top: 1px solid var(--border-color-surface); margin-top: 48px; }
+
+/* sekcija iznad već ima donji razmak */
+.med-napomena-okvir { display: flex; gap: 12px; align-items: flex-start; padding-top: 16px; padding-bottom: 16px; }
+
+.med-napomena svg { width: 22px; height: 22px; flex: none; color: var(--brand-color-primary-strong); margin-top: 2px; }
+
+.med-napomena p { margin: 0; font-size: .95rem; color: var(--fg-color-content); }
+
+.med-napomena a { font-weight: 700; }
+
+/* ---------- 7. Obaveštenja (Primer Banner / Flash) ---------- */
+.napomena, .med-napomena-okvir {
+  background: var(--bg-color-attention-muted); border: 1px solid var(--border-color-attention-muted); border-left-width: 1px;
+  border-radius: var(--border-radius-large); color: var(--fg-color-default); padding: 12px 16px;
+}
+
+.napomena-upozorenje { background: var(--bg-color-danger-muted); border-color: var(--border-color-danger-muted); }
+
+.med-napomena { background: transparent; border: 0; padding: 0 0 24px; }
+
+.med-napomena svg { color: var(--fg-color-attention); }
+
+.prevod-napomena { background: var(--bg-color-attention-muted); color: var(--fg-color-default); border-bottom: 1px solid var(--border-color-attention-muted); }
+
+/* „Ukratko“ na vrhu dugih tekstova */
+.ukratko { border-left: 4px solid var(--brand-color-secondary, #3AB89A); background: var(--bg-color-muted); border-radius: 0 var(--border-radius-medium) var(--border-radius-medium) 0; padding: var(--space-4, 16px) var(--space-5, 20px); margin: 0 0 var(--space-8, 32px); }
+
+.ukratko h2, .tekst .ukratko h2 { font-size: var(--font-size-title-small, 1rem); margin: 0 0 .4em; }
+
+.ukratko p { margin: 0; font-size: 1.0625rem; }

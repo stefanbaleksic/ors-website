@@ -1,0 +1,43 @@
+.oznaka { display: inline-block; align-self: flex-start; font-size: .78rem; font-weight: 700; padding: 3px 10px; border-radius: var(--border-radius-medium); background: var(--brand-color-secondary-muted); color: var(--brand-color-secondary-strong); }
+
+.oznaka-roze { background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
+
+.oznake { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+a.oznaka { text-decoration: none; }
+
+a.oznaka:hover { background: var(--brand-color-secondary-strong); color: #fff; }
+
+a.oznaka-roze:hover { background: var(--brand-color-primary-strong); color: #fff; }
+
+.teme-sve { display: grid; gap: 18px; }
+
+.teme-grupa h3 { font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--fg-color-content-muted); margin: 0 0 8px; }
+
+.teme { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+
+.teme li { margin: 0; }
+
+.teme li::before { display: none; }
+
+.teme a { display: inline-flex; gap: 6px; align-items: baseline; padding: 6px 10px; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); text-decoration: none; color: var(--fg-color-content); background: var(--bg-color-surface); font-weight: 600; font-size: .92rem; }
+
+.teme a span { color: var(--fg-color-content-muted); font-weight: 500; font-size: .82rem; }
+
+.teme a:hover { border-color: var(--brand-color-secondary); }
+
+.teme a[aria-current="page"] { background: var(--brand-color-secondary-strong); border-color: var(--brand-color-secondary-strong); color: #fff; }
+
+.teme a[aria-current="page"] span { color: #fff; }
+
+html[data-tema="tamna"] a.oznaka:hover { background: #1B735D; color: #fff; }
+
+html[data-tema="tamna"] a.oznaka-roze:hover { background: #8E0F69; color: #fff; }
+
+html[data-tema="tamna"] .teme a[aria-current="page"] { background: #1B735D; border-color: #1B735D; }
+
+/* ---------- 8. Oznake i čipovi (Primer Label) ---------- */
+.oznaka, a.oznaka, .tema, .cipovi a, .teme a {
+  border-radius: var(--border-radius-full) !important; border: 1px solid var(--border-color-default); background: var(--bg-color-default);
+  font: var(--font-body-small); font-weight: var(--font-weight-medium); padding: 2px 8px;
+}

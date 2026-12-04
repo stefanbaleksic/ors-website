@@ -1,0 +1,5 @@
+.bocno { display: flex; flex-direction: column; gap: 18px; }
+
+@media (min-width: 980px) {
+  .bocno { position: sticky; top: 100px; align-self: start; }
+}

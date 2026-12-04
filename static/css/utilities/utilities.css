@@ -1,0 +1,19 @@
+.centar { text-align: center; }
+
+.mt { margin-top: 28px; }
+
+[hidden] { display: none !important; }
+
+.prikazi-jos { display: block; margin: 16px auto 4px; }
+
+/* Pretraga kao prozor na sredini (command bar) */
+html.bez-skrola { overflow: hidden; }
+
+/* Kontakt: izbor grada se prikazuje od prvog iscrtavanja kad JavaScript radi, pa se sadržaj ispod ne pomera (CLS) */
+html.js [data-izbor-grada][hidden] { display: block !important; }
+
+/* dokument koji više ne postoji */
+.nedostupno { color: var(--fg-color-muted); font-size: var(--font-size-body-small, .875rem); }
+
+/* Poravnanje levo */
+html.levo :is(main, .podnozje) :is(p, li, dd, dt, td, th, blockquote, figcaption, h1, h2, h3, h4, h5) { text-align: left !important; hyphens: manual !important; }
