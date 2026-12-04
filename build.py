@@ -65,7 +65,7 @@ SLOVA.update({k.upper(): v.upper() for k, v in SLOVA.items()})
 # Reči koje ostaju latinicom (strani nazivi i skraćenice)
 ZADRZI = set("""TNF IL JAK ALIMS EULAR PARE AGORA ENFA EPIS Time2Research Google Analytics GA4 Sandoz MSD WCAG DXA MTX T2T
 Tai Chi Europe Colnatur Aqualab Sani optik doo Beo Lab Konzilijum PDF PPT DOC PPTX JPG Making access happen
-Facebook Instagram YouTube Threads Stine Enbrel Humira Remicade Simponi Cimzia RoActemra Orencia MabThera Cosentyx Taltz Stelara Benlysta Xeljanz Olumiant Rinvoq Arava Plaquenil Salazopyrin EN Methotrexat Ebewe Metoject Benepali Erelzi Nepexto Amgevita Hyrimoz Imraldi Hulio Idacio Yuflyma Inflectra Remsima Flixabi Zessly Truxima Rixathon Wezenla Pyzchiva Uzpruvo PEG CD20 BLyS BAFF HOBP COPD PML MMR CRP IL-6 IL-17A Stine's PNG Voyager Nunito Lab""".split())
+Facebook Instagram YouTube Threads Stine Enbrel Humira Remicade Simponi Cimzia RoActemra Orencia MabThera Cosentyx Taltz Stelara Benlysta Xeljanz Olumiant Rinvoq Arava Plaquenil Salazopyrin EN Methotrexat Ebewe Metoject Benepali Erelzi Nepexto Amgevita Hyrimoz Imraldi Hulio Idacio Yuflyma Inflectra Remsima Flixabi Zessly Truxima Rixathon Wezenla Pyzchiva Uzpruvo PEG CD20 BLyS BAFF HOBP COPD PML MMR CRP IL-6 IL-17A Stine's PNG Voyager Nunito Lab AbbVie Hemofarm Medicalinea Pharm AstraZeneca EL Pharma Amicus Janssen Novartis""".split())
 # Izuzeci gde lj/nj/dž ne čine jedno slovo
 IZUZECI = {"nadživ": "наджив", "Nadživ": "Наджив", "injekc": "инјекц", "Injekc": "Инјекц", "konjunkt": "конјункт",
            "podjednak": "подједнак", "Podjednak": "Подједнак", "odžal": "оджал", "nadžnj": "наджњ"}

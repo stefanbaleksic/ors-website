@@ -271,12 +271,40 @@
         {
           "logo": "{{ROOT}}static/img/donatori/hemofarm.svg",
           "odnos": "605/129"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/medicalinea.svg",
+          "odnos": "306/233"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/astrazeneca.svg",
+          "odnos": "888/218"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/el-pharma.svg",
+          "odnos": "327/237"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/amicus.svg",
+          "odnos": "850/217"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/msd.svg",
+          "odnos": "613/229"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/janssen.svg",
+          "odnos": "539/231"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/novartis.svg",
+          "odnos": "1416/207"
         }
       ]
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Rad udruženja su podržali i: <span data-notr>AbbVie</span>, <span data-notr>Hemofarm</span>. Hvala svima koji podržavaju ORS članarinom i donacijama. <a href=\"donacije.html\">Kako da podržite ORS</a></p>"
+      "sadrzaj": "<p>Rad udruženja su podržali i: <span data-notr>AbbVie</span>, <span data-notr>Hemofarm</span>, <span data-notr>Medicalinea Pharm</span>, <span data-notr>AstraZeneca</span>, <span data-notr>EL Pharma</span>, <span data-notr>Amicus</span>, <span data-notr>MSD</span>, <span data-notr>Janssen</span>, <span data-notr>Novartis</span>. Hvala svima koji podržavaju ORS članarinom i donacijama. <a href=\"donacije.html\">Kako da podržite ORS</a></p>"
     },
     {
       "_block": "naslov",

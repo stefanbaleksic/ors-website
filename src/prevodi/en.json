@@ -5561,5 +5561,14 @@
 "<span class=\"⟦0⟧\">Režim čitanja</span><span class=\"⟦1⟧\">Sakriva meni, banere i bočnu kolonu, pa ostaje samo tekst</span>": "<span class=\"⟦0⟧\">Reading mode</span><span class=\"⟦1⟧\">Hides the menu, banners and sidebar, leaving only the text</span>",
 "Režim čitanja": "Reading mode",
 "Nešto ne mogu da pročitam ili koristim": "Something I can't read or use",
-"Nešto ne mogu da pročitam": "Something I can't read"
+"Nešto ne mogu da pročitam": "Something I can't read",
+"Medicalinea Pharm": "Medicalinea Pharm",
+"AstraZeneca": "AstraZeneca",
+"EL Pharma": "EL Pharma",
+"Amicus": "Amicus",
+"MSD": "MSD",
+"Janssen": "Janssen",
+"Novartis": "Novartis",
+"Lekari, bolnice, škole i donatori sa kojima radimo za pacijente.": "Doctors, hospitals, schools and donors we work with for patients.",
+"Rad udruženja su podržali i: <span data-notr>AbbVie</span>, <span data-notr>Hemofarm</span>, <span data-notr>Medicalinea Pharm</span>, <span data-notr>AstraZeneca</span>, <span data-notr>EL Pharma</span>, <span data-notr>Amicus</span>, <span data-notr>MSD</span>, <span data-notr>Janssen</span>, <span data-notr>Novartis</span>. Hvala svima koji podržavaju ORS članarinom i donacijama. <a href=\"⟦0⟧\">Kako da podržite ORS</a>": "The work of the association has also been supported by: <span data-notr>AbbVie</span>, <span data-notr>Hemofarm</span>, <span data-notr>Medicalinea Pharm</span>, <span data-notr>AstraZeneca</span>, <span data-notr>EL Pharma</span>, <span data-notr>Amicus</span>, <span data-notr>MSD</span>, <span data-notr>Janssen</span>, <span data-notr>Novartis</span>. Thank you to everyone who supports ORS with membership fees and donations. <a href=\"⟦0⟧\">How to support ORS</a>"
 }
