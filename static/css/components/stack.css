@@ -1,0 +1,12 @@
+/* Stack (Primer): raspoređuje decu u kolonu ili red sa jednakim razmakom, bez margina na samoj deci. */
+.stek{ display: flex; flex-direction: column; gap: var(--stek-razmak, var(--space-4)); }
+.stek > *{ margin: 0; }
+.stek-red{ flex-direction: row; align-items: center; }
+.stek-prelom{ flex-wrap: wrap; }
+.stek-gusto{ --stek-razmak: var(--space-2); }
+.stek-retko{ --stek-razmak: var(--space-8); }
+.stek-pocetak{ align-items: flex-start; }
+.stek-sredina{ align-items: center; }
+.stek-kraj{ align-items: flex-end; }
+.stek-razmaknuto{ justify-content: space-between; }
+.stek .stek-raste{ flex: 1 1 auto; min-width: 0; }

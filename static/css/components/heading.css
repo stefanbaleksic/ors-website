@@ -1,0 +1,12 @@
+/* Naslovi i tekst (Primer Heading i Text): izgled odvojen od nivoa naslova.
+   <h2 class="naslov-veliki"> izgleda kao veliki naslov bez obzira na nivo; nivo bira struktura stranice. */
+.naslov-veliki, .naslov-srednji, .naslov-mali{ margin: 0; font-family: var(--font-family-display, inherit); font-weight: var(--font-weight-semibold); color: var(--fg-color-default); text-wrap: balance; }
+.naslov-veliki{ font-size: var(--font-size-title-large); line-height: 1.25; }
+.naslov-srednji{ font-size: var(--font-size-title-medium); line-height: 1.6; }
+.naslov-mali{ font-size: var(--font-size-title-small); line-height: 1.5; }
+
+.tekst-mali{ font-size: var(--font-size-body-small); line-height: var(--line-height-body-small); }
+.tekst-srednji{ font-size: var(--font-size-body-medium); line-height: var(--line-height-body-medium); }
+.tekst-veliki{ font-size: var(--font-size-body-large); line-height: var(--line-height-body-large); }
+.tekst-prigusen{ color: var(--fg-color-muted); }
+.tekst-jak{ font-weight: var(--font-weight-semibold); }

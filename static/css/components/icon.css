@@ -1,0 +1,10 @@
+/* Ikonica (Primer Octicon): SVG iz octicons.py u omotaču koji određuje veličinu i boju.
+   Uz tekst je ukrasna (aria-hidden); bez teksta roditelj mora da ima aria-label. */
+.ikonica{ display: inline-flex; flex: none; width: var(--ikonica-velicina, 1rem); height: var(--ikonica-velicina, 1rem); vertical-align: text-bottom; color: inherit; }
+.ikonica > svg{ display: block; width: 100%; height: 100%; fill: currentColor; }
+.ikonica-mala{ --ikonica-velicina: 0.75rem; }
+.ikonica-velika{ --ikonica-velicina: 1.5rem; }
+.ikonica-ogromna{ --ikonica-velicina: 2rem; }
+.ikonica-roze{ color: var(--brand-color-primary-strong); }
+.ikonica-rezeda{ color: var(--brand-color-secondary-strong); }
+.ikonica-prigusena{ color: var(--fg-color-muted); }

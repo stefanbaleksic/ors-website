@@ -49,6 +49,47 @@
     <p>Sve ikonice su iz Primer Octicons seta (<code>octicons.py</code>). Ikonica uz tekst je ukrasna i skrivena od čitača ekrana. Ikonica bez teksta mora da ima opis u <code>aria-label</code>.</p>
     <p class="red-komponenti ikonice-red"><span>{{IKONA:knjiga}} knjiga</span> <span>{{IKONA:razgovor}} razgovor</span> <span>{{IKONA:kalendar}} kalendar</span> <span>{{IKONA:porodica}} porodica</span> <span>{{IKONA:srce}} srce</span></p>
 
+    <h2 id="naslovi-tekst">Naslovi i tekst</h2>
+    <p>Izgled naslova ne zavisi od nivoa (<code>naslov-veliki</code>, <code>naslov-srednji</code>, <code>naslov-mali</code>), pa struktura stranice ostaje ispravna za čitač ekrana.</p>
+    <div class="stek stek-gusto">
+      <p class="naslov-veliki">Veliki naslov</p>
+      <p class="naslov-srednji">Srednji naslov</p>
+      <p class="naslov-mali">Mali naslov</p>
+      <p class="tekst-srednji tekst-prigusen">Srednji prigušen tekst, za opise i datume.</p>
+      <p class="tekst-mali">Mali tekst, za napomene ispod polja.</p>
+    </div>
+
+    <h2 id="stek">Raspored (stack)</h2>
+    <p>Klasa <code>stek</code> slaže elemente u kolonu sa jednakim razmakom; <code>stek-red</code> u red, <code>stek-gusto</code> i <code>stek-retko</code> menjaju razmak.</p>
+    <div class="stek stek-red stek-prelom stek-gusto"><a class="dugme dugme-roze" href="#stek">Učlani se</a><a class="dugme" href="#stek">Saznajte više</a></div>
+
+    <h2 id="ikonica">Ikonica</h2>
+    <p class="stek stek-red stek-gusto"><span class="ikonica ikonica-mala">{{IKONA:srce}}</span><span class="ikonica">{{IKONA:srce}}</span><span class="ikonica ikonica-velika ikonica-roze">{{IKONA:srce}}</span><span class="ikonica ikonica-ogromna ikonica-rezeda">{{IKONA:srce}}</span></p>
+
+    <h2 id="prazno">Prazno stanje</h2>
+    <div class="prazno prazno-okvir">
+      <span class="ikonica">{{IKONA:kalendar}}</span>
+      <p class="prazno-naslov">Trenutno nema najavljenih događaja</p>
+      <p>Pretplatite se na kalendar i novi događaji će sami stići na Vaš telefon.</p>
+      <p class="prazno-akcija"><a class="dugme" href="#prazno">Pretplatite se</a></p>
+    </div>
+
+    <h2 id="tost">Kratko obaveštenje (toast)</h2>
+    <p>Potvrda radnje koja sama nestane. Zona ima <code>role="status"</code>, pa je čitač ekrana pročita. Ovde je prikazana u tekstu, na sajtu stoji pri dnu ekrana.</p>
+    <div class="stek stek-gusto stek-pocetak">
+      <div class="tost tost-uspeh"><span class="ikonica">{{IKONA:srce}}</span>Link je kopiran.</div>
+      <div class="tost tost-greska">Poruka nije poslata. Pokušajte ponovo.</div>
+    </div>
+
+    <h2 id="ucitavanje">Učitavanje (spinner)</h2>
+    <p class="stek stek-red"><span class="ucitavanje ucitavanje-malo" role="img" aria-label="Učitava se"></span><span class="ucitavanje" role="img" aria-label="Učitava se"></span></p>
+
+    <h2 id="kartica-veza">Kartica-veza</h2>
+    <div class="mreza mreza-2">
+      <a class="kartica-veza" href="#kartica-veza"><span class="kartica-veza-naslov">Nova dijagnoza</span><span class="kartica-veza-opis">Prvi koraci posle dijagnoze reumatske bolesti.</span></a>
+      <a class="kartica-veza kartica-veza-rezeda" href="#kartica-veza"><span class="kartica-veza-naslov">Razgovor sa helperom</span><span class="kartica-veza-opis">Član udruženja sa istim iskustvom.</span></a>
+    </div>
+
     <h2 id="pristupacnost">Pravila pristupačnosti (Primer)</h2>
     <ul>
       <li>Fokus je uvek vidljiv: prsten od 2 px u boji akcenta.</li>
@@ -62,7 +103,7 @@
   <aside class="bocno sidebar">
     <div class="okvir"><h2>Na ovoj stranici</h2><ul class="sadrzaj-stranice">
       <li><a href="#boje">Boje</a></li><li><a href="#tipografija">Tipografija</a></li><li><a href="#dugmad">Dugmad</a></li><li><a href="#polja">Polja</a></li>
-      <li><a href="#obavestenja">Obaveštenja</a></li><li><a href="#oznake">Oznake</a></li><li><a href="#povrsine">Kartice i okviri</a></li><li><a href="#ikonice">Ikonice</a></li><li><a href="#pristupacnost">Pravila pristupačnosti</a></li>
+      <li><a href="#obavestenja">Obaveštenja</a></li><li><a href="#oznake">Oznake</a></li><li><a href="#povrsine">Kartice i okviri</a></li><li><a href="#ikonice">Ikonice</a></li><li><a href="#naslovi-tekst">Naslovi i tekst</a></li><li><a href="#stek">Raspored</a></li><li><a href="#ikonica">Ikonica</a></li><li><a href="#prazno">Prazno stanje</a></li><li><a href="#tost">Kratko obaveštenje</a></li><li><a href="#ucitavanje">Učitavanje</a></li><li><a href="#kartica-veza">Kartica-veza</a></li><li><a href="#pristupacnost">Pravila pristupačnosti</a></li>
     </ul></div>
   </aside>
 </div>
