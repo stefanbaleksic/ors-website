@@ -45,7 +45,7 @@ CF_ANALITIKA_TOKEN = ""
 GA_ID = ""
 # Prijava za članstvo stiže u CMS (Prijave sa sajta) umesto da se priprema mejl. Pre uključivanja ispraviti
 # pasus o prijavi u Privatnosti (predlog teksta: CMS.md, „Prijave sa sajta“). Prazno = kao do sada (mejl).
-OBRASCI_URL = ""   # npr. "https://ors-cms.stefanbaleksic.com/api/plugins/ors-obrasci/prijava"
+OBRASCI_URL = "https://ors-cms.stefanbaleksic.com/api/plugins/ors-obrasci/prijava"   # prijave stižu u CMS (Prijave sa sajta); ako slanje ne uspe, obrazac pripremi mejl
 # Traka za pristanak se prikazuje kad postoji GA_ID; True je prikazuje i bez njega (za probni sajt).
 PRIKAZI_KOLACICE = True
 
