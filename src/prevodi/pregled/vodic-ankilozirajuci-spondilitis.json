@@ -1,0 +1,715 @@
+{
+ "stranica": "vodic-ankilozirajuci-spondilitis.html",
+ "segmenti": [
+  {
+   "sr": "Tekst vodiča za bolesnike sa ankilozirajućim spondilitisom (Beograd, septembar ⟦0⟧), prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+   "en": "Text of the guide for patients with ankylosing spondylitis (Belgrade, September ⟦0⟧), transferred to the website so that it is easier to read on a phone and with a screen reader.",
+   "proveren": false
+  },
+  {
+   "sr": "Vodič je iz ⟦1⟧. godine, pa spisak dostupnih lekova možda nije potpun. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"⟦0⟧\">preuzmite PDF</a>.",
+   "en": "The guide is from ⟦1⟧, so the list of available medicines may not be complete. This is the text of the brochure, transferred to the website to make it easier to read on a phone and with a screen reader. Original with all images and tables: <a href=\"⟦0⟧\">download the PDF</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "Šta je ankilozirajući spondilitis?",
+   "en": "What is ankylosing spondylitis?",
+   "proveren": false
+  },
+  {
+   "sr": "Ankilozirajući spondilitis (AS) - Spondylitis ankylopoetica ili Morbus Bechterew (Behterevljeva bolest) pripada grupi seronegativnih spondiloartritisa, gde spadaju i psorijazni artritis, reaktivni artritis, artritis povezan sa inflamatornim bolestima creva (Kronova bolest ili ulcerozni kolitis) i nediferentovani spondiloartritis. Kao što im samo ime kaže, spondiloartritisi mogu zahvatiti osovinski skelet- kičmeni stub i sakroilijačne zglobove (spondilo) i periferne zglobove (artritis), a seronegativni su jer se odlikuju odsustvom reumatoidnog faktora u krvi bolesnika. AS je zapaljenska reumatska bolest hroničnog i progresivnog toka, koja najčešće zahvata zglobove kičmenog stuba, ali može zahvatiti i periferne zglobove i to pretežno korenske (ramena, kukovi), ali i druge zglobove lokalizovane pretežno na donjim ekstremitetima, kao i enteze, (pripoje tetiva, ligamenata ili kapsula za kost). Nakon početnog oštećenja kosti u vidu erozije, dolazi kompenzatorno do prekomernog stvaranja nove kosti (tzv osifikacije) na tom mestu, što dovodi do abnormalnog spajanja kostiju, tzv. „koštane fuzije“ zbog čega zahvaćeni zglobovi postaju nepokretni i ukočeni.",
+   "en": "Ankylosing spondylitis (AS) - Spondylitis ankylopoetica or Morbus Bechterew (Bechterew's disease) belongs to the group of seronegative spondyloarthritides, which also includes psoriatic arthritis, reactive arthritis, arthritis associated with inflammatory bowel diseases (Crohn's disease or ulcerative colitis) and undifferentiated spondyloarthritis. As their name suggests, spondyloarthritides can affect the axial skeleton - the spine and the sacroiliac joints (spondylo) and the peripheral joints (arthritis), and they are seronegative because they are characterised by the absence of rheumatoid factor in the patient's blood. AS is an inflammatory rheumatic disease with a chronic and progressive course, which most often affects the joints of the spine, but can also affect peripheral joints, mainly the root joints (shoulders, hips), as well as other joints located mainly in the lower limbs, and the entheses (the attachments of tendons, ligaments or capsules to bone). After the initial bone damage in the form of erosion, excessive formation of new bone (so-called ossification) occurs at that site as compensation, which leads to abnormal joining of bones, so-called “bony fusion”, because of which the affected joints become immobile and stiff.",
+   "proveren": false
+  },
+  {
+   "sr": "Šta uzrokuje ankilozirajući spondilitis?",
+   "en": "What causes ankylosing spondylitis?",
+   "proveren": false
+  },
+  {
+   "sr": "Tačan uzrok bolesti je nepoznat. Nasleđe (genetska predispozicija) ima značajan uticaj. Zna se da postoji povezanost između ankilozirajućeg spondilitisa i gena koji se zove HLA B⟦0⟧, što potvrđuje prisutnost HLA-B⟦1⟧ antigena kod do ⟦2⟧% bolesnika sa ankilozirajućim spondilitisom. Međutim, nije u pitanju samo prisustvo ovog antigena, već i drugi mehanizmi koji verovatno deluju sumarno. Od faktora spoljašnje sredine kao pokretači najčešće se pominju mikroorganizmi, i to Klebsiella, Shigella i Yersinia, a kao mogući pokretač se pominje i trauma (bilo fizička ili psihička). Prisustvo samo HLA B⟦3⟧ antigena ne znači da ćete dobiti ovo oboljenje i obrnuto ankilozirajući spondilitis se može naći i kod HLA-B⟦4⟧ negativnih osoba.",
+   "en": "The exact cause of the disease is unknown. Heredity (genetic predisposition) has a significant influence. It is known that there is a link between ankylosing spondylitis and a gene called HLA B⟦0⟧, which is confirmed by the presence of the HLA-B⟦1⟧ antigen in up to ⟦2⟧% of patients with ankylosing spondylitis. However, it is not only the presence of this antigen but also other mechanisms, which probably act cumulatively. Among environmental factors, microorganisms are most often mentioned as triggers, namely Klebsiella, Shigella and Yersinia, and trauma (either physical or psychological) is also mentioned as a possible trigger. The presence of the HLA B⟦3⟧ antigen alone does not mean that you will develop this disease, and conversely, ankylosing spondylitis can also be found in HLA-B⟦4⟧ negative people.",
+   "proveren": false
+  },
+  {
+   "sr": "Da li je ankilozirajući spondilitis česta bolest?",
+   "en": "Is ankylosing spondylitis a common disease?",
+   "proveren": false
+  },
+  {
+   "sr": "Procenjuje se da se ankilozirajući spondilitis javlja kod oko ⟦0⟧ % osoba, oko ⟦1⟧-⟦2⟧ puta češće kod muškaraca nego kod žena. Bolest se najčešće javlja kod muškaraca mlađe životne dobi, između ⟦3⟧ i ⟦4⟧ godina.",
+   "en": "It is estimated that ankylosing spondylitis occurs in about ⟦0⟧ % of people, about ⟦1⟧-⟦2⟧ times more often in men than in women. The disease most often occurs in younger men, between the ages of ⟦3⟧ and ⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Šta se dešava u ankilozirajućem spondilitisu?",
+   "en": "What happens in ankylosing spondylitis?",
+   "proveren": false
+  },
+  {
+   "sr": "Kod AS inflamacija (zapaljenje) se prvo javlja na mestu enteza (pripoja ligamenata, tetiva ili zglobnih kapsula za kost). Enteze su mekotkivne strukture čija je osnovna uloga omogućavanje normalnog funkcionisanja muskuloskeletnog sistema. Upala enteza se naziva entezitis,, a najčešće se javlja na mestu pripoja Ahilove tetive za petnu kost, odnosno pripoja fascije stopala za donju stranu petne kosti, mada se može naći i na drugim mestima.",
+   "en": "In AS, inflammation first appears at the site of the entheses (the attachments of ligaments, tendons or joint capsules to bone). Entheses are soft-tissue structures whose basic role is to enable the normal functioning of the musculoskeletal system. Inflammation of the entheses is called enthesitis, and it most often occurs where the Achilles tendon attaches to the heel bone, or where the fascia of the foot attaches to the underside of the heel bone, although it can be found elsewhere too.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Upala enteze, mesta pripoja ligamenata (entezitis), na kičmenom stubu.",
+   "en": "Figure ⟦0⟧. Inflammation of the enthesis, the site of ligament attachment (enthesitis), on the spine.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Tok ankilozirajućeg spondilitisa na kičmenim pršljenovima: zapaljenje (entezitis), erozija i skleroza i formiranje nove kosti (osifikacija).",
+   "en": "Figure ⟦0⟧. The course of ankylosing spondylitis in the vertebrae: inflammation (enthesitis), erosion and sclerosis, and the formation of new bone (ossification).",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Šta se dešava u ankilozirajućem spondilitisu?</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: What happens in ankylosing spondylitis?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Upala izaziva oštećenje (eroziju) koštanog tkiva i hrskavice na mestu enteze, koju telo potom pokušava da popravi stvarajući novu kost (osifikacija). Na mestu gde je kost zamenila elastično tkivo ligamenta ili tetive pokret postaje ograničen. Ponavljanjem ovog zapaljenskog procesa dolazi do daljeg formiranja nove kosti koja spaja kičmene pršljenove (fuzija) dovodeći do njihove nepokretnosti.",
+   "en": "Inflammation causes damage (erosion) to the bone tissue and cartilage at the site of the enthesis, which the body then tries to repair by forming new bone (ossification). Where bone has replaced the elastic tissue of the ligament or tendon, movement becomes limited. As this inflammatory process repeats, further new bone forms that joins the vertebrae (fusion), leaving them immobile.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Izgled dela kičmenog stuba kod zdrave osobe, kod bolesnika sa ranim i kod bolesnika sa uznapredovalim spondilitisom.",
+   "en": "Figure ⟦0⟧. Appearance of a part of the spine in a healthy person, in a patient with early spondylitis and in a patient with advanced spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "Najčešće su zahvaćeni kičmeni pršljenovi (vratni, torakalni i lumbalni deo), zglobovi karličnih kostiju (sakroilijačni zglobovi), zglobovi grudnog koša (koji se nalaze između grudne kosti i rebara, odnosno između rebara i kičmenih pršljenova).",
+   "en": "The most commonly affected are the vertebrae (cervical, thoracic and lumbar parts), the joints of the pelvic bones (sacroiliac joints) and the joints of the chest wall (those between the breastbone and the ribs, and between the ribs and the vertebrae).",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Upala sakroilijačnih zglobova karlice (sakroiliitis) je tipičan nalaz kod bolesnika sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. Inflammation of the sacroiliac joints of the pelvis (sacroiliitis) is a typical finding in patients with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "Koji su simptomi ankilozirajućeg spondilitisa?",
+   "en": "What are the symptoms of ankylosing spondylitis?",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Bol u lumbalnom delu kičme koji svakodnevno traje duže od ⟦1⟧ meseca tipičan je za bolesnika sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. Pain in the lumbar spine lasting more than ⟦1⟧ months every day is typical for a patient with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "Bolest se najčešće javlja pre ⟦0⟧. godine života i karakteriše se bolom u lumbalnom delu kičme koji traje svakodnevno duže od ⟦1⟧ meseca. Bol je nastao postepeno, intenzivniji je u mirovanju tokom noći a u jutarnjim satima praćen jutarnjom ukočenošću, smanjuje se pri kretanju.",
+   "en": "The disease most often appears before the age of ⟦0⟧ and is characterised by pain in the lumbar spine that lasts every day for more than ⟦1⟧ months. The pain develops gradually, is more intense at rest during the night and is accompanied by morning stiffness in the early hours, and it eases with movement.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Položaj bolesnika sa ankilozirajućim spondilitisom tokom vremena progredira do tipičnog stava skijaša u krajnjem stadijumu.",
+   "en": "Figure ⟦0⟧. Over time, the posture of a patient with ankylosing spondylitis progresses to the typical “skier's stance” in the final stage.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Koji su simptomi ankilozirajućeg spondilitisa?</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: What are the symptoms of ankylosing spondylitis?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Bol u lumbalnom delu kičme je obično obostran i naizmenično se širi prema kukovima ili duž zadnje strane natkolenice do kolena. Osećaj jutarnje ukočenosti u krsnom delu, traje ⟦0⟧-⟦1⟧ sata a neki put i duže, javlja se u ranim jutarnjim časovima, nakon dužeg ležanja, a smanjuje ili nestaje nakon razgibavanja ili kretanja. Zahvatanjem torakalnog dela kičme dolazi do upale zglobova između grudne kosti i rebara (kostoverebralni) i zglobova između kičmenog stuba i rebara (kostotransverzalni), praćen je osećajem stezanja u grudima i bolom pri dubokom udahu. Sa zahvatanjem vratnog dela kičme javlja se bol u vratu uz ograničenje pokretljivosti.",
+   "en": "Pain in the lumbar spine is usually on both sides and alternately spreads towards the hips or along the back of the thigh to the knee. The feeling of morning stiffness in the sacral region lasts ⟦0⟧-⟦1⟧ hours and sometimes longer, occurs in the early morning hours after lying for a long time, and decreases or disappears after loosening up or moving. When the thoracic spine is affected, there is inflammation of the joints between the breastbone and the ribs (costosternal) and of the joints between the spine and the ribs (costotransverse), accompanied by a feeling of tightness in the chest and pain on deep inhalation. When the cervical spine is affected, neck pain occurs together with restricted mobility.",
+   "proveren": false
+  },
+  {
+   "sr": "Položaj i stav u početku je nepromenjen, a u kasnijem toku bolesti kada su zahvaćena sva tri segmenta kičmenog stuba i kukovi menja se i opisuje se kao „stav skijaša“.",
+   "en": "Posture and stance are initially unchanged, and in the later course of the disease, when all three segments of the spine and the hips are affected, they change and are described as the “skier's stance”.",
+   "proveren": false
+  },
+  {
+   "sr": "Kod oko ⟦0⟧% bolesnika, ankilozirajući spondilitis može početi bolom i upalom PERIFERNIH ZGLOBOVA (artritis) koji se javlja u početnoj ili ranoj fazi bolesti i najčešće je lokalizovan na donjim ekstremitetima, asimetričan i jednostran, i može često da se ponavlja (recidivira). U AS svaki periferni zglob može biti „pogođen“ artritisom. Najčešće se javlja istovremeno u nekoliko zglobova (oligoartritis) pretežno na donjim ekstremitetima (kukovi, kolena, skočni zglobovi, zglobovi stopala..) koji su najčešće asimetrično zahvaćeni. Kod ⟦1⟧% bolesnika mogu biti zahvaćeni i vilični zglobovi.",
+   "en": "In about ⟦0⟧% of patients, ankylosing spondylitis can begin with pain and inflammation of the PERIPHERAL JOINTS (arthritis), which occurs in the initial or early phase of the disease and is most often located in the lower limbs, asymmetrical and on one side, and can often recur (relapse). In AS any peripheral joint can be “hit” by arthritis. It most often occurs in several joints at the same time (oligoarthritis), mainly in the lower limbs (hips, knees, ankles, joints of the feet, etc.), which are most often affected asymmetrically. In ⟦1⟧% of patients the jaw joints may also be affected.",
+   "proveren": false
+  },
+  {
+   "sr": "Zahvaćenost koksofemoralnih zglobova (kukova) dovodi do bola u preponi koji se širi prema unutrašnjoj strani butine i nepovoljno utiče na funkcionalnu i radnu sposobnost.",
+   "en": "Involvement of the coxofemoral joints (hips) leads to pain in the groin that spreads towards the inner side of the thigh and adversely affects functional and work capacity.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Upala zgloba kolena (gonitis) može se javiti kod bolesnika sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. Inflammation of the knee joint (gonitis) can occur in patients with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Upala koksofemoralnih zglobova kuka (koksitis) može biti prisutna kod bolesnika sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. Inflammation of the coxofemoral hip joints (coxitis) can be present in patients with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "Zahvaćenost kolena remeti funkciju hoda, a ako se razvije ankiloza (ukočenje) predstavlja teži funkcionalni poremećaj.",
+   "en": "Involvement of the knees impairs walking, and if ankylosis (stiffening) develops, it is a more serious functional disorder.",
+   "proveren": false
+  },
+  {
+   "sr": "ENTEZITISI se mogu javiti na svim pripojima i praćeni su intezivnim lokalnim bolom. Najčešće su lokalizovani na kostima karlice i petnoj kosti.",
+   "en": "ENTHESITIS can occur at all attachment sites and is accompanied by intense local pain. It is most often located on the pelvic bones and the heel bone.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Entezitis Ahilove tetive tipičan je za bolesnika sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. Enthesitis of the Achilles tendon is typical for a patient with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "Da li ankilozirajući spondilitis utiče i na druge organe?",
+   "en": "Does ankylosing spondylitis also affect other organs?",
+   "proveren": false
+  },
+  {
+   "sr": "Ankilozirajući spondilitis MOŽE izazvati zapaljenje drugih organa odnosno vanzglobne manifestacije. Najčešće zahvata:",
+   "en": "Ankylosing spondylitis CAN cause inflammation of other organs, that is, extra-articular manifestations. It most often affects:",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Zapaljenje prednjeg segmenta oka, akutni prednji uveitis (iridociklitis), kod bolesnika sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. Inflammation of the front segment of the eye, acute anterior uveitis (iridocyclitis), in a patient with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Da li ankilozirajući spondilitis utiče i na druge organe?</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Does ankylosing spondylitis also affect other organs?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "OČI kao prednji uveitis, odnosno iridociklitis (zapaljenje dužice – iritis i cilijarnog tela – ciklitis). Javlja se kod ⟦0⟧-⟦1⟧% bolesnika i može biti prva manifestacija bolesti ili se može javiti nakon više godina od početka oboljenja. Ovo kliničku manifestaciju prati intezivan bol u očima, suzenje i osetljivost na svetlost. Može se ponavljati nakon kraćeg ili dužeg vremenskog perioda i vremenom dovodi do oštećenja vida.",
+   "en": "THE EYES, as anterior uveitis, that is, iridocyclitis (inflammation of the iris – iritis – and of the ciliary body – cyclitis). It occurs in ⟦0⟧-⟦1⟧% of patients and may be the first manifestation of the disease or may appear several years after its onset. This clinical manifestation is accompanied by intense eye pain, watering and sensitivity to light. It may recur after a shorter or longer period of time and over time leads to damage to vision.",
+   "proveren": false
+  },
+  {
+   "sr": "KARDIOVASKULARNE MANIFESTACIJE – se mogu javiti kao upala srčanog mišića (miokarditis), upala srčane kese (perikarditis), upala krvnog suda- aorte (aortitis) tzv. „spondilotično srce“, poremećaji u sprovodnom sistemu srca (AV blok I stepena, blok grane Hisovog snopa, ili kompletni blok), povišeni krvni pritisak.",
+   "en": "CARDIOVASCULAR MANIFESTATIONS – these can appear as inflammation of the heart muscle (myocarditis), inflammation of the pericardium (pericarditis), inflammation of a blood vessel – the aorta (aortitis), the so-called “spondylotic heart”, disorders of the heart's conduction system (first-degree AV block, bundle branch block, or complete block), and raised blood pressure.",
+   "proveren": false
+  },
+  {
+   "sr": "PLUĆNE MANIFESTACIJE – se javljaju kao rezultat promena na grudnom košu i grudnoj kičmi zbog upalnih procesa na zglobovima te regije koje dovode do smanjenog pokreta grudnog koša pri disanju i smanjenog kapaciteta pluća. Kod ⟦0⟧% bolesnika posle višegodišnjeg trajanja AS može se javiti progresivna cistična fibroza vrhova pluća, pleuralna i plućna fibroza, kao i bronhiektazije.",
+   "en": "LUNG MANIFESTATIONS – these occur as a result of changes in the chest and thoracic spine due to inflammatory processes in the joints of that region, which lead to reduced movement of the chest during breathing and reduced lung capacity. In ⟦0⟧% of patients, after many years of AS, progressive cystic fibrosis of the lung apices, pleural and pulmonary fibrosis, and bronchiectasis can occur.",
+   "proveren": false
+  },
+  {
+   "sr": "Kakav je tok ankilozirajućeg spondilitisa kod žena?",
+   "en": "What is the course of ankylosing spondylitis in women?",
+   "proveren": false
+  },
+  {
+   "sr": "Kod žena AS se odlikuje posebnim karakteristikama zbog kojih se razlikuje od AS u muškaraca. Manja je učestalost, blaži i sporiji tok, češći nalaz perifernog artritisa, ređe ozbiljnije deformacije kičme i manje oštećenje kičmenog stuba. Učestalost HLA B⟦0⟧ antigena kod žena je ista kao i kod muškaraca. Ovakve osobine bolesti su razlog da se dijagnoza AS kod žena obično kasno postavi. AS nije kontraindikacija za trudnoću, mada u toku trudnoće ne dolazi do poboljšanja bolesti, kao što je to slučaj kod reumatoidnog artritisa.",
+   "en": "In women, AS has particular characteristics that make it different from AS in men. It is less common, with a milder and slower course, peripheral arthritis is more often found, serious deformities of the spine are rarer and there is less damage to the spine. The frequency of the HLA B⟦0⟧ antigen in women is the same as in men. These features of the disease are the reason why the diagnosis of AS in women is usually made late. AS is not a contraindication to pregnancy, although the disease does not improve during pregnancy, as is the case with rheumatoid arthritis.",
+   "proveren": false
+  },
+  {
+   "sr": "Kako se dijagnostikuje ankilozirajući spondilitis?",
+   "en": "How is ankylosing spondylitis diagnosed?",
+   "proveren": false
+  },
+  {
+   "sr": "Dijagnozu AS postavlja reumatolog i kod većine bolesnika može se postaviti klinički, na osnovu anamneze i fizičkog pregleda, pojava inflamatornog (upalnog) bola u lumbosakralnom delu kičme sa širenjem u glutealnu (sedalnu) regiju koji se intezivira mirovanjem a smanjuje fizičkom aktivnošću, kod osobe mlađe od ⟦0⟧ godina, naročito muškog pola, osetljivost sakroilijačnih zglobova, bolnost u predelu insercije tetiva za petnu kost, artritis donjih ekstremiteta, HLA B⟦1⟧ pozitivnost, iridociklitis, spondilitis kod krvnog srodnika može olakšati postavljanje dijagnoze u ranoj fazi bolesti i pre pojave radioloških promena na sakroilijačnim zglobovima. Prisustvo karakterističnih promena na lumbalnom segmentu i sakroilijačnim zglobovima na radiografijama (RTG) i/ili magnetnoj rezonanci (MRI) potvrđuje dijagnozu.",
+   "en": "The diagnosis of AS is made by a rheumatologist and in most patients it can be made clinically, on the basis of the medical history and physical examination. The appearance of inflammatory pain in the lumbosacral spine spreading to the gluteal (buttock) region that gets worse with rest and eases with physical activity, in a person younger than ⟦0⟧, especially male, tenderness of the sacroiliac joints, pain where tendons insert into the heel bone, arthritis of the lower limbs, HLA B⟦1⟧ positivity, iridocyclitis, and spondylitis in a blood relative can make it easier to make the diagnosis in the early phase of the disease, before radiological changes appear in the sacroiliac joints. The presence of characteristic changes in the lumbar segment and sacroiliac joints on radiographs (X-ray) and/or magnetic resonance imaging (MRI) confirms the diagnosis.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Kako se dijagnostikuje ankilozirajući spondilitis?</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: How is ankylosing spondylitis diagnosed?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Od laboratorijskih parametara, prate se pokazatelji aktivne faze upale: sedimentacija (SE) i C-reaktivni protein (CRP), koji su od posebnog značaja kod bolesnika gde kliničkom slikom dominiraju znaci perifernog artritisa. Prema sadašnjem znanju i tehničkim mogućnostima dijagnoza AS kod većine bolesnika može se postaviti u toku prve dve godine od pojave simptoma bolesti, ali se ona postavlja znatno kasnije, uglavnom zbog nedovoljnog poznavanja ranih manifestacija bolesti. Često i sami bolesnici odlažu posetu lekaru zbog nemogućnosti zakazivanja pregleda ili iz materijalnih razloga, a često i zato što postojeće tegobe pripisuju drugim razlozima, povećanom fizičkom radu, lošim uslovima rada i života i veruju da će bolovi nestati sami od sebe.",
+   "en": "Among laboratory parameters, the indicators of the active phase of inflammation are monitored: erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP), which are of particular importance in patients in whom the clinical picture is dominated by signs of peripheral arthritis. According to current knowledge and technical possibilities, the diagnosis of AS can be made in most patients within the first two years of the onset of symptoms, but it is made considerably later, mainly because of insufficient knowledge of the early manifestations of the disease. Patients themselves often delay visiting a doctor because they cannot get an appointment or for financial reasons, and often because they attribute their complaints to other causes, such as increased physical work and poor working and living conditions, and believe that the pain will go away by itself.",
+   "proveren": false
+  },
+  {
+   "sr": "Kako se leči ankilozirajući spondilitis?",
+   "en": "How is ankylosing spondylitis treated?",
+   "proveren": false
+  },
+  {
+   "sr": "Ankilozirajući spondilitis, nije moguće izlečiti. Kod bolesnika postoji hronično, prisutan bol i ukočenost u kičmi, koji se postepeno pogoršava. Bolesnici su zbog toga često depresivni. Ipak, većina obolelih nastavlja da radi svoj posao. Kod relativno malog broja se javljaju teži funkcionalni deficiti, koji zavise od trajanja bolesti, aktivnosti bolesti i pokretljivosti kičmenog stuba. Lečenje AS je dugotrajno, doživotno i treba da se zasniva na dogovoru i poverenju između lekara i bolesnika. Samo se na taj način može postići željeni terapijski cilj koji će omogućiti relativno normalan život i rad bolesnika, a to je REMISIJA ili NISKA AKTIVNOST BOLESTI. Lekar je dužan da detaljno i pažljivo objasni značaj i principe lečenja bolesniku, kao i da mu ponudi sve raspoložive terapijske opcije i pruži sve informacije vezane za lečenje.",
+   "en": "Ankylosing spondylitis cannot be cured. Patients have chronic, ongoing pain and stiffness in the spine, which gradually gets worse. Patients are therefore often depressed. Even so, most people with the disease continue to do their jobs. A relatively small number develop more severe functional deficits, which depend on the duration of the disease, disease activity and mobility of the spine. Treatment of AS is long-term, lifelong, and should be based on agreement and trust between doctor and patient. Only in this way can the desired treatment goal be achieved that will allow the patient a relatively normal life and work, namely REMISSION or LOW DISEASE ACTIVITY. The doctor is obliged to explain in detail and carefully the importance and principles of treatment to the patient, to offer all available treatment options and to provide all information related to treatment.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Kako se leči ankilozirajući spondilitis?</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: How is ankylosing spondylitis treated?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Lečenje ankilozirajućeg spondilitisa može biti:",
+   "en": "Treatment of ankylosing spondylitis can be:",
+   "proveren": false
+  },
+  {
+   "sr": "I. Medikamentno lečenje (primena lekova)",
+   "en": "I. Drug treatment (use of medicines)",
+   "proveren": false
+  },
+  {
+   "sr": "Nesteroidni antiinflamatorni lekovi – NSAIL (kao što su Naproksen, Brufen, Movalis, Aflamil, Arcoxia, Diklofenak i drugi lekovi) zahvaljujući svojim antiinflamatornim (smanjenje upale), analgetskim (smanjenje bola) i antipiretičkim (smanjenje temperature) delovanjima veoma su efikasni u uklanjanju tegoba kod ⟦0⟧% obolelih. NSAIL samo ublažavaju simptome bolesti ali nemaju uticaj na razvoj bolesti tj. ne mogu sprečiti anatomske (radiološke) promene i stoga neće uticati na krajnji ishod oboljenja. Zbog mogućnosti razvoja neželjenih događaja od strane želuca i dvanaestopalačnog creva (gastritis, ulceracije ili krvarenja iz želudačno-crevnog trakta), kardiovaskularnog sistema i bubrega preporučuje se oprez u primeni i doziranju ovih lekova. Stoga se primena NSAIL preporučuje uz uzimanje lekova za zaštitu želuca takozvane inhibitore protonske pumpe (kao što su Controloc, Nolpaza, Sabax, Panrazol i dr.). Obzirom da je lečenje dugotrajno, u dogovoru sa lekarom bolesnici treba da uzimaju najmanju pojedinačnu i dnevnu dozu koja će im omogućiti postizanje zadovoljavajućeg efekta. NIKADA ne treba koristiti više od jednog NSAIL istovremeno.",
+   "en": "Non-steroidal anti-inflammatory drugs – NSAIDs (such as Naproxen, Brufen, Movalis, Aflamil, Arcoxia, Diclofenac and other medicines), thanks to their anti-inflammatory (reducing inflammation), analgesic (reducing pain) and antipyretic (reducing temperature) effects, are very effective in relieving complaints in ⟦0⟧% of patients. NSAIDs only relieve the symptoms of the disease but have no effect on its development, that is, they cannot prevent anatomical (radiological) changes and will therefore not affect the final outcome of the disease. Because of the possibility of adverse events affecting the stomach and duodenum (gastritis, ulcers or bleeding from the gastrointestinal tract), the cardiovascular system and the kidneys, caution is recommended in the use and dosing of these medicines. NSAIDs are therefore recommended together with medicines that protect the stomach, so-called proton pump inhibitors (such as Controloc, Nolpaza, Sabax, Panrazol and others). Since treatment is long-term, in agreement with the doctor patients should take the lowest single and daily dose that will allow them to achieve a satisfactory effect. NEVER use more than one NSAID at the same time.",
+   "proveren": false
+  },
+  {
+   "sr": "Za ublažavanje blagih i umerenih bolova može se koristiti analgetici - Paracetamol i ako je potrebno može se kombinovati sa NSAIL.",
+   "en": "To relieve mild and moderate pain, analgesics can be used - Paracetamol - and if necessary it can be combined with NSAIDs.",
+   "proveren": false
+  },
+  {
+   "sr": "Glikokortikoidi – zahvaljujući snažnom antiinflamatornom i imunosupresivnom (smanjuju imunski odgovor) delovanju, ovi lekovi omogućavaju brzo povlačenje znakova i simptoma upale. Koriste se lokalno u vidu „blokada“ koje se daju direktno u predeo bolnih zglobova, bolnih enteza, upaljenih burzi, ili u vidu tableta ako postoje upaljeni zglobovi, u što kraćem vremenskom periodu.",
+   "en": "Glucocorticoids – thanks to their strong anti-inflammatory and immunosuppressive (reducing the immune response) effects, these medicines allow a rapid subsiding of the signs and symptoms of inflammation. They are used locally in the form of “blocks” given directly into the area of painful joints, painful entheses or inflamed bursae, or as tablets if there are inflamed joints, for as short a period of time as possible.",
+   "proveren": false
+  },
+  {
+   "sr": "Lekove koji menjaju tok bolesti (LMTB) uvodi lekar ako vašom kliničkom slikom dominira upala zglobova. Najčešće se koriste tablete Salazopirina u dozi od ⟦0⟧-⟦1⟧ grama dnevno. Njegovo delovanje započinje nakon ⟦2⟧-⟦3⟧ nedelja od uvođenja. On smanjuje pojačanu aktivnost vašeg imunološkog sistema i smiruje upalu ( inflamaciju).",
+   "en": "Disease-modifying drugs (DMARDs) are introduced by the doctor if your clinical picture is dominated by joint inflammation. The most commonly used are Salazopyrin tablets at a dose of ⟦0⟧-⟦1⟧ grams a day. Its effect begins ⟦2⟧-⟦3⟧ weeks after it is introduced. It reduces the overactivity of your immune system and calms the inflammation.",
+   "proveren": false
+  },
+  {
+   "sr": "Biološki lekovi predstavljaju novi pristup u lečenju AS. To su humanizovani proteinski molekuli koji se dobijaju genetskim inženjeringom. Biološka terapija se može uvesti ako niste imali dobar terapijski odgovor na svu ranije primenjenu terapiju, tj. ako uprkos prethodnom lečenju perzistira visoka aktivnost bolesti. Ako ste kandidat za ovakvu vrstu terapije pre njenog uvođenja uradiće vam se testovi na tuberkulozu, hepatitis B, hepatitis C i HIV jer predstavljaju kontraindikaciju za uvođenje biološke terapije.",
+   "en": "Biologic medicines represent a new approach in the treatment of AS. They are humanised protein molecules obtained by genetic engineering. Biologic therapy can be introduced if you have not had a good treatment response to all previously used therapy, that is, if disease activity remains high despite previous treatment. If you are a candidate for this type of therapy, before it is introduced you will be tested for tuberculosis, hepatitis B, hepatitis C and HIV, because they are contraindications to starting biologic therapy.",
+   "proveren": false
+  },
+  {
+   "sr": "U AS se koriste biološki lekovi čiji se mehanizam dejstva zasniva na blokiranju faktora nekroze tumora alfa – jedna vrsta citokina koja je odgovorna za nastanak i održavanje upale. Anti TNF α lekovi se uglavnom daju parenteralno (kao potkožne injekcije), a od strane medicinskog osoblja bićete obučeni da ih i sami sebi dajete. U anti TNF α lekove spadaju:",
+   "en": "In AS, biologic medicines are used whose mechanism of action is based on blocking tumour necrosis factor alpha – a type of cytokine responsible for the onset and maintenance of inflammation. Anti-TNF α medicines are mostly given parenterally (as subcutaneous injections), and medical staff will train you to give them to yourself. Anti-TNF α medicines include:",
+   "proveren": false
+  },
+  {
+   "sr": "Etanercept – Enbrel koji se daje jednom nedeljno u vidu potkožnih injekcija u dozi od ⟦0⟧mg.",
+   "en": "Etanercept – Enbrel, given once a week as subcutaneous injections at a dose of ⟦0⟧ mg.",
+   "proveren": false
+  },
+  {
+   "sr": "Adalimumab – Humira daje se kao potkožna injekcija na dve nedelje u dozi od ⟦0⟧mg.",
+   "en": "Adalimumab – Humira, given as a subcutaneous injection every two weeks at a dose of ⟦0⟧ mg.",
+   "proveren": false
+  },
+  {
+   "sr": "Golimumab – Simponi daje se kao potkožna injekcija jednom mesečno.",
+   "en": "Golimumab – Simponi, given as a subcutaneous injection once a month.",
+   "proveren": false
+  },
+  {
+   "sr": "Infliksimab – Remicade –Primenjuje se intravenski isključivo u bolničkim uslovima u dozi od ⟦0⟧mg/kg telesne težine, i to po sledećoj šemi: ⟦1⟧ nedelje da bi se potom u istoj dozi primenjivao na ⟦2⟧ nedelja.",
+   "en": "Infliximab – Remicade – administered intravenously exclusively in hospital conditions at a dose of ⟦0⟧ mg/kg of body weight, according to the following schedule: ⟦1⟧ weeks and then at the same dose every ⟦2⟧ weeks.",
+   "proveren": false
+  },
+  {
+   "sr": "U svetu se koriste i biološki lekovi sa drugim mehanizmom dejstva, kao što su blokatori IL ⟦0⟧A (Secukinumab- Cosentyx), odnosno blokatori IL ⟦1⟧/IL ⟦2⟧ (Ustekinumab- Stelara). Poslednjih godina pojavili su se biosimilari ili biološki slični lekovi. Ovi lekovi se takođe prave genetskim inžinjeringom i oni su u velikoj meri slični biološkim lekovima, odnosno proteinskom sastavu originalne supstance po čijem su uzorku i nastali. Danas se kod nas u lečenju AS koriste biosimilari Infliksimaba – Inflektra i Remsima.",
+   "en": "Biologic medicines with a different mechanism of action are also used around the world, such as IL ⟦0⟧A blockers (Secukinumab - Cosentyx) and IL ⟦1⟧/IL ⟦2⟧ blockers (Ustekinumab - Stelara). In recent years, biosimilars, or biologically similar medicines, have appeared. These medicines are also made by genetic engineering and are largely similar to biologic medicines, that is, to the protein composition of the original substance on which they were modelled. Today in our country, the biosimilars of Infliximab – Inflectra and Remsima – are used in the treatment of AS.",
+   "proveren": false
+  },
+  {
+   "sr": "II. Fizikalna terapija",
+   "en": "II. Physical therapy",
+   "proveren": false
+  },
+  {
+   "sr": "U lečenju AS koriste se različiti vidovi fizikalne terapije, pri čemu primena vežbi (kineziterapija) ima vodeću ulogu. Kineziterapija se sprovodi svakodnevno i doživotno, a cilj joj je da smanji ili otkloni bol i ukočenost, održi što bolju pokretljivost kičmenog stuba i perifernih zglobova i uspori proces osifikacije ( okoštavanja). Pristup vežbama je individualan i prilagođen opštem zdravstvenom stanju i potrebama bolesnika.",
+   "en": "Various forms of physical therapy are used in the treatment of AS, with exercise (kinesitherapy) playing the leading role. Kinesitherapy is carried out daily and for life, and its aim is to reduce or eliminate pain and stiffness, maintain the best possible mobility of the spine and peripheral joints and slow the process of ossification (bone formation). The approach to exercise is individual and adapted to the patient's general health and needs.",
+   "proveren": false
+  },
+  {
+   "sr": "Program vežbi obuhvata:",
+   "en": "The exercise programme includes:",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Vežbe disanja se preporučuju za bolesnike sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. Breathing exercises are recommended for patients with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "VEŽBE DISANJA- cilj održavanje i povećanje pokretljivosti zglobova grudnog koša, poboljšanje disanja i povećanje kapaciteta pluća.",
+   "en": "BREATHING EXERCISES - the aim is to maintain and increase the mobility of the chest joints, improve breathing and increase lung capacity.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Vežbe za jačanje mišića ekstenzora trupa i ekstremiteta savetuju se bolesnicima sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. Exercises to strengthen the extensor muscles of the trunk and limbs are advised for patients with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "VEŽBE ISTEZANJA I JAČANJA - odnose se prvenstveno na jačanje mišića ekstenzora trupa i mišića ekstenzore ekstremiteta.",
+   "en": "STRETCHING AND STRENGTHENING EXERCISES - these relate primarily to strengthening the extensor muscles of the trunk and the extensor muscles of the limbs.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Vežbe koje povećavaju pokretljivost kičmenog stuba bolesnika sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. Exercises that increase the mobility of the spine of patients with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "VEŽBE POVEĆANJA POKRETLJIVOSTI KIČMENOG STUBA.",
+   "en": "EXERCISES TO INCREASE SPINAL MOBILITY.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Vežbe koje povećavaju pokretljivost zglobova bolesnika sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. Exercises that increase the mobility of the joints of patients with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "VEŽBE ZA POVEĆANJE POKRETLJIVOSTI ZGLOBOVA.",
+   "en": "EXERCISES TO INCREASE JOINT MOBILITY.",
+   "proveren": false
+  },
+  {
+   "sr": "Dobar efekat imaju vežbe koje se sprovode u vodi, bazenima, hidrokineziterapija. Ostale metode fizikalnog lečenja (elektroterapija, ultrazvuk, TENS, laseroterapija, magnetoterapija i dr.) primenjuju se u cilju smanjenja bola i zapaljenja.",
+   "en": "Exercises done in water, in pools (hydrokinesitherapy), have a good effect. Other methods of physical treatment (electrotherapy, ultrasound, TENS, laser therapy, magnetotherapy and others) are used to reduce pain and inflammation.",
+   "proveren": false
+  },
+  {
+   "sr": "III. Hirurško lečenje",
+   "en": "III. Surgical treatment",
+   "proveren": false
+  },
+  {
+   "sr": "Primenjuje se u korekciji kontraktura i ankiloze (ukočenja) zglobova, u vidu artroplastike i osteotomije. Vrši se ugradnja veštačkog kuka i kolena.",
+   "en": "It is used to correct contractures and ankylosis (stiffening) of joints, in the form of arthroplasty and osteotomy. Artificial hips and knees are fitted.",
+   "proveren": false
+  },
+  {
+   "sr": "Kako se prati bolesnik sa ankilozirajućim spondilitisom?",
+   "en": "How is a patient with ankylosing spondylitis monitored?",
+   "proveren": false
+  },
+  {
+   "sr": "Redovno praćenje bolesnika sa AS ima za cilj da se proceni terapijski uspeh tj. da li se stanje bolesnika popravilo ili pogoršalo. Za zahvatanje aksijalnog skeleta postoje dva načina za procenu aktivnosti bolesti: BASDAI (Bath Ankylosing Spondylitis Disease Activity Index) i ASDAS (Ankylosing Spondylitis Disease Activity Score) i dva indeksa za procenu funkcijskog stanja: BASFI (Bath Ankylosing Spondylitis Functional Index) i BASMI (Bath Ankylosing Spondylitis Metrology Index).",
+   "en": "Regular monitoring of patients with AS aims to assess treatment success, that is, whether the patient's condition has improved or worsened. For involvement of the axial skeleton there are two ways of assessing disease activity: BASDAI (Bath Ankylosing Spondylitis Disease Activity Index) and ASDAS (Ankylosing Spondylitis Disease Activity Score), and two indices for assessing functional status: BASFI (Bath Ankylosing Spondylitis Functional Index) and BASMI (Bath Ankylosing Spondylitis Metrology Index).",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Kako se prati bolesnik sa ankilozirajućim spondilitisom?</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: How is a patient with ankylosing spondylitis monitored?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Za sve navedene mere rezultati se upisuju na VAS skali (Visual Analogue Scale), i to u vidu NRS (numerical rating scale) u rasponu ⟦0⟧-⟦1⟧ (bez tegoba-izražene tegobe). BASDAI indeks- bolesnikova subjektivna procena aktivnosti bolesti. Sastoji se iz ⟦2⟧ pitanja: bolesnikova procena stepena bola u kičmi, slabost, bol i otok perifernih zglobova, lokalizovana osetljivost, kvalitet i kvantitet jutarnje ukočenosti (trajanje i težinu). Vrednost skora ⟦3⟧ se koristi kao granična vrednost za prisustvo aktivnosti bolesti. ASDAS indeks uključuje ⟦4⟧ klinička parametra (pacijentova procena bola u kičmi, trajanje jutarnje ukočenosti u kičmi, bol i/ ili otok perifernih zglobova i pacijentova procena aktivnosti bolesti) i jedan objektivni parametar- marker upale iz krvi brzina sedimentacije eritrocita (SE) ili vrednost C-reaktivnog proteina (CRP). BASFI indeks- za procenu funkcionalne sposobnosti. Sastoji se od ⟦5⟧ pitanja koja služe za određivanja stepena funkcijskog ograničenja na koja bolesnik sam daje odgovore, a odnose se na sposobnost za obavljanje uobičajenih dnevnih aktivnosti u toku prethodne sedmice. Prvih ⟦6⟧ pitanja je vezano za testiranje aktivnosti povezane sa anatomskim ograničenjima zbog bolesti. Poslednja dva pitanja procenjuju sposobnost pacijenta da funkcioniše u svakodnevnom životu. Vrednost BASFI predstavlja aritmetičku sredinu vrednosti navedenih ⟦7⟧ pitanja. BASMI indeks meri funkcijsku sposobnost bolesnika, odnosno stepen pokretljivosti njegovog kičmenog stuba. Obuhvata merenje pokretljivosti lumbalne kičme (pokret savijanja u struku: unapred i u stranu), vratne kičme (rotacija glave ulevo i udesno, kao i udaljenost između dela ušne školjke i zida kada bolesnik stoji uspravno leđima prislonjen uza zid) i pokretljivost karlice (rastojanje između unutrašnje strane stopala kada su noge maksimalno razmaknute). Sve ove mere se sumarno izražavaju kao BASMI indeks na skali od ⟦8⟧ do ⟦9⟧ i što je veća njegova vrednost, veće je ograničenje pokretljivosti bolesnika.",
+   "en": "For all the measures listed, the results are recorded on a VAS scale (Visual Analogue Scale), in the form of an NRS (numerical rating scale) ranging from ⟦0⟧ to ⟦1⟧ (no complaints – severe complaints). BASDAI index – the patient's subjective assessment of disease activity. It consists of ⟦2⟧ questions: the patient's assessment of the degree of spinal pain, fatigue, pain and swelling of peripheral joints, localised tenderness, and the quality and quantity of morning stiffness (duration and severity). A score of ⟦3⟧ is used as the cut-off value for the presence of disease activity. The ASDAS index includes ⟦4⟧ clinical parameters (the patient's assessment of spinal pain, duration of morning stiffness in the spine, pain and/or swelling of peripheral joints, and the patient's assessment of disease activity) and one objective parameter – a blood marker of inflammation, erythrocyte sedimentation rate (ESR) or C-reactive protein (CRP) value. BASFI index – for assessing functional ability. It consists of ⟦5⟧ questions used to determine the degree of functional limitation, which the patient answers personally, and which relate to the ability to carry out usual daily activities during the previous week. The first ⟦6⟧ questions relate to testing activities connected with anatomical limitations caused by the disease. The last two questions assess the patient's ability to function in everyday life. The BASFI value is the arithmetic mean of the values of those ⟦7⟧ questions. The BASMI index measures the patient's functional ability, that is, the degree of mobility of the spine. It includes measurement of mobility of the lumbar spine (bending at the waist: forwards and sideways), the cervical spine (rotation of the head to the left and right, and the distance between part of the ear and the wall when the patient stands upright with their back against the wall) and mobility of the pelvis (the distance between the inner sides of the feet when the legs are spread as far apart as possible). All these measures are expressed together as the BASMI index on a scale from ⟦8⟧ to ⟦9⟧, and the higher its value, the greater the limitation of the patient's mobility.",
+   "proveren": false
+  },
+  {
+   "sr": "Za određivanje zahvaćenosti perifernih zglobova koristi se tzv Disease Activity Score (skor aktivnosti bolesti), koji uključuje: broj osetljivih zglobova, broj otečenih zglobova, skalu aktivnosti bolesti od strane bolesnika i SE ili CRP. Stepen zahvaćenosti tetiva meri se pomoću SPARCC (Spondyloarthritis Research Consortium of Canada) entezitis skora, koji uključuje ⟦0⟧ tačaka na telu obostrano, sa ukupnim skorom od ⟦1⟧ do ⟦2⟧. U toku redovnih kontrola, obavlja se klinički pregled, kontrola laboratorijskih nalaza (krvne slike, biohemije), vodi se razgovor sa bolesnikom, daju se saveti i odgovori na sve nedoumice vezane za bolest i terapiju. Lekar treba da pruži svu podršku bolesniku jer se jedino tako može stvoriti uzajamno poverenje.",
+   "en": "To determine involvement of the peripheral joints, the so-called Disease Activity Score is used, which includes: the number of tender joints, the number of swollen joints, the patient's disease activity scale and ESR or CRP. The degree of tendon involvement is measured using the SPARCC (Spondyloarthritis Research Consortium of Canada) enthesitis score, which includes ⟦0⟧ points on the body on both sides, with a total score of ⟦1⟧ to ⟦2⟧. During regular check-ups, a clinical examination is carried out, laboratory results (blood count, biochemistry) are checked, a conversation is held with the patient, and advice is given and answers to any doubts about the disease and therapy. The doctor should give the patient every support, because only in this way can mutual trust be created.",
+   "proveren": false
+  },
+  {
+   "sr": "Šta treba znati",
+   "en": "What you need to know",
+   "proveren": false
+  },
+  {
+   "sr": "Ostanite aktivni koliko god duže možete.",
+   "en": "Stay active for as long as you can.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Šta treba znati</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: What you need to know</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Položaj pri hodanju",
+   "en": "Posture when walking",
+   "proveren": false
+  },
+  {
+   "sr": "Kada hodate držite kičmu uspravno, uzdignute glave, ramena prema natrag, pogled uperen horizontalno napred, ruke iza trupa. Takav položaj se radi kontrolirano i svesno, dok ne pređe u naviku.",
+   "en": "When you walk, keep your spine upright, your head raised, your shoulders back, your gaze directed horizontally forward, and your arms behind your trunk. This posture should be done in a controlled and conscious way until it becomes a habit.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Pravilan položaj pri sedenju koji se savetuje bolesnicima sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. The correct sitting posture advised for patients with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "Položaj pri sedenju",
+   "en": "Posture when sitting",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Tip stolice koji se preporučuje bolesnicima sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. The type of chair recommended for patients with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "Izaberite čvrste, uspravne stolice umesto mekanih, laganih. Jastuk iza leđa može vam pružiti podršku. Stolica treba da bude dovoljno visoka i s ravnim i visokim naslonom. Izbegavajte sedenje u fotelji jer je tako, trup savijen prema napred a ramena povijena.",
+   "en": "Choose firm, upright chairs instead of soft, light ones. A cushion behind your back can give you support. The chair should be high enough and have a flat, high back. Avoid sitting in an armchair because in it the trunk is bent forward and the shoulders are hunched.",
+   "proveren": false
+  },
+  {
+   "sr": "Krevet",
+   "en": "Bed",
+   "proveren": false
+  },
+  {
+   "sr": "Koristite čvrst dušek. Ne koristite puno jastuka. Najbolje je spavati na stomaku bez jastuka, ili na leđima sa jednim tankim jastukom. Držite noge ispružene, a ne savijene. Izbegavajte duže ležanje u krevetu.",
+   "en": "Use a firm mattress. Do not use many pillows. It is best to sleep on your stomach without a pillow, or on your back with one thin pillow. Keep your legs stretched out, not bent. Avoid lying in bed for long periods.",
+   "proveren": false
+  },
+  {
+   "sr": "Na poslu",
+   "en": "At work",
+   "proveren": false
+  },
+  {
+   "sr": "Izbegavajte podizanje, nošenje tereta, rad u sagnutom položaju. Menjajte položaje tokom celog dana. Često pravite kratke pauze da se istegnete.",
+   "en": "Avoid lifting, carrying loads and working in a bent position. Change positions throughout the day. Take frequent short breaks to stretch.",
+   "proveren": false
+  },
+  {
+   "sr": "Vožnja",
+   "en": "Driving",
+   "proveren": false
+  },
+  {
+   "sr": "Ankilozirajući spondilitis ograničava sposobnosti kod vožnje, pogotovo kod je zahvaćen vratni deo kičme. Posebno predstavlja problem vožnja unazad zbog otežanog okretanja glave. Ako je vaš domet pokreta vrata i glave redukovan dodajte ekstra-široka ogledala za vaš automobil tako da možete bolje videti i biti sigurniji pri vožnji. Pravilno postavite naslon za glavu - nivo sa vrhom ušiju (ili više), sa što je moguće manje udaljenosti između njega i leđa. Na dužim putovanjima, redovno pravite pauze da izađete i istegnete se. Pri vožnji možete koristiti i meki okovratnik.",
+   "en": "Ankylosing spondylitis limits driving ability, especially when the cervical spine is affected. Reversing is a particular problem because of difficulty turning the head. If your range of neck and head movement is reduced, add extra-wide mirrors to your car so that you can see better and drive more safely. Set the head restraint correctly – level with the top of the ears (or higher), with as little distance as possible between it and your back. On longer journeys, take regular breaks to get out and stretch. You can also use a soft neck collar while driving.",
+   "proveren": false
+  },
+  {
+   "sr": "Sport i rekreacija",
+   "en": "Sport and recreation",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Sportovi koji se preporučuju bolesnicima sa ankilozirajućim spondilitisom.",
+   "en": "Figure ⟦0⟧. Sports recommended for patients with ankylosing spondylitis.",
+   "proveren": false
+  },
+  {
+   "sr": "Od sportsko-rekreativnih aktivnosti preporučuju se plivanje posebno ledjno, hodanje na skijama, košarka, badminton ili odbojka.",
+   "en": "Among sports and recreational activities, swimming (especially backstroke), cross-country skiing, basketball, badminton and volleyball are recommended.",
+   "proveren": false
+  },
+  {
+   "sr": "Slika ⟦0⟧. Sportovi koje bolesnici sa ankilozirajućim spondilitisom treba da izbegavaju.",
+   "en": "Figure ⟦0⟧. Sports that patients with ankylosing spondylitis should avoid.",
+   "proveren": false
+  },
+  {
+   "sr": "Trčanje se preporučuje radi poboljšanja kardiovaskularnog sistema i opšte kondicije. Hodanje, šetanje po ravnom terenu, bavljenje jogom, taj-či vežbe treba redovno upražnjavati. Izbegavati sportove kao što je: hokej, veslanje, skijanje, boks, skok u vis, skok u dalj.",
+   "en": "Running is recommended to improve the cardiovascular system and general fitness. Walking, strolling on level ground, yoga and tai chi exercises should be practised regularly. Avoid sports such as hockey, rowing, skiing, boxing, high jump and long jump.",
+   "proveren": false
+  },
+  {
+   "sr": "Pazite na svoju telesnu težinu. Povećana telesna težina dodatno opterećuje vašu kičmu i zglobove. Jedite manje namirnica koje sadrže ugljene hidrate kao što je testenina, hleb, pirinač, krompir, a više povrća i voća. Uzimajte takozvane „lake proteine“ koji se nalaze u pilećem, ćurećem mesu, ribi, mlečnim proizvodima. Ne preporučuje se uzimanje konzervisane hrane, mesne prerađevine. Preporučuje se uzimanje dosta kalcijuma i vitamina D koji će povoljno uticati na vaše kosti. Izbegavajte pušenje, nije dobro za vaše telo uopšte, a pušači sa AS dodatno imaju tendenciju da im se bolest pogorša.",
+   "en": "Watch your body weight. Increased body weight puts additional strain on your spine and joints. Eat fewer foods that contain carbohydrates such as pasta, bread, rice and potatoes, and more vegetables and fruit. Take so-called “light proteins” found in chicken, turkey, fish and dairy products. Eating tinned food and processed meat products is not recommended. It is recommended to take plenty of calcium and vitamin D, which will have a beneficial effect on your bones. Avoid smoking: it is not good for your body in general, and smokers with AS also tend to have their disease get worse.",
+   "proveren": false
+  },
+  {
+   "sr": "Rudwaleit, M. vd, et al. The Assessment of SpondyloArthritis International Society classification criteria for peripheral spondyloarthritis and for spondyloarthritis in general. Ann Rheum Dis. ⟦0⟧;⟦1⟧:⟦2⟧-⟦3⟧.",
+   "en": "Rudwaleit, M. vd, et al. The Assessment of SpondyloArthritis International Society classification criteria for peripheral spondyloarthritis and for spondyloarthritis in general. Ann Rheum Dis. ⟦0⟧;⟦1⟧:⟦2⟧-⟦3⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Zlatkovic-Svenda M, Stojanovic R, Sipetic-Grujicic S, Radak-Perovic M, Damjanov N, Guillemin F. Prevalence of spondyloarthritis in Serbia: a EULAR endorsed study. Ann Rheum Dis. ⟦0⟧; ⟦1⟧ (⟦2⟧):⟦3⟧-⟦4⟧.",
+   "en": "Zlatkovic-Svenda M, Stojanovic R, Sipetic-Grujicic S, Radak-Perovic M, Damjanov N, Guillemin F. Prevalence of spondyloarthritis in Serbia: a EULAR endorsed study. Ann Rheum Dis. ⟦0⟧; ⟦1⟧ (⟦2⟧):⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Stolwijk C, Boonen A, van Tubergen A, et al. Epidemiology of spondyloarthritis. Rheum Dis Clin North Am. ⟦0⟧;⟦1⟧:⟦2⟧–⟦3⟧.",
+   "en": "Stolwijk C, Boonen A, van Tubergen A, et al. Epidemiology of spondyloarthritis. Rheum Dis Clin North Am. ⟦0⟧;⟦1⟧:⟦2⟧–⟦3⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Ciurea A, Scherer A, Weber U, et al. Age at symptom onset in ankylosing spondylitis: is there a gender difference? Ann Rheum Dis. ⟦0⟧;⟦1⟧:⟦2⟧–⟦3⟧.",
+   "en": "Ciurea A, Scherer A, Weber U, et al. Age at symptom onset in ankylosing spondylitis: is there a gender difference? Ann Rheum Dis. ⟦0⟧;⟦1⟧:⟦2⟧–⟦3⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "TAM, Lai-Shan; GU, Jieruo; YU, David. Pathogenesis of ankylosing spondylitis. Nature Reviews Rheumatology. ⟦0⟧;⟦1⟧ (⟦2⟧):⟦3⟧-⟦4⟧.",
+   "en": "TAM, Lai-Shan; GU, Jieruo; YU, David. Pathogenesis of ankylosing spondylitis. Nature Reviews Rheumatology. ⟦0⟧;⟦1⟧ (⟦2⟧):⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Maksymowych, Walter P. Disease modification in ankylosing spondylitis. Nature Reviews Rheumatology.⟦0⟧; ⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "en": "Maksymowych, Walter P. Disease modification in ankylosing spondylitis. Nature Reviews Rheumatology.⟦0⟧; ⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Robinson, P. C, Benham, H. Advances in classification, basic mechanisms and clinical science in ankylosing spondylitis and axial spondyloarthritis. Internal medicine journal. ⟦0⟧; ⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "en": "Robinson, P. C, Benham, H. Advances in classification, basic mechanisms and clinical science in ankylosing spondylitis and axial spondyloarthritis. Internal medicine journal. ⟦0⟧; ⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Sweeney S, Gupta R, Taylor G, Calin A: Total hip arthroplasty in ankylosing spondylitis: outcome in ⟦0⟧ patients. J Rheumatol. ⟦1⟧;⟦2⟧:⟦3⟧-⟦4⟧.",
+   "en": "Sweeney S, Gupta R, Taylor G, Calin A: Total hip arthroplasty in ankylosing spondylitis: outcome in ⟦0⟧ patients. J Rheumatol. ⟦1⟧;⟦2⟧:⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Lautermann D, Braun J: Ankylosing spondylitis - cardiac manifestations. Clin Exp Rheumatol. ⟦0⟧;⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "en": "Lautermann D, Braun J: Ankylosing spondylitis - cardiac manifestations. Clin Exp Rheumatol. ⟦0⟧;⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Vinsonneau U, Brondex A, Mansourati J, Saraux A, Cornily JC, Arlès F, Godon P, Quiniou G: Cardiovascular disease in patients with spondyloarthropathies. Joint Bone Spine. ⟦0⟧;⟦1⟧:⟦2⟧-⟦3⟧.",
+   "en": "Vinsonneau U, Brondex A, Mansourati J, Saraux A, Cornily JC, Arlès F, Godon P, Quiniou G: Cardiovascular disease in patients with spondyloarthropathies. Joint Bone Spine. ⟦0⟧;⟦1⟧:⟦2⟧-⟦3⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "⟦0⟧.Bond, D. Ankylosing spondylitis: diagnosis and management. Nursing Standard.⟦1⟧ ;⟦2⟧(⟦3⟧):⟦4⟧-⟦5⟧.",
+   "en": "⟦0⟧.Bond, D. Ankylosing spondylitis: diagnosis and management. Nursing Standard.⟦1⟧ ;⟦2⟧(⟦3⟧):⟦4⟧-⟦5⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Atkinson, Mark D., et al. Protocol for a population-based Ankylosing Spondylitis (PAS) cohort in Wales. BMC musculoskeletal disorders.⟦0⟧:⟦1⟧-⟦2⟧.",
+   "en": "Atkinson, Mark D., et al. Protocol for a population-based Ankylosing Spondylitis (PAS) cohort in Wales. BMC musculoskeletal disorders.⟦0⟧:⟦1⟧-⟦2⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Rudwaleit M, Jurik AG, Hermann KG, et al. Defi ning active sacroiliitis on magnetic resonance imaging (MRI) for classifi cation of axial spondyloarthritis: a consensual approach by the ASAS/OMERACT MRI group. Ann Rheum Dis ⟦0⟧;⟦1⟧:⟦2⟧-⟦3⟧.",
+   "en": "Rudwaleit M, Jurik AG, Hermann KG, et al. Defi ning active sacroiliitis on magnetic resonance imaging (MRI) for classifi cation of axial spondyloarthritis: a consensual approach by the ASAS/OMERACT MRI group. Ann Rheum Dis ⟦0⟧;⟦1⟧:⟦2⟧-⟦3⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Rennie WJ, Dhillon SS, Conner-Spady B, Maksymowych WP,Lambert RG. Magnetic resonance imaging assessment of spinal inflammation in ankylosing spondylitis: standard clinical protocols may omit infl ammatory lesions in thoracic vertebrae. Arthritis Rheum ⟦0⟧;⟦1⟧:⟦2⟧-⟦3⟧.",
+   "en": "Rennie WJ, Dhillon SS, Conner-Spady B, Maksymowych WP,Lambert RG. Magnetic resonance imaging assessment of spinal inflammation in ankylosing spondylitis: standard clinical protocols may omit infl ammatory lesions in thoracic vertebrae. Arthritis Rheum ⟦0⟧;⟦1⟧:⟦2⟧-⟦3⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Marzo-Ortega H, McGonagle D, O’Connor P, et al. Baseline and ⟦0⟧-year magnetic resonance imaging of the sacroiliac joint and lumbar spine in very early infl ammatory back pain. Relationship between symptoms, HLA-B⟦1⟧ and disease extent and persistence. Ann Rheum Dis. ⟦2⟧;⟦3⟧:⟦4⟧-⟦5⟧.",
+   "en": "Marzo-Ortega H, McGonagle D, O’Connor P, et al. Baseline and ⟦0⟧-year magnetic resonance imaging of the sacroiliac joint and lumbar spine in very early infl ammatory back pain. Relationship between symptoms, HLA-B⟦1⟧ and disease extent and persistence. Ann Rheum Dis. ⟦2⟧;⟦3⟧:⟦4⟧-⟦5⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Sari, I., ÖZTÜRK, M. A., Akkoc, N. Treatment of ankylosing spondylitis. Turkish journal of medical sciences. ⟦0⟧;⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "en": "Sari, I., ÖZTÜRK, M. A., Akkoc, N. Treatment of ankylosing spondylitis. Turkish journal of medical sciences. ⟦0⟧;⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Ward, Michael M., et al. American College of Rheumatology/Spondylitis Association of America/Spondyloarthritis Research and Treatment Network ⟦0⟧ recommendations for the treatment of ankylosing spondylitis and nonradiographic axial spondyloarthritis. Arthritis Rheumatology. ⟦1⟧ ;⟦2⟧ (⟦3⟧):⟦4⟧-⟦5⟧.",
+   "en": "Ward, Michael M., et al. American College of Rheumatology/Spondylitis Association of America/Spondyloarthritis Research and Treatment Network ⟦0⟧ recommendations for the treatment of ankylosing spondylitis and nonradiographic axial spondyloarthritis. Arthritis Rheumatology. ⟦1⟧ ;⟦2⟧ (⟦3⟧):⟦4⟧-⟦5⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "de Avila Machado, Marina Amaral, et al. Treatment of ankylosing spondylitis with TNF blockers: a meta-analysis. Rheumatology international. ⟦0⟧;⟦1⟧(⟦2⟧): ⟦3⟧-⟦4⟧.",
+   "en": "de Avila Machado, Marina Amaral, et al. Treatment of ankylosing spondylitis with TNF blockers: a meta-analysis. Rheumatology international. ⟦0⟧;⟦1⟧(⟦2⟧): ⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Andreev, Alexander. Contemporary aspects in kinesitherapy (physiotherapy) in tretment of ankylosing spondylitis. Research in Kinesiology. ⟦0⟧;⟦1⟧(⟦2⟧): ⟦3⟧-⟦4⟧.",
+   "en": "Andreev, Alexander. Contemporary aspects in kinesitherapy (physiotherapy) in tretment of ankylosing spondylitis. Research in Kinesiology. ⟦0⟧;⟦1⟧(⟦2⟧): ⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Myasoutova, L., and S. Lapshina. Educational programs for physicians in diagnosis and treatment of ankylosing spondylitis in kazan (russia). Annals of the Rheumatic Diseases. ⟦0⟧;⟦1⟧ :⟦2⟧.",
+   "en": "Myasoutova, L., and S. Lapshina. Educational programs for physicians in diagnosis and treatment of ankylosing spondylitis in kazan (russia). Annals of the Rheumatic Diseases. ⟦0⟧;⟦1⟧ :⟦2⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Caron, Troy, et al. Spine fractures in patients with ankylosing spinal disorders. Spine ⟦0⟧; ⟦1⟧ (⟦2⟧):⟦3⟧-⟦4⟧.",
+   "en": "Caron, Troy, et al. Spine fractures in patients with ankylosing spinal disorders. Spine ⟦0⟧; ⟦1⟧ (⟦2⟧):⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Zochling, Jane. Measures of symptoms and disease status in ankylosing spondylitis: Ankylosing Spondylitis Disease Activity Score (ASDAS), Ankylosing Spondylitis Quality of Life Scale (ASQoL), Bath Ankylosing Spondylitis Disease Activity Index (BASDAI), Bath Ankylosing Spondylitis Functional Index (BASFI), Bath Ankylosing Spondylitis Global Score (BAS‐G), Bath Ankylosing Spondylitis Metrology Index (BASMI), Dougados Functional Index (DFI), and Health Assessment Questionnaire for the Spondylarthropathies (HAQ‐S). Arthritis care research ⟦0⟧;⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "en": "Zochling, Jane. Measures of symptoms and disease status in ankylosing spondylitis: Ankylosing Spondylitis Disease Activity Score (ASDAS), Ankylosing Spondylitis Quality of Life Scale (ASQoL), Bath Ankylosing Spondylitis Disease Activity Index (BASDAI), Bath Ankylosing Spondylitis Functional Index (BASFI), Bath Ankylosing Spondylitis Global Score (BAS‐G), Bath Ankylosing Spondylitis Metrology Index (BASMI), Dougados Functional Index (DFI), and Health Assessment Questionnaire for the Spondylarthropathies (HAQ‐S). Arthritis care research ⟦0⟧;⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Bodur, Hatice, et al. Quality of life and related variables in patients with ankylosing spondylitis. Quality of Life Research.⟦0⟧;⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "en": "Bodur, Hatice, et al. Quality of life and related variables in patients with ankylosing spondylitis. Quality of Life Research.⟦0⟧;⟦1⟧(⟦2⟧):⟦3⟧-⟦4⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Crtež pršljena na kome je označeno zapaljenje na mestu pripoja ligamenta",
+   "en": "Drawing of a vertebra with inflammation marked at the site of ligament attachment",
+   "proveren": false
+  },
+  {
+   "sr": "Tri crteža pršljenova: zapaljenje, erozija i skleroza, formiranje nove kosti",
+   "en": "Three drawings of vertebrae: inflammation, erosion and sclerosis, formation of new bone",
+   "proveren": false
+  },
+  {
+   "sr": "Tri crteža dela kičme: normalan nalaz, rani ankilozirajući spondilitis sa upalom i uznapredovali sa srastanjem pršljenova",
+   "en": "Three drawings of part of the spine: normal finding, early ankylosing spondylitis with inflammation, and advanced with fusion of the vertebrae",
+   "proveren": false
+  },
+  {
+   "sr": "Crtež karlice sa crveno označenim upaljenim krsno-bedrenim zglobovima",
+   "en": "Drawing of a pelvis with the inflamed sacroiliac joints marked in red",
+   "proveren": false
+  },
+  {
+   "sr": "Osoba se drži za donji deo leđa i grimasom pokazuje bol",
+   "en": "A person holding their lower back and grimacing in pain",
+   "proveren": false
+  },
+  {
+   "sr": "Četiri fotografije istog bolesnika kroz godine: držanje se postepeno pogrbljuje dok ne hoda pognut uz štap",
+   "en": "Four photographs of the same patient over the years: the posture gradually becomes more stooped until he walks bent over with a stick",
+   "proveren": false
+  },
+  {
+   "sr": "Šake obuhvataju koleno na kome je crveno označeno zapaljenje",
+   "en": "Hands clasping a knee with inflammation marked in red",
+   "proveren": false
+  },
+  {
+   "sr": "Prikaz karlice i kukova sa crveno označenim zapaljenjem zglobova kuka",
+   "en": "Illustration of the pelvis and hips with inflammation of the hip joints marked in red",
+   "proveren": false
+  },
+  {
+   "sr": "Crtež stopala sa označenim zapaljenjem na mestu gde se Ahilova tetiva pripaja za petu",
+   "en": "Drawing of a foot with inflammation marked where the Achilles tendon attaches to the heel",
+   "proveren": false
+  },
+  {
+   "sr": "Dve fotografije crvenog, zapaljenog oka",
+   "en": "Two photographs of a red, inflamed eye",
+   "proveren": false
+  },
+  {
+   "sr": "Tri fotografije vežbi disanja na strunjači i lopti",
+   "en": "Three photographs of breathing exercises on a mat and a ball",
+   "proveren": false
+  },
+  {
+   "sr": "Pet fotografija vežbi na strunjači za jačanje mišića leđa, ruku i nogu",
+   "en": "Five photographs of exercises on a mat to strengthen the muscles of the back, arms and legs",
+   "proveren": false
+  },
+  {
+   "sr": "Četiri fotografije vežbi istezanja i savijanja kičme",
+   "en": "Four photographs of exercises for stretching and bending the spine",
+   "proveren": false
+  },
+  {
+   "sr": "Tri fotografije vežbi pokretljivosti kukova i ramena na strunjači",
+   "en": "Three photographs of exercises for hip and shoulder mobility on a mat",
+   "proveren": false
+  },
+  {
+   "sr": "Dva crteža osobe na stolici: pravilno sedenje sa uspravnim leđima i nepravilno pogrbljeno sedenje",
+   "en": "Two drawings of a person on a chair: correct sitting with an upright back and incorrect hunched sitting",
+   "proveren": false
+  },
+  {
+   "sr": "Ilustracija osobe koja sedi uspravno za radnim stolom ispred monitora, sa istaknutom kičmom",
+   "en": "Illustration of a person sitting upright at a desk in front of a monitor, with the spine highlighted",
+   "proveren": false
+  },
+  {
+   "sr": "Fotografije plivanja, odbojke i košarke",
+   "en": "Photographs of swimming, volleyball and basketball",
+   "proveren": false
+  },
+  {
+   "sr": "Precrtane fotografije sportova sa padovima i udarcima, među kojima su skijaški skokovi i boks",
+   "en": "Crossed-out photographs of sports involving falls and impacts, including ski jumping and boxing",
+   "proveren": false
+  },
+  {
+   "sr": "Tekst vodiča za bolesnike sa ankilozirajućim spondilitisom (⟦0⟧): simptomi, dijagnoza, lečenje, vežbe i svakodnevni život.",
+   "en": "Text of the guide for patients with ankylosing spondylitis (⟦0⟧): symptoms, diagnosis, treatment, exercises and everyday life.",
+   "proveren": false
+  }
+ ]
+}

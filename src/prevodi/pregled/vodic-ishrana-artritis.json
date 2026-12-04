@@ -1,0 +1,510 @@
+{
+ "stranica": "vodic-ishrana-artritis.html",
+ "segmenti": [
+  {
+   "sr": "Tekst prema predavanju „Ishrana i artritis“ (Jagoda Jorga), prilagođen za čitanje na sajtu.",
+   "en": "Text based on the lecture “Nutrition and Arthritis” (Jagoda Jorga), adapted for reading on the website.",
+   "proveren": false
+  },
+  {
+   "sr": "Tekst je priređen iz slajdova predavanja. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"⟦0⟧\">preuzmite PDF</a>.",
+   "en": "The text was prepared from the lecture slides. This is the text of the brochure, transferred to the website for easier reading on a phone and with a screen reader. The original with all images and tables: <a href=\"⟦0⟧\">download the PDF</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "Optimalna ishrana ili posebna dijeta?",
+   "en": "Optimal nutrition or a special diet?",
+   "proveren": false
+  },
+  {
+   "sr": "Na internetu postoje milioni tekstova o ishrani kod reumatoidnog i psorijaznog artritisa (pretraga „diet and rheumatoid arthritis“ daje preko četiri miliona rezultata), a u bazi naučnih radova PubMed o ishrani kod reumatoidnog artritisa postoji više od hiljadu radova.",
+   "en": "There are millions of texts on the internet about nutrition in rheumatoid and psoriatic arthritis (a search for “diet and rheumatoid arthritis” returns more than four million results), and the PubMed database of scientific papers contains more than a thousand papers on nutrition in rheumatoid arthritis.",
+   "proveren": false
+  },
+  {
+   "sr": "Preporuke za osobe sa psorijazom i psorijaznim artritisom",
+   "en": "Recommendations for people with psoriasis and psoriatic arthritis",
+   "proveren": false
+  },
+  {
+   "sr": "Prema preporukama Medicinskog saveta Nacionalne fondacije za psorijazu (SAD):",
+   "en": "According to the recommendations of the Medical Board of the National Psoriasis Foundation (USA):",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Preporuke za osobe sa psorijazom i psorijaznim artritisom</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Recommendations for people with psoriasis and psoriatic arthritis</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Da li je dijeta bez glutena korisna kod psorijaze?</strong> Kod osoba koje NEMAJU glutensku enteropatiju: ne. Kod ljudi koji imaju potvrđenu celijakiju: da.",
+   "en": "<strong>Is a gluten-free diet useful in psoriasis?</strong> In people who do NOT have gluten enteropathy: no. In people with confirmed coeliac disease: yes.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Dijete za mršavljenje i psorijaza?</strong> Kod osoba koje imaju višak kilograma ili gojaznost, hipokalorijske dijete uz postojeću terapiju lekovima značajno doprinose boljem toku bolesti.",
+   "en": "<strong>Weight-loss diets and psoriasis?</strong> In people who are overweight or obese, low-calorie diets alongside existing drug therapy contribute significantly to a better course of the disease.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Da li ijedan suplement pomaže kod psorijaznog artritisa?</strong> Suplementi ribljeg ulja: ne. Suplementacija vitaminom D kod osoba sa normalnom koncentracijom u serumu: ne, ali je preporuka da se proba sa ⟦0⟧ μg alfa-vitamina D ili ⟦1⟧–⟦2⟧ μg kalcitriola dnevno uz standardnu terapiju lekovima. Selen: ne. Vitamin B⟦3⟧: ne. Multivitamini: nema dovoljno podataka za generalizovanu preporuku.",
+   "en": "<strong>Does any supplement help in psoriatic arthritis?</strong> Fish oil supplements: no. Vitamin D supplementation in people with a normal serum concentration: no, but it is recommended to try ⟦0⟧ μg of alfacalcidol or ⟦1⟧–⟦2⟧ μg of calcitriol daily alongside standard drug therapy. Selenium: no. Vitamin B⟦3⟧: no. Multivitamins: there is not enough data for a general recommendation.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Specijalna hrana, tip ishrane ili pojedinačni nutrijenti?</strong> Mediteranska ishrana: dokazi o pozitivnim efektima su slabi, ali ne može da škodi. Drugi posebni tipovi ishrane: ne.",
+   "en": "<strong>Special foods, type of diet or individual nutrients?</strong> Mediterranean diet: the evidence of positive effects is weak, but it cannot do harm. Other special types of diet: no.",
+   "proveren": false
+  },
+  {
+   "sr": "Crveno meso, vlakna i vegetarijanska ishrana",
+   "en": "Red meat, fibre and vegetarian diet",
+   "proveren": false
+  },
+  {
+   "sr": "Velika studija je pratila uticaj ishrane na pojavu hroničnih upalnih oboljenja, posebno zapaljenske bolesti creva, psorijaze, reumatoidnog artritisa, psorijaznog artritisa i multiple skleroze. Praćeno je ⟦0⟧ osoba starosti ⟦1⟧–⟦2⟧ godine, u proseku ⟦3⟧ godine; ⟦4⟧ osoba je razvilo bar jednu od praćenih bolesti.",
+   "en": "A large study followed the influence of diet on the onset of chronic inflammatory diseases, in particular inflammatory bowel disease, psoriasis, rheumatoid arthritis, psoriatic arthritis and multiple sclerosis. ⟦0⟧ people aged ⟦1⟧–⟦2⟧ years were followed for an average of ⟦3⟧ years; ⟦4⟧ people developed at least one of the diseases followed.",
+   "proveren": false
+  },
+  {
+   "sr": "Zaključak: veći unos vlakana i/ili manji unos crvenog mesa nema uticaj na pojavu navedenih oboljenja.",
+   "en": "Conclusion: a higher intake of fibre and/or a lower intake of red meat has no influence on the onset of these diseases.",
+   "proveren": false
+  },
+  {
+   "sr": "Osnovni vodič u ishrani kod hroničnih reumatskih oboljenja",
+   "en": "Basic nutrition guide for chronic rheumatic diseases",
+   "proveren": false
+  },
+  {
+   "sr": "Uravnotežen unos namirnica iz svih grupa.",
+   "en": "A balanced intake of foods from all groups.",
+   "proveren": false
+  },
+  {
+   "sr": "Jedite raznovrsnu hranu sa izobiljem povrća i integralnih žitarica.",
+   "en": "Eat a varied diet with plenty of vegetables and wholegrain cereals.",
+   "proveren": false
+  },
+  {
+   "sr": "Jedite svakodnevno ⟦0⟧ g i više raznovrsnog povrća i voća.",
+   "en": "Eat ⟦0⟧ g or more of a variety of vegetables and fruit every day.",
+   "proveren": false
+  },
+  {
+   "sr": "Birajte proizvode od integralnih žitarica mnogo češće nego rafinisane.",
+   "en": "Choose wholegrain products much more often than refined ones.",
+   "proveren": false
+  },
+  {
+   "sr": "Ograničite unos crvenih mesa, posebno onih masnijih: na ⟦0⟧–⟦1⟧ g nedeljno.",
+   "en": "Limit red meat, especially the fattier kinds, to ⟦0⟧–⟦1⟧ g per week.",
+   "proveren": false
+  },
+  {
+   "sr": "Mesne prerađevine najbolje ne koristiti, a generalno ne više od ⟦0⟧ g dnevno.",
+   "en": "It is best not to eat processed meat products, and in general no more than ⟦0⟧ g per day.",
+   "proveren": false
+  },
+  {
+   "sr": "Održavajte stalnu težinu tokom odraslog doba. Ako ste gojazni, podvrgnite se dijeti za mršavljenje pod kontrolom stručnjaka.",
+   "en": "Maintain a stable weight throughout adulthood. If you are obese, follow a weight-loss diet under the supervision of an expert.",
+   "proveren": false
+  },
+  {
+   "sr": "Ograničite ili potpuno izbacite unos alkohola.",
+   "en": "Limit alcohol or avoid it completely.",
+   "proveren": false
+  },
+  {
+   "sr": "Jedite zdravstveno bezbednu hranu.",
+   "en": "Eat food that is safe for your health.",
+   "proveren": false
+  },
+  {
+   "sr": "Zdravstveno bezbedna hrana",
+   "en": "Food that is safe for health",
+   "proveren": false
+  },
+  {
+   "sr": "Sveže povrće i voće su izvor ⟦0⟧% svih crevnih infekcija.",
+   "en": "Fresh vegetables and fruit are the source of ⟦0⟧% of all intestinal infections.",
+   "proveren": false
+  },
+  {
+   "sr": "Ishrana sirovim namirnicama je moda koju ne treba slediti.",
+   "en": "Eating raw foods is a fad that should not be followed.",
+   "proveren": false
+  },
+  {
+   "sr": "Ne koristite sokove od sveže ceđenog povrća i voća koje se ne ljušti, posebno ne takozvane zelene sokove (od spanaća, brokolija, kupusa).",
+   "en": "Do not drink juices made from freshly squeezed vegetables and fruit that are not peeled, especially so-called green juices (made from spinach, broccoli, cabbage).",
+   "proveren": false
+  },
+  {
+   "sr": "Kratkotrajna termička obrada sačuvaće hranljivu vrednost, a sprečiti infekcije.",
+   "en": "Brief heat treatment will preserve the nutritional value and prevent infections.",
+   "proveren": false
+  },
+  {
+   "sr": "Kuvanu hranu što pre stavite u frižider.",
+   "en": "Put cooked food in the refrigerator as soon as possible.",
+   "proveren": false
+  },
+  {
+   "sr": "Česte pogrešne interpretacije preporuka",
+   "en": "Common misinterpretations of the recommendations",
+   "proveren": false
+  },
+  {
+   "sr": "Preporuke kažu: ishrana bogata integralnim žitaricama, povrćem, voćem i mahunarkama; ograničite unos brze, fabrički prerađene hrane sa puno masti, skroba i šećera; ograničite unos crvenih mesa, a posebno prerađevina.",
+   "en": "The recommendations say: a diet rich in wholegrain cereals, vegetables, fruit and legumes; limit fast, factory-processed food high in fat, starch and sugar; limit red meat, and especially processed meat products.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Česte pogrešne interpretacije preporuka</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Common misinterpretations of the recommendations</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Kako ih ljudi često prevode po svojoj potrebi:",
+   "en": "How people often twist them to suit their own needs:",
+   "proveren": false
+  },
+  {
+   "sr": "„Jedite vegetarijanski.“ Nijedan tip veganske ni vegetarijanske ishrane nema dokazanu prednost.",
+   "en": "“Eat vegetarian.” No type of vegan or vegetarian diet has a proven advantage.",
+   "proveren": false
+  },
+  {
+   "sr": "„Bez hleba“ ili „hleb bez kvasca“: apsolutno netačno, hleb je izvor vlakana bitnih za mikrobiotu.",
+   "en": "“No bread” or “yeast-free bread”: absolutely incorrect, bread is a source of fibre that is important for the microbiota.",
+   "proveren": false
+  },
+  {
+   "sr": "„Bez mesa“: netačno. Unos crvenog mesa ograničite na najviše ⟦0⟧ g nedeljno, a prerađevine najbolje ne unosite.",
+   "en": "“No meat”: incorrect. Limit red meat to a maximum of ⟦0⟧ g per week, and it is best not to eat processed meat products.",
+   "proveren": false
+  },
+  {
+   "sr": "Proverite na deklaraciji da li je hleb zaista integralni: prvi sastojak treba da bude integralno brašno.",
+   "en": "Check on the label that the bread is really wholegrain: the first ingredient should be wholemeal flour.",
+   "proveren": false
+  },
+  {
+   "sr": "Ograničite unos slobodnih šećera",
+   "en": "Limit free sugars",
+   "proveren": false
+  },
+  {
+   "sr": "Svetska zdravstvena organizacija preporučuje da slobodni šećeri čine najviše ⟦0⟧% ukupnog energetskog unosa:",
+   "en": "The World Health Organization recommends that free sugars make up at most ⟦0⟧% of total energy intake:",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Ograničite unos slobodnih šećera</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Limit free sugars</span>",
+   "proveren": false
+  },
+  {
+   "sr": "za muškarce prosečnih potreba (⟦0⟧ kalorija): ⟦1⟧ kašičica, najviše ⟦2⟧ grama dnevno;",
+   "en": "for men with average needs (⟦0⟧ calories): ⟦1⟧ teaspoons, at most ⟦2⟧ grams per day;",
+   "proveren": false
+  },
+  {
+   "sr": "za žene prosečnih potreba (⟦0⟧ kalorija): ⟦1⟧ kašičica, najviše ⟦2⟧ grama dnevno.",
+   "en": "for women with average needs (⟦0⟧ calories): ⟦1⟧ teaspoons, at most ⟦2⟧ grams per day.",
+   "proveren": false
+  },
+  {
+   "sr": "Engleske preporuke su još strože: ⟦0⟧% ukupnog energetskog unosa (⟦1⟧ grama za ⟦2⟧, odnosno ⟦3⟧ grama za ⟦4⟧ kalorija dnevno).",
+   "en": "The English recommendations are even stricter: ⟦0⟧% of total energy intake (⟦1⟧ grams for ⟦2⟧, or ⟦3⟧ grams for ⟦4⟧ calories per day).",
+   "proveren": false
+  },
+  {
+   "sr": "Sveže ceđeni sokovi su izvor slobodnih šećera i računaju se u kvotu od ⟦0⟧%. Čaša ceđenog soka ima oko ⟦1⟧ kašičica, oko ⟦2⟧ grama slobodnog šećera.",
+   "en": "Freshly squeezed juices are a source of free sugars and count towards the ⟦0⟧% quota. A glass of squeezed juice contains about ⟦1⟧ teaspoons, about ⟦2⟧ grams of free sugar.",
+   "proveren": false
+  },
+  {
+   "sr": "⟦0⟧ grama čokolade ima ⟦1⟧ kašičica, oko ⟦2⟧ grama dodatih šećera.",
+   "en": "⟦0⟧ grams of chocolate contain ⟦1⟧ teaspoons, about ⟦2⟧ grams of added sugars.",
+   "proveren": false
+  },
+  {
+   "sr": "Dodati šećer (beli, žuti, braon, dekstroza): nema dobrog i lošeg, samo je pitanje količine.",
+   "en": "Added sugar (white, yellow, brown, dextrose): there is no good and bad, it is only a question of quantity.",
+   "proveren": false
+  },
+  {
+   "sr": "Dobre i loše masti",
+   "en": "Good and bad fats",
+   "proveren": false
+  },
+  {
+   "sr": "Svaki gram masti ili ulja daje ⟦0⟧ kcal, bez obzira na to da li je iz svinjske masti, maslinovog ulja ili badema.",
+   "en": "Every gram of fat or oil provides ⟦0⟧ kcal, regardless of whether it comes from lard, olive oil or almonds.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Dobre i loše masti</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Good and bad fats</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Ograničite unos zasićenih masti na manje od ⟦0⟧% ukupnog energetskog unosa.",
+   "en": "Limit saturated fats to less than ⟦0⟧% of total energy intake.",
+   "proveren": false
+  },
+  {
+   "sr": "Trans masti: manje od ⟦0⟧ g dnevno, a najbolje nikako.",
+   "en": "Trans fats: less than ⟦0⟧ g per day, and best of all none.",
+   "proveren": false
+  },
+  {
+   "sr": "Primer: ⟦0⟧ grama keksa ima ⟦1⟧ kalorije, ⟦2⟧ grama šećera i ⟦3⟧ grama masti (nepoznato koliko trans masti), dok ⟦4⟧ grama svinjskog filea ima ⟦5⟧ kalorije, bez šećera, i ⟦6⟧ grama masti, od čega ⟦7⟧ grama zasićenih i bez trans masti.",
+   "en": "Example: ⟦0⟧ grams of biscuits contain ⟦1⟧ calories, ⟦2⟧ grams of sugar and ⟦3⟧ grams of fat (it is not known how much is trans fat), while ⟦4⟧ grams of pork fillet contain ⟦5⟧ calories, no sugar, and ⟦6⟧ grams of fat, of which ⟦7⟧ grams are saturated and there is no trans fat.",
+   "proveren": false
+  },
+  {
+   "sr": "Zajedničke odrednice dobrih tipova ishrane",
+   "en": "Common features of good types of diet",
+   "proveren": false
+  },
+  {
+   "sr": "Svakodnevni visok unos povrća i voća, više od ⟦0⟧ g.",
+   "en": "A high daily intake of vegetables and fruit, more than ⟦0⟧ g.",
+   "proveren": false
+  },
+  {
+   "sr": "Unos mršavih crvenih mesa, piletine ili ribe oko ⟦0⟧ g dnevno.",
+   "en": "An intake of lean red meat, chicken or fish of about ⟦0⟧ g per day.",
+   "proveren": false
+  },
+  {
+   "sr": "Umeren do visok unos mlečnih proizvoda, pretežno nemasnih (⟦0⟧–⟦1⟧ porcije).",
+   "en": "A moderate to high intake of dairy products, mainly low-fat (⟦0⟧–⟦1⟧ portions).",
+   "proveren": false
+  },
+  {
+   "sr": "Za pripremu hrane jestiva netropska ulja (polinezasićene i/ili mononezasićene masti).",
+   "en": "Edible non-tropical oils for preparing food (polyunsaturated and/or monounsaturated fats).",
+   "proveren": false
+  },
+  {
+   "sr": "Nizak unos ukupnih zasićenih masti, manje od ⟦0⟧%.",
+   "en": "A low intake of total saturated fats, less than ⟦0⟧%.",
+   "proveren": false
+  },
+  {
+   "sr": "Veoma nizak unos trans masti.",
+   "en": "A very low intake of trans fats.",
+   "proveren": false
+  },
+  {
+   "sr": "Nizak unos slobodnih i dodatih šećera, manje od ⟦0⟧%.",
+   "en": "A low intake of free and added sugars, less than ⟦0⟧%.",
+   "proveren": false
+  },
+  {
+   "sr": "Bez visoko prerađene hrane.",
+   "en": "No highly processed food.",
+   "proveren": false
+  },
+  {
+   "sr": "Bez viška kalorija.",
+   "en": "No excess calories.",
+   "proveren": false
+  },
+  {
+   "sr": "Vitamin D i kalcijum",
+   "en": "Vitamin D and calcium",
+   "proveren": false
+  },
+  {
+   "sr": "Kada uzimati vitamin D?",
+   "en": "When should you take vitamin D?",
+   "proveren": false
+  },
+  {
+   "sr": "Kada je utvrđen deficit. U serumu uvek treba meriti nivo ⟦0⟧-hidroksivitamina D [⟦1⟧(OH)D] odgovarajućim testovima, a ne ⟦2⟧-dihidroksivitamin D. Razlike među laboratorijama su velike.",
+   "en": "When a deficiency has been established. The serum level of ⟦0⟧-hydroxyvitamin D [⟦1⟧(OH)D] should always be measured with appropriate tests, not ⟦2⟧-dihydroxyvitamin D. Differences between laboratories are large.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Vitamin D i kalcijum</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Vitamin D and calcium</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Deficit: nivo ⟦0⟧(OH)D ispod ⟦1⟧ nmol/L (⟦2⟧ ng/ml).",
+   "en": "Deficiency: ⟦0⟧(OH)D level below ⟦1⟧ nmol/L (⟦2⟧ ng/ml).",
+   "proveren": false
+  },
+  {
+   "sr": "Nedovoljan nivo: ⟦0⟧–⟦1⟧ nmol/L (⟦2⟧–⟦3⟧ ng/ml).",
+   "en": "Insufficient level: ⟦0⟧–⟦1⟧ nmol/L (⟦2⟧–⟦3⟧ ng/ml).",
+   "proveren": false
+  },
+  {
+   "sr": "Ne davati kada je nivo preko ⟦0⟧ nmol/L.",
+   "en": "Do not give it when the level is above ⟦0⟧ nmol/L.",
+   "proveren": false
+  },
+  {
+   "sr": "Ko je pod najvećim rizikom od nedostatka?",
+   "en": "Who is at greatest risk of deficiency?",
+   "proveren": false
+  },
+  {
+   "sr": "Gojazne osobe (više od ⟦0⟧% gojaznih ima deficit)",
+   "en": "Obese people (more than ⟦0⟧% of obese people have a deficiency)",
+   "proveren": false
+  },
+  {
+   "sr": "Osobe tamne kože",
+   "en": "People with dark skin",
+   "proveren": false
+  },
+  {
+   "sr": "Osobe starije od ⟦0⟧ godina",
+   "en": "People over ⟦0⟧ years of age",
+   "proveren": false
+  },
+  {
+   "sr": "Svi tokom zimskih meseci",
+   "en": "Everyone during the winter months",
+   "proveren": false
+  },
+  {
+   "sr": "Osobe sa malapsorpcionim sindromom",
+   "en": "People with malabsorption syndrome",
+   "proveren": false
+  },
+  {
+   "sr": "Koliko i koji?",
+   "en": "How much and which kind?",
+   "proveren": false
+  },
+  {
+   "sr": "⟦0⟧ IJ vitamina D⟦1⟧ ili vitamina D⟦2⟧ jednom nedeljno u trajanju od ⟦3⟧ nedelja, do dostizanja nivoa od preko ⟦4⟧ nmol/L (⟦5⟧ ng/ml) u serumu.",
+   "en": "⟦0⟧ IU of vitamin D⟦1⟧ or vitamin D⟦2⟧ once a week for ⟦3⟧ weeks, until a serum level of over ⟦4⟧ nmol/L (⟦5⟧ ng/ml) is reached.",
+   "proveren": false
+  },
+  {
+   "sr": "Doza održavanja: ⟦0⟧–⟦1⟧ IJ dnevno.",
+   "en": "Maintenance dose: ⟦0⟧–⟦1⟧ IU per day.",
+   "proveren": false
+  },
+  {
+   "sr": "Izbor između D⟦0⟧ i D⟦1⟧ zavisi od godina, bolesti, kalcijuma, bubrega, ali i genetike.",
+   "en": "The choice between D⟦0⟧ and D⟦1⟧ depends on age, illnesses, calcium, the kidneys, and also genetics.",
+   "proveren": false
+  },
+  {
+   "sr": "Kalcijum prevashodno iz hrane",
+   "en": "Calcium, mainly from food",
+   "proveren": false
+  },
+  {
+   "sr": "Mlečni proizvodi su idealan izvor kalcijuma, u okviru balansirane ishrane. Kalcijum treba unositi svakodnevno jer:",
+   "en": "Dairy products are an ideal source of calcium as part of a balanced diet. Calcium should be taken every day because:",
+   "proveren": false
+  },
+  {
+   "sr": "se tako održava koncentracija kalcijuma u krvi, koja je mala ali strogo kontrolisana (⟦0⟧–⟦1⟧ mmol/L); ako je unos kalcijuma hranom nedovoljan, organizam povlači kalcijum iz kostiju;",
+   "en": "this maintains the concentration of calcium in the blood, which is small but strictly controlled (⟦0⟧–⟦1⟧ mmol/L); if the intake of calcium from food is insufficient, the body draws calcium from the bones;",
+   "proveren": false
+  },
+  {
+   "sr": "su kosti živi organ koji se neprekidno obnavlja: ⟦0⟧ do ⟦1⟧ mg kalcijuma deponuje se svakodnevno za obnovu kostiju.",
+   "en": "bones are a living organ that is constantly renewed: ⟦0⟧ to ⟦1⟧ mg of calcium is deposited every day to renew the bones.",
+   "proveren": false
+  },
+  {
+   "sr": "Ukupna količina kalcijuma u telu je ⟦0⟧ g/kg telesne mase.",
+   "en": "The total amount of calcium in the body is ⟦0⟧ g/kg of body weight.",
+   "proveren": false
+  },
+  {
+   "sr": "Koliko kalcijuma dnevno?",
+   "en": "How much calcium per day?",
+   "proveren": false
+  },
+  {
+   "sr": "Preporuke (DRI za kalcijum i vitamin D, ⟦0⟧):",
+   "en": "Recommendations (DRI for calcium and vitamin D, ⟦0⟧):",
+   "proveren": false
+  },
+  {
+   "sr": "uzrast ⟦0⟧–⟦1⟧ godina: ⟦2⟧ mg (muškarci i žene);",
+   "en": "ages ⟦0⟧–⟦1⟧ years: ⟦2⟧ mg (men and women);",
+   "proveren": false
+  },
+  {
+   "sr": "preko ⟦0⟧ godina: muškarci ⟦1⟧ mg, žene ⟦2⟧ mg.",
+   "en": "over ⟦0⟧ years: men ⟦1⟧ mg, women ⟦2⟧ mg.",
+   "proveren": false
+  },
+  {
+   "sr": "Gornji bezbedan unos za odrasle: ⟦0⟧ mg (⟦1⟧–⟦2⟧ godina), odnosno ⟦3⟧ mg (preko ⟦4⟧ godina).",
+   "en": "Upper safe intake for adults: ⟦0⟧ mg (⟦1⟧–⟦2⟧ years), or ⟦3⟧ mg (over ⟦4⟧ years).",
+   "proveren": false
+  },
+  {
+   "sr": "Optimalna ishrana ili posebna dijeta? Zaključak",
+   "en": "Optimal nutrition or a special diet? Conclusion",
+   "proveren": false
+  },
+  {
+   "sr": "Ne postoji posebna antireumatska dijeta primenljiva za sve pacijente, kao što ne postoji ni jedinstvena dijabetička ili bubrežna.",
+   "en": "There is no special anti-rheumatic diet that applies to all patients, just as there is no single diabetic or kidney diet.",
+   "proveren": false
+  },
+  {
+   "sr": "Postoje pravila i vodiči dobre kliničke prakse u oblasti nutritivne terapije zasnovani na dokazima, koje svaki dijetoterapeut treba da sledi.",
+   "en": "There are evidence-based rules and guides to good clinical practice in the field of nutritional therapy, which every dietitian should follow.",
+   "proveren": false
+  },
+  {
+   "sr": "Svaka terapijska dijeta za reumatizam mora da bude individualna i da uzme u obzir uhranjenost pojedinca i eventualne druge prisutne bolesti.",
+   "en": "Every therapeutic diet for rheumatism must be individual and take into account the person's nutritional status and any other illnesses present.",
+   "proveren": false
+  },
+  {
+   "sr": "Nutritivna podrška uz terapiju lekovima može biti efikasna mera u poboljšanju kvaliteta života i ublažavanju simptoma.",
+   "en": "Nutritional support alongside drug therapy can be an effective measure for improving quality of life and relieving symptoms.",
+   "proveren": false
+  },
+  {
+   "sr": "Nikakav suplement ne može da zameni lekove.",
+   "en": "No supplement can replace medicines.",
+   "proveren": false
+  },
+  {
+   "sr": "Ne treba posezati za merama „jačanja“ imuniteta, jer je u ovim oboljenjima imunitet inače previše aktivan.",
+   "en": "You should not resort to measures to “boost” immunity, because in these diseases the immune system is already overactive.",
+   "proveren": false
+  },
+  {
+   "sr": "Za većinu ljudi potrebna je promena načina ishrane u pravcu preporuka, što jedino ima dokazano pozitivan efekat na težinu artritisa.",
+   "en": "Most people need to change their diet in line with the recommendations, which is the only thing with a proven positive effect on the severity of arthritis.",
+   "proveren": false
+  },
+  {
+   "sr": "Originalni slajdovi predavanja.",
+   "en": "The original lecture slides.",
+   "proveren": false
+  },
+  {
+   "sr": "Šema uravnoteženog unosa namirnica iz svih grupa: povrće, voće, žitarice celog zrna, proteinske namirnice i mleko i mlečni proizvodi",
+   "en": "Diagram of a balanced intake of foods from all groups: vegetables, fruit, wholegrain cereals, protein foods, and milk and dairy products",
+   "proveren": false
+  },
+  {
+   "sr": "Tekst predavanja o ishrani kod artritisa: antiinflamatorna ishrana, dijete, suplementi i preporuke za psorijazni artritis.",
+   "en": "Text of the lecture on nutrition in arthritis: anti-inflammatory diet, diets, supplements and recommendations for psoriatic arthritis.",
+   "proveren": false
+  }
+ ]
+}

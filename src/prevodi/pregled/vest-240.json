@@ -1,0 +1,35 @@
+{
+ "stranica": "vest-240.html",
+ "segmenti": [
+  {
+   "sr": "Poštovani članovi, Preporučujemo vam sledeće tekstove:",
+   "en": "Dear members, we recommend the following texts:",
+   "proveren": false
+  },
+  {
+   "sr": "http://coachingmagazin.rs/⟦0⟧-⟦1⟧/",
+   "en": "http://coachingmagazin.rs/⟦0⟧-⟦1⟧/",
+   "proveren": false
+  },
+  {
+   "sr": "<a href=\"⟦0⟧\">https://issuu.com/refreshmarketing/docs/ryl_aprilski/⟦1⟧</a> u ovom broju je text na ⟦2⟧, ⟦3⟧strani",
+   "en": "<a href=\"⟦0⟧\">https://issuu.com/refreshmarketing/docs/ryl_aprilski/⟦1⟧</a> in this issue there is a text on ⟦2⟧, ⟦3⟧ page",
+   "proveren": false
+  },
+  {
+   "sr": "http://www.coachingmagazin.rs/zivi-zivot-bez-ogranicenja/",
+   "en": "http://www.coachingmagazin.rs/zivi-zivot-bez-ogranicenja/",
+   "proveren": false
+  },
+  {
+   "sr": "Drvena staza kroz zelenu livadu prema moru",
+   "en": "A wooden path through a green meadow towards the sea",
+   "proveren": false
+  },
+  {
+   "sr": "Poštovani članovi, Preporučujemo vam sledeće tekstove: http://coachingmagazin.rs/⟦0⟧-⟦1⟧/ https://issuu.com/refreshmarketing/docs/ryl_aprilski/⟦2⟧ u ovom broju je text na ⟦3⟧, ⟦4⟧strani…",
+   "en": "Dear members, we recommend the following texts: http://coachingmagazin.rs/⟦0⟧-⟦1⟧/ https://issuu.com/refreshmarketing/docs/ryl_aprilski/⟦2⟧ in this issue there is a text on ⟦3⟧, ⟦4⟧ page…",
+   "proveren": false
+  }
+ ]
+}
