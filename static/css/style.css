@@ -1179,3 +1179,9 @@ html.vid-plavo-zuta { filter: url(#vid-plavo-zuta); }
 /* ---------- Prijava problema sa pristupačnošću ---------- */
 .pr-prijava { display: block; margin-top: 10px; text-align: center; font-size: .9rem; font-weight: 600; }
 .podnozje .prijava-problema { display: inline-flex; align-items: center; min-height: 40px; padding: 4px 4px; font-size: .9rem; font-weight: 600; }
+
+/* Slike iz brošura na stranicama vodic-* */
+.brosura-slika { margin: 16px 0 24px; }
+.brosura-slika img { display: block; width: auto; max-width: 100%; height: auto; max-height: 460px; border-radius: var(--r-xs); background: #fff; }
+.brosura-slika img[alt=""] { max-height: 260px; }
+.brosura-slika figcaption { margin-top: 8px; font-size: .9rem; line-height: 1.45; color: var(--tekst-2); max-width: 60ch; }

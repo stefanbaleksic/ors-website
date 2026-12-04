@@ -18,7 +18,7 @@
   "blokovi": [
     {
       "_block": "html",
-      "kod": "<div class=\"napomena\"><p>Autorka: prim. dr Mirjana Lapčević, predsednica ORS-a. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:files/Kako-unaprediti-komunikaciju-lekar-bolesnik.pdf}}\">preuzmite PDF</a>.</p></div>"
+      "kod": "<div class=\"napomena\"><p>Autorka: prim. dr Mirjana Lapčević, predsednica ORS-a. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"{{ORS-FAJL:files/Kako-unaprediti-komunikaciju-lekar-bolesnik.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
     },
     {
       "_block": "naslov",
@@ -62,7 +62,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Zadatak 1: upravljati svojom bolešću (uzimanje lekova, zdrava ishrana, fizička aktivnost, osluškivanje svog organizma)</li>\n<li>Zadatak 2: obavljati svakodnevne aktivnosti što je više moguće</li>\n<li>Zadatak 3: nositi se sa emotivnim aspektima bolesti</li>\n</ul>\n<p>Jedina osoba koja može promeniti stvari i napraviti život drugačijim ste Vi.</p>\n<p>Samopomoć je način kako se nosimo sa našom bolešću, kako upravljamo njome, koristeći savete i tehnike kako bismo imali što kvalitetniji svakodnevni život.</p>\n<p>Seminar „Samopomoć“ Asocijacije udruženja obolelih od reumatskih bolesti južne Evrope (AGORA), sastanak 9. 8. 2015.</p>"
+      "sadrzaj": "<ul>\n<li>Zadatak 1: upravljati svojom bolešću (uzimanje lekova, zdrava ishrana, fizička aktivnost, osluškivanje svog organizma)</li>\n<li>Zadatak 2: obavljati svakodnevne aktivnosti što je više moguće</li>\n<li>Zadatak 3: nositi se sa emotivnim aspektima bolesti</li>\n</ul><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Šta je samopomoć?</span></summary><p>Jedina osoba koja može promeniti stvari i napraviti život drugačijim ste Vi.</p><p>Samopomoć je način kako se nosimo sa našom bolešću, kako upravljamo njome, koristeći savete i tehnike kako bismo imali što kvalitetniji svakodnevni život.</p><p>Seminar „Samopomoć“ Asocijacije udruženja obolelih od reumatskih bolesti južne Evrope (AGORA), sastanak 9. 8. 2015.</p><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-komunikacija-1.webp\" alt=\"\" width=\"900\" height=\"561\" loading=\"lazy\" decoding=\"async\"></figure></details>"
     },
     {
       "_block": "naslov",
@@ -84,17 +84,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Član 28. stav 11. Zakona o zdravstvenoj zaštiti (ZOZZ):</p>\n<ul>\n<li>Pacijent ima pravo da od nadležnog zdravstvenog radnika blagovremeno dobije obaveštenje koje mu je potrebno kako bi doneo odluku da pristane ili ne pristane na predloženu medicinsku meru.</li>\n</ul>\n<p>Obaveštenje treba da obuhvati:</p>\n<ul>\n<li>dijagnozu i prognozu bolesti;</li>\n<li>kratak opis, cilj i korist od predložene medicinske mere, vreme trajanja i moguće posledice preduzimanja odnosno nepreduzimanja predložene medicinske mere;</li>\n<li>vrstu i verovatnoću mogućih rizika, bolne i druge sporedne ili trajne posledice;</li>\n<li>alternativne metode lečenja;</li>\n<li>moguće promene pacijentovog stanja posle preduzimanja predložene medicinske mere, kao i moguće nužne promene u načinu života pacijenta;</li>\n<li>dejstvo lekova i moguće sporedne posledice tog dejstva.</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Dužnosti pacijenta",
-      "nivo": "3",
-      "id": "duznosti-pacijenta"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Kao i prava pacijenta, na vidnom mestu u zdravstvenim ustanovama potrebno je istaći i dužnosti pacijenta.</li>\n<li>U postupku ostvarivanja zdravstvene zaštite dužnosti pacijenata, u smislu ovog zakona, odnose se na odgovornost za lično zdravlje, prema drugim korisnicima zdravstvenih usluga, zdravstvenim radnicima, odnosno zdravstvenim saradnicima, kao i drugim zaposlenima u zdravstvenoj ustanovi i privatnoj praksi.</li>\n</ul>\n<p>Odgovornost pacijenta za lično zdravlje (član 33):</p>\n<p>Pacijent je dužan da pri ostvarivanju zdravstvene zaštite:</p>\n<ul>\n<li>aktivno učestvuje u zaštiti, očuvanju i unapređenju svog zdravlja;</li>\n<li>u potpunosti i istinito informiše nadležnog zdravstvenog radnika, odnosno zdravstvenog saradnika o svom zdravstvenom stanju;</li>\n<li>pridržava se uputstava i preduzima mere propisane od strane nadležnog zdravstvenog radnika, odnosno zdravstvenog saradnika.</li>\n</ul>"
+      "sadrzaj": "<p>Član 28. stav 11. Zakona o zdravstvenoj zaštiti (ZOZZ):</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Pravo na obaveštenje</span></summary><ul>\n<li>Pacijent ima pravo da od nadležnog zdravstvenog radnika blagovremeno dobije obaveštenje koje mu je potrebno kako bi doneo odluku da pristane ili ne pristane na predloženu medicinsku meru.</li>\n</ul><p>Obaveštenje treba da obuhvati:</p><ul>\n<li>dijagnozu i prognozu bolesti;</li>\n<li>kratak opis, cilj i korist od predložene medicinske mere, vreme trajanja i moguće posledice preduzimanja odnosno nepreduzimanja predložene medicinske mere;</li>\n<li>vrstu i verovatnoću mogućih rizika, bolne i druge sporedne ili trajne posledice;</li>\n<li>alternativne metode lečenja;</li>\n<li>moguće promene pacijentovog stanja posle preduzimanja predložene medicinske mere, kao i moguće nužne promene u načinu života pacijenta;</li>\n<li>dejstvo lekova i moguće sporedne posledice tog dejstva.</li>\n</ul><h3 id=\"duznosti-pacijenta\">Dužnosti pacijenta</h3><ul>\n<li>Kao i prava pacijenta, na vidnom mestu u zdravstvenim ustanovama potrebno je istaći i dužnosti pacijenta.</li>\n<li>U postupku ostvarivanja zdravstvene zaštite dužnosti pacijenata, u smislu ovog zakona, odnose se na odgovornost za lično zdravlje, prema drugim korisnicima zdravstvenih usluga, zdravstvenim radnicima, odnosno zdravstvenim saradnicima, kao i drugim zaposlenima u zdravstvenoj ustanovi i privatnoj praksi.</li>\n</ul><p>Odgovornost pacijenta za lično zdravlje (član 33):</p><p>Pacijent je dužan da pri ostvarivanju zdravstvene zaštite:</p><ul>\n<li>aktivno učestvuje u zaštiti, očuvanju i unapređenju svog zdravlja;</li>\n<li>u potpunosti i istinito informiše nadležnog zdravstvenog radnika, odnosno zdravstvenog saradnika o svom zdravstvenom stanju;</li>\n<li>pridržava se uputstava i preduzima mere propisane od strane nadležnog zdravstvenog radnika, odnosno zdravstvenog saradnika.</li>\n</ul></details>"
     },
     {
       "_block": "naslov",
@@ -116,47 +106,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Opšte polazište za dobru komunikaciju: lekari/zdravstveni profesionalci su samo ljudi, koji takođe mogu biti umorni, koje može boleti glava ili zub, koji su nekad suočeni sa birokratijom kao i pacijenti</li>\n<li>Dobra komunikacija zahteva:</li>\n<li>Stvaranje dobrog odnosa/partnerstva sa Vašim doktorom</li>\n<li>Prihvatanje činjenice da je doktor stručan da odredi terapiju za Vašu bolest</li>\n<li>Zajedničko donošenje odluka</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "1. Priprema",
-      "nivo": "3",
-      "id": "1-priprema"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Postavite vaše realne ciljeve i prioritete</li>\n<li>Zapišite Vaše simptome i promene (nabolje/ lošije/ isto)</li>\n<li>Izvestite kratko i jasno o delovanju terapije, osećanjima i strahovima o kojima želite da govorite</li>\n<li>Zapišite pitanja koja želite da postavite Vašem doktoru (2-3 glavna problema u tom trenutku)</li>\n<li>Obucite se prikladno, ali tako da se osećate udobno. Vodite računa o higijeni odeće i Vašoj ličnoj higijeni</li>\n<li>Razmislite o tome da li želite nekog, i koga, da povedete sa sobom ko Vam može pružiti podršku</li>\n<li>Potrudite se da Vaši lični problemi koji nisu vezani za bolest ne utiču na komunikaciju za zdravstvenim profesionalcima</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "2. Postavite pitanja",
-      "nivo": "3",
-      "id": "2-postavite-pitanja"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Pitajte o Vašoj dijagnozi, testiranjima, terapijama, neželjenim dejstvima i načinima da pratite dejstva</li>\n<li>Pitajte ako nešto ne razumete</li>\n<li>Pitajte da Vam se pojasne nerazumljive reči i izrazi</li>\n<li>Pažljivo slušajte odgovore doktora/zdravstvenog profesionalca</li>\n<li>Pitajte da dobijete duže vreme za razgovor kada Vam je to potrebno</li>\n<li>Pitajte da dobijete uput za npr. psihoterapeuta, ortopeda, psihologa, nutricionistu ili drugog doktora specijalistu; pitajte da li treba da posetite fizioterapeuta</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "3. Ponovite",
-      "nivo": "3",
-      "id": "3-ponovite"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Ukratko ponovite ili zapišite ključne stavke razgovora sa doktorom (dijagnoza, prognoza, sledeći koraci i postupci u terapiji)</li>\n<li>Instrukcije o terapiji možete da ponovite i sa farmaceutom ili medicinskom sestrom</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "4. Budite aktivni učesnik",
-      "nivo": "3",
-      "id": "4-budite-aktivni-ucesnik"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Utvrdite koji su sledeći koraci koje treba da preduzmete</li>\n<li>Ako je potrebno zatražite da Vam zapišu uputstva, lekove</li>\n<li>Zatražite dodatnu podršku (pisane materijale organizacija / grupa za podršku pacijentima)</li>\n<li>Podignite propisane lekove</li>\n<li>Redovno i na prepisani način uzimajte lekove; u slučaju da iz nekog razloga prekinete ili promenite uzimanje lekova, o tome obavestite lekara</li>\n<li>Učinite sve što možete, što je do Vas kako bi Vam se poboljšalo stanje (redovno primenjujte terapiju, vežbajte, sledite zdrave stilove života)</li>\n</ul>"
+      "sadrzaj": "<ul>\n<li>Opšte polazište za dobru komunikaciju: lekari/zdravstveni profesionalci su samo ljudi, koji takođe mogu biti umorni, koje može boleti glava ili zub, koji su nekad suočeni sa birokratijom kao i pacijenti</li>\n<li>Dobra komunikacija zahteva:</li>\n<li>Stvaranje dobrog odnosa/partnerstva sa Vašim doktorom</li>\n<li>Prihvatanje činjenice da je doktor stručan da odredi terapiju za Vašu bolest</li>\n<li>Zajedničko donošenje odluka</li>\n</ul><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Pacijent: budite aktivni učesnik</span></summary><h3 id=\"1-priprema\">1. Priprema</h3><ul>\n<li>Postavite vaše realne ciljeve i prioritete</li>\n<li>Zapišite Vaše simptome i promene (nabolje/ lošije/ isto)</li>\n<li>Izvestite kratko i jasno o delovanju terapije, osećanjima i strahovima o kojima želite da govorite</li>\n<li>Zapišite pitanja koja želite da postavite Vašem doktoru (2-3 glavna problema u tom trenutku)</li>\n<li>Obucite se prikladno, ali tako da se osećate udobno. Vodite računa o higijeni odeće i Vašoj ličnoj higijeni</li>\n<li>Razmislite o tome da li želite nekog, i koga, da povedete sa sobom ko Vam može pružiti podršku</li>\n<li>Potrudite se da Vaši lični problemi koji nisu vezani za bolest ne utiču na komunikaciju za zdravstvenim profesionalcima</li>\n</ul><h3 id=\"2-postavite-pitanja\">2. Postavite pitanja</h3><ul>\n<li>Pitajte o Vašoj dijagnozi, testiranjima, terapijama, neželjenim dejstvima i načinima da pratite dejstva</li>\n<li>Pitajte ako nešto ne razumete</li>\n<li>Pitajte da Vam se pojasne nerazumljive reči i izrazi</li>\n<li>Pažljivo slušajte odgovore doktora/zdravstvenog profesionalca</li>\n<li>Pitajte da dobijete duže vreme za razgovor kada Vam je to potrebno</li>\n<li>Pitajte da dobijete uput za npr. psihoterapeuta, ortopeda, psihologa, nutricionistu ili drugog doktora specijalistu; pitajte da li treba da posetite fizioterapeuta</li>\n</ul><h3 id=\"3-ponovite\">3. Ponovite</h3><ul>\n<li>Ukratko ponovite ili zapišite ključne stavke razgovora sa doktorom (dijagnoza, prognoza, sledeći koraci i postupci u terapiji)</li>\n<li>Instrukcije o terapiji možete da ponovite i sa farmaceutom ili medicinskom sestrom</li>\n</ul><h3 id=\"4-budite-aktivni-ucesnik\">4. Budite aktivni učesnik</h3><ul>\n<li>Utvrdite koji su sledeći koraci koje treba da preduzmete</li>\n<li>Ako je potrebno zatražite da Vam zapišu uputstva, lekove</li>\n<li>Zatražite dodatnu podršku (pisane materijale organizacija / grupa za podršku pacijentima)</li>\n<li>Podignite propisane lekove</li>\n<li>Redovno i na prepisani način uzimajte lekove; u slučaju da iz nekog razloga prekinete ili promenite uzimanje lekova, o tome obavestite lekara</li>\n<li>Učinite sve što možete, što je do Vas kako bi Vam se poboljšalo stanje (redovno primenjujte terapiju, vežbajte, sledite zdrave stilove života)</li>\n</ul></details>"
     },
     {
       "_block": "naslov",
@@ -178,17 +128,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Život ljudi se ne može zamisliti bez razgovora. Verbalno i neverbalno komuniciranje obogaćuje odnose među ljudima i oplemenjuje napore da se sporazumevanjem podstiče razumevanje, saosećanje i briga za druge.</li>\n<li>Posebno važno je uvažavanje ličnosti sagovornika i njegovog mišljenja bez obzira na godine, nivo obrazovanja i druge razlike.</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Šta je važno u komuniciranju",
-      "nivo": "3",
-      "id": "sta-je-vazno-u-komuniciranju"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Biti efikasan,</li>\n<li>Prepoznati prepreke,</li>\n<li>Biti jasan,</li>\n<li>Izabrati metod,</li>\n<li>Briga o bolesniku, razumevanje i pažnja,</li>\n<li>Razumeti govor tela,</li>\n<li>Kako efikasno slušati?</li>\n<li>Kako postaviti pitanje?</li>\n<li>Kako komunicirati sa teškim sagovornikom?</li>\n</ul>"
+      "sadrzaj": "<ul>\n<li>Život ljudi se ne može zamisliti bez razgovora. Verbalno i neverbalno komuniciranje obogaćuje odnose među ljudima i oplemenjuje napore da se sporazumevanjem podstiče razumevanje, saosećanje i briga za druge.</li>\n<li>Posebno važno je uvažavanje ličnosti sagovornika i njegovog mišljenja bez obzira na godine, nivo obrazovanja i druge razlike.</li>\n</ul><h3 id=\"sta-je-vazno-u-komuniciranju\">Šta je važno u komuniciranju</h3><ul>\n<li>Biti efikasan,</li>\n<li>Prepoznati prepreke,</li>\n<li>Biti jasan,</li>\n<li>Izabrati metod,</li>\n<li>Briga o bolesniku, razumevanje i pažnja,</li>\n<li>Razumeti govor tela,</li>\n<li>Kako efikasno slušati?</li>\n<li>Kako postaviti pitanje?</li>\n<li>Kako komunicirati sa teškim sagovornikom?</li>\n</ul>"
     },
     {
       "_block": "naslov",
@@ -199,47 +139,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Opšte polazište za dobru komunikaciju: Pacijenti su ljudi, a ne samo dijagnoze, pa je i pored profesionalnog potreban ljudski pristup</li>\n<li>Dobra komunikacija zahteva:</li>\n<li>Stvaranje dobrog odnosa/partnerstva sa Vašim pacijentom</li>\n<li>Prihvatanje činjenice da pacijent tačno zna kako nosi svoju bolest</li>\n<li>Zajedničko donošenje odluka</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "1. Priprema",
-      "nivo": "3",
-      "id": "1-priprema-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Postavite Vaše ciljeve i prioritete</li>\n<li>Pročitajte zdravstveni karton / izveštaj Vašeg pacijenta</li>\n<li>Pročitajte upitnike koje je pacijent popunio, ukoliko oni postoje</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "2. Postavite pitanja",
-      "nivo": "3",
-      "id": "2-postavite-pitanja-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Pitajte koji su simptomi, promene stanja, dejstva terapije</li>\n<li>Pitajte pacijenta o njegovim životnim ciljevima</li>\n<li>Pitajte pacijenta o zdravlju, mislima, osećanjima i strahovima</li>\n<li>Pažljivo saslušajte odgovore pacijenta</li>\n<li>Pitajte pacijenta da li razume Vaše preporuke</li>\n<li>Pitajte da li ima dodatnih pitanja</li>\n<li>Proverite kroz razgovor da li pacijent uzima redovno i pravilno prepisanu terapiju</li>\n<li>Imajte na umu da psihički i socijalni status utiče na tok bolesti</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "3. Ponovite",
-      "nivo": "3",
-      "id": "3-ponovite-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Ponovite ono što je pacijent rekao i proverite da li ga dobro razumete</li>\n<li>Ako je potrebno, ponovite odgovor koji je pacijent dao na Vaše pitanje kako biste se dobro razumeli</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "4. Budite aktivni učesnik",
-      "nivo": "3",
-      "id": "4-budite-aktivni-ucesnik-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Ispričajte koji su, ili zapišite (ako je potrebno):</li>\n<li>Sledeći koraci;</li>\n<li>Uputstva o korišćenju lekova;</li>\n<li>Preporuke za ponašanje kod kuće;</li>\n<li>Napišite upute za druge doktore specijaliste (ortoped, terapeut radne/okupacione terapije, psiholog, nutricionista, itd.), ako smatrate da je potrebno.</li>\n<li>Podelite informativni materijal (letke o bolesti, vodiče za pacijenta, o udruženjima pacijenata)</li>\n</ul>"
+      "sadrzaj": "<ul>\n<li>Opšte polazište za dobru komunikaciju: Pacijenti su ljudi, a ne samo dijagnoze, pa je i pored profesionalnog potreban ljudski pristup</li>\n<li>Dobra komunikacija zahteva:</li>\n<li>Stvaranje dobrog odnosa/partnerstva sa Vašim pacijentom</li>\n<li>Prihvatanje činjenice da pacijent tačno zna kako nosi svoju bolest</li>\n<li>Zajedničko donošenje odluka</li>\n</ul><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Zdravstveni profesionalac: budite aktivni učesnik</span></summary><h3 id=\"1-priprema-2\">1. Priprema</h3><ul>\n<li>Postavite Vaše ciljeve i prioritete</li>\n<li>Pročitajte zdravstveni karton / izveštaj Vašeg pacijenta</li>\n<li>Pročitajte upitnike koje je pacijent popunio, ukoliko oni postoje</li>\n</ul><h3 id=\"2-postavite-pitanja-2\">2. Postavite pitanja</h3><ul>\n<li>Pitajte koji su simptomi, promene stanja, dejstva terapije</li>\n<li>Pitajte pacijenta o njegovim životnim ciljevima</li>\n<li>Pitajte pacijenta o zdravlju, mislima, osećanjima i strahovima</li>\n<li>Pažljivo saslušajte odgovore pacijenta</li>\n<li>Pitajte pacijenta da li razume Vaše preporuke</li>\n<li>Pitajte da li ima dodatnih pitanja</li>\n<li>Proverite kroz razgovor da li pacijent uzima redovno i pravilno prepisanu terapiju</li>\n<li>Imajte na umu da psihički i socijalni status utiče na tok bolesti</li>\n</ul><h3 id=\"3-ponovite-2\">3. Ponovite</h3><ul>\n<li>Ponovite ono što je pacijent rekao i proverite da li ga dobro razumete</li>\n<li>Ako je potrebno, ponovite odgovor koji je pacijent dao na Vaše pitanje kako biste se dobro razumeli</li>\n</ul><h3 id=\"4-budite-aktivni-ucesnik-2\">4. Budite aktivni učesnik</h3><ul>\n<li>Ispričajte koji su, ili zapišite (ako je potrebno):</li>\n<li>Sledeći koraci;</li>\n<li>Uputstva o korišćenju lekova;</li>\n<li>Preporuke za ponašanje kod kuće;</li>\n<li>Napišite upute za druge doktore specijaliste (ortoped, terapeut radne/okupacione terapije, psiholog, nutricionista, itd.), ako smatrate da je potrebno.</li>\n<li>Podelite informativni materijal (letke o bolesti, vodiče za pacijenta, o udruženjima pacijenata)</li>\n</ul></details>"
     },
     {
       "_block": "naslov",
@@ -250,7 +150,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Mnogi neuspesi i neočekivano loši rezultati nastaju zbog površnosti i grešaka u komuniciranju, odsustva empatskog stava i nepostojanja partnerskog odnosa.</li>\n<li>Veština komuniciranja nije genetski uslovljena, već se stiče kroz dugotrajan proces socijalizacije deteta i odrasle osobe.</li>\n<li>Ukoliko se svakodnevno pridržavamo određenih pravila komunikacije sigurno ćemo postati vešti komunikatori.</li>\n</ul>\n<p>Svako od nas, pacijent, lekar, ostali zdravstveni profesionalci treba da preuzme odgovornost za učinjeno/ neučinjeno i treba da gradimo mostove dobre komunikacije.</p>"
+      "sadrzaj": "<ul>\n<li>Mnogi neuspesi i neočekivano loši rezultati nastaju zbog površnosti i grešaka u komuniciranju, odsustva empatskog stava i nepostojanja partnerskog odnosa.</li>\n<li>Veština komuniciranja nije genetski uslovljena, već se stiče kroz dugotrajan proces socijalizacije deteta i odrasle osobe.</li>\n<li>Ukoliko se svakodnevno pridržavamo određenih pravila komunikacije sigurno ćemo postati vešti komunikatori.</li>\n</ul><p>Svako od nas, pacijent, lekar, ostali zdravstveni profesionalci treba da preuzme odgovornost za učinjeno/ neučinjeno i treba da gradimo mostove dobre komunikacije.</p>"
     }
   ],
   "bocno": [

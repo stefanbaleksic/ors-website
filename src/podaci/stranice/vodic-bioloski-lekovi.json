@@ -18,7 +18,7 @@
   "blokovi": [
     {
       "_block": "html",
-      "kod": "<div class=\"napomena\"><p>Autori: doc. dr Branislava Glišić i prof. dr Dušan Stefanović. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:files/Bioloski_lekovi.pdf}}\">preuzmite PDF</a>.</p></div>"
+      "kod": "<div class=\"napomena\"><p>Autori: doc. dr Branislava Glišić i prof. dr Dušan Stefanović. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"{{ORS-FAJL:files/Bioloski_lekovi.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
     },
     {
       "_block": "naslov",
@@ -40,7 +40,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Lekovi koji deluju blokadom efekata TNF-α:</p>\n<ul>\n<li>Etanercept (Enbrel®)</li>\n<li>Infliksimab (Remicade®)</li>\n<li>Adalimumab (Humira®)</li>\n</ul>\n<p>Lek koji deluje blokadom efekata IL-6:</p>\n<ul>\n<li>Tocilizumab (Actemra®)</li>\n</ul>\n<p>Lek koji deluje na B-limfocite:</p>\n<ul>\n<li>Rituksimab (MabThera®)</li>\n</ul>"
+      "sadrzaj": "<p>Lekovi koji deluju blokadom efekata TNF-α:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Koji su biološki lekovi registrovani kod nas?</span></summary><ul>\n<li>Etanercept (Enbrel®)</li>\n<li>Infliksimab (Remicade®)</li>\n<li>Adalimumab (Humira®)</li>\n</ul><p>Lek koji deluje blokadom efekata IL-6:</p><ul>\n<li>Tocilizumab (Actemra®)</li>\n</ul><p>Lek koji deluje na B-limfocite:</p><ul>\n<li>Rituksimab (MabThera®)</li>\n</ul></details>"
     },
     {
       "_block": "naslov",
@@ -62,57 +62,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Molekul TNF-α igra ključnu ulogu u procesu zapaljenja. Zahvaljujući razvoju moderne biotehnologije dobijen je veći broj supstanci koje mogu da blokiraju efekte ovog molekula. Ovde spadaju antitela na receptor za TNF-α (etanercept) i antitela na TNF-α (infliksimab i adalimumab). Svi blokatori TNF-α imaju snažno protivzapaljensko delovanje koje traje onoliko dugo koliko se lek prima. Efekat lečenja se očekuje najkasnije do 3. meseca.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Etanercept (Enbrel®)",
-      "nivo": "3",
-      "id": "etanercept-enbrel"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Etanercept se primenjuje u vidu potkožnih injekcija, jedanput sedmično u dozi od 50 mg. Bolesnici mogu sami sebi da daju lek. Na mestu uboda iglom se može pojaviti lokalna reakcija koja je obično blaga, kratko traje i spontano prolazi.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Infliksimab (Remicade®)",
-      "nivo": "3",
-      "id": "infliksimab-remicade"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Infliksimab se primenjuje intravenski u bolničkim uslovima. Preporučena doza je 3 mg/kg 0, 2. i 6. nedelje, a zatim se u istoj dozi primenjuje svakih 8 nedelja. Tokom infuzije mogu se ispoljiti alergijske reakcije koje su obično blage (ubrzano kratko disanje, crvenilo po koži i svrab) i lako se leče, ali mogu biti i ozbiljne, sa padom krvnog pritiska i pojavom šoka. Alergijske reakcije se češće javljaju posle prve infuzije i posledica su imunizacije na delove molekula koji vode poreklo od miša. Ukoliko dođe do pojave ozbiljnih alergijskih reakcija, prekida se dalje davanje leka.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Adalimumab (Humira®)",
-      "nivo": "3",
-      "id": "adalimumab-humira"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Adalimumab je sličan infliksimabu, ali je molekul humanog porekla. Daje se kao potkožna injekcija. Preporučena doza je 40 mg svake dve sedmice. Doza se može povećati na 40 mg svake sedmice.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Trudnoća",
-      "nivo": "3",
-      "id": "trudnoca"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Uticaj TNF-α inhibitora na trudnoću nije poznat, zato se ne preporučuje njihova upotreba tokom trudnoće; takođe se ne preporučuje planiranje trudnoće tokom upotrebe ovih lekova. Lek Actemra se ne sme koristiti tokom trudnoće i perioda dojenja.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Neželjena dejstva",
-      "nivo": "3",
-      "id": "nezeljena-dejstva"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Neželjena dejstva kod primene adalimumaba (Humira®) i infliksimaba (Remicade®) mogu da se jave i do 5, odnosno 6 meseci od poslednje primene leka.</li>\n<li>Najčešća neželjena dejstva su infekcije i alergijske reakcije. Najčešće su infekcije respiratornog trakta (bronhitis, upala pluća, infekcije sinusa), infekcije mokraćnog sistema, kao i virusne infekcije (npr. herpes). Ispoljavanje ozbiljne infekcije obavezuje da se dalja primena leka odmah prekine.</li>\n<li>U retkim slučajevima dolazi do pojave drugih autoimunskih bolesti.</li>\n</ul>"
+      "sadrzaj": "<p>Molekul TNF-α igra ključnu ulogu u procesu zapaljenja. Zahvaljujući razvoju moderne biotehnologije dobijen je veći broj supstanci koje mogu da blokiraju efekte ovog molekula. Ovde spadaju antitela na receptor za TNF-α (etanercept) i antitela na TNF-α (infliksimab i adalimumab). Svi blokatori TNF-α imaju snažno protivzapaljensko delovanje koje traje onoliko dugo koliko se lek prima. Efekat lečenja se očekuje najkasnije do 3. meseca.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Lekovi koji inhibiraju faktor nekroze tumora alfa (TNF-α)</span></summary><h3 id=\"etanercept-enbrel\">Etanercept (Enbrel®)</h3><p>Etanercept se primenjuje u vidu potkožnih injekcija, jedanput sedmično u dozi od 50 mg. Bolesnici mogu sami sebi da daju lek. Na mestu uboda iglom se može pojaviti lokalna reakcija koja je obično blaga, kratko traje i spontano prolazi.</p><h3 id=\"infliksimab-remicade\">Infliksimab (Remicade®)</h3><p>Infliksimab se primenjuje intravenski u bolničkim uslovima. Preporučena doza je 3 mg/kg 0, 2. i 6. nedelje, a zatim se u istoj dozi primenjuje svakih 8 nedelja. Tokom infuzije mogu se ispoljiti alergijske reakcije koje su obično blage (ubrzano kratko disanje, crvenilo po koži i svrab) i lako se leče, ali mogu biti i ozbiljne, sa padom krvnog pritiska i pojavom šoka. Alergijske reakcije se češće javljaju posle prve infuzije i posledica su imunizacije na delove molekula koji vode poreklo od miša. Ukoliko dođe do pojave ozbiljnih alergijskih reakcija, prekida se dalje davanje leka.</p><h3 id=\"adalimumab-humira\">Adalimumab (Humira®)</h3><p>Adalimumab je sličan infliksimabu, ali je molekul humanog porekla. Daje se kao potkožna injekcija. Preporučena doza je 40 mg svake dve sedmice. Doza se može povećati na 40 mg svake sedmice.</p><h3 id=\"trudnoca\">Trudnoća</h3><p>Uticaj TNF-α inhibitora na trudnoću nije poznat, zato se ne preporučuje njihova upotreba tokom trudnoće; takođe se ne preporučuje planiranje trudnoće tokom upotrebe ovih lekova. Lek Actemra se ne sme koristiti tokom trudnoće i perioda dojenja.</p><h3 id=\"nezeljena-dejstva\">Neželjena dejstva</h3><ul>\n<li>Neželjena dejstva kod primene adalimumaba (Humira®) i infliksimaba (Remicade®) mogu da se jave i do 5, odnosno 6 meseci od poslednje primene leka.</li>\n<li>Najčešća neželjena dejstva su infekcije i alergijske reakcije. Najčešće su infekcije respiratornog trakta (bronhitis, upala pluća, infekcije sinusa), infekcije mokraćnog sistema, kao i virusne infekcije (npr. herpes). Ispoljavanje ozbiljne infekcije obavezuje da se dalja primena leka odmah prekine.</li>\n<li>U retkim slučajevima dolazi do pojave drugih autoimunskih bolesti.</li>\n</ul></details>"
     },
     {
       "_block": "naslov",
@@ -123,17 +73,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Tocilizumab je humanizovano monoklonsko antitelo koje blokira dejstvo citokina koji se zove interleukin-6 (IL-6). Ovaj protein je uključen u zapaljenske procese u organizmu i kod bolesnika sa reumatoidnim artritisom se nalazi u većoj koncentraciji. Actemra se obično daje u kombinaciji sa metotreksatom, ali može da se daje i kao monoterapija.</p>\n<p>Uobičajena doza leka je 8 mg/kg telesne težine, ali se ne primenjuje u dozi manjoj od 480 mg. Zavisno od efekta, doza se može prilagođavati. Lek se primenjuje jednom u 4 nedelje kao intravenska infuzija koja traje oko 1 sat.</p>\n<p>Tocilizumab ne sme da se primeni kod bolesnika sa aktivnom teškom infekcijom. Ne preporučuje se za lečenje osoba mlađih od 18 godina.</p>\n<p>Uticaj leka Actemra na trudnoću nije poznat, zato se ne preporučuje primena leka i potrebno je koristiti efikasne mere zaštite tokom i 6 meseci posle terapije. Lek Actemra se ne sme koristiti tokom trudnoće i perioda dojenja.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Neželjena dejstva",
-      "nivo": "3",
-      "id": "nezeljena-dejstva-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Mogu da se jave i do 3 meseca posle poslednje doze leka.</li>\n<li>Najčešća neželjena dejstva su infekcije gornjih disajnih puteva, sa tipičnim simptomima kao što su kašalj, zapušen nos, curenje iz nosa, gušobolja i glavobolja.</li>\n<li>Moguća teška neželjena dejstva uključuju teške infekcije i alergijske reakcije, snižen broj belih krvnih zrnaca, visok nivo holesterola, glavobolju, vrtoglavicu, visok krvni pritisak, ulkuse u ustima, bol u želucu, poremećaje funkcionalnih testova jetre, ospu i svrab, odnosno infekciju očiju (konjunktivitis), divertikulitis, crvena (upaljena) polja u ustima i visoke nivoe triglicerida.</li>\n</ul>"
+      "sadrzaj": "<p>Tocilizumab je humanizovano monoklonsko antitelo koje blokira dejstvo citokina koji se zove interleukin-6 (IL-6). Ovaj protein je uključen u zapaljenske procese u organizmu i kod bolesnika sa reumatoidnim artritisom se nalazi u većoj koncentraciji. Actemra se obično daje u kombinaciji sa metotreksatom, ali može da se daje i kao monoterapija.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Šta je tocilizumab (Actemra®)?</span></summary><p>Uobičajena doza leka je 8 mg/kg telesne težine, ali se ne primenjuje u dozi manjoj od 480 mg. Zavisno od efekta, doza se može prilagođavati. Lek se primenjuje jednom u 4 nedelje kao intravenska infuzija koja traje oko 1 sat.</p><p>Tocilizumab ne sme da se primeni kod bolesnika sa aktivnom teškom infekcijom. Ne preporučuje se za lečenje osoba mlađih od 18 godina.</p><p>Uticaj leka Actemra na trudnoću nije poznat, zato se ne preporučuje primena leka i potrebno je koristiti efikasne mere zaštite tokom i 6 meseci posle terapije. Lek Actemra se ne sme koristiti tokom trudnoće i perioda dojenja.</p><h3 id=\"nezeljena-dejstva-2\">Neželjena dejstva</h3><ul>\n<li>Mogu da se jave i do 3 meseca posle poslednje doze leka.</li>\n<li>Najčešća neželjena dejstva su infekcije gornjih disajnih puteva, sa tipičnim simptomima kao što su kašalj, zapušen nos, curenje iz nosa, gušobolja i glavobolja.</li>\n<li>Moguća teška neželjena dejstva uključuju teške infekcije i alergijske reakcije, snižen broj belih krvnih zrnaca, visok nivo holesterola, glavobolju, vrtoglavicu, visok krvni pritisak, ulkuse u ustima, bol u želucu, poremećaje funkcionalnih testova jetre, ospu i svrab, odnosno infekciju očiju (konjunktivitis), divertikulitis, crvena (upaljena) polja u ustima i visoke nivoe triglicerida.</li>\n</ul></details>"
     },
     {
       "_block": "naslov",
@@ -144,17 +84,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Rituksimab (MabThera®) sadrži antitelo koje se vezuje za antigen CD20 na površini specifičnih belih krvnih zrnaca, B-limfocita. Kada se rituksimab veže za površinu ove ćelije, on izaziva njenu smrt. MabThera se za sada primenjuje kod bolesnika sa reumatoidnim artritisom koji su prethodno primali drugi biološki lek koji nije imao pozitivan efekat na aktivnost bolesti.</p>\n<p>Pre započinjanja terapije treba obavezno obaviti testove kojima će se utvrditi eventualna infekcija virusima hepatitisa. U nekim slučajevima pacijenti koji su imali hepatitis B dobili su ponovni napad hepatitisa, koji je kod nekih bio fatalan. Ukoliko pacijent koristi lekove protiv povišenog krvnog pritiska, ponekad pre primene leka treba ih isključiti iz terapije, jer tokom infuzije rituksimaba može doći do pada krvnog pritiska.</p>\n<p>Primena leka treba da se odloži u slučaju bilo kakve infekcije, pa i blagog nazeba. Primena leka je kontraindikovana u trudnoći i periodu dojenja.</p>\n<p>Lek se dobija u bolničkim uslovima kao intravenska infuzija koja traje oko 4 sata. Sat i po pre infuzije svaki pacijent će primiti lekove koji treba da spreče ili ublaže eventualne reakcije na lek.</p>\n<p>Svaki terapijski ciklus se sastoji od 2 odvojene infuzije koje se daju u razmaku od 2 nedelje. Radi postizanja boljeg ili održavanja već postignutog efekta, cikluse je potrebno ponavljati. Kako bi Vaš lekar procenio kada je vreme za ponovljeni ciklus, potrebno je redovno kontrolisanje aktivnosti bolesti na svaka tri meseca. Najkraći interval između dva ciklusa je 6 meseci.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Neželjena dejstva",
-      "nivo": "3",
-      "id": "nezeljena-dejstva-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>U prva dva časa posle prve infuzije može se javiti povišena temperatura i drhtavica. Ređe se mogu pojaviti plikovi ili svrab po koži, mučnina, umor, glavobolja, problemi s disanjem, osećaj da jezik ili grlo otiču, svrab u nosu ili curenje iz nosa, povraćanje, crvenilo ili nepravilan srčani ritam. Srčana oboljenja kao što su angina pektoris ili srčana insuficijencija mogu se pogoršati. Kada se simptomi uklone ili ublaže, infuzija se može nastaviti. Manja je verovatnoća da će se ovi simptomi pojaviti posle druge infuzije.</li>\n<li>Najčešći neželjeni događaji su infekcije. Često su to nazebi, ali su zabeleženi i slučajevi upale pluća ili infekcije mokraćnih puteva.</li>\n<li>Mogu se ispoljiti i neka druga dejstva, kao što su: bol u stomaku, leđima, grudima, mišićima i/ili zglobovima, na mestu infuzije, osećaj slabosti, promene krvnog pritiska, promene brzine rada srca, proliv, loše varenje, grčevi, vrtoglavica, utrnulost ili žmarci, anksioznost ili nervoza, kašalj, suzenje ili svrab u očima, curenje iz nosa ili svrab u nosu, znojenje, sinuzitis. Kod nekih pacijenata dolazi i do nekih promena u testovima krvi, uključujući i smanjenje broja crvenih krvnih zrnaca, belih krvnih zrnaca ili i jednih i drugih.</li>\n</ul>"
+      "sadrzaj": "<p>Rituksimab (MabThera®) sadrži antitelo koje se vezuje za antigen CD20 na površini specifičnih belih krvnih zrnaca, B-limfocita. Kada se rituksimab veže za površinu ove ćelije, on izaziva njenu smrt. MabThera se za sada primenjuje kod bolesnika sa reumatoidnim artritisom koji su prethodno primali drugi biološki lek koji nije imao pozitivan efekat na aktivnost bolesti.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Šta odlikuje lek koji deluje na B-limfocite?</span></summary><p>Pre započinjanja terapije treba obavezno obaviti testove kojima će se utvrditi eventualna infekcija virusima hepatitisa. U nekim slučajevima pacijenti koji su imali hepatitis B dobili su ponovni napad hepatitisa, koji je kod nekih bio fatalan. Ukoliko pacijent koristi lekove protiv povišenog krvnog pritiska, ponekad pre primene leka treba ih isključiti iz terapije, jer tokom infuzije rituksimaba može doći do pada krvnog pritiska.</p><p>Primena leka treba da se odloži u slučaju bilo kakve infekcije, pa i blagog nazeba. Primena leka je kontraindikovana u trudnoći i periodu dojenja.</p><p>Lek se dobija u bolničkim uslovima kao intravenska infuzija koja traje oko 4 sata. Sat i po pre infuzije svaki pacijent će primiti lekove koji treba da spreče ili ublaže eventualne reakcije na lek.</p><p>Svaki terapijski ciklus se sastoji od 2 odvojene infuzije koje se daju u razmaku od 2 nedelje. Radi postizanja boljeg ili održavanja već postignutog efekta, cikluse je potrebno ponavljati. Kako bi Vaš lekar procenio kada je vreme za ponovljeni ciklus, potrebno je redovno kontrolisanje aktivnosti bolesti na svaka tri meseca. Najkraći interval između dva ciklusa je 6 meseci.</p><h3 id=\"nezeljena-dejstva-2-2\">Neželjena dejstva</h3><ul>\n<li>U prva dva časa posle prve infuzije može se javiti povišena temperatura i drhtavica. Ređe se mogu pojaviti plikovi ili svrab po koži, mučnina, umor, glavobolja, problemi s disanjem, osećaj da jezik ili grlo otiču, svrab u nosu ili curenje iz nosa, povraćanje, crvenilo ili nepravilan srčani ritam. Srčana oboljenja kao što su angina pektoris ili srčana insuficijencija mogu se pogoršati. Kada se simptomi uklone ili ublaže, infuzija se može nastaviti. Manja je verovatnoća da će se ovi simptomi pojaviti posle druge infuzije.</li>\n<li>Najčešći neželjeni događaji su infekcije. Često su to nazebi, ali su zabeleženi i slučajevi upale pluća ili infekcije mokraćnih puteva.</li>\n<li>Mogu se ispoljiti i neka druga dejstva, kao što su: bol u stomaku, leđima, grudima, mišićima i/ili zglobovima, na mestu infuzije, osećaj slabosti, promene krvnog pritiska, promene brzine rada srca, proliv, loše varenje, grčevi, vrtoglavica, utrnulost ili žmarci, anksioznost ili nervoza, kašalj, suzenje ili svrab u očima, curenje iz nosa ili svrab u nosu, znojenje, sinuzitis. Kod nekih pacijenata dolazi i do nekih promena u testovima krvi, uključujući i smanjenje broja crvenih krvnih zrnaca, belih krvnih zrnaca ili i jednih i drugih.</li>\n</ul></details>"
     },
     {
       "_block": "naslov",

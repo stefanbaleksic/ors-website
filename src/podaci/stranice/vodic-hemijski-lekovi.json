@@ -18,7 +18,7 @@
   "blokovi": [
     {
       "_block": "html",
-      "kod": "<div class=\"napomena\"><p>Autori: dr Bojana Knežević i prof. dr Dušan Stefanović. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:files/Hemijski_lekovi.pdf}}\">preuzmite PDF</a>.</p></div>"
+      "kod": "<div class=\"napomena\"><p>Autori: dr Bojana Knežević i prof. dr Dušan Stefanović. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"{{ORS-FAJL:files/Hemijski_lekovi.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
     },
     {
       "_block": "naslov",
@@ -29,7 +29,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Ukoliko postoji sumnja ili već bolujete od reumatoidnog artritisa (RA), neophodno je da posetite reumatologa, lekara koji je specijalizovan za lečenje reumatičnih bolesti. Po postavljanju dijagnoze on će započeti lečenje lekovima koji menjaju tok bolesti (LMTB ili eng. Disease – modifying Antirheumatic Drug-DMARD) naravno u pozitivnom smislu. Ova grupa lekova je neuporedivo efikasnija u odnosu na aspirin ili ostale nesteroidne antiinflamatorne lekove (NSAIL). Često se prepisuju i u kombinaciji radi još efikasnijeg lečenja Vaše bolesti. Međutim do ispoljavanja njihovog očekivanog pozitivnog efekta treba da prođe od 2 do 3 meseca.</p>\n<p>Osim u lečenju reumatoidnog artritisa ovi lekovi se upotrebljavaju i u juvenilnom reumatoidnom artritisu (JRA), ankilozirajućem spondilitisu(AS), psorijaznom artritisu (PsA) i sistemskom eritemskom lupusu (SLE). U ovoj brošuri razmotrićemo principe njihove primene u reumatoidnom artritisu.</p>"
+      "sadrzaj": "<p>Ukoliko postoji sumnja ili već bolujete od reumatoidnog artritisa (RA), neophodno je da posetite reumatologa, lekara koji je specijalizovan za lečenje reumatičnih bolesti. Po postavljanju dijagnoze on će započeti lečenje lekovima koji menjaju tok bolesti (LMTB ili eng. Disease – modifying Antirheumatic Drug-DMARD) naravno u pozitivnom smislu. Ova grupa lekova je neuporedivo efikasnija u odnosu na aspirin ili ostale nesteroidne antiinflamatorne lekove (NSAIL). Često se prepisuju i u kombinaciji radi još efikasnijeg lečenja Vaše bolesti. Međutim do ispoljavanja njihovog očekivanog pozitivnog efekta treba da prođe od 2 do 3 meseca.</p><p>Osim u lečenju reumatoidnog artritisa ovi lekovi se upotrebljavaju i u juvenilnom reumatoidnom artritisu (JRA), ankilozirajućem spondilitisu(AS), psorijaznom artritisu (PsA) i sistemskom eritemskom lupusu (SLE). U ovoj brošuri razmotrićemo principe njihove primene u reumatoidnom artritisu.</p>"
     },
     {
       "_block": "naslov",
@@ -51,57 +51,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Hidroksihlorokvin je lek koji se u apotekama nalazi pod imenom Plaquenil ili Quensil u tabletama od 200mg. Hlorokvin je sa zaštićenim imenom Resochin ili Delagyl a tablete su od 250mg. Ovo su lekovi koji ublažavaju zapaljenje. Često ih nazivaju antimalarici jer je početak njihove primene u medicini vezan za lečenje malarije. Važni su i u u lečenju obolelih od lupusa.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Kako se primenjuju?",
-      "nivo": "3",
-      "id": "kako-se-primenjuju"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U početku lečenja hidroksihlorokvin treba piti po jednu tabletu i ujutru i uveče da bi u zavisnosti od efekta na bolest lekar mogao da smanji dozu na jednu tabletu uveče u dužem vremenskom periodu. Hlorokvin u prvih deset dana terapije treba uzeti po jednu tabletu ujutru i uveče 10 dana, a potom nastaviti jednu tabletu uveče. Ukoliko imate problema sa stomakom, uzimanje ovog leka sa hranom ili mlekom će ih smanjiti. Grčevi u stomaku se mogu ublažiti ukoliko lek uzimate pred spavanje. Ukoliko se simptomi održavaju kontaktirajte Vašeg lekara. Ukoliko ne možete progutati celu tabletu, možete je podeliti i izmrviti. Ukoliko zaboravite da uzmete lek, nemojte duplirati dozu narednog dana.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Da li se mogu istovremeno uzimati sa drugim lekovima?",
-      "nivo": "3",
-      "id": "da-li-se-mogu-istovremeno-uzimati-sa-dru"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Možete uzimati hidroksihlorokvin sa drugim lekovima ali samo kako Vam je lekar prepisao. Kada počinjete sa lečenjem potrebno je da lekaru kažete koje sve druge lekove koristite, bilo da su prepisani od strane lekara, bilo da su biljni preparati ili dijetalni suplementi. Vaš lekar Vam može prepisati hidroksihlorokvin zajedno sa drugim lekovima koji se koriste u lečenju artiritisa kao što su NSAIL, kortikosteroidi-pronizon, ili drugi lekovi koji menjaju tok bolesti - Metotreksat i/ili Sulfasalazin. Uzimanje kombinacije ovih lekova može povećati efekat terapije.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koliko vremena leku treba da deluje?",
-      "nivo": "3",
-      "id": "koliko-vremena-leku-treba-da-deluje"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Antimalaricima treba duže vreme za početak dejstva pa se zato kao i drugi lekovi iz grupe onih koji menjaju tok reumatoidnog artritisa nazivaju sporodelujućim. Može se desiti da ne osetite nikakav efekat terapije od 2 do 6 meseci. Međutim, primetićete da deluje kada osetite smanjenje otoka, ukočenosti i bola u vašim zglobovima.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koji su neželjeni efekti?",
-      "nivo": "3",
-      "id": "koji-su-nezeljeni-efekti"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Obično se vrlo dobro podnose. Smatraju se najbezbednijim lekovima od svih koji menjaju tok bolesti. Mogu se javiti neželjeni efekti ali oni nestaju kada se organizam navikne na lek ili kada smanjimo dozu leka. Najčešći neželjeni efekti su blage tegobe od strane sistema za varenje: mučnina, gubitak apetita, povraćanje, proliv. Tokom terapije može se javiti i: glavobolja, vrtoglavica, svrab kože, fotosenzitivnost, pojačano opadanje kose, zujanje u ušima, lupanje srca, temperatura, crne tačke u vidnom polju, zamagljen vid ili druge smetnje sa vidom. Hidroksihlorokvin se nakuplja u delu oka koji se zove rožnjača-cornea.</p>\n<p>Vi nećete primetiti da su depoziti tu ali ćete primetiti svetleći prsten kada pogledate put izvora svetla ili Vaše oči mogu postati osetljive na svetlost. Ovi depoziti neće oštetiti Vaše oči i vid će Vam se vratiti nekoliko nedelja nakon prestantka uzimanja leka. U slučaju da osetite bilo kakvu tegobu vezanu za Vaš vid, potrebno je da prekinete sa uzimanjem leka. Veoma retko hidroksihlorokvin može da se deponuje u mrežnjači (retina) i tu se zadržava dugo vremena i posle prestanka uzimanja leka. Ove promene su retke, ali mogu da izazovu slepilo, čak i kad se prestane sa upotrebom leka. Ipak problemi sa očima su vrlo retki prilikom upotrebe uobičajenih malih doza leka. Rano otkrivanje pojave ove komplikacije sprečava gubitak vida, ukoliko se prekine uzimanje leka. Zbog toga posebnu pažnju treba obratiti na redovne kontrole očnog lekara tokom terapije najmanje jednom godišnje a u slučaju potrebe i češće.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Ko ne bi trebalo da uzima ovaj lek?",
-      "nivo": "3",
-      "id": "ko-ne-bi-trebalo-da-uzima-ovaj-lek"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Ljudi koji su alergični na antimalarik, ili oni koji imaju oštećenje mrežnjače. Žene koje planiraju trudnoću ili su dojilje treba da se konsultuju sa svojim lekarom.</p>"
+      "sadrzaj": "<p>Hidroksihlorokvin je lek koji se u apotekama nalazi pod imenom Plaquenil ili Quensil u tabletama od 200mg. Hlorokvin je sa zaštićenim imenom Resochin ili Delagyl a tablete su od 250mg. Ovo su lekovi koji ublažavaju zapaljenje. Često ih nazivaju antimalarici jer je početak njihove primene u medicini vezan za lečenje malarije. Važni su i u u lečenju obolelih od lupusa.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Hidroksihlorokvin (Plaquenil®, Quensil®) i hlorokvin (Resochin®, Delagyl®)</span></summary><h3 id=\"kako-se-primenjuju\">Kako se primenjuju?</h3><p>U početku lečenja hidroksihlorokvin treba piti po jednu tabletu i ujutru i uveče da bi u zavisnosti od efekta na bolest lekar mogao da smanji dozu na jednu tabletu uveče u dužem vremenskom periodu. Hlorokvin u prvih deset dana terapije treba uzeti po jednu tabletu ujutru i uveče 10 dana, a potom nastaviti jednu tabletu uveče. Ukoliko imate problema sa stomakom, uzimanje ovog leka sa hranom ili mlekom će ih smanjiti. Grčevi u stomaku se mogu ublažiti ukoliko lek uzimate pred spavanje. Ukoliko se simptomi održavaju kontaktirajte Vašeg lekara. Ukoliko ne možete progutati celu tabletu, možete je podeliti i izmrviti. Ukoliko zaboravite da uzmete lek, nemojte duplirati dozu narednog dana.</p><h3 id=\"da-li-se-mogu-istovremeno-uzimati-sa-dru\">Da li se mogu istovremeno uzimati sa drugim lekovima?</h3><p>Možete uzimati hidroksihlorokvin sa drugim lekovima ali samo kako Vam je lekar prepisao. Kada počinjete sa lečenjem potrebno je da lekaru kažete koje sve druge lekove koristite, bilo da su prepisani od strane lekara, bilo da su biljni preparati ili dijetalni suplementi. Vaš lekar Vam može prepisati hidroksihlorokvin zajedno sa drugim lekovima koji se koriste u lečenju artiritisa kao što su NSAIL, kortikosteroidi-pronizon, ili drugi lekovi koji menjaju tok bolesti - Metotreksat i/ili Sulfasalazin. Uzimanje kombinacije ovih lekova može povećati efekat terapije.</p><h3 id=\"koliko-vremena-leku-treba-da-deluje\">Koliko vremena leku treba da deluje?</h3><p>Antimalaricima treba duže vreme za početak dejstva pa se zato kao i drugi lekovi iz grupe onih koji menjaju tok reumatoidnog artritisa nazivaju sporodelujućim. Može se desiti da ne osetite nikakav efekat terapije od 2 do 6 meseci. Međutim, primetićete da deluje kada osetite smanjenje otoka, ukočenosti i bola u vašim zglobovima.</p><h3 id=\"koji-su-nezeljeni-efekti\">Koji su neželjeni efekti?</h3><p>Obično se vrlo dobro podnose. Smatraju se najbezbednijim lekovima od svih koji menjaju tok bolesti. Mogu se javiti neželjeni efekti ali oni nestaju kada se organizam navikne na lek ili kada smanjimo dozu leka. Najčešći neželjeni efekti su blage tegobe od strane sistema za varenje: mučnina, gubitak apetita, povraćanje, proliv. Tokom terapije može se javiti i: glavobolja, vrtoglavica, svrab kože, fotosenzitivnost, pojačano opadanje kose, zujanje u ušima, lupanje srca, temperatura, crne tačke u vidnom polju, zamagljen vid ili druge smetnje sa vidom. Hidroksihlorokvin se nakuplja u delu oka koji se zove rožnjača-cornea.</p><p>Vi nećete primetiti da su depoziti tu ali ćete primetiti svetleći prsten kada pogledate put izvora svetla ili Vaše oči mogu postati osetljive na svetlost. Ovi depoziti neće oštetiti Vaše oči i vid će Vam se vratiti nekoliko nedelja nakon prestantka uzimanja leka. U slučaju da osetite bilo kakvu tegobu vezanu za Vaš vid, potrebno je da prekinete sa uzimanjem leka. Veoma retko hidroksihlorokvin može da se deponuje u mrežnjači (retina) i tu se zadržava dugo vremena i posle prestanka uzimanja leka. Ove promene su retke, ali mogu da izazovu slepilo, čak i kad se prestane sa upotrebom leka. Ipak problemi sa očima su vrlo retki prilikom upotrebe uobičajenih malih doza leka. Rano otkrivanje pojave ove komplikacije sprečava gubitak vida, ukoliko se prekine uzimanje leka. Zbog toga posebnu pažnju treba obratiti na redovne kontrole očnog lekara tokom terapije najmanje jednom godišnje a u slučaju potrebe i češće.</p><h3 id=\"ko-ne-bi-trebalo-da-uzima-ovaj-lek\">Ko ne bi trebalo da uzima ovaj lek?</h3><p>Ljudi koji su alergični na antimalarik, ili oni koji imaju oštećenje mrežnjače. Žene koje planiraju trudnoću ili su dojilje treba da se konsultuju sa svojim lekarom.</p></details>"
     },
     {
       "_block": "naslov",
@@ -112,57 +62,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Leflunomid je u apotekama poznat pod imenom Arava. On ublažava bol u zglobovima, otok, usporava razvoj oštećenja zglobova i poboljšava njihovu funkciju.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Kako se uzima?",
-      "nivo": "3",
-      "id": "kako-se-uzima"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>On se može dobiti samo na recept od Vašeg lekara. Nalazi se u obliku tableta od 10 i 20 mg i uzima se jednom dnevno. Lečenje se započinje udarnim dozama od po 5 tbl (100mg) dnevno u toku 3 dana a potom se nastavlja uobičajnom dozom od 20 mg dnevno. Ukoliko imate bilo kakve neželjene efekte Vaša doza će biti prepolovljena. Ukoliko preskočite dozu nemojte je duplirati narednog dana.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Da li može da se kombinuje sa drugim lekovima?",
-      "nivo": "3",
-      "id": "da-li-moze-da-se-kombinuje-sa-drugim-lek"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Obično se kombinuje sa kortikosteroidima-pronizon, drugim antiinflamatornim lekovima, vitaminskim suplementima.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koliko vremena treba leku da deluje?",
-      "nivo": "3",
-      "id": "koliko-vremena-treba-leku-da-deluje"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Poboljšanje može nastupiti u roku od 4 nedelje od početka uzimanja leka, ali može da se oseti i nakon 2 do 3 meseca. Važno je da redovno uzimate terapiju kako Vam je lekar prepisao čak i kada ne dođe do brzog poboljšanja Vašeg stanja.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koji su neželjeni efekti?",
-      "nivo": "3",
-      "id": "koji-su-nezeljeni-efekti-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Najčešći neželjeni efekti su gastrointestinalne tegobe: bolovi u trbuhu, proliv, mučnina, povišeni jetrini enzimi-transaminaze i retko oštećenje jetre, reverzibilni gubitak kose. Tokom terapije može se ispoljiti i svrab po koži, infekcije, prolazan gubitak težine i kose.</p>\n<p>Laboratorijske analize krvi, među kojima transaminaze AST i ALT koje su pokazatelj oštećenja jetre treba periodično kontrolisati.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Ko ne bi trebalo da uzima ovaj lek?",
-      "nivo": "3",
-      "id": "ko-ne-bi-trebalo-da-uzima-ovaj-lek-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Trudnice i dojilje ne smeju da uzimaju ovaj lek. Žene koje planiraju trudnoću moraju da uzimaju lek holestiramin 11 dana da bi eliminisale leflunomid iz tela. Ukoliko žena ne uzima holestiramin njoj će biti potrebno oko dve godine da eliminiše lek iz tela da bi mogla da ima sigurnu trudnoću. Muškarci koji uzimaju leflunomid takodje bi trebalo da uzimaju holestiramin 11 dana pre planirane trudnoće. Pacijenti sa bolestima jetre, uključujući hepatitis, zatim pacijenti sa značajnim padom imunskog sistema ne smeju uzimati Leflunomid.</p>"
+      "sadrzaj": "<p>Leflunomid je u apotekama poznat pod imenom Arava. On ublažava bol u zglobovima, otok, usporava razvoj oštećenja zglobova i poboljšava njihovu funkciju.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Leflunomid (Arava®)</span></summary><h3 id=\"kako-se-uzima\">Kako se uzima?</h3><p>On se može dobiti samo na recept od Vašeg lekara. Nalazi se u obliku tableta od 10 i 20 mg i uzima se jednom dnevno. Lečenje se započinje udarnim dozama od po 5 tbl (100mg) dnevno u toku 3 dana a potom se nastavlja uobičajnom dozom od 20 mg dnevno. Ukoliko imate bilo kakve neželjene efekte Vaša doza će biti prepolovljena. Ukoliko preskočite dozu nemojte je duplirati narednog dana.</p><h3 id=\"da-li-moze-da-se-kombinuje-sa-drugim-lek\">Da li može da se kombinuje sa drugim lekovima?</h3><p>Obično se kombinuje sa kortikosteroidima-pronizon, drugim antiinflamatornim lekovima, vitaminskim suplementima.</p><h3 id=\"koliko-vremena-treba-leku-da-deluje\">Koliko vremena treba leku da deluje?</h3><p>Poboljšanje može nastupiti u roku od 4 nedelje od početka uzimanja leka, ali može da se oseti i nakon 2 do 3 meseca. Važno je da redovno uzimate terapiju kako Vam je lekar prepisao čak i kada ne dođe do brzog poboljšanja Vašeg stanja.</p><h3 id=\"koji-su-nezeljeni-efekti-2\">Koji su neželjeni efekti?</h3><p>Najčešći neželjeni efekti su gastrointestinalne tegobe: bolovi u trbuhu, proliv, mučnina, povišeni jetrini enzimi-transaminaze i retko oštećenje jetre, reverzibilni gubitak kose. Tokom terapije može se ispoljiti i svrab po koži, infekcije, prolazan gubitak težine i kose.</p><p>Laboratorijske analize krvi, među kojima transaminaze AST i ALT koje su pokazatelj oštećenja jetre treba periodično kontrolisati.</p><h3 id=\"ko-ne-bi-trebalo-da-uzima-ovaj-lek-2\">Ko ne bi trebalo da uzima ovaj lek?</h3><p>Trudnice i dojilje ne smeju da uzimaju ovaj lek. Žene koje planiraju trudnoću moraju da uzimaju lek holestiramin 11 dana da bi eliminisale leflunomid iz tela. Ukoliko žena ne uzima holestiramin njoj će biti potrebno oko dve godine da eliminiše lek iz tela da bi mogla da ima sigurnu trudnoću. Muškarci koji uzimaju leflunomid takodje bi trebalo da uzimaju holestiramin 11 dana pre planirane trudnoće. Pacijenti sa bolestima jetre, uključujući hepatitis, zatim pacijenti sa značajnim padom imunskog sistema ne smeju uzimati Leflunomid.</p></details>"
     },
     {
       "_block": "naslov",
@@ -173,47 +73,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Metotreksat (MTX) je lek koji se više od 30 godina primenjuje u medicini za lečenje različitih bolesti. U reumatologiji MTX se koristi u lečenju različitih artritisa uključujući psorijazni artritis, juvenilni artritis, polimiozitis, lupus i drugih zapaljenskih reumatičnih bolesti. U početku je korišćen kao lek protiv raka zbog svoje sposobnosti da usporava deobu ćelija i njihovo umnožavanje. Ipak, ovaj efekat leka prisutan je samo kod primene visokih doza. Upotrebljen u niskim povremenim dozama, MTX drugačijim mehanizmima ispoljava svoje protivzapaljenske efekte. MTX suprimira imunski sistem i smanjuje zapaljenje. Kada se daje u ovim malim dozama većina neželjenih efekata ovog leka se ne pojavljuje, ili su efekti krajnje blagi i lako se mogu kontrolisati.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Kako se primenjuje?",
-      "nivo": "3",
-      "id": "kako-se-primenjuje"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>MTX je dostupan u dva glavna oblika: tablete i rastvor za injekcije. Uobičajena doza je od 7,5 mg do 25 mg jednom nedeljno. Dozira se samo jedanput nedeljno, uvek u istom danu u nedelji. Način davanja leka kao i dozu određuje lekar imajući u vidu težinu bolesti.</p>\n<p>U zavisnosti od aktivnosti bolesti doza leka se može postepeno povećavati do doze od 25 mg jednom nedeljno. Doze veće od 25 mg jednom nedeljno se retko prepisuju. Ukoliko se lek oralno uzima, može se uzeti u jednoj dozi, ali se doza može podeliti na 2 ili 4 doze u toku tog jednog dana nedeljno. Tablete se mnogo bolje resorbuju ukoliko se uzimaju pre obroka, najbolje sa vodom. Injekcije se mogu davati podkožno, slično insulinskim injekcijama, ali se mogu davati i u mišić ili venu. Lek dat kao injekcija značajno se bolje resorbuje i ne dovodi do pojave nikakvih stomačnih tegoba.</p>\n<p>Lek može da se uzima zajedno sa NSAIL, malim dozama kortikosteroida ili u kombinaciji sa drugim lekovima koji modifikuju tok bolesti i biološkom terapijom.</p>\n<p>Ukoliko preskočite uzimanje leka, ne duplirajte dozu.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koliko vremena treba leku da deluje?",
-      "nivo": "3",
-      "id": "koliko-vremena-treba-leku-da-deluje-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Metotreksat ispoljava svoje dejstvo 6 nedelja nakon početka lečenja, ali početak dejstva može da se očekuje u periodu i do 3 meseca. Lečenje MTX obično je dugotrajno i najveći broj lekara smatra da terapiju treba nastaviti najmanje 6-12 meseci i posle postizanja kliničkih znakova remisije (smirenja) bolesti.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koji su neželjeni efekti?",
-      "nivo": "3",
-      "id": "koji-su-nezeljeni-efekti-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Najveći broj pacijenata koja koriste MTX ima vrlo malo neželjenih efekata koji uključuju mučninu, nelagodnost u stomaku, povraćanje, gubitak apetita, proliv. Ovo se može izbeći ukoliko se lek uzima uveče pred spavanje. Upotrebom vitamina folne kiseline može se sprečiti pojava ovih neželjenih efekata. U nekim slučajevima upotreba lekova protiv mučnine ili promena načina uzimanja leka (injekcije) može sprečiti pojavu stomačnih tegoba. Uticaj na većinu krvnih ćelija javlja se retko i nije previše izražen. Metotreksat može dovesti do smanjenja broja krvnih ćelija delujući negativno na kostnu srž. Dolazi do pada broja leukocita što povećava rizik od infekcija. Broj trombocita i eritrocita može biti smanjen. Postojanje bolesti bubrega, uzimanje male doze folne kiseline, antibiotici kao što je Bactrim povećavaju mogućnost da će doći do poremećaja u krvnoj slici. Pojava kašlja i otežanog disanja vrlo se retko sreće kod pacijenata.</p>\n<p>Drugu vrstu neželjenih efekata čini pojava afti u ustima ili osipa po koži što je vrlo retko. Upotreba MTX je u retkim slučajevima povezana sa razvojem zloćudnih oboljenja limfnih žlezda. Oštećenje funkcije jetre sa dugotrajnim posledicama (fibroza jetre) izrazito je retka i obično se sreće samo u prisustvu i drugih hepatotoksičnih faktora (alkohol i sl.). Uvećanje aktivnosti jetrinih enzima je razlog smanjenja doze leka ili njegovog potpunog prekidanja dok se ove vrednosti ne normalizuju.</p>\n<p>Iz ovog razloga neophodno je raditi redovne analize krvi tokom terapije MTX-om. Na početku terapije testovi krvi se uzimju pri svakom povećanju doze MTX-a a potom ređe. Potrebno je redovno kontrolisati krvnu sliku, jetrine enzime, azotne materije. U slučaju pojave kašlja ili gušenja neophodno je uraditi RTG srca i pluća. Rizik od pojave infekcija kod pacijenata koja uzimaju MTX nije povećan, ali neke od infekcija mogu imati nešto teži tok.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Ko ne bi trebalo da uzima ovaj lek?",
-      "nivo": "3",
-      "id": "ko-ne-bi-trebalo-da-uzima-ovaj-lek-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Trudnice i dojilje ne smeju da uzimaju ovaj lek. Žene koje planiraju trudnoću, moraju da prekinu sa uzimanjem Metotreksata i da sačekaju da prođu tri menstrualna ciklusa. Smatra se da je taj period dovoljan da se MTX izluči iz organizma i da neće uticati na fetus. Metotreksat može da smanji broj spermatozoida, ali se taj broj vraća na normalu kada se prestane sa uzimanjem leka. Preporučuje se da i muškarci naprave prekid terapije od minimum tri meseca pre začeća deteta.</p>"
+      "sadrzaj": "<p>Metotreksat (MTX) je lek koji se više od 30 godina primenjuje u medicini za lečenje različitih bolesti. U reumatologiji MTX se koristi u lečenju različitih artritisa uključujući psorijazni artritis, juvenilni artritis, polimiozitis, lupus i drugih zapaljenskih reumatičnih bolesti. U početku je korišćen kao lek protiv raka zbog svoje sposobnosti da usporava deobu ćelija i njihovo umnožavanje. Ipak, ovaj efekat leka prisutan je samo kod primene visokih doza. Upotrebljen u niskim povremenim dozama, MTX drugačijim mehanizmima ispoljava svoje protivzapaljenske efekte. MTX suprimira imunski sistem i smanjuje zapaljenje. Kada se daje u ovim malim dozama većina neželjenih efekata ovog leka se ne pojavljuje, ili su efekti krajnje blagi i lako se mogu kontrolisati.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Metotreksat (Rheumatrex®, Metotrexate®)</span></summary><h3 id=\"kako-se-primenjuje\">Kako se primenjuje?</h3><p>MTX je dostupan u dva glavna oblika: tablete i rastvor za injekcije. Uobičajena doza je od 7,5 mg do 25 mg jednom nedeljno. Dozira se samo jedanput nedeljno, uvek u istom danu u nedelji. Način davanja leka kao i dozu određuje lekar imajući u vidu težinu bolesti.</p><p>U zavisnosti od aktivnosti bolesti doza leka se može postepeno povećavati do doze od 25 mg jednom nedeljno. Doze veće od 25 mg jednom nedeljno se retko prepisuju. Ukoliko se lek oralno uzima, može se uzeti u jednoj dozi, ali se doza može podeliti na 2 ili 4 doze u toku tog jednog dana nedeljno. Tablete se mnogo bolje resorbuju ukoliko se uzimaju pre obroka, najbolje sa vodom. Injekcije se mogu davati podkožno, slično insulinskim injekcijama, ali se mogu davati i u mišić ili venu. Lek dat kao injekcija značajno se bolje resorbuje i ne dovodi do pojave nikakvih stomačnih tegoba.</p><p>Lek može da se uzima zajedno sa NSAIL, malim dozama kortikosteroida ili u kombinaciji sa drugim lekovima koji modifikuju tok bolesti i biološkom terapijom.</p><p>Ukoliko preskočite uzimanje leka, ne duplirajte dozu.</p><h3 id=\"koliko-vremena-treba-leku-da-deluje-2\">Koliko vremena treba leku da deluje?</h3><p>Metotreksat ispoljava svoje dejstvo 6 nedelja nakon početka lečenja, ali početak dejstva može da se očekuje u periodu i do 3 meseca. Lečenje MTX obično je dugotrajno i najveći broj lekara smatra da terapiju treba nastaviti najmanje 6-12 meseci i posle postizanja kliničkih znakova remisije (smirenja) bolesti.</p><h3 id=\"koji-su-nezeljeni-efekti-2-2\">Koji su neželjeni efekti?</h3><p>Najveći broj pacijenata koja koriste MTX ima vrlo malo neželjenih efekata koji uključuju mučninu, nelagodnost u stomaku, povraćanje, gubitak apetita, proliv. Ovo se može izbeći ukoliko se lek uzima uveče pred spavanje. Upotrebom vitamina folne kiseline može se sprečiti pojava ovih neželjenih efekata. U nekim slučajevima upotreba lekova protiv mučnine ili promena načina uzimanja leka (injekcije) može sprečiti pojavu stomačnih tegoba. Uticaj na većinu krvnih ćelija javlja se retko i nije previše izražen. Metotreksat može dovesti do smanjenja broja krvnih ćelija delujući negativno na kostnu srž. Dolazi do pada broja leukocita što povećava rizik od infekcija. Broj trombocita i eritrocita može biti smanjen. Postojanje bolesti bubrega, uzimanje male doze folne kiseline, antibiotici kao što je Bactrim povećavaju mogućnost da će doći do poremećaja u krvnoj slici. Pojava kašlja i otežanog disanja vrlo se retko sreće kod pacijenata.</p><p>Drugu vrstu neželjenih efekata čini pojava afti u ustima ili osipa po koži što je vrlo retko. Upotreba MTX je u retkim slučajevima povezana sa razvojem zloćudnih oboljenja limfnih žlezda. Oštećenje funkcije jetre sa dugotrajnim posledicama (fibroza jetre) izrazito je retka i obično se sreće samo u prisustvu i drugih hepatotoksičnih faktora (alkohol i sl.). Uvećanje aktivnosti jetrinih enzima je razlog smanjenja doze leka ili njegovog potpunog prekidanja dok se ove vrednosti ne normalizuju.</p><p>Iz ovog razloga neophodno je raditi redovne analize krvi tokom terapije MTX-om. Na početku terapije testovi krvi se uzimju pri svakom povećanju doze MTX-a a potom ređe. Potrebno je redovno kontrolisati krvnu sliku, jetrine enzime, azotne materije. U slučaju pojave kašlja ili gušenja neophodno je uraditi RTG srca i pluća. Rizik od pojave infekcija kod pacijenata koja uzimaju MTX nije povećan, ali neke od infekcija mogu imati nešto teži tok.</p><h3 id=\"ko-ne-bi-trebalo-da-uzima-ovaj-lek-2-2\">Ko ne bi trebalo da uzima ovaj lek?</h3><p>Trudnice i dojilje ne smeju da uzimaju ovaj lek. Žene koje planiraju trudnoću, moraju da prekinu sa uzimanjem Metotreksata i da sačekaju da prođu tri menstrualna ciklusa. Smatra se da je taj period dovoljan da se MTX izluči iz organizma i da neće uticati na fetus. Metotreksat može da smanji broj spermatozoida, ali se taj broj vraća na normalu kada se prestane sa uzimanjem leka. Preporučuje se da i muškarci naprave prekid terapije od minimum tri meseca pre začeća deteta.</p></details>"
     },
     {
       "_block": "naslov",
@@ -224,37 +84,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Ciklosporin A je imunosupresivni lek, koji je prvi put primenjen za sprečavanje odbacivanja presađenih organa kod bolesnika koji su bili podvrgnuti ovakvim operacijama. Ovaj lek je moćan inhibitor leukocita koji igraju glavnu ulogu u nastanku imunološkog odgovora.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Kako se primenjuje?",
-      "nivo": "3",
-      "id": "kako-se-primenjuje-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Lek je dostupan u obliku sirupa i pilula. Njegovo ime na tržištu je Neoral. Obično se uzima u dozi od 100 do 400 mg dnevno u dve doze, odnosno 3 - 5mg/kg telesne težine. Ciklosporin treba da se uzima svaki dan u isto vreme, sa hranom ili između obroka.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koji su neželjeni efekti?",
-      "nivo": "3",
-      "id": "koji-su-nezeljeni-efekti-2-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Tokom terapije mogu se ispoljiti glavobolja, povišen krvni pritisak, pojačan rast kose, oštećenje bubrega, uvećanje desni, gubitak apetita, mučnina, povraćanje.</p>\n<p>Ukoliko započinjete lečenje potrebno je da obavestite doktora da li imate bolesti bubrega, jetre, aktivnu infekciju ili povišen krvni pritisak. Uzimanje ovog leka čini da ste u većem riziku od različitih infekcija i od karcinoma.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Ko ne bi trebalo da uzima ovaj lek?",
-      "nivo": "3",
-      "id": "ko-ne-bi-trebalo-da-uzima-ovaj-lek-2-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Ciklosporin se ne sme uzimati sa grejpfrutom. Terapijska primena Ciklosporina A zahteva stalnu kontrolu lekara i redovne kontrole analiza krvi kako bi se na vreme uočila eventualna pojava neželjenih efekata.</p>"
+      "sadrzaj": "<p>Ciklosporin A je imunosupresivni lek, koji je prvi put primenjen za sprečavanje odbacivanja presađenih organa kod bolesnika koji su bili podvrgnuti ovakvim operacijama. Ovaj lek je moćan inhibitor leukocita koji igraju glavnu ulogu u nastanku imunološkog odgovora.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Ciklosporin A (Neoral®)</span></summary><h3 id=\"kako-se-primenjuje-2\">Kako se primenjuje?</h3><p>Lek je dostupan u obliku sirupa i pilula. Njegovo ime na tržištu je Neoral. Obično se uzima u dozi od 100 do 400 mg dnevno u dve doze, odnosno 3 - 5mg/kg telesne težine. Ciklosporin treba da se uzima svaki dan u isto vreme, sa hranom ili između obroka.</p><h3 id=\"koji-su-nezeljeni-efekti-2-2-2\">Koji su neželjeni efekti?</h3><p>Tokom terapije mogu se ispoljiti glavobolja, povišen krvni pritisak, pojačan rast kose, oštećenje bubrega, uvećanje desni, gubitak apetita, mučnina, povraćanje.</p><p>Ukoliko započinjete lečenje potrebno je da obavestite doktora da li imate bolesti bubrega, jetre, aktivnu infekciju ili povišen krvni pritisak. Uzimanje ovog leka čini da ste u većem riziku od različitih infekcija i od karcinoma.</p><h3 id=\"ko-ne-bi-trebalo-da-uzima-ovaj-lek-2-2-2\">Ko ne bi trebalo da uzima ovaj lek?</h3><p>Ciklosporin se ne sme uzimati sa grejpfrutom. Terapijska primena Ciklosporina A zahteva stalnu kontrolu lekara i redovne kontrole analiza krvi kako bi se na vreme uočila eventualna pojava neželjenih efekata.</p></details>"
     },
     {
       "_block": "naslov",
@@ -265,47 +95,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Sulfasalazin (SSZ) je dobijen kombinacijom anti-bakterijskog i anti-zapaljenskog leka. Prvi put je primenjen pre mnogo godina kada se smatralo da je reumatoidni artritis bolest izazvana infekcijom. Iako je utvrđeno da ovo nije tačno, sulfasalazin se i dalje koristi za lečenje nekih oblika artritisa kao i u bolestima koje se odlikuju hroničnim zapaljenjem creva. Koristi se u lečenju reumatoidnog artritisa, reaktivnog artritisa, ankilozirajućeg spondilitisa i psorijaznog artritisa.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Kako se primenjuje?",
-      "nivo": "3",
-      "id": "kako-se-primenjuje-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Sulfasalazin se čuva na mračnom i hladnom mestu, ne sme biti izložen suncu niti toploti. Sulfasalazin se uzima na usta. Najčešće se uzima 2 do 4 puta dnevno. Važno je da se sulfasalazin uzima u jednako podeljenim dozama, nakon obroka tokom 24 h. Najveći broj pacijenata reaguje na doze 2-3 grama dnevno.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koliko vremena treba leku da deluje?",
-      "nivo": "3",
-      "id": "koliko-vremena-treba-leku-da-deluje-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Sulfasalazin započinje svoje dejstvo 3 meseca nakon započinjanja terapije. Možete imati nelagodnost u stomaku kada započnete sa upotrebom leka, zato se počinje sa malim dozama koje se postepeno povećavaju. On se može uzimati sa drugim lekovima koji se koriste u lečenju RA. Neke studije su pokazale da se folna kiselina i kardiološki lek-digoksin ne apsorbuju ukoliko se uzimaju sa SSZ. Ukoliko preskočite dozu, uzimite je što pre. Ukoliko se bliži vreme za sledeću dozu po rasporedu ne uzimajte propuštenu dozu nego nastavite uzimanje leka po shemi.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Ko ne bi trebalo da uzima ovaj lek?",
-      "nivo": "3",
-      "id": "ko-ne-bi-trebalo-da-uzima-ovaj-lek-2-2-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Deca mlađa od 2 godine života. Žene koje planiraju trudnoću moraju konsultovati svog lekara. Dojilje ne bi trebalo da uzimaju lek jer je njegovo prisustvo registrovano u majčinom mleku. Tokom terapije sulfasalazinom izbegavajte izlaganje suncu. Nemojte uzimati SSZ ukoliko ste alergični na druge lekove iz grupe sulfa-preparata kao što su sulfonamidski antibiotici - Sulfametoksazol, Sulfametizol, Sulfisoksazol i ukoliko ste alergični na aspirin.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koji su neželjeni efekti?",
-      "nivo": "3",
-      "id": "koji-su-nezeljeni-efekti-2-2-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Neželjeni efekti primene ovog leka nisu retki, pa je neophodna periodična kontrola bolesnika i analiza krvi. Najčešći neželjeni efekti su želudačno-crevne tegobe (loš apetit, mučnina, povraćanje, proliv) alergijske promene sa pojavom ospe po koži, toksični efekti na jetru (povišena aktivnost transaminaza), smanjenje broja krvnih ćelija-leukopenija, anemija, smanjeno stvaranje imunoglobulina. Potrebno je da tokom uzimanja sulfasalazina uzimate dosta tečnosti radi prevencije kalkuloze bubrega.</p>"
+      "sadrzaj": "<p>Sulfasalazin (SSZ) je dobijen kombinacijom anti-bakterijskog i anti-zapaljenskog leka. Prvi put je primenjen pre mnogo godina kada se smatralo da je reumatoidni artritis bolest izazvana infekcijom. Iako je utvrđeno da ovo nije tačno, sulfasalazin se i dalje koristi za lečenje nekih oblika artritisa kao i u bolestima koje se odlikuju hroničnim zapaljenjem creva. Koristi se u lečenju reumatoidnog artritisa, reaktivnog artritisa, ankilozirajućeg spondilitisa i psorijaznog artritisa.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Sulfasalazin (Salazopyrin®)</span></summary><h3 id=\"kako-se-primenjuje-2-2\">Kako se primenjuje?</h3><p>Sulfasalazin se čuva na mračnom i hladnom mestu, ne sme biti izložen suncu niti toploti. Sulfasalazin se uzima na usta. Najčešće se uzima 2 do 4 puta dnevno. Važno je da se sulfasalazin uzima u jednako podeljenim dozama, nakon obroka tokom 24 h. Najveći broj pacijenata reaguje na doze 2-3 grama dnevno.</p><h3 id=\"koliko-vremena-treba-leku-da-deluje-2-2\">Koliko vremena treba leku da deluje?</h3><p>Sulfasalazin započinje svoje dejstvo 3 meseca nakon započinjanja terapije. Možete imati nelagodnost u stomaku kada započnete sa upotrebom leka, zato se počinje sa malim dozama koje se postepeno povećavaju. On se može uzimati sa drugim lekovima koji se koriste u lečenju RA. Neke studije su pokazale da se folna kiselina i kardiološki lek-digoksin ne apsorbuju ukoliko se uzimaju sa SSZ. Ukoliko preskočite dozu, uzimite je što pre. Ukoliko se bliži vreme za sledeću dozu po rasporedu ne uzimajte propuštenu dozu nego nastavite uzimanje leka po shemi.</p><h3 id=\"ko-ne-bi-trebalo-da-uzima-ovaj-lek-2-2-2-2\">Ko ne bi trebalo da uzima ovaj lek?</h3><p>Deca mlađa od 2 godine života. Žene koje planiraju trudnoću moraju konsultovati svog lekara. Dojilje ne bi trebalo da uzimaju lek jer je njegovo prisustvo registrovano u majčinom mleku. Tokom terapije sulfasalazinom izbegavajte izlaganje suncu. Nemojte uzimati SSZ ukoliko ste alergični na druge lekove iz grupe sulfa-preparata kao što su sulfonamidski antibiotici - Sulfametoksazol, Sulfametizol, Sulfisoksazol i ukoliko ste alergični na aspirin.</p><h3 id=\"koji-su-nezeljeni-efekti-2-2-2-2\">Koji su neželjeni efekti?</h3><p>Neželjeni efekti primene ovog leka nisu retki, pa je neophodna periodična kontrola bolesnika i analiza krvi. Najčešći neželjeni efekti su želudačno-crevne tegobe (loš apetit, mučnina, povraćanje, proliv) alergijske promene sa pojavom ospe po koži, toksični efekti na jetru (povišena aktivnost transaminaza), smanjenje broja krvnih ćelija-leukopenija, anemija, smanjeno stvaranje imunoglobulina. Potrebno je da tokom uzimanja sulfasalazina uzimate dosta tečnosti radi prevencije kalkuloze bubrega.</p></details>"
     },
     {
       "_block": "naslov",
@@ -316,27 +106,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Zlato se ranije koristilo u lečenju reumatoidnog artritisa, a danas se primenjuje sporadično.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Kako se primenjuje?",
-      "nivo": "3",
-      "id": "kako-se-primenjuje-2-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Uzimanjem tableta i putem injekcija. Oralno zlato se uzima obično u dozi od 6 mg dnevno podeljeno u dve doze. Trebalo bi da se uzima u slučaju bolova u trbuhu sa hranom. Putem injekcija terapija zlatom se otpočinje u dozi od 10 mg u prvoj nedelji, potom se doza poveća na 25 mg u drugoj nedelji i zatim se nastavlja 50 mg jednom nedeljno. Posle postizanja efekta doza se može i prorediti.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koji su neželjeni efekti?",
-      "nivo": "3",
-      "id": "koji-su-nezeljeni-efekti-2-2-2-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Oralno zlato može da izazove proliv, smanjen broj krvnih ćelija, metalni ukus u ustima, afte u ustima, proteine u urinu i pojavu promena na koži koje su praćene svrabom. Kada počinjete sa ovim lekom potrebno je da svog lekara obavestite da li je bilo preosetljivosti na zlato ranije, da li je ranije bilo inflamatornih bolesti creva, bolesti bubrega ili jetre. Ovaj lek može dovesti do fotosenzitivnosti, zato treba izbegavati direktnu izloženost suncu. Najčešći neželjeni efekti primena injekcija zlata su iritacija i suvoća usta i jezika, upala desni, metalni ukus u ustima, alergijske kožne promene.</p>"
+      "sadrzaj": "<p>Zlato se ranije koristilo u lečenju reumatoidnog artritisa, a danas se primenjuje sporadično.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Zlato (Ridaura® oralno, Solganal® i Myochrysine® injekcije)</span></summary><h3 id=\"kako-se-primenjuje-2-2-2\">Kako se primenjuje?</h3><p>Uzimanjem tableta i putem injekcija. Oralno zlato se uzima obično u dozi od 6 mg dnevno podeljeno u dve doze. Trebalo bi da se uzima u slučaju bolova u trbuhu sa hranom. Putem injekcija terapija zlatom se otpočinje u dozi od 10 mg u prvoj nedelji, potom se doza poveća na 25 mg u drugoj nedelji i zatim se nastavlja 50 mg jednom nedeljno. Posle postizanja efekta doza se može i prorediti.</p><h3 id=\"koji-su-nezeljeni-efekti-2-2-2-2-2\">Koji su neželjeni efekti?</h3><p>Oralno zlato može da izazove proliv, smanjen broj krvnih ćelija, metalni ukus u ustima, afte u ustima, proteine u urinu i pojavu promena na koži koje su praćene svrabom. Kada počinjete sa ovim lekom potrebno je da svog lekara obavestite da li je bilo preosetljivosti na zlato ranije, da li je ranije bilo inflamatornih bolesti creva, bolesti bubrega ili jetre. Ovaj lek može dovesti do fotosenzitivnosti, zato treba izbegavati direktnu izloženost suncu. Najčešći neželjeni efekti primena injekcija zlata su iritacija i suvoća usta i jezika, upala desni, metalni ukus u ustima, alergijske kožne promene.</p></details>"
     },
     {
       "_block": "naslov",
@@ -347,27 +117,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Azatioprin je lek koji smanjuje imunski odgovor organizma. On deluje tako što utiče na stvaranje dezoksiribonukleinske kiseline - DNK (belančevina u jedru), suprimirajući deobu ćelija u organizmu. Inhibicija (kočenje) imunoloških funkcija postiže se ovim lekom tako što što on onemogućava sazrevanje jedne vrste belih krvnih ćelija (limfocita).</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Kako se primenjuje?",
-      "nivo": "3",
-      "id": "kako-se-primenjuje-2-2-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Lek se uzima na usta. Iako se podnosi bolje od ciklofosfamida može imati neželjene efekte zbog čega je neophodna stalna kontrola bolesnika.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koji su neželjeni efekti?",
-      "nivo": "3",
-      "id": "koji-su-nezeljeni-efekti-2-2-2-2-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Vrlo su retki toksični efekti na sistem za varenje (pojava ulceracija u ustima, mučnina, povraćanje, proliv, bol u gornjem delu stomaka). Može da se pojavi toksično delovanje na jetru, ali i ovo je retko. Smanjenje broja belih krvnih zrnaca (leukopenija) može da se javi, ali je zavisno od doze. Nešto ređe sreće se smanjenje broja crvenih krvnih zrnaca i krvnih pločica. Dugotrajno uzimanje azatioprina može teorijski da bude udruženo sa pojavom povećanog rizika oboljevanja od malignih bolesti, ali do sada ne postoje pouzdani dokazi da je to tačno. Kao i kod drugih lekova koji smanjuju imunološki odgovor, terapija ovim lekom povećava sklonost infekcijama, tako da je infekcija herpes zoster virusom posebno česta pojava kod bolesnika koji koriste azatioprin.</p>"
+      "sadrzaj": "<p>Azatioprin je lek koji smanjuje imunski odgovor organizma. On deluje tako što utiče na stvaranje dezoksiribonukleinske kiseline - DNK (belančevina u jedru), suprimirajući deobu ćelija u organizmu. Inhibicija (kočenje) imunoloških funkcija postiže se ovim lekom tako što što on onemogućava sazrevanje jedne vrste belih krvnih ćelija (limfocita).</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Azatioprin (Imuran®)</span></summary><h3 id=\"kako-se-primenjuje-2-2-2-2\">Kako se primenjuje?</h3><p>Lek se uzima na usta. Iako se podnosi bolje od ciklofosfamida može imati neželjene efekte zbog čega je neophodna stalna kontrola bolesnika.</p><h3 id=\"koji-su-nezeljeni-efekti-2-2-2-2-2-2\">Koji su neželjeni efekti?</h3><p>Vrlo su retki toksični efekti na sistem za varenje (pojava ulceracija u ustima, mučnina, povraćanje, proliv, bol u gornjem delu stomaka). Može da se pojavi toksično delovanje na jetru, ali i ovo je retko. Smanjenje broja belih krvnih zrnaca (leukopenija) može da se javi, ali je zavisno od doze. Nešto ređe sreće se smanjenje broja crvenih krvnih zrnaca i krvnih pločica. Dugotrajno uzimanje azatioprina može teorijski da bude udruženo sa pojavom povećanog rizika oboljevanja od malignih bolesti, ali do sada ne postoje pouzdani dokazi da je to tačno. Kao i kod drugih lekova koji smanjuju imunološki odgovor, terapija ovim lekom povećava sklonost infekcijama, tako da je infekcija herpes zoster virusom posebno česta pojava kod bolesnika koji koriste azatioprin.</p></details>"
     },
     {
       "_block": "naslov",
@@ -378,27 +128,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Ciklofosfamid je imunosupresivni lek koji potiskuje imunski odgovor i stišava zapaljenje. Deluje tako što utiče na proces umnožavanja ćelija, onemogućavajući sintezu DNK. Na njegovo dejstvo posebno su osetljive krvne ćelije, ćelije kose i sistema za varenje koje se stalno aktivno dele (ćelije kojima stalno treba nova količina DNK za deobu). Bele krvne ćelije koje se zovu limfociti najviše su pod uticajem ciklofosfamida, pa se efekat delovanja ovog leka na imunitet ogleda u smanjenju broja i funkcije ovih ćelija. Ciklofosfamid se koristi za lečenje nekoliko vrsta karcinoma.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Kako se primenjuje?",
-      "nivo": "3",
-      "id": "kako-se-primenjuje-2-2-2-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Za reumatične bolesti primenjuje se najčešće u intravenskim infuzijama (bolusima) jednom mesečno u periodu od 6 meseci a zatim jednom u tromesečnim intervalima ukupno 2 godine. Na taj način umanjuje se učestalost neželjenih efekata i komplikacija terapije u lečenju reumatidnog artritisa. Ovaj lek primenjuje se u najtežim oblicima bolesti, kada su prisutni znaci sistemskog vaskulitisa.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koji su neželjeni efekti?",
-      "nivo": "3",
-      "id": "koji-su-nezeljeni-efekti-2-2-2-2-2-2-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Ciklofosfamid je lek koji značajno umanjuje imunski odgovor i ima neželjenih efekata koji zahtevaju periodično praćenje laboratorijski analiza krvi i urina. Najčešći neželjeni efekti su mučnina i povraćanje, kao i privremeni gubitak kose.</p>\n<p>Izrazito smanjenje broja belih krvnih ćelija i trombocita može zahtevati smanjenje doze leka ili njegovo privremeno isključivanje iz terapije. Mogu da se pojave poremećaji mokraćne bešike (sa pojavom krvi u urinu) ali mnogo češće ukoliko se lek uzima na usta, nego ukoliko se daje intravenski. Da bi se izbegla ova komplikacija neophodno je da bolesnik unosi velike količine tečnosti. Uzimanje ove terapije u dugom vremenskom periodu može dovesti do poremećaja plodnosti i povećati mogućnost pojave tumorskih procesa. Ova dva neželjena efekta direktno zavise od ukupne kumulativne doze leka koju je bolesnik dobio tokom godina.</p>\n<p>Ciklofosfamid značajno povećava rizik za pojavu infekcija, posebno ukoliko se daje u kombinaciji sa drugim lekovima koji utiču na imunitet kao što su kortikosteroidi.</p>"
+      "sadrzaj": "<p>Ciklofosfamid je imunosupresivni lek koji potiskuje imunski odgovor i stišava zapaljenje. Deluje tako što utiče na proces umnožavanja ćelija, onemogućavajući sintezu DNK. Na njegovo dejstvo posebno su osetljive krvne ćelije, ćelije kose i sistema za varenje koje se stalno aktivno dele (ćelije kojima stalno treba nova količina DNK za deobu). Bele krvne ćelije koje se zovu limfociti najviše su pod uticajem ciklofosfamida, pa se efekat delovanja ovog leka na imunitet ogleda u smanjenju broja i funkcije ovih ćelija. Ciklofosfamid se koristi za lečenje nekoliko vrsta karcinoma.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Ciklofosfamid (Endoksan®, Cytoxan®)</span></summary><h3 id=\"kako-se-primenjuje-2-2-2-2-2\">Kako se primenjuje?</h3><p>Za reumatične bolesti primenjuje se najčešće u intravenskim infuzijama (bolusima) jednom mesečno u periodu od 6 meseci a zatim jednom u tromesečnim intervalima ukupno 2 godine. Na taj način umanjuje se učestalost neželjenih efekata i komplikacija terapije u lečenju reumatidnog artritisa. Ovaj lek primenjuje se u najtežim oblicima bolesti, kada su prisutni znaci sistemskog vaskulitisa.</p><h3 id=\"koji-su-nezeljeni-efekti-2-2-2-2-2-2-2\">Koji su neželjeni efekti?</h3><p>Ciklofosfamid je lek koji značajno umanjuje imunski odgovor i ima neželjenih efekata koji zahtevaju periodično praćenje laboratorijski analiza krvi i urina. Najčešći neželjeni efekti su mučnina i povraćanje, kao i privremeni gubitak kose.</p><p>Izrazito smanjenje broja belih krvnih ćelija i trombocita može zahtevati smanjenje doze leka ili njegovo privremeno isključivanje iz terapije. Mogu da se pojave poremećaji mokraćne bešike (sa pojavom krvi u urinu) ali mnogo češće ukoliko se lek uzima na usta, nego ukoliko se daje intravenski. Da bi se izbegla ova komplikacija neophodno je da bolesnik unosi velike količine tečnosti. Uzimanje ove terapije u dugom vremenskom periodu može dovesti do poremećaja plodnosti i povećati mogućnost pojave tumorskih procesa. Ova dva neželjena efekta direktno zavise od ukupne kumulativne doze leka koju je bolesnik dobio tokom godina.</p><p>Ciklofosfamid značajno povećava rizik za pojavu infekcija, posebno ukoliko se daje u kombinaciji sa drugim lekovima koji utiču na imunitet kao što su kortikosteroidi.</p></details>"
     }
   ],
   "bocno": [

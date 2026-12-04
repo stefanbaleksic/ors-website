@@ -18,7 +18,7 @@
   "blokovi": [
     {
       "_block": "html",
-      "kod": "<div class=\"napomena\"><p>Tekst je priređen iz slajdova predavanja. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:files/Jagoda%20Jorga%20-%20Ishrana%20i%20artritis.pdf}}\">preuzmite PDF</a>.</p></div>"
+      "kod": "<div class=\"napomena\"><p>Tekst je priređen iz slajdova predavanja. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"{{ORS-FAJL:files/Jagoda%20Jorga%20-%20Ishrana%20i%20artritis.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
     },
     {
       "_block": "naslov",
@@ -40,7 +40,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Prema preporukama Medicinskog saveta Nacionalne fondacije za psorijazu (SAD):</p>\n<ul>\n<li><strong>Da li je dijeta bez glutena korisna kod psorijaze?</strong> Kod osoba koje NEMAJU glutensku enteropatiju: ne. Kod ljudi koji imaju potvrđenu celijakiju: da.</li>\n<li><strong>Dijete za mršavljenje i psorijaza?</strong> Kod osoba koje imaju višak kilograma ili gojaznost, hipokalorijske dijete uz postojeću terapiju lekovima značajno doprinose boljem toku bolesti.</li>\n<li><strong>Da li ijedan suplement pomaže kod psorijaznog artritisa?</strong> Suplementi ribljeg ulja: ne. Suplementacija vitaminom D kod osoba sa normalnom koncentracijom u serumu: ne, ali je preporuka da se proba sa 0,5 μg alfa-vitamina D ili 0,5–2,0 μg kalcitriola dnevno uz standardnu terapiju lekovima. Selen: ne. Vitamin B12: ne. Multivitamini: nema dovoljno podataka za generalizovanu preporuku.</li>\n<li><strong>Specijalna hrana, tip ishrane ili pojedinačni nutrijenti?</strong> Mediteranska ishrana: dokazi o pozitivnim efektima su slabi, ali ne može da škodi. Drugi posebni tipovi ishrane: ne.</li>\n</ul>"
+      "sadrzaj": "<p>Prema preporukama Medicinskog saveta Nacionalne fondacije za psorijazu (SAD):</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Preporuke za osobe sa psorijazom i psorijaznim artritisom</span></summary><ul>\n<li><strong>Da li je dijeta bez glutena korisna kod psorijaze?</strong> Kod osoba koje NEMAJU glutensku enteropatiju: ne. Kod ljudi koji imaju potvrđenu celijakiju: da.</li>\n<li><strong>Dijete za mršavljenje i psorijaza?</strong> Kod osoba koje imaju višak kilograma ili gojaznost, hipokalorijske dijete uz postojeću terapiju lekovima značajno doprinose boljem toku bolesti.</li>\n<li><strong>Da li ijedan suplement pomaže kod psorijaznog artritisa?</strong> Suplementi ribljeg ulja: ne. Suplementacija vitaminom D kod osoba sa normalnom koncentracijom u serumu: ne, ali je preporuka da se proba sa 0,5 μg alfa-vitamina D ili 0,5–2,0 μg kalcitriola dnevno uz standardnu terapiju lekovima. Selen: ne. Vitamin B12: ne. Multivitamini: nema dovoljno podataka za generalizovanu preporuku.</li>\n<li><strong>Specijalna hrana, tip ishrane ili pojedinačni nutrijenti?</strong> Mediteranska ishrana: dokazi o pozitivnim efektima su slabi, ali ne može da škodi. Drugi posebni tipovi ishrane: ne.</li>\n</ul></details>"
     },
     {
       "_block": "naslov",
@@ -51,7 +51,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Velika studija je pratila uticaj ishrane na pojavu hroničnih upalnih oboljenja, posebno zapaljenske bolesti creva, psorijaze, reumatoidnog artritisa, psorijaznog artritisa i multiple skleroze. Praćeno je 56.468 osoba starosti 50–64 godine, u proseku 22,2 godine; 1.758 osoba je razvilo bar jednu od praćenih bolesti.</p>\n<p>Zaključak: veći unos vlakana i/ili manji unos crvenog mesa nema uticaj na pojavu navedenih oboljenja.</p>"
+      "sadrzaj": "<p>Velika studija je pratila uticaj ishrane na pojavu hroničnih upalnih oboljenja, posebno zapaljenske bolesti creva, psorijaze, reumatoidnog artritisa, psorijaznog artritisa i multiple skleroze. Praćeno je 56.468 osoba starosti 50–64 godine, u proseku 22,2 godine; 1.758 osoba je razvilo bar jednu od praćenih bolesti.</p><p>Zaključak: veći unos vlakana i/ili manji unos crvenog mesa nema uticaj na pojavu navedenih oboljenja.</p>"
     },
     {
       "_block": "naslov",
@@ -62,7 +62,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Jedite raznovrsnu hranu sa izobiljem povrća i integralnih žitarica.</li>\n<li>Jedite svakodnevno 700 g i više raznovrsnog povrća i voća.</li>\n<li>Birajte proizvode od integralnih žitarica mnogo češće nego rafinisane.</li>\n<li>Ograničite unos crvenih mesa, posebno onih masnijih: na 700–750 g nedeljno.</li>\n<li>Mesne prerađevine najbolje ne koristiti, a generalno ne više od 50 g dnevno.</li>\n<li>Održavajte stalnu težinu tokom odraslog doba. Ako ste gojazni, podvrgnite se dijeti za mršavljenje pod kontrolom stručnjaka.</li>\n<li>Ograničite ili potpuno izbacite unos alkohola.</li>\n<li>Jedite zdravstveno bezbednu hranu.</li>\n</ul>"
+      "sadrzaj": "<figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ishrana-artritis-1.webp\" alt=\"Šema uravnoteženog unosa namirnica iz svih grupa: povrće, voće, žitarice celog zrna, proteinske namirnice i mleko i mlečni proizvodi\" width=\"900\" height=\"782\" loading=\"lazy\" decoding=\"async\"><figcaption>Uravnotežen unos namirnica iz svih grupa.</figcaption></figure><ul>\n<li>Jedite raznovrsnu hranu sa izobiljem povrća i integralnih žitarica.</li>\n<li>Jedite svakodnevno 700 g i više raznovrsnog povrća i voća.</li>\n<li>Birajte proizvode od integralnih žitarica mnogo češće nego rafinisane.</li>\n<li>Ograničite unos crvenih mesa, posebno onih masnijih: na 700–750 g nedeljno.</li>\n<li>Mesne prerađevine najbolje ne koristiti, a generalno ne više od 50 g dnevno.</li>\n<li>Održavajte stalnu težinu tokom odraslog doba. Ako ste gojazni, podvrgnite se dijeti za mršavljenje pod kontrolom stručnjaka.</li>\n<li>Ograničite ili potpuno izbacite unos alkohola.</li>\n<li>Jedite zdravstveno bezbednu hranu.</li>\n</ul>"
     },
     {
       "_block": "naslov",
@@ -84,7 +84,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Preporuke kažu: ishrana bogata integralnim žitaricama, povrćem, voćem i mahunarkama; ograničite unos brze, fabrički prerađene hrane sa puno masti, skroba i šećera; ograničite unos crvenih mesa, a posebno prerađevina.</p>\n<p>Kako ih ljudi često prevode po svojoj potrebi:</p>\n<ul>\n<li>„Jedite vegetarijanski.“ Nijedan tip veganske ni vegetarijanske ishrane nema dokazanu prednost.</li>\n<li>„Bez hleba“ ili „hleb bez kvasca“: apsolutno netačno, hleb je izvor vlakana bitnih za mikrobiotu.</li>\n<li>„Bez mesa“: netačno. Unos crvenog mesa ograničite na najviše 750 g nedeljno, a prerađevine najbolje ne unosite.</li>\n</ul>\n<p>Proverite na deklaraciji da li je hleb zaista integralni: prvi sastojak treba da bude integralno brašno.</p>"
+      "sadrzaj": "<p>Preporuke kažu: ishrana bogata integralnim žitaricama, povrćem, voćem i mahunarkama; ograničite unos brze, fabrički prerađene hrane sa puno masti, skroba i šećera; ograničite unos crvenih mesa, a posebno prerađevina.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Česte pogrešne interpretacije preporuka</span></summary><p>Kako ih ljudi često prevode po svojoj potrebi:</p><ul>\n<li>„Jedite vegetarijanski.“ Nijedan tip veganske ni vegetarijanske ishrane nema dokazanu prednost.</li>\n<li>„Bez hleba“ ili „hleb bez kvasca“: apsolutno netačno, hleb je izvor vlakana bitnih za mikrobiotu.</li>\n<li>„Bez mesa“: netačno. Unos crvenog mesa ograničite na najviše 750 g nedeljno, a prerađevine najbolje ne unosite.</li>\n</ul><p>Proverite na deklaraciji da li je hleb zaista integralni: prvi sastojak treba da bude integralno brašno.</p></details>"
     },
     {
       "_block": "naslov",
@@ -95,7 +95,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Svetska zdravstvena organizacija preporučuje da slobodni šećeri čine najviše 10% ukupnog energetskog unosa:</p>\n<ul>\n<li>za muškarce prosečnih potreba (2800 kalorija): 18 kašičica, najviše 72 grama dnevno;</li>\n<li>za žene prosečnih potreba (1900 kalorija): 12 kašičica, najviše 48 grama dnevno.</li>\n</ul>\n<p>Engleske preporuke su još strože: 5% ukupnog energetskog unosa (36 grama za 2800, odnosno 24 grama za 1900 kalorija dnevno).</p>\n<ul>\n<li>Sveže ceđeni sokovi su izvor slobodnih šećera i računaju se u kvotu od 10%. Čaša ceđenog soka ima oko 7 kašičica, oko 30 grama slobodnog šećera.</li>\n<li>100 grama čokolade ima 7 kašičica, oko 30 grama dodatih šećera.</li>\n<li>Dodati šećer (beli, žuti, braon, dekstroza): nema dobrog i lošeg, samo je pitanje količine.</li>\n</ul>"
+      "sadrzaj": "<p>Svetska zdravstvena organizacija preporučuje da slobodni šećeri čine najviše 10% ukupnog energetskog unosa:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Ograničite unos slobodnih šećera</span></summary><ul>\n<li>za muškarce prosečnih potreba (2800 kalorija): 18 kašičica, najviše 72 grama dnevno;</li>\n<li>za žene prosečnih potreba (1900 kalorija): 12 kašičica, najviše 48 grama dnevno.</li>\n</ul><p>Engleske preporuke su još strože: 5% ukupnog energetskog unosa (36 grama za 2800, odnosno 24 grama za 1900 kalorija dnevno).</p><ul>\n<li>Sveže ceđeni sokovi su izvor slobodnih šećera i računaju se u kvotu od 10%. Čaša ceđenog soka ima oko 7 kašičica, oko 30 grama slobodnog šećera.</li>\n<li>100 grama čokolade ima 7 kašičica, oko 30 grama dodatih šećera.</li>\n<li>Dodati šećer (beli, žuti, braon, dekstroza): nema dobrog i lošeg, samo je pitanje količine.</li>\n</ul></details>"
     },
     {
       "_block": "naslov",
@@ -106,7 +106,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Svaki gram masti ili ulja daje 9 kcal, bez obzira na to da li je iz svinjske masti, maslinovog ulja ili badema.</p>\n<ul>\n<li>Ograničite unos zasićenih masti na manje od 10% ukupnog energetskog unosa.</li>\n<li>Trans masti: manje od 2 g dnevno, a najbolje nikako.</li>\n</ul>\n<p>Primer: 100 grama keksa ima 444 kalorije, 20 grama šećera i 12 grama masti (nepoznato koliko trans masti), dok 100 grama svinjskog filea ima 123 kalorije, bez šećera, i 4,2 grama masti, od čega 1,5 grama zasićenih i bez trans masti.</p>"
+      "sadrzaj": "<p>Svaki gram masti ili ulja daje 9 kcal, bez obzira na to da li je iz svinjske masti, maslinovog ulja ili badema.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Dobre i loše masti</span></summary><ul>\n<li>Ograničite unos zasićenih masti na manje od 10% ukupnog energetskog unosa.</li>\n<li>Trans masti: manje od 2 g dnevno, a najbolje nikako.</li>\n</ul><p>Primer: 100 grama keksa ima 444 kalorije, 20 grama šećera i 12 grama masti (nepoznato koliko trans masti), dok 100 grama svinjskog filea ima 123 kalorije, bez šećera, i 4,2 grama masti, od čega 1,5 grama zasićenih i bez trans masti.</p></details>"
     },
     {
       "_block": "naslov",
@@ -127,54 +127,8 @@
       "u_sadrzaju": "Vitamin D i kalcijum"
     },
     {
-      "_block": "naslov",
-      "tekst": "Kada uzimati vitamin D?",
-      "nivo": "3",
-      "id": "kada-uzimati-vitamin-d"
-    },
-    {
       "_block": "tekst",
-      "sadrzaj": "<p>Kada je utvrđen deficit. U serumu uvek treba meriti nivo 25-hidroksivitamina D [25(OH)D] odgovarajućim testovima, a ne 1,25-dihidroksivitamin D. Razlike među laboratorijama su velike.</p>\n<ul>\n<li>Deficit: nivo 25(OH)D ispod 50 nmol/L (20 ng/ml).</li>\n<li>Nedovoljan nivo: 52,5–72,5 nmol/L (21–29 ng/ml).</li>\n<li>Ne davati kada je nivo preko 75 nmol/L.</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Ko je pod najvećim rizikom od nedostatka?",
-      "nivo": "3",
-      "id": "ko-je-pod-najvecim-rizikom-od-nedostatka"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>Gojazne osobe (više od 80% gojaznih ima deficit)</li>\n<li>Osobe tamne kože</li>\n<li>Osobe starije od 50 godina</li>\n<li>Svi tokom zimskih meseci</li>\n<li>Osobe sa malapsorpcionim sindromom</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koliko i koji?",
-      "nivo": "3",
-      "id": "koliko-i-koji"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n<li>50.000 IJ vitamina D2 ili vitamina D3 jednom nedeljno u trajanju od 8 nedelja, do dostizanja nivoa od preko 75 nmol/L (30 ng/ml) u serumu.</li>\n<li>Doza održavanja: 1500–2000 IJ dnevno.</li>\n<li>Izbor između D2 i D3 zavisi od godina, bolesti, kalcijuma, bubrega, ali i genetike.</li>\n</ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Kalcijum prevashodno iz hrane",
-      "nivo": "3",
-      "id": "kalcijum-prevashodno-iz-hrane"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Mlečni proizvodi su idealan izvor kalcijuma, u okviru balansirane ishrane. Kalcijum treba unositi svakodnevno jer:</p>\n<ul>\n<li>se tako održava koncentracija kalcijuma u krvi, koja je mala ali strogo kontrolisana (2,15–2,55 mmol/L); ako je unos kalcijuma hranom nedovoljan, organizam povlači kalcijum iz kostiju;</li>\n<li>su kosti živi organ koji se neprekidno obnavlja: 600 do 700 mg kalcijuma deponuje se svakodnevno za obnovu kostiju.</li>\n</ul>\n<p>Ukupna količina kalcijuma u telu je 1,4 g/kg telesne mase.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Koliko kalcijuma dnevno?",
-      "nivo": "3",
-      "id": "koliko-kalcijuma-dnevno"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Preporuke (DRI za kalcijum i vitamin D, 2010):</p>\n<ul>\n<li>uzrast 9–18 godina: 1300 mg (muškarci i žene);</li>\n<li>uzrast 19–50 godina: 1000 mg (muškarci i žene);</li>\n<li>preko 50 godina: muškarci 1000 mg, žene 1200 mg.</li>\n</ul>\n<p>Gornji bezbedan unos za odrasle: 2500 mg (19–50 godina), odnosno 2000 mg (preko 50 godina).</p>"
+      "sadrzaj": "<h3 id=\"kada-uzimati-vitamin-d\">Kada uzimati vitamin D?</h3><p>Kada je utvrđen deficit. U serumu uvek treba meriti nivo 25-hidroksivitamina D [25(OH)D] odgovarajućim testovima, a ne 1,25-dihidroksivitamin D. Razlike među laboratorijama su velike.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Vitamin D i kalcijum</span></summary><ul>\n<li>Deficit: nivo 25(OH)D ispod 50 nmol/L (20 ng/ml).</li>\n<li>Nedovoljan nivo: 52,5–72,5 nmol/L (21–29 ng/ml).</li>\n<li>Ne davati kada je nivo preko 75 nmol/L.</li>\n</ul><h3 id=\"ko-je-pod-najvecim-rizikom-od-nedostatka\">Ko je pod najvećim rizikom od nedostatka?</h3><ul>\n<li>Gojazne osobe (više od 80% gojaznih ima deficit)</li>\n<li>Osobe tamne kože</li>\n<li>Osobe starije od 50 godina</li>\n<li>Svi tokom zimskih meseci</li>\n<li>Osobe sa malapsorpcionim sindromom</li>\n</ul><h3 id=\"koliko-i-koji\">Koliko i koji?</h3><ul>\n<li>50.000 IJ vitamina D2 ili vitamina D3 jednom nedeljno u trajanju od 8 nedelja, do dostizanja nivoa od preko 75 nmol/L (30 ng/ml) u serumu.</li>\n<li>Doza održavanja: 1500–2000 IJ dnevno.</li>\n<li>Izbor između D2 i D3 zavisi od godina, bolesti, kalcijuma, bubrega, ali i genetike.</li>\n</ul><h3 id=\"kalcijum-prevashodno-iz-hrane\">Kalcijum prevashodno iz hrane</h3><p>Mlečni proizvodi su idealan izvor kalcijuma, u okviru balansirane ishrane. Kalcijum treba unositi svakodnevno jer:</p><ul>\n<li>se tako održava koncentracija kalcijuma u krvi, koja je mala ali strogo kontrolisana (2,15–2,55 mmol/L); ako je unos kalcijuma hranom nedovoljan, organizam povlači kalcijum iz kostiju;</li>\n<li>su kosti živi organ koji se neprekidno obnavlja: 600 do 700 mg kalcijuma deponuje se svakodnevno za obnovu kostiju.</li>\n</ul><p>Ukupna količina kalcijuma u telu je 1,4 g/kg telesne mase.</p><h3 id=\"koliko-kalcijuma-dnevno\">Koliko kalcijuma dnevno?</h3><p>Preporuke (DRI za kalcijum i vitamin D, 2010):</p><ul>\n<li>uzrast 9–18 godina: 1300 mg (muškarci i žene);</li>\n<li>uzrast 19–50 godina: 1000 mg (muškarci i žene);</li>\n<li>preko 50 godina: muškarci 1000 mg, žene 1200 mg.</li>\n</ul><p>Gornji bezbedan unos za odrasle: 2500 mg (19–50 godina), odnosno 2000 mg (preko 50 godina).</p></details>"
     },
     {
       "_block": "naslov",

@@ -2,7 +2,7 @@
   "naslov": "Reumatoidni artritis i vežbe",
   "meni": "bolesti",
   "opis": "Tekst brošure sa vežbama za ruke, noge i trup, sedmičnim treningom i savetima za vežbanje kod reumatoidnog artritisa.",
-  "uvod": "Tekst brošure „Reumatoidni artritis“ o vežbanju, prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana. Crteži vežbi su u PDF-u.",
+  "uvod": "Tekst brošure „Reumatoidni artritis“ o vežbanju, sa fotografijama svih vežbi, prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
   "mrvice": [
     {
       "tekst": "Bolesti",
@@ -18,7 +18,7 @@
   "blokovi": [
     {
       "_block": "html",
-      "kod": "<div class=\"napomena\"><p>Autori: dr Bojana Knežević i prof. dr Dušan Stefanović. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:files/Reumatoidni-artritis-i-vezbe-1.pdf}}\">preuzmite PDF</a>.</p></div>"
+      "kod": "<div class=\"napomena\"><p>Autori: dr Bojana Knežević i prof. dr Dušan Stefanović. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"{{ORS-FAJL:files/Reumatoidni-artritis-i-vezbe-1.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
     },
     {
       "_block": "naslov",
@@ -40,7 +40,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>U osnovi, terapija se može podeliti na nefarmakološku, koja obuhvata program dozirane fizičke aktivnosti, dijetu, smanjenje stresa i dobro poznavanje sopstvene bolesti, i farmakološku, koja je bazirana na upotrebi lekova.</p>\n<p>Postoje tri različite grupe lekova koje se uobičajeno koriste u terapiji RA, najčešće istovremeno zbog međusobnog potenciranja korisnih efekata. Tu je grupa dobro poznatih nesteroidnih antiinflamatornih lekova, zatim glukokortikoidi, kao i posebna grupa lekova koji mogu da promene tok same bolesti na bolje.</p>"
+      "sadrzaj": "<p>U osnovi, terapija se može podeliti na nefarmakološku, koja obuhvata program dozirane fizičke aktivnosti, dijetu, smanjenje stresa i dobro poznavanje sopstvene bolesti, i farmakološku, koja je bazirana na upotrebi lekova.</p><p>Postoje tri različite grupe lekova koje se uobičajeno koriste u terapiji RA, najčešće istovremeno zbog međusobnog potenciranja korisnih efekata. Tu je grupa dobro poznatih nesteroidnih antiinflamatornih lekova, zatim glukokortikoidi, kao i posebna grupa lekova koji mogu da promene tok same bolesti na bolje.</p>"
     },
     {
       "_block": "naslov",
@@ -95,7 +95,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Trening čini nekoliko serija vežbi za različite zglobove i grupe mišića. Seriju vežbi čini deset puta ponovljena vežba, a između vežbi je pauza. U toku treninga potrebno je angažovati skoro sve zglobove (ramena, laktovi, ručja, šake, kukovi, kolena, stopala) i najvažnije grupe mišića (rameni pojas, opružači trupa, kukova i kolena).</p>\n<p>Trening se sastoji iz tri dela: zagrevanje, maksimalno opterećenje i opuštanje. U fazi zagrevanja rade se najjednostavnije vežbe sa malim brojem ponavljanja, uz duge i česte pauze. Potom sledi faza maksimalnog opterećenja, u kojoj se rade složene vežbe sa većim brojem ponavljanja, uz kratke i retke pauze. Ona treba da traje 15–20 minuta. Na kraju, u fazi opuštanja, rade se jednostavne vežbe sa malim brojem ponavljanja, uz duge i česte pauze koje traju koliko i vežbe.</p>"
+      "sadrzaj": "<p>Trening čini nekoliko serija vežbi za različite zglobove i grupe mišića. Seriju vežbi čini deset puta ponovljena vežba, a između vežbi je pauza. U toku treninga potrebno je angažovati skoro sve zglobove (ramena, laktovi, ručja, šake, kukovi, kolena, stopala) i najvažnije grupe mišića (rameni pojas, opružači trupa, kukova i kolena).</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Sedmični trening</span></summary><p>Trening se sastoji iz tri dela: zagrevanje, maksimalno opterećenje i opuštanje. U fazi zagrevanja rade se najjednostavnije vežbe sa malim brojem ponavljanja, uz duge i česte pauze. Potom sledi faza maksimalnog opterećenja, u kojoj se rade složene vežbe sa većim brojem ponavljanja, uz kratke i retke pauze. Ona treba da traje 15–20 minuta. Na kraju, u fazi opuštanja, rade se jednostavne vežbe sa malim brojem ponavljanja, uz duge i česte pauze koje traju koliko i vežbe.</p></details>"
     },
     {
       "_block": "naslov",
@@ -106,147 +106,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Fotografije uz svaku vežbu nalaze se u PDF brošuri.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 1",
-      "nivo": "3",
-      "id": "vezba-1"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U sedećem položaju staviti podlaktice i šake na sto. Šake podići od podloge, potom ih spustiti na nju.</p>\n<p>Povećava obim pokreta u ručnim zglobovima, elastičnost i snagu mišića koji pokreću šaku.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 2",
-      "nivo": "3",
-      "id": "vezba-2"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U sedećem položaju staviti podlaktice na sto sa dlanovima okrenutim ka stolu. Naizmenično savijati šake u jednu pa u drugu stranu, bez pomeranja podlaktica.</p>\n<p>Povećava obim pokreta, elastičnost i snagu mišića koji odvode šaku u stranu i nazad.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 3",
-      "nivo": "3",
-      "id": "vezba-3"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U sedećem položaju staviti podlakticu na sto, s tim da šaka visi preko ivice stola. Šaku podizati u vis i spuštati je nadole.</p>\n<p>Povećava obim pokreta, elastičnost i snagu mišića koji pokreću šaku nagore i nadole.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 4",
-      "nivo": "3",
-      "id": "vezba-4"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U sedećem položaju sklopiti šake tako da dlanovi budu okrenuti jedan prema drugome. Vrhove prstiju okretati od sebe i ka sebi.</p>\n<p>Povećava obim pokreta, elastičnost i snagu mišića koji pokreću podlakticu u jednu i drugu stranu.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 5",
-      "nivo": "3",
-      "id": "vezba-5"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Spojiti šake isprepletanih prstiju, sa dlanovima okrenutim ka sebi, a ruke saviti u laktovima. Ispružiti laktove i dlanove okrenuti od sebe.</p>\n<p>Povećava obim pokreta, elastičnost i snagu mišića koji pokreću podlakticu u jednu i drugu stranu.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 6",
-      "nivo": "3",
-      "id": "vezba-6"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U sedećem položaju pored stola osloniti ruku laktom na sto, sa opruženim prstima. Saviti prste prvo u obliku male pesnice, a potom u pravu pesnicu.</p>\n<p>Povećava pokretljivost, elastičnost i snagu malih mišića koji pokreću prste.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 7",
-      "nivo": "3",
-      "id": "vezba-7"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Staviti ruke na sto sa dlanovima okrenutim ka stolu. Širiti i skupljati prste bez pomeranja dlanova.</p>\n<p>Povećava pokretljivost, elastičnost i snagu malih mišića koji pokreću prste.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 8",
-      "nivo": "3",
-      "id": "vezba-8"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Ispružiti šaku. Primicati vrhove prstiju jedan po jedan na vrh palca i pritisnuti ga.</p>\n<p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću prste.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 9",
-      "nivo": "3",
-      "id": "vezba-9"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U ležećem položaju na leđima raširiti ruke u stranu pod uglom od 90 stepeni, sa dlanovima okrenutim nagore. Savijati laktove tako da šake dodirnu ramena, a potom ih vratiti u početni položaj.</p>\n<p>Povećava pokretljivost, elastičnost i snagu mišića koji savijaju podlaktice.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 10",
-      "nivo": "3",
-      "id": "vezba-10"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U ležećem položaju na leđima ispružiti ruke pored tela. Ruke podizati iznad glave, a potom ih vratiti u početni položaj.</p>\n<p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću ruku u ramenom zglobu.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 11",
-      "nivo": "3",
-      "id": "vezba-11"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U ležećem položaju na leđima raširiti ruke u stranu pod uglom od 90 stepeni. Ruke skupiti ravno ispred sebe i vratiti u početni položaj.</p>\n<p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću ruke u ramenom zglobu u stranu i nazad.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 12",
-      "nivo": "3",
-      "id": "vezba-12"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U sedećem položaju staviti ruke pored tela. Podizati ruke nagore, paralelno sa ivicom tela, i spojiti dlanove. Potom ispružiti ruke iza leđa i spojiti dlanove.</p>\n<p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću ruku u ramenom zglobu naviše i nazad.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 13",
-      "nivo": "3",
-      "id": "vezba-13"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U sedećem položaju raširiti ruke pored tela pod uglom od 90 stepeni. Podizati ruke uvis i pogledom pratiti šake.</p>\n<p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću ruku u ramenom zglobu naviše i naniže.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 14",
-      "nivo": "3",
-      "id": "vezba-14"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U sedećem položaju staviti jednu ruku u krilo, a drugu podignuti pored tela za 90 stepeni i unazad. Potom horizontalno pomerati ruku ka drugoj strani tela i pogledom pratiti šaku.</p>\n<p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću ruku u ramenom zglobu u jednu i drugu stranu u horizontalnoj ravni.</p>"
+      "sadrzaj": "<p>Fotografije uz svaku vežbu nalaze se u PDF brošuri.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Vežbe za ruke</span></summary><h3 id=\"vezba-1\">Vežba 1</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-1.webp\" alt=\"Fotografije položaja za vežbu 1\" width=\"301\" height=\"406\" loading=\"lazy\" decoding=\"async\"></figure><p>U sedećem položaju staviti podlaktice i šake na sto. Šake podići od podloge, potom ih spustiti na nju.</p><p>Povećava obim pokreta u ručnim zglobovima, elastičnost i snagu mišića koji pokreću šaku.</p><h3 id=\"vezba-2\">Vežba 2</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-2.webp\" alt=\"Fotografije položaja za vežbu 2\" width=\"312\" height=\"413\" loading=\"lazy\" decoding=\"async\"></figure><p>U sedećem položaju staviti podlaktice na sto sa dlanovima okrenutim ka stolu. Naizmenično savijati šake u jednu pa u drugu stranu, bez pomeranja podlaktica.</p><p>Povećava obim pokreta, elastičnost i snagu mišića koji odvode šaku u stranu i nazad.</p><h3 id=\"vezba-3\">Vežba 3</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-3.webp\" alt=\"Fotografije položaja za vežbu 3\" width=\"289\" height=\"405\" loading=\"lazy\" decoding=\"async\"></figure><p>U sedećem položaju staviti podlakticu na sto, s tim da šaka visi preko ivice stola. Šaku podizati u vis i spuštati je nadole.</p><p>Povećava obim pokreta, elastičnost i snagu mišića koji pokreću šaku nagore i nadole.</p><h3 id=\"vezba-4\">Vežba 4</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-4.webp\" alt=\"Fotografije položaja za vežbu 4\" width=\"300\" height=\"414\" loading=\"lazy\" decoding=\"async\"></figure><p>U sedećem položaju sklopiti šake tako da dlanovi budu okrenuti jedan prema drugome. Vrhove prstiju okretati od sebe i ka sebi.</p><p>Povećava obim pokreta, elastičnost i snagu mišića koji pokreću podlakticu u jednu i drugu stranu.</p><h3 id=\"vezba-5\">Vežba 5</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-5.webp\" alt=\"Fotografije položaja za vežbu 5\" width=\"209\" height=\"431\" loading=\"lazy\" decoding=\"async\"></figure><p>Spojiti šake isprepletanih prstiju, sa dlanovima okrenutim ka sebi, a ruke saviti u laktovima. Ispružiti laktove i dlanove okrenuti od sebe.</p><p>Povećava obim pokreta, elastičnost i snagu mišića koji pokreću podlakticu u jednu i drugu stranu.</p><h3 id=\"vezba-6\">Vežba 6</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-6.webp\" alt=\"Fotografije položaja za vežbu 6\" width=\"208\" height=\"434\" loading=\"lazy\" decoding=\"async\"></figure><p>U sedećem položaju pored stola osloniti ruku laktom na sto, sa opruženim prstima. Saviti prste prvo u obliku male pesnice, a potom u pravu pesnicu.</p><p>Povećava pokretljivost, elastičnost i snagu malih mišića koji pokreću prste.</p><h3 id=\"vezba-7\">Vežba 7</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-7.webp\" alt=\"Fotografije položaja za vežbu 7\" width=\"368\" height=\"465\" loading=\"lazy\" decoding=\"async\"></figure><p>Staviti ruke na sto sa dlanovima okrenutim ka stolu. Širiti i skupljati prste bez pomeranja dlanova.</p><p>Povećava pokretljivost, elastičnost i snagu malih mišića koji pokreću prste.</p><h3 id=\"vezba-8\">Vežba 8</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-8.webp\" alt=\"Fotografije položaja za vežbu 8\" width=\"298\" height=\"411\" loading=\"lazy\" decoding=\"async\"></figure><p>Ispružiti šaku. Primicati vrhove prstiju jedan po jedan na vrh palca i pritisnuti ga.</p><p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću prste.</p><h3 id=\"vezba-9\">Vežba 9</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-9.webp\" alt=\"Fotografije položaja za vežbu 9\" width=\"309\" height=\"411\" loading=\"lazy\" decoding=\"async\"></figure><p>U ležećem položaju na leđima raširiti ruke u stranu pod uglom od 90 stepeni, sa dlanovima okrenutim nagore. Savijati laktove tako da šake dodirnu ramena, a potom ih vratiti u početni položaj.</p><p>Povećava pokretljivost, elastičnost i snagu mišića koji savijaju podlaktice.</p><h3 id=\"vezba-10\">Vežba 10</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-10.webp\" alt=\"Fotografije položaja za vežbu 10\" width=\"279\" height=\"419\" loading=\"lazy\" decoding=\"async\"></figure><p>U ležećem položaju na leđima ispružiti ruke pored tela. Ruke podizati iznad glave, a potom ih vratiti u početni položaj.</p><p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću ruku u ramenom zglobu.</p><h3 id=\"vezba-11\">Vežba 11</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-11.webp\" alt=\"Fotografije položaja za vežbu 11\" width=\"308\" height=\"427\" loading=\"lazy\" decoding=\"async\"></figure><p>U ležećem položaju na leđima raširiti ruke u stranu pod uglom od 90 stepeni. Ruke skupiti ravno ispred sebe i vratiti u početni položaj.</p><p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću ruke u ramenom zglobu u stranu i nazad.</p><h3 id=\"vezba-12\">Vežba 12</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-12.webp\" alt=\"Fotografije položaja za vežbu 12\" width=\"306\" height=\"485\" loading=\"lazy\" decoding=\"async\"></figure><p>U sedećem položaju staviti ruke pored tela. Podizati ruke nagore, paralelno sa ivicom tela, i spojiti dlanove. Potom ispružiti ruke iza leđa i spojiti dlanove.</p><p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću ruku u ramenom zglobu naviše i nazad.</p><h3 id=\"vezba-13\">Vežba 13</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-13.webp\" alt=\"Fotografije položaja za vežbu 13\" width=\"296\" height=\"426\" loading=\"lazy\" decoding=\"async\"></figure><p>U sedećem položaju raširiti ruke pored tela pod uglom od 90 stepeni. Podizati ruke uvis i pogledom pratiti šake.</p><p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću ruku u ramenom zglobu naviše i naniže.</p><h3 id=\"vezba-14\">Vežba 14</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-14.webp\" alt=\"Fotografije položaja za vežbu 14\" width=\"308\" height=\"419\" loading=\"lazy\" decoding=\"async\"></figure><p>U sedećem položaju staviti jednu ruku u krilo, a drugu podignuti pored tela za 90 stepeni i unazad. Potom horizontalno pomerati ruku ka drugoj strani tela i pogledom pratiti šaku.</p><p>Povećava pokretljivost, elastičnost i snagu mišića koji pokreću ruku u ramenom zglobu u jednu i drugu stranu u horizontalnoj ravni.</p></details>"
     },
     {
       "_block": "naslov",
@@ -257,87 +117,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Brošura posle vežbe 14 nastavlja vežbom 19.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 19",
-      "nivo": "3",
-      "id": "vezba-19"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U sedećem položaju ispružiti noge i rotirati čitave noge u jednu pa u drugu stranu.</p>\n<p>Povećava obim pokreta rotacije u zglobu kuka i elastičnost mišića koji rotiraju nogu u kuku.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 20",
-      "nivo": "3",
-      "id": "vezba-20"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U ležećem položaju saviti noge, sa spojenim stopalima oslonjenim na podlogu. Širiti i skupljati noge bez pomeranja stopala.</p>\n<p>Povećava obim pokreta u zglobu kuka i elastičnost i snagu mišića koji primiču natkolenice.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 21",
-      "nivo": "3",
-      "id": "vezba-21"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U ležećem ili sedećem položaju povlačiti stopalo i prste ka sebi tako da se stegne butni mišić, naizmenično jednom pa drugom nogom.</p>\n<p>Jača veliki butni mišić koji opruža koleno i stabilizuje ga pri stajanju i hodanju. Kod ove vežbe navedeni položaj zadržati 2–3 sekunde u akutnoj fazi, a 5–6 sekundi u hroničnoj fazi bolesti.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 22",
-      "nivo": "3",
-      "id": "vezba-22"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U sedećem ili ležećem položaju sa ispruženim nogama naizmenično podizati jednu pa drugu nogu, sa stopalom povučenim ka sebi.</p>\n<p>Povećava snagu mišića koji podižu nogu ka trupu i elastičnost mišića koji izvode suprotan pokret. Kod ove vežbe navedeni položaj zadržati 2–3 sekunde u akutnoj, a 5–6 sekundi u hroničnoj fazi bolesti.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 23",
-      "nivo": "3",
-      "id": "vezba-23"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U sedećem ili ležećem položaju sa ispruženim nogama naizmenično pomerati jednu pa drugu nogu u stranu, sa stopalom povučenim ka sebi.</p>\n<p>Povećava snagu mišića koji odvode nogu u stranu i elastičnost mišića koji izvode suprotan pokret.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 24",
-      "nivo": "3",
-      "id": "vezba-24"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U ležećem položaju na boku saviti donju nogu u kuku i kolenu, a gornju nogu ispružiti i podizati je naviše, sa stopalom povučenim ka sebi.</p>\n<p>Povećava snagu mišića koji odvode nogu u stranu i elastičnost mišića koji izvode suprotan pokret.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 25",
-      "nivo": "3",
-      "id": "vezba-25"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U ležećem položaju na leđima ispružiti noge. Petama pritiskati podlogu i istovremeno stezati sedalne mišiće.</p>\n<p>Jača sedalne mišiće koji imaju ulogu u stajanju i hodanju. Kod ove vežbe navedeni položaj zadržati 2–3 sekunde u akutnoj, a 5–6 sekundi u hroničnoj fazi bolesti.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežba 26",
-      "nivo": "3",
-      "id": "vezba-26"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>U ležećem položaju na leđima saviti noge u kukovima i kolenima, a stopala osloniti na podlogu. Ruke staviti pored tela. Odizati karlicu i donji deo leđa od podloge.</p>\n<p>Jača mišiće trupa, karlice i natkolenica. Kod ove vežbe navedeni položaj zadržati 2–3 sekunde u akutnoj, a 5–6 sekundi u hroničnoj fazi bolesti.</p>"
+      "sadrzaj": "<p>Brošura posle vežbe 14 nastavlja vežbom 19.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Vežbe za noge i trup</span></summary><h3 id=\"vezba-19\">Vežba 19</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-19.webp\" alt=\"Fotografije položaja za vežbu 19\" width=\"307\" height=\"419\" loading=\"lazy\" decoding=\"async\"></figure><p>U sedećem položaju ispružiti noge i rotirati čitave noge u jednu pa u drugu stranu.</p><p>Povećava obim pokreta rotacije u zglobu kuka i elastičnost mišića koji rotiraju nogu u kuku.</p><h3 id=\"vezba-20\">Vežba 20</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-20.webp\" alt=\"Fotografije položaja za vežbu 20\" width=\"299\" height=\"405\" loading=\"lazy\" decoding=\"async\"></figure><p>U ležećem položaju saviti noge, sa spojenim stopalima oslonjenim na podlogu. Širiti i skupljati noge bez pomeranja stopala.</p><p>Povećava obim pokreta u zglobu kuka i elastičnost i snagu mišića koji primiču natkolenice.</p><h3 id=\"vezba-21\">Vežba 21</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-21.webp\" alt=\"Fotografije položaja za vežbu 21\" width=\"299\" height=\"407\" loading=\"lazy\" decoding=\"async\"></figure><p>U ležećem ili sedećem položaju povlačiti stopalo i prste ka sebi tako da se stegne butni mišić, naizmenično jednom pa drugom nogom.</p><p>Jača veliki butni mišić koji opruža koleno i stabilizuje ga pri stajanju i hodanju. Kod ove vežbe navedeni položaj zadržati 2–3 sekunde u akutnoj fazi, a 5–6 sekundi u hroničnoj fazi bolesti.</p><h3 id=\"vezba-22\">Vežba 22</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-22.webp\" alt=\"Fotografije položaja za vežbu 22\" width=\"309\" height=\"421\" loading=\"lazy\" decoding=\"async\"></figure><p>U sedećem ili ležećem položaju sa ispruženim nogama naizmenično podizati jednu pa drugu nogu, sa stopalom povučenim ka sebi.</p><p>Povećava snagu mišića koji podižu nogu ka trupu i elastičnost mišića koji izvode suprotan pokret. Kod ove vežbe navedeni položaj zadržati 2–3 sekunde u akutnoj, a 5–6 sekundi u hroničnoj fazi bolesti.</p><h3 id=\"vezba-23\">Vežba 23</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-23.webp\" alt=\"Fotografije položaja za vežbu 23\" width=\"297\" height=\"200\" loading=\"lazy\" decoding=\"async\"></figure><p>U sedećem ili ležećem položaju sa ispruženim nogama naizmenično pomerati jednu pa drugu nogu u stranu, sa stopalom povučenim ka sebi.</p><p>Povećava snagu mišića koji odvode nogu u stranu i elastičnost mišića koji izvode suprotan pokret.</p><h3 id=\"vezba-24\">Vežba 24</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-24.webp\" alt=\"Fotografije položaja za vežbu 24\" width=\"317\" height=\"426\" loading=\"lazy\" decoding=\"async\"></figure><p>U ležećem položaju na boku saviti donju nogu u kuku i kolenu, a gornju nogu ispružiti i podizati je naviše, sa stopalom povučenim ka sebi.</p><p>Povećava snagu mišića koji odvode nogu u stranu i elastičnost mišića koji izvode suprotan pokret.</p><h3 id=\"vezba-25\">Vežba 25</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-25.webp\" alt=\"Fotografije položaja za vežbu 25\" width=\"310\" height=\"206\" loading=\"lazy\" decoding=\"async\"></figure><p>U ležećem položaju na leđima ispružiti noge. Petama pritiskati podlogu i istovremeno stezati sedalne mišiće.</p><p>Jača sedalne mišiće koji imaju ulogu u stajanju i hodanju. Kod ove vežbe navedeni položaj zadržati 2–3 sekunde u akutnoj, a 5–6 sekundi u hroničnoj fazi bolesti.</p><h3 id=\"vezba-26\">Vežba 26</h3><figure class=\"brosura-slika\"><img src=\"{{ROOT}}static/img/brosure-tekst/vodic-ra-vezbe-vezba-26.webp\" alt=\"Fotografije položaja za vežbu 26\" width=\"299\" height=\"410\" loading=\"lazy\" decoding=\"async\"></figure><p>U ležećem položaju na leđima saviti noge u kukovima i kolenima, a stopala osloniti na podlogu. Ruke staviti pored tela. Odizati karlicu i donji deo leđa od podloge.</p><p>Jača mišiće trupa, karlice i natkolenica. Kod ove vežbe navedeni položaj zadržati 2–3 sekunde u akutnoj, a 5–6 sekundi u hroničnoj fazi bolesti.</p></details>"
     },
     {
       "_block": "naslov",
@@ -348,7 +128,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Kondicioni trening čine aerobne vežbe: hodanje, vežbe u vodi i vožnja bicikla. Aerobne vežbe poboljšavaju mišićno-skeletnu snagu, srčanu funkciju, izdržljivost i kvalitet života, koji su kod bolesnika sa RA često umanjeni. Klinička ispitivanja su pokazala da se kod bolesnika koji redovno rade aerobne vežbe otoci zglobova smanjuju za 40%.</p>\n<p>Hodanje umerenom brzinom u udobnoj obući ima višestruki dobar efekat. Vožnja bicikla poboljšava kondiciju, smanjuje telesnu težinu i štedi zglobove. Voda je idealna sredina za vežbanje. Stajanjem u vodi do ivice ramena težina tela se smanjuje za 90%, te se vežbe izvode u rasterećenom stanju, što olakšava pokretljivost zglobova, smanjuje bolove i opušta mišiće.</p>\n<p>Vrste kondicionog treninga zavise od uslova života bolesnika. Najbolje je kombinovati aerobne vežbe, i to po principu: jedan dan, jedna vrsta vežbi.</p>\n<p><strong>Preporuka:</strong> raditi aerobne vežbe najmanje 15 minuta tri puta nedeljno. U hroničnoj, mirnoj fazi RA treba vežbati najmanje pola sata dnevno tri puta nedeljno, dok je optimalno pola sata svaki dan.</p>\n<p>Preporuke:</p>\n<ul>\n<li>U aktivnoj fazi bolesti treba vežbati, s tim da su pauze u toku treninga dvostruko duže.</li>\n<li>Najmanje dva sata pre treninga ne treba jesti.</li>\n</ul>"
+      "sadrzaj": "<p>Kondicioni trening čine aerobne vežbe: hodanje, vežbe u vodi i vožnja bicikla. Aerobne vežbe poboljšavaju mišićno-skeletnu snagu, srčanu funkciju, izdržljivost i kvalitet života, koji su kod bolesnika sa RA često umanjeni. Klinička ispitivanja su pokazala da se kod bolesnika koji redovno rade aerobne vežbe otoci zglobova smanjuju za 40%.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Sedmični kondicioni trening</span></summary><p>Hodanje umerenom brzinom u udobnoj obući ima višestruki dobar efekat. Vožnja bicikla poboljšava kondiciju, smanjuje telesnu težinu i štedi zglobove. Voda je idealna sredina za vežbanje. Stajanjem u vodi do ivice ramena težina tela se smanjuje za 90%, te se vežbe izvode u rasterećenom stanju, što olakšava pokretljivost zglobova, smanjuje bolove i opušta mišiće.</p><p>Vrste kondicionog treninga zavise od uslova života bolesnika. Najbolje je kombinovati aerobne vežbe, i to po principu: jedan dan, jedna vrsta vežbi.</p><p><strong>Preporuka:</strong> raditi aerobne vežbe najmanje 15 minuta tri puta nedeljno. U hroničnoj, mirnoj fazi RA treba vežbati najmanje pola sata dnevno tri puta nedeljno, dok je optimalno pola sata svaki dan.</p><p>Preporuke:</p><ul>\n<li>U aktivnoj fazi bolesti treba vežbati, s tim da su pauze u toku treninga dvostruko duže.</li>\n<li>Najmanje dva sata pre treninga ne treba jesti.</li>\n</ul></details>"
     },
     {
       "_block": "naslov",
@@ -359,7 +139,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Prilikom vežbanja potrebno je obratiti pažnju na opšte stanje i puls.</p>\n<p>Znaci preopterećenja u toku ili neposredno posle treninga su: novonastali napor pri izvođenju pokreta, bolovi u mišićima, osećaj pritiska u glavi, površno i neujednačeno disanje, glavobolja, mučnina, vrtoglavica i drugi. U slučaju omaglice pred očima i/ili hladnog preznojavanja potrebno je odmah prekinuti vežbanje. Kasni znaci preopterećenja mogu se javiti u bilo koje doba dana i noći, i to su: gubitak apetita, umor, razdražljivost, nesanica i drugi.</p>\n<p>Jednostavan način određivanja stepena opterećenja je merenje pulsa. U toku treninga i/ili neposredno posle njega puls ne sme da bude veći od 70% vrednosti maksimalno dozvoljenog pulsa za životnu dob. To se izračunava na osnovu sledeće formule:</p>\n<p><strong>Maksimalno dozvoljen puls = 70% × (220 − godine života)</strong></p>\n<p>Na primer, ako bolesnik ima 60 godina, maksimalno dozvoljen puls je 112 u minuti (70% × (220 − 60) = 112).</p>\n<p><strong>Preporuka:</strong> u toku vežbanja redovno meriti puls i težiti da puls dostigne maksimalnu dozvoljenu vrednost, ali ne i da je prekorači!</p>"
+      "sadrzaj": "<p>Prilikom vežbanja potrebno je obratiti pažnju na opšte stanje i puls.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Znaci preopterećenja</span></summary><p>Znaci preopterećenja u toku ili neposredno posle treninga su: novonastali napor pri izvođenju pokreta, bolovi u mišićima, osećaj pritiska u glavi, površno i neujednačeno disanje, glavobolja, mučnina, vrtoglavica i drugi. U slučaju omaglice pred očima i/ili hladnog preznojavanja potrebno je odmah prekinuti vežbanje. Kasni znaci preopterećenja mogu se javiti u bilo koje doba dana i noći, i to su: gubitak apetita, umor, razdražljivost, nesanica i drugi.</p><p>Jednostavan način određivanja stepena opterećenja je merenje pulsa. U toku treninga i/ili neposredno posle njega puls ne sme da bude veći od 70% vrednosti maksimalno dozvoljenog pulsa za životnu dob. To se izračunava na osnovu sledeće formule:</p><p><strong>Maksimalno dozvoljen puls = 70% × (220 − godine života)</strong></p><p>Na primer, ako bolesnik ima 60 godina, maksimalno dozvoljen puls je 112 u minuti (70% × (220 − 60) = 112).</p><p><strong>Preporuka:</strong> u toku vežbanja redovno meriti puls i težiti da puls dostigne maksimalnu dozvoljenu vrednost, ali ne i da je prekorači!</p></details>"
     },
     {
       "_block": "naslov",
@@ -381,7 +161,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>U svakodnevnim aktivnostima važno je zaštititi zglobove. Potrebno je često menjati radni položaj, u toku rada više angažovati velike zglobove, održavati elastičnost i snagu mišića, praviti česte i kraće odmore, a po potrebi koristiti pomagala za rad ili pomoć drugog lica. Kako su u RA najviše oštećeni mali zglobovi šaka, treba izbegavati čvrst stisak šake i pokrete koji pritiskaju prste (štipanje, uvrtanje i stezanje). Ukoliko je moguće, radnje treba obavljati otvorenom šakom i opruženim prstima.</p>\n<p>Automatske radnje kao što su hodanje, ležanje i sedenje, ukoliko se nepravilno izvode, pogoršavaju opšte stanje bolesnika.</p>"
+      "sadrzaj": "<p>U svakodnevnim aktivnostima važno je zaštititi zglobove. Potrebno je često menjati radni položaj, u toku rada više angažovati velike zglobove, održavati elastičnost i snagu mišića, praviti česte i kraće odmore, a po potrebi koristiti pomagala za rad ili pomoć drugog lica. Kako su u RA najviše oštećeni mali zglobovi šaka, treba izbegavati čvrst stisak šake i pokrete koji pritiskaju prste (štipanje, uvrtanje i stezanje). Ukoliko je moguće, radnje treba obavljati otvorenom šakom i opruženim prstima.</p><p>Automatske radnje kao što su hodanje, ležanje i sedenje, ukoliko se nepravilno izvode, pogoršavaju opšte stanje bolesnika.</p>"
     },
     {
       "_block": "naslov",
@@ -418,7 +198,7 @@
       "dugme_boja": "obrub",
       "dugme_link": "{{ORS-FAJL:files/Reumatoidni-artritis-i-vezbe-1.pdf}}",
       "dugme_tekst": "Preuzmite PDF",
-      "tekst": "<p>Original sa crtežima svih vežbi.</p>"
+      "tekst": "<p>Original brošure u PDF-u.</p>"
     },
     {
       "_block": "okvir",
