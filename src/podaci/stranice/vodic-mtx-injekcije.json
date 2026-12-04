@@ -18,7 +18,7 @@
   "blokovi": [
     {
       "_block": "html",
-      "kod": "<div class=\"napomena\"><p>Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:files/MTX-parenteralna-primena.pdf}}\">preuzmite PDF</a>.</p></div>"
+      "kod": "<div class=\"napomena\"><p>Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"{{ORS-FAJL:files/MTX-parenteralna-primena.pdf}}\">preuzmite PDF</a>.</p></div>"
     },
     {
       "_block": "naslov",
@@ -29,7 +29,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Metotreksat je lek koji se nalazi na važećoj Listi lekova koji se propisuju i izdaju na teret sredstava obaveznog zdravstvenog osiguranja, i to:</p>\n<ul>\n<li>metotreksat kao METOJECT u tri jačine, METHOTREXAT EBEWE u pet jačina, REMIANZA u pet jačina i METHOTREXATE PFIZER u dve jačine leka, na B listi, bez posebnih ograničenja (u smislu indikacije i bez napomene u propisivanju).</li>\n</ul>\n<p>Imajući u vidu da se lek metotreksat nalazi na B Listi lekova koji se propisuju i izdaju na teret sredstava obaveznog zdravstvenog osiguranja (lekovi koji se primenjuju u toku ambulantnog odnosno bolničkog lečenja u zdravstvenim ustanovama), utvrđeni su kao pravo iz obaveznog zdravstvenog osiguranja i kao takvi se mogu primenjivati i u toku ambulantnog lečenja u zdravstvenim ustanovama, tj. njihova primena nije uslovljena bolničkim lečenjem ili primenom u bolničkim uslovima.</p>\n<p>Pravo na lekove i medicinska sredstva definisano je Zakonom o zdravstvenom osiguranju, važećim Pravilnikom o načinu i postupku ostvarivanja prava iz obaveznog zdravstvenog osiguranja (čl. 71–79) i važećim Pravilnikom o sadržaju i obimu prava na zdravstvenu zaštitu iz obaveznog zdravstvenog osiguranja i o participaciji za 2017. godinu.</p>"
+      "sadrzaj": "<p>Metotreksat je lek koji se nalazi na važećoj Listi lekova koji se propisuju i izdaju na teret sredstava obaveznog zdravstvenog osiguranja, i to:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Injekcije metotreksata u domu zdravlja</span></summary><ul>\n<li>metotreksat kao METOJECT u tri jačine, METHOTREXAT EBEWE u pet jačina, REMIANZA u pet jačina i METHOTREXATE PFIZER u dve jačine leka, na B listi, bez posebnih ograničenja (u smislu indikacije i bez napomene u propisivanju).</li>\n</ul><p>Imajući u vidu da se lek metotreksat nalazi na B Listi lekova koji se propisuju i izdaju na teret sredstava obaveznog zdravstvenog osiguranja (lekovi koji se primenjuju u toku ambulantnog odnosno bolničkog lečenja u zdravstvenim ustanovama), utvrđeni su kao pravo iz obaveznog zdravstvenog osiguranja i kao takvi se mogu primenjivati i u toku ambulantnog lečenja u zdravstvenim ustanovama, tj. njihova primena nije uslovljena bolničkim lečenjem ili primenom u bolničkim uslovima.</p><p>Pravo na lekove i medicinska sredstva definisano je Zakonom o zdravstvenom osiguranju, važećim Pravilnikom o načinu i postupku ostvarivanja prava iz obaveznog zdravstvenog osiguranja (čl. 71–79) i važećim Pravilnikom o sadržaju i obimu prava na zdravstvenu zaštitu iz obaveznog zdravstvenog osiguranja i o participaciji za 2017. godinu.</p></details>"
     },
     {
       "_block": "naslov",
@@ -51,7 +51,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>U slučaju nemogućnosti ostvarivanja ovog prava na nivou doma zdravlja, osigurano lice se može obratiti zaštitniku prava osiguranih lica, a prijave i žalbe u vezi sa ostvarivanjem prava iz obaveznog zdravstvenog osiguranja osigurana lica mogu dostaviti i Sektoru za kontrolu RFZO putem e-pošte prijave.osiguranika@rfzo.rs, faksa 011/2053-885 ili SMS poruke na broj telefona 064/852-2653.</p>\n<p>Prim. dr Mirjana Lapčević, specijalista opšte medicine, predsednica Republičke stručne komisije za primarnu zdravstvenu zaštitu, predsednica Udruženja obolelih od reumatskih bolesti Srbije (ORS)</p>\n<p>Prof. dr Nemanja Damjanov, specijalista internista reumatolog, predsednik Republičke stručne komisije za reumatologiju, direktor Instituta za reumatologiju</p>"
+      "sadrzaj": "<p>U slučaju nemogućnosti ostvarivanja ovog prava na nivou doma zdravlja, osigurano lice se može obratiti zaštitniku prava osiguranih lica, a prijave i žalbe u vezi sa ostvarivanjem prava iz obaveznog zdravstvenog osiguranja osigurana lica mogu dostaviti i Sektoru za kontrolu RFZO putem e-pošte prijave.osiguranika@rfzo.rs, faksa 011/2053-885 ili SMS poruke na broj telefona 064/852-2653.</p><p>Prim. dr Mirjana Lapčević, specijalista opšte medicine, predsednica Republičke stručne komisije za primarnu zdravstvenu zaštitu, predsednica Udruženja obolelih od reumatskih bolesti Srbije (ORS)</p><p>Prof. dr Nemanja Damjanov, specijalista internista reumatolog, predsednik Republičke stručne komisije za reumatologiju, direktor Instituta za reumatologiju</p>"
     }
   ],
   "bocno": [
