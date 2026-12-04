@@ -1,4 +1,4 @@
-.kol-izbor { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--border-color-surface); border-radius: 6px; font-size: .9rem; line-height: 1.45; cursor: pointer; }
+.kol-izbor { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--border-color-default); border-radius: 6px; font-size: .9rem; line-height: 1.45; cursor: pointer; }
 
 .kol-izbor input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent-color: var(--brand-color-primary, #B8188A); }
 

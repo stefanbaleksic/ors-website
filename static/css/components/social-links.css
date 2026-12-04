@@ -15,17 +15,17 @@
 
 .mreze-naslov { margin-top: 20px; }
 
-.mreze-velike a { background: var(--bg-color-surface); color: var(--fg-color-content); border: 1px solid var(--border-color-surface); padding: 10px 18px 10px 14px; }
+.mreze-velike a { background: var(--bg-color-default); color: var(--fg-color-default); border: 1px solid var(--border-color-default); padding: 10px 18px 10px 14px; }
 
 .mreze-velike a:hover { border-color: var(--brand-color-primary); color: var(--brand-color-primary-strong); }
 
 .mreze-velike svg { color: var(--brand-color-primary); width: 24px; height: 24px; }
 
-.pratite { display: grid; gap: 16px; align-items: center; padding: 28px; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large); background: var(--bg-color-surface); }
+.pratite { display: grid; gap: 16px; align-items: center; padding: 28px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); background: var(--bg-color-default); }
 
 .pratite h2 { margin: 0 0 4px; }
 
-.pratite p { margin: 0; color: var(--fg-color-content-muted); }
+.pratite p { margin: 0; color: var(--fg-color-muted); }
 
 @media (min-width: 860px) {
   .pratite { grid-template-columns: 1fr auto; }

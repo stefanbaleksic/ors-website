@@ -1,7 +1,7 @@
 /* ---------- Događaji ---------- */
 .dogadjaji { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
 
-.dogadjaj { display: grid; grid-template-columns: 84px 1fr; gap: 16px; align-items: start; background: var(--bg-color-surface); border-radius: var(--border-radius-large); padding: 16px; border: 1px solid var(--border-color-surface); margin: 0; }
+.dogadjaj { display: grid; grid-template-columns: 84px 1fr; gap: 16px; align-items: start; background: var(--bg-color-default); border-radius: var(--border-radius-large); padding: 16px; border: 1px solid var(--border-color-default); margin: 0; }
 
 .dogadjaj .kal { background: var(--brand-color-primary); color: #fff; border-radius: var(--border-radius-medium); text-align: center; padding: 10px 4px; font-weight: 700; line-height: 1.1; }
 
@@ -13,7 +13,7 @@
 
 .dogadjaj h3 { font-size: 1.05rem; margin: 0 0 4px; }
 
-.dogadjaj p { margin: 0; color: var(--fg-color-content-muted); font-size: .95rem; }
+.dogadjaj p { margin: 0; color: var(--fg-color-muted); font-size: .95rem; }
 
 .dogadjaj .kal { font-family: var(--font-family-display); font-weight: 800; }
 
@@ -41,7 +41,7 @@ html[data-tema="tamna"] .dogadjaj.rezeda .kal { background: #1B735D; }
 
 .dogadjaj .kal .g { display: block; font-size: .75rem; line-height: 1.1; font-weight: 700; opacity: .9; letter-spacing: .04em; }
 
-.dogadjaj .kada { margin: 0 0 6px; font-size: .9rem; font-weight: 600; color: var(--fg-color-content); }
+.dogadjaj .kada { margin: 0 0 6px; font-size: .9rem; font-weight: 600; color: var(--fg-color-default); }
 
 @media (max-width: 759px) {
   .dogadjaj .kal { width: 64px; height: 64px; padding: 6px 2px; }

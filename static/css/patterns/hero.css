@@ -1,5 +1,5 @@
 /* ---------- Hero ---------- */
-.hero { background: var(--bg-color-surface); overflow: hidden; }
+.hero { background: var(--bg-color-default); overflow: hidden; }
 
 .hero .wrap { display: grid; gap: 28px; padding-top: 36px; padding-bottom: 44px; align-items: center; }
 
@@ -7,7 +7,7 @@
 
 .hero h1 span { color: var(--brand-color-primary); }
 
-.hero .uvod { font-size: 1.15rem; color: var(--fg-color-content-muted); max-width: 36em; }
+.hero .uvod { font-size: 1.15rem; color: var(--fg-color-muted); max-width: 36em; }
 
 .hero .dugmad { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
 
@@ -21,7 +21,7 @@
 
 .hero-slika img, .hero-slika figcaption { position: relative; z-index: 1; }
 
-.hero-slika figcaption { font-size: .8rem; color: var(--fg-color-content-muted); margin-top: 8px; text-align: right; }
+.hero-slika figcaption { font-size: .8rem; color: var(--fg-color-muted); margin-top: 8px; text-align: right; }
 
 @media (min-width: 900px) {
   .hero .wrap { grid-template-columns: 1.1fr .9fr; padding-top: 64px; padding-bottom: 72px; gap: 56px; }
@@ -38,10 +38,10 @@
   .hero-slika { animation-delay: .1s; }
 }
 
-.hero-slika figcaption { width: fit-content; margin-left: auto; background: var(--bg-color-surface); padding: 2px 10px; border-radius: var(--border-radius-medium); }
+.hero-slika figcaption { width: fit-content; margin-left: auto; background: var(--bg-color-default); padding: 2px 10px; border-radius: var(--border-radius-medium); }
 
 /* ---------- Početna: pretraga, četiri ulaza, koraci, datumi, mediji ---------- */
-.hero-jezici { margin: 16px 0 0; font-size: .92rem; color: var(--fg-color-content-muted); }
+.hero-jezici { margin: 16px 0 0; font-size: .92rem; color: var(--fg-color-muted); }
 
 /* ---------- 10. Sekcije početne ---------- */
 .hero { background: var(--bg-color-default); }

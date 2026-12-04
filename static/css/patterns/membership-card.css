@@ -34,7 +34,7 @@
 
 .ck-pecat { width: 34px; height: 34px; border-radius: 50%; border: 2px dashed rgba(255, 255, 255, .75); }
 
-.clanska-karta-primer figcaption { color: var(--fg-color-content-muted); font-size: .9rem; margin-top: 10px; }
+.clanska-karta-primer figcaption { color: var(--fg-color-muted); font-size: .9rem; margin-top: 10px; }
 
 @media (max-width: 380px) {
   .clanska-karta { padding: 14px; }

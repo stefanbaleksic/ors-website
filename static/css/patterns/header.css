@@ -1,7 +1,7 @@
 @keyframes meni-ulaz { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
 
 /* ---------- Gornja traka ---------- */
-.topbar { background: var(--bg-color-surface-emphasis); color: #F4EEF2; font-size: .85rem; }
+.topbar { background: var(--bg-color-emphasis); color: #F4EEF2; font-size: .85rem; }
 
 .topbar .wrap { display: flex; gap: 12px; align-items: center; justify-content: space-between; min-height: 44px; flex-wrap: wrap; padding-top: 4px; padding-bottom: 4px; }
 
@@ -26,7 +26,7 @@
 }
 
 /* ---------- Zaglavlje ---------- */
-.zaglavlje { background: var(--bg-color-surface); border-bottom: 1px solid var(--border-color-surface); position: sticky; top: 0; z-index: 50; }
+.zaglavlje { background: var(--bg-color-default); border-bottom: 1px solid var(--border-color-default); position: sticky; top: 0; z-index: 50; }
 
 .zaglavlje .wrap { display: flex; align-items: center; gap: 16px; min-height: 76px; }
 
@@ -44,7 +44,7 @@
   .logo .pun { display: block; }
 }
 
-.glavni-meni { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--bg-color-surface); border-bottom: 1px solid var(--border-color-surface); box-shadow: var(--shadow-surface); }
+.glavni-meni { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--bg-color-default); border-bottom: 1px solid var(--border-color-default); box-shadow: var(--shadow-surface); }
 
 .glavni-meni.otvoren { display: block; }
 
@@ -52,7 +52,7 @@
 
 .glavni-meni li { margin: 0; }
 
-:where(.glavni-meni) a { white-space: nowrap; display: flex; align-items: center; min-height: 52px; padding: 0 12px; color: var(--fg-color-content); text-decoration: none; font-weight: 600; border-radius: var(--border-radius-medium); font-size: 1.05rem; }
+:where(.glavni-meni) a { white-space: nowrap; display: flex; align-items: center; min-height: 52px; padding: 0 12px; color: var(--fg-color-default); text-decoration: none; font-weight: 600; border-radius: var(--border-radius-medium); font-size: 1.05rem; }
 
 .glavni-meni a:hover, .glavni-meni a[aria-current="page"] { background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
 
@@ -93,7 +93,7 @@
 /* ---------- Glavni meni: podmeniji, poravnanje, jedno dugme ---------- */
 .glavni-meni .ima-pod { display: block; }
 
-.glavni-meni .pod-dugme { width: 100%; min-height: 52px; padding: 0 12px; justify-content: space-between; font-size: 1.05rem; font-weight: 600; color: var(--fg-color-content); border-radius: var(--border-radius-medium); }
+.glavni-meni .pod-dugme { width: 100%; min-height: 52px; padding: 0 12px; justify-content: space-between; font-size: 1.05rem; font-weight: 600; color: var(--fg-color-default); border-radius: var(--border-radius-medium); }
 
 .glavni-meni .pod-dugme:hover { background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
 
@@ -113,8 +113,8 @@
 }
 
 @media (min-width: 1180px) {
-  .glavni-meni .podmeni { position: absolute; top: calc(100% + 6px); left: 0; min-width: 260px; margin: 0; padding: 8px; border: 1px solid var(--border-color-surface); border-left: 1px solid var(--border-color-surface);
-    background: var(--bg-color-surface); border-radius: var(--border-radius-medium); box-shadow: var(--shadow-surface); z-index: 60; }
+  .glavni-meni .podmeni { position: absolute; top: calc(100% + 6px); left: 0; min-width: 260px; margin: 0; padding: 8px; border: 1px solid var(--border-color-default); border-left: 1px solid var(--border-color-default);
+    background: var(--bg-color-default); border-radius: var(--border-radius-medium); box-shadow: var(--shadow-surface); z-index: 60; }
   .glavni-meni .podmeni::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
   .glavni-meni .podmeni a { min-height: 40px; font-size: .9rem; padding: 0 12px; white-space: nowrap; }
   .zaglavlje .cta { align-items: center; gap: 8px; }
@@ -170,9 +170,9 @@ body:has(.glavni-meni.otvoren) .poziv-helper { display: none; }
 /* ---------- Mobilni meni preko cele stranice (26. 11.) ---------- */
 @media (max-width: 1179.98px) {
   .glavni-meni.otvoren { position: fixed; top: var(--visina-zaglavlja, 77px); left: 0; right: 0; bottom: 0; overflow-y: auto; overscroll-behavior: contain;
-    background: var(--bg-color-default, var(--bg-color-surface)); border: 0; box-shadow: none; z-index: 60; animation: meni-ulaz .18s ease-out; }
+    background: var(--bg-color-default, var(--bg-color-default)); border: 0; box-shadow: none; z-index: 60; animation: meni-ulaz .18s ease-out; }
   .glavni-meni.otvoren > ul { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
-  .glavni-meni.otvoren > ul > li { border-bottom: 1px solid var(--border-color-muted, var(--border-color-surface)); }
+  .glavni-meni.otvoren > ul > li { border-bottom: 1px solid var(--border-color-muted, var(--border-color-default)); }
   .glavni-meni.otvoren .meni-link { font-size: 1.15rem; min-height: 56px; }
   html.meni-otvoren { overflow: hidden; }
   .glavni-meni.otvoren .podmeni { box-shadow: none; background: transparent; border-radius: 0; border-left: 2px solid var(--brand-color-primary-muted); margin: 0 0 12px 8px; padding: 0 0 0 8px; }

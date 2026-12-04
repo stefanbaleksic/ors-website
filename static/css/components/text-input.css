@@ -19,7 +19,7 @@ html[data-tema="tamna"] select.polje {
 }
 
 /* ---- polja obrazaca, izbor grada (26. 11.) ---- */
-.polje { font: inherit; color: var(--fg-color-content); background-color: var(--bg-color-surface); border: 2px solid var(--border-color-surface); border-radius: var(--border-radius-medium); min-height: 48px; padding: 10px 14px; box-sizing: border-box; width: 100%; max-width: 100%; }
+.polje { font: inherit; color: var(--fg-color-default); background-color: var(--bg-color-default); border: 2px solid var(--border-color-default); border-radius: var(--border-radius-medium); min-height: 48px; padding: 10px 14px; box-sizing: border-box; width: 100%; max-width: 100%; }
 
 .polje:focus { border-color: var(--brand-color-secondary-strong); outline: none; box-shadow: 0 0 0 3px var(--brand-color-secondary-muted); }
 

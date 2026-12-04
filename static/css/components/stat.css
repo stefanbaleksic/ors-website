@@ -5,12 +5,12 @@
   .brojke { grid-template-columns: repeat(4, 1fr); }
 }
 
-.brojka { background: var(--bg-color-surface); border-radius: var(--border-radius-large); padding: 20px; text-align: center; border: 1px solid var(--border-color-surface); }
+.brojka { background: var(--bg-color-default); border-radius: var(--border-radius-large); padding: 20px; text-align: center; border: 1px solid var(--border-color-default); }
 
 .brojka b { display: block; font-size: clamp(1.8rem, 4vw, 2.4rem); color: var(--brand-color-primary); line-height: 1.1; }
 
 .brojka:nth-child(even) b { color: var(--brand-color-secondary-strong); }
 
-.brojka span { color: var(--fg-color-content-muted); font-size: .92rem; }
+.brojka span { color: var(--fg-color-muted); font-size: .92rem; }
 
 .brojka b { font-family: var(--font-family-display); font-weight: 800; }

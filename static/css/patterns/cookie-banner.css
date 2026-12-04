@@ -4,13 +4,13 @@ html:has(.kolacici:not([hidden])) { scroll-padding-bottom: var(--kolacici-h, 260
 body:has(.kolacici:not([hidden])) .podnozje { padding-bottom: calc(24px + var(--kolacici-h, 260px)); }
 
 /* ---------- Kolačići ---------- */
-.kolacici { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 80; background: var(--bg-color-surface); border-radius: var(--border-radius-large); box-shadow: 0 12px 40px rgba(43,35,48,.25); padding: 20px; max-width: 560px; border: 1px solid var(--border-color-surface); }
+.kolacici { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 80; background: var(--bg-color-default); border-radius: var(--border-radius-large); box-shadow: 0 12px 40px rgba(43,35,48,.25); padding: 20px; max-width: 560px; border: 1px solid var(--border-color-default); }
 
 .kolacici[hidden] { display: none; }
 
 .kolacici h2 { font-size: 1.1rem; margin-bottom: 6px; }
 
-.kolacici p { font-size: .93rem; color: var(--fg-color-content-muted); }
+.kolacici p { font-size: .93rem; color: var(--fg-color-muted); }
 
 .kolacici .dugmad { display: flex; gap: 10px; flex-wrap: wrap; }
 

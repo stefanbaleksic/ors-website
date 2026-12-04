@@ -1,10 +1,10 @@
 .godine { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 20px; }
 
-.godine a { padding: 6px 12px; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); text-decoration: none; font-weight: 700; color: var(--brand-color-primary-strong); background: var(--bg-color-surface); }
+.godine a { padding: 6px 12px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); text-decoration: none; font-weight: 700; color: var(--brand-color-primary-strong); background: var(--bg-color-default); }
 
 .godine a:hover { border-color: var(--brand-color-primary); background: var(--brand-color-primary-muted); }
 
-.arhiva-godina { margin: 0 0 14px; scroll-margin-top: 90px; border: 1.5px solid var(--border-color-surface); border-radius: var(--border-radius-large); background: var(--bg-color-surface); padding: 0; }
+.arhiva-godina { margin: 0 0 14px; scroll-margin-top: 90px; border: 1.5px solid var(--border-color-default); border-radius: var(--border-radius-large); background: var(--bg-color-default); padding: 0; }
 
 .arhiva-godina > summary { display: flex; align-items: center; gap: 12px; padding: 16px 20px; cursor: pointer; list-style: none; font-family: var(--font-family-display); font-weight: 800; font-size: 1.35rem; }
 
@@ -34,15 +34,15 @@
 
 .arhiva-lista h2, .arhiva-lista h3 { font-size: 1.05rem; margin: 0; line-height: 1.35; }
 
-.arhiva-lista h2 a, .arhiva-lista h3 a { color: var(--fg-color-content); text-decoration: none; }
+.arhiva-lista h2 a, .arhiva-lista h3 a { color: var(--fg-color-default); text-decoration: none; }
 
 .arhiva-lista h2 a:hover, .arhiva-lista h3 a:hover { color: var(--brand-color-primary-strong); text-decoration: underline; }
 
-.arhiva-lista .vk-telo > p { margin: 0; color: var(--fg-color-content-muted); font-size: .93rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.arhiva-lista .vk-telo > p { margin: 0; color: var(--fg-color-muted); font-size: .93rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
 .arhiva-siroka { grid-template-columns: 1fr !important; }
 
-.arhiva-raspored .teme-sve { margin-bottom: 32px; padding: 20px; background: var(--bg-color-surface); border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large); }
+.arhiva-raspored .teme-sve { margin-bottom: 32px; padding: 20px; background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); }
 
 @media (min-width: 900px) {
   .arhiva-raspored .teme-sve { grid-template-columns: repeat(3, 1fr); }

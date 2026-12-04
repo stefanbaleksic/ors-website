@@ -6,7 +6,7 @@
 
 .sadrzaj-stranice { list-style: none; padding: 0; margin: 0; }
 
-.sadrzaj-stranice a { display: block; padding: 8px 0; text-decoration: none; font-weight: 700; color: var(--fg-color-content); border-bottom: 1px solid var(--border-color-surface); }
+.sadrzaj-stranice a { display: block; padding: 8px 0; text-decoration: none; font-weight: 700; color: var(--fg-color-default); border-bottom: 1px solid var(--border-color-default); }
 
 .sadrzaj-stranice li:last-child a { border-bottom: 0; }
 

@@ -5,7 +5,7 @@
 
 .citaj-naglas::before { content: ""; width: 16px; height: 16px; margin-right: 8px; background: currentColor; -webkit-mask: var(--icon-sound) center / contain no-repeat; mask: var(--icon-sound) center / contain no-repeat; }
 
-.citaj-napomena { font-size: .85rem; color: var(--fg-color-content-muted); margin: 6px 0 0; max-width: 40rem; }
+.citaj-napomena { font-size: .85rem; color: var(--fg-color-muted); margin: 6px 0 0; max-width: 40rem; }
 
 /* Čitaj naglas: kontrole (pauza, brzina) i isticanje dela koji se čita */
 .citaj-kontrole { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: var(--space-4, 16px) 8px 0; vertical-align: top; }

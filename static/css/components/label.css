@@ -12,7 +12,7 @@ a.oznaka-roze:hover { background: var(--brand-color-primary-strong); color: #fff
 
 .teme-sve { display: grid; gap: 18px; }
 
-.teme-grupa h3 { font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--fg-color-content-muted); margin: 0 0 8px; }
+.teme-grupa h3 { font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--fg-color-muted); margin: 0 0 8px; }
 
 .teme { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 
@@ -20,9 +20,9 @@ a.oznaka-roze:hover { background: var(--brand-color-primary-strong); color: #fff
 
 .teme li::before { display: none; }
 
-.teme a { display: inline-flex; gap: 6px; align-items: baseline; padding: 6px 10px; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); text-decoration: none; color: var(--fg-color-content); background: var(--bg-color-surface); font-weight: 600; font-size: .92rem; }
+.teme a { display: inline-flex; gap: 6px; align-items: baseline; padding: 6px 10px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); text-decoration: none; color: var(--fg-color-default); background: var(--bg-color-default); font-weight: 600; font-size: .92rem; }
 
-.teme a span { color: var(--fg-color-content-muted); font-weight: 500; font-size: .82rem; }
+.teme a span { color: var(--fg-color-muted); font-weight: 500; font-size: .82rem; }
 
 .teme a:hover { border-color: var(--brand-color-secondary); }
 

@@ -1,4 +1,4 @@
-.vest-kartica { display: flex; flex-direction: column; background: var(--bg-color-surface); border: 1.5px solid var(--border-color-surface); border-radius: var(--border-radius-medium); overflow: hidden; transition: box-shadow .2s, border-color .2s; }
+.vest-kartica { display: flex; flex-direction: column; background: var(--bg-color-default); border: 1.5px solid var(--border-color-default); border-radius: var(--border-radius-medium); overflow: hidden; transition: box-shadow .2s, border-color .2s; }
 
 .vest-kartica:hover { border-color: var(--brand-color-primary-muted); box-shadow: 0 10px 24px -16px rgba(120,20,90,.4); }
 
@@ -16,7 +16,7 @@
 
 .vk-telo { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 16px; flex: 1; min-width: 0; }
 
-.vk-telo time { font-size: .85rem; color: var(--fg-color-content-muted); font-weight: 700; }
+.vk-telo time { font-size: .85rem; color: var(--fg-color-muted); font-weight: 700; }
 
 .vk-telo .oznake { margin-top: auto; padding-top: 6px; }
 

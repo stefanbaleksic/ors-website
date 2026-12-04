@@ -1,5 +1,5 @@
 /* Uplatnica */
-.uplatnica { background: var(--bg-color-surface); border: 2px dashed var(--brand-color-secondary); border-radius: var(--border-radius-large); padding: 22px; }
+.uplatnica { background: var(--bg-color-default); border: 2px dashed var(--brand-color-secondary); border-radius: var(--border-radius-large); padding: 22px; }
 
 .uplatnica dl { display: grid; grid-template-columns: 1fr; gap: 4px 16px; margin: 0; }
 
@@ -7,7 +7,7 @@
   .uplatnica dl { grid-template-columns: max-content 1fr; }
 }
 
-.uplatnica dt { color: var(--fg-color-content-muted); font-size: .92rem; }
+.uplatnica dt { color: var(--fg-color-muted); font-size: .92rem; }
 
 .uplatnica dd { margin: 0 0 8px; font-weight: 700; }
 
@@ -16,9 +16,9 @@
 
 .ips-qr { margin: 0; width: 200px; text-align: center; }
 
-.ips-qr img { display: block; width: 200px; height: 200px; background: #fff; padding: 8px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-surface); box-sizing: border-box; }
+.ips-qr img { display: block; width: 200px; height: 200px; background: #fff; padding: 8px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); box-sizing: border-box; }
 
-.ips-qr figcaption { font-size: .85rem; color: var(--fg-color-content-muted); margin-top: 8px; line-height: 1.4; }
+.ips-qr figcaption { font-size: .85rem; color: var(--fg-color-muted); margin-top: 8px; line-height: 1.4; }
 
 @media (max-width: 640px) {
   .uplata-sa-qr { grid-template-columns: 1fr; }
@@ -27,7 +27,7 @@
 
 .iznosi { border: 0; padding: 0; margin: 0 0 8px; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
 
-.iznos { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border: 2px solid var(--border-color-surface); border-radius: var(--border-radius-medium); background: var(--bg-color-surface); cursor: pointer; }
+.iznos { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border: 2px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); cursor: pointer; }
 
 .iznos input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 

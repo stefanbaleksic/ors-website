@@ -1,9 +1,9 @@
 /* Tabele */
-.tabela-omot { overflow-x: auto; margin: 1em 0 1.4em; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); background: var(--bg-color-surface); }
+.tabela-omot { overflow-x: auto; margin: 1em 0 1.4em; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); }
 
 .tabela-omot table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .95rem; }
 
-.tabela-omot th, .tabela-omot td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border-color-surface); vertical-align: top; }
+.tabela-omot th, .tabela-omot td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border-color-default); vertical-align: top; }
 
 .tabela-omot th { background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); font-weight: 700; }
 
@@ -18,7 +18,7 @@
 
 .kurs-tabela caption { text-align: left; font-weight: 700; padding: 12px 16px 8px; }
 
-.kurs-tabela th, .kurs-tabela td { padding: 9px 12px; border-bottom: 1px solid var(--border-color-surface); }
+.kurs-tabela th, .kurs-tabela td { padding: 9px 12px; border-bottom: 1px solid var(--border-color-default); }
 
 .kurs-tabela thead th { background: var(--brand-color-secondary-muted); text-align: center; font-weight: 700; white-space: nowrap; }
 

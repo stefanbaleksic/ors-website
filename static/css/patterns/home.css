@@ -6,11 +6,11 @@
 }
 
 .ulaz {
-  display: flex; flex-direction: column; gap: 6px; background: var(--bg-color-surface); border: 2px solid var(--border-color-surface); border-radius: var(--border-radius-large);
-  padding: 24px; text-decoration: none; color: var(--fg-color-content); transition: border-color .15s, transform .15s;
+  display: flex; flex-direction: column; gap: 6px; background: var(--bg-color-default); border: 2px solid var(--border-color-default); border-radius: var(--border-radius-large);
+  padding: 24px; text-decoration: none; color: var(--fg-color-default); transition: border-color .15s, transform .15s;
 }
 
-.ulaz:hover { border-color: var(--brand-color-primary); color: var(--fg-color-content); transform: translateY(-2px); }
+.ulaz:hover { border-color: var(--brand-color-primary); color: var(--fg-color-default); transform: translateY(-2px); }
 
 .ulaz .ikona { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 8px; }
 
@@ -24,7 +24,7 @@
 
 .ulaz h3 { margin: 0; }
 
-.ulaz p { margin: 0; color: var(--fg-color-content-muted); }
+.ulaz p { margin: 0; color: var(--fg-color-muted); }
 
 .ulaz .strelica { margin-top: auto; padding-top: 10px; font-weight: 700; color: var(--brand-color-primary-strong); }
 
@@ -51,13 +51,13 @@
 
 .pocetna-pretraga .red { display: flex; gap: 8px; }
 
-.pocetna-pretraga input { flex: 1; min-width: 0; min-height: 52px; padding: 10px 16px; font: inherit; border: 2px solid var(--border-color-surface); border-radius: var(--border-radius-medium); background: var(--bg-color-surface); color: var(--fg-color-content); }
+.pocetna-pretraga input { flex: 1; min-width: 0; min-height: 52px; padding: 10px 16px; font: inherit; border: 2px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); color: var(--fg-color-default); }
 
 .pocetna-pretraga input:focus { border-color: var(--brand-color-secondary-strong); outline: none; box-shadow: 0 0 0 3px var(--brand-color-secondary-muted); }
 
 :where(.pocetna-pretraga) button { min-height: 52px; }
 
-.pocetna-pretraga .pomoc { font-size: .88rem; color: var(--fg-color-content-muted); margin: 0; }
+.pocetna-pretraga .pomoc { font-size: .88rem; color: var(--fg-color-muted); margin: 0; }
 
 @media (min-width: 760px) {
   .ulazi.ulazi-4 { grid-template-columns: repeat(2, 1fr); }
@@ -79,7 +79,7 @@
 
 .mediji li::before { display: none !important; }
 
-.mediji a { display: grid; gap: 4px; padding: 16px 18px; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); background: var(--pozadina, var(--bg-color-surface)); text-decoration: none; color: var(--fg-color-content); height: 100%; }
+.mediji a { display: grid; gap: 4px; padding: 16px 18px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--pozadina, var(--bg-color-default)); text-decoration: none; color: var(--fg-color-default); height: 100%; }
 
 .mediji a:hover { border-color: var(--brand-color-secondary-strong); }
 
@@ -90,7 +90,7 @@
 /* Za medije: logo i boje */
 .mediji-logo { list-style: none; padding: 0; margin: 12px 0 18px; display: flex; flex-wrap: wrap; gap: 16px; }
 
-.mediji-logo li { flex: 1 1 220px; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large); padding: 18px; background: var(--bg-color-surface); }
+.mediji-logo li { flex: 1 1 220px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); padding: 18px; background: var(--bg-color-default); }
 
 .mediji-logo img { display: block; max-width: 100%; height: 120px; width: auto; margin: 0 auto 12px; object-fit: contain; }
 
@@ -120,7 +120,7 @@
 /* ---------- Mediji: monohromatski logotipi novina (26. 11.) ---------- */
 .mediji .izvor { display: flex; align-items: center; gap: 6px; min-height: 22px; }
 
-.medij-logo { display: inline-block; height: 18px; aspect-ratio: 4.6; background: currentColor; color: var(--fg-color-muted, var(--fg-color-content-muted)); opacity: .7;
+.medij-logo { display: inline-block; height: 18px; aspect-ratio: 4.6; background: currentColor; color: var(--fg-color-muted, var(--fg-color-muted)); opacity: .7;
   -webkit-mask-position: left center; mask-position: left center; -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
 
 .medij-logo[data-logo="n1"] { aspect-ratio: 50 / 30; height: 20px; }
@@ -131,10 +131,10 @@
 
 .mediji a:hover .medij-logo { opacity: 1; }
 
-.mediji .izvor::after { color: var(--fg-color-muted, var(--fg-color-content-muted)); }
+.mediji .izvor::after { color: var(--fg-color-muted, var(--fg-color-muted)); }
 
 /* ---------- Početna 65–72 ---------- */
-.svetski-dan { background: var(--brand-color-primary-muted, #fbe7f4); color: var(--fg-color-content); border-bottom: 1px solid var(--border-color-surface); }
+.svetski-dan { background: var(--brand-color-primary-muted, #fbe7f4); color: var(--fg-color-default); border-bottom: 1px solid var(--border-color-default); }
 
 .svetski-dan p { margin: 0; padding: 10px 0; }
 
@@ -160,9 +160,9 @@
 
 .brzo-red select { flex: 1 1 12rem; min-width: 0; }
 
-.brzo-izbor .pomoc { color: var(--fg-color-content-muted); font-size: .9rem; }
+.brzo-izbor .pomoc { color: var(--fg-color-muted); font-size: .9rem; }
 
-.preporuka { display: grid; gap: 0; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large, 12px); overflow: hidden; background: var(--pozadina, var(--bg-color-surface)); }
+.preporuka { display: grid; gap: 0; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large, 12px); overflow: hidden; background: var(--pozadina, var(--bg-color-default)); }
 
 @media (min-width: 760px) {
   .preporuka { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }

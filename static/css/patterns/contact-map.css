@@ -16,7 +16,7 @@
 
 .izbor-grada-rezultat:not(:empty) { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-top: 18px; }
 
-.izbor-grada-rezultat .kontakt-kartica { background: var(--bg-color-surface); }
+.izbor-grada-rezultat .kontakt-kartica { background: var(--bg-color-default); }
 
 .izbor-grada-red label { font: var(--font-body-medium); font-weight: var(--font-weight-semibold); }
 
@@ -30,7 +30,7 @@
 /* ---------- 57: mapa podružnica (kontakt) ---------- */
 .mapa-podruznica { margin: 16px 0; max-width: 460px; }
 
-.mapa-podruznica svg { width: 100%; height: auto; display: block; border-radius: var(--border-radius-large, 12px); border: 1px solid var(--border-color-surface); overflow: hidden; }
+.mapa-podruznica svg { width: 100%; height: auto; display: block; border-radius: var(--border-radius-large, 12px); border: 1px solid var(--border-color-default); overflow: hidden; }
 
 .mapa-podruznica { --m-more: #eef4f8; --m-sused: #f6f7f8; --m-granica: #c9d1d9; --m-srb: #e3f4ee; --m-srb-ivica: #2f9a80; --m-reka: #9cc7e4; }
 
@@ -52,18 +52,18 @@
 
 .mapa-podruznica a { cursor: pointer; }
 
-.mapa-podruznica .mapa-tacka { fill: var(--brand-color-primary); stroke: var(--bg-color-surface, #fff); stroke-width: 2; }
+.mapa-podruznica .mapa-tacka { fill: var(--brand-color-primary); stroke: var(--bg-color-default, #fff); stroke-width: 2; }
 
 .mapa-podruznica .mapa-halo { fill: var(--brand-color-primary); opacity: .18; }
 
-.mapa-podruznica text { font: 600 15px/1 system-ui, sans-serif; fill: var(--fg-color-content); paint-order: stroke; stroke: var(--m-srb); stroke-width: 4px; stroke-linejoin: round; }
+.mapa-podruznica text { font: 600 15px/1 system-ui, sans-serif; fill: var(--fg-color-default); paint-order: stroke; stroke: var(--m-srb); stroke-width: 4px; stroke-linejoin: round; }
 
 .mapa-podruznica a:hover .mapa-halo, .mapa-podruznica a:focus-visible .mapa-halo, .mapa-podruznica a.izabran .mapa-halo { opacity: .45; }
 
 .mapa-podruznica a:focus-visible { outline: none; }
 
-.mapa-podruznica a:focus-visible .mapa-tacka { stroke: var(--fg-color-content); stroke-width: 3; }
+.mapa-podruznica a:focus-visible .mapa-tacka { stroke: var(--fg-color-default); stroke-width: 3; }
 
 .mapa-podruznica a:focus-visible .mapa-halo { opacity: 1; fill: none; stroke: var(--brand-color-secondary-strong, #1f7a63); stroke-width: 3; }
 
-.mapa-podruznica figcaption { font-size: .85rem; color: var(--fg-color-content-muted); margin-top: 6px; }
+.mapa-podruznica figcaption { font-size: .85rem; color: var(--fg-color-muted); margin-top: 6px; }

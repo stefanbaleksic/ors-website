@@ -7,7 +7,7 @@
 /* ---------- Sekcije ---------- */
 .sekcija { padding: 48px 0; }
 
-.sekcija-bela { background: var(--bg-color-surface); }
+.sekcija-bela { background: var(--bg-color-default); }
 
 .sekcija-roze { background: var(--brand-color-primary-muted); }
 
@@ -19,7 +19,7 @@
 
 .sekcija-zaglavlje { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
 
-.sekcija-zaglavlje p { color: var(--fg-color-content-muted); margin: 0; max-width: 40em; }
+.sekcija-zaglavlje p { color: var(--fg-color-muted); margin: 0; max-width: 40em; }
 
 /* ---------- Kartice ---------- */
 .mreza { display: grid; gap: 18px; grid-template-columns: 1fr; }

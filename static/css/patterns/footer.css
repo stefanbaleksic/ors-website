@@ -1,5 +1,5 @@
 /* ---------- Podnožje ---------- */
-.podnozje { background: var(--bg-color-surface-emphasis); color: #E9E1E7; padding: 48px 0 24px; margin-top: 0; }
+.podnozje { background: var(--bg-color-emphasis); color: #E9E1E7; padding: 48px 0 24px; margin-top: 0; }
 
 .podnozje a { color: #fff; }
 

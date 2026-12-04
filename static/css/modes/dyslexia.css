@@ -35,6 +35,6 @@ html.disleksija .logo .ime { font-family: var(--font-family-display); }
 
 html.disleksija .zaglavlje .logo .pun { display: none; }
 
-html.disleksija .glavni-meni.otvoren { position: fixed; top: var(--visina-zaglavlja, 77px); left: 0; right: 0; bottom: 0; overflow-y: auto; background: var(--bg-color-default, var(--bg-color-surface)); z-index: 60; }
+html.disleksija .glavni-meni.otvoren { position: fixed; top: var(--visina-zaglavlja, 77px); left: 0; right: 0; bottom: 0; overflow-y: auto; background: var(--bg-color-default, var(--bg-color-default)); z-index: 60; }
 
 html.disleksija.meni-otvoren { overflow: hidden; }

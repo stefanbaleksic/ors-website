@@ -1,15 +1,15 @@
 /* ---- obrazac za prijavu (26. 11.) ---- */
-.obrazac { background: var(--bg-color-surface-muted); border-radius: var(--border-radius-large); padding: 22px 24px; display: grid; gap: 16px; margin-top: 12px; }
+.obrazac { background: var(--bg-color-muted); border-radius: var(--border-radius-large); padding: 22px 24px; display: grid; gap: 16px; margin-top: 12px; }
 
 .obrazac .greska { color: var(--brand-color-primary-strong); font-weight: 700; margin: 0; font-size: .92rem; }
 
-.obrazac .pomoc { margin: 0; font-size: .9rem; color: var(--fg-color-content-muted); }
+.obrazac .pomoc { margin: 0; font-size: .9rem; color: var(--fg-color-muted); }
 
 .obrazac p { margin: 0; }
 
 .obrazac-status { display: grid; gap: 10px; background: var(--brand-color-secondary-muted); border-radius: var(--border-radius-medium); padding: 16px; }
 
-.obrazac { background: var(--bg-color-surface); border: 1.5px solid var(--border-color-surface); }
+.obrazac { background: var(--bg-color-default); border: 1.5px solid var(--border-color-default); }
 
 .pomoc { font: var(--font-body-medium); color: var(--fg-color-muted); }
 

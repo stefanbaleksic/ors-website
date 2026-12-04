@@ -1,4 +1,4 @@
-.skip { position: absolute; left: -9999px; top: 0; background: var(--bg-color-surface-emphasis); color: #fff; padding: 12px 18px; z-index: 100; }
+.skip { position: absolute; left: -9999px; top: 0; background: var(--bg-color-emphasis); color: #fff; padding: 12px 18px; z-index: 100; }
 
 .skip:focus { left: 8px; top: 8px; color: #fff; }
 

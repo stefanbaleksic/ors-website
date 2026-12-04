@@ -15,14 +15,14 @@
 .napomena-upozorenje { border-left: 4px solid var(--brand-color-primary); background: var(--brand-color-primary-muted); }
 
 /* ---- medicinska napomena, rečnik (26. 11.) ---- */
-.med-napomena { background: var(--bg-color-surface-muted); border-top: 1px solid var(--border-color-surface); margin-top: 48px; }
+.med-napomena { background: var(--bg-color-muted); border-top: 1px solid var(--border-color-default); margin-top: 48px; }
 
 /* sekcija iznad već ima donji razmak */
 .med-napomena-okvir { display: flex; gap: 12px; align-items: flex-start; padding-top: 16px; padding-bottom: 16px; }
 
 .med-napomena svg { width: 22px; height: 22px; flex: none; color: var(--brand-color-primary-strong); margin-top: 2px; }
 
-.med-napomena p { margin: 0; font-size: .95rem; color: var(--fg-color-content); }
+.med-napomena p { margin: 0; font-size: .95rem; color: var(--fg-color-default); }
 
 .med-napomena a { font-weight: 700; }
 
