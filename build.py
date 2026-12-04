@@ -1405,7 +1405,8 @@ def stranica_bolesti(b):
     telo = ""
     if b.get("ukratko3"):
         _par(*b["ukratko3"])
-        telo += '<section class="ukratko" aria-labelledby="ukratko-naslov"><h2 id="ukratko-naslov">Ukratko</h2><p>%s</p></section>' % b["ukratko3"][0]
+        telo += ('<section class="ukratko" aria-labelledby="ukratko-naslov"><h2 id="ukratko-naslov">Ukratko</h2><p>%s</p>'
+                 '<p class="lako-link"><a href="lako-za-citanje.html#bolest-%s">Pročitajte jednostavnije, kratkim rečenicama</a></p></section>') % (b["ukratko3"][0], b["slug"])
     if tekst and tekst.get("pregled"):
         telo += pregled_bolesti(tekst["pregled"], _izvori_slika_bolesti())
     for sid, nasl, sad in sekcije:

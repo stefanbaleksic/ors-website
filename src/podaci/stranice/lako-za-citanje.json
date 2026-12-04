@@ -48,6 +48,122 @@
     },
     {
       "_block": "naslov",
+      "tekst": "Bolesti, kratko i jednostavno",
+      "nivo": "2",
+      "id": "bolesti",
+      "u_sadrzaju": "Bolesti, kratko i jednostavno"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ovde je svaka bolest opisana u nekoliko rečenica. Lekar vam može reći više o vašoj bolesti.</p>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<h3 id=\"bolest-reumatoidni-artritis\">Reumatoidni artritis</h3>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Zglobovi su otečeni, bole i ukočeni su.</li>\n      <li>Najčešće su to zglobovi šaka i stopala.</li>\n      <li>Ujutru je ukočenost najjača i traje duže od pola sata.</li>\n      <li>Lek treba početi što ranije, da se zglobovi ne oštete.</li>\n    </ul>\n<p><a href=\"bolest-reumatoidni-artritis.html\">Više o bolesti: Reumatoidni artritis</a></p>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<h3 id=\"bolest-lupus\">Lupus</h3>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Lupus može da napadne kožu, zglobove, bubrege i druge organe.</li>\n      <li>Česti su umor, bol u zglobovima i crvenilo na licu.</li>\n      <li>Sunce može da pogorša bolest. Štitite kožu od sunca.</li>\n      <li>Redovno idite na kontrole i radite analize krvi i mokraće.</li>\n    </ul>\n<p><a href=\"bolest-lupus.html\">Više o bolesti: Lupus</a></p>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<h3 id=\"bolest-sistemska-skleroza\">Sistemska skleroza</h3>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Koža postaje tvrda i zategnuta, najčešće na prstima i licu.</li>\n      <li>Prsti na hladnoći pobele, pa poplave.</li>\n      <li>Bolest može da zahvati pluća, srce i creva.</li>\n      <li>Čuvajte ruke od hladnoće i redovno idite na kontrole.</li>\n    </ul>\n<p><a href=\"bolest-sistemska-skleroza.html\">Više o bolesti: Sistemska skleroza</a></p>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<h3 id=\"bolest-aksijalni-spondiloartritis\">Aksijalni spondiloartritis (Behterevljeva bolest)</h3>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Bole leđa i krsta, najviše noću i ujutru.</li>\n      <li>Bol popušta kada se krećete.</li>\n      <li>Bolest obično počinje pre 45. godine.</li>\n      <li>Svakodnevne vežbe su veoma važne.</li>\n    </ul>\n<p><a href=\"bolest-aksijalni-spondiloartritis.html\">Više o bolesti: Aksijalni spondiloartritis</a></p>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<h3 id=\"bolest-psorijazni-artritis\">Psorijazni artritis</h3>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Javlja se kod ljudi koji imaju psorijazu na koži ili noktima.</li>\n      <li>Zglobovi bole i otiču, a ceo prst može da natekne.</li>\n      <li>Recite lekaru ako imate psorijazu i bol u zglobovima.</li>\n    </ul>\n<p><a href=\"bolest-psorijazni-artritis.html\">Više o bolesti: Psorijazni artritis</a></p>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<h3 id=\"bolest-osteoartroza\">Osteoartroza (artroza)</h3>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Hrskavica u zglobu se troši.</li>\n      <li>Najčešće bole kolena, kukovi i prsti.</li>\n      <li>Bol je jači posle napora i na kraju dana.</li>\n      <li>Pomažu kretanje, vežbe i manja telesna težina.</li>\n    </ul>\n<p><a href=\"bolest-osteoartroza.html\">Više o bolesti: Osteoartroza</a></p>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<h3 id=\"bolest-osteoporoza\">Osteoporoza</h3>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Kosti postaju slabe i lako se lome.</li>\n      <li>Dugo nema nikakvih znakova.</li>\n      <li>Pregled gustine kostiju pokazuje da li imate osteoporozu.</li>\n      <li>Pazite da ne padnete. Uklonite tepihe i stvari o koje se možete saplesti.</li>\n    </ul>\n<p><a href=\"bolest-osteoporoza.html\">Više o bolesti: Osteoporoza</a></p>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<h3 id=\"bolest-fibromijalgija\">Fibromijalgija</h3>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Boli celo telo, a uz to ste umorni i loše spavate.</li>\n      <li>Fibromijalgija ne oštećuje zglobove.</li>\n      <li>Pomažu lagano kretanje, dobar san i manje stresa.</li>\n    </ul>\n<p><a href=\"bolest-fibromijalgija.html\">Više o bolesti: Fibromijalgija</a></p>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<h3 id=\"bolest-juvenilni-artritis\">Juvenilni artritis (kod dece)</h3>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Zglobovi su otečeni i bole kod deteta mlađeg od 16 godina.</li>\n      <li>Dete može da šepa ili ne želi da se igra.</li>\n      <li>Dete leči dečji reumatolog.</li>\n      <li>Dete treba redovno da ide i kod očnog lekara.</li>\n    </ul>\n<p><a href=\"bolest-juvenilni-artritis.html\">Više o bolesti: Juvenilni artritis</a></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi",
+      "nivo": "2",
+      "id": "lekovi",
+      "u_sadrzaju": "Lekovi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Lekovi za reumatske bolesti smiruju bolest i čuvaju zglobove.</li>\n      <li>Neki lekovi deluju tek posle nekoliko nedelja. Budite strpljivi.</li>\n      <li>Neki lekovi smanjuju odbranu tela od infekcija. Recite lekaru ako imate temperaturu.</li>\n      <li>Pre svakog novog leka ili vakcine pitajte svog reumatologa.</li>\n      <li>Ne uzimajte lekove i dodatke ishrani na svoju ruku.</li>\n    </ul>\n<p><a href=\"materijali.html\">Brošure o lekovima</a></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vaša prava",
+      "nivo": "2",
+      "id": "prava",
+      "u_sadrzaju": "Vaša prava"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Imate pravo da razumete svoju bolest i lečenje.</li>\n      <li>Lekar treba da vam objasni rečima koje razumete.</li>\n      <li>Imate pravo da vidite svoj zdravstveni karton.</li>\n      <li>Imate pravo na drugo mišljenje drugog lekara.</li>\n      <li>Ako nešto ne razumete, pitajte ponovo. To je u redu.</li>\n    </ul>\n<p><a href=\"prava-pacijenata.html\">Prava pacijenata</a></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada odmah idete kod lekara",
+      "nivo": "2",
+      "id": "hitno",
+      "u_sadrzaju": "Kada odmah idete kod lekara"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Imate visoku temperaturu, a pijete lekove koji smanjuju odbranu tela.</li>\n      <li>Zglob je odjednom jako otečen, crven i topao.</li>\n      <li>Teško dišete ili vas boli u grudima.</li>\n      <li>Iznenada slabije vidite ili vas boli oko.</li>\n    </ul>"
+    },
+    {
+      "_block": "naslov",
       "tekst": "Kome da se javite",
       "nivo": "2",
       "id": "pomoc",
