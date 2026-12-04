@@ -598,6 +598,7 @@ html[data-tema="tamna"] .vk-boja-7 { --a: #172b31; --b: #CDEDF5; }
 .ps-niz { list-style: none !important; margin: 0 !important; padding: 0 !important; display: flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 32px 56px; width: 100%; }
 .ps-niz > li { margin: 0 !important; padding: 0 !important; flex: none; display: flex; align-items: center; height: 96px; }
 .ps-niz > li::before { display: none !important; }
+.ps-niz > li.ps-donator { height: 64px; }
 .ps-niz img { display: block; width: auto; max-width: none; border: 0; border-radius: 0; background: none; opacity: 1; }
 .partner-tekst { display: flex; flex-direction: column; align-items: center; line-height: 1.1; color: #24292f; text-transform: uppercase; text-align: center; font-family: var(--font-naslov, inherit); }
 .partner-tekst b { font-size: 1rem; font-weight: 800; }
