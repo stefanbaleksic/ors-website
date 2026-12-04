@@ -108,3 +108,8 @@ html[data-tema="tamna"] .mk-bez-slike { color: #f3b6dd !important; background: #
 .okvir-pdf .okvir-naslovna img { display: block; height: 100%; width: auto; max-width: 70%; object-fit: cover; object-position: top center; box-shadow: 0 2px 10px rgba(31,35,40,.18); border-radius: 3px 3px 0 0; margin: 0; }
 
 html[data-tema="tamna"] .okvir-pdf .okvir-naslovna { background: #2a1f28; }
+
+/* Dokumenti na stranici Materijali: kartice sa naslovnom stranom, u grupama (harmonikama) */
+.fajlovi-grupa > .fajlovi-kartice{ padding: 18px 16px !important; margin: 0 !important; }
+
+.fajlovi-kartice > li[hidden]{ display: none; }
