@@ -1201,3 +1201,6 @@ html.vid-plavo-zuta { filter: url(#vid-plavo-zuta); }
   .napomena { border: 1px solid #000 !important; background: none !important; break-inside: avoid; }
   .citaj-kontrole, .citaj-napomena, .stampa-dugme { display: none !important; }
 }
+
+/* Kontakt: izbor grada se prikazuje od prvog iscrtavanja kad JavaScript radi, pa se sadržaj ispod ne pomera (CLS) */
+html.js [data-izbor-grada][hidden] { display: block !important; }
