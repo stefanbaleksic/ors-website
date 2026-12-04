@@ -487,13 +487,19 @@ var orsPretraga = (function () {
     if (cekam) return cekam;
     cekam = fetch(url).then(function (r) { return r.json(); }).then(function (d) {
       indeks = d.map(function (x) { return { u: x.u, t: x.t, d: x.d, nt: norm(x.t), nd: norm(x.d + ' ' + (x.k || '')), nb: '' }; });
-      /* Pun tekst stranica (reči bez kvačica) stiže posle, pretraga radi i pre toga */
-      fetch(url.replace('pretraga.json', 'pretraga-tekst.json')).then(function (r) { return r.json(); }).then(function (t) {
-        indeks.forEach(function (x) { x.nb = ' ' + (t[x.u] || '') + ' '; }); posleTeksta.forEach(function (f) { f(); });
-      }).catch(function () {});
       return indeks;
     });
     return cekam;
+  }
+  /* Pun tekst stranica (oko 400 KB) stiže tek kad neko zaista pretražuje, ne već pri fokusu na polje */
+  var tekstCekam = null;
+  function ucitajTekst(url) {
+    if (tekstCekam) return;
+    tekstCekam = ucitaj(url).then(function () {
+      return fetch(url.replace('pretraga.json', 'pretraga-tekst.json')).then(function (r) { return r.json(); }).then(function (t) {
+        indeks.forEach(function (x) { x.nb = ' ' + (t[x.u] || '') + ' '; }); posleTeksta.forEach(function (f) { f(); });
+      });
+    }).catch(function () {});
   }
   function nadji(upit) {
     var reci = norm(upit).trim().split(/\s+/).filter(function (r) { return r.length > 1; });
@@ -513,6 +519,7 @@ var orsPretraga = (function () {
     function trazi(fokus) {
       lista.innerHTML = '';
       if (!norm(polje.value).trim().split(/\s+/).some(function (r) { return r.length > 1; })) { status.textContent = ''; lista.hidden = true; if (svi) svi.hidden = true; if (opcije) opcije(0); return; }
+      ucitajTekst(url);
       ucitaj(url).then(function () {
         var rez = nadji(polje.value) || [];
         rez.slice(0, max).forEach(function (r, i) {
@@ -1003,4 +1010,14 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
     });
     j.addEventListener('focusout', function (e) { if (j.open && e.relatedTarget && !j.contains(e.relatedTarget)) j.open = false; });
   });
+})();
+
+// Pretplata na kalendar: webcal:// otvara aplikaciju za kalendar i pretplaćuje se (umesto jednokratnog preuzimanja).
+(function () {
+  var a = document.querySelector("a[data-webcal]");
+  if (!a) return;
+  var u = new URL(a.getAttribute("href"), location.href);
+  a.href = "webcal://" + u.host + u.pathname;
+  var k = document.querySelector("[data-kal-adresa]");
+  if (k) k.textContent = u.href;
 })();

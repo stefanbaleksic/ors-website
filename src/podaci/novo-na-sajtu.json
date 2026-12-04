@@ -1,0 +1,58 @@
+[
+  {
+    "datum": "2026-12-04",
+    "naslov": "Stranica za novinare i kalendar za pretplatu",
+    "opis": "Na stranici Za medije su logo, boje udruženja, kratak opis i kontakt za medije. Svi događaji udruženja sada mogu da stignu sami u kalendar na vašem telefonu.",
+    "link": "za-medije.html",
+    "naslov_en": "Media page and subscribable calendar",
+    "opis_en": "The For the media page has the logo, the association's colours, a short description and a press contact. All association events can now arrive automatically in the calendar on your phone."
+  },
+  {
+    "datum": "2026-12-04",
+    "naslov": "Brošure kao tekst i prijava za članstvo",
+    "opis": "Brošure udruženja možete da čitate kao obične stranice, da ih uvećate ili odštampate. Prijavu za članstvo možete poslati sa sajta.",
+    "link": "materijali.html",
+    "naslov_en": "Brochures as text and membership application",
+    "opis_en": "You can read the association's brochures as ordinary pages, enlarge them or print them. You can send a membership application from the website."
+  },
+  {
+    "datum": "2026-12-04",
+    "naslov": "Lako za čitanje",
+    "opis": "Važne informacije o bolestima, lekovima i pravima napisane kratkim i jednostavnim rečenicama.",
+    "link": "lako-za-citanje.html",
+    "naslov_en": "Easy to read",
+    "opis_en": "Important information about diseases, medicines and rights, written in short and simple sentences."
+  },
+  {
+    "datum": "2026-12-03",
+    "naslov": "Autor uz svaku vest",
+    "opis": "Iznad svake vesti piše ko ju je napisao.",
+    "link": "vesti.html",
+    "naslov_en": "Author on every news item",
+    "opis_en": "Every news item shows who wrote it."
+  },
+  {
+    "datum": "2026-12-01",
+    "naslov": "Galerija i pretraga celog sajta",
+    "opis": "Fotografije sa događaja udruženja su u Galeriji. Pretraga u zaglavlju pretražuje sve stranice i vesti (prečica Ctrl+K).",
+    "link": "galerija.html",
+    "naslov_en": "Gallery and site-wide search",
+    "opis_en": "Photos from association events are in the Gallery. The search in the header covers all pages and news (shortcut Ctrl+K)."
+  },
+  {
+    "datum": "2026-11-30",
+    "naslov": "Mobilna aplikacija",
+    "opis": "Predstavljamo aplikaciju za dnevnik simptoma koju pripremamo za članove.",
+    "link": "mobilna-aplikacija.html",
+    "naslov_en": "Mobile app",
+    "opis_en": "We present the symptom diary app we are preparing for members."
+  },
+  {
+    "datum": "2026-11-25",
+    "naslov": "Novi sajt udruženja",
+    "opis": "Novi izgled, latinica i ćirilica, engleska verzija, veći tekst i tamni režim u meniju Prikaz. Sve vesti od 2015. su u Arhivi.",
+    "link": "arhiva.html",
+    "naslov_en": "The association's new website",
+    "opis_en": "A new look, Latin and Cyrillic script, an English version, larger text and dark mode in the Display menu. All news since 2015 is in the Archive."
+  }
+]

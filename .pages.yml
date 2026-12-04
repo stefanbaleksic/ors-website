@@ -952,6 +952,21 @@ content:
           - { name: istaknuta, type: string, hidden: true }
           - { name: dubina, type: number, hidden: true }
 
+      # Novo na sajtu (novo-na-sajtu.html): kratke beleške o novim stranicama i mogućnostima. Nove vesti se dodaju same.
+      - name: novo-na-sajtu
+        label: Novo na sajtu (izmene na sajtu)
+        type: file
+        path: src/podaci/novo-na-sajtu.json
+        format: json
+        list: { collapsible: { collapsed: true } }
+        fields:
+          - { name: datum, label: 'Datum (GGGG-MM-DD, npr. 2026-12-04)', type: date, required: true, options: { format: yyyy-MM-dd } }
+          - { name: naslov, label: Naslov (šta je novo), type: string, required: true }
+          - { name: opis, label: Kratak opis (jedna do dve rečenice), type: text }
+          - { name: link, label: 'Stranica na koju vodi (npr. galerija.html)', type: string }
+          - { name: naslov_en, label: Naslov na engleskom (ako je prazno, prevodi se mašinski), type: string }
+          - { name: opis_en, label: Opis na engleskom (ako je prazno, prevodi se mašinski), type: text }
+
   # Engleski prevod: mašinski prevodi (alati/prevedi.py, automatska objava) čekaju pregled, jedan fajl po stranici.
   - name: prevod-en
     label: Engleski prevod (pregled)
@@ -1017,6 +1032,13 @@ content:
         label: Podržite ORS (donacije)
         type: file
         path: src/podaci/stranice/donacije.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-za-medije
+        label: Za medije
+        type: file
+        path: src/podaci/stranice/za-medije.json
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice
