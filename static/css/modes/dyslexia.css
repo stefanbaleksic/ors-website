@@ -1,0 +1,5 @@
+/* Panel Prikaz > Font za disleksiju (OpenDyslexic, SIL OFL): menja samo porodice slova. */
+html.disleksija {
+  --font-family-sans: "OpenDyslexic", sans-serif;
+  --font-family-display: "OpenDyslexic", sans-serif;
+}

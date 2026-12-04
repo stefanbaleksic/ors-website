@@ -1,0 +1,21 @@
+/* ORS: ulazni fajl stilova. build.py spaja sve fajlove ovim redom u jedan umanjen static/css/style.css.
+   Svaki sloj sme da koristi samo slojeve iznad sebe. Struktura: dokument „CSS struktura ORS sajta“. */
+
+/* 1. Foundation: samo tokeni (custom properties), bez selektora za elemente */
+@import "foundation/color-primitive.css";
+@import "foundation/color-semantic.css";
+@import "foundation/color-dark.css";
+@import "foundation/color-contrast.css";
+@import "foundation/typography.css";
+@import "foundation/spacing.css";
+@import "foundation/radius.css";
+@import "foundation/shadow.css";
+@import "foundation/size.css";
+@import "foundation/icons.css";
+
+/* Privremeno: stari stilovi dok se ne rasporede po slojevima ispod */
+@import "style.css";
+@import "primer/ors-primer.css";
+
+/* Režimi panela Prikaz */
+@import "modes/dyslexia.css";

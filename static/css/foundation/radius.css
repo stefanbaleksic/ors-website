@@ -1,0 +1,7 @@
+/* Zaobljenja (GitHub Primer): male kontrole 6 px, površine 12 px. Bez pill dugmadi. */
+:root {
+  --border-radius-small: 0.1875rem;    /* 3 px */
+  --border-radius-medium: 0.375rem;    /* 6 px: dugmad, polja */
+  --border-radius-large: 0.75rem;      /* 12 px: kartice, okviri */
+  --border-radius-full: 624.9375rem;   /* krug ili oznaka */
+}
