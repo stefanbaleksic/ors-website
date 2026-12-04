@@ -1,0 +1,20 @@
+/* „Da li vam je ova stranica pomogla?“ na dnu stranice. */
+.pomogla { padding: var(--space-8) 0 var(--space-2); }
+
+.pomogla-okvir { display: grid; gap: var(--space-3); padding: var(--space-5) var(--space-6); border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large); background: var(--bg-color-surface); max-width: 760px; }
+
+.pomogla h2 { margin: 0; font-size: 1.15rem; }
+
+.pomogla p { margin: 0; }
+
+.pomogla-dugmad { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+
+.pomogla-dugmad .dugme { min-width: 72px; }
+
+.pomogla-hvala:empty { display: none; }
+
+.pomogla-hvala { font-weight: 600; }
+
+.pomogla-napomena { font-size: .9rem; color: var(--fg-color-content-muted); }
+
+@media print { .pomogla { display: none; } }

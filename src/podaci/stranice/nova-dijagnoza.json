@@ -17,6 +17,16 @@
     },
     {
       "_block": "naslov",
+      "tekst": "Vodič korak po korak za vašu bolest",
+      "nivo": "2",
+      "id": "vasa-bolest"
+    },
+    {
+      "_block": "html",
+      "kod": "<p>Izaberite bolest i dobićete prve korake, pitanja za lekara i znake zbog kojih treba odmah da se javite lekaru.</p>\n<ul class=\"dijagnoza-izbor\"><li><a href=\"dijagnoza-reumatoidni-artritis.html\">Reumatoidni artritis</a></li><li><a href=\"dijagnoza-lupus.html\">Lupus</a></li><li><a href=\"dijagnoza-sistemska-skleroza.html\">Sistemska skleroza</a></li><li><a href=\"dijagnoza-aksijalni-spondiloartritis.html\">Aksijalni spondiloartritis (Behterevljeva bolest)</a></li><li><a href=\"dijagnoza-psorijazni-artritis.html\">Psorijazni artritis</a></li><li><a href=\"dijagnoza-fibromijalgija.html\">Fibromijalgija</a></li><li><a href=\"dijagnoza-osteoporoza.html\">Osteoporoza</a></li><li><a href=\"dijagnoza-osteoartroza.html\">Osteoartroza (artroza)</a></li><li><a href=\"dijagnoza-juvenilni-artritis.html\">Juvenilni idiopatski artritis (kod dece)</a></li></ul>"
+    },
+    {
+      "_block": "naslov",
       "tekst": "Pet koraka za prvi mesec",
       "nivo": "2"
     },

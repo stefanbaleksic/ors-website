@@ -1,0 +1,267 @@
+{
+ "_napomena": "NACRT 4. 12. 2026: medicinski tekst čeka stručnu proveru (lekar ili helper). Vodič „Upravo sam dobio dijagnozu“ po bolesti: stranice dijagnoza-<slug>.html, izbor bolesti na nova-dijagnoza.html.",
+ "bolesti": [
+  {
+   "slug": "reumatoidni-artritis",
+   "naziv": {"sr": "Reumatoidni artritis", "en": "Rheumatoid arthritis"},
+   "uvod": {"sr": "Reumatoidni artritis se danas leči mnogo uspešnije nego pre dvadeset godina. Što ranije terapija počne, to su veće šanse da zglobovi ostanu zdravi.", "en": "Rheumatoid arthritis is treated far more successfully today than twenty years ago. The earlier treatment starts, the better the chances of keeping your joints healthy."},
+   "koraci": [
+    {"naslov": {"sr": "Prva nedelja: zapišite dijagnozu i terapiju", "en": "Week one: write down the diagnosis and treatment"}, "tekst": {"sr": "Zamolite reumatologa da vam zapiše tačan naziv bolesti i lekove sa dozama. Najčešće se počinje metotreksatom, jednom nedeljno, uz folnu kiselinu drugog dana.", "en": "Ask your rheumatologist to write down the exact name of the disease and your medicines with doses. Treatment most often starts with methotrexate once a week, with folic acid on another day."}},
+    {"naslov": {"sr": "Strpljenje sa lekovima", "en": "Be patient with the medicines"}, "tekst": {"sr": "Osnovni lekovi deluju tek posle 6 do 12 nedelja. Do tada lekar može da propiše kratku terapiju kortikosteroidima. Ne prekidajte lekove sami, čak ni kad vam je bolje.", "en": "Basic medicines start working only after 6 to 12 weeks. Until then your doctor may prescribe a short course of corticosteroids. Do not stop the medicines yourself, even when you feel better."}},
+    {"naslov": {"sr": "Redovne analize krvi", "en": "Regular blood tests"}, "tekst": {"sr": "Uz metotreksat se prvih meseci analize rade češće (krvna slika, jetrene probe, funkcija bubrega), kasnije ređe. Sačuvajte sve nalaze u jednoj fascikli.", "en": "With methotrexate, blood tests (blood count, liver tests, kidney function) are done more often in the first months, later less often. Keep all results in one folder."}},
+    {"naslov": {"sr": "Cilj lečenja: remisija", "en": "The goal of treatment: remission"}, "tekst": {"sr": "Pitajte lekara koji je cilj i kako se meri, na primer skorom DAS28. Ako cilj nije postignut za tri do šest meseci, terapija se menja ili dopunjuje, a tada dolaze u obzir i biološki lekovi.", "en": "Ask your doctor what the goal is and how it is measured, for example with the DAS28 score. If the goal is not reached in three to six months, treatment is changed or added to, and biologic medicines may then be considered."}},
+    {"naslov": {"sr": "Vakcine i infekcije", "en": "Vaccines and infections"}, "tekst": {"sr": "Pre jače terapije proverite sa lekarom vakcine protiv gripa, pneumokoka i kovida. Sa povišenom temperaturom ili infekcijom javite se lekaru pre sledeće doze leka.", "en": "Before stronger treatment, check flu, pneumococcal and COVID vaccines with your doctor. If you have a fever or an infection, contact your doctor before the next dose."}},
+    {"naslov": {"sr": "Kretanje i zaštita zglobova", "en": "Movement and joint protection"}, "tekst": {"sr": "Svakodnevne lagane vežbe čuvaju pokretljivost i snagu. Kad zglob otekne, odmarajte ga, ali ga ne ostavljajte potpuno nepokretnim. Prestanak pušenja poboljšava dejstvo lekova.", "en": "Gentle daily exercise keeps your joints mobile and strong. When a joint swells, rest it, but do not keep it completely still. Stopping smoking makes the medicines work better."}}
+   ],
+   "pitanja": [
+    {"sr": "Koliko je bolest sada aktivna i kako ćemo to pratiti?", "en": "How active is the disease now and how will we monitor it?"},
+    {"sr": "Kog dana u nedelji da uzimam metotreksat, a kog folnu kiselinu?", "en": "Which day of the week should I take methotrexate, and which day folic acid?"},
+    {"sr": "Smem li da pijem alkohol uz ove lekove?", "en": "Can I drink alcohol with these medicines?"},
+    {"sr": "Šta da radim ako planiram trudnoću?", "en": "What should I do if I am planning a pregnancy?"}
+   ],
+   "hitno": [
+    {"sr": "temperatura, jak kašalj ili otežano disanje dok ste na terapiji", "en": "fever, a bad cough or shortness of breath while on treatment"},
+    {"sr": "ranice u ustima, modrice ili krvarenje bez razloga", "en": "mouth sores, bruising or bleeding for no reason"},
+    {"sr": "naglo otekao, crven i vruć zglob", "en": "a suddenly swollen, red and hot joint"}
+   ],
+   "linkovi": [
+    {"href": "bolest-reumatoidni-artritis.html", "sr": "Sve o reumatoidnom artritisu", "en": "All about rheumatoid arthritis"},
+    {"href": "vodic-metotreksat.html", "sr": "Vodič: metotreksat", "en": "Guide: methotrexate"},
+    {"href": "vodic-t2t.html", "sr": "Lečenje prema cilju (T2T)", "en": "Treat to target (T2T)"},
+    {"href": "vodic-ra-vezbe.html", "sr": "Vežbe kod reumatoidnog artritisa", "en": "Exercises for rheumatoid arthritis"}
+   ]
+  },
+  {
+   "slug": "lupus",
+   "naziv": {"sr": "Lupus", "en": "Lupus"},
+   "uvod": {"sr": "Lupus je kod svake osobe drugačiji. Većina ljudi uz redovno lečenje i praćenje živi aktivno, radi i planira porodicu.", "en": "Lupus is different for every person. With regular treatment and check-ups, most people live active lives, work and plan a family."},
+   "koraci": [
+    {"naslov": {"sr": "Saznajte koji organi su zahvaćeni", "en": "Find out which organs are affected"}, "tekst": {"sr": "Pitajte lekara da li lupus zahvata samo kožu i zglobove ili i bubrege, krv ili druge organe. Od toga zavise terapija i koliko često idete na kontrole.", "en": "Ask your doctor whether lupus affects only the skin and joints, or also the kidneys, blood or other organs. Treatment and how often you have check-ups depend on this."}},
+    {"naslov": {"sr": "Hidroksihlorohin se uzima stalno", "en": "Hydroxychloroquine is taken long-term"}, "tekst": {"sr": "Većina osoba sa lupusom dobija hidroksihlorohin. On smanjuje pogoršanja i štiti organe, ali deluje tek posle nekoliko nedelja. Jednom godišnje (ili kako lekar kaže) proverite oči kod oftalmologa.", "en": "Most people with lupus are given hydroxychloroquine. It reduces flares and protects organs, but it takes several weeks to work. Have your eyes checked by an eye doctor once a year (or as your doctor advises)."}},
+    {"naslov": {"sr": "Zaštita od sunca svaki dan", "en": "Sun protection every day"}, "tekst": {"sr": "Sunce može da pokrene pogoršanje. Koristite kremu sa visokim zaštitnim faktorom i šešir, i izbegavajte sunce sredinom dana, i kad je oblačno.", "en": "Sunlight can trigger a flare. Use high-factor sunscreen and a hat, and avoid the midday sun, even when it is cloudy."}},
+    {"naslov": {"sr": "Kontrole i analize urina", "en": "Check-ups and urine tests"}, "tekst": {"sr": "Redovne analize krvi i urina otkrivaju promene pre nego što ih osetite, naročito na bubrezima. Merite i krvni pritisak.", "en": "Regular blood and urine tests find changes before you feel them, especially in the kidneys. Also check your blood pressure."}},
+    {"naslov": {"sr": "Upoznajte svoje znake pogoršanja", "en": "Learn your signs of a flare"}, "tekst": {"sr": "Vodite dnevnik umora, bolova, osipa i temperature. Tako ćete lakše prepoznati pogoršanje i na vreme se javiti lekaru.", "en": "Keep a diary of tiredness, pain, rashes and temperature. This makes it easier to recognise a flare and contact your doctor in time."}},
+    {"naslov": {"sr": "Trudnoću planirajte sa lekarom", "en": "Plan pregnancy with your doctor"}, "tekst": {"sr": "Trudnoća je moguća, ali je najbolje da počne kad je bolest mirna bar šest meseci i uz lekove koji su bezbedni u trudnoći.", "en": "Pregnancy is possible, but it is best when the disease has been quiet for at least six months, with medicines that are safe in pregnancy."}}
+   ],
+   "pitanja": [
+    {"sr": "Koje organe lupus zahvata kod mene?", "en": "Which organs does lupus affect in my case?"},
+    {"sr": "Koliko često treba da radim analizu urina?", "en": "How often should I have a urine test?"},
+    {"sr": "Koje vakcine smem da primim?", "en": "Which vaccines can I have?"},
+    {"sr": "Koja kontracepcija je bezbedna za mene?", "en": "Which contraception is safe for me?"}
+   ],
+   "hitno": [
+    {"sr": "otok nogu ili lica, penušav ili taman urin", "en": "swollen legs or face, foamy or dark urine"},
+    {"sr": "bol u grudima ili otežano disanje", "en": "chest pain or shortness of breath"},
+    {"sr": "visoka temperatura, jaka glavobolja ili zbunjenost", "en": "high fever, severe headache or confusion"}
+   ],
+   "linkovi": [
+    {"href": "bolest-lupus.html", "sr": "Sve o lupusu", "en": "All about lupus"},
+    {"href": "vodic-lupus.html", "sr": "Vodič: život sa lupusom", "en": "Guide: living with lupus"},
+    {"href": "vodic-reproduktivno-zdravlje.html", "sr": "Trudnoća i reproduktivno zdravlje", "en": "Pregnancy and reproductive health"},
+    {"href": "vodic-imunizacija.html", "sr": "Vakcine kod reumatskih bolesti", "en": "Vaccines in rheumatic diseases"}
+   ]
+  },
+  {
+   "slug": "sistemska-skleroza",
+   "naziv": {"sr": "Sistemska skleroza", "en": "Systemic sclerosis"},
+   "uvod": {"sr": "Sistemska skleroza je retka bolest i tok joj je kod svakoga drugačiji. Najvažnije je da se rano i redovno proveravaju pluća, srce i bubrezi.", "en": "Systemic sclerosis is a rare disease and its course is different for everyone. The most important thing is early and regular checking of the lungs, heart and kidneys."},
+   "koraci": [
+    {"naslov": {"sr": "Lečite se u centru koji poznaje bolest", "en": "Get treated at a centre that knows the disease"}, "tekst": {"sr": "Pitajte reumatologa da li je potrebno da vas prati i centar koji leči mnogo osoba sa sistemskom sklerozom.", "en": "Ask your rheumatologist whether you should also be followed by a centre that treats many people with systemic sclerosis."}},
+    {"naslov": {"sr": "Početni pregledi pluća i srca", "en": "First lung and heart tests"}, "tekst": {"sr": "Na početku se obično rade spirometrija sa difuzijom, snimak pluća i ultrazvuk srca. Kasnije se ponavljaju, najčešće jednom godišnje.", "en": "At the start, breathing tests, a lung scan and a heart ultrasound are usually done. They are then repeated, most often once a year."}},
+    {"naslov": {"sr": "Merite krvni pritisak", "en": "Check your blood pressure"}, "tekst": {"sr": "Naglo povišen pritisak može biti znak oštećenja bubrega. Imajte aparat kod kuće i zapisujte vrednosti, naročito prvih godina bolesti.", "en": "A sudden rise in blood pressure can be a sign of kidney damage. Keep a monitor at home and write down the readings, especially in the first years of the disease."}},
+    {"naslov": {"sr": "Čuvajte prste od hladnoće", "en": "Keep your fingers warm"}, "tekst": {"sr": "Kod Rejnoovog fenomena nosite rukavice i tople čarape, izbegavajte nagle promene temperature i ne pušite. Ranice na prstima pokažite lekaru odmah.", "en": "With Raynaud's phenomenon, wear gloves and warm socks, avoid sudden temperature changes and do not smoke. Show any sores on your fingers to your doctor straight away."}},
+    {"naslov": {"sr": "Koža, usta i varenje", "en": "Skin, mouth and digestion"}, "tekst": {"sr": "Kremom negujte kožu svaki dan, vežbajte otvaranje usta i redovno idite kod stomatologa. Gorušicu i otežano gutanje recite lekaru, jer se dobro leče.", "en": "Moisturise your skin every day, do mouth-opening exercises and see your dentist regularly. Tell your doctor about heartburn and difficulty swallowing, as they can be treated well."}},
+    {"naslov": {"sr": "Vežbe za ruke", "en": "Hand exercises"}, "tekst": {"sr": "Svakodnevne vežbe istezanja prstiju i šaka pomažu da ruke ostanu pokretne. Fizioterapeut može da vam pokaže koje.", "en": "Daily stretching exercises for your fingers and hands help keep them mobile. A physiotherapist can show you which ones."}}
+   ],
+   "pitanja": [
+    {"sr": "Koji oblik bolesti imam i šta to znači za pluća i srce?", "en": "Which form of the disease do I have and what does it mean for my lungs and heart?"},
+    {"sr": "Koliko često da radim pregled pluća i ultrazvuk srca?", "en": "How often should I have lung tests and a heart ultrasound?"},
+    {"sr": "Koji pritisak je za mene opasan?", "en": "What blood pressure is dangerous for me?"},
+    {"sr": "Šta da radim kad se pojavi ranica na prstu?", "en": "What should I do when a sore appears on my finger?"}
+   ],
+   "hitno": [
+    {"sr": "naglo povišen krvni pritisak, glavobolja ili mutan vid", "en": "a sudden rise in blood pressure, headache or blurred vision"},
+    {"sr": "prst koji pobeli ili poplavi i ne vraća boju", "en": "a finger that turns white or blue and does not regain its colour"},
+    {"sr": "pojačan nedostatak vazduha", "en": "increasing shortness of breath"}
+   ],
+   "linkovi": [
+    {"href": "bolest-sistemska-skleroza.html", "sr": "Sve o sistemskoj sklerozi", "en": "All about systemic sclerosis"},
+    {"href": "vodic-sistemska-skleroza.html", "sr": "Vodič: sistemska skleroza", "en": "Guide: systemic sclerosis"},
+    {"href": "tema-sistemska-skleroza.html", "sr": "Tekstovi i iskustva", "en": "Articles and experiences"}
+   ]
+  },
+  {
+   "slug": "aksijalni-spondiloartritis",
+   "naziv": {"sr": "Aksijalni spondiloartritis (Behterevljeva bolest)", "en": "Axial spondyloarthritis (Bechterew's disease)"},
+   "uvod": {"sr": "Kod aksijalnog spondiloartritisa redovno vežbanje je deo lečenja isto koliko i lekovi. Mnogi ljudi uz terapiju žive bez većih ograničenja.", "en": "In axial spondyloarthritis, regular exercise is as much a part of treatment as medicine. With treatment, many people live without major limitations."},
+   "koraci": [
+    {"naslov": {"sr": "Vežbajte svaki dan", "en": "Exercise every day"}, "tekst": {"sr": "Vežbe istezanja, disanja i držanja tela čuvaju pokretljivost kičme. Najbolje je da vežbe nauči fizioterapeut, a da ih radite kod kuće svakog dana. Plivanje je odličan dodatak.", "en": "Stretching, breathing and posture exercises keep your spine mobile. It is best to learn them from a physiotherapist and do them at home every day. Swimming is an excellent addition."}},
+    {"naslov": {"sr": "Lekovi protiv zapaljenja", "en": "Anti-inflammatory medicines"}, "tekst": {"sr": "Prvi lekovi su obično nesteroidni antiinflamatorni lekovi (NSAIL). Pitajte lekara kako da ih uzimate i kako da zaštitite želudac.", "en": "The first medicines are usually non-steroidal anti-inflammatory drugs (NSAIDs). Ask your doctor how to take them and how to protect your stomach."}},
+    {"naslov": {"sr": "Ako NSAIL ne pomažu", "en": "If NSAIDs do not help"}, "tekst": {"sr": "Kad posle nekoliko nedelja nema dovoljno poboljšanja, reumatolog procenjuje aktivnost bolesti (na primer skorom BASDAI ili ASDAS) i može da predloži biološki lek.", "en": "If there is not enough improvement after a few weeks, the rheumatologist assesses disease activity (for example with the BASDAI or ASDAS score) and may suggest a biologic medicine."}},
+    {"naslov": {"sr": "Oči i creva", "en": "Eyes and bowel"}, "tekst": {"sr": "Bolno, crveno oko koje ne podnosi svetlo može biti uveitis i traži pregled oftalmologa isti dan. Dugotrajne proleve i krv u stolici recite lekaru.", "en": "A painful red eye that cannot bear light may be uveitis and needs an eye doctor the same day. Tell your doctor about long-lasting diarrhoea or blood in your stool."}},
+    {"naslov": {"sr": "Prestanite da pušite", "en": "Stop smoking"}, "tekst": {"sr": "Pušenje ubrzava ukočenost kičme i slabi dejstvo lekova. Pitajte izabranog lekara za pomoć pri odvikavanju.", "en": "Smoking speeds up stiffening of the spine and weakens the effect of medicines. Ask your GP for help with quitting."}},
+    {"naslov": {"sr": "Držanje tela na poslu", "en": "Posture at work"}, "tekst": {"sr": "Podesite stolicu i ekran, ustanite i protegnite se na svakih pola sata. Spavajte na čvrstom dušeku sa niskim jastukom.", "en": "Adjust your chair and screen, and get up and stretch every half hour. Sleep on a firm mattress with a low pillow."}}
+   ],
+   "pitanja": [
+    {"sr": "Koje vežbe su najbolje za mene i ko može da mi ih pokaže?", "en": "Which exercises are best for me and who can show me?"},
+    {"sr": "Koliko dugo smem da uzimam NSAIL i kako da zaštitim želudac?", "en": "How long can I take NSAIDs and how do I protect my stomach?"},
+    {"sr": "Kako ćemo meriti da li terapija deluje?", "en": "How will we measure whether treatment is working?"},
+    {"sr": "Šta da radim ako me zaboli oko?", "en": "What should I do if my eye starts to hurt?"}
+   ],
+   "hitno": [
+    {"sr": "bolno crveno oko, zamućen vid ili smetnja na svetlu", "en": "a painful red eye, blurred vision or sensitivity to light"},
+    {"sr": "crna stolica ili povraćanje krvi dok uzimate NSAIL", "en": "black stools or vomiting blood while taking NSAIDs"},
+    {"sr": "slabost ili utrnulost nogu posle pada ili udarca u leđa", "en": "weakness or numbness in the legs after a fall or a blow to the back"}
+   ],
+   "linkovi": [
+    {"href": "bolest-aksijalni-spondiloartritis.html", "sr": "Sve o aksijalnom spondiloartritisu", "en": "All about axial spondyloarthritis"},
+    {"href": "vodic-ankilozirajuci-spondilitis.html", "sr": "Vodič: ankilozirajući spondilitis", "en": "Guide: ankylosing spondylitis"},
+    {"href": "vezbe-za-zglobove.html", "sr": "Vežbe za zglobove", "en": "Joint exercises"}
+   ]
+  },
+  {
+   "slug": "psorijazni-artritis",
+   "naziv": {"sr": "Psorijazni artritis", "en": "Psoriatic arthritis"},
+   "uvod": {"sr": "Psorijazni artritis zahvata zglobove, a često i kožu i nokte. Danas postoji mnogo lekova koji leče i kožu i zglobove zajedno.", "en": "Psoriatic arthritis affects the joints, and often the skin and nails too. Today there are many medicines that treat skin and joints together."},
+   "koraci": [
+    {"naslov": {"sr": "Povežite reumatologa i dermatologa", "en": "Connect your rheumatologist and dermatologist"}, "tekst": {"sr": "Recite svakom lekaru šta vam propisuje drugi. Neki lekovi deluju na oba problema, pa je dobro da odluku donesu zajedno.", "en": "Tell each doctor what the other has prescribed. Some medicines work on both problems, so it is good if they decide together."}},
+    {"naslov": {"sr": "Zapišite koji zglobovi bole", "en": "Note which joints hurt"}, "tekst": {"sr": "Bol u petama, otečen ceo prst (kao kobasica) ili bol u leđima deo su iste bolesti. Zapisujte ih, da bi lekar imao celu sliku.", "en": "Pain in the heels, a whole swollen finger (like a sausage) or back pain are part of the same disease. Write them down so your doctor has the full picture."}},
+    {"naslov": {"sr": "Počnite terapiju i budite strpljivi", "en": "Start treatment and be patient"}, "tekst": {"sr": "Osnovni lekovi, kao metotreksat, deluju posle nekoliko nedelja. Ako ne pomognu, uvode se biološki ili ciljani lekovi.", "en": "Basic medicines such as methotrexate work after a few weeks. If they do not help, biologic or targeted medicines are introduced."}},
+    {"naslov": {"sr": "Srce, težina i šećer", "en": "Heart, weight and blood sugar"}, "tekst": {"sr": "Osobe sa psorijaznim artritisom češće imaju povišen pritisak, holesterol i šećer. Proverite ih kod izabranog lekara bar jednom godišnje.", "en": "People with psoriatic arthritis more often have high blood pressure, cholesterol and blood sugar. Have them checked by your GP at least once a year."}},
+    {"naslov": {"sr": "Kretanje i zdrava težina", "en": "Movement and a healthy weight"}, "tekst": {"sr": "Redovna fizička aktivnost i manja telesna težina smanjuju opterećenje zglobova i mogu da poboljšaju dejstvo lekova.", "en": "Regular physical activity and lower body weight reduce strain on the joints and can make medicines work better."}},
+    {"naslov": {"sr": "Nega kože i noktiju", "en": "Skin and nail care"}, "tekst": {"sr": "Kožu negujte svakog dana, a nokte držite kratko podsečene. Stres i infekcije mogu da pokrenu pogoršanje kože.", "en": "Moisturise your skin every day and keep your nails trimmed short. Stress and infections can trigger a skin flare."}}
+   ],
+   "pitanja": [
+    {"sr": "Da li lek koji dobijam leči i kožu i zglobove?", "en": "Does the medicine I am given treat both skin and joints?"},
+    {"sr": "Da li bol u leđima ili petama ima veze sa ovom bolešću?", "en": "Is my back or heel pain related to this disease?"},
+    {"sr": "Koje analize treba redovno da radim?", "en": "Which tests should I have regularly?"},
+    {"sr": "Kada dolazi u obzir biološki lek?", "en": "When might a biologic medicine be considered?"}
+   ],
+   "hitno": [
+    {"sr": "temperatura ili infekcija dok ste na terapiji", "en": "fever or an infection while on treatment"},
+    {"sr": "bolno crveno oko ili zamućen vid", "en": "a painful red eye or blurred vision"},
+    {"sr": "naglo pogoršanje kože po celom telu", "en": "a sudden flare of the skin over the whole body"}
+   ],
+   "linkovi": [
+    {"href": "bolest-psorijazni-artritis.html", "sr": "Sve o psorijaznom artritisu", "en": "All about psoriatic arthritis"},
+    {"href": "vodic-bioloski-lekovi.html", "sr": "Vodič: biološki lekovi", "en": "Guide: biologic medicines"},
+    {"href": "vodic-metotreksat.html", "sr": "Vodič: metotreksat", "en": "Guide: methotrexate"}
+   ]
+  },
+  {
+   "slug": "fibromijalgija",
+   "naziv": {"sr": "Fibromijalgija", "en": "Fibromyalgia"},
+   "uvod": {"sr": "Bol kod fibromijalgije je stvaran, iako ga analize ne pokazuju. Bolest ne oštećuje zglobove ni organe, a najviše pomažu kretanje, san i razumevanje okoline.", "en": "Fibromyalgia pain is real, even though tests do not show it. The disease does not damage joints or organs, and movement, sleep and understanding from those around you help most."},
+   "koraci": [
+    {"naslov": {"sr": "Razumite šta je fibromijalgija", "en": "Understand what fibromyalgia is"}, "tekst": {"sr": "Nervni sistem pojačano doživljava bol. Kada razumete zašto boli, lakše je da birate šta pomaže, a strah od oštećenja tela se smanjuje.", "en": "The nervous system amplifies pain. Once you understand why it hurts, it is easier to choose what helps, and fear of damage to the body becomes smaller."}},
+    {"naslov": {"sr": "Krenite polako sa kretanjem", "en": "Start moving slowly"}, "tekst": {"sr": "Šetnja, plivanje ili vežbe u toploj vodi, počevši sa nekoliko minuta dnevno i povećavajući postepeno, najbolje su proverena pomoć.", "en": "Walking, swimming or exercise in warm water, starting with a few minutes a day and increasing gradually, are the best-proven help."}},
+    {"naslov": {"sr": "Sredite san", "en": "Improve your sleep"}, "tekst": {"sr": "Odlazite na spavanje i budite se u isto vreme, izbegavajte ekran i kafu uveče. Ako i dalje loše spavate, recite lekaru.", "en": "Go to bed and get up at the same time, and avoid screens and coffee in the evening. If you still sleep badly, tell your doctor."}},
+    {"naslov": {"sr": "Rasporedite snagu", "en": "Pace yourself"}, "tekst": {"sr": "U dobrim danima ne radite sve odjednom. Planirajte odmor između obaveza, da biste izbegli dane kada ne možete da ustanete.", "en": "On good days, do not do everything at once. Plan rest between tasks to avoid days when you cannot get up."}},
+    {"naslov": {"sr": "Lekovi pomažu samo delimično", "en": "Medicines help only partly"}, "tekst": {"sr": "Neki lekovi mogu da ublaže bol i poboljšaju san, ali najbolje deluju uz kretanje. Jaki lekovi protiv bolova obično ne pomažu kod fibromijalgije.", "en": "Some medicines can ease pain and improve sleep, but they work best together with movement. Strong painkillers usually do not help in fibromyalgia."}},
+    {"naslov": {"sr": "Potražite podršku", "en": "Seek support"}, "tekst": {"sr": "Psihološka podrška i razgovor sa ljudima koji imaju isto iskustvo smanjuju osećaj usamljenosti. Pozovite helpera ili dođite na grupu podrške.", "en": "Psychological support and talking with people who have the same experience reduce the feeling of being alone. Call a helper or come to a support group."}}
+   ],
+   "pitanja": [
+    {"sr": "Da li su isključene druge bolesti koje liče na fibromijalgiju?", "en": "Have other diseases that look like fibromyalgia been ruled out?"},
+    {"sr": "Kakvo vežbanje je za mene bezbedno za početak?", "en": "What exercise is safe for me to start with?"},
+    {"sr": "Da li mi može pomoći psiholog ili program za bol?", "en": "Could a psychologist or a pain programme help me?"},
+    {"sr": "Kako da poboljšam san?", "en": "How can I improve my sleep?"}
+   ],
+   "hitno": [
+    {"sr": "otok, crvenilo ili toplina zgloba (to nije deo fibromijalgije)", "en": "swelling, redness or warmth of a joint (this is not part of fibromyalgia)"},
+    {"sr": "gubitak težine bez razloga ili temperatura", "en": "unexplained weight loss or fever"},
+    {"sr": "misli o samopovređivanju: odmah pozovite 194 ili najbližu hitnu pomoć", "en": "thoughts of self-harm: call the emergency number 194 or go to the nearest emergency department straight away"}
+   ],
+   "linkovi": [
+    {"href": "bolest-fibromijalgija.html", "sr": "Sve o fibromijalgiji", "en": "All about fibromyalgia"},
+    {"href": "vodic-torba-protiv-bola.html", "sr": "Torba protiv bola", "en": "Pain toolkit"},
+    {"href": "tema-psiholoski-kutak.html", "sr": "Psihološki kutak", "en": "Psychology corner"}
+   ]
+  },
+  {
+   "slug": "osteoporoza",
+   "naziv": {"sr": "Osteoporoza", "en": "Osteoporosis"},
+   "uvod": {"sr": "Osteoporoza ne boli dok ne dođe do preloma. Cilj lečenja je da se prelomi spreče, a lekovi, ishrana i kretanje zajedno to dobro postižu.", "en": "Osteoporosis does not hurt until a fracture happens. The aim of treatment is to prevent fractures, and medicines, diet and exercise together do this well."},
+   "koraci": [
+    {"naslov": {"sr": "Zapišite nalaz denzitometrije", "en": "Write down your bone density result"}, "tekst": {"sr": "Sačuvajte nalaz DXA (T-skor) i pitajte koliki je vaš rizik od preloma. Pregled se obično ponavlja posle jedne do dve godine.", "en": "Keep your DXA result (T-score) and ask what your fracture risk is. The scan is usually repeated after one to two years."}},
+    {"naslov": {"sr": "Uzimajte lek tačno po uputstvu", "en": "Take the medicine exactly as instructed"}, "tekst": {"sr": "Neke tablete za kosti piju se jednom nedeljno ili mesečno, ujutru na prazan stomak, sa punom čašom vode, i ne leže se pola sata posle toga. Pitajte lekara za svoj lek.", "en": "Some bone tablets are taken once a week or once a month, in the morning on an empty stomach, with a full glass of water, without lying down for half an hour afterwards. Ask your doctor about your medicine."}},
+    {"naslov": {"sr": "Kalcijum i vitamin D", "en": "Calcium and vitamin D"}, "tekst": {"sr": "Mleko, jogurt, sir i zeleno povrće daju kalcijum. Lekar će vam reći da li vam treba i dodatak vitamina D ili kalcijuma.", "en": "Milk, yoghurt, cheese and green vegetables provide calcium. Your doctor will tell you whether you also need a vitamin D or calcium supplement."}},
+    {"naslov": {"sr": "Vežbe za snagu i ravnotežu", "en": "Exercises for strength and balance"}, "tekst": {"sr": "Hodanje i vežbe sa opterećenjem jačaju kosti, a vežbe ravnoteže smanjuju padove. Izbegavajte nagla savijanja i podizanje teškog tereta.", "en": "Walking and weight-bearing exercise strengthen bones, and balance exercises reduce falls. Avoid sudden bending and lifting heavy loads."}},
+    {"naslov": {"sr": "Sprečite padove kod kuće", "en": "Prevent falls at home"}, "tekst": {"sr": "Uklonite tepihe o koje se može saplesti, upalite svetlo noću, stavite rukohvate u kupatilo i nosite obuću koja ne kliza.", "en": "Remove rugs you could trip on, turn on a light at night, fit grab rails in the bathroom and wear non-slip shoes."}},
+    {"naslov": {"sr": "Stomatolog pre nekih lekova", "en": "See a dentist before some medicines"}, "tekst": {"sr": "Pre nekih lekova za kosti dobro je da završite veće stomatološke zahvate. Recite stomatologu koji lek uzimate.", "en": "Before some bone medicines, it is good to finish any major dental work. Tell your dentist which medicine you take."}}
+   ],
+   "pitanja": [
+    {"sr": "Koliki je moj rizik od preloma u narednih deset godina?", "en": "What is my risk of fracture in the next ten years?"},
+    {"sr": "Koliko dugo treba da uzimam ovaj lek?", "en": "How long should I take this medicine?"},
+    {"sr": "Da li mi treba vitamin D i u kojoj dozi?", "en": "Do I need vitamin D, and in what dose?"},
+    {"sr": "Koje vežbe smem da radim?", "en": "Which exercises can I do?"}
+   ],
+   "hitno": [
+    {"sr": "iznenadan jak bol u leđima posle podizanja ili kašlja", "en": "sudden severe back pain after lifting or coughing"},
+    {"sr": "bol u kuku ili preponi posle pada", "en": "hip or groin pain after a fall"},
+    {"sr": "bol ili otok vilice, rana u ustima koja ne zarasta", "en": "jaw pain or swelling, a mouth sore that does not heal"}
+   ],
+   "linkovi": [
+    {"href": "bolest-osteoporoza.html", "sr": "Sve o osteoporozi", "en": "All about osteoporosis"},
+    {"href": "vodic-osteoporoza.html", "sr": "Vodič: osteoporoza", "en": "Guide: osteoporosis"},
+    {"href": "vodic-ishrana-artritis.html", "sr": "Ishrana kod reumatskih bolesti", "en": "Diet in rheumatic diseases"}
+   ]
+  },
+  {
+   "slug": "osteoartroza",
+   "naziv": {"sr": "Osteoartroza (artroza)", "en": "Osteoarthritis"},
+   "uvod": {"sr": "Artroza je najčešća bolest zglobova. Kretanje ne troši zglob, nego ga štiti: vežbe i zdrava težina pomažu više od bilo kog leka.", "en": "Osteoarthritis is the most common joint disease. Movement does not wear the joint out but protects it: exercise and a healthy weight help more than any medicine."},
+   "koraci": [
+    {"naslov": {"sr": "Vežbe su osnovno lečenje", "en": "Exercise is the main treatment"}, "tekst": {"sr": "Vežbe za snagu mišića oko zgloba i za pokretljivost smanjuju bol. Pitajte za uput kod fizijatra ili fizioterapeuta i vežbajte kod kuće redovno.", "en": "Exercises that strengthen the muscles around the joint and keep it mobile reduce pain. Ask for a referral to a rehabilitation doctor or physiotherapist and exercise at home regularly."}},
+    {"naslov": {"sr": "Smanjite opterećenje zgloba", "en": "Reduce the load on the joint"}, "tekst": {"sr": "Svaki izgubljeni kilogram manje opterećuje kolena i kukove. Udobna obuća, štap u suprotnoj ruci i pauze tokom hoda takođe pomažu.", "en": "Every kilo lost puts less strain on knees and hips. Comfortable shoes, a stick in the opposite hand and breaks while walking also help."}},
+    {"naslov": {"sr": "Lekovi protiv bolova pametno", "en": "Use painkillers wisely"}, "tekst": {"sr": "Gelovi za kožu i lekovi protiv bolova koriste se kad bol pojača. Pitajte lekara koje i koliko dugo smete da uzimate, naročito ako imate bolesti želuca, srca ili bubrega.", "en": "Skin gels and painkillers are used when pain increases. Ask your doctor which ones and for how long you may take them, especially if you have stomach, heart or kidney problems."}},
+    {"naslov": {"sr": "Toplo i hladno", "en": "Heat and cold"}, "tekst": {"sr": "Toplota opušta ukočen zglob, a hladna obloga smiruje otok posle napora. Probajte šta vama prija.", "en": "Heat relaxes a stiff joint, and a cold pack calms swelling after exertion. Try what works for you."}},
+    {"naslov": {"sr": "Kada razgovarati o operaciji", "en": "When to discuss surgery"}, "tekst": {"sr": "Ako bol i ukočenost i pored lečenja ozbiljno ometaju san i svakodnevni život, ortoped može da proceni da li je ugradnja veštačkog zgloba dobro rešenje.", "en": "If pain and stiffness seriously disturb your sleep and daily life despite treatment, an orthopaedic surgeon can assess whether joint replacement is a good option."}}
+   ],
+   "pitanja": [
+    {"sr": "Koje vežbe su najbolje za moj zglob?", "en": "Which exercises are best for my joint?"},
+    {"sr": "Koje lekove protiv bolova smem da uzimam i koliko dugo?", "en": "Which painkillers can I take and for how long?"},
+    {"sr": "Da li mi treba pomagalo, uložak ili štap?", "en": "Do I need an aid, an insole or a walking stick?"},
+    {"sr": "Kada treba da razmišljam o operaciji?", "en": "When should I think about surgery?"}
+   ],
+   "hitno": [
+    {"sr": "zglob koji je naglo otekao, crven i vruć, naročito uz temperaturu", "en": "a joint that is suddenly swollen, red and hot, especially with a fever"},
+    {"sr": "noga koja ne može da nosi težinu posle pada", "en": "a leg that cannot bear weight after a fall"},
+    {"sr": "otok i bol u listu", "en": "swelling and pain in the calf"}
+   ],
+   "linkovi": [
+    {"href": "bolest-osteoartroza.html", "sr": "Sve o osteoartrozi", "en": "All about osteoarthritis"},
+    {"href": "vodic-osteoartroza.html", "sr": "Vodič: osteoartroza", "en": "Guide: osteoarthritis"},
+    {"href": "vezbe-za-zglobove.html", "sr": "Vežbe za zglobove", "en": "Joint exercises"}
+   ]
+  },
+  {
+   "slug": "juvenilni-artritis",
+   "naziv": {"sr": "Juvenilni idiopatski artritis (kod dece)", "en": "Juvenile idiopathic arthritis (in children)"},
+   "uvod": {"sr": "Ova stranica je za roditelje. Većina dece sa juvenilnim artritisom uz savremeno lečenje ide u školu, igra se i bavi sportom kao i druga deca.", "en": "This page is for parents. With modern treatment, most children with juvenile arthritis go to school, play and do sport like other children."},
+   "koraci": [
+    {"naslov": {"sr": "Dečji reumatolog vodi lečenje", "en": "A paediatric rheumatologist leads treatment"}, "tekst": {"sr": "Lečenje dece vodi dečji reumatolog. Zapišite tačan oblik bolesti, jer od njega zavise lekovi i kontrole.", "en": "Children's treatment is led by a paediatric rheumatologist. Write down the exact type of the disease, as medicines and check-ups depend on it."}},
+    {"naslov": {"sr": "Redovni pregledi očiju", "en": "Regular eye checks"}, "tekst": {"sr": "Zapaljenje oka (uveitis) kod dece često ne boli i ne vidi se. Zato su redovni pregledi kod oftalmologa obavezni, i kad je dete dobro.", "en": "Eye inflammation (uveitis) in children often does not hurt and cannot be seen. That is why regular eye doctor check-ups are essential, even when the child is well."}},
+    {"naslov": {"sr": "Lekovi i injekcije bez straha", "en": "Medicines and injections without fear"}, "tekst": {"sr": "Mnoga deca dobijaju metotreksat ili biološki lek kao injekciju. Medicinska sestra može da vas nauči kako da je date kod kuće mirno i bezbolnije.", "en": "Many children are given methotrexate or a biologic medicine as an injection. A nurse can teach you how to give it at home calmly and with less pain."}},
+    {"naslov": {"sr": "Vakcine po dogovoru sa lekarom", "en": "Vaccines as agreed with the doctor"}, "tekst": {"sr": "Neke vakcine se ne daju uz određene lekove. Pre svake vakcinacije pitajte reumatologa.", "en": "Some vaccines are not given with certain medicines. Ask the rheumatologist before every vaccination."}},
+    {"naslov": {"sr": "Škola i sport", "en": "School and sport"}, "tekst": {"sr": "Obavestite učitelja ili razrednog starešinu o bolesti. Dete treba da se kreće i bavi sportom koliko može, uz pauze kad je potrebno.", "en": "Tell the teacher about the disease. Your child should move and play sport as much as they can, with breaks when needed."}},
+    {"naslov": {"sr": "Brinite i o sebi", "en": "Take care of yourself too"}, "tekst": {"sr": "Dijagnoza deteta je teška i za roditelje. Razgovarajte sa drugim roditeljima i potražite podršku za celu porodicu.", "en": "A child's diagnosis is hard for parents too. Talk to other parents and look for support for the whole family."}}
+   ],
+   "pitanja": [
+    {"sr": "Koji oblik juvenilnog artritisa ima naše dete?", "en": "Which type of juvenile arthritis does our child have?"},
+    {"sr": "Koliko često treba pregled očiju?", "en": "How often are eye checks needed?"},
+    {"sr": "Kako lek utiče na rast i vakcine?", "en": "How does the medicine affect growth and vaccines?"},
+    {"sr": "Šta da kažemo u školi?", "en": "What should we tell the school?"}
+   ],
+   "hitno": [
+    {"sr": "visoka temperatura ili osip dok je dete na terapiji", "en": "a high fever or rash while the child is on treatment"},
+    {"sr": "crveno oko, zamućen vid ili dete žmirka na svetlu", "en": "a red eye, blurred vision or the child squinting in light"},
+    {"sr": "dete koje odjednom ne može da hoda ili koristi ruku", "en": "a child who suddenly cannot walk or use an arm"}
+   ],
+   "linkovi": [
+    {"href": "bolest-juvenilni-artritis.html", "sr": "Sve o juvenilnom artritisu", "en": "All about juvenile arthritis"},
+    {"href": "porodica.html", "sr": "Za porodicu i negovatelje", "en": "For family and carers"},
+    {"href": "vodic-imunizacija.html", "sr": "Vakcine kod reumatskih bolesti", "en": "Vaccines in rheumatic diseases"}
+   ]
+  }
+ ]
+}

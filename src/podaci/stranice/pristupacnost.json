@@ -8,7 +8,7 @@
   "blokovi": [
     {
       "_block": "html",
-      "kod": "<p class=\"napomena-datum\">Izjava je pripremljena 26. 11. 2026. Proverava se posle svake veće izmene sajta, a najmanje jednom godišnje.</p>"
+      "kod": "<p class=\"napomena-datum\">Izjava je pripremljena 26. 11. 2026, a poslednji put dopunjena 4. 12. 2026. Proverava se posle svake veće izmene sajta, a najmanje jednom godišnje.</p>"
     },
     {
       "_block": "naslov",
@@ -19,7 +19,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Cilj je da sajt ispunjava smernice za pristupačnost veb sadržaja WCAG 2.2 na nivou AA. Sajt je <strong>delimično usklađen</strong> sa ovim standardom: nove stranice ga ispunjavaju, a izuzeci su navedeni niže.</p>"
+      "sadrzaj": "<p>Cilj je da sajt ispunjava evropski standard <strong>EN 301 549</strong> (verzija 3.2.1), poglavlje 9 za veb stranice i poglavlje 10 za dokumente, kao i smernice za pristupačnost veb sadržaja <strong>WCAG 2.2 na nivou AA</strong>. EN 301 549 za veb traži WCAG 2.1 AA, pa ispunjavanjem WCAG 2.2 AA sajt ispunjava i taj deo standarda.</p><p>Sajt je <strong>delimično usklađen</strong>: nove stranice ispunjavaju standard, a izuzeci su navedeni niže u delu „Šta još nije pristupačno“.</p>"
     },
     {
       "_block": "naslov",
@@ -30,7 +30,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<ul>\n      <li>Sajtom se može kretati samo tastaturom. Prvi taster Tab vodi na link „Preskoči na sadržaj“, a fokus je uvek jasno vidljiv.</li>\n      <li>Stranice imaju jasnu strukturu naslova, oznake delova i opise slika, pa se dobro čitaju čitačem ekrana.</li>\n      <li>Dugme „Prikaz“ (ikonica pristupačnosti u gornjoj traci) otvara panel u kome birate veličinu teksta u tri koraka, font za disleksiju, veći razmak, poravnanje levo, tamni režim, visok kontrast, istaknute linkove, režime vida, smanjene pokrete, veći kursor i jači fokus, režim čitanja, lenjir za čitanje i skrivanje slika. Brzi izbor „Slabiji vid“, „Disleksija“ ili „Migrena i vrtoglavica“ uključuje više opcija jednim klikom, a „Vrati podrazumevano“ sve isključuje odjednom. Sajt pamti izbor u vašem pregledaču.</li>\n      <li>Dugme „Čitaj naglas“ na dužim tekstovima čita stranicu glasom vašeg uređaja i ističe deo koji se upravo čita. Čitanje možete pauzirati i izabrati sporije ili brže čitanje.</li>\n      <li>Greške u obrascima prikazuju se tekstom, ne samo bojom, a fokus ide na prvo pogrešno polje.</li>\n      <li>Sajt postoji na latinici, ćirilici i, delimično, na engleskom jeziku. Jezik stranice je označen, pa čitač ekrana bira pravi izgovor.</li>\n      <li>Video se ne pokreće sam, a plejer traži titlove na jeziku stranice.</li>\n      <li>Najvažnije brošure i obrasci postoje i kao obične stranice, na primer <a href=\"vodic-t2t.html\">vodič T2T</a> i <a href=\"priprema-za-pregled.html\">lista za pregled</a>.</li>\n    </ul>"
+      "sadrzaj": "<ul>\n      <li>Sajtom se može kretati samo tastaturom. Prvi taster Tab vodi na link „Preskoči na sadržaj“, a fokus je uvek jasno vidljiv.</li>\n      <li>Stranice imaju jasnu strukturu naslova, oznake delova i opise slika, pa se dobro čitaju čitačem ekrana.</li>\n      <li>Dugme „Prikaz“ (ikonica pristupačnosti u gornjoj traci) otvara panel u kome birate veličinu teksta u tri koraka, font za disleksiju, veći razmak, poravnanje levo, tamni režim, visok kontrast, istaknute linkove, režime vida, smanjene pokrete, veći kursor i jači fokus, režim čitanja, lenjir za čitanje i skrivanje slika. Brzi izbor „Slabiji vid“, „Disleksija“ ili „Migrena i vrtoglavica“ uključuje više opcija jednim klikom, a „Vrati podrazumevano“ sve isključuje odjednom. Sajt pamti izbor u vašem pregledaču.</li>\n      <li>Dugme „Čitaj naglas“ na dužim tekstovima čita stranicu glasom vašeg uređaja i ističe deo koji se upravo čita. Čitanje možete pauzirati i izabrati sporije ili brže čitanje.</li>\n      <li>Greške u obrascima prikazuju se tekstom, ne samo bojom, a fokus ide na prvo pogrešno polje.</li>\n      <li>Sajt postoji na latinici, ćirilici i, delimično, na engleskom jeziku. Jezik stranice je označen, pa čitač ekrana bira pravi izgovor.</li>\n      <li>Video se ne pokreće sam, a plejer traži titlove na jeziku stranice.</li>\n      <li>Najvažnije brošure i obrasci postoje i kao obične stranice, na primer <a href=\"vodic-t2t.html\">vodič T2T</a> i <a href=\"priprema-za-pregled.html\">lista za pregled</a>.</li>\n      <li>Stručni pojmovi u tekstovima o bolestima i lekovima imaju oblačić sa kratkim objašnjenjem. Pojavljuje se i kad na pojam dođete tasterom Tab, ostaje dok ga čitate i sklanja se tasterom Esc.</li>\n      <li>Pretraga razume ćirilicu i latinicu zajedno, skraćenice i nazive lekova (na primer RA, SLE, Humira) i ispravlja manje greške u kucanju.</li>\n      <li>Brošure i stranice o bolestima možete sačuvati za čitanje bez interneta, a sajt možete dodati na početni ekran telefona.</li>\n      <li>Problem sa pristupačnošću možete prijaviti kratkim obrascem sa svake stranice, bez slanja ličnih podataka.</li>\n    </ul>"
     },
     {
       "_block": "naslov",
@@ -41,7 +41,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<ul>\n      <li><strong>Stare vesti</strong> (više od 400 tekstova od 2015. godine) prenete su sa ranijeg sajta. Fotografije u njima su dobile opise, a naslovi su ispravljeni. Fotografije koje se učitavaju sa drugih sajtova (14 u dve vesti) još nemaju opis.</li>\n      <li><strong>PDF brošure i dokumenti</strong> uglavnom nisu prilagođeni čitačima ekrana, a neki su samo skenirane slike. Postepeno ih pretvaramo u obične stranice.</li>\n      <li><strong>Video snimci</strong> na YouTube kanalu ORS-a uglavnom imaju samo automatske titlove, koji nisu provereni.</li>\n      <li><strong>Engleska verzija</strong> je mašinski prevod, a starije vesti nisu prevedene.</li>\n    </ul>"
+      "sadrzaj": "<ul>\n      <li><strong>Stare vesti</strong> (više od 400 tekstova od 2015. godine) prenete su sa ranijeg sajta. Fotografije u njima su dobile opise, a naslovi su ispravljeni. Fotografije koje se učitavaju sa drugih sajtova (14 u dve vesti) još nemaju opis.</li>\n      <li><strong>PDF brošure i dokumenti</strong> uglavnom nisu prilagođeni čitačima ekrana, a neki su samo skenirane slike. Postepeno ih pretvaramo u obične stranice.</li>\n      <li><strong>Video snimci</strong> na YouTube kanalu ORS-a uglavnom imaju samo automatske titlove, koji nisu provereni.</li>\n      <li><strong>Engleska verzija</strong> je mašinski prevod, a starije vesti nisu prevedene.</li>\n      <li><strong>Zaštita obrazaca od robota</strong> (Cloudflare Turnstile) većini posetilaca nije vidljiva, ali u retkim slučajevima traži potvrdu klikom. Ako ne možete da je prođete, prijavu pošaljite mejlom ili telefonom helperu.</li>\n      <li><strong>Mapa podružnica</strong> je slika; isti podaci (gradovi, telefoni i adrese) su i u spisku ispod mape.</li>\n      <li><strong>Sadržaj sa drugih sajtova</strong> (YouTube plejer, prozor za kolačiće Google-a ako ga uključimo) ne kontrolišemo mi, pa ne možemo da garantujemo njegovu pristupačnost.</li>\n    </ul>"
     },
     {
       "_block": "naslov",
@@ -52,7 +52,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Sajt je proveren automatskim alatom axe (WCAG 2.0, 2.1 i 2.2 AA) u svetloj i tamnoj temi i u visokom kontrastu, kao i ručno: tastaturom, uvećanjem do 200% i proverom strukture za čitače ekrana. Provera sa korisnicima čitača ekrana je u planu.</p>"
+      "sadrzaj": "<p>Ocena je samoprocena udruženja. Sajt je proveren:</p><ul><li>automatskim alatom axe (WCAG 2.0, 2.1 i 2.2 AA) na svih oko 1.700 stranica, u svetloj i tamnoj temi i u visokom kontrastu, a nova provera se pokreće svake nedelje;</li><li>ručno: samo tastaturom, uvećanjem do 200% i širinom ekrana od 320 piksela;</li><li>simulacijom čitača ekrana na 15 najvažnijih stranica (početna, bolesti, lekovi, prvi koraci posle dijagnoze, podrška, članstvo, kontakt, pretraga, rečnik, brošura): oznake delova stranice, redosled naslova, redosled fokusa i nazivi dugmadi i linkova, na latinici, ćirilici i engleskom.</li></ul><p>Provera sa ljudima koji svakodnevno koriste čitač ekrana i sa starijim članovima udruženja je u planu pre zvaničnog pokretanja sajta.</p>"
     },
     {
       "_block": "naslov",
@@ -63,7 +63,18 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Ako nešto na sajtu ne možete da koristite, javite nam na <a href=\"mailto:udruzenje@ors.rs?subject=Pristupa%C4%8Dnost%20sajta\">udruzenje@ors.rs</a> ili pozovite helpera na <a href=\"tel:+381603344692\" data-notr>060 33 44 692</a>. Napišite koju stranicu ste otvorili, šta ste pokušali da uradite i, ako želite, koji uređaj i pomoćnu tehnologiju koristite. Odgovorićemo u roku od 15 dana, a sadržaj koji vam treba poslaćemo i u drugom obliku, na primer kao tekst u poruci.</p>"
+      "sadrzaj": "<p>Ako nešto na sajtu ne možete da koristite, izaberite <strong>„Nešto ne mogu da pročitam“</strong> na dnu bilo koje stranice, javite nam na <a href=\"mailto:udruzenje@ors.rs?subject=Pristupa%C4%8Dnost%20sajta\">udruzenje@ors.rs</a> ili pozovite helpera na <a href=\"tel:+381603344692\" data-notr>060 33 44 692</a>. Napišite koju stranicu ste otvorili, šta ste pokušali da uradite i, ako želite, koji uređaj i pomoćnu tehnologiju koristite. Odgovorićemo u roku od 15 dana, a sadržaj koji vam treba poslaćemo i u drugom obliku, na primer kao tekst u poruci.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Ako niste zadovoljni odgovorom",
+      "nivo": "2",
+      "id": "zalba",
+      "u_sadrzaju": "Ako niste zadovoljni odgovorom"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ako ne odgovorimo u roku ili niste zadovoljni odgovorom, možete se obratiti <a href=\"https://ravnopravnost.gov.rs/\">Povereniku za zaštitu ravnopravnosti</a>, koji postupa po pritužbama zbog diskriminacije osoba sa invaliditetom.</p>"
     }
   ],
   "bocno": [

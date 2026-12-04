@@ -22,9 +22,56 @@ var ORS_SINONIMI = {
   'jak': ['tofacitinib', 'baricitinib', 'upadacitinib', 'jak'],
   'rfzo': ['rfzo', 'osiguranj'], 'invaliditet': ['invalid'], 'tozo': ['tudj', 'nega'], 'banja': ['banj', 'rehabilit'],
   'helper': ['helper', 'podrsk'], 'clanarina': ['clanarin', 'clanstv'], 'uclanjenje': ['clanstv', 'uclan'], 'donacija': ['donacij', 'podrz'],
-  't2t': ['t2t', 'ciljan'], 'das28': ['das', 'aktivnost bolesti']
+  't2t': ['t2t', 'ciljan'], 'das28': ['das', 'aktivnost bolesti'],
+  'kortizon': ['glukokortikoid', 'kortikosteroid', 'pronizon', 'prednizon', 'metilprednizolon'], 'kortikosteroidi': ['glukokortikoid', 'kortikosteroid'],
+  'pronison': ['pronizon', 'prednizon', 'glukokortikoid'], 'pronizon': ['pronizon', 'prednizon', 'glukokortikoid'], 'medrol': ['metilprednizolon', 'glukokortikoid'],
+  'trudnoca': ['trudno', 'reproduktiv', 'porodilj'], 'trudna': ['trudno', 'reproduktiv'], 'beba': ['trudno', 'reproduktiv', 'dojenj'],
+  'vakcina': ['vakcin', 'imuniz'], 'vakcinacija': ['vakcin', 'imuniz'], 'grip': ['vakcin', 'imuniz', 'grip'],
+  'dijeta': ['ishran', 'dijet'], 'hrana': ['ishran'], 'vezbanje': ['vezb', 'fizik'], 'fizikalna': ['fizik', 'rehabilit', 'vezb'],
+  'penzija': ['penzij', 'invalid', 'pio'], 'posao': ['posao', 'posl', 'rad'], 'bol': ['bol'], 'ukocenost': ['ukocen', 'jutarnj'],
+  'analize': ['analiz', 'nalaz', 'crp', 'sediment'], 'nalaz': ['nalaz', 'analiz'], 'sedimentacija': ['sediment', 'se'],
+  'injekcija': ['injekc', 'pen', 'subkut'], 'pen': ['injekc', 'pen'], 'psiholog': ['psiholo', 'emoc', 'depres'], 'depresija': ['depres', 'psiholo', 'emoc']
 };
 function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.length > 3 ? [r] : []) : [r]; }
+
+/* --- Cloudflare Turnstile: zaštita obrazaca od robota (bez kolačića; uključuje se kad build.py ima TURNSTILE_SITEKEY).
+   Skripta se učitava tek kad stranica ima obrazac, a vidljivo polje se pojavljuje samo ako Cloudflare posumnja na robota. --- */
+var orsTurnstile = (function () {
+  var skr = document.querySelector('script[data-turnstile]');
+  var KLJUC = skr ? skr.getAttribute('data-turnstile') : '', ucitavanje = null;
+  function ucitaj() {
+    if (ucitavanje) return ucitavanje;
+    ucitavanje = new Promise(function (gotovo, greska) {
+      window.orsTurnstileSpreman = function () { gotovo(window.turnstile); };
+      var s = document.createElement('script');
+      s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=orsTurnstileSpreman';
+      s.async = true; s.onerror = greska; document.head.appendChild(s);
+    });
+    return ucitavanje;
+  }
+  return function (forma) {
+    var mesto = forma && forma.querySelector('[data-turnstile-mesto]');
+    if (!KLJUC || !mesto || mesto.getAttribute('data-id')) return;
+    mesto.setAttribute('data-id', 'ucitava');
+    var lang = document.documentElement.lang;
+    ucitaj().then(function (t) {
+      var id = t.render(mesto, {
+        sitekey: KLJUC, appearance: 'interaction-only', size: 'flexible',
+        theme: document.documentElement.getAttribute('data-tema') === 'tamna' ? 'dark' : 'light',
+        language: lang === 'en' ? 'en' : 'sr'
+      });
+      mesto.setAttribute('data-id', id);
+    }).catch(function () { mesto.removeAttribute('data-id'); });
+  };
+})();
+function orsTurnstileZeton(forma) {
+  var m = forma.querySelector('[data-turnstile-mesto]'), id = m && m.getAttribute('data-id');
+  try { return id && id !== 'ucitava' && window.turnstile ? window.turnstile.getResponse(id) || '' : ''; } catch (e) { return ''; }
+}
+function orsTurnstileIznova(forma) {
+  var m = forma.querySelector('[data-turnstile-mesto]'), id = m && m.getAttribute('data-id');
+  try { if (id && id !== 'ucitava' && window.turnstile) window.turnstile.reset(id); } catch (e) {}
+}
 
 (function () {
   var html = document.documentElement;
@@ -99,7 +146,7 @@ function orsProsiri(r) { return ORS_SINONIMI[r] ? ORS_SINONIMI[r].concat(r.lengt
   }
   postaviVid(procitaj('ors-vid') || '', false);
   /* Prijava problema: mejl sa adresom stranice */
-  document.querySelectorAll('[data-prijava]').forEach(function (a) {
+  document.querySelectorAll('[data-prijava-problem]').forEach(function (a) {
     var en = html.lang === 'en', cir = html.lang === 'sr-Cyrl';
     var tema = en ? 'Accessibility problem on the ORS website' : cir ? 'Проблем са приступачношћу сајта' : 'Problem sa pristupačnošću sajta';
     var telo = (en ? 'Page: ' : cir ? 'Страница: ' : 'Stranica: ') + location.href + '\n\n' + (en ? 'What I cannot read or use:' : cir ? 'Шта не могу да прочитам или користим:' : 'Šta ne mogu da pročitam ili koristim:') + '\n';
@@ -501,9 +548,71 @@ var orsPretraga = (function () {
       });
     }).catch(function () {});
   }
+  /* Tolerancija grešaka u kucanju: reč koja ne postoji ni u jednoj stranici zamenjuje se najbližom rečju iz naslova i opisa
+     (jedna greška za reči od 4 do 6 slova, dve za duže; slovo viška, manjka, pogrešno ili zamenjena dva susedna slova) */
+  var recnik = null;
+  function rastojanje(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    var p = [], q = [], r = [], i, j;
+    for (j = 0; j <= b.length; j++) q[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      r = [i]; var min = i;
+      for (j = 1; j <= b.length; j++) {
+        var c = a[i - 1] === b[j - 1] ? 0 : 1;
+        r[j] = Math.min(q[j] + 1, r[j - 1] + 1, q[j - 1] + c);
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) r[j] = Math.min(r[j], p[j - 2] + 1);
+        if (r[j] < min) min = r[j];
+      }
+      if (min > max) return max + 1;
+      p = q; q = r;
+    }
+    return q[b.length];
+  }
+  function ispravi(rec) {
+    if (rec.length < 4 || ORS_SINONIMI[rec]) return [];
+    if (!recnik) {
+      var sve = {};
+      indeks.forEach(function (x) { (x.nt + ' ' + x.nd).split(/[^a-z0-9]+/).forEach(function (w) { if (w.length > 3) sve[w] = (sve[w] || 0) + 1; }); });
+      Object.keys(ORS_SINONIMI).forEach(function (w) { if (w.length > 3) sve[w] = (sve[w] || 0) + 5; });
+      recnik = Object.keys(sve).map(function (w) { return [w, sve[w]]; });
+    }
+    var max = rec.length > 6 ? 2 : 1, kandidati = [];
+    recnik.forEach(function (par) {
+      var w = par[0];
+      if (w === rec || w.indexOf(rec) === 0) return;
+      /* reč u indeksu može biti duža (npr. „reumatoidnog“ za „reumatoidni“): poredi se i početak iste dužine */
+      var d = Math.min(rastojanje(rec, w, max), w.length > rec.length ? rastojanje(rec, w.slice(0, rec.length), max) : max + 1);
+      if (d <= max) kandidati.push({ w: w.length > rec.length && rastojanje(rec, w.slice(0, rec.length), max) === d ? w.slice(0, rec.length) : w, p: w, d: d, f: par[1] });
+    });
+    kandidati.sort(function (a, b) { return a.d - b.d || b.f - a.f; });
+    return kandidati.slice(0, 8);
+  }
+  function postoji(alt, x) { return alt.some(function (a) { return x.nt.indexOf(a) >= 0 || x.nd.indexOf(a) >= 0 || x.nb.indexOf(' ' + a) >= 0; }); }
+  var poslednjaIspravka = '';
   function nadji(upit) {
     var reci = norm(upit).trim().split(/\s+/).filter(function (r) { return r.length > 1; });
     if (!reci.length) return null;
+    poslednjaIspravka = '';
+    var ispravljeno = false, prikaz = [];
+    function broj(alt) { var n = 0; indeks.forEach(function (x) { if (postoji(alt, x)) n++; }); return n; }
+    reci = reci.map(function (r) {
+      var koliko = broj(orsProsiri(r));
+      if (koliko >= 20) { prikaz.push(r); return r; }
+      /* retka reč (često greška u kucanju, ponekad i u samom tekstu): ponudi blisku reč koja daje više nego dvostruko više rezultata */
+      var naj = null, najBroj = koliko * 2;
+      ispravi(r).forEach(function (n) { if (n.w === r) return; var k = broj(orsProsiri(n.w)); if (k > najBroj) { naj = n; najBroj = k; } });
+      if (naj) {
+        /* za prikaz: najkraći oblik reči sa istim početkom (npr. „fibromijalgija“, a ne „fibromijalgije“) */
+        var oblik = naj.p, f = 0;
+        recnik.forEach(function (par) { if (par[0].indexOf(naj.w) === 0 && (par[0].length < oblik.length || (par[0].length === oblik.length && par[1] > f))) { oblik = par[0]; f = par[1]; } });
+        ispravljeno = true; prikaz.push(oblik); return naj.w;
+      }
+      prikaz.push(r);
+      return r;
+    });
+    if (ispravljeno) poslednjaIspravka = cir ? prikaz.join(' ').replace(/nj|lj|dj|dz|[a-z]/g, function (c) {
+      var m = { nj: 'њ', lj: 'љ', dj: 'ђ', dz: 'џ', z: 'з', c: 'ц', s: 'с' }; if (m[c]) return m[c]; var i = LAT.indexOf(c); return i >= 0 ? CIR[i] : c;
+    }) : prikaz.join(' ');
     return indeks.map(function (x) {
       var s = 0, hit = 0;
       for (var i = 0; i < reci.length; i++) { var alt = orsProsiri(reci[i]); if (alt.some(function (a) { return x.nt.indexOf(a) >= 0; })) { s += 3; hit++; } else if (alt.some(function (a) { return x.nd.indexOf(a) >= 0; })) { s += 1; hit++; } else if (alt.some(function (a) { return x.nb.indexOf(' ' + a) >= 0; })) { s += 0.5; hit++; } }
@@ -530,7 +639,8 @@ var orsPretraga = (function () {
         lista.hidden = rez.length === 0;
         if (opcije) opcije(rez.length);
         if (svi) { svi.hidden = rez.length <= max; svi.href = svi.getAttribute('data-osnova') + '?q=' + encodeURIComponent(polje.value.trim()); }
-        status.textContent = rez.length ? (en ? 'Results: ' : cir ? 'Резултати: ' : 'Rezultati: ') + Math.min(rez.length, max) + (rez.length > max ? (en ? ' of ' : cir ? ' од ' : ' od ') + rez.length : '')
+        var isp = poslednjaIspravka ? (en ? 'Showing results for “' : cir ? 'Приказујем резултате за „' : 'Prikazujem rezultate za „') + poslednjaIspravka + (en ? '”. ' : '“. ') : '';
+        status.textContent = rez.length ? isp + (en ? 'Results: ' : cir ? 'Резултати: ' : 'Rezultati: ') + Math.min(rez.length, max) + (rez.length > max ? (en ? ' of ' : cir ? ' од ' : ' od ') + rez.length : '')
           : (en ? 'Nothing found. Try another word or call a helper.' : cir ? 'Нема резултата. Покушајте другу реч или позовите хелпера.' : 'Nema rezultata. Pokušajte drugu reč ili pozovite helpera.');
         if (fokus === true) { var a = lista.querySelector('a'); if (a) a.focus(); }
       });
@@ -656,11 +766,12 @@ var orsPretraga = (function () {
 /* Prijava za članstvo: proveri polja, pa je pošalji u CMS udruženja (ako je uključeno, data-obrasci na site.js)
    ili pripremi poruku u programu za e-poštu */
 (function () {
-  var f = document.querySelector('[data-prijava]');
+  var f = document.querySelector('form[data-prijava]');
   if (!f) return;
   var skr = document.querySelector('script[data-obrasci]');
   var OBRASCI = skr ? skr.getAttribute('data-obrasci') : '';
   var ucitano = Date.now();
+  orsTurnstile(f);
   function $(id) { return document.getElementById(id); }
   function oznaci(polje, greska, los) {
     if (polje) { if (los) polje.setAttribute('aria-invalid', 'true'); else polje.removeAttribute('aria-invalid'); }
@@ -711,6 +822,7 @@ var orsPretraga = (function () {
         if (p.type === 'checkbox') { if (p.checked) telo.append('Saglasnost', 'Da'); return; }
         if (p.value.trim()) telo.append(ime, p.value.trim());
       });
+      var zeton = orsTurnstileZeton(f); if (zeton) telo.append('_turnstile', zeton);
       var b = f.querySelector('button[type="submit"]'); b.disabled = true;
       fetch(OBRASCI, { method: 'POST', body: telo }).then(function (o) { return o.ok ? o.json() : { ok: false }; }).then(function (o) {
         if (!o.ok) throw new Error();
@@ -719,7 +831,7 @@ var orsPretraga = (function () {
         gotovo.innerHTML = '<p><strong>Prijava je poslata.</strong> Javićemo vam se uskoro. Ne zaboravite da potvrdu o uplati članarine pošaljete na <a href="mailto:helper.bg@ors.rs">helper.bg@ors.rs</a>.</p>';
         f.replaceWith(gotovo); gotovo.focus();
       }).catch(function () {
-        b.disabled = false;
+        b.disabled = false; orsTurnstileIznova(f);
         st.querySelector('[data-prijava-tekst]').value = tekst; st.hidden = false;
         location.href = 'mailto:helper.bg@ors.rs?subject=' + encodeURIComponent(document.getElementById('prijava').textContent.trim()) + '&body=' + encodeURIComponent(tekst);
       });
@@ -1020,4 +1132,223 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
   a.href = "webcal://" + u.host + u.pathname;
   var k = document.querySelector("[data-kal-adresa]");
   if (k) k.textContent = u.href;
+})();
+
+/* --- Prijava problema sa pristupačnošću: kratak obrazac u prozoru; ide u CMS (Prijave sa sajta), a ako slanje ne uspe, otvara mejl --- */
+(function () {
+  var d = document.getElementById('prijava-prozor');
+  if (!d || typeof d.showModal !== 'function') return;
+  var f = d.querySelector('form'), opis = d.querySelector('#pp-opis'), mejl = d.querySelector('#pp-mejl'), st = d.querySelector('.obrazac-status');
+  var lang = document.documentElement.lang, en = lang === 'en', cir = lang === 'sr-Cyrl';
+  var skr = document.querySelector('script[data-obrasci]'), OBRASCI = skr ? skr.getAttribute('data-obrasci') : '';
+  var otvoreno = 0, vratiNa = null, link = null;
+  document.querySelectorAll('[data-prijava-problem]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault(); link = a; vratiNa = document.activeElement;
+      var prikaz = a.closest('dialog'); if (prikaz && prikaz !== d && prikaz.open) prikaz.close();
+      f.hidden = false; st.hidden = true; otvoreno = Date.now();
+      orsTurnstile(f); d.showModal(); opis.focus();
+    });
+  });
+  d.querySelector('[data-zatvori]').addEventListener('click', function () { d.close(); });
+  d.addEventListener('close', function () { if (vratiNa && document.contains(vratiNa) && vratiNa.offsetParent) vratiNa.focus(); else if (link && link.offsetParent) link.focus(); });
+  d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
+  function oznaci(p, g, los) { if (los) p.setAttribute('aria-invalid', 'true'); else p.removeAttribute('aria-invalid'); document.getElementById(g).hidden = !los; }
+  function poruka(t) { st.textContent = t; st.hidden = false; st.focus(); }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var prazno = !opis.value.trim(), losMejl = mejl.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mejl.value.trim());
+    oznaci(opis, 'pp-g-opis', prazno); oznaci(mejl, 'pp-g-mejl', losMejl);
+    if (prazno) { opis.focus(); return; } if (losMejl) { mejl.focus(); return; }
+    var mailto = link ? link.href : 'mailto:udruzenje@ors.rs';
+    var posaljiMejlom = function () {
+      location.href = mailto.replace(/body=[^&]*/, 'body=' + encodeURIComponent((en ? 'Page: ' : cir ? 'Страница: ' : 'Stranica: ') + location.href + '\n\n' + opis.value.trim()));
+      poruka(en ? 'Your email program should open with the message. If it does not, write to udruzenje@ors.rs.' : cir ? 'Требало би да се отвори програм за е-пошту са поруком. Ако се не отвори, пишите на udruzenje@ors.rs.' : 'Trebalo bi da se otvori program za e-poštu sa porukom. Ako se ne otvori, pišite na udruzenje@ors.rs.');
+    };
+    if (!OBRASCI || !window.fetch) { posaljiMejlom(); return; }
+    var telo = new URLSearchParams();
+    telo.append('_vrsta', 'problem'); telo.append('_pocetak', String(otvoreno)); telo.append('_web', '');
+    telo.append('_stranica', location.pathname);
+    var z = orsTurnstileZeton(f); if (z) telo.append('_turnstile', z);
+    telo.append('Opis', opis.value.trim()); if (mejl.value.trim()) telo.append('E-pošta', mejl.value.trim());
+    telo.append('Stranica', location.href.split('#')[0]);
+    var b = f.querySelector('button[type="submit"]'); b.disabled = true;
+    fetch(OBRASCI, { method: 'POST', body: telo }).then(function (o) { return o.ok ? o.json() : { ok: false }; }).then(function (o) {
+      if (!o.ok) throw new Error();
+      b.disabled = false; opis.value = ''; mejl.value = '';
+      poruka(en ? 'Thank you. The message has been sent.' : cir ? 'Хвала. Порука је послата.' : 'Hvala. Poruka je poslata.');
+    }).catch(function () { b.disabled = false; orsTurnstileIznova(f); posaljiMejlom(); });
+  });
+})();
+
+/* --- „Da li vam je ova stranica pomogla?“: šalje samo stranicu i Da/Ne (i razlog sa spiska), bez podataka o posetiocu --- */
+(function () {
+  var s = document.querySelector('[data-pomogla]');
+  var skr = document.querySelector('script[data-obrasci]');
+  if (!s || !skr || !window.fetch || !window.URLSearchParams) return;
+  var URL_OCENA = skr.getAttribute('data-obrasci').replace(/\/prijava$/, '/ocena');
+  var lang = document.documentElement.lang, en = lang === 'en', cir = lang === 'sr-Cyrl';
+  var kljuc = 'ors-ocena:' + location.pathname, hvala = s.querySelector('.pomogla-hvala');
+  var k1 = s.querySelector('[data-pomogla-korak="1"]'), k2 = s.querySelector('[data-pomogla-korak="2"]');
+  var T = {
+    hvala: en ? 'Thank you for your answer.' : cir ? 'Хвала на одговору.' : 'Hvala na odgovoru.',
+    vec: en ? 'You have already rated this page. Thank you.' : cir ? 'Већ сте оценили ову страницу. Хвала.' : 'Već ste ocenili ovu stranicu. Hvala.',
+    ne: en ? 'Thank you. We will try to improve this page.' : cir ? 'Хвала. Потрудићемо се да страницу поправимо.' : 'Hvala. Potrudićemo se da stranicu popravimo.'
+  };
+  function posalji(polja) {
+    var telo = new URLSearchParams(polja); telo.append('stranica', location.pathname);
+    return fetch(URL_OCENA, { method: 'POST', body: telo }).catch(function () {});
+  }
+  function zavrsi(t) { k1.hidden = true; k2.hidden = true; hvala.textContent = t; hvala.focus(); }
+  s.hidden = false;
+  var ranije = null; try { ranije = localStorage.getItem(kljuc); } catch (e) {}
+  if (ranije) { k1.hidden = true; hvala.textContent = T.vec; return; }
+  s.querySelectorAll('[data-ocena]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var o = b.getAttribute('data-ocena');
+      try { localStorage.setItem(kljuc, o); } catch (e) {}
+      posalji({ ocena: o });
+      if (o === 'da') zavrsi(T.hvala);
+      else { k1.hidden = true; k2.hidden = false; var prvo = k2.querySelector('button'); if (prvo) prvo.focus(); }
+    });
+  });
+  s.querySelectorAll('[data-razlog]').forEach(function (b) {
+    b.addEventListener('click', function () { posalji({ ocena: 'razlog', razlog: b.getAttribute('data-razlog') }); zavrsi(T.ne); });
+  });
+})();
+
+/* --- Rečnik u tekstu: pojam (a.pojam) dobija oblačić sa kratkim objašnjenjem.
+   Mišem ili tastaturom (fokus) oblačić se pojavi, Esc ga sklanja, može se preći mišem preko njega (WCAG 1.4.13).
+   Na dodir: prvi dodir otvara oblačić sa linkom ka rečniku, drugi dodir na isti pojam vodi u rečnik. --- */
+(function () {
+  var pojmovi = document.querySelectorAll('a.pojam[data-pojam]');
+  if (!pojmovi.length || !window.fetch) return;
+  var lang = document.documentElement.lang, en = lang === 'en', cir = lang === 'sr-Cyrl';
+  var skr = document.querySelector('script[src*="static/js/site.js"]');
+  var koren = skr ? skr.getAttribute('src').replace(/static\/js\/site\.js.*$/, '') : '';
+  var url = koren + (en ? 'en/' : cir ? 'cir/' : '') + 'recnik-kratko.json';
+  var podaci = null, cekam = null, aktivan = null, sakrij = null;
+  var o = document.createElement('div');
+  o.className = 'pojam-oblacic'; o.id = 'pojam-oblacic'; o.setAttribute('role', 'tooltip'); o.hidden = true;
+  document.body.appendChild(o);
+  function ucitaj() { return cekam || (cekam = fetch(url).then(function (r) { return r.json(); }).then(function (d) { podaci = d; return d; }).catch(function () { cekam = null; })); }
+  function postavi(a) {
+    var r = a.getBoundingClientRect(), sirina = Math.min(340, document.documentElement.clientWidth - 24);
+    o.style.maxWidth = sirina + 'px';
+    var levo = Math.max(12, Math.min(r.left + window.scrollX, window.scrollX + document.documentElement.clientWidth - sirina - 12));
+    o.style.left = levo + 'px'; o.style.top = (r.bottom + window.scrollY + 8) + 'px';
+    var vis = o.offsetHeight;
+    if (r.bottom + vis + 16 > window.innerHeight && r.top > vis + 16) o.style.top = (r.top + window.scrollY - vis - 8) + 'px';
+  }
+  function prikazi(a, dodir) {
+    clearTimeout(sakrij);
+    ucitaj().then(function () {
+      var p = podaci && podaci[a.getAttribute('data-pojam')];
+      if (!p) return;
+      o.innerHTML = '';
+      var b = document.createElement('strong'); b.textContent = p[0];
+      var t = document.createElement('span'); t.textContent = p[1];
+      o.appendChild(b); o.appendChild(t);
+      if (dodir) {
+        var l = document.createElement('a'); l.href = a.href;
+        l.textContent = en ? 'Open the glossary' : cir ? 'Отвори речник' : 'Otvori rečnik';
+        o.appendChild(l);
+      }
+      if (aktivan && aktivan !== a) aktivan.removeAttribute('aria-describedby');
+      aktivan = a; a.setAttribute('aria-describedby', o.id);
+      o.hidden = false; postavi(a);
+    });
+  }
+  function skloni(odmah) {
+    clearTimeout(sakrij);
+    sakrij = setTimeout(function () { o.hidden = true; if (aktivan) aktivan.removeAttribute('aria-describedby'); aktivan = null; }, odmah ? 0 : 250);
+  }
+  var dodirnuto = null;
+  pojmovi.forEach(function (a) {
+    a.addEventListener('mouseenter', function () { prikazi(a, false); });
+    a.addEventListener('mouseleave', function () { skloni(false); });
+    a.addEventListener('focus', function () { if (!dodirnuto) prikazi(a, false); });
+    a.addEventListener('blur', function () { skloni(false); });
+    a.addEventListener('pointerdown', function (e) { dodirnuto = e.pointerType === 'touch' ? a : null; });
+    a.addEventListener('click', function (e) {
+      if (dodirnuto !== a) return;
+      if (aktivan === a && !o.hidden && o.querySelector('a')) return;   /* drugi dodir: idi u rečnik */
+      e.preventDefault(); prikazi(a, true);
+    });
+  });
+  o.addEventListener('mouseenter', function () { clearTimeout(sakrij); });
+  o.addEventListener('mouseleave', function () { skloni(false); });
+  o.addEventListener('focusin', function () { clearTimeout(sakrij); });
+  o.addEventListener('focusout', function (e) { if (!o.contains(e.relatedTarget) && e.relatedTarget !== aktivan) skloni(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !o.hidden) { skloni(true); } });
+  document.addEventListener('pointerdown', function (e) { if (!o.hidden && !o.contains(e.target) && !e.target.closest('a.pojam')) skloni(true); });
+  window.addEventListener('resize', function () { if (aktivan && !o.hidden) postavi(aktivan); });
+})();
+
+/* --- Brošure bez interneta: dugme „Sačuvaj za čitanje bez interneta“ čuva stranicu, njene slike i PDF u pregledaču.
+   Spisak sačuvanih je na offline.html (data-sacuvane). Keš „sacuvano-ors“ se ne briše pri novoj verziji sajta. --- */
+var ORS_SACUVANO = 'sacuvano-ors';
+(function () {
+  var lang = document.documentElement.lang, en = lang === 'en', cir = lang === 'sr-Cyrl';
+  if (!('caches' in window) || !window.isSecureContext) return;
+  function spisak() { try { return JSON.parse(localStorage.getItem('ors-sacuvano') || '{}'); } catch (e) { return {}; } }
+  function upisi(s) { try { localStorage.setItem('ors-sacuvano', JSON.stringify(s)); } catch (e) {} }
+  var adresa = location.href.split('#')[0].split('?')[0];
+  var T = {
+    sacuvaj: en ? 'Save for reading offline' : cir ? 'Сачувај за читање без интернета' : 'Sačuvaj za čitanje bez interneta',
+    cuvam: en ? 'Saving…' : cir ? 'Чувам…' : 'Čuvam…',
+    sacuvano: en ? 'Saved for offline reading (remove)' : cir ? 'Сачувано за читање без интернета (уклони)' : 'Sačuvano za čitanje bez interneta (ukloni)',
+    greska: en ? 'Could not save. Check your connection and try again.' : cir ? 'Чување није успело. Проверите везу и покушајте поново.' : 'Čuvanje nije uspelo. Proverite vezu i pokušajte ponovo.'
+  };
+  document.querySelectorAll('[data-sacuvaj-offline]').forEach(function (b) {
+    function stanje() { var da = !!spisak()[adresa]; b.textContent = da ? T.sacuvano : T.sacuvaj; b.setAttribute('aria-pressed', da ? 'true' : 'false'); }
+    b.hidden = false; stanje();
+    b.addEventListener('click', function () {
+      var s = spisak();
+      if (s[adresa]) {
+        caches.open(ORS_SACUVANO).then(function (c) { (s[adresa].delovi || [adresa]).forEach(function (u) { c.delete(u); }); });
+        delete s[adresa]; upisi(s); stanje(); return;
+      }
+      var delovi = [adresa];
+      document.querySelectorAll('main img[src]').forEach(function (i) { delovi.push(i.currentSrc || i.src); });
+      document.querySelectorAll('main a[href$=".pdf"]').forEach(function (a) { if (a.origin === location.origin) delovi.push(a.href); });
+      delovi = delovi.filter(function (u, i) { return u && delovi.indexOf(u) === i && u.indexOf(location.origin) === 0; });
+      b.textContent = T.cuvam; b.disabled = true;
+      caches.open(ORS_SACUVANO).then(function (c) {
+        return Promise.all(delovi.map(function (u) { return c.add(new Request(u, { credentials: 'same-origin' })).catch(function () { if (u === adresa) throw new Error(); }); }));
+      }).then(function () {
+        s[adresa] = { naslov: document.title.replace(/ \| ORS$/, ''), delovi: delovi, datum: new Date().toISOString().slice(0, 10) };
+        upisi(s); b.disabled = false; stanje();
+      }).catch(function () { b.disabled = false; b.textContent = T.greska; setTimeout(stanje, 4000); });
+    });
+  });
+  /* offline.html: spisak sačuvanih brošura */
+  var lista = document.querySelector('[data-sacuvane]');
+  if (lista) {
+    var s = spisak(), kljucevi = Object.keys(s);
+    if (kljucevi.length) {
+      lista.innerHTML = '';
+      kljucevi.forEach(function (u) { var li = document.createElement('li'), a = document.createElement('a'); a.href = u; a.textContent = s[u].naslov; li.appendChild(a); lista.appendChild(li); });
+      var prazno = document.querySelector('[data-sacuvane-prazno]'); if (prazno) prazno.hidden = true;
+      lista.hidden = false;
+    }
+  }
+})();
+
+/* --- Instalacija sajta na telefon (PWA). Chrome i Android nude dugme; na iPhone-u: Podeli › Dodaj na početni ekran. --- */
+(function () {
+  var dugmad = document.querySelectorAll('[data-instaliraj]'), zahtev = null;
+  if (!dugmad.length) return;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault(); zahtev = e;
+    dugmad.forEach(function (b) { b.hidden = false; });
+  });
+  dugmad.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!zahtev) return;
+      zahtev.prompt();
+      zahtev.userChoice.then(function () { zahtev = null; dugmad.forEach(function (x) { x.hidden = true; }); });
+    });
+  });
+  window.addEventListener('appinstalled', function () { dugmad.forEach(function (x) { x.hidden = true; }); });
 })();

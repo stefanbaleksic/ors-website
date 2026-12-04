@@ -168,3 +168,13 @@ Actions; ključ se pravi kako piše na vrhu `alati/prevedi.py`). Prevodi se odma
 
 - **Mejl posle objave**: u GitHub-u › Settings › Secrets and variables › Actions dodajte tajnu `RESEND_API_KEY` (isti Resend ključ kao u CMS-u) i promenljivu `OBAVESTI_ADRESE` (adrese odvojene zarezom). Dok jedno od toga nedostaje, mejl se ne šalje, a objava ide normalno. Pošiljalac je `OBAVESTI_OD` (podrazumevano `ORS CMS <cms@mail.stefanbaleksic.com>`).
 - **Nedeljna provera**: `nedeljna-provera.yml` ponedeljkom proverava spoljne linkove i otvara Issue „Spoljni linkovi sa sajta koji ne rade“ sa spiskom. Pokreće se i ručno (Actions › Nedeljna provera linkova › Run workflow).
+
+## Zaštita obrazaca (Turnstile), ocene stranica i bezbednosni izveštaji
+
+- **Turnstile**: javni ključ (Site Key) ide u `build.py`, red `TURNSTILE_SITEKEY = ""`; tajni ključ samo u Worker ors-cms
+  (`npx wrangler secret put TURNSTILE_SECRET`). Ceo postupak: repo ors-cms, UPUTSTVO.md, „Zaštita od robota“.
+  Turnstile štiti prijavu za članstvo i obrazac „Nešto ne mogu da pročitam“.
+- **„Da li vam je ova stranica pomogla?“** stoji na dnu stranica sa sadržajem (ne na vestima i listama; spisak izuzetaka je
+  `BEZ_OCENE` u build.py). Šalje se samo stranica i Da/Ne (i razlog sa spiska), zbir je u CMS-u na stranici **Ocene i bezbednost**.
+- **CSP izveštaji**: pregledači javljaju blokiran sadržaj na `CSP_IZVESTAJI_URL` (CMS, `/ors/csp`); vide se na istoj stranici u CMS-u.
+  Nova spoljna usluga (skripta, slika, okvir) mora da se doda u `csp()` u build.py, inače je pregledač blokira.

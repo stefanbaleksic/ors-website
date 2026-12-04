@@ -1,0 +1,19 @@
+/* Prijava problema sa pristupačnošću: mali obrazac u prozoru (link „Nešto ne mogu da pročitam“). */
+.prijava-prozor { border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large); padding: var(--space-6); width: min(560px, calc(100vw - 24px)); max-height: calc(100dvh - 48px); overflow: auto; margin: max(8vh, 24px) auto auto; background: var(--bg-color-surface); color: var(--fg-color-content); box-shadow: var(--shadow-floating-large); }
+
+.prijava-prozor h2 { margin: 0 0 var(--space-2); font-size: 1.35rem; }
+
+.prijava-prozor .obrazac { display: grid; gap: var(--space-4); border: 0; padding: 0; margin: 0; background: none; box-shadow: none; }
+
+.prijava-prozor .obrazac > * { margin: 0; }
+
+.prijava-prozor textarea { width: 100%; box-sizing: border-box; }
+
+.prijava-prozor-dugmad { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+
+.prijava-prozor .obrazac-status:not([hidden]) { padding: var(--space-3) var(--space-4); border-radius: var(--border-radius-medium); background: var(--brand-color-secondary-muted); font-weight: 600; }
+
+/* Turnstile: prazno mesto ne zauzima prostor; polje se pojavi samo kad Cloudflare traži potvrdu */
+.turnstile-mesto:empty { display: none; }
+
+@media print { .prijava-prozor { display: none; } }
