@@ -416,12 +416,23 @@ CITAJ_DUGME = ('<button type="button" class="dugme dugme-obrub dugme-mali citaj-
                '<button type="button" class="dugme dugme-obrub dugme-mali citanje-dugme" data-citanje-dugme aria-pressed="false" hidden>Režim čitanja</button>'
                '<p id="citaj-napomena" class="citaj-napomena" role="status" hidden>Ovaj uređaj nema srpski, hrvatski ni bosanski glas, pa ne može da čita na srpskom. '
                'U podešavanjima telefona ili računara (Pristupačnost, Izgovor ili Glas) preuzmite srpski ili hrvatski glas, pa pokušajte ponovo.</p>')
+# Brošure i bolesti: dugme za štampu i čuvanje kao PDF (pregledač nudi „Sačuvaj kao PDF“), uz zaglavlje koje se vidi samo na papiru
+STAMPA_STRANICE = ("vodic-", "bolest-")
+def stampa_dugme(ime_fajla):
+    if not ime_fajla.startswith(STAMPA_STRANICE):
+        return ""
+    return ('<button type="button" class="dugme dugme-obrub dugme-mali stampa-dugme ne-stampaj" data-stampaj>Odštampajte ili sačuvajte PDF</button>'
+            '<div class="stampa-podnozje stampa-izvor"><p data-notr>%s/%s</p>'
+            '<p>Udruženje obolelih od reumatskih bolesti Srbije (ORS). Ovaj tekst služi za informisanje i ne zamenjuje savet vašeg lekara.</p></div>'
+            % (SAJT_URL.replace("https://", ""), ime_fajla))
+
+
 def citaj_dugme(ime_fajla, pismo, root):
     """Ako postoji snimak srpskim neuralnim glasom (alati/glas.py), dugme pušta njega umesto glasa sa uređaja."""
     mp3 = os.path.join(STATIC, "audio", ime_fajla[:-5] + ".mp3")
     if pismo != "en" and os.path.exists(mp3):
-        return CITAJ_DUGME.replace("data-citaj ", 'data-citaj data-audio="%sstatic/audio/%s.mp3" ' % (root, ime_fajla[:-5]), 1)
-    return CITAJ_DUGME
+        return CITAJ_DUGME.replace("data-citaj ", 'data-citaj data-audio="%sstatic/audio/%s.mp3" ' % (root, ime_fajla[:-5]), 1) + stampa_dugme(ime_fajla)
+    return CITAJ_DUGME + stampa_dugme(ime_fajla)
 
 
 LD_STRANE = {}   # ime stranice -> dodatni schema.org objekti (popunjavaju ih graditelji stranica)
