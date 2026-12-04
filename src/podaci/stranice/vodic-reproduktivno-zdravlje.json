@@ -1,0 +1,263 @@
+{
+  "naslov": "Reproduktivno zdravlje i reumatske bolesti",
+  "meni": "bolesti",
+  "opis": "Tekst brošure o planiranju trudnoće, trudnoći, dojenju i lekovima kod reumatskih bolesti, prema preporukama EULAR-a.",
+  "uvod": "Tekst brošure „Reproduktivno zdravlje i reumatske bolesti“, prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 4. 12. 2026: tekst preuzet iz PDF-a (deo OCR-om), čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Brošuru je pripremila asist. dr Jovana Cvetković (Medicinski fakultet u Nišu, Institut „Niška Banja“), recenzent prof. dr Sonja Stojanović. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:brosure/Brosura%20A5%20-%20REPRODUKTIVNO%20ZDRAVLJE%20I%20REUMATSKE%20BOLESTI%20-%20WEB.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Opšte napomene",
+      "nivo": "2",
+      "id": "opste",
+      "u_sadrzaju": "Opšte napomene"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Reproduktivno doba je period života kada osoba ima biološku sposobnost da dobije potomstvo. Kod žena, to je razdoblje od menarhe do menopauze, dok je kod muškaraca ovaj period znatno duži, ali plodnost vremenom opada. Savremeni koncept lečenja reumatskih zapaljenskih bolesti se zasniva na ranoj dijagnozi i agresivnoj terapiji koja može imati uticaj na fertilitet kod oba pola, tok trudnoće i bezbednost dojenja.</p>\n<p>Imajući u vidu da je incidenca zapaljenskih reumatskih bolesti i sistemskih bolesti vezivnog tkiva veća u toku reproduktivnog perioda, i to naročito kod osoba ženskog pola, potrebno je poznavati mogućnosti optimalne primene antireumatskih lekova u ovom životnom periodu žena i muškaraca, kao i tokom trudnoće i perioda laktacije.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Reproduktivni period kod žena i planiranje trudnoće",
+      "nivo": "2",
+      "id": "planiranje",
+      "u_sadrzaju": "Reproduktivni period kod žena i planiranje trudnoće"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Potrebno je blagovremeno savetovanje od strane lekara o reproduktivnom zdravlju i potrebi za prilagođavanjem terapije u vezi sa planiranom trudnoćom. Koncepciju treba planirati isključivo u periodu stabilne remisije u trajanju od najmanje šest meseci. Aktivna zapaljenska bolest u vreme začeća predstavlja nezavisan faktor rizika za prevremeni porođaj, nisku telesnu masu na rođenju i spontani gubitak ploda.</p>\n<p>Antireumatski lekovi koje je obavezno isključiti kod žena pre planiranja trudnoće, uz strogo poštovanje bezbednih vremenskih okvira, jesu:</p>\n<ul>\n<li>Metotreksat: prekinuti tri meseca pre začeća.</li>\n<li>Mikofenolat mofetil: obustaviti najmanje šest nedelja pre začeća.</li>\n<li>Leflunomid: budući da poluživot eliminacije aktivnog metabolita može trajati i do dve godine, neophodna je procedura ubrzane eliminacije („wash-out“ period) holestiraminom, uz naknadnu laboratorijsku potvrdu bezbednog nivoa leka u plazmi u dva uzastopna merenja u razmaku od najmanje dve nedelje.</li>\n<li>Ciklofosfamid: obustaviti pre koncepcije (primena je moguća tek u drugom i trećem trimestru, isključivo u indikacijama od vitalnog značaja).</li>\n</ul>\n<p>Treba napomenuti i da nesteroidni antiinflamatorni lekovi (NSAIL) mogu ometati ovulaciju i začeće.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Antireumatski lekovi u periodu trudnoće",
+      "nivo": "2",
+      "id": "trudnoca",
+      "u_sadrzaju": "Antireumatski lekovi u periodu trudnoće"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Tabela 1 iz brošure (preuzeta iz EULAR preporuka, ažuriranje 2024), prikazana po grupama:</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi dozvoljeni tokom trudnoće",
+      "nivo": "3",
+      "id": "lekovi-dozvoljeni-tokom-trudnoce"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Hidroksihlorokin, hlorokin</li>\n<li>Sulfasalazin</li>\n<li>Azatioprin, 6-merkaptopurin</li>\n<li>Ciklosporin, takrolimus</li>\n<li>Kolhicin</li>\n<li>TNFα inhibitori*</li>\n<li>NSAIL* (preferiraju se ibuprofen i diklofenak, i to samo intermitentno do 28. gestacione nedelje)</li>\n<li>Prednizon/prednizolon* (u dozi ≤ 5 mg/dan)</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi čija je primena moguća ukoliko je potrebna kontrola aktivnosti bolesti majke",
+      "nivo": "3",
+      "id": "lekovi-cija-je-primena-moguca-ukoliko-je"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Inhibitor IL-12/23: ustekinumab</li>\n<li>Inhibitor IL-6: tocilizumab, sarilumab</li>\n<li>Inhibitor IL-1: anakinra, kanakinumab</li>\n<li>Inhibitor IL-17: sekukinumab, iksekizumab</li>\n<li>Inhibitor T-ćelija: abatacept</li>\n<li>Inhibitor B-ćelija: rituksimab, belimumab</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi za lečenje ozbiljne, refraktorne bolesti majke ili ako nije moguće primeniti alternativnu terapiju",
+      "nivo": "3",
+      "id": "lekovi-za-lecenje-ozbiljne-refraktorne-b"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Intravenski metilprednizolon</li>\n<li>Intravenski imunoglobulini (IVIG)</li>\n<li>Sildenafil</li>\n<li>Inhibitor C5: ekulizumab</li>\n<li>Inhibitor IL-5: mepolizumab</li>\n<li>Inhibitor IL-23: guselkumab, risankizumab</li>\n<li>IFNAR1i, inhibitor podjedinice 1 receptora za interferon α/β: anifrolumab</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi čiju primenu treba prekinuti pre koncepcije zbog teratogenog efekta",
+      "nivo": "3",
+      "id": "lekovi-ciju-primenu-treba-prekinuti-pre"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Ciklofosfamid**</li>\n<li>Mikofenolat**</li>\n<li>Metotreksat</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi koje treba izbegavati zbog nedovoljno podataka o bezbednosti primene tokom trudnoće",
+      "nivo": "3",
+      "id": "lekovi-koje-treba-izbegavati-zbog-nedovo"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Apremilast</li>\n<li>Avakopan</li>\n<li>JAK inhibitori</li>\n<li>Bosentan</li>\n<li>Leflunomid (uz protokol ubrzane eliminacije leka)</li>\n<li>Voklosporin</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Napomene uz tabelu",
+      "nivo": "3",
+      "id": "napomene-uz-tabelu"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>*TNFα inhibitori: certolizumab pegol ne prolazi placentalnu barijeru i bezbedan je tokom cele trudnoće. Ostali anti-TNF lekovi (adalimumab, etanercept, infliksimab, golimumab) prolaze placentu u trećem trimestru, pa se savetuje njihova obustava između 20. i 30. gestacione nedelje, osim ako aktivnost bolesti ne zahteva nastavak terapije.</p>\n<p>*Neselektivni NSAIL sa kratkim poluživotom se mogu koristiti samo intermitentno i prekinuti pre 28. gestacione nedelje, jer mogu da dovedu do prevremenog zatvaranja ductus arteriosus-a.</p>\n<p>*Nefluorisani kortikosteroidi (prednizon, prednizolon, metilprednizolon) se preporučuju za lečenje bolesti majke jer se metabolišu placentnim enzimima i ne dospevaju u fetalnu cirkulaciju. Fluorisani kortikosteroidi (betametazon i deksametazon) su rezervisani za lečenje fetusa jer prolaze kroz placentu uglavnom nepromenjeni.</p>\n<p>**Ciklofosfamid se može razmotriti kod teških oblika bolesti koji ugrožavaju život majke, ali samo tokom drugog i trećeg trimestra.</p>\n<p>Važno je napomenuti da je lečenje životno ugrožavajućih stanja majke uvek prioritet u odnosu na potencijalno opasne lekove po fetus.</p>\n<p>Ukoliko je majka primala biološku terapiju nakon 20. nedelje trudnoće (osim certolizumaba), lek prolazi placentu i ostaje u krvotoku novorođenčeta mesecima nakon porođaja. U tom slučaju kontraindikovana je primena živih vakcina kod novorođenčeta tokom prvih šest meseci života. Sve inaktivisane vakcine iz redovnog kalendara vakcinacije daju se na vreme.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Period laktacije",
+      "nivo": "2",
+      "id": "laktacija",
+      "u_sadrzaju": "Period laktacije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Imajući u vidu dobrobit laktacije na zdravlje majke i novorođenčeta, treba podsticati dojenje kod pacijentkinja uz primenu lekova koji su dozvoljeni tokom dojenja. Bezbednost lekova tokom dojenja često je, ali ne uvek, ista kao i bezbednost tokom trudnoće.</p>\n<p>Tabela 2 iz brošure (preuzeta iz EULAR preporuka, ažuriranje 2024), prikazana po grupama:</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi dozvoljeni tokom laktacije",
+      "nivo": "3",
+      "id": "lekovi-dozvoljeni-tokom-laktacije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Nesteroidni antireumatski lekovi (NSAIL)*</li>\n<li>Prednizon/prednizolon, IV metilprednizolon*</li>\n<li>Hidroksihlorokin, hlorokin</li>\n<li>Sulfasalazin</li>\n<li>Azatioprin, 6-merkaptopurin</li>\n<li>Ciklosporin, takrolimus</li>\n<li>Intravenski imunoglobulini (IVIG)</li>\n<li>Kolhicin</li>\n<li>TNFα inhibitori</li>\n<li>Inhibitor IL-12/23: ustekinumab</li>\n<li>Inhibitor IL-6: tocilizumab, sarilumab</li>\n<li>Inhibitor IL-1: anakinra, kanakinumab</li>\n<li>Inhibitor IL-17: sekukinumab, iksekizumab</li>\n<li>Inhibitor IL-23: guselkumab, risankizumab</li>\n<li>IFNAR1i, inhibitor podjedinice 1 receptora za interferon α/β: anifrolumab</li>\n<li>Inhibitor IL-5: mepolizumab</li>\n<li>Inhibitor C5: ekulizumab</li>\n<li>Inhibitor T-ćelija: abatacept</li>\n<li>Inhibitor B-ćelija: rituksimab, belimumab</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi čija se primena može razmotriti ukoliko ne postoji alternativna terapijska opcija",
+      "nivo": "3",
+      "id": "lekovi-cija-se-primena-moze-razmotriti-u"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Bosentan, sildenafil</li>\n<li>Metotreksat** ≤ 25 mg nedeljno</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi koje treba izbegavati zbog nedovoljno podataka o bezbednosti primene tokom laktacije",
+      "nivo": "3",
+      "id": "lekovi-koje-treba-izbegavati-zbog-nedovo-2"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Apremilast</li>\n<li>Avakopan</li>\n<li>Ciklofosfamid</li>\n<li>Etorikoksib</li>\n<li>Iloprost</li>\n<li>JAK inhibitori</li>\n<li>Leflunomid</li>\n<li>Mikofenolat</li>\n<li>Voklosporin</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Napomene uz tabelu",
+      "nivo": "3",
+      "id": "napomene-uz-tabelu-2"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>*Među NSAIL ibuprofen je lek izbora zbog kratkog poluživota i minimalnog izlučivanja u majčino mleko.</p>\n<p>*Nefluorisani kortikosteroidi u dozama do 20 mg dnevno su bezbedni, dok se kod većih doza preporučuje odlaganje podoja četiri sata nakon uzimanja leka.</p>\n<p>**Metotreksat u dozi ≤ 25 mg nedeljno se može razmotriti uz oprez, jer se izlučuje u mleko u niskim koncentracijama, a kao mera dodatnog opreza savetuje se razmak od 24 sata između uzimanja leka i sledećeg podoja.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Reproduktivni period kod muškaraca",
+      "nivo": "2",
+      "id": "muskarci",
+      "u_sadrzaju": "Reproduktivni period kod muškaraca"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Tabela 3 iz brošure (preuzeta iz EULAR preporuka, ažuriranje 2024): antireumatski lekovi kod muškaraca koji planiraju potomstvo.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi dozvoljeni kod muškaraca koji planiraju potomstvo",
+      "nivo": "3",
+      "id": "lekovi-dozvoljeni-kod-muskaraca-koji-pla"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Nesteroidni antireumatski lekovi (NSAIL)</li>\n<li>Prednizon/prednizolon, IV metilprednizolon</li>\n<li>Hidroksihlorokin, hlorokin</li>\n<li>Sulfasalazin*</li>\n<li>Metotreksat ≤ 25 mg nedeljno</li>\n<li>Leflunomid</li>\n<li>Azatioprin, 6-merkaptopurin</li>\n<li>Ciklosporin, takrolimus</li>\n<li>Mikofenolat</li>\n<li>Kolhicin</li>\n<li>Sildenafil</li>\n<li>Inhibitor IL-12/23: ustekinumab</li>\n<li>Inhibitor IL-6: tocilizumab, sarilumab</li>\n<li>Inhibitor IL-1: anakinra, kanakinumab</li>\n<li>Inhibitor IL-17: sekukinumab, iksekizumab</li>\n<li>Inhibitor T-ćelija: abatacept</li>\n<li>Inhibitor B-ćelija: rituksimab, belimumab</li>\n<li>Intravenski imunoglobulini (IVIG)</li>\n<li>TNFα inhibitori</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi koje treba izbegavati zbog nedovoljno podataka o bezbednosti primene",
+      "nivo": "3",
+      "id": "lekovi-koje-treba-izbegavati-zbog-nedovo-2-2"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>JAK inhibitori</li>\n<li>Apremilast</li>\n<li>Avakopan</li>\n<li>Bosentan</li>\n<li>Voklosporin</li>\n<li>Inhibitor IL-23: guselkumab, risankizumab</li>\n<li>IFNAR1i, inhibitor podjedinice 1 receptora za interferon α/β: anifrolumab</li>\n<li>Inhibitor IL-5: mepolizumab</li>\n<li>Inhibitor C5: ekulizumab</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lekovi koje treba prekinuti pre koncepcije",
+      "nivo": "3",
+      "id": "lekovi-koje-treba-prekinuti-pre-koncepci"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Ciklofosfamid</li>\n</ul>\n<p>*Sulfasalazin može izazvati reverzibilni pad plodnosti kod muškaraca (kroz smanjenje broja i pokretljivosti spermatozoida). U slučaju produženog vremena do začeća, savetuje se obustava primene leka i sprovođenje ispitivanja uzroka infertiliteta. Izvor: Yessirkepov M i sar. (2024).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Metode kontracepcije i antireumatska terapija",
+      "nivo": "2",
+      "id": "kontracepcija",
+      "u_sadrzaju": "Metode kontracepcije i antireumatska terapija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Kod pacijentkinja sa perzistentno pozitivnim antifosfolipidnim antitelima (lupus antikoagulans, antikardiolipinska ili anti-β₂-glikoprotein I antitela), sa ili bez kliničke slike antifosfolipidnog sindroma, kontraindikovana je primena metoda kontracepcije koje sadrže estrogen, kao što su kombinovane pilule (estrogen-progestagen), kontraceptivni flasteri i vaginalni prstenovi, imajući u vidu da estrogen povećava rizik za tromboembolijske događaje. Iz istih razloga kontraindikovana je primena DMPA (depo-medroksiprogesteron acetat) injekcija. Kod ovih pacijentkinja prva linija metoda kontracepcije su levonorgestrel-oslobađajući intrauterini sistem (LNG-IUS) i progestagenska pilula. Takođe, kod pacijentkinja koje uzimaju antikoagulantnu terapiju LNG-IUS smanjuje rizik od menoragija.</p>\n<p>Kod obolelih od sistemskog eritemskog lupusa metode kontracepcije direktno zavise od aktivnosti bolesti i prisustva antifosfolipidnih antitela. Kod onih čija je bolest u remisiji, bez prisustva antifosfolipidnih antitela, nema kontraindikacija za primenu kombinovanih pilula sa estrogenom. Nasuprot tome, primena estrogena je kontraindikovana kod pacijentkinja sa umereno i visoko aktivnom bolešću, kao i kod onih sa lupus nefritisom. Upotreba kontraceptivnih flastera se ne savetuje kod pacijentkinja sa lupusom, s obzirom na to da flasteri dovode do kontinuirano viših koncentracija estrogena u serumu u poređenju sa pilulama.</p>\n<p>Vrlo je važno napomenuti da je primena LNG-IUS potpuno bezbedna kod onih koje su na terapiji konvencionalnim sintetskim ili biološkim bazičnim lekovima i da nema povećanog rizika od infekcija karlice i reproduktivnog trakta.</p>\n<p>Mikofenolat mofetil može smanjiti koncentraciju hormona i time efikasnost oralnih kontraceptivnih pilula, tako da je kod primene ovog leka izbor kontracepcije LNG-IUS ili istovremena primena dve kontraceptivne metode.</p>\n<p>Kod onih na terapiji glukokortikoidima ne bi trebalo koristiti DMPA injekcije, jer postoje dokazi da njihova dugotrajna primena dovodi do pada mineralne koštane gustine za 7,5% tokom dve godine.</p>\n<p>Kada je reč o metodama hitne kontracepcije, preparati na bazi levonorgestrela nemaju medicinskih kontraindikacija kod reumatoloških pacijentkinja.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Poruka",
+      "nivo": "2",
+      "id": "poruka",
+      "u_sadrzaju": "Poruka"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Većina žena i muškaraca sa reumatskim bolestima može bezbedno da ostvari roditeljstvo uz adekvatnu saradnju sa svojim lekarom reumatologom. Održavanje balansa između kontrole aktivnosti bolesti i reproduktivnog zdravlja, uz dobro poznavanje bezbednosnih profila lekova, predstavlja zajednički put ka zdravom potomstvu i zdravoj majci.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Reference",
+      "nivo": "2",
+      "id": "reference",
+      "u_sadrzaju": "Reference"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Rüegg L, Pluma A, Hamroun S et al. EULAR recommendations for use of antirheumatic drugs in reproduction, pregnancy, and lactation: 2024 update. Ann Rheum Dis. 2025;84(6):910-926. doi: 10.1016/j.ard.2025.02.023</li>\n<li>Sammaritano LR, Bermas BL, Chakravarty EE, et al. 2020 American College of Rheumatology Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases. Arthritis Rheumatol. 2020;72(4):529-556. doi: 10.1002/art.41191</li>\n<li>Russell MD et al. British Society for Rheumatology guideline on prescribing drugs in pregnancy and breastfeeding: immunomodulatory anti-rheumatic drugs and corticosteroids. Rheumatology (Oxford). 2023;62:e48–e88. doi: 10.1093/rheumatology/keac551</li>\n<li>Yessirkepov M, Kocyigit BF, Zhakipbekov K, et al. Uncovering the link between inflammatory rheumatic diseases and male reproductive health: a perspective on male infertility and sexual dysfunction. Rheumatol Int. 2024;44(9):1621-1636. doi: 10.1007/s00296-024-05602-8</li>\n<li>Luche N, Talabi MB. Contraceptive Care in the Rheumatic Diseases: A Review. J Clin Rheumatol. 2024;30(7S Suppl 1):S5-S12. doi: 10.1097/RHU.0000000000002124</li>\n<li>Clowse MEB, Li J, Snyderman A, Schmajuk G. Alignment of contraception use with the ACR reproductive health guidelines in women with systemic lupus erythematosus within the RISE registry. Lupus Sci Med. 2024;11(2):e001192. doi: 10.1136/lupus-2024-001192</li>\n</ul>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:brosure/Brosura%20A5%20-%20REPRODUKTIVNO%20ZDRAVLJE%20I%20REUMATSKE%20BOLESTI%20-%20WEB.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa tabelama lekova.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"porodica.html\">Porodica i reumatska bolest</a></p>\n<p><a href=\"vodic-artritis.html\">Hronični artritisi (2024)</a></p>"
+    }
+  ]
+}

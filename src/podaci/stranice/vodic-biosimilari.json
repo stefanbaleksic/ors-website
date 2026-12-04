@@ -1,0 +1,161 @@
+{
+  "naslov": "Biosimilari: šta treba da razmotre pacijenti?",
+  "meni": "bolesti",
+  "opis": "Tekst brošure o biosimilarima: šta su, kako se odobravaju, bezbednost i pitanja koja pacijent može da postavi lekaru.",
+  "uvod": "Tekst brošure „Biosimilari: šta treba da razmotre pacijenti?“, prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 4. 12. 2026: tekst preuzet iz PDF-a (deo OCR-om), čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:files/BIOSIMILARI.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Uvod",
+      "nivo": "2",
+      "id": "uvod",
+      "u_sadrzaju": "Uvod"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je jedan biosimilar?",
+      "nivo": "2",
+      "id": "sta-je-jedan-biosimilar",
+      "u_sadrzaju": "Šta je jedan biosimilar?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Evropska medicinska agencija (EMA) opisuje jedan biosimilar na sledeći način: „Jedan biosimilar je biološki lek koji je napravljen da bude sličan jednom postojećem biološkom leku (‘referentni lek’). Biosimilari nisu isto što i generički lekovi, koji imaju jednostavniju hemijsku strukturu i smatraju se identičnim sa njihovim referentnom leku. Aktivna substanca biosimilara i njegovog referentnog leka je esencijalno ista biološka supstanca, mada mogu postojati minimalne razlike zahvaljujući njihovoj složenoj strukturi i procesu proizvodnje. Kao i originalni lek, biosimilar ima stepen prirodnih odstupanja. Odobravanjem jednog biosimilara, pokazano je da njegova odstupanja i bilo koje razlike između njega i njegovog referentnog leka ne utiču na bezbednost i efikasnost.“ Ovaj opis od strane EMAe, iako naizgled jednostavna, i navela je pacijente da postave neka od sledećih pitanja o biosličnim lekovima i njihovoj upotrebi u kliničkoj praksi za lečenje RMKB.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Odobravanje: Ko reguliše biosimilare?",
+      "nivo": "2",
+      "id": "odobravanje-ko-regulise-biosimilare",
+      "u_sadrzaju": "Odobravanje: Ko reguliše biosimilare?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>EU je bila prvi region u svetu koji je postavio pravni okvir i regulativni put za biosimilare. Oni su po zakonu odobravaju centralizovanom nabavkom od strane Evropske medicinske agencije (EMA) i oni moraju da slede opšte naučne vodiče povezane sa biološkim lekovima i da se podvrgnu istoj rigoroznoj regulatornoj proceni od strane relevantnih regulatornih tela kao svi drugi bio-farmaceutski lekovi. Evropska komisija zahteva da 'Rešenja' razmatraju odobrenje ovih medicinskih proizvoda na bazi naučnog mišljenja iz EMAe. Posledično marketinško odobrenje je važiće u svim zemljama članicama EU. Prvi biosimilari su odobreni od strane Evropske komisije 2006., tako da oni nisu novi.</p>\n<p>Ako je referentni lek bio odobren u EU tokom nekoliko godina i ustanovljena su njegove kliničke koristi, \"neke studije sprovedene sa referentnim lekom nije potrebno da budu reprodukovane“ za biosimilare. Dodatno, zakoni/propisi u EU dozvoljavaju „ekstrapolaciju“ biosimilara, što znači da komparativne studije u kontekstu jedne bolesti mogu biti prenešene na druge indikacije bez sproveđenja dodatnih studija pre odobravanja. Pacijenti žele da znaju koliki nivo rizika ovo predstavlja za njih. Kako bi smanjili zabrinutost pacijenata u tom trenutku EMA razvija kriterijume (EMA/129698/2012 i) EMA 184035/2013, ali ono što se dešava sada je nejasno pacijentima. U širem kontekstu, 2010. godine Svetska zdravstvena organizacija objavljuje svoj Vodič za evaluaciju sličnih bioterapijskih proizvoda. Ovi vodiči imaju za cilj da postave opšte prihvatljive principe za odobravanje biosimilara koji će osigurati kvalitet bezbednost i efikasnost. Međutim, u međuvremenu pre nego što budu svi ovi principi čvrsto utemeljeni, mogućnost prekogranične dostupnosti biosimilara iz zemalja sa različitim režimima odobravanja lekova takođe podstiče zabrinutost pacijenata.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Odstupanja: Šta ovo znači za pacijente?",
+      "nivo": "2",
+      "id": "odstupanja-sta-ovo-znaci-za-pacijente",
+      "u_sadrzaju": "Odstupanja: Šta ovo znači za pacijente?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Aktivna supstanca jednog biosimilara mora biti slična u molekularnom i biološkom smislu sa aktivnom supstancom u referentnom biološkom leku. Međutim, obe su složeni molekuli koji su stvoreni korišćenjem živih organizama. Zbog složenosti procesa proizvodnje i male razlike u serijama proizvodnje dolazi do različitog stepena biosličnosti. Za pacijente ovo je jedna važna činjenica. Uprkos uveravanju Evropske komisije da “jedan bisimilar...i njegov referentni medicinski proizvod se očekuje da imaju isti bezbednosni i efektivni profil“5, ostaju pitanja u glavama pacijenata da li ova odstupanja možda nose dodatni rizik. Hoće li biosimilari povećati imunogenost? Hoće li neželjeni efekti biti isti kao kod referentnog biološkog leka?</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Bezbednost: Šta brine pacijente?",
+      "nivo": "2",
+      "id": "bezbednost-sta-brine-pacijente",
+      "u_sadrzaju": "Bezbednost: Šta brine pacijente?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Najvažnije za pacijente i za organizacije pacijenata je da mogu da se oslone na bezbednost biosimilara. Bezbednost uključuje širok opseg zahteva, uključujući i farmakovigilancu i kako proceniti rizik.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Farmakovigilanca: Ko nadgleda biosimilare?",
+      "nivo": "3",
+      "id": "farmakovigilanca-ko-nadgleda-biosimilare"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Farmakovigilanca je definisana kao „nauka i aktivnosti koje se odnose na otkrivanje, procenu, razumevanje i prevenciju štetnih efekata ili nekih drugih problema povezanih sa lekom\". Cilj farmakovigilance je da poboljša lečenje pacijenata i poveća bezbednost pacijenata i da obezbedi pouzdane, izbalansirane informacije za efikasnu procenu profila rizika i bezbednosti lekova. Pacijenti stoga moraju da znaju kako da pristupe ovim informacijama i ko, kako i kometreba prijaviti sumnju na neželjeni efekat. Po EU zakonima o farmakovigilanci pacijenti mogu sami prijaviti sumnju na neželjene efekte direktno nacionalnim nadležnim službama. Zbog toga je važno za pacijente koja nacionalna zdravstvena institucija prati i nadgleda lekove u njihovoj zemlji. Pacijenti van zemlja EU potrebno je da se sami informišu o zakonima/regulativi/putevima za biosimilare u njihovim zemljama, kao i o tome koji je zakon o farmakovigilanci aktuelan. Kao što je zahtevano prema EU zakonima, svaki lek mora imati ili originalno ime ili ime aktivne supstance zajedno sa kompanijinim imenom. Za biosimilare, zbog njegovih specijalnih karakteristika, ime leka treba da bude korišćeno sa međunarodnim nevlasničkim imenom (INN). Ovo je važno radi jasne identifikacije i mogućnosti praćenja prijavljivanja štetnih efekata leka i nadgledanje bezbedne upotrebe. Neki pacijenti su istakli da, da bi bili u mogućnosti da pravilno identifikuju prepisani lek, lekari moraju jasno da napišu brendirano ime leka na receptu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Rizik: „Switching“(prebacivanje sa biolških lekova na biosimilare), uzajamna zamenljivost i zamena?",
+      "nivo": "2",
+      "id": "rizik-switching-prebacivanje-sa-biolskih",
+      "u_sadrzaju": "Rizik: „Switching“(prebacivanje sa biolških lekova na…"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Svi pacijenti sa RMKB prihvataju da svi načini lečenja i lekovi nose neki rizik, kao i sama bolest. Međutim, glavno u donošenju odluka je da rizik bude prihvatljiv. Pacijenti mogu doneti samo informisane odluke i napraviti izbor o svom lečenju ako imaju pristup pouzdanim informacijama i činjenicama. Mnogi pacijenti smatraju da ostvaljanje otvorene mogućnosti za „svičing“ (prebacivanje sa originalnog biološkog leka na biosimilare bez pristanka pacijenta, uzajamna zamenljivost (prebacivanje sa originalnog leka na biosimilar i nazad sa očekivanjem da se postignu isti rezultati, bez znanja/pristanka pacijenta)i zamena (praksa doziranja jednog leka umesto drugog ekvivalentnog bez znanja lekara koji je lek prepisao i pacijenta) bi dovelo do neprihvatljivih neizvesnosti u procesu donošenja odluke. EMA ne daje nikakve preporuke o tome da li jedan biosimilar treba koristiti naizmenično sa originalnim lekom. Tako da nema sigurnosti da se ovo neće desiti. Politika zamene je u nadležnosti zemalja članica EU. Ljudi sa RMKB moraju u ovom trenutku biti u potpunosti upoznati lekova koje primaju. Hitno su potrebni jasni pravilnici, napisani tako da laik razume, koji su sastavljeni uz učešće pacijenata. Kao i za sve lekove, pacijenti treba da budu u potpunosti informisani o tome da li primaju biološki lek ili bioslični lek. Oni moraju da budu u mogućnosti da procene rizik nasuprot koristima i oni treba da imaju alat da bi diskutovali za i protiv razloge sa njihovim medicinskim timom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Dostupnost",
+      "nivo": "2",
+      "id": "dostupnost",
+      "u_sadrzaju": "Dostupnost"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Iako se generalno očekuje da će se biosimilari pojaviti na tržištu po nižoj ceni od njihovih originalnih lekova, cena će biti određena tržištem, od strane nacionalnih nadležnih organa i nadmetanjem između proizvođača originalnih lekova i biosimilara. Ovo dovodi do zabrinutosti kod pacijenata da će dostupnost biosimilara po nižim cenama možda povećati pritisak na lekare od strane pružalaca zdravstvenih usluga i osiguranja da prepisuju novije alternativne lekove samo na bazi troškova. Iako su svesni realnosti ekonomskog rpitiska na zdravstvene sisteme i osiguranja širom Evrope, pacijenti čvrsto veruju da odluka o prepisivanju biosimilara treba da se zasniva na kliničkom mišljenju, a ne na na pitanju finansija.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je EULAR rekao o bisimilarima?",
+      "nivo": "2",
+      "id": "sta-je-eular-rekao-o-bisimilarima",
+      "u_sadrzaju": "Šta je EULAR rekao o bisimilarima?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U dokumentu „EULARove preporuke za upravljanje reumatoidnim artritisom sa sintetičkim i biološkim antireumatskim lekovima koji mejaju tok bolesti: verzija 2013“, EULAR je primetio da tumor nekrozis faktor (TNF) inhibitori (adalimumab, certolizumab pegol, etanercept, golimumab, infliximab i biosimilari), abatacept, tocilizumab i, pod određenim okolnostima, rituximab u suštini imaju sličnu efikasnost i bezbednost. Kada govorimo o TNF inhibitorima EULAR je u svojim preporukama naveo pet trenutno odobrenih lekova i odlučio da uslovno pomene biosimilare dok oni ne budu odobreni u SAD i/ili Evropi; bs-infiximab je nedavno odobren od strane EMAe. Posebno je pomenuto da „ trenutni podaci ukazuju da najmanje jedan biosimilar, CT-P13, ima slični profil efikasnosti i bezbednosni kao originalno antitelo, infliximab, kod RA i aksijalnog spondiloartritisa”.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je mišljenje nacionalnih organizacija članica EULARa?",
+      "nivo": "2",
+      "id": "sta-je-misljenje-nacionalnih-organizacij",
+      "u_sadrzaju": "Šta je mišljenje nacionalnih organizacija članica EULARa?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Neke od organizacija pacijenata članica EULARa su već preduzele inicijativu da predstave svoje mišljenje postavljajući neka od pomenutih pitanja gore u cilju dobrobiti za njihove članove. Primeri:</p>\n<ul>\n<li>Cyprus League Against Rheumatism „ 10 zapovesti pristupa biološkom lečenju“ (dostupno samo na grčkom)</li>\n<li>Nemačka: „Pozicioniranje Nemačke reuma lige o uvođenju biosimilara u Nemačkoj “</li>\n<li>Velika Britanija: „Nacionalno uudruženje za reumatoidni artritis (NRAS) pozicioni dokument o biosličnim lekovima “; „Predstavljanje biosimilara (The Introduction of Biosimilars) – nepoznate vode? Izveštaj sa sastanka zainteresovanih strana održanog 9. aprila 2014. u Kraljevskom koledžu lekara, London“</li>\n</ul>\n<p>Dodatno, Kiparsko udruženje reumatologa, Portugalsko udruženje reumatologa i Špansko udruženje reumatologa su kreirali nacionalne dokumente o biosimilarima:</p>\n<ul>\n<li>Kipar: „ Kiparsko udruženje reumatologa: Poziciona izjava o upotrebi biosimilara u reumatskim bolestima “</li>\n<li>Portugalija: „ Portugalsko udruženje reumatologa Pozicioni dokument o upotrebi biosimilara“</li>\n<li>Španija: „Pozicioni dokument Španskog udruženja reumatologa o biosličnim lekovima “ (dostupno na španskom i engleskom)</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Izvori",
+      "nivo": "2",
+      "id": "izvori",
+      "u_sadrzaju": "Izvori"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Pitanja i odgovori o biosličnim lekovima (sličnim biološkim medicinskim proizvodima), EMA/837805/2011</li>\n<li>Smernica 2001/83/EC, izmenjena Smernicom 2003/63/EC i Smernicom 2004/27/EC</li>\n<li>Svetska zdravstvena organizacija: Vodič o proceni sličnih bioterapijskih proizvoda (SBP), Ekspertni komitet o biološkoj standardizaciji, Ženeva, 19–23. oktobar 2009.</li>\n<li>Evropska komisija: izveštaj o biosimilarima</li>\n<li>Svetska zdravstvena organizacija: farmakovigilanca</li>\n<li>EPF: vodič za organizacije pacijenata o novom EU zakonodavstvu o farmakovigilanci</li>\n<li>EU Direktiva 2012/52/EU</li>\n<li>Evropska medicinska agencija: Vodič o sličnim biološkim lekovima (2014)</li>\n<li>EULAR-ove preporuke za lečenje reumatoidnog artritisa sintetičkim i biološkim antireumatskim lekovima koji menjaju tok bolesti, verzija 2013 (Smolen JS i sar. Ann Rheum Dis 2013)</li>\n</ul>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/BIOSIMILARI.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa slikama i ilustracijama.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-bioloski-lekovi.html\">Biološki lekovi</a></p>"
+    }
+  ]
+}

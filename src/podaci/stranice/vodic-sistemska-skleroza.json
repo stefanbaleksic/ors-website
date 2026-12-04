@@ -1,0 +1,301 @@
+{
+  "naslov": "Sistemska skleroza: priručnik za bolesnike",
+  "meni": "bolesti",
+  "opis": "Tekst ORS priručnika o sistemskoj sklerozi: simptomi, zahvaćeni organi, dijagnoza, lečenje i život sa bolešću.",
+  "uvod": "Tekst priručnika „Sistemska skleroza“ (ORS), prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 4. 12. 2026: tekst preuzet iz PDF-a (deo OCR-om), čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Autor: doc. dr Predrag Ostojić. Izdavač: ORS. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:brosure/Skleroza%20brosura%20final.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Reč lekara",
+      "nivo": "2",
+      "id": "rec-lekara",
+      "u_sadrzaju": "Reč lekara"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Priručnik na sveobuhvatan i lako razumljiv način pomaže bolesnicima da bolje razumeju prirodu i način ispoljavanja sistemske skleroze. Predstavljena je i savremena terapija koja se koristi u lečenju ove bolesti sa posebnim osvrtom na moguća neželjena dejstva. Priručnik daje odgovore na pitanja koje oboleli od sistemske skleroze najčešće postavljaju.</p>\n<p>Bilo mi je zadivoljstvo da budem recenzent.</p>\n<p>Prof. dr Mirjana Šefik Bukilica</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Reč pacijenta",
+      "nivo": "2",
+      "id": "rec-pacijenta",
+      "u_sadrzaju": "Reč pacijenta"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U svom prepoznatljivom stilu, koji sam upoznala na njegovim predavanjima, doc. dr Predrag Ostojić napisao je Priručnik o sistemskoj sklerozi potpuno razumljivim, jednostavnim, pacijentu prilagođenim rečnikom. Sistematičan i veoma sveobuhvatan, Priručnik pruža čitaocu odgovore na mnoga pitanja: koji je prvi simptom bolesti, kako bolest nastaje, kako se dijagnostikuje, da li je nasledna, i zašto sistemska skleroza dovodi do zatezanja i otvrdnuća kože kao i zašto dolazi do slabijeg rada unutrašnjih organa.</p>\n<p>Objašnjeno je kako se bolest kao i njeni komorbiditeti (pridružene bolesti) leče i šta pacijent sam može da uradi kako bi, uz medikamentoznu terapiju, što bolje držao bolest pod kontrolom.</p>\n<p>Pozivam pacijente, ali i porodice obolelih kao i lekare primarne zdravstvene zaštite i drugih specijalnosti da obavezno pročitaju ovaj izuzetno koristan Priručnik, kako bismo zajedničkim snagama, znanjem i iskustvom pomogli da se ova kompleksna bolest na vreme prepozna, bolje razume i uspešnije leči!</p>\n<p>Srećna sam što će se dugo priželjkivani „Priručnik za bolesnike sa sistemskom sklerozom“ naći u ORS-ovoj zbirci. Zahvaljujem se doc. dr Predragu Ostojiću na izdvojenom vremenu i podršci koju pruža ORS-u.</p>\n<p>Tijana Bojanić, ekonomista, dugogodišnji pacijent sa sistemskom sklerozom</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je sistemska skleroza",
+      "nivo": "2",
+      "id": "sta-je-sistemska-skleroza",
+      "u_sadrzaju": "Šta je sistemska skleroza"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Sistemska skleroza spada u takozvane sistemske bolesti vezivnog tkiva, koje mogu da zahvate bilo koji organ ili organski sistem. Karakteriše se povećanim stvaranjem i nagomilavanjem vlakana vanćelijskog veziva (pre svega kolagena) u tkiva i organe.</p>\n<p>Kolagen je sastavni deo vezivnog tkiva svake zdrave osobe. Vezivno tkivo, kako mu sam naziv kaže, povezuje ćelije u jednu celinu (organ), kao i organe u jednu celinu (ljudsko telo, organizam). Kolagen obezbeđuje vezivnom tkivu, a samim tim i organu i ljudskom telu, elastičnost, čvrstinu i otpornost na dejstvo spoljašnjih sila.</p>\n<p>U sistemskoj sklerozi se kolagen prekomerno stvara i nakuplja u tkivima i organima, čineći da tkiva postanu zadebljala, tvrda i čvrsta, što dovodi do poremećaja funkcije tih organa. U sistemskoj sklerozi koža postaje zategnuta, zglobovi kruti i manje pokretni, pluća se teško šire i skupljaju prilikom disanja, srce otežano pumpa krv, a bubrezi slabije rade.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Ko može da oboli",
+      "nivo": "2",
+      "id": "ko-moze-da-oboli",
+      "u_sadrzaju": "Ko može da oboli"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Uzrok nastanka sistemske skleroze je nepoznat. Uočeno je, mada retko, da više od jedne osobe u porodici oboli od sistemske skleroze, što znači da postoji izvesna nasledna sklonost. Da nasleđe jeste uključeno u razvoj bolesti govori i činjenica o većoj učestalosti sistemske skleroze u jednom severnoameričkom plemenu Indijanaca, koje živi izolovano, bez većeg mešanja sa pripadnicima drugih zajednica. Uprkos tome, nema razloga za preveliki strah da će neko od bližnjih osobe obolele od sistemske skleroze takođe oboleti, jer je verovatnoća manja od 1%. Ipak, savetuje se oprez i obavezna konsultacija reumatologa, ukoliko se kod srodnika obolele osobe pojave simptomi Rejnoovog fenomena (vidi dalje), koji je prvi znak sistemske skleroze i može da prethodi mesecima ili čak godinama ispoljavanju ostalih obeležja bolesti.</p>\n<p>Međutim, nije utvrđen pokretač bolesti kod nasledno sklonih osoba. Nema dokaza o sigurnoj povezanosti nekog fizičkog, hemijskog ili biološkog uzročnika sa nastankom bolesti. Ipak, pokazano je da osobe koje rade sa organskim rastvaračima, u proizvodnji boja i vinil-hlorid monomera, mogu češće do obole od sistemske skleroze, ako imaju naslednu sklonost.</p>\n<p>Smatra se da u Srbiji ima između 1000-1500 obolelih od sistemske skleroze. Žene obolevaju 4-6 puta češće od muškaraca. Mada sistemska skleroza može da se javi u bilo kom životnom dobu, čak i kod dece, najveća učestalost obolevanja od ove bolesti je između 30-50. godine života.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako nastaje sistemska skleroza",
+      "nivo": "2",
+      "id": "kako-nastaje-sistemska-skleroza",
+      "u_sadrzaju": "Kako nastaje sistemska skleroza"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Sistemska skleroza je po prirodi autoimunska bolest.</strong></p>\n<p>Kod zdravih osoba, u slučaju povrede tkiva, imunski sistem podstiče ćelije vezivnog tkiva (fibroblaste) da se nakupljaju na mestu povrede, da stvaraju i oslobađaju kolagen koji se taloži na mestu povrede, stvarajući ožiljak. Dakle, ožiljak nastaje taloženjem kolagena na mestu povrede tkiva.</p>\n<p>U sistemskoj sklerozi imunski sistem greškom, bez povrede ili oštećenja tkiva, podstiče umnožavanje fibroblasta i povećano stvaranje i nagomilavanje kolagena i drugih vlakana veziva u koži i unutrašnjim organima. Još uvek nije poznato šta dovodi do aktivacije imunskog sistema u sistemskoj sklerozi. Znamo da se sam početak bolesti karakteriše oštećenjem ćelija krvnih sudova (endotela). Iz oštećenih endotelnih ćelija se oslobađa supstanca zvana endotelin-1, kao i tzv. adhezivni molekuli, koji dovode do nakupljanja imunskih ćelija u tkivu.</p>\n<p>Oštećenje endotelnih ćelija, koje oblažu zid kapilara i krvnih sudova, dovodi dalje do aktivacije krvnih pločica (trombocita) i sistema za zgrušavanje krvi (koagulacije)mehanizama koji se normalno aktiviraju u slučaju povrede tkiva. Ćelije imunskog sistema (limfociti), aktivirani trombociti i sistem za koalgulaciju podstiču fibroblaste da se umnožavaju i da stvaraju kolagen i vezivna vlakna posebnom vrstom hemijskih supstanci, koje zovemo faktorima rasta. Na prvom mestu to je transformišući faktor rasta - β (TGF- β), potom vaskularni endotelni faktor rasta (VEGF) i trombocitni faktor rasta (PDGF). Poseban problem je što jednom aktivirani fibroblasti stvaraju svoj faktor rasta – fibroblastni faktor rasta (FGF), kojim nezavisno od drugih mehanizama aktiviraju nove fibroblaste. Dakle, začarani krug aktivacije fibroblasta kom nema kraja.</p>\n<p>Fibroblasti nekontrolisano stvaraju i oslobađaju kolagen i druga vlakna vanćelijskog veziva, koja dovode da tkiva, uključujući kožu i unutrašnje organe, budu čvrsta, kruta i tvrda. Zahvaćeni organi sve slabije funkcionišu, što za posledicu ima značajno narušavanje kvaliteta života bolesnika, ograničenje njegove funkcijske sposobnosti (invaliditet) i prevremenu smrt.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se otkriva bolest",
+      "nivo": "2",
+      "id": "kako-se-otkriva-bolest",
+      "u_sadrzaju": "Kako se otkriva bolest"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Rejnoov fenomen je prvi znak da osoba možda razvija sistemsku sklerozu.</strong></p>\n<p>Francuski lekar Moris Rejno opisao je poremećaj koji se karakteriše naglim promenama boje, u smislu bledila, modrila i potom crvenila prstiju šaka pri izlaganju hladnoći, a nekada i u toku emocionalne napetosti.</p>\n<p>Kada bolesnik izloži šake niskoj spoljašnjoj temperaturi, pere ruke hladnom vodom ili uhvati hladan metal, dolazi do grča krvnih sudova i prestanka protoka krvi u prstima šake, što uzrokuje bledilo prstiju. Ubrzo prsti pomodre, uz osećaj bola u prstima. Kada se šake ugreju i krv ponovo proteče, prsti postaju crveni, što je praćeno osećajem peckanja ili žarenja.</p>\n<p>Rejnoov fenomen međutim nije specifičan za sistemsku sklerozu, jer se viđa i u drugim sistemskim bolestima, kao što je sistemski eritemski lupus ili Sjogrenov sindrom, zatim kod bolesnika sa plućnom hipertenzijom, kao i kod radnika koji su izloženi vibracijama prilikom rada sa pneumatskim čekićem ili bušilicom (tzv. vibraciona bolest).</p>\n<p>Kada je Rejnoov fenomen posledica neke bolesti, kao što je to slučaj u sistemskoj sklerozi, govorimo o sekundarnom Rejnoovom fenomenu. Međutim neretko, čak češće od sekundarnog oblika, Rejnoov fenomen može da se javi zasebno, to jest da nije udružen sa drugim bolestima i tada govorimo o primarnom Rejnoovom fenomenu. Na primarni oblik Rejnoovog fenomena treba pomisliti ukoliko se javi u mlađem životnom dobu (u pubertetu i adolescenciji). Kod osoba kod kojih se Rejnoov fenomen javi iznenada, u kasnijem životnom dobu, treba biti oprezan i tražiti moguće prisustvo neke sistemske bolesti. Ispitivanja osobe sa Rejnoovim fenomenom uključuju:</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kapilaroskopski pregled",
+      "nivo": "3",
+      "id": "kapilaroskopski-pregled"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Kapilaroskopija je dijagnostička metoda, koja omogućava ispitivanje izgleda i funkcije kapilara na rubu nokatne ploče prstiju šaka. U posmatranju kapilara koristi se mikroskop ili savremenija metoda videokapilaroskopije, gde se kapilari snimaju sondom, a posmatraju na ekranu monitora. Kapilaroskopija omogućava da se razlikuje primarni Rejnoov fenomen od sekundarnog u okviru sistemske skleroze. Kapilarna mreža kod bolesnika sa sistemskom sklerozom je smanjene gustine, postoje manja ili veća polja bez kapilara (avaskularna polja, „slika pustinje“), preostali kapilari mogu biti prošireni (megakapilari), a mogu se videti i mikrohemoragije (mala krvarenja).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Imunoserološka ispitivanja",
+      "nivo": "3",
+      "id": "imunoseroloska-ispitivanja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Imunoserološke analize se rade kod bolesnika sa sumnjom na sekundarni Rejnoov fenomen, u cilju otkrivanja antitela specifičnih za sistemske bolesti. Pre svega se traga za antinukleusnim antitelima (ANA). Ukoliko su ANA pozitivna, tražiće se podgrupe tih antitela koja su visoko specifična za određenu bolest. Za sistemsku sklerozu su to anticentromerna antitela (ACA) i antitela na topoizomerazu – 1 (anti-Scl70 antitela).</p>\n<p><strong>Ukoliko bolesnik sa Rejnoovim fenomenom ima specifične kapilaroskopske promene i pozitivna ANA, sa velikom sigurnošću se može reći da ta osoba boluje od ranog oblika sistemske skleroze.</strong></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se ispoljava sistemska skleroza",
+      "nivo": "2",
+      "id": "kako-se-ispoljava-sistemska-skleroza",
+      "u_sadrzaju": "Kako se ispoljava sistemska skleroza"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Sistemska skleroza spada u sistemske bolesti, jer nema organa ili organskog sistema koji ne može da bude zahvaćen bolešću.</strong></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Oštećenje krvnih sudova",
+      "nivo": "3",
+      "id": "ostecenje-krvnih-sudova"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Kod bukvalno svih bolesnika postoji oštećenje malih krvnih sudova (kapilara), koje se pre svega ispoljava Rejnoovim fenomenom. Rejnoov fenomen, kako je već ranije opisano, karakteriše se naglim promenama boje (bledila, modrila i crvenila) prstiju šaka, kao i drugih delova tela (stopala, nosne i ušne školjke) pri izlaganju hladnoći. Rejnoov fenomen može takođe da se javi i u toku emocionalne napetosti bolesnika. Kao rezultat oštećenja kapilara, koji se kod bolesnika sa sistemskom sklerozom lepo mogu uočiti kapilaroskopijom, dolazi do ishemije (poremećaja ishrane i dovoda kiseonika do vrhova prstiju), pa se neretko javljaju ranice (ulceracije) na jagodicama prstiju šaka.</p>\n<p>Preostali kapilari, koji nisu oštećeni, kao i kapilari koji se obnavljaju, budu izrazito prošireni, vidljivi kapilaroskopijom kao megakapilari. Nekada su ti megakapilari toliko prošireni da se golim okom mogu videti, kao tzv. telangiektazije, na koži šaka i lica, ili na sluznici usana i jezika.</p>\n<p>Kod manjeg broja bolesnika sistemska skleroza može da zahvati i veće krvne sudove ruku i nogu (makroangiopatija), što dovodi do suve gangrene prstiju šaka i stopala, nekada i celog stopala ili potkolenice, kada je potrebno da se uradi hirurško uklanjanje mrtvog tkiva amputacijom prsta, celog stopala ili potkolenice.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Sklerodermija",
+      "nivo": "3",
+      "id": "sklerodermija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Taloženje vezivnih vlakana u kožu uzrokuje da ona bude tvrda, zadebljala i zategnuta – sklerodermija (na grčkom: skleros – tvrda, derma – koža). Taloženje kolagena na kosmatom delu glave može da dovede do oštećenja folikula dlaka, što za posledicu ima proređenost kose. Na pojedinim poljima kože se gube pigmentne ćelije (melanociti) zbog čega koža na tim delovima tela može da deluje šareno, sa mešanjem tamnije i svetlo prebojene kože (znak „bibera i soli“). Zahvatanje kože počinje na prstima šaka (sklerodaktilija) i licu, pa se postepeno, kod nekih bolesnika brže, a kod nekih sporije, širi i na druge delove kože.</p>\n<p>U zavisnosti od rasprostranjenosti sklerodermije, razlikujemo dva oblika sistemske skleroze: ograničena i difuzna sistemska skleroza.</p>\n<p>Oblici sistemske skleroze prema rasprostranjenosti sklerodermnih promena:</p>\n<ul>\n<li><strong>Ograničena (limitirana) sistemska skleroza:</strong> promene su ograničene na kožu šaka, podlaktica, stopala, potkolenica i lica.</li>\n<li><strong>Difuzna sistemska skleroza:</strong> promene zahvataju i natkolenice, nadlaktice, grudni koš, trbuh i leđa.</li>\n</ul>\n<p>Difuzna sistemska skleroza je teži oblik bolesti, ne samo zbog veće površine kože koja je izmenjena, već i zbog bržeg, češćeg i obimnijeg oštećenja važnih unutrašnjih organa (sistema za varenje, pluća, srca, bubrega, sistema za kretanje).</p>\n<p>Zahvaćenost kože i rasprostranjenost sklerodermije lekar procenjuje pipanjem i nabiranjem kože u različitim delovima tela. Ocenjivanjem težine sklerodermnih promena različitih regiona kože dobija se takozvani Rodnanov kožni indeks, koji može da pomogne u praćenju progresije sklerodermije tokom vremena.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Oštećenje organa za varenje",
+      "nivo": "3",
+      "id": "ostecenje-organa-za-varenje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Najčešće zahvaćeni organski sistem, posle kože i krvnih sudova, je sistem za varenje. Kolagen i druga vezivna vlakna se talože u zid šupljih organa (creva), uzrokujući poremećaje u pokretljivosti (motilitetu), ali i poremećaje varenja hrane i apsorpcije hranljivih materija. Kod oko 90% bolesnika dolazi do zahvatanja jednjaka, kada se bolesnici žale na poteškoće sa gutanjem u vidu zaostajanja zalogaja iza grudne kosti (uglavnom čvrste i suve hrane), kao i na izraženu gorušicu i vraćanje (refluks) hrane iz želuca. Na sreću, značajan broj bolesnika nema izraženije tegobe, iako objektivno postoje znaci poremećaja funkcije jednjaka. Kod 50% bolesnika tokom trajanja bolesti može da dođe do zahvatanja želuca, kada se javlja brz osećaj sitosti, podrigivanje i osećaj mučnine nakon obroka. Na zahvatanje tankog creva ukazuju progresivan gubitak u telesnoj težini (sindrom malapsorpcije) i tečne stolice, dok na zahvatanje debelog creva ukazuje zatvor (opstipacije). Kod određenog broja bolesnika, usled zahvatanja završnog dela debelog creva (rektuma), može da se javi nekontrolisano pražnjenje (inkontinencija) stolice.</p>\n<p>Dijagnoza oštećenja organa za varenje se uglavnom postavlja na osnovu anamnestičkih podataka, odnosno tegoba koje bolesnik opisuje. Rendgen sa kontrastom može biti od koristi kod ispitivanja oštećenja jednjaka i debelog creva, a pregled stolice i analize krvi kod zahvatanja tankog creva i sumnje na sindrom malapsorpcije. Invazivne endoskopske dijagnostičke metode (gastroskopija, kolonoskopija) se primenjuju u cilju isključenja komplikacija, kao što su zapaljenje jednjaka (ezofagitis), grizlica (ulkus) ili suženje (stenoza) jednjaka, Baretov jednjak (prekancerska promena na jednjaku koja nastaje usled dugotrajnog refluksa želudačnog sadržaja), krvarenje iz zida želuca ili tumori debelog creva.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Oštećenje pluća",
+      "nivo": "3",
+      "id": "ostecenje-pluca"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Taloženje vlakana vanćelijskog veziva u plućnom tkivu se dešava kod 70% bolesnika sa sistemskom sklerozom, ali je klinički značajno (odnosno izaziva tegobe) kod 50% bolesnika sa difuznom i 25% bolesnika sa ograničenom (limitiranom) sistemskom sklerozom. Ovde dolazi do razvoja intersticijske bolesti pluća. Simptomi se javljaju kod već uznapredovalog oštećenja pluća, nespecifični su i uključuju osećaj nedostatka vazduha pri naporu i ponekad suv kašalj. Kako bi se na vreme, još kod bolesnika bez simptoma, otkrila intersticijska bolest pluća, jednom godišnje se radi ispitivanje plućne funkcije (spirometrija) sa difuzijom. Kod bolesnika kod kojih se zabeleži značajno smanjenje pokazatelja plućne funkcije, uradiće se skener pluća (kompjuterizovana tomografija visoke rezolucije), koja otkriva taloženje kolagena i vezivnih vlakana u plućnom tkivu. Po postavljanju dijagnoze intersticijske bolesti pluća, ispitivanje plućne funkcije se i dalje radi jednom godišnje, a po potrebi i skener pluća kako bi se procenilo da li promene na plućima napreduju, odnosno kakav je odgovor na primenjenu terapiju.</p>\n<p>Kao posledica intersticijske bolesti pluća, ali i oštećenja kapilara u plućima, kod 5-20% bolesnika sa sistemskom sklerozom može da se razvije plućna hipertenzija (povećan pritisak u plućnoj cirkulaciji).</p>\n<p>U cilju pravovremenog otkrivanja plućne hipertenzije, jednom godišnje, a po potrebi i češće, radi se Doplerehokardiografija (ultrazvuk srca). Jedan od parametara koji se određuje ultrazvukom, a to je srednji pritisak u desnoj komori (SPDK), indirektno procenjuje pritisak u plućnoj arteriji. Ukoliko je SPDK &gt; 40mmHg, kardiolog može da predloži da se uradi kataterizacija srca, radi definitivne dijagnoze plućne hipertenzije.</p>\n<p>Intersticijska bolest pluća i plućna hipertenzija su najčešći uzroci skraćenja životnog veka bolesnika.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Oštećenje srca",
+      "nivo": "3",
+      "id": "ostecenje-srca"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Vezivna vlakna se talože u srčanom mišiću, uzrokujući poremećaj funkcije srca kao pumpe. Postepeno se razvija slabost (insuficijencija) srca koja se manifestuje osećajem nedostatka vazduha pri naporu, kasnije i u miru, nedostatkom vazduha pri spavanju na ravnoj podlozi. Oticanje nogu i trbuha se javlja najčešće kod uznapredovale plućne hipertenzije, kada srce više nema snage da savlada visok pritisak u plućnoj cirkulaciji. Neki bolesnici imaju poremećaj srčanog ritma (aritmiju), koja u nekim slučajevima uzrokuje iznenadan osećaj lupanja i preskakanja srca, neretko praćen akutnim gušenjem. U cilju otkrivanja promena na srcu jednom godišnje se radi Doplerehokardiografija (ultrazvuk srca), a po potrebi i magnetna rezonancija srca. Povremeno treba raditi elektrokardiogram (EKG), kako bi se otkrili znaci poremećaja srčanog ritma.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Oštećenje bubrega",
+      "nivo": "3",
+      "id": "ostecenje-bubrega"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Većina bolesnika sa sistemskom sklerozom usled taloženja vezivnih vlakana u bubrežnom tkivu razvija hroničnu slabost (insuficijenciju) bubrega. Dugo ova manifestacija ostaje nezapažena, da bi se potom u krvi javio porast biohemijskih parametara kao što su kreatinin, urea, mokraćna kiselina i kalijum. U završnom (terminalnom) stadijumu bubrežne slabosti javljaju se otoci (edemi) nogu. Kod 10% bolesnika sa difuznom sistemskom sklerozom, naročito kod muškaraca na terapiji glukokortikoidima, u prvih 5 godina trajanja bolesti, može da se javi akutna, po život opasna komplikacija, koja se zove sklerodermna renalna kriza. Ovo stanje se manifestuje iznenadnim prestankom rada bubrega, porastom krvnog pritiska (preko 200/120mmHg), porastom kreatinina i uree u krvi, glavoboljom, nesvesticom, gušenjem, oticanjem. Ukoliko se pre svega ne smanji krvni pritisak, bolesnik može doći u stanje životne ugroženosti.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Oštećenje zglobova i tetiva",
+      "nivo": "3",
+      "id": "ostecenje-zglobova-i-tetiva"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Bolesnici sa sistemskom sklerozom mogu da imaju bolove u zglobovima (artralgije) ili zapaljenje zglobova (artritise). Usled taloženja vezivnih vlakana duž tetivnih omotača, dolazi do skraćenja tetiva i savijanja prstiju šaka koji se ne mogu ispraviti - fleksione kontrakture prstiju. Neki bolesnici, uglavnom oni sa difuznim oblikom bolesti, mogu da osećaju „tetivno trenje“, odnosno trenje u tetivama podlaktica prilikom skupljanja i opružanja pesnice. Neki bolesnici sa sistemskom sklerozom mogu da imaju i miozitis (zapaljenje mišića), koje se karakteriše progresivnom slabošću muskulature. Za takve bolesnike se kaže da imaju sklerodermatomiozitis. U dijagnostici artritisa i upale tetiva koriste se ultrazvuk i pregled magnetnom rezonancijom. Miozitis je praćen porastom mišićnih enzima u krvi (AST, ALT, CK i LDH).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se leči sistemska skleroza",
+      "nivo": "2",
+      "id": "kako-se-leci-sistemska-skleroza",
+      "u_sadrzaju": "Kako se leči sistemska skleroza"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Medikamentozna terapija sistemske skleroze se može podeliti na:</p>\n<ul>\n<li><strong>simptomatsku</strong> (lekovi za ublažavanje tegoba), - <strong>imunosupresivnu</strong> (lekovi za suzbijanje aktivnosti imunskog sistema) i - <strong>antifibrotičku</strong> (lekovi koji suzbijaju stvaranje vlakana vanćelijskog veziva od strane fibroblasta).</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Simptomatska terapija",
+      "nivo": "3",
+      "id": "simptomatska-terapija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Simptomatska terapija sistemske skleroze obuhvata primenu lekova za ublažavanje tegoba, koji nastaju kao posledica oštećenja krvnih sudova, sistema za varenje, koštano-zglobnog i drugih sistema. Simptomatska terapija oštećenja krvnih sudova (mikrocirkulacije), dakle Rejnoovog fenomena, plućne hipertenzije i slično, ukljujučuje pre svega lekove koji šire krvne sudove (vazodilatatore). U tu svrhu se koriste blokatori kalcijumovih kanala (nifedipin, amlodipin), blokatori angiotenzin-konvertujućeg enzima – ACE inhibitori (enalapril, liziopril i dr.), blkatori endotelinskih receptora (bosentan, macitentan) i blokatori fosfodiesteraze- 5 (sildenafil, tadalafil). Od koristi su i lekovi koji olakšavaju prolazak krvi kroz oštećene i sužene krvne sudove (pentoksiiflin), antiagregacioni lekovi, koji sprečavaju stvaranje trombocitnih čepova na mestima oštećenih krvnih sudova (acetil-salicilna kiselina, klopidogrel), antioksidansi (vitamin E i C), kao i lekovi za snižavanje holesterola kod bolesnika sa pridruženom hiperholesterolemijom.</p>\n<p>U cilju dopremanja veće količine kiseonika u delove tela u kojima je cirkulacija toliko oštećena da dovodi do stvaranja ranice ili preteće gangrene, bolesnici se upućuju na terapiju kiseonikom pod povišenim atmosferskim pritiskom – hiperbarična oksigenoterapija.</p>\n<p>Simptomatska terapija oštećenja sistema za varenje u okviru sistemske skleroze obuhvata lekove za smanjenje kiselosti želudačnog soka, takozvane inhibitore protonske pumpe (omeprazol, pantoprazol) i blokatore histaminskih-2 receptora (famotidin). U cilju pospešivanja pokreta creva koriste se lekovi prokinetici (metoklopramid, domperidon). Kod bolesnika sa poremećajem varenja (maldigestija) nadoknađuju se pankreasni enzimi (enzimi gušterače), u slučaju učestalih tečnih stolica probiotici i/ili antibiotici, a kod poremećaja apsorpcije (malapsorpcije) suplemenatima se nadoknađuju materije koje se nedovoljno apsorbuju (gvožđe, vitamini B-kompleksa, oligominerali i dr.).</p>\n<p>Simptomatska terapija oštećenja srca obuhvata antiaritmike, ukoliko bolesnik ima poremećaj srčanog ritma, kao i lekove za poboljšanje cirkulacije krvi kroz srčani mišić za koronarnu insuficijenciju. U slučaju bolova u zglobovima savetuju se analgetici (paracetamol i nesteroidni antireumatici).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Imunosupresivna terapija",
+      "nivo": "3",
+      "id": "imunosupresivna-terapija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Imunosupresivna terapija sistemske skleroze obuhvata primenu lekova za suzbijanje aktivnosti imunskog sistema, koji je uključen u nastanak bolesti.</p>\n<p>Od imunosupresivnih lekova koriste se glukokortikoidi, koji su indikovani za lečenje artritisa i/ili miozitisa u okviru sistemske skleroze, kao i metotreksat (15-20mg nedeljno), koji se pokazao efikasnim u lečenju sklerodermije i artritisa. U slučaju razvoja intersticijske bolesti pluća koriste se ciklofosfamid (Endoksan), mikofenolat-mofetil (Celcept) i azatioprin (Imuran). Ovi lekovi mogu da izazovu neželjene efekte, koje je potrebno redovno pratiti tokom lečenja, a to su smanjenje broja pojedinih ćelija krvi (leukocitopenija, trombocitopenija, anemija), porast enzima jetre u krvi (AST i ALT), kao i pojava eritrocita i proteina u mokraći. U slučaju pojave ovih neželjenih efekata neophodno je smanjiti dozu imunosupresivnog leka ili ga privremeno, a po potrebi i trajno obustaviti. Kod bolesnika kod kojih primenom navedenih hemijskih imunosupresivnih lekova nije postignut zadovoljavajući efekat, indikovana je primena bioloških imunosupresivnih lekova.</p>\n<p>Do danas su za lečenje sistemske skleroze odobrena dva biološka leka – tocilizumab (Aktemra), koji se pokazao efikasnim u lečenju zahvata pluća, kao i rituksimab (Mabtera), koji je koristan u lečenju intersticijske bolesti pluća i kožnih promena (sklerodermije).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Antifibrotička terapija",
+      "nivo": "3",
+      "id": "antifibroticka-terapija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Kod bolesnika sa intersticijskom bolešću pluća, koja napreduje uprkos primeni hemijskih i/ili bioloških imunosupresivnih lekova, indikovana je primena antifibrotičkog leka nintedanib (Ofev), koji suzbija aktivnost fibroblasta, odnosno smanjuje produkciju kolagena i drugih vlakana vanćelijskog veziva. Na ovaj način lek usporava napredovanje intersticijske bolesti pluća. Lek se uzima na usta, u vidu tableta dva puta dnevno. Lek može da se pije sam ili u kombinaciji sa imunosupresivnim lekovima, o čemu odlučuje lekar na osnovu karakteristika bolesti.</p>\n<p>Glavni neželjeni efekat ovog leka su učestale tečne stolice, što neretko zahteva smanjenje doze, a po potrebi i prekid terapije ovim lekom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako bolesnik može sebi da pomogne",
+      "nivo": "2",
+      "id": "kako-bolesnik-moze-sebi-da-pomogne",
+      "u_sadrzaju": "Kako bolesnik može sebi da pomogne"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Može li osoba da spreči da oboli od sistemske skleroze?",
+      "nivo": "3",
+      "id": "moze-li-osoba-da-spreci-da-oboli-od-sist"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ne. Faktori rizika da neko oboli od sistemske skleroze, osim nasledne sklonosti, nisu poznati.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Može li bolesnik sam da pomogne da se sistemska skleroza pravovremeno otkrije?",
+      "nivo": "3",
+      "id": "moze-li-bolesnik-sam-da-pomogne-da-se-si"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ukoliko se jave simptomi Rejnoovog fenomena, savetuje se da bolesnik uradi kapilaroskopiju i imunoserološke analize. Patološki nalaz na kapilaroskopiji kod osobe sa Rejnoovim fenomenom i/ili prisustvo antitela (ANA, a naročito anticentromernih antitela – ACA ili anti-Scl70 antitela) ukazuju na verovatno razvijanje sistemske skleroze.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta bolesnik može da učini da ublaži tegobe koje sistemska skleroza izaziva?",
+      "nivo": "3",
+      "id": "sta-bolesnik-moze-da-ucini-da-ublazi-teg"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Da bi se što više proredio broj i trajanje napada Rejnoovog fenomena, bolesnik treba da izbegava izlaganje šaka hladnoći, da utopljava ne samo šake, već i celo telo, da prestane sa pušenjem ukoliko puši, jer nikotin dovodi do dodatnog sužavanja krvnih sudova (vazokonstrikcije).</p>\n<p>U slučaju poteškoća sa gutanjem, nadutosti, podrigivanja i osećaja težine u stomaku posle obroka, što ukazuje na zahvatanje jednjaka i želuca, savetuje se da bolesnik jede češće, a manje obroke. Potrebno je da pre svega unosi tečnu i kašastu hranu, a izbegava čvrste i suve namirnice. Bolesnici koji imaju učestalo gorušicu, treba da izbegavaju masne, ljute, kisele, preterano vruće ili hladne namirnice, alkohol i gazirana pića. Bolesnici kod kojih se javlja osećaj nedostatka vazduha, što može da bude posledica oštećenja pluća i/ili srca u sistemskoj sklerozi, treba da izbegavaju teže fizičke napore.</p>\n<p>U cilju sprečavanja nastanka ranica, kako na jagodicama prstiju šaka, tako i iznad zglobova prstiju kod bolesnika sa fleksionim kontrakturama, treba izbegavati povrede šaka.</p>\n<p>Konačno, radno aktivnim bolesnicima se ne savetuje da rade u hladnim mikroklimatskim uslovima, to jest u hladnim prostorijama, hladnjačama, na otvorenom prostoru gde je bolesnik izložen vetru i hladnoći, niti da obavlja poslove u kojima može da dođe do povređivanja prstiju šaka.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Literatura",
+      "nivo": "2",
+      "id": "literatura",
+      "u_sadrzaju": "Literatura"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Asano Y. The Pathogenesis of Systemic Sclerosis: An Understanding Based on a Common Pathologic Cascade across Multiple Organs and Additional Organ-Specific Pathologies. J Clin Med. 2020 Aug 19;9(9):2687</li>\n<li>Lescoat A. Very Early Diagnosis of Systemic Sclerosis: Deciphering the heterogeneity of systemic sclerosis in the very early stages of the disease. J Scleroderma Relat Disord. 2023 Feb;8(1): 3-6</li>\n<li>Ostojić P, Damjanov N. Different clinical features in patients with limited and diffuse cutaneous systemic sclerosis. Clin Rheumatol. 2006 Jul;25(4):453-7</li>\n<li>Del Galdo F, Lescoat A, Conaghan PG, et al. OP0234. 2023 Update for the EULAR recommendations for the treatment of systemic sclerosis. Annals of the Rheumatic Diseases 2023; 82:154-155</li>\n<li>Wojeck RK, Bailey DE, Somers TJ, Knisely MR. Self-management interventions in systemic sclerosis: A systematic review. Res Nurs Health.</li>\n</ul>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:brosure/Skleroza%20brosura%20final.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa slikama i ilustracijama.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"bolest-sistemska-skleroza.html\">Sistemska skleroza</a></p>"
+    }
+  ]
+}

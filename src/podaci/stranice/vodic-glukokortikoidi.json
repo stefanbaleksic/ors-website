@@ -1,0 +1,397 @@
+{
+  "naslov": "Glukokortikoidi u reumatoidnom artritisu",
+  "meni": "bolesti",
+  "opis": "Tekst brošure o glukokortikoidima: kako deluju, kada se daju, doziranje, neželjeni efekti i kako ih bezbedno uzimati.",
+  "uvod": "Tekst brošure „Glukokortikoidi u reumatoidnom artritisu“, prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 4. 12. 2026: tekst preuzet iz PDF-a (deo OCR-om), čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Autori: prof. dr Milan Petronijević i prof. dr Dušan Stefanović. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Slike, tabele i ilustracije su u originalu: <a href=\"{{ORS-FAJL:files/Glukokortikoidi.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta su glukokortikoidi?",
+      "nivo": "2",
+      "id": "sta-su-glukokortikoidi",
+      "u_sadrzaju": "Šta su glukokortikoidi?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Glukokortikoidi (kortikosteroidi, steroidi) su lekovi koji imaju hemijski sastav veoma sličan hormonima koji se luče iz nadbubrežnih žlezdi. Najznačajniji hormon koji se luči iz kore nadbubrega je kortizol ili hidrokortizon. On reguliše brojne procese u organizmu, a pre svih metabolizam šećera, ugljenih hidrata, masti i minerala. Kortizol ispoljava antizapaljensku aktivnost, a deluje i kao „stres hormon“ koji se u stanju fizičkog i psihičkog stresa pojačanim lučenjem omogućava prilagođavanje organizma. Najviše se luči u jutarnjim časovima a najmanje uveče.</p>\n<p>Pre nešto više od 50 godina američki lekari su prvi put u istoriji medicine primenili hidrokortizon u lečenju reumatoidnog artritisa. Vrlo male količine hidrokortizona su dobijene iz nadbubrežnih žlezda teladi vrlo složenim postupcima izdvajanja. Nepokretna bolesnica je posle nekoliko dana terapije iz bolnice pošla u kupovinu. Godine 1950. za ovo otkriće dodeljena je i Nobelova nagrada prvi i jedini put u reumatologiji. Napredak farmaceutske tehnologije vrlo brzo je omogućio sintezu različitih glukokortikoida sa veoma snažnim antizapaljenskim svojstvima i sa malim negativnim uticajem na metabolizam minerala kao što su: prednizon, prednizolon, metilprednizolon, betametazon, deksametazon, triamcinolon.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako glukokortikoidi stišavaju zapaljenje?",
+      "nivo": "2",
+      "id": "kako-glukokortikoidi-stisavaju-zapaljenj",
+      "u_sadrzaju": "Kako glukokortikoidi stišavaju zapaljenje?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Oni to rade utičući na naš odbrambeni (imunski) sistem. Naime, oni smanjuju broj i aktivnost ćelija (makrofagi i monociti) i sprečavaju stvaranje molekula (prostaglandina i leukotriena) i enzima (kolagenaze, elastaze i lizozomalni enzimi) učesnika u procesu kao i nekih molekula direktnih podstrekača zapaljenja (interleukin-1, interleukin-2, interferon-γ, TNF-α i drugi). Ono što je paradoksalno je da ovi lekovi slabeći naš odbrambeni sistem stišavaju zapaljenje i njegove posledice.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li su efikasni u lečenju reumatoidnog artritisa?",
+      "nivo": "2",
+      "id": "da-li-su-efikasni-u-lecenju-reumatoidnog",
+      "u_sadrzaju": "Da li su efikasni u lečenju reumatoidnog artritisa?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Zahvaljujući jakom protivzapaljenskom dejstvu, glukokortikoidi veoma brzo smanjuju bol, otok i osećaj ukočenosti u zglobovima.</p>\n<p>Takođe su efikasni u regulisanju pokazatelja zapaljenja u krvi. Brzo smanjuju brzinu sedimentacije eritrocita, koncentraciju CRP, fibrinogena. Dugo se smatralo da glukokortikoidi deluju samo simptomatski, te se preporučivala samo kratkotrajna primena dok hemijski lekovi koji utiču na tok reumatoidnog artritisa ne ispolje svoje dejstvo.</p>\n<p>Novija istraživanja su pokazala da glukokortikoidi ne ublažavaju samo simptome bolesti, već i sprečavaju strukturna oštećenja zglobova, naročito ukoliko se primene u ranoj fazi bolesti, odmah po postavljanju dijagnoze.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji se glukokortikoidi primenjuju u lečenju reumatoidnog artritisa?",
+      "nivo": "2",
+      "id": "koji-se-glukokortikoidi-primenjuju-u-lec",
+      "u_sadrzaju": "Koji se glukokortikoidi primenjuju u lečenju…"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U lečenju reumatoidnog artritisa koristi se nekoliko preparata koji se razlikuju po protivzapaljenskim efektima (delovanju na glukokortikoidne receptore), delovanju na mineralokortikoidne receptore (uticaj na metabolizam vode i elektrolita) i trajanju dejstva:</p>\n<div class=\"tabela-omot\"><table><caption>Glukokortikoidi koji se primenjuju u lečenju reumatoidnog artritisa</caption><thead><tr><th scope=\"col\">Preparat</th><th scope=\"col\">Glukokortikoidna potencija</th><th scope=\"col\">Mineralokortikoidna potencija</th><th scope=\"col\">Trajanje dejstva</th></tr></thead><tbody><tr><th scope=\"row\">Hidrokortizon</th><td>1</td><td>1</td><td>8</td></tr><tr><th scope=\"row\">Prednizon</th><td>5</td><td>0,8</td><td>16–36</td></tr><tr><th scope=\"row\">Prednizolon</th><td>4</td><td>0,8</td><td>16–36</td></tr><tr><th scope=\"row\">Metilprednizolon</th><td>5–7,5</td><td>0,5</td><td>18–40</td></tr><tr><th scope=\"row\">Deksametason</th><td>25–80</td><td>0</td><td>36–54</td></tr><tr><th scope=\"row\">Betametazon</th><td>25–30</td><td>0</td><td>36–54</td></tr><tr><th scope=\"row\">Triamcinolon</th><td>5</td><td>0</td><td>12–36</td></tr></tbody></table></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se primenjuju u lečenju reumatoidnog artritisa?",
+      "nivo": "2",
+      "id": "kako-se-primenjuju-u-lecenju-reumatoidno",
+      "u_sadrzaju": "Kako se primenjuju u lečenju reumatoidnog artritisa?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Glukokortikoidi se mogu primenjivati u kraćim vremenskim periodima u svrhi premošćavanja do ispoljavanja očekivanih efekata lekova koji utiču na tok bolesti, dugoročno – kontinuirano u minimalnim dozama sa terapijskim efektom, u vidu „pulseva“ i lokalno, direktnim ubrizgavanjem u zahvaćeni zglob.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zašto se primenjuju u svrhu premošćavanja?",
+      "nivo": "2",
+      "id": "zasto-se-primenjuju-u-svrhu-premoscavanj",
+      "u_sadrzaju": "Zašto se primenjuju u svrhu premošćavanja?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Hemijskim lekovima koji utiču na tok reumatoidnog artritisa je potrebno najmanje 2-3 meseca da ispolje svoje dejstvo.</p>\n<p>U tom periodu mogu se primeniti ponavljane injekcije glukokortikoida sa produženim delovanjem od 3 do 4 nedelje ili jutarnje male doze od 20 mg pronizona pa sa smanjivanjem do najmanje efikasne (5 – 7,5 mg). Ovakva primena glukokortikoida se pokazala efikasnijom i bezbednijom u odnosu na svakodnevnu primenu nesteroidnih antiinflamatornih lekova i po efikasnosti može se porediti sa primenom bioloških lekova. Ukoliko se smanjenjem doze glukokortikoida simptomi bolesti pojačavaju, adekvatna kontrola bolesti se postiže promenom vrste ili doze hemijskog leka a ne glukokortikoida. Glukokortikoidi</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta odlikuje dugotrajnu primenu glukokortikoida?",
+      "nivo": "2",
+      "id": "sta-odlikuje-dugotrajnu-primenu-glukokor",
+      "u_sadrzaju": "Šta odlikuje dugotrajnu primenu glukokortikoida?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Procenjuje se da je ovakav način primene glukokortikoida (5 – 7,5 mg pronizona dnevno) neophodan kod dve petine pacijenata sa reumatoidnim artritisom kako bi se postigla dobra kontrola bolesti.</p>\n<p>Pokazano je da dugoročna primena malih doza glukokortikoida ima značajan protivzapaljenski efekat i dugoročno dobar efekat na sprečavanje napredovanja bolesti. Pri tome, nema ispoljavanja značajnih neželjenih efekata. Nasuprot tome, svakodnevna primena glukokortikoida u dozi 10 - 15 mg pronizona dnevno će proizvesti neželjene efekte.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta su „pulsne doze“ glukokortikoida?",
+      "nivo": "2",
+      "id": "sta-su-pulsne-doze-glukokortikoida",
+      "u_sadrzaju": "Šta su „pulsne doze“ glukokortikoida?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pulsne doze podrazumevaju kratkotrajnu primenu (obično tri uzastopna dana) velikih doza glukokortikoida (250-1000 mg metilprednizolona) intravenski. Ovakav način primene rezervisan je za pacijente čija je bolest komplikovana teškim vanzglobnim manifestacijama (promene u plućima, upala srčane maramice, plućne maramice, teške promene u krvnoj slici...).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li je primena glukokortikoida u zglob opasna?",
+      "nivo": "2",
+      "id": "da-li-je-primena-glukokortikoida-u-zglob",
+      "u_sadrzaju": "Da li je primena glukokortikoida u zglob opasna?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Glukokortikoidi se mogu dati direktno u zglob (intraartikularna injekcija) kada kliničkom slikom reumatoidnog artritisa dominira otok i bol jednog zgloba. Ova intervencija se izvodi u aseptičkim uslovima. Ovakav način primene ima samo simptomatski karakter.</p>\n<p>Zbog svojih farmakokinetskih osobina i dobre rastvorljivosti u zglobnoj tečnosti, najbolje efekte u smislu jačine protivzapaljenskog efekta i dužine delovanja imaju triamcinolon heksacetonid i betametazon. Prednosti intraartikularne primene glukokortikoida su dobri efekti na upalu zgloba i brzo dejstvo.</p>\n<p>S obzirom na minimalnu sistemsku resorpciju, nema ispoljavanja neželjenih efekata.</p>\n<p>Mane ovakve primene glukokortikoida su relativno kratkotrajno dejstvo i rizik od infekcija ili povreda struktura zgloba – tetiva, ligamenata itd. Iz tog razloga ih je idealno primenjivati pod kontrolom ultrazvuka. Ne preporučuje se primena glukokortikoida u isti zglob u periodu kraćem od tri meseca.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zašto različiti pacijenti primaju različite doze glukokortikoida?",
+      "nivo": "2",
+      "id": "zasto-razliciti-pacijenti-primaju-razlic",
+      "u_sadrzaju": "Zašto različiti pacijenti primaju različite doze…"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Prednizon i metilprednizolon su neaktivni u organizmu dok se u jetri ne transformišu u aktivni oblik – prednizolon. U zavisnosti od funkcije specifičnih enzima jetre koji obavljaju ovu funkciju, što je određeno genetskim faktorima, udruženim oboljenjima jetre i prisustvom drugih lekova koji utiču na ovu konverziju, različiti pacijenti zahtevaju različite doze glukokortikoida (čak u rasponu od 5 do 60 mg dnevno) kako bi se postigla efikasna kontrola zapaljenja. Znači, doza glukokortikoida je individualna i treba da bude najniža efikasna.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se uzimaju glukokortikoidi?",
+      "nivo": "2",
+      "id": "kako-se-uzimaju-glukokortikoidi",
+      "u_sadrzaju": "Kako se uzimaju glukokortikoidi?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Najbolje je da se glukokortikoidi uzimaju jednom dnevno, ujutru, uz obrok kako se ne bi narušavao ritam fiziološkog lučenja kortizola u organizmu. Ponekad ih je neophodno primeniti i dva ili više puta dnevno.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji su neželjeni efekti glukokortikoida?",
+      "nivo": "2",
+      "id": "koji-su-nezeljeni-efekti-glukokortikoida",
+      "u_sadrzaju": "Koji su neželjeni efekti glukokortikoida?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Neželjeni efekti glukokortikoida su brojni, ali uglavnom zavise od njihove doze i dužine primene. Drugim rečima, veće doze i dugotrajno uzimanje su povezani sa većom učestalošću ispoljavanja neželjenih efekata glukokortikoida. Receptori za glukokortikoide se nalaze u jedru svih ćelija i njihovom stimulacijom se reguliše (povećava ili smanjuje) aktivnost mnogih gena. Zbog toga se neželjeni efekti glukokortikoida ispoljavaju u celom organizmu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li povećavaju telesnu težinu?",
+      "nivo": "2",
+      "id": "da-li-povecavaju-telesnu-tezinu",
+      "u_sadrzaju": "Da li povećavaju telesnu težinu?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Povećanje telesne težine je poznat neželjeni efekat glukokortikoida.</p>\n<p>Ne javlja se kod svih pacijenata, ali većina njih u izvesnoj meri povećava telesnu težinu. Ovaj neželjeni efekat često izaziva odbojnost prema ovim lekovima. Povećanje telesne težine nastaje usled poremećaja metabolizma glukoze i masti. Povećava se sinteza glukoze u jetri iz aminokiselina (glukoneogeneza) i ukoliko se glukoza ne potroši, pretvara se u masti. Pored toga glukokortikoidi dovode do preraspoređivanja masnog tkiva koje se gomila na licu, trbuhu i zadnjoj strani vrata. Telesna težina raste i usled zadržavanja natrijuma i tečnosti u organizmu, povećanja apetita i unosa visokokalorične hrane. Ovaj neželjeni efekat glukokortikoida se ispoljava brzo i pri manjim dozama.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako smanjiti ili sprečiti povećanje telesne težine u slučaju nepohodne primene glukokortikoida?",
+      "nivo": "2",
+      "id": "kako-smanjiti-ili-spreciti-povecanje-tel",
+      "u_sadrzaju": "Kako smanjiti ili sprečiti povećanje telesne težine u…"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Povećanje telesne težine može se sprečiti uravnoteženom ishranom i intenzivnijim kretanjem i vežbanjem. Prvi korak predstavljaju kontrola apetita i unos niskokalorične hrane, izbegavanje masne hrane i zaslađenih namirnica uz povećan unos povrća kroz manje i češće obroke. Ishrana sa ograničenim unosom soli tj. natrijuma (do 2 grama dnevno) i povećanim unosom kalijuma može smanjiti zadržavanje tečnosti u organizmu. Povećanje fizičke aktivnosti često je ograničeno bolovima u [reč nedostaje u originalu]. U tim okolnostima doziranje i oblik fizičke aktivnosti se određuje u saradnji sa fizijatrima i fizioterapeutima kroz takozvane aerobne vežbe tipa joge i pilatesa i vežbe jačanja mišićne snage kao što su izometričke vežbe.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li deluju na koru nadbubrežne žlezde?",
+      "nivo": "2",
+      "id": "da-li-deluju-na-koru-nadbubrezne-zlezde",
+      "u_sadrzaju": "Da li deluju na koru nadbubrežne žlezde?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Dugotrajna upotreba glukokortikoida dovodi do inhibicije kore nadbubrežne žlezde jer se fiziološke potrebe organizma za ovim hormonom zadovoljavaju unetim lekom. Mehanizmom „negativne povratne sprege“, višak glukokortikoida u organizmu smanjuje sekreciju hormona CRH u hipotalamusu i hormona ACTH u hipofizi, a time i glukokortikoida u kori nadbubrežne žlezde. Doza glukokortikoida i dužina njihovog uzimanja koji mogu da dovedu do supresije nadbubrežne žlezde su individualni. Ukoliko uzimanje glukokortikoida izuzetno dugo traje, to može dovesti do atrofije kore nadbubrežne žlezde. Zbog toga se pri dužoj upotrebi glukokortikoida ne preporučuje nagli prekid terapije već postepeni kako bi se kori nadbubrežne žlezde pružila mogućnost da postepeno oporavi svoju funkciju.</p>\n<p>U suprotnom slučaju ako se uzimanje glukokortikoida naglo prekine a kora nadbubrežne žlezde još uvek ne oporavi, može da nastupi takozvana adrenalna kriza koja se manifestuje mučninom, povraćanjem, smanjenjem krvnog pritiska čak do stanja šoka i može biti životno ugrožavajuće stanje. Značajna supresija nadbubrežne žlezde se sprečava kratkotrajnim uzimanjem (smatra se da je uzimanje glukokortikoida tokom manje od tri sedmice bezbedno), manjim dozama i uzimanjem glukokortikoida svakog drugog dana (takozvani alternativni režim davanja).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li izazivaju osteoporozu?",
+      "nivo": "2",
+      "id": "da-li-izazivaju-osteoporozu",
+      "u_sadrzaju": "Da li izazivaju osteoporozu?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Glukokortikoidi smanjuju broj i aktivnost zrelih koštanih ćelija – osteocita i mladih koštanih ćelija koje obnavljaju kost – osteoblasta.</p>\n<p>Visoke doze glukokortikoida koje se uzimaju duže vreme povećavaju rizik od nastanka osteoporoze. Pacijenti sa reumatoidnim artritisom koji uzimaju 10 mg Pronizona dnevno tokom godinu dana mogu da izgube i 10% mineralne koštane gustine. Radi prevencije osteoporoze predlažu se što manje doze glukokortikoida (do 5 mg pronizona dnevno), a ukoliko je planirana duža primena ovih lekova i u većim dozama, neophodna je suplementacija vitaminom D i kalcijumom. Kada pregled osteodenzitometrijom ukaže na značajno smanjenje mineralne koštane gustine, neophodno je i lečenje osteoporoze.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji su neželjeni efekti na koži?",
+      "nivo": "2",
+      "id": "koji-su-nezeljeni-efekti-na-kozi",
+      "u_sadrzaju": "Koji su neželjeni efekti na koži?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Glukokortikoidi smanjuju sadržaj kolagena u koži. Kao posledica toga, koža je tanja, na mestima njenog rastezanja pojavljuju se ljubičaste strije. Usled blagog preklapanja i stimulacije receptora za polne hormone, koji su slične strukture, kod pacijenata koji dugotrajno uzimaju glukokortikoide može da se javi pojačana maljavost. Usled smanjenja imuniteta i poremećaja metabolizma masti moguće su akne, najčešće na leđima i licu. Na mestima izloženim suncu (obično šake i podlaktice) moguća je pojava krvavljenja u koži – petehija. Osim strija, sve promene na koži su reverzibilne i nestaju prestankom uzimanja ili smanjenjem doze glukokortikoida.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji su neželjeni efekti na očima?",
+      "nivo": "2",
+      "id": "koji-su-nezeljeni-efekti-na-ocima",
+      "u_sadrzaju": "Koji su neželjeni efekti na očima?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Kao posledica dugotrajne primene glukokortikoida često se javlja katarakta. Za razliku od senilne katarakte, obično je lokalizovana u zadnjem segmentu očnog sočiva, razvija se postepeno i obostrano.</p>\n<p>Retko se javlja ukoliko je doza glukokortikoida manja od 10 mg dnevno ili ukoliko se ovi lekovi u kontinuitetu uzimaju kraće od godinu dana. Glukokortikoidi mogu povećati i intraokularni pritisak.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji su neželjeni efekti glukokortikoida na kardiovaskularni sistem?",
+      "nivo": "2",
+      "id": "koji-su-nezeljeni-efekti-glukokortikoida-2",
+      "u_sadrzaju": "Koji su neželjeni efekti glukokortikoida na…"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Glukokortikoidi dovode do zadržavanja natrijuma u organizmu usled čega dolazi i do zadržavanja vode, te se povećanjem zapremine tečnosti u organizmu i krvnim sudovima povećava i krvni pritisak.</p>\n<p>Ovaj neželjeni efekat je posledica stimulacije receptora za mineralokortikoide (aldosteron).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li glukokortikoidi utiču na povećanje holesterola i triglicerida u krvi?",
+      "nivo": "2",
+      "id": "da-li-glukokortikoidi-uticu-na-povecanje",
+      "u_sadrzaju": "Da li glukokortikoidi utiču na povećanje holesterola i…"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Da. Oni izazivaju povećanje glukoze u krvi usled čega se povećava lučenje insulina, javlja se periferna insulinska rezistencija, povećava se sinteza VLDL lipoproteina u jetri. Posledica toga je povećanje koncentracije holesterola i triglicerida u krvi koje se efikasno reguliše uravnoteženom ishranom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li izazivaju ulkusnu bolest?",
+      "nivo": "2",
+      "id": "da-li-izazivaju-ulkusnu-bolest",
+      "u_sadrzaju": "Da li izazivaju ulkusnu bolest?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>I da i ne. Oni povećavaju sekreciju hlorovodonične kiseline u želucu i kiselost želudačnog soka. Usled toga oko 7,5% pacijenata koji dugotrajno uzimaju glukokortikoide imaju manje ili veće ulceracije na sluznici želuca. Međutim, rizik od nastanka prave ulkusne bolesti je relativno mali (povećava se 1,1-1,5 puta). Glukokortikoidi su za želudac mnogo bezbedniji nego nesteroidni antiinflamatorni lekovi, tako da prevencija gastrointestinalnih neželjenih efekata primenom H2-antihistaminika ili inhibitora protonske pumpe nije neophodna. Ukoliko se glukokortikoidi u kontinuitetu uzimaju zajedno sa nesteroidnim antiinflamatornim lekovima, rizik od nastanka ulkusa i gastrointestinalnog krvarenja se povećava 2-4 puta. Tada se preporučuje primena H2-antihistaminika ili inhibitora protonske pumpe.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li doprinose pojavi šećerne bolesti?",
+      "nivo": "2",
+      "id": "da-li-doprinose-pojavi-secerne-bolesti",
+      "u_sadrzaju": "Da li doprinose pojavi šećerne bolesti?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U regulaciji metabolizma glukoze, kortizol deluje suprotno insulinu povećavajući koncentraciju glukoze u krvi usled pojačane sinteze glukoze u jetri (glukoneogeneza) i smanjenjem efekata insulina u tkivima (insulinska rezistencija). Razvoj šećerne bolesti kod pacijenata koji imaju normalnu toleranciju glukoze usled uzimanja glukokortikoida je veoma redak. Kod pacijenata koji već imaju šećernu bolest ili blaži poremećaj tolerancije glukoze, primena glukokortikoida, naročito u većim dozama, dovešće do otežane kontrole hiperglikemije. I ovaj neželjeni efekat zavisi od primenjene doze leka tako da se rizik od uvođenja hipoglikemijske terapije kod pacijenata koji imaju samo poremećaj tolerancije glukoze i pojačanja terapije kod pacijenata koji već imaju dijabetes povećava 1,8 puta ako uzimaju 10 mg Pronizona dnevno i preko 10 puta ako uzimaju 30 mg Pronizona dnevno. Zbog toga se kod ovih pacijenata glukokortikoidna terapija započinje u bolničkim uslovima. Retko se ispoljavaju teži poremećaji regulacije glikemije kao što su ketoacidoza ili hiperglikemijska koma.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li glukokortikoidi dovode do osteonekroze kosti?",
+      "nivo": "2",
+      "id": "da-li-glukokortikoidi-dovode-do-osteonek",
+      "u_sadrzaju": "Da li glukokortikoidi dovode do osteonekroze kosti?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Osteonekroza ili avaskularna nekroza kosti, najčešće glave butne kosti je značajan problem koji se javlja kod pacijenata koji dugotrajno uzimaju velike doze glukokortikoida.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li izazivaju miopatiju?",
+      "nivo": "2",
+      "id": "da-li-izazivaju-miopatiju",
+      "u_sadrzaju": "Da li izazivaju miopatiju?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Da. Miopatija je retka komplikacija glukokortikoidne terapije. Manifestuje se slabošću mišića gornjih i donjih ekstremiteta pri većim dozama.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kakvi su neželjeni efekti na centralni nervni sistem?",
+      "nivo": "2",
+      "id": "kakvi-su-nezeljeni-efekti-na-centralni-n",
+      "u_sadrzaju": "Kakvi su neželjeni efekti na centralni nervni sistem?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Mnogi pacijenti koji uzimaju glukokortikoide pokazuju bolje raspoloženje koje je nezavisno od smanjenja aktivnosti reumatoidnog artritisa. Primena velikih doza već posle jedne sedmice kod 30% pacijenata dovodi do pojačanja raspoloženja i mentalne aktivnosti, a kod 10% pacijenata do blaže forme depresije. Nesanica se može ispoljiti kod pacijenata koji uzimaju glukokortikoide uveče. Teži psihički poremećaji tipa psihoze, demencije ili delirijuma se mogu pojaviti kod predisponiranih osoba. U većem riziku su pacijenti koji uzimaju alkohol ili imaju porodično opterećenje za depresivne poremećaje. Starije osobe koje uzimaju veće doze glukokortikoida su sklone poremećajima pamćenja.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li glukokortikoidi dovode do promena u krvnoj slici?",
+      "nivo": "2",
+      "id": "da-li-glukokortikoidi-dovode-do-promena",
+      "u_sadrzaju": "Da li glukokortikoidi dovode do promena u krvnoj slici?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Primena glukokortikoida obično dovodi do blagog povećanja leukocita i to neutrofila usled njihove smanjene adherencije za zidove krvnih sudova. Ovo povećanje broja leukocita nema klinički značaj.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li povećavaju rizik za infekcije?",
+      "nivo": "2",
+      "id": "da-li-povecavaju-rizik-za-infekcije",
+      "u_sadrzaju": "Da li povećavaju rizik za infekcije?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Kako glukokortikoidi smanjuju aktivnost imunog sistema, postoji povećanje rizika od infekcija kao što su herpes simplex, herpes zoster, reaktivacija tuberkuloze itd. Povećanje rizika od infekcija je izraženije kod onih pacijenata koji primaju veće doze. Treba međutim znati da glukokortikoidi ne povećavaju rizik od infekcija više nego što to rade hemijski lekovi koji utiču na reumatoidni artritis (metotreksat, sulfasalazin, azatioprin...) ili biološki lekovi.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li je vakcinacija kod pacijenata koji primaju glukokortikoide opasna?",
+      "nivo": "2",
+      "id": "da-li-je-vakcinacija-kod-pacijenata-koji",
+      "u_sadrzaju": "Da li je vakcinacija kod pacijenata koji primaju…"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Primena „živih“ antivirusnih vakcina kod pacijenata koji uzimaju glukokortikoide je bezbedna. Zbog imunosupresije, efikasnost vakcine može da bude smanjena.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li su glukokortikoidi opasni u slučaju hirurške intervencije?",
+      "nivo": "2",
+      "id": "da-li-su-glukokortikoidi-opasni-u-slucaj",
+      "u_sadrzaju": "Da li su glukokortikoidi opasni u slučaju hirurške…"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U slučaju planirane ili hitne hirurške intervencije, sa podatkom o uzimanju glukokortikoida mora biti upoznat lekar koji istu sprovodi. Hirurška intervencija predstavlja stanje fizičkog i psihičkog stresa kada su organizmu neophodne veće koncentracije glukokortikoida. Pošto kora nadbubrežne žlezde to ne može da obezbedi zbog inhibicije, lekar tada obično propisuje kratkotrajno povećanje doze glukokortikoida.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li glukokortikoidi utiču na trudnoću i dojenje?",
+      "nivo": "2",
+      "id": "da-li-glukokortikoidi-uticu-na-trudnocu",
+      "u_sadrzaju": "Da li glukokortikoidi utiču na trudnoću i dojenje?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Tokom trudnoće glukokortikoidi mogu da utiču na dodatno povećanje telesne težine trudnice i povećano zadržavanje tečnosti što se manifestuje otocima i povišenim krvnim pritiskom. Kod trudnica koje uzimaju glukokortikoide postoji mogućnost nastanka hipertenzije, prolaznog gestacijskog dijabetesa, osteoporoze i infekcije. Za sam tok trudnoće glukokortikoidi su uglavnom bezbedni.</p>\n<p>Ukoliko trudnica uzima više od 20 mg Pronizona dnevno najmanje tri nedelje tokom drugog i trećeg trimestra trudnoće, može se pretpostaviti postojanje supresije nadbubrežne žlezde, te se u tom slučaju porođaj tretira kao hirurška intervencija odnosno stanje povišenog stresa.</p>\n<p>Glukokortikoidi u maloj meri prolaze kroz posteljicu. Prema međunarodnim preporukama u vezi rizika za plod, Pronizon se svrstava u grupu B (nije poznat rizik za plod), a ostali glukokortikoidi u grupu C (rizik ne može biti odbačen). Nije dokazano da glukokortikoidi koje uzima majka mogu da dovedu do supresije nadbubrežne žlezde kod ploda.</p>\n<p>U periodu dojenja glukokortikoidi su bezbedni.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta se prati u pacijenata koji uzimaju glukokortikoide?",
+      "nivo": "2",
+      "id": "sta-se-prati-u-pacijenata-koji-uzimaju-g",
+      "u_sadrzaju": "Šta se prati u pacijenata koji uzimaju glukokortikoide?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ukoliko pacijent duže od godinu dana uzima glukokortikoide, treba povremeno kontrolisati glikemiju, lipidni profil, mineralnu koštanu gustinu. Kod pacijenta treba obratiti pažnju na postojanje otoka, hipertenzije, promene vida, povećanje telesne težine.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta treba upamtiti?",
+      "nivo": "2",
+      "id": "sta-treba-upamtiti",
+      "u_sadrzaju": "Šta treba upamtiti?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Glukokortikoidi su veoma značajni za lečenje reumatoidnog artritisa.</p>\n<p>Za sada ne postoje precizne preporuke za njihovu primenu.</p>\n<p>Veoma su efikasni u smanjivanju simptoma bolesti u takozvanom periodu premošćavanja, tokom 2-3 meseca, dok hemijski lekovi ne ispolje svoje dejstvo.</p>\n<p>Dokazano je da male doze glukokortikoida u kombinaciji sa hemijskim lekovima značajno smanjuju stepen oštećenja zglobova.</p>\n<p>Pre uvođenja glukokortikoidne terapije, lekar treba da razmotri rizike koji bi mogli da dovedu do ispoljavanja neželjenih efekata: prisustvo hipertenzije, dijabetesa ili poremećaja tolerancije glukoze, drugih faktora rizika za osteoporozu, prisustvo glaukoma i katarakte.</p>\n<p>Pacijent treba da bude upoznat sa rizicima i koristima glukokortikoidne terapije i da bude informisan o rizicima naglog prekida terapije.</p>\n<p>Ukoliko lekar predloži primenu glukokortikoida, to je nesumnjivo za dobrobit pacijenata.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Glukokortikoidi.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa slikama i ilustracijama.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-hemijski-lekovi.html\">Hemijski lekovi koji menjaju tok RA</a></p>\n<p><a href=\"vodic-bioloski-lekovi.html\">Biološki lekovi</a></p>"
+    }
+  ]
+}
