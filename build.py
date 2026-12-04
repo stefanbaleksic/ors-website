@@ -2914,7 +2914,7 @@ def napravi():
     if os.path.isdir(DIST):
         shutil.rmtree(DIST)
     os.makedirs(os.path.join(DIST, "cir"))
-    shutil.copytree(STATIC, os.path.join(DIST, "static"))
+    shutil.copytree(STATIC, os.path.join(DIST, "static"), ignore=shutil.ignore_patterns("ocr-zamene"))
     ctx = {"vesti": ucitaj("vesti.json"), "dogadjaji": ucitaj("dogadjaji.json"), "bolesti": ucitaj("bolesti.json"),
            "arhiva": ucitaj_clanke(), "fajlovi": ucitaj("fajlovi.json"), "lekovi": ucitaj("lekovi.json")}
     pripremi_statiku()

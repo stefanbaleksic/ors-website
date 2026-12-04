@@ -51,6 +51,8 @@ jobs:
         run: |
           if gh release view dokumenti >/dev/null 2>&1; then
             gh release download dokumenti -p ors-fajlovi.tar -O - | tar -x -C static --exclude='._*'
+            # brošure sa tekstualnim slojem (OCR) zamenjuju stare skenirane verzije iz izdanja
+            cp -R static/ocr-zamene/. static/ors-fajlovi/
             echo "Dokumenata: $(find static/ors-fajlovi -type f | wc -l)"
           else
             echo "::warning::Nema izdanja „dokumenti“, pa linkovi ka dokumentima vode na stari sajt."
