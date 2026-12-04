@@ -340,6 +340,19 @@ PRIKAZ_PROZOR = f"""<dialog class="prikaz-prozor" id="prikaz-prozor" aria-labell
         {_prekidac("kontrast", "Visok kontrast", "Jače boje teksta i ivica")}
         {_prekidac("linkovi", "Istaknuti linkovi", "Svi linkovi podvučeni i podebljani")}
       </section>
+      <section class="pr-grupa" aria-labelledby="pr-g-vid">
+        <h3 id="pr-g-vid">Režimi vida</h3>
+        <p class="pr-oznaka" id="pr-vid-opis">Filter boja za celu stranicu, za različite probleme sa vidom</p>
+        <div class="pr-vid" role="group" aria-labelledby="pr-g-vid" aria-describedby="pr-vid-opis">
+          <button type="button" data-vid="" aria-pressed="true"><span class="pr-vid-uzorak" aria-hidden="true"></span><span class="pr-ime">Obične boje</span></button>
+          <button type="button" data-vid="sivo" aria-pressed="false"><span class="pr-vid-uzorak" aria-hidden="true"></span><span class="pr-ime">Crno-belo</span><span class="pr-opis">Bez boja, za slabije razlikovanje boja</span></button>
+          <button type="button" data-vid="prigusene" aria-pressed="false"><span class="pr-vid-uzorak" aria-hidden="true"></span><span class="pr-ime">Prigušene boje</span><span class="pr-opis">Za osetljivost na svetlo i migrenu</span></button>
+          <button type="button" data-vid="tople" aria-pressed="false"><span class="pr-vid-uzorak" aria-hidden="true"></span><span class="pr-ime">Toplije boje</span><span class="pr-opis">Manje plavog svetla, lakše za umorne oči</span></button>
+          <button type="button" data-vid="jace" aria-pressed="false"><span class="pr-vid-uzorak" aria-hidden="true"></span><span class="pr-ime">Jače boje</span><span class="pr-opis">Za slabiji vid i bledu sliku</span></button>
+          <button type="button" data-vid="crveno-zelena" aria-pressed="false"><span class="pr-vid-uzorak" aria-hidden="true"></span><span class="pr-ime">Crvena i zelena</span><span class="pr-opis">Za daltonizam: lakše razlikovanje crvene i zelene</span></button>
+          <button type="button" data-vid="plavo-zuta" aria-pressed="false"><span class="pr-vid-uzorak" aria-hidden="true"></span><span class="pr-ime">Plava i žuta</span><span class="pr-opis">Za daltonizam: lakše razlikovanje plave i žute</span></button>
+        </div>
+      </section>
       <section class="pr-grupa" aria-labelledby="pr-g-kretanje">
         <h3 id="pr-g-kretanje">Kretanje i fokus</h3>
         {_prekidac("mirno", "Smanji pokrete", "Bez animacija i klizanja, pomaže kod vrtoglavice i migrene")}
@@ -347,6 +360,7 @@ PRIKAZ_PROZOR = f"""<dialog class="prikaz-prozor" id="prikaz-prozor" aria-labell
       </section>
       <section class="pr-grupa" aria-labelledby="pr-g-citanje">
         <h3 id="pr-g-citanje">Čitanje</h3>
+        {_prekidac("citanje", "Režim čitanja", "Sakriva meni, banere i bočnu kolonu, pa ostaje samo tekst")}
         {_prekidac("lenjir", "Lenjir za čitanje", "Svetla traka prati miš ili prst i ističe red koji čitate")}
         {_prekidac("slike", "Sakrij slike", "Mirnija stranica i manje podataka na telefonu")}
         <p class="pr-napomena">Kraći tekstovi jednostavnim rečima: <a href="lako-za-citanje.html">Lako za čitanje</a></p>
@@ -354,6 +368,7 @@ PRIKAZ_PROZOR = f"""<dialog class="prikaz-prozor" id="prikaz-prozor" aria-labell
     </div>
     <div class="pr-podnozje">
       <button type="button" class="dugme pr-vrati">Vrati podrazumevano</button>
+      <a class="pr-prijava" data-prijava href="mailto:udruzenje@ors.rs?subject=Problem%20sa%20pristupa%C4%8Dno%C5%A1%C4%87u%20sajta">Nešto ne mogu da pročitam ili koristim</a>
       <p class="pr-status vidljivo-samo-citacu" role="status"></p>
       <p class="pr-poruka" hidden>Prikaz je vraćen na podrazumevani.</p>
     </div>
@@ -377,6 +392,7 @@ LANG = {"lat": "sr-Latn", "cir": "sr-Cyrl", "en": "en"}
 # Čitanje naglas (Web Speech API): dugme je skriveno dok site.js ne proveri da pregledač ume da čita
 CITAJ_DUGME = ('<button type="button" class="dugme dugme-obrub dugme-mali citaj-naglas" data-citaj aria-pressed="false" hidden>'
                '<span class="citaj-start">Čitaj naglas</span><span class="citaj-stop" hidden>Zaustavi čitanje</span></button>'
+               '<button type="button" class="dugme dugme-obrub dugme-mali citanje-dugme" data-citanje-dugme aria-pressed="false" hidden>Režim čitanja</button>'
                '<p id="citaj-napomena" class="citaj-napomena" role="status" hidden>Ovaj uređaj nema srpski, hrvatski ni bosanski glas, pa ne može da čita na srpskom. '
                'U podešavanjima telefona ili računara (Pristupačnost, Izgovor ili Glas) preuzmite srpski ili hrvatski glas, pa pokušajte ponovo.</p>')
 def citaj_dugme(ime_fajla, pismo, root):
@@ -544,10 +560,12 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <link rel="stylesheet" href="{root}static/css/style.css?v={VERZIJA['css']}">
 {json_ld() if meta.get("tip") == "pocetna" else ""}{strukturirani_podaci(meta, ime_fajla, pismo)}</head>
 <body>
+<svg class="vid-filteri" aria-hidden="true" focusable="false" width="0" height="0"><filter id="vid-crveno-zelena"><feColorMatrix type="matrix" values="1 0 0 0 0 0.1628 0.725 0.1122 0 0 0.4547 -0.6454 1.1907 0 0 0 0 0 1 0"/></filter><filter id="vid-plavo-zuta"><feColorMatrix type="matrix" values="0.7412 -0.4072 0.666 0 0 0.0751 0.5852 0.3397 0 0 0 0 1 0 0 0 0 0 1 0"/></filter></svg>
 <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
 <div class="topbar" role="region" aria-label="Brza pomoć i podešavanja"><div class="wrap">
   <span class="helper-tel"><span class="sakrij-mob">Pitajte helpera:</span> <a href="tel:+381603344692" data-notr>060 33 44 692</a></span>
   <div class="alati">
+    <button type="button" class="izlaz-citanja" data-citanje-izlaz>Izađi iz režima čitanja</button>
     <button type="button" class="prikaz-dugme" aria-haspopup="dialog" aria-controls="prikaz-prozor" aria-expanded="false" aria-label="Prikaz i pristupačnost">{IKONA_PRISTUPACNOST}<span class="sakrij-mob">Prikaz</span></button>
     {jezik_meni(pismo, linkovi)}
   </div>
@@ -630,7 +648,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
       <li class="hitno">Hitna pomoć: <a href="tel:194" data-notr>194</a></li></ul></div>
   </div>
   <div class="dno">
-    <div class="podnozje-alati"><button type="button" class="prikaz-dugme" aria-haspopup="dialog" aria-controls="prikaz-prozor" aria-expanded="false">{IKONA_PRISTUPACNOST}<span>Prikaz i pristupačnost</span></button>{jezik_meni(pismo, linkovi).replace('<details class="jezik">', '<details class="jezik jezik-gore">', 1)}</div>
+    <div class="podnozje-alati"><button type="button" class="prikaz-dugme" aria-haspopup="dialog" aria-controls="prikaz-prozor" aria-expanded="false">{IKONA_PRISTUPACNOST}<span>Prikaz i pristupačnost</span></button><a class="prijava-problema" data-prijava href="mailto:udruzenje@ors.rs?subject=Problem%20sa%20pristupa%C4%8Dno%C5%A1%C4%87u%20sajta">Nešto ne mogu da pročitam</a>{jezik_meni(pismo, linkovi).replace('<details class="jezik">', '<details class="jezik jezik-gore">', 1)}</div>
     <span>© {godina} Udruženje obolelih od reumatskih bolesti Srbije</span>{'<span data-notr>English pages are machine translated from Serbian. The Serbian version is authoritative.</span>' if en else ''}
     <span><a href="privatnost.html">Privatnost</a> · <a href="pristupacnost.html">Pristupačnost</a>{' · <button type="button" class="link-dugme" data-kol="otvori">Kolačići</button>' if (GA_ID or PRIKAZI_KOLACICE) else ''}</span>
   </div>
@@ -2512,7 +2530,7 @@ STARE_STRANICE = {"O-nama": "o-nama.html", "Clanstvo": "clanstvo.html", "Predsed
 
 
 
-TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList,g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika'};for(var k in o)if(g(k)==='1')c.add(o[k])}catch(e){}})()"
+TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList,g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w)}catch(e){}})()"
 
 # Bezbednosna zaglavlja (Cloudflare Pages/Workers čitaju _headers; za Apache vidi bezbednost_htaccess)
 def csp():

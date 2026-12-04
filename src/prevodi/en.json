@@ -5547,5 +5547,19 @@
 "Dok sačekate": "While you wait",
 "Pokušajte ponovo za nekoliko minuta.": "Try again in a few minutes.",
 "Za hitna pitanja pozovite helpera.": "For urgent questions, call a helper.",
-"Sajt ORS-a se trenutno održava i uskoro će ponovo raditi.": "The ORS site is under maintenance and will be back soon."
+"Sajt ORS-a se trenutno održava i uskoro će ponovo raditi.": "The ORS site is under maintenance and will be back soon.",
+"Izađi iz režima čitanja": "Exit reading mode",
+"Režimi vida": "Vision modes",
+"Filter boja za celu stranicu, za različite probleme sa vidom": "A colour filter for the whole page, for different vision problems",
+"<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Obične boje</span>": "<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Normal colours</span>",
+"<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Crno-belo</span><span class=\"⟦3⟧\">Bez boja, za slabije razlikovanje boja</span>": "<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Black and white</span><span class=\"⟦3⟧\">No colours, for weaker colour perception</span>",
+"<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Prigušene boje</span><span class=\"⟦3⟧\">Za osetljivost na svetlo i migrenu</span>": "<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Muted colours</span><span class=\"⟦3⟧\">For light sensitivity and migraine</span>",
+"<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Toplije boje</span><span class=\"⟦3⟧\">Manje plavog svetla, lakše za umorne oči</span>": "<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Warmer colours</span><span class=\"⟦3⟧\">Less blue light, easier on tired eyes</span>",
+"<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Jače boje</span><span class=\"⟦3⟧\">Za slabiji vid i bledu sliku</span>": "<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Stronger colours</span><span class=\"⟦3⟧\">For low vision and faded images</span>",
+"<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Crvena i zelena</span><span class=\"⟦3⟧\">Za daltonizam: lakše razlikovanje crvene i zelene</span>": "<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Red and green</span><span class=\"⟦3⟧\">For colour blindness: easier to tell red and green apart</span>",
+"<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Plava i žuta</span><span class=\"⟦3⟧\">Za daltonizam: lakše razlikovanje plave i žute</span>": "<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"></span><span class=\"⟦2⟧\">Blue and yellow</span><span class=\"⟦3⟧\">For colour blindness: easier to tell blue and yellow apart</span>",
+"<span class=\"⟦0⟧\">Režim čitanja</span><span class=\"⟦1⟧\">Sakriva meni, banere i bočnu kolonu, pa ostaje samo tekst</span>": "<span class=\"⟦0⟧\">Reading mode</span><span class=\"⟦1⟧\">Hides the menu, banners and sidebar, leaving only the text</span>",
+"Režim čitanja": "Reading mode",
+"Nešto ne mogu da pročitam ili koristim": "Something I can't read or use",
+"Nešto ne mogu da pročitam": "Something I can't read"
 }
