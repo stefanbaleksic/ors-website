@@ -84,7 +84,13 @@ Dugme „Prikaz“ (ikonica pristupačnosti) u gornjoj traci otvara panel sa des
 - **Boje:** tamni režim, visok kontrast, istaknuti linkovi.
 - **Kretanje i fokus:** smanji pokrete, veći kursor i jači okvir fokusa.
 - **Čitanje:** lenjir za čitanje, sakrij slike.
+- **Brzi izbor** (na vrhu panela): „Slabiji vid“, „Disleksija“, „Migrena i vrtoglavica“ uključuju grupu opcija jednim klikom. Spisak opcija po profilu je `PROFILI` u `static/js/site.js`; dugme je „pritisnuto“ kad su sve opcije profila uključene.
 - Dugme „Vrati podrazumevano“ briše sve izbore.
+- **Smanji pokrete:** ako ga posetilac sam isključi, klasa `pokreti` poništava i sistemsko „smanji pokrete“ (pravila `@media (prefers-reduced-motion: reduce)` važe samo za `html:not(.pokreti)`).
+- **Čitaj naglas** (glas uređaja) čita deo po deo, ističe deo koji se čita (`.citam-naglas`), ima pauzu i brzinu (Sporije, Obično, Brže; pamti se kao `ors-brzina`).
+
+## Automatska provera pristupačnosti
+`.github/workflows/provera-pristupacnosti.yml` posle svake izmene na `main` (i na svakom pull request-u) pravi sajt i pokreće axe (WCAG 2.2 AA) na glavnim stranicama i 8 najnovijih vesti, u svetloj i tamnoj temi. Objavu ne zaustavlja: kad nađe problem, otvara Issue „Problemi sa pristupačnošću“ (oznaka `pristupacnost`), a kad je sve u redu, zatvara ga. Ručno: `python3 alati/provera.py --axe --nove 8`.
 
 Svaka opcija je klasa na `<html>` (stilovi na dnu `static/css/primer/ors-primer.css`), a izbor se pamti u localStorage (`ors-velicina`, `ors-disleksija`, `ors-razmak`, `ors-levo`, `ors-tema`, `ors-kontrast`, `ors-linkovi`, `ors-mirno`, `ors-kursor`, `ors-lenjir`, `ors-slike`). `TEMA_SKRIPTA` u `<head>` postavlja klase pre crtanja stranice, pa nema treptanja.
 - Tamni režim i „smanji pokrete“ prate podešavanje uređaja dok posetilac sam ne izabere. Boje su tokeni u `static/css/style.css` (blok `html[data-tema="tamna"]`).

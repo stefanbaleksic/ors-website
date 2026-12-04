@@ -3,6 +3,7 @@
 Pokretanje (iz foldera sajta, posle `python3 build.py`):
     python3 alati/provera.py              # samo linkovi (bez dodatnih programa)
     python3 alati/provera.py --axe        # + axe na izabranim stranicama (svetla i tamna tema)
+    python3 alati/provera.py --axe --nove 8   # + i 8 najnovijih vesti (automatska provera na GitHub-u)
     python3 alati/provera.py --lighthouse # + Lighthouse za početnu stranu
 Za --axe i --lighthouse potreban je Node.js; jednom pokrenite u folderu alati/:
     npm install axe-core playwright lighthouse && npx playwright install chromium
@@ -51,6 +52,14 @@ def linkovi():
     return len(strane), sorted(set(greske))
 
 
+def nove_vesti(n):
+    """N vesti sa najvećim brojem (najnovije), da automatska provera uhvati grešku u tek objavljenom tekstu."""
+    if n <= 0:
+        return []
+    ids = sorted((int(m.group(1)) for f in os.listdir(DIST) for m in [re.match(r"vest-(\d+)\.html$", f)] if m), reverse=True)
+    return ["vest-%d.html" % i for i in ids[:n]]
+
+
 def server():
     h = partial(SimpleHTTPRequestHandler, directory=DIST)
     h.log_message = lambda *a: None
@@ -63,6 +72,7 @@ def main():
     a = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     a.add_argument("--axe", action="store_true")
     a.add_argument("--lighthouse", action="store_true")
+    a.add_argument("--nove", type=int, default=0, help="axe proverava i N najnovijih vesti (vest-ID.html)")
     o = a.parse_args()
     if not os.path.isdir(DIST):
         sys.exit("Nema foldera dist/. Prvo pokrenite: python3 build.py")
@@ -75,7 +85,7 @@ def main():
         srv, adresa = server()
         alati = os.path.dirname(os.path.abspath(__file__))
         if o.axe:
-            r = subprocess.run(["node", os.path.join(alati, "provera-axe.js"), adresa] + AXE_STRANE, cwd=alati)
+            r = subprocess.run(["node", os.path.join(alati, "provera-axe.js"), adresa] + AXE_STRANE + nove_vesti(o.nove), cwd=alati)
             lose |= r.returncode != 0
         if o.lighthouse:
             izvestaj = os.path.join(KOREN, "lighthouse.html")
