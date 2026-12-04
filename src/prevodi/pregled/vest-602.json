@@ -1,0 +1,20 @@
+{
+ "stranica": "vest-602.html",
+ "segmenti": [
+  {
+   "sr": "Rad mozete preuzeti na linku",
+   "en": "You can download the paper at the link",
+   "proveren": false
+  },
+  {
+   "sr": "https://www.ors.rs/storage/stene_prize/SuncicaDordevicFINAL.docx",
+   "en": "https://www.ors.rs/storage/stene_prize/SuncicaDordevicFINAL.docx",
+   "proveren": false
+  },
+  {
+   "sr": "Rad mozete preuzeti na linku https://www.ors.rs/storage/stene_prize/SuncicaDordevicFINAL.docx",
+   "en": "You can download the paper at the link https://www.ors.rs/storage/stene_prize/SuncicaDordevicFINAL.docx",
+   "proveren": false
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "stranica": "vest-613.html",
+ "segmenti": [
+  {
+   "sr": "Agenda Beograd",
+   "en": "Agenda Belgrade",
+   "proveren": false
+  },
+  {
+   "sr": "Agenda Niš",
+   "en": "Agenda Niš",
+   "proveren": false
+  },
+  {
+   "sr": "Agenda Novi Sad",
+   "en": "Agenda Novi Sad",
+   "proveren": false
+  },
+  {
+   "sr": "Agenda Kragujevac",
+   "en": "Agenda Kragujevac",
+   "proveren": false
+  },
+  {
+   "sr": "Teze",
+   "en": "Theses",
+   "proveren": false
+  },
+  {
+   "sr": "Mapa Ade Ciganlije sa ucrtanom crvenom stazom za šetnju",
+   "en": "Map of Ada Ciganlija with the walking route marked in red",
+   "proveren": false
+  },
+  {
+   "sr": "Satelitska mapa Ade Ciganlije sa ucrtanom putanjom šetnje i mestom okupljanja",
+   "en": "Satellite map of Ada Ciganlija with the walking route and the meeting point marked",
+   "proveren": false
+  },
+  {
+   "sr": "Mapa centra Niša sa označenim mestom okupljanja kod spomenika Stevanu Sremcu i Kalči",
+   "en": "Map of the centre of Niš with the meeting point marked at the monument to Stevan Sremac and Kalča",
+   "proveren": false
+  },
+  {
+   "sr": "Mapa plaže Štrand u Novom Sadu sa zaokruženim mestom okupljanja",
+   "en": "Map of the Štrand beach in Novi Sad with the meeting point circled",
+   "proveren": false
+  },
+  {
+   "sr": "Poziv Agenda Beograd Agenda Niš Agenda Novi Sad Agenda Kragujevac Teze",
+   "en": "Invitation Agenda Belgrade Agenda Niš Agenda Novi Sad Agenda Kragujevac Theses",
+   "proveren": false
+  }
+ ]
+}

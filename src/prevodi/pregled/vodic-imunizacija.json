@@ -1,0 +1,655 @@
+{
+ "stranica": "vodic-imunizacija.html",
+ "segmenti": [
+  {
+   "sr": "Tekst brošure „Imunizacija imunokompromitovanih pacijenata“ (ORS, Zajedno za novi život i LIPA), prenet na sajt da bi se lakše čitao na telefonu i čitačem ekrana.",
+   "en": "Text of the brochure \"Immunisation of Immunocompromised Patients\" (ORS, Zajedno za novi život and LIPA), transferred to the website so that it is easier to read on a phone and with a screen reader.",
+   "proveren": false
+  },
+  {
+   "sr": "Brošura je nastala u vreme pandemije kovida ⟦1⟧. Preporuke o vakcinama proverite sa svojim lekarom. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"⟦0⟧\">preuzmite PDF</a>.",
+   "en": "The brochure was produced during the Covid-⟦1⟧ pandemic. Check vaccine recommendations with your doctor. This is the text of the brochure, transferred to the website for easier reading on a phone and with a screen reader. The original with all images and tables: <a href=\"⟦0⟧\">download the PDF</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "O brošuri",
+   "en": "About the brochure",
+   "proveren": false
+  },
+  {
+   "sr": "Ova brošura je namenjena posebno osetljivim grupama pacijenata koje imaju oslabljen imunitet, imunokompromitovanim pacijentima",
+   "en": "This brochure is intended especially for vulnerable groups of patients with weakened immunity, immunocompromised patients",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: O brošuri</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: About the brochure</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Želimo da vam predstavimo novu formu brošure koja će pomoći pacijentima i njihovim porodicama da lakše prebrode sve poteškoće koje mogu nastati kao posledica zaražavanja SARS-CoV-⟦0⟧ virusom.",
+   "en": "We want to present to you a new form of brochure that will help patients and their families to overcome more easily all the difficulties that may arise as a result of infection with the SARS-CoV-⟦0⟧ virus.",
+   "proveren": false
+  },
+  {
+   "sr": "Ona predstavlja rezultat dugogodišnjeg rada i napora udruženja pacijenata, koja okupljaju ove pacijente: Udruženje obolelih od reumatskih bolesti Srbije - ORS, Udruženje transplantiranih i onih koji čekaju transplantaciju organa - Zajedno za novi život i Udruženje obolelih od limfoma, HLL i MPN - LIPA.",
+   "en": "It is the result of many years of work and effort by the patient associations that bring these patients together: the Association of People with Rheumatic Diseases of Serbia (ORS), the Association of Transplant Recipients and Those Waiting for an Organ Transplant (Zajedno za novi život), and the Association of People with Lymphoma, CLL and MPN (LIPA).",
+   "proveren": false
+  },
+  {
+   "sr": "Svrha ove brošure je pokušaj da edukujemo pacijente o tome koje su terapijske opcije dostupne kada govorimo o prevenciji i zaštiti protiv virusa, kao i da odgovorimo na najčešća pitanja koja ovi pacijenti imaju kada govorimo o virusu i zaštiti protiv njega. Verujemo da će vam saveti i preporuke navedeni u ovoj brošuri u tome i pomoći.",
+   "en": "The purpose of this brochure is to try to educate patients about which treatment options are available for prevention and protection against the virus, and to answer the most common questions these patients have about the virus and protection against it. We believe that the advice and recommendations in this brochure will help with that.",
+   "proveren": false
+  },
+  {
+   "sr": "Želimo da se zahvalimo svima koji su uzeli učešće u stvaranju ove brošure zbog iskazane vizije, kreativnosti, upornosti, nesebične podrške i stručnih saveta koje su nam dali u toku izrade i pisanja brošure.",
+   "en": "We want to thank everyone who took part in creating this brochure for the vision, creativity, persistence, selfless support and expert advice they gave us during its preparation and writing.",
+   "proveren": false
+  },
+  {
+   "sr": "Već tri godine živimo sa virusom SARS-CoV-⟦0⟧ i dobar deo populacije je već stekao zaštitu. Međutim, posebno osetljive grupe pacijenata, imunokompromitovane i imunosuprimirane osobe, koji čine ⟦1⟧% svetske populacije, su i dalje u znatno većem riziku od zaražavanja zbog slabijeg odgovora na imunizaciju vakcinacijom.",
+   "en": "We have been living with the SARS-CoV-⟦0⟧ virus for three years now, and a good part of the population has already gained protection. However, particularly vulnerable groups of patients, immunocompromised and immunosuppressed people, who make up ⟦1⟧% of the world's population, are still at a considerably higher risk of infection because of a weaker response to immunisation by vaccination.",
+   "proveren": false
+  },
+  {
+   "sr": "Imunokompromitovani pacijenti su posebno osetljive grupe pacijenata koje imaju oslabljen imunitet. To su pacijenti u procesu aktivne hemioterapije, hematoonkološki bolesnici, pacijenti na dijalizi i sa hroničnom bubrežnom bolešću, pacijenti koji primaju imunosupresivnu terapiju, oni koji imaju primarne imunodeficijencije, transplantirani pacijenti, kao i oboleli od hroničnih artritisa (HA) i sistemske bolesti vezivnog tkiva (SBVT) sa aktivnom bolešću, ili na terapiji visokim/pulsnim dozama glukokortikoida, ili na terapiji rituximabom – koji su, u odnosu na opštu populaciju ranjiviji.",
+   "en": "Immunocompromised patients are particularly vulnerable groups of patients with weakened immunity. They include patients undergoing active chemotherapy, haemato-oncology patients, patients on dialysis and with chronic kidney disease, patients receiving immunosuppressive therapy, those with primary immunodeficiencies, transplant patients, and people with chronic arthritis (CA) and systemic connective tissue diseases (SCTD) with active disease, or on high-dose/pulse glucocorticoid therapy, or on rituximab therapy, who are more vulnerable than the general population.",
+   "proveren": false
+  },
+  {
+   "sr": "Statistike pokazuju da više od ⟦0⟧% hospitalizovanih s probojnim infekcijama i nakon vakcinacije čine, upravo, imunokompromitovani pacijenti. Ove posebno osetljive grupe pacijenata u pandemiji su dodatno ugrožene, zato što zaraza virusom i razvoj težeg oblika bolesti ujedno menja tok lečenja primarne bolesti, zahtevajući prilagođenje plana lečenja novim situacijama i, vrlo često, odlaganju lečenja. Na žalost, za imunokompromitovane pacijente pandemija se još uvek nije završila. U tri godine pandemije, većina populacije se vratila na staru normalnost, a upravo je popuštanje mera i opuštenost u socijalnim kontaktima za imunokompromitovane osobe donelo značajan rizik, jer što je ostatak društva opušteniji, to imunokompromitovani pacijenti i njihovi lekari moraju biti oprezniji.",
+   "en": "Statistics show that more than ⟦0⟧% of those hospitalised with breakthrough infections after vaccination are precisely immunocompromised patients. During the pandemic these particularly vulnerable groups of patients are further endangered, because infection with the virus and the development of a more severe form of the disease also change the course of treatment of the primary disease, requiring the treatment plan to be adjusted to new situations and, very often, treatment to be postponed. Unfortunately, for immunocompromised patients the pandemic is still not over. In three years of the pandemic, most of the population has gone back to the old normal, and it is precisely the relaxation of measures and the ease in social contacts that has brought a significant risk to immunocompromised people, because the more relaxed the rest of society is, the more careful immunocompromised patients and their doctors must be.",
+   "proveren": false
+  },
+  {
+   "sr": "Virus je i dalje u populaciji, i dok je za zdrave osobe, ukoliko su vakcinisani i/ili preležali virus, ova bolest sada ne toliko ozbiljna, za bolesnike s teško oštećenim imunitetom, to je i dalje vrlo opasna bolest. U cilju maksimalne moguće zaštite zdravlja imunokompromitovanih pacijenata, svi zajedno se moramo zalagati za dostupnost novih mogućnosti prevencije i lečenja terapijama koje pružaju dugotrajnu zaštitu, kako bi im pružili adekvatnu zaštitu od zaraze i koegzistencije sa virusom.",
+   "en": "The virus is still in the population, and while for healthy people, if they are vaccinated and/or have had the virus, the disease is now not so serious, for patients with severely impaired immunity it is still a very dangerous disease. To protect the health of immunocompromised patients as much as possible, we must all work together for the availability of new options for prevention and treatment with therapies that provide long-lasting protection, so as to give them adequate protection from infection and a way of coexisting with the virus.",
+   "proveren": false
+  },
+  {
+   "sr": "Imunokompromitovani pacijenti",
+   "en": "Immunocompromised patients",
+   "proveren": false
+  },
+  {
+   "sr": "Iako su dostupne visoko efikasne vakcine protiv COVID-⟦0⟧ virusa, imunokompromitovani pacijenti su u riziku od neadekvatnog odgovora na vakcinu, te ne reaguju kao ostatak populacije sa normalnim imunitetom. Ovi pacijenti su u većem riziku od zaraze SARS-CoV-⟦1⟧ virusom, hospitalizacije zbog infekcije, lečenja na intenzivnoj nezi i bolničke smrtnosti, te su pod većim rizikom od širenja infekcije na ostale članove porodica. Ove osobe su takođe u povišenom riziku od razvijanja teškog oblika infekcije SARS-CoV-⟦2⟧ virusom, pre svega hematoonkološki i transplantirani pacijenti, kao i oboleli od hronični artritisi (HA) i sistemske bolesti vezivnog tkiva (SBVT) sa aktivnom bolešću, ili na terapiji visokim/pulsnim dozama glukokortikoida, ili na terapiji rituximabom.",
+   "en": "Although highly effective vaccines against the COVID-⟦0⟧ virus are available, immunocompromised patients are at risk of an inadequate response to the vaccine, and so do not respond like the rest of the population with normal immunity. These patients are at higher risk of infection with the SARS-CoV-⟦1⟧ virus, hospitalisation because of infection, intensive care treatment and in-hospital mortality, and are at greater risk of spreading the infection to other family members. These people are also at increased risk of developing a severe form of infection with the SARS-CoV-⟦2⟧ virus, above all haemato-oncology and transplant patients, as well as people with chronic arthritis (CA) and systemic connective tissue diseases (SCTD) with active disease, or on high-dose/pulse glucocorticoid therapy, or on rituximab therapy.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Imunokompromitovani pacijenti</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Immunocompromised patients</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Kako da znam da li spadam u imunokompromitovane osobe?",
+   "en": "How do I know whether I am immunocompromised?",
+   "proveren": false
+  },
+  {
+   "sr": "Imunokompromitovane osobe su one koje:",
+   "en": "Immunocompromised people are those who:",
+   "proveren": false
+  },
+  {
+   "sr": "imaju umerenu ili tešku primarnu imunodeficijenciju;",
+   "en": "have a moderate or severe primary immunodeficiency;",
+   "proveren": false
+  },
+  {
+   "sr": "su u aktivnom procesu lečenja za solidne tumore i hematološke malignitete;",
+   "en": "are in active treatment for solid tumours and haematological malignancies;",
+   "proveren": false
+  },
+  {
+   "sr": "Imali transplantaciju organa ili primate imunosupresivnu terapiju",
+   "en": "have had an organ transplant or receive immunosuppressive therapy",
+   "proveren": false
+  },
+  {
+   "sr": "Imate uznapredovalu ili nelečenu HIV infekciju",
+   "en": "have an advanced or untreated HIV infection",
+   "proveren": false
+  },
+  {
+   "sr": "Na aktivnom lečenju sa visokim dozama kortikosteroida ili drugih imunosupresivnih lekova, koji mogu da oslabe vaš imuni sistem",
+   "en": "are in active treatment with high doses of corticosteroids or other immunosuppressive medicines that can weaken your immune system",
+   "proveren": false
+  },
+  {
+   "sr": "Imali transplantaciju matičnih ćelija pre manje od dve godine",
+   "en": "had a stem cell transplant less than two years ago",
+   "proveren": false
+  },
+  {
+   "sr": "Treba istaći da su hematoonkološki pacijenti jedna od najugroženijih grupa pacijenata u pandemiji izazvanoj SARS-CoV-⟦0⟧ virusom, obzirom da je njihov nivo aktivacije imunološkog sistema protiv raznih uzročnika na vrlo niskom nivou.",
+   "en": "It should be pointed out that haemato-oncology patients are one of the most vulnerable groups of patients in the pandemic caused by the SARS-CoV-⟦0⟧ virus, given that their level of immune system activation against various pathogens is very low.",
+   "proveren": false
+  },
+  {
+   "sr": "Pokazalo se da kod ovih pacijenata imunološki sistem vrlo slabo reaguje na vakcinu koja je izbor broj jedan kada govorimo o zaštiti protiv COVID-⟦0⟧ infekcije i ne stvara se dovoljan nivo antitela koji može da se odupre infekciji.",
+   "en": "It has been shown that in these patients the immune system responds very weakly to the vaccine, which is the number one choice for protection against COVID-⟦0⟧ infection, and an insufficient level of antibodies that could resist infection is not produced.",
+   "proveren": false
+  },
+  {
+   "sr": "Takodje, pokazano je kako u literaturi, a tako i kod nas na klinikama da je tokom pandemije svaki treći pacijent, koji je pored svoje osnovne bolesti dobio i COVID-⟦0⟧ infekciju, završio sa letalnim ishodom ili zbog virusa ili zbog komplikacija svoje bolesti.",
+   "en": "It has also been shown, both in the literature and in our own clinics, that during the pandemic one in three patients who, in addition to their underlying disease, also contracted COVID-⟦0⟧ infection died, either from the virus or from complications of their disease.",
+   "proveren": false
+  },
+  {
+   "sr": "Treba istaći da je adekvatna zaštita ovakvih pacijenata vrlo važna zato što hematološki pacijenti slabije reaguju na vakcinu protiv SARS-CoV-⟦0⟧ virusa. Skoro polovina njih ne stvori adekvatan nivo antitela nakon vakcinacije koji im obzbedjuje zaštitu protiv COVID-⟦1⟧ infekcije.",
+   "en": "It should be pointed out that adequate protection of such patients is very important because haematological patients respond less well to the vaccine against the SARS-CoV-⟦0⟧ virus. Almost half of them do not produce an adequate level of antibodies after vaccination to protect them against COVID-⟦1⟧ infection.",
+   "proveren": false
+  },
+  {
+   "sr": "Pored vakcinacije koja je vrlo značajna i na prvom mestu kada govorimo o prevenciji stanovništva protiv virusa, profilaksa lekom monoklonskim antitelima koji predstavljaju pasivan oblik imunizacije (davanje leka koji sadrži već stvorena antitela) kod ove ugrožene skupine je od vitalnog značaja.",
+   "en": "In addition to vaccination, which is very important and comes first when it comes to protecting the population against the virus, prophylaxis with monoclonal antibody medicines, which are a passive form of immunisation (giving a medicine that contains ready-made antibodies), is of vital importance in this vulnerable group.",
+   "proveren": false
+  },
+  {
+   "sr": "Reč struke",
+   "en": "The expert's word",
+   "proveren": false
+  },
+  {
+   "sr": "Hematolog",
+   "en": "Haematologist",
+   "proveren": false
+  },
+  {
+   "sr": "Aktivna i pasivna imunizacija su od posebne važnosti za Imunokompromitovane osobe jer je njihov imunski sistem oslabljen te su podložniji težim oblicima COVID-⟦0⟧.",
+   "en": "Active and passive immunisation are of particular importance for immunocompromised people because their immune system is weakened and they are therefore more susceptible to more severe forms of COVID-⟦0⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Reč struke</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: The expert's word</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Aktivna imunizacija, tj. vakcinacija, je efikasniji vid imunizacije i oslanja se na imunski sistem imunokompromitovanog pacijenta, pa mogućnost primene zavisi od faze lečenja pacijenta. Zato postoji i pasivna imunizacija, koja se ne oslanja na imunski sistem pacijenta već se sastoji od preformiranih antitela koja su usmerena protiv virusa SARS-CoV-⟦0⟧, ali je njen efekat kraći i postoji dok se antitela ne izgube iz organizma. Ordinirajući lekar bi trebalo da posavetuje pacijenta u kom trenutku lečenja je adekvatnija primena aktivne ili pasivne imunizacije.",
+   "en": "Active immunisation, i.e. vaccination, is the more effective form of immunisation and relies on the immune system of the immunocompromised patient, so whether it can be used depends on the phase of the patient's treatment. That is why passive immunisation also exists. It does not rely on the patient's immune system but consists of preformed antibodies directed against the SARS-CoV-⟦0⟧ virus, but its effect is shorter and lasts until the antibodies are lost from the body. The treating doctor should advise the patient at which point in treatment active or passive immunisation is more appropriate.",
+   "proveren": false
+  },
+  {
+   "sr": "dr Andrej Pešić",
+   "en": "Dr Andrej Pešić",
+   "proveren": false
+  },
+  {
+   "sr": "Gastroenterohepatolog",
+   "en": "Gastroenterohepatologist",
+   "proveren": false
+  },
+  {
+   "sr": "U početku pandemije, vladala je velika bojazan kako će se infekcija COVID-⟦0⟧ odraziti na transplantirane pacijente i pacijente na listama čekanja za transplantaciju organa.",
+   "en": "At the beginning of the pandemic, there was great concern about how COVID-⟦0⟧ infection would affect transplant patients and patients on organ transplant waiting lists.",
+   "proveren": false
+  },
+  {
+   "sr": "Shodno tome, u većini zemalja je obustavljen transplantacioni program. Vremenom je ustanovljeno, da pacijenti kod kojih je prošlo više od tri meseca nakon transplantacije i koji uzimaju imunosupresive iz grupe calcineurinskih inhibitora (CNI) tacrolimus ili ciklosporin, ne razvijaju teže kliničke slike prilikom infekcije COVID-⟦0⟧. Naime, CNI sprečavaju sintezu interleukina, proinflamatornih citokina, čime prekidaju začarni krug pokrenut virusom i sprečavaju nastanak sistemske inflamacije i/ili citokinske oluje. I svi naši pacijenti, imali su blažu kliničku sliku, u večini slučajeva bez upale pluća. Navedene činjenica, ni u kom slučaju ne opovrgavaju apsolutnu potrebu za vakcinacijom protiv COVID-⟦1⟧.",
+   "en": "Accordingly, in most countries the transplant programme was suspended. Over time it was established that patients who are more than three months past transplantation and who take immunosuppressants from the group of calcineurin inhibitors (CNIs), tacrolimus or ciclosporin, do not develop more severe clinical pictures during COVID-⟦0⟧ infection. CNIs prevent the synthesis of interleukins, pro-inflammatory cytokines, thereby breaking the vicious circle set off by the virus and preventing systemic inflammation and/or a cytokine storm. All of our patients had a milder clinical picture, in most cases without pneumonia. These facts in no way refute the absolute need for vaccination against COVID-⟦1⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Prof. dr Đorđe Ćulafić",
+   "en": "Prof. Dr Đorđe Ćulafić",
+   "proveren": false
+  },
+  {
+   "sr": "Reumatolog: imunizacija bolesnika sa hroničnim artritisima i sistemskim bolestima vezivnog tkiva protiv SARS-CoV-⟦0⟧",
+   "en": "Rheumatologist: immunisation of patients with chronic arthritis and systemic connective tissue diseases against SARS-CoV-⟦0⟧",
+   "proveren": false
+  },
+  {
+   "sr": "Hronični artritisi (HA) i sistemske bolesti vezivnog tkiva (SBVT) su u patogenetskom smislu autoimune bolesti. Zbog poremećaja imunog odgovora, ali i imunosupresivne terapije koja se primenjuje u lečenju, osobe koje boluju od ovih bolesti su skloni infekcijama, uključujući infekciju SARS-CoV-⟦0⟧. Zbog toga se svim bolesnicima sa HA i SBVT preporučuje aktivna, a u slučajevima kada je to neophodno i pasivna imunizacija protiv SARS-CoV-⟦1⟧.",
+   "en": "Chronic arthritis (CA) and systemic connective tissue diseases (SCTD) are autoimmune diseases in the pathogenetic sense. Because of the disturbed immune response, and also the immunosuppressive therapy used in treatment, people with these diseases are prone to infections, including SARS-CoV-⟦0⟧ infection. For this reason, active immunisation, and where necessary also passive immunisation, against SARS-CoV-⟦1⟧ is recommended for all patients with CA and SCTD.",
+   "proveren": false
+  },
+  {
+   "sr": "Uočeno je da aktivna imunizacija (vakcinacija) protiv Kovida može kod nekih bolesnika (oko ⟦0⟧%) da dovede do prolaznog pogoršanja bolesti, zbog podsticanja imunskog odgovora. Zbog toga se aktivna imunizacija (vakcinacija) ne preporučuje dok bolest nije dobro kontrolisana, tj. dok je aktivna. Imunosupresivni lekovi i glukokortikoidi mogu da smanje odgovor bolesnika na primenjenu vakcinu, kako u smislu jačine tako i trajanja imunskog odgovora.",
+   "en": "It has been observed that active immunisation (vaccination) against Covid can lead in some patients (about ⟦0⟧%) to a temporary worsening of the disease, because of the stimulation of the immune response. For this reason, active immunisation (vaccination) is not recommended while the disease is not well controlled, that is, while it is active. Immunosuppressive medicines and glucocorticoids can reduce the patient's response to the vaccine, both in the strength and in the duration of the immune response.",
+   "proveren": false
+  },
+  {
+   "sr": "Ipak ovi bolesnici treba da se vakcinišu, jer je bolje imati bilo kakvu, nego nikakvu otpornost. Posebno treba biti obazriv kod bolesnika na terapiji rituximabom, koji deluje tako što dovodi do deplecije B-limfocita.",
+   "en": "Nevertheless, these patients should be vaccinated, because it is better to have some resistance than none. Particular caution is needed in patients on rituximab therapy, which works by depleting B lymphocytes.",
+   "proveren": false
+  },
+  {
+   "sr": "Vakcinaciju treba sprovesti pre započinjanja terapije ovim lekom ili neposredno pred naredni ciklus. Kod bolesnika kod kojih se ne preporučuje aktivna imunizacija protiv SARS-CoV-⟦0⟧, a to su bolesnici sa aktivnom bolešću, ili na terapiji visokim/pulsnim dozama glukokortikoida, ili na terapiji rituximabom, preporučuje se primena pasivne imunizacije monoklonskim antitelima.",
+   "en": "Vaccination should be carried out before starting therapy with this medicine or immediately before the next cycle. In patients for whom active immunisation against SARS-CoV-⟦0⟧ is not recommended, namely patients with active disease, or on high-dose/pulse glucocorticoid therapy, or on rituximab therapy, passive immunisation with monoclonal antibodies is recommended.",
+   "proveren": false
+  },
+  {
+   "sr": "Doc. dr Predrag Ostojić - reumatolog predsednik Udruženja reumatologa Srbije",
+   "en": "Assist. Prof. Dr Predrag Ostojić - rheumatologist, president of the Serbian Association of Rheumatologists",
+   "proveren": false
+  },
+  {
+   "sr": "Podrška imunokompromitovanim pacijentima",
+   "en": "Support for immunocompromised patients",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje obolelih od reumatskih bolesti Republike Srbije (ORS)",
+   "en": "Association of People with Rheumatic Diseases of Serbia (ORS)",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje tokom pandemije COVID-⟦0⟧ obaveštavalo je obolele od reumatskih bolesti putem sajta www.ors.rs i društvenih mreža o preporukama Kriznog štaba, Udruženja reumatologa Srbije, Evropske alijanse za borbu protiv reumatizma (EULAR) i Američkog koledža za reumatologiju (ACR). U poređenju sa opštom populacijom za sve pacijente sa Hroničnim artritisima (HA) i sistemskim bolestima vezivnog tkiva (SBVT) važi:",
+   "en": "During the COVID-⟦0⟧ pandemic the Association informed people with rheumatic diseases, through the website www.ors.rs and social media, about the recommendations of the Crisis Response Team, the Serbian Association of Rheumatologists, the European Alliance of Associations for Rheumatology (EULAR) and the American College of Rheumatology (ACR). Compared with the general population, the following applies to all patients with chronic arthritis (CA) and systemic connective tissue diseases (SCTD):",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Podrška imunokompromitovanim pacijentima</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Support for immunocompromised patients</span>",
+   "proveren": false
+  },
+  {
+   "sr": "imaju veći rizik od komplikovanih virusnih infekcija,",
+   "en": "they have a higher risk of complicated viral infections,",
+   "proveren": false
+  },
+  {
+   "sr": "starost i pol dodatno povećavaju rizik od hospitalnog lečenja COVID-⟦0⟧,",
+   "en": "age and sex further increase the risk of hospital treatment for COVID-⟦0⟧,",
+   "proveren": false
+  },
+  {
+   "sr": "Imaju lošije ishode povezane sa COVID-⟦0⟧,",
+   "en": "they have worse outcomes associated with COVID-⟦0⟧,",
+   "proveren": false
+  },
+  {
+   "sr": "različiti faktori rizika koji se odnose na samu bolest ili primenjenu terapiju, mogu pojedine pacijente svrstati u kategoriju bolesnika s većim rizikom od COVID-⟦0⟧, zbog čega im treba dati prioritet za vakcinaciju,",
+   "en": "various risk factors related to the disease itself or the therapy used may place some patients in the category of patients at higher risk from COVID-⟦0⟧, which is why they should be given priority for vaccination,",
+   "proveren": false
+  },
+  {
+   "sr": "osim poznatih alergija na komponente vakcine, nema dodatnih kontraindikacija za vakcinaciju protiv COVID-⟦0⟧,",
+   "en": "apart from known allergies to vaccine components, there are no additional contraindications to vaccination against COVID-⟦0⟧,",
+   "proveren": false
+  },
+  {
+   "sr": "očekivani odgovor na vakcinaciju protiv COVID-⟦0⟧ za mnoge pacijent sa HA i SBVT koji se leče imunomodulatornom sistemskom terapijom će verovatno biti smanjen (jačina odgovora i trajanje).",
+   "en": "the expected response to vaccination against COVID-⟦0⟧ in many patients with CA and SCTD treated with immunomodulatory systemic therapy will probably be reduced (in strength and duration).",
+   "proveren": false
+  },
+  {
+   "sr": "U online istraživanju ORS-a novembra ⟦0⟧. godine anketu je popunilo ⟦1⟧ (⟦2⟧% Ž) obolelih od HA i SBVT.",
+   "en": "In an ORS online survey in November ⟦0⟧, the questionnaire was completed by ⟦1⟧ (⟦2⟧% women) people with CA and SCTD.",
+   "proveren": false
+  },
+  {
+   "sr": "Da koriste kortikosteroide izjavilo je ⟦0⟧% anketiranih, ⟦1⟧% imunosupresivnu terapiju, ⟦2⟧% sintetičke lekove koji menjaju tok bolesti (sDMARD), ⟦3⟧% koristi biološke lekove koji menjaju tok bolesti (bDMARD), ⟦4⟧% uz bDMARD koristi MTX. Kovid je preležalo ⟦5⟧% anketiranih, ⟦6⟧% dva puta. Blag oblik imalo je ⟦7⟧%, a težak ⟦8⟧%. Bolnički je lečeno ⟦9⟧%. Protiv COVID-⟦10⟧ vakcinisano je ⟦11⟧%, tri doze vakcine primilo je ⟦12⟧%, a o pasivnoj imunizaciji informisano je ⟦13⟧% anketiranih.",
+   "en": "⟦0⟧% of respondents said they use corticosteroids, ⟦1⟧% immunosuppressive therapy, ⟦2⟧% synthetic disease-modifying medicines (sDMARDs), ⟦3⟧% use biologic disease-modifying medicines (bDMARDs), and ⟦4⟧% use MTX alongside a bDMARD. ⟦5⟧% of respondents had had Covid, ⟦6⟧% twice. ⟦7⟧% had a mild form and ⟦8⟧% a severe one. ⟦9⟧% were treated in hospital. ⟦10⟧% were vaccinated against COVID-⟦11⟧, ⟦12⟧% had received three doses of the vaccine, and ⟦13⟧% of respondents had been informed about passive immunisation.",
+   "proveren": false
+  },
+  {
+   "sr": "Problemi sa kojima su se oboleli od HA i SBVT susretali tokom pandemije COVID-⟦0⟧ (broj odgovora):",
+   "en": "Problems that people with CA and SCTD encountered during the COVID-⟦0⟧ pandemic (number of responses):",
+   "proveren": false
+  },
+  {
+   "sr": "nedostupnost izabranog lekara opšte medicine (ILOM) da mi zakaže pregled kod reumatologa: ⟦0⟧",
+   "en": "my chosen general practitioner (GP) was unavailable to book me an appointment with a rheumatologist: ⟦0⟧",
+   "proveren": false
+  },
+  {
+   "sr": "nedostupnost mog reumatologa kada dođe do pogoršanja mog artritisa: ⟦0⟧",
+   "en": "my rheumatologist was unavailable when my arthritis got worse: ⟦0⟧",
+   "proveren": false
+  },
+  {
+   "sr": "ILOM ne može da pronađe termin kod reumatologa: ⟦0⟧",
+   "en": "my GP cannot find an appointment with a rheumatologist: ⟦0⟧",
+   "proveren": false
+  },
+  {
+   "sr": "referentni centar za lečenje artritisa privremeno je pretvoren u kovid bolnicu: ⟦0⟧",
+   "en": "the reference centre for treating arthritis was temporarily turned into a Covid hospital: ⟦0⟧",
+   "proveren": false
+  },
+  {
+   "sr": "nedostupnost reumatologa kod koga se već duže lečim za kontrolne preglede (nije na svom radnom mestu): ⟦0⟧",
+   "en": "my rheumatologist, with whom I have long been treated, was unavailable for follow-up examinations (not at their workplace): ⟦0⟧",
+   "proveren": false
+  },
+  {
+   "sr": "drugi razlozi: ⟦0⟧",
+   "en": "other reasons: ⟦0⟧",
+   "proveren": false
+  },
+  {
+   "sr": "U svim referentnim centrima za biološku terapiju (Institut za reumatologiju u Beogradu, Institut Niška Banja, KC Kragujevac, KC Vojvodine, Jodna Banja u Novom Sadu) radili su HELPERI (pomoćnici pacijentima). Od ⟦0⟧ anketiranih, svaki četvrti koristio je usluge HELPER-a, a svaki peti je koristio Online savetovalište za obolele od artritisa.",
+   "en": "In all reference centres for biologic therapy (the Institute of Rheumatology in Belgrade, the Niška Banja Institute, the Clinical Centre Kragujevac, the Clinical Centre of Vojvodina, Jodna Banja in Novi Sad), HELPERS (helpers for patients) were at work. Of the ⟦0⟧ respondents, one in four used the services of a HELPER, and one in five used the Online counselling service for people with arthritis.",
+   "proveren": false
+  },
+  {
+   "sr": "ORS je osnovan ⟦0⟧. godine u Beogradu, broji ⟦1⟧ člana. Od ⟦2⟧. godine ORS je član EULAR-a, član AGORA-e (Platforma organizacija obolelih od reumatskih bolesti Južne Evrope) ⟦3⟧. godine. ORS je član Svetske alijanse pacijenata (WHO) i Globalne RA mreže. ORS ima Centralnu kancelariju u Beogradu, podružnice u Niškoj Banji, Novom Sadu, Kragujevcu, Užicu. Naša misija je pomoć obolelima od reumatskih bolesti i borba za bolju dostupnost inovativne terapije kroz saradnju sa reumatolozima i državnim institucijama u Srbiji. Edukujemo članove ORS-a o značaju prevencije, rane dijagnoze, samokontrole i samopomoći. Uradili smo više nacionalnih i međunarodnih projekata, ⟦4⟧. godine za projekat „Ne odlaži - Uoči rano“ dobili smo u Pragu prvu nagradu EULAR-a. Od ⟦5⟧. godine organizujemo zajednički kongres sa Udruženjem reumatologa Srbije (UReS).",
+   "en": "ORS was founded in ⟦0⟧ in Belgrade and has ⟦1⟧ members. Since ⟦2⟧ ORS has been a member of EULAR, and a member of AGORA (the Platform of Organisations of People with Rheumatic Diseases of Southern Europe) since ⟦3⟧. ORS is a member of the Global Alliance of Patient Organizations (WHO) and the Global RA Network. ORS has a Central Office in Belgrade and branches in Niška Banja, Novi Sad, Kragujevac and Užice. Our mission is to help people with rheumatic diseases and to fight for better access to innovative therapy through cooperation with rheumatologists and state institutions in Serbia. We educate ORS members about the importance of prevention, early diagnosis, self-monitoring and self-help. We have carried out a number of national and international projects, and in ⟦4⟧ we received EULAR's first prize in Prague for the project \"Don't Delay – Spot It Early\". Since ⟦5⟧ we have organised a joint congress with the Serbian Association of Rheumatologists (UReS).",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje obolelih od limfoma i hronične limfocitne leukemije LIPA",
+   "en": "LIPA, the Association of People with Lymphoma and Chronic Lymphocytic Leukaemia",
+   "proveren": false
+  },
+  {
+   "sr": "Živeti sa limfomom i HLL je vrlo teško i znači suočavanje sa mnogim problemima i izazovima.",
+   "en": "Living with lymphoma and CLL is very hard and means facing many problems and challenges.",
+   "proveren": false
+  },
+  {
+   "sr": "COVID-⟦0⟧ je dodao još jedan sloj anksioznosti, straha i nesigurnosti kod pacijenata i njihovih članova porodica.",
+   "en": "COVID-⟦0⟧ has added another layer of anxiety, fear and uncertainty for patients and their family members.",
+   "proveren": false
+  },
+  {
+   "sr": "Zato je Udruženje obolelih od limfoma i hronične limfocitne leukemije LIPA svojim pacijentima u toku pandemije svakodnevno pružalo relevantne informacije putem sajta www.lipa.org.rs, blisko sarađivalo sa strukovnim Udruženjem Srpskom limfomskom grupom i srodnim udruženjima pacijenata u Evropi i svetu.",
+   "en": "That is why, during the pandemic, LIPA, the Association of People with Lymphoma and Chronic Lymphocytic Leukaemia, provided its patients with relevant information every day through the website www.lipa.org.rs, and worked closely with the professional association, the Serbian Lymphoma Group, and related patient associations in Europe and the world.",
+   "proveren": false
+  },
+  {
+   "sr": "Prateći uputstva i mišljenja naših hematologa među prvima smo našim pacijentima obezbedili vodiče koji se tiču aktivne imunizacije, vršeći stalnu edukaciju naših pacijenata o merama i pravilima koja bi trebalo poštovati kako bi imali adekvatnu zaštitu.",
+   "en": "Following the instructions and opinions of our haematologists, we were among the first to provide our patients with guides on active immunisation, continually educating our patients about the measures and rules they should follow in order to have adequate protection.",
+   "proveren": false
+  },
+  {
+   "sr": "LIPA je osnovana ⟦0⟧. godine u Beogradu. Od male grupe za podršku pacijentima, prerasli smo u veliko, nacionalno Udruženje, koje ima preko ⟦1⟧ članova. Radimo svakodnevno na pružanju podrške našim pacijentima, edukaciji, borbi za bolju dostupnost terapija kroz saradnju sa relevantnim činiocima zdravstvenog sistema u Srbiji. Naš rad je prepoznat i na svetskom nivou.",
+   "en": "LIPA was founded in ⟦0⟧ in Belgrade. From a small patient support group we have grown into a large national association with over ⟦1⟧ members. We work every day to support our patients, to educate them, and to fight for better access to therapies through cooperation with the relevant players in the health system in Serbia. Our work has also been recognised at the global level.",
+   "proveren": false
+  },
+  {
+   "sr": "LIPA je ⟦0⟧. godine dobila nagradu Karen Van Rassel Leadership Award, kao najbolje Udruženje obolelih od limfoma i HLL na svetu. Više informacija o našem radu i aktivnostima možete pronaći na www.lipa.org.rs.",
+   "en": "In ⟦0⟧ LIPA received the Karen Van Rassel Leadership Award, as the best association of people with lymphoma and CLL in the world. You can find more information about our work and activities at www.lipa.org.rs.",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje „Zajedno za novi život“",
+   "en": "The association \"Zajedno za novi život\"",
+   "proveren": false
+  },
+  {
+   "sr": "U imunokompromitovanu grupu pacijenata spadaju pacijenti na dijalizi, pacijenti na listama čekanja za transplantaciju bubrega, jetre, pankreasa, pluća i srca, i transplantirani pacijenti.",
+   "en": "The immunocompromised group of patients includes patients on dialysis, patients on waiting lists for kidney, liver, pancreas, lung and heart transplants, and transplant patients.",
+   "proveren": false
+  },
+  {
+   "sr": "Preživljavanje transplantiranih pacijenata i grafta zavisi od optimalnog balansa između supresije imunog odgovora nepoželjne, infektivne agense. Poremećaj balansa dovodi do odbacivanja grafta ili prevelike imunosupresije ili neželjenih efekata imunosupresivne terapije.",
+   "en": "The survival of transplant patients and of the graft depends on an optimal balance between suppressing the immune response and unwanted infectious agents. A disturbance of this balance leads to graft rejection, or to excessive immunosuppression, or to side effects of immunosuppressive therapy.",
+   "proveren": false
+  },
+  {
+   "sr": "Tokom pandemije COVID-⟦0⟧ pacijenti iz ove grupe imali su ograničenja u korišćenju preventivne terapije zbog dijalize ili imunosupresije koju već uzimaju. Pacijenti sa HBI i AIBB na imunosupresiji imali su selektivna ili potpuna ograničenja u korišćenju antipiretika, analgetika i aminoglikozida, što je dodatno uticalo na zaštitu imuniteta.",
+   "en": "During the COVID-⟦0⟧ pandemic, patients in this group had limitations in the use of preventive therapy because of dialysis or the immunosuppression they were already taking. Patients with CKD and AIBD on immunosuppression had selective or complete restrictions on the use of antipyretics, analgesics and aminoglycosides, which further affected the protection of their immunity.",
+   "proveren": false
+  },
+  {
+   "sr": "Ovi pacijenti, a posebno pacijenti na dijalizi, spadaju u kategoriju pacijenata sa povećanim rizikom od težeg oblika zaražavanja i smrtnog ishoda.",
+   "en": "These patients, and especially patients on dialysis, belong to the category of patients at increased risk of a more severe form of infection and of death.",
+   "proveren": false
+  },
+  {
+   "sr": "Imunizacija tokom pandemije je bila preporuka od strane svih lekara iz ovih oblasti, a prema podacima koje imamo najveći broj njih je imunizovan.",
+   "en": "Immunisation during the pandemic was recommended by all doctors in these fields, and according to the data we have, the largest number of them have been immunised.",
+   "proveren": false
+  },
+  {
+   "sr": "I pored imunizacije, veliki broj ovih pacijenata je bio zaražen virusom SARS-CoV-⟦0⟧, imajući lakšu do srednje tešku kliničku sliku.",
+   "en": "Despite immunisation, a large number of these patients were infected with the SARS-CoV-⟦0⟧ virus, with a mild to moderate clinical picture.",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje transplantiranih pacijenata i pacijenata kojima je potrebna transplantacija „Zajedno za novi život„ osnovano je ⟦0⟧. godine radi ostvarivanja ciljeva u oblasti zaštite socijalnih, zdravstvenih i ljudskih prava transplantiranih i pacijenata koji čekaju na transplantaciju organa, kao i edukaciju stanovništva o značaju doniranja organa. Od drugih nas izdvaja to što okupljamo transplantirane pacijente i pacijente sa lista čekanja za transplantaciju organa bez obzira na organ koji čekaju, ali i sam broj članova, pretežno iz RS, ali i regiona. Udruženje je član “Seen Transplant-a\", mreže udruženja transplantiranih Jugoistočne Evrope. Pokrenuli smo Nacionalnu kampanju „Još si mi trag“ sa ciljem vraćanja teme važnosti doniranja organa u fokus javnosti i povećanje broja kadaveričnih transplantacija. Naša misija je da što više ljudi u Srbiji dočeka transplantaciju organa.",
+   "en": "The Association of Transplant Patients and Patients Who Need a Transplant, \"Zajedno za novi život\", was founded in ⟦0⟧ to pursue goals in the protection of the social, health and human rights of transplant patients and patients waiting for an organ transplant, and to educate the population about the importance of organ donation. What sets us apart from others is that we bring together transplant patients and patients on organ transplant waiting lists regardless of the organ they are waiting for, as well as the sheer number of members, mainly from the Republic of Serbia but also from the region. The Association is a member of \"Seen Transplant\", the network of transplant associations of Southeast Europe. We launched the national campaign \"Još si mi trag\" with the aim of bringing the importance of organ donation back into the public focus and increasing the number of deceased-donor transplants. Our mission is that as many people in Serbia as possible live to receive an organ transplant.",
+   "proveren": false
+  },
+  {
+   "sr": "Pitanja: transplantirani pacijenti",
+   "en": "Questions: transplant patients",
+   "proveren": false
+  },
+  {
+   "sr": "Da li je preporučena imunizacija pacijenata sa oboljenjima jetre koji se nalaze na listi za transplantaciju kao i pacijenata sa transplantiranom jetrom?",
+   "en": "Is immunisation recommended for patients with liver disease who are on the transplant list, as well as for patients with a transplanted liver?",
+   "proveren": false
+  },
+  {
+   "sr": "Svim bolesnicima sa oboljenjima jetre, uključujući i one na imunosupresivnoj terapiji (u okviru lečenja osnovne bolesti ili nakon transplantacije jetre) savetuje se vakcijacija u sklopu prevencije COVID-⟦0⟧ infekcije.",
+   "en": "Vaccination is advised for all patients with liver disease, including those on immunosuppressive therapy (as part of treatment of the underlying disease or after a liver transplant), as part of preventing COVID-⟦0⟧ infection.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Pitanja: transplantirani pacijenti</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Questions: transplant patients</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Da li pacijenti sa ovim oboljenjima (pitanje ⟦0⟧) iz nekog razloga treba da izbegavaju određenu vrstu vakcine ili revakcinaciju?",
+   "en": "Should patients with these diseases (question ⟦0⟧) avoid a certain type of vaccine or revaccination for any reason?",
+   "proveren": false
+  },
+  {
+   "sr": "Zvanične preporuke idu u prilog činjenice da je ovu grupu pacijenata najbolje imunizovati sa mRNK vakcinama",
+   "en": "Official recommendations support the fact that this group of patients is best immunised with mRNA vaccines",
+   "proveren": false
+  },
+  {
+   "sr": "Postoji li opšte propisana terapija u slučaju zaražavanja SARS-CoV-⟦0⟧ koju bi gore navedeni pacijenti trebalo da izbegavaju, zašto i kojom terapijom bi mogla da bude zamenjena?",
+   "en": "Is there a generally prescribed therapy in case of infection with SARS-CoV-⟦0⟧ that the above patients should avoid, why, and what therapy could replace it?",
+   "proveren": false
+  },
+  {
+   "sr": "Bolesnici sa cirozom jetre, kao i transplantirani, lečeni su po zvaničnom i aktuelno važećem protokolu za lečenje COVID⟦0⟧. Svakako, kod ovih bolesnike neophodan je detaljan monitoring (praćenje hepatograma i sintetske funkcije jetre, kao i koncentracije lekova). Naročita opreznost je potrebna kod primene antivirusnih lekova obzirom da se neki od njih metabolišu putem citohroma P⟦1⟧ (put kojim se metabolišu i imunosupresivi).",
+   "en": "Patients with liver cirrhosis, as well as transplant patients, are treated according to the official, currently valid protocol for treating COVID⟦0⟧. In these patients, detailed monitoring is certainly necessary (monitoring of the hepatogram and synthetic liver function, as well as drug concentrations). Particular caution is needed when using antiviral medicines, since some of them are metabolised via cytochrome P⟦1⟧ (the pathway by which immunosuppressants are also metabolised).",
+   "proveren": false
+  },
+  {
+   "sr": "Da li se i kako koriguje imunosupresivna terapija u slučaju zaražavanja virusom SARS-CoV-⟦0⟧?",
+   "en": "Is immunosuppressive therapy adjusted if infection with the SARS-CoV-⟦0⟧ virus occurs, and how?",
+   "proveren": false
+  },
+  {
+   "sr": "Korekcija terapije nije neophodna, ali obzirom da bilo koja inflamacija može da izmeni metabolizam lekova, neophodan je detaljniji monitoring koncentracije imunosupresivnih lekova radi pravovremene korekcije doze, kao i blagovremene reakcije u slučaju ispoljavanja potencijalnih neželjenih efekata.",
+   "en": "Adjusting therapy is not necessary, but since any inflammation can change drug metabolism, more detailed monitoring of immunosuppressive drug concentrations is necessary, for timely dose adjustment and a timely response if potential side effects appear.",
+   "proveren": false
+  },
+  {
+   "sr": "Dolazi li do nekih promena kod bolesnika u terminalnoj fazi bolesti ako dođe do zaražavanja virusom SARS-CoV-⟦0⟧?",
+   "en": "Are there any changes in patients with end-stage disease if they become infected with the SARS-CoV-⟦0⟧ virus?",
+   "proveren": false
+  },
+  {
+   "sr": "Bilo koja infekcija, uključujući i Sars Cov⟦0⟧ može da dovede do pogoršanja osnovne bolesti, te je ovim bolesnicima neophodan detaljniji monitoring. Značajan je podatak da su transplantirani bolesnici češće bili hospitalizovani, najpre zbog predostrožnosti, ali ipak brojne studije su pokazale da rizik od hospitalizacije u jedinicama intenzivne nege, stavljanja na mehaničku ventilaciju i smrtnog ishoda nije bio veći kod transplantiranih bolesnika u odnosu na opštu populaciju.",
+   "en": "Any infection, including SARS-CoV⟦0⟧, can lead to worsening of the underlying disease, so these patients need more detailed monitoring. An important finding is that transplant patients were hospitalised more often, at first out of caution, but numerous studies have nevertheless shown that the risk of intensive care admission, mechanical ventilation and death was not higher in transplant patients than in the general population.",
+   "proveren": false
+  },
+  {
+   "sr": "Da li postoje neželjeni efekti imunizacije kod ove grupe pacijenata?",
+   "en": "Are there side effects of immunisation in this group of patients?",
+   "proveren": false
+  },
+  {
+   "sr": "Neželjena dejstva imunizacije su kao i kod opšte populacije, bez specifičnosti za imunokompromitovane pacijente.",
+   "en": "The side effects of immunisation are the same as in the general population, with nothing specific to immunocompromised patients.",
+   "proveren": false
+  },
+  {
+   "sr": "Pitanja: pacijenti sa hematološkim malignitetima",
+   "en": "Questions: patients with haematological malignancies",
+   "proveren": false
+  },
+  {
+   "sr": "Šta je COVID-⟦0⟧?",
+   "en": "What is COVID-⟦0⟧?",
+   "proveren": false
+  },
+  {
+   "sr": "COVID-⟦0⟧ je bolest koju izaziva novi koronavirus, nazvan SARS-CoV-⟦1⟧ virus, koji se prvi put pojavio u Kini ⟦2⟧. godine. Virus se uglavnom prenosi kapljičnim putem pri kijanju i kašljanju. Prosečan period inkubacije je ⟦3⟧-⟦4⟧ dana, sa maksimalnim periodom do ⟦5⟧ dana. Osoba je najzaraznija kada ima simptome kao što su: povišena temperatura, kašalj, kijanje, ali neke osobe mogu preneti virus iako su asimptomatske, odnosno nemaju izražene simptome. Bolest može da varira od veoma blage (čak i bez prijavljenih simptoma) do teške, uključujući bolest koja je rezultirala smrću. Starije osobe i osobe sa teškim, dugotrajnim (hroničnim) zdravstvenim stanjima kao što su bolesti srca, plućne bolesti i dijabetes, onkološki bolesnici i imunokompromitovane osobe, izložene su većem riziku da budu hospitalizovane zbog bolesti COVID-⟦6⟧.",
+   "en": "COVID-⟦0⟧ is a disease caused by a new coronavirus, called the SARS-CoV-⟦1⟧ virus, which first appeared in China in ⟦2⟧. The virus is spread mainly by droplets when sneezing and coughing. The average incubation period is ⟦3⟧-⟦4⟧ days, with a maximum of up to ⟦5⟧ days. A person is most contagious when they have symptoms such as fever, cough and sneezing, but some people can pass on the virus even though they are asymptomatic, that is, they have no obvious symptoms. The disease can vary from very mild (even with no reported symptoms) to severe, including disease that has resulted in death. Older people and people with serious, long-term (chronic) health conditions such as heart disease, lung disease and diabetes, cancer patients and immunocompromised people are at higher risk of being hospitalised because of COVID-⟦6⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Pitanja: pacijenti sa hematološkim malignitetima</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Questions: patients with haematological malignancies</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Da li se kod imunokompromitovanih pacijenata može primeniti i SARS-CoV-⟦0⟧ vakcina i vakcina protiv gripa?",
+   "en": "Can immunocompromised patients receive both the SARS-CoV-⟦0⟧ vaccine and the flu vaccine?",
+   "proveren": false
+  },
+  {
+   "sr": "Preporučuje se da se kod imunokompromitovanih pacijenata primeni i vakcina protiv gripa u cilju smanjenja mogućnosti za razvoj dvostruke infekcije.",
+   "en": "It is recommended that immunocompromised patients also receive the flu vaccine, to reduce the possibility of developing a dual infection.",
+   "proveren": false
+  },
+  {
+   "sr": "Da li imunokompromitovani pacijenti, koji su preležali COVID-⟦0⟧, treba da se vakcinišu?",
+   "en": "Should immunocompromised patients who have had COVID-⟦0⟧ be vaccinated?",
+   "proveren": false
+  },
+  {
+   "sr": "Podatak da su osobe prethodno bile SARS-CoV-⟦0⟧ pozitivne ne bi trebalo da utiče na odluku o vakcinaciji zato što imunitet nakon toga može biti nedovoljan pogotovu kod imunokompromitovanih pacijenata.",
+   "en": "The fact that people were previously SARS-CoV-⟦0⟧ positive should not affect the decision on vaccination, because immunity after that may be insufficient, especially in immunocompromised patients.",
+   "proveren": false
+  },
+  {
+   "sr": "Da li postoji neka vakcina koja se ne preporučuje hematoonkološkim pacijentima?",
+   "en": "Is there any vaccine that is not recommended for haemato-oncology patients?",
+   "proveren": false
+  },
+  {
+   "sr": "Ono što se striktno ne preporučuje kod pacijenata sa limfomima i hroničnom limfocitnom leukemijom je primena živih atenuiranih vakcina i vektorskih vakcina sa replikativnom komponentom.",
+   "en": "What is strictly not recommended in patients with lymphomas and chronic lymphocytic leukaemia is the use of live attenuated vaccines and vector vaccines with a replicating component.",
+   "proveren": false
+  },
+  {
+   "sr": "Da li postoje novi lekovi koji se koriste u prevenciji COVID-⟦0⟧?",
+   "en": "Are there new medicines used in the prevention of COVID-⟦0⟧?",
+   "proveren": false
+  },
+  {
+   "sr": "Pored vakcinacije koja je vrlo značajna i na prvom mestu kada govorimo o prevenciji stanovništva protiv Covid-a, profilaksa lekom monoklonskim antitelima koji predstavljaju pasivan oblik imunizacije (davanje leka koji sadrži već stvorena antitela) kod ove ugrožene skupine je od vitalnog značaja.",
+   "en": "In addition to vaccination, which is very important and comes first when it comes to protecting the population against Covid, prophylaxis with monoclonal antibody medicines, which are a passive form of immunisation (giving a medicine that contains ready-made antibodies), is of vital importance in this vulnerable group.",
+   "proveren": false
+  },
+  {
+   "sr": "Pitanja: pacijenti sa artritisom koji koriste lekove koji utiču na imuni sistem",
+   "en": "Questions: patients with arthritis who use medicines that affect the immune system",
+   "proveren": false
+  },
+  {
+   "sr": "Da li moram hitno da se vakcinišem?",
+   "en": "Do I have to get vaccinated urgently?",
+   "proveren": false
+  },
+  {
+   "sr": "Zemlje imaju potpuno drugačija pravila. U mnogim zemljama su u ovom trenutku starost stanovnika i osoblje u domovima za negu na vrhu liste svojih prioriteta.",
+   "en": "Countries have completely different rules. In many countries at the moment, older residents and staff in care homes are at the top of their priority lists.",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Pitanja: pacijenti sa artritisom koji koriste lekove koji utiču na imuni sistem</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Questions: patients with arthritis who use medicines that affect the immune system</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Da li mi je jedna vakcina bolja od druge?",
+   "en": "Is one vaccine better for me than another?",
+   "proveren": false
+  },
+  {
+   "sr": "Prerano je reći; sa sadašnjim informacijama, vakcinacija bilo kojom vakcinom je bolja od ne vakcinacije.",
+   "en": "It is too early to say; with the current information, vaccination with any vaccine is better than no vaccination.",
+   "proveren": false
+  },
+  {
+   "sr": "Imao sam COVID-⟦0⟧ i oporavio sam se od njega. Da li treba da se vakcinišem?",
+   "en": "I have had COVID-⟦0⟧ and recovered from it. Should I be vaccinated?",
+   "proveren": false
+  },
+  {
+   "sr": "Trenutno nema podataka; ali se vakcinacija nakon COVID-⟦0⟧ smatra sigurnom i potencijalno pruža dodatnu zaštitu.",
+   "en": "There is currently no data; but vaccination after COVID-⟦0⟧ is considered safe and potentially provides additional protection.",
+   "proveren": false
+  },
+  {
+   "sr": "Da li mogu da se vakcinišem ako uzmem svoje antireumatične ili imunosupresivne lekove?",
+   "en": "Can I be vaccinated if I take my antirheumatic or immunosuppressive medicines?",
+   "proveren": false
+  },
+  {
+   "sr": "Da možete. Jedini izuzetak mogao bi biti Rituksimab; u slučaju da koristite Rituksimab, obratite se svom reumatologu.",
+   "en": "Yes, you can. The only exception might be rituximab; if you use rituximab, contact your rheumatologist.",
+   "proveren": false
+  },
+  {
+   "sr": "Da li vakcine ometaju moje lekove?",
+   "en": "Do vaccines interfere with my medicines?",
+   "proveren": false
+  },
+  {
+   "sr": "Koga treba da konsultujem pre vakcinacije - mog ILOM-a ili mog reumatologa?",
+   "en": "Whom should I consult before vaccination - my GP or my rheumatologist?",
+   "proveren": false
+  },
+  {
+   "sr": "Ako imate konkretna pitanja, vaš reumatolog bi bio preferirani izvor informacija.",
+   "en": "If you have specific questions, your rheumatologist would be the preferred source of information.",
+   "proveren": false
+  },
+  {
+   "sr": "Koji su podaci potrebni za donošenje ispravne odluke?",
+   "en": "What information is needed to make the right decision?",
+   "proveren": false
+  },
+  {
+   "sr": "Znanje o aktivnosti bolesti, lekovima koje koristite i mogućim popratnim bolestima.",
+   "en": "Knowledge of your disease activity, the medicines you use and any possible accompanying illnesses.",
+   "proveren": false
+  },
+  {
+   "sr": "Šta je sa neželjenim efektima?",
+   "en": "What about side effects?",
+   "proveren": false
+  },
+  {
+   "sr": "Prilično je rano za konačan odgovor, ali do sada su testirane vakcine izuzetno sigurne, uporedive sa onima koje znamo iz vakcinacije protiv gripa.",
+   "en": "It is rather early for a definitive answer, but so far the vaccines tested have been extremely safe, comparable to those we know from flu vaccination.",
+   "proveren": false
+  },
+  {
+   "sr": "Šta da radim u slučaju upale?",
+   "en": "What should I do in the case of a flare?",
+   "proveren": false
+  },
+  {
+   "sr": "Odložite vakcinaciju do smirivanja upale. Potom se posavetujte sa svojim reumatologom.",
+   "en": "Postpone vaccination until the inflammation settles. Then consult your rheumatologist.",
+   "proveren": false
+  },
+  {
+   "sr": "U slučaju da imam zabrinjavajuće nuspojave?",
+   "en": "What if I have worrying side effects?",
+   "proveren": false
+  },
+  {
+   "sr": "Ovo je malo verovatno, ali kontaktirajte svog reumatologa.",
+   "en": "This is unlikely, but contact your rheumatologist.",
+   "proveren": false
+  },
+  {
+   "sr": "Pitanja: pacijenti sa artritisom koji koriste lekove…",
+   "en": "Questions: patients with arthritis who use medicines…",
+   "proveren": false
+  },
+  {
+   "sr": "Tekst brošure o vakcinaciji osoba sa oslabljenim imunitetom, nastale u vreme pandemije kovida ⟦0⟧: vakcine, terapija i najčešća pitanja.",
+   "en": "Text of the brochure on vaccination of people with weakened immunity, produced during the Covid-⟦0⟧ pandemic: vaccines, therapy and the most common questions.",
+   "proveren": false
+  }
+ ]
+}

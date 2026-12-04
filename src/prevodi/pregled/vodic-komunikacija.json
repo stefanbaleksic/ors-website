@@ -1,0 +1,765 @@
+{
+ "stranica": "vodic-komunikacija.html",
+ "segmenti": [
+  {
+   "sr": "Tekst prema predavanju „Kako unaprediti komunikaciju lekar – bolesnik“ (Kongres UReS/ORS, Niš, ⟦0⟧. ⟦1⟧. ⟦2⟧), prilagođen za čitanje na sajtu.",
+   "en": "Text based on the lecture “How to improve doctor–patient communication” (UReS/ORS Congress, Niš, ⟦0⟧ ⟦1⟧ ⟦2⟧), adapted for reading on the website.",
+   "proveren": false
+  },
+  {
+   "sr": "Autorka: prim. dr Mirjana Lapčević, predsednica ORS-a. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"⟦0⟧\">preuzmite PDF</a>.",
+   "en": "Author: Primarius Dr Mirjana Lapčević, President of ORS. This is the text of the brochure, transferred to the website for easier reading on a phone and with a screen reader. The original with all images and tables: <a href=\"⟦0⟧\">download the PDF</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "Centralna uloga ORS-a je edukacija",
+   "en": "The central role of ORS is education",
+   "proveren": false
+  },
+  {
+   "sr": "Edukacija bolesnika da bude partner u lečenju",
+   "en": "Educating patients to be partners in treatment",
+   "proveren": false
+  },
+  {
+   "sr": "Predavanja, povećanje znanja",
+   "en": "Lectures, increasing knowledge",
+   "proveren": false
+  },
+  {
+   "sr": "Savladavanje komunikacionih veština",
+   "en": "Mastering communication skills",
+   "proveren": false
+  },
+  {
+   "sr": "HELPER (pomoćnik pacijentima)",
+   "en": "HELPER (assistant to patients)",
+   "proveren": false
+  },
+  {
+   "sr": "Edukacija za samopomoć",
+   "en": "Self-help education",
+   "proveren": false
+  },
+  {
+   "sr": "Radionice za psihosocijalnu podršku",
+   "en": "Workshops for psychosocial support",
+   "proveren": false
+  },
+  {
+   "sr": "Edukacija bolesnika i njegove porodice",
+   "en": "Educating patients and their families",
+   "proveren": false
+  },
+  {
+   "sr": "Edukacija građana",
+   "en": "Educating the public",
+   "proveren": false
+  },
+  {
+   "sr": "Uključivanje lokalne i šire zajednice",
+   "en": "Involving the local and wider community",
+   "proveren": false
+  },
+  {
+   "sr": "Učešće medija",
+   "en": "Participation of the media",
+   "proveren": false
+  },
+  {
+   "sr": "Edukacija bolesnika o pravima i obavezama",
+   "en": "Educating patients about their rights and obligations",
+   "proveren": false
+  },
+  {
+   "sr": "Značaj prvog kontakta",
+   "en": "The importance of the first contact",
+   "proveren": false
+  },
+  {
+   "sr": "Susret bolesnika i zdravstvenog profesionalca predstavlja kontakt dve ličnosti koje imaju svoja obeležja, po kojima se ljudi međusobno razlikuju.",
+   "en": "The meeting of a patient and a healthcare professional is a contact between two individuals, each with their own characteristics, by which people differ from one another.",
+   "proveren": false
+  },
+  {
+   "sr": "Prvi kontakt sa zdravstvenim sistemom građanin ostvaruje preko medicinske sestre – tehničara, a zatim sa doktorom i po potrebi sa drugim saradnicima.",
+   "en": "A citizen has their first contact with the health system through a nurse or technician, then with the doctor and, where necessary, with other associates.",
+   "proveren": false
+  },
+  {
+   "sr": "Zdravstveno vaspitanje",
+   "en": "Health education",
+   "proveren": false
+  },
+  {
+   "sr": "Nije dovoljno deklarativno izjaviti da je zdravlje najvažnije u životu. (MCS studija, ⟦0⟧. godine)",
+   "en": "It is not enough to declare that health is the most important thing in life. (MCS study, ⟦0⟧)",
+   "proveren": false
+  },
+  {
+   "sr": "Lekari i ostali zdravstveni radnici zdravstvenim vaspitanjem (ZV) treba da podstaknu i podrže građane da očuvaju i unaprede svoje zdravlje i zdravlje svoje porodice, da izbegavaju faktore rizika i štetne navike za akutne i hronične poremećaje zdravlja i aktivno, kao istinski partneri, učestvuju u procesu lečenja bolesti.",
+   "en": "Through health education (HE), doctors and other healthcare workers should encourage and support citizens to preserve and improve their own health and that of their family, to avoid risk factors and harmful habits that lead to acute and chronic health disorders, and to take an active part, as genuine partners, in the treatment of illness.",
+   "proveren": false
+  },
+  {
+   "sr": "Da bi uspeh bio bolji u tome lekarima treba da pomogne lokalna zajednica uključujući škole, država, sredstva javnog informisanja.",
+   "en": "For doctors to be more successful in this, they need the help of the local community, including schools, the state and the media.",
+   "proveren": false
+  },
+  {
+   "sr": "Iako u ZV učestvuju zajednica, institucije, grupe, porodica, pojedinac, centralnu ulogu ima zdravstveni profesionalac.",
+   "en": "Although the community, institutions, groups, family and the individual all take part in HE, the healthcare professional plays the central role.",
+   "proveren": false
+  },
+  {
+   "sr": "Lekar deluje i ličnim primerom, jer ga bolesnici doživljavaju kao uzor za oponašanje.",
+   "en": "The doctor also acts through personal example, because patients see them as a role model to imitate.",
+   "proveren": false
+  },
+  {
+   "sr": "Zdravstvenim vaspitanjem povećavamo nivo znanja građana u cilju očuvanja i unapređenja zdravlja i prevencije bolesti, blagovremeno obraćanje izabranom lekaru pri pojavi simptoma bolesti, što doprinosi ranom postavljanju dijagnoze i lečenju.",
+   "en": "Through health education we raise citizens' level of knowledge with the aim of preserving and improving health and preventing disease, and of seeing their chosen doctor in good time when symptoms of illness appear, which contributes to early diagnosis and treatment.",
+   "proveren": false
+  },
+  {
+   "sr": "Uspešnost lečenja zavisi i od lekara i od bolesnika.",
+   "en": "The success of treatment depends on both the doctor and the patient.",
+   "proveren": false
+  },
+  {
+   "sr": "Edukovani pacijenti bi postali edukatori drugim pacijentima u cilju širenja znanja i podsticanja samopomoći.",
+   "en": "Educated patients would become educators of other patients, in order to spread knowledge and encourage self-help.",
+   "proveren": false
+  },
+  {
+   "sr": "Edukovani pacijent postaje aktivan partner lekaru u lečenju.",
+   "en": "An educated patient becomes an active partner to the doctor in treatment.",
+   "proveren": false
+  },
+  {
+   "sr": "Šta je samopomoć?",
+   "en": "What is self-help?",
+   "proveren": false
+  },
+  {
+   "sr": "Zadatak ⟦0⟧: upravljati svojom bolešću (uzimanje lekova, zdrava ishrana, fizička aktivnost, osluškivanje svog organizma)",
+   "en": "Task ⟦0⟧: manage your illness (taking medicines, healthy eating, physical activity, listening to your body)",
+   "proveren": false
+  },
+  {
+   "sr": "Zadatak ⟦0⟧: obavljati svakodnevne aktivnosti što je više moguće",
+   "en": "Task ⟦0⟧: carry out everyday activities as much as possible",
+   "proveren": false
+  },
+  {
+   "sr": "Zadatak ⟦0⟧: nositi se sa emotivnim aspektima bolesti",
+   "en": "Task ⟦0⟧: cope with the emotional aspects of the illness",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Šta je samopomoć?</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: What is self-help?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Jedina osoba koja može promeniti stvari i napraviti život drugačijim ste Vi.",
+   "en": "The only person who can change things and make life different is you.",
+   "proveren": false
+  },
+  {
+   "sr": "Samopomoć je način kako se nosimo sa našom bolešću, kako upravljamo njome, koristeći savete i tehnike kako bismo imali što kvalitetniji svakodnevni život.",
+   "en": "Self-help is the way we cope with our illness and manage it, using advice and techniques so that we have the best possible quality of everyday life.",
+   "proveren": false
+  },
+  {
+   "sr": "Seminar „Samopomoć“ Asocijacije udruženja obolelih od reumatskih bolesti južne Evrope (AGORA), sastanak ⟦0⟧. ⟦1⟧. ⟦2⟧.",
+   "en": "“Self-help” seminar of the Association of Rheumatic Disease Patient Organisations of Southern Europe (AGORA), meeting ⟦0⟧ ⟦1⟧ ⟦2⟧",
+   "proveren": false
+  },
+  {
+   "sr": "EULAR projekat „Pacijent ekspert“",
+   "en": "EULAR “Patient Expert” project",
+   "proveren": false
+  },
+  {
+   "sr": "Potrebna je dvosmerna edukacija",
+   "en": "Two-way education is needed",
+   "proveren": false
+  },
+  {
+   "sr": "Edukacija studenata i mladih lekara od strane pacijenata, jer samo pacijenti imaju direktan uvid u simptome i znake bolesti. To bi doprinelo boljem odnosu doktora prema pacijentima, ali i veće razumevanje doktora od strane pacijenata.",
+   "en": "Education of students and young doctors by patients, because only patients have direct insight into the symptoms and signs of the illness. This would contribute to a better attitude of doctors towards patients, and also to greater understanding of doctors by patients.",
+   "proveren": false
+  },
+  {
+   "sr": "Ovako edukovani doktori bi lakše mogli da prepoznaju simptome reumatskih bolesti, što bi skratilo vreme do postavljanja dijagnoze.",
+   "en": "Doctors educated in this way could more easily recognise the symptoms of rheumatic diseases, which would shorten the time to diagnosis.",
+   "proveren": false
+  },
+  {
+   "sr": "Dvosmerna edukacija poboljšala bi kvalitet zdravstvene zaštite a to bi povećalo kvalitet života u vezi sa zdravljem",
+   "en": "Two-way education would improve the quality of healthcare, and this would increase health-related quality of life.",
+   "proveren": false
+  },
+  {
+   "sr": "Pravo na obaveštenje",
+   "en": "The right to information",
+   "proveren": false
+  },
+  {
+   "sr": "Član ⟦0⟧. stav ⟦1⟧. Zakona o zdravstvenoj zaštiti (ZOZZ):",
+   "en": "Article ⟦0⟧, paragraph ⟦1⟧ of the Law on Health Care (ZOZZ):",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Pravo na obaveštenje</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: The right to information</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pacijent ima pravo da od nadležnog zdravstvenog radnika blagovremeno dobije obaveštenje koje mu je potrebno kako bi doneo odluku da pristane ili ne pristane na predloženu medicinsku meru.",
+   "en": "A patient has the right to receive in good time from the responsible healthcare worker the information they need in order to decide whether or not to consent to a proposed medical measure.",
+   "proveren": false
+  },
+  {
+   "sr": "Obaveštenje treba da obuhvati:",
+   "en": "The information should include:",
+   "proveren": false
+  },
+  {
+   "sr": "dijagnozu i prognozu bolesti;",
+   "en": "the diagnosis and prognosis of the illness;",
+   "proveren": false
+  },
+  {
+   "sr": "kratak opis, cilj i korist od predložene medicinske mere, vreme trajanja i moguće posledice preduzimanja odnosno nepreduzimanja predložene medicinske mere;",
+   "en": "a short description, the aim and the benefit of the proposed medical measure, how long it lasts, and the possible consequences of undertaking or not undertaking the proposed medical measure;",
+   "proveren": false
+  },
+  {
+   "sr": "vrstu i verovatnoću mogućih rizika, bolne i druge sporedne ili trajne posledice;",
+   "en": "the type and likelihood of possible risks, painful and other side effects or permanent consequences;",
+   "proveren": false
+  },
+  {
+   "sr": "alternativne metode lečenja;",
+   "en": "alternative methods of treatment;",
+   "proveren": false
+  },
+  {
+   "sr": "moguće promene pacijentovog stanja posle preduzimanja predložene medicinske mere, kao i moguće nužne promene u načinu života pacijenta;",
+   "en": "possible changes in the patient's condition after the proposed medical measure is undertaken, as well as any necessary changes in the patient's way of life;",
+   "proveren": false
+  },
+  {
+   "sr": "dejstvo lekova i moguće sporedne posledice tog dejstva.",
+   "en": "the effect of medicines and the possible side effects of that effect.",
+   "proveren": false
+  },
+  {
+   "sr": "Dužnosti pacijenta",
+   "en": "Patient's duties",
+   "proveren": false
+  },
+  {
+   "sr": "Kao i prava pacijenta, na vidnom mestu u zdravstvenim ustanovama potrebno je istaći i dužnosti pacijenta.",
+   "en": "Like patients' rights, patients' duties should also be displayed in a visible place in healthcare institutions.",
+   "proveren": false
+  },
+  {
+   "sr": "U postupku ostvarivanja zdravstvene zaštite dužnosti pacijenata, u smislu ovog zakona, odnose se na odgovornost za lično zdravlje, prema drugim korisnicima zdravstvenih usluga, zdravstvenim radnicima, odnosno zdravstvenim saradnicima, kao i drugim zaposlenima u zdravstvenoj ustanovi i privatnoj praksi.",
+   "en": "In the process of receiving healthcare, patients' duties, within the meaning of this law, relate to responsibility for their own health and towards other users of health services, healthcare workers or healthcare associates, and other employees of the healthcare institution and private practice.",
+   "proveren": false
+  },
+  {
+   "sr": "Odgovornost pacijenta za lično zdravlje (član ⟦0⟧):",
+   "en": "The patient's responsibility for their own health (Article ⟦0⟧):",
+   "proveren": false
+  },
+  {
+   "sr": "Pacijent je dužan da pri ostvarivanju zdravstvene zaštite:",
+   "en": "When receiving healthcare, the patient is obliged to:",
+   "proveren": false
+  },
+  {
+   "sr": "aktivno učestvuje u zaštiti, očuvanju i unapređenju svog zdravlja;",
+   "en": "take an active part in protecting, preserving and improving their own health;",
+   "proveren": false
+  },
+  {
+   "sr": "u potpunosti i istinito informiše nadležnog zdravstvenog radnika, odnosno zdravstvenog saradnika o svom zdravstvenom stanju;",
+   "en": "inform the responsible healthcare worker or healthcare associate fully and truthfully about their state of health;",
+   "proveren": false
+  },
+  {
+   "sr": "pridržava se uputstava i preduzima mere propisane od strane nadležnog zdravstvenog radnika, odnosno zdravstvenog saradnika.",
+   "en": "follow the instructions and take the measures prescribed by the responsible healthcare worker or healthcare associate.",
+   "proveren": false
+  },
+  {
+   "sr": "Vodič za samokontrolu reumatoidnog artritisa (AGORA)",
+   "en": "Guide to self-management of rheumatoid arthritis (AGORA)",
+   "proveren": false
+  },
+  {
+   "sr": "UVOD",
+   "en": "INTRODUCTION",
+   "proveren": false
+  },
+  {
+   "sr": "POGLAVLJE ⟦0⟧ – ŠTA JE REUMATOIDNI ARTRITIS?",
+   "en": "CHAPTER ⟦0⟧ – WHAT IS RHEUMATOID ARTHRITIS?",
+   "proveren": false
+  },
+  {
+   "sr": "POGLAVLJE ⟦0⟧ – SIMPTOMI I POSTUPCI PRE DOBIJANJA KONAČNE DIJAGNOZE",
+   "en": "CHAPTER ⟦0⟧ – SYMPTOMS AND STEPS BEFORE A FINAL DIAGNOSIS",
+   "proveren": false
+  },
+  {
+   "sr": "POGLAVLJE ⟦0⟧ – MOGUĆI NAČINI LEČENJA",
+   "en": "CHAPTER ⟦0⟧ – POSSIBLE WAYS OF TREATMENT",
+   "proveren": false
+  },
+  {
+   "sr": "POGLAVLJE ⟦0⟧ – ŽIVOT SA REUMATOIDNIM ARTRITISOM",
+   "en": "CHAPTER ⟦0⟧ – LIVING WITH RHEUMATOID ARTHRITIS",
+   "proveren": false
+  },
+  {
+   "sr": "POGLAVLJE ⟦0⟧ – USPOSTAVITE DOBAR ODNOS/PARTNERSTVO SA VAŠIM TERAPEUTIMA",
+   "en": "CHAPTER ⟦0⟧ – ESTABLISH A GOOD RELATIONSHIP/PARTNERSHIP WITH YOUR THERAPISTS",
+   "proveren": false
+  },
+  {
+   "sr": "POGLAVLJE ⟦0⟧ – ODRŽAVANJE KOMUNIKACIJE SA DRUŠTVENIM OKRUŽENJEM",
+   "en": "CHAPTER ⟦0⟧ – MAINTAINING COMMUNICATION WITH YOUR SOCIAL ENVIRONMENT",
+   "proveren": false
+  },
+  {
+   "sr": "POGLAVLJE ⟦0⟧ – EVALUACIJA PROCESA SAMOKONTROLE",
+   "en": "CHAPTER ⟦0⟧ – EVALUATING THE SELF-MANAGEMENT PROCESS",
+   "proveren": false
+  },
+  {
+   "sr": "Pacijent: budite aktivni učesnik",
+   "en": "Patient: be an active participant",
+   "proveren": false
+  },
+  {
+   "sr": "Opšte polazište za dobru komunikaciju: lekari/zdravstveni profesionalci su samo ljudi, koji takođe mogu biti umorni, koje može boleti glava ili zub, koji su nekad suočeni sa birokratijom kao i pacijenti",
+   "en": "General starting point for good communication: doctors/healthcare professionals are only human; they too can be tired, can have a headache or toothache, and sometimes face bureaucracy just as patients do",
+   "proveren": false
+  },
+  {
+   "sr": "Dobra komunikacija zahteva:",
+   "en": "Good communication requires:",
+   "proveren": false
+  },
+  {
+   "sr": "Stvaranje dobrog odnosa/partnerstva sa Vašim doktorom",
+   "en": "Building a good relationship/partnership with your doctor",
+   "proveren": false
+  },
+  {
+   "sr": "Prihvatanje činjenice da je doktor stručan da odredi terapiju za Vašu bolest",
+   "en": "Accepting that the doctor is qualified to decide the therapy for your illness",
+   "proveren": false
+  },
+  {
+   "sr": "Zajedničko donošenje odluka",
+   "en": "Shared decision-making",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Pacijent: budite aktivni učesnik</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Patient: be an active participant</span>",
+   "proveren": false
+  },
+  {
+   "sr": "⟦0⟧. Priprema",
+   "en": "⟦0⟧. Preparation",
+   "proveren": false
+  },
+  {
+   "sr": "Postavite vaše realne ciljeve i prioritete",
+   "en": "Set your realistic goals and priorities",
+   "proveren": false
+  },
+  {
+   "sr": "Zapišite Vaše simptome i promene (nabolje/ lošije/ isto)",
+   "en": "Write down your symptoms and changes (better/worse/the same)",
+   "proveren": false
+  },
+  {
+   "sr": "Izvestite kratko i jasno o delovanju terapije, osećanjima i strahovima o kojima želite da govorite",
+   "en": "Report briefly and clearly on how the therapy is working, and on the feelings and fears you want to talk about",
+   "proveren": false
+  },
+  {
+   "sr": "Zapišite pitanja koja želite da postavite Vašem doktoru (⟦0⟧-⟦1⟧ glavna problema u tom trenutku)",
+   "en": "Write down the questions you want to ask your doctor (⟦0⟧-⟦1⟧ main problems at that moment)",
+   "proveren": false
+  },
+  {
+   "sr": "Obucite se prikladno, ali tako da se osećate udobno. Vodite računa o higijeni odeće i Vašoj ličnoj higijeni",
+   "en": "Dress appropriately, but so that you feel comfortable. Take care of the cleanliness of your clothes and your personal hygiene",
+   "proveren": false
+  },
+  {
+   "sr": "Razmislite o tome da li želite nekog, i koga, da povedete sa sobom ko Vam može pružiti podršku",
+   "en": "Think about whether you want to take someone with you, and who, to give you support",
+   "proveren": false
+  },
+  {
+   "sr": "Potrudite se da Vaši lični problemi koji nisu vezani za bolest ne utiču na komunikaciju za zdravstvenim profesionalcima",
+   "en": "Try to make sure that personal problems unrelated to your illness do not affect communication with healthcare professionals",
+   "proveren": false
+  },
+  {
+   "sr": "⟦0⟧. Postavite pitanja",
+   "en": "⟦0⟧. Ask questions",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte o Vašoj dijagnozi, testiranjima, terapijama, neželjenim dejstvima i načinima da pratite dejstva",
+   "en": "Ask about your diagnosis, tests, therapies, side effects and ways of monitoring their effects",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte ako nešto ne razumete",
+   "en": "Ask if you do not understand something",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte da Vam se pojasne nerazumljive reči i izrazi",
+   "en": "Ask for incomprehensible words and expressions to be explained",
+   "proveren": false
+  },
+  {
+   "sr": "Pažljivo slušajte odgovore doktora/zdravstvenog profesionalca",
+   "en": "Listen carefully to the answers of the doctor/healthcare professional",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte da dobijete duže vreme za razgovor kada Vam je to potrebno",
+   "en": "Ask for more time to talk when you need it",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte da dobijete uput za npr. psihoterapeuta, ortopeda, psihologa, nutricionistu ili drugog doktora specijalistu; pitajte da li treba da posetite fizioterapeuta",
+   "en": "Ask for a referral, for example to a psychotherapist, orthopaedist, psychologist, nutritionist or another specialist doctor; ask whether you should visit a physiotherapist",
+   "proveren": false
+  },
+  {
+   "sr": "⟦0⟧. Ponovite",
+   "en": "⟦0⟧. Repeat",
+   "proveren": false
+  },
+  {
+   "sr": "Ukratko ponovite ili zapišite ključne stavke razgovora sa doktorom (dijagnoza, prognoza, sledeći koraci i postupci u terapiji)",
+   "en": "Briefly repeat or write down the key points of the conversation with the doctor (diagnosis, prognosis, next steps and procedures in therapy)",
+   "proveren": false
+  },
+  {
+   "sr": "Instrukcije o terapiji možete da ponovite i sa farmaceutom ili medicinskom sestrom",
+   "en": "You can also go over the instructions about therapy with a pharmacist or nurse",
+   "proveren": false
+  },
+  {
+   "sr": "⟦0⟧. Budite aktivni učesnik",
+   "en": "⟦0⟧. Be an active participant",
+   "proveren": false
+  },
+  {
+   "sr": "Utvrdite koji su sledeći koraci koje treba da preduzmete",
+   "en": "Establish what the next steps are that you need to take",
+   "proveren": false
+  },
+  {
+   "sr": "Ako je potrebno zatražite da Vam zapišu uputstva, lekove",
+   "en": "If necessary, ask for the instructions and medicines to be written down for you",
+   "proveren": false
+  },
+  {
+   "sr": "Zatražite dodatnu podršku (pisane materijale organizacija / grupa za podršku pacijentima)",
+   "en": "Ask for additional support (written materials from organisations / patient support groups)",
+   "proveren": false
+  },
+  {
+   "sr": "Podignite propisane lekove",
+   "en": "Collect your prescribed medicines",
+   "proveren": false
+  },
+  {
+   "sr": "Redovno i na prepisani način uzimajte lekove; u slučaju da iz nekog razloga prekinete ili promenite uzimanje lekova, o tome obavestite lekara",
+   "en": "Take your medicines regularly and as prescribed; if for any reason you stop or change how you take your medicines, tell your doctor",
+   "proveren": false
+  },
+  {
+   "sr": "Učinite sve što možete, što je do Vas kako bi Vam se poboljšalo stanje (redovno primenjujte terapiju, vežbajte, sledite zdrave stilove života)",
+   "en": "Do everything you can, everything that is up to you, to improve your condition (follow your therapy regularly, exercise, follow healthy lifestyles)",
+   "proveren": false
+  },
+  {
+   "sr": "Dužnosti pacijenta prema drugima",
+   "en": "The patient's duties towards others",
+   "proveren": false
+  },
+  {
+   "sr": "Odgovornost pacijenta prema drugim korisnicima zdravstvenih usluga",
+   "en": "The patient's responsibility towards other users of health services",
+   "proveren": false
+  },
+  {
+   "sr": "Pacijent je dužan da poštuje prava drugih pacijenata, utvrđena ovim zakonom.",
+   "en": "The patient is obliged to respect the rights of other patients, as laid down in this law.",
+   "proveren": false
+  },
+  {
+   "sr": "Odgovornost pacijenta prema zdravstvenim radnicima, odnosno zdravstvenim saradnicima",
+   "en": "The patient's responsibility towards healthcare workers or healthcare associates",
+   "proveren": false
+  },
+  {
+   "sr": "Pacijent je dužan da se, u postupku ostvarivanja zdravstvene zaštite prema zdravstvenom radniku, odnosno zdravstvenom saradniku, odnosi sa poštovanjem i uvažavanjem.",
+   "en": "In the process of receiving healthcare, the patient is obliged to treat the healthcare worker or healthcare associate with respect and consideration.",
+   "proveren": false
+  },
+  {
+   "sr": "Zabranjeno je ometanje zdravstvenih radnika, odnosno zdravstvenih saradnika, prilikom pružanja zdravstvene zaštite.",
+   "en": "Obstructing healthcare workers or healthcare associates while they are providing healthcare is prohibited.",
+   "proveren": false
+  },
+  {
+   "sr": "Ako se pacijent ne pridržava dužnosti iz čl. ⟦0⟧ - ⟦1⟧. ovog zakona, nadležni zdravstveni radnik, odnosno zdravstveni saradnik, posle prethodnog upozorenja, može otkazati pružanje dalje zdravstvene zaštite pacijentu, izuzev hitne medicinske pomoći, o čemu je dužan da pismeno obavesti direktora zdravstvene ustanove, kao i da u medicinsku dokumentaciju pacijenta unese razloge za odbijanje pružanja zdravstvene zaštite.",
+   "en": "If a patient does not comply with the duties under Articles ⟦0⟧ – ⟦1⟧ of this law, the responsible healthcare worker or healthcare associate may, after a prior warning, refuse to provide further healthcare to the patient, except emergency medical care, and is obliged to notify the director of the healthcare institution of this in writing and to enter the reasons for refusing to provide healthcare in the patient's medical records.",
+   "proveren": false
+  },
+  {
+   "sr": "U slučaju iz stava ⟦0⟧. ovog člana, zdravstvena ustanova, privatna praksa, organizaciona jedinica visokoškolske ustanove zdravstvene struke koja obavlja zdravstvenu delatnost i druga pravna lica koja obavljaju određene poslove iz zdravstvene delatnosti, dužni su da pacijentu obezbede dalje pružanje odgovarajuće zdravstvene zaštite.",
+   "en": "In the case referred to in paragraph ⟦0⟧ of this article, the healthcare institution, private practice, organisational unit of a higher education institution in the health professions that carries out healthcare activity, and other legal entities that carry out certain tasks of healthcare activity, are obliged to ensure that the patient continues to receive appropriate healthcare.",
+   "proveren": false
+  },
+  {
+   "sr": "Pacijent je dužan da blagovremeno informiše nadležnu zdravstvenu ustanovu o otkazivanju termina za zakazane preglede i medicinske postupke, kao i o promeni adrese i telefonskog broja.",
+   "en": "The patient is obliged to inform the responsible healthcare institution in good time about the cancellation of appointments for scheduled examinations and medical procedures, and about any change of address and telephone number.",
+   "proveren": false
+  },
+  {
+   "sr": "Veština komuniciranja",
+   "en": "The skill of communicating",
+   "proveren": false
+  },
+  {
+   "sr": "Život ljudi se ne može zamisliti bez razgovora. Verbalno i neverbalno komuniciranje obogaćuje odnose među ljudima i oplemenjuje napore da se sporazumevanjem podstiče razumevanje, saosećanje i briga za druge.",
+   "en": "People's lives cannot be imagined without conversation. Verbal and non-verbal communication enriches relationships between people and ennobles the effort to encourage understanding, compassion and care for others through mutual understanding.",
+   "proveren": false
+  },
+  {
+   "sr": "Posebno važno je uvažavanje ličnosti sagovornika i njegovog mišljenja bez obzira na godine, nivo obrazovanja i druge razlike.",
+   "en": "Respect for the other person and their opinion is especially important, regardless of age, level of education and other differences.",
+   "proveren": false
+  },
+  {
+   "sr": "Šta je važno u komuniciranju",
+   "en": "What is important in communication",
+   "proveren": false
+  },
+  {
+   "sr": "Biti efikasan,",
+   "en": "Be effective,",
+   "proveren": false
+  },
+  {
+   "sr": "Prepoznati prepreke,",
+   "en": "Recognise obstacles,",
+   "proveren": false
+  },
+  {
+   "sr": "Biti jasan,",
+   "en": "Be clear,",
+   "proveren": false
+  },
+  {
+   "sr": "Izabrati metod,",
+   "en": "Choose a method,",
+   "proveren": false
+  },
+  {
+   "sr": "Briga o bolesniku, razumevanje i pažnja,",
+   "en": "Care for the patient, understanding and attention,",
+   "proveren": false
+  },
+  {
+   "sr": "Razumeti govor tela,",
+   "en": "Understand body language,",
+   "proveren": false
+  },
+  {
+   "sr": "Kako efikasno slušati?",
+   "en": "How to listen effectively?",
+   "proveren": false
+  },
+  {
+   "sr": "Kako postaviti pitanje?",
+   "en": "How to ask a question?",
+   "proveren": false
+  },
+  {
+   "sr": "Kako komunicirati sa teškim sagovornikom?",
+   "en": "How to communicate with a difficult interlocutor?",
+   "proveren": false
+  },
+  {
+   "sr": "Zdravstveni profesionalac: budite aktivni učesnik",
+   "en": "Healthcare professional: be an active participant",
+   "proveren": false
+  },
+  {
+   "sr": "Opšte polazište za dobru komunikaciju: Pacijenti su ljudi, a ne samo dijagnoze, pa je i pored profesionalnog potreban ljudski pristup",
+   "en": "General starting point for good communication: Patients are people, not just diagnoses, so alongside the professional approach a human approach is needed",
+   "proveren": false
+  },
+  {
+   "sr": "Stvaranje dobrog odnosa/partnerstva sa Vašim pacijentom",
+   "en": "Building a good relationship/partnership with your patient",
+   "proveren": false
+  },
+  {
+   "sr": "Prihvatanje činjenice da pacijent tačno zna kako nosi svoju bolest",
+   "en": "Accepting that the patient knows exactly how they carry their illness",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo deo<span class=\"⟦0⟧\">: Zdravstveni profesionalac: budite aktivni učesnik</span>",
+   "en": "Read the whole section<span class=\"⟦0⟧\">: Healthcare professional: be an active participant</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Postavite Vaše ciljeve i prioritete",
+   "en": "Set your goals and priorities",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte zdravstveni karton / izveštaj Vašeg pacijenta",
+   "en": "Read your patient's medical record / report",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte upitnike koje je pacijent popunio, ukoliko oni postoje",
+   "en": "Read the questionnaires the patient has filled in, if there are any",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte koji su simptomi, promene stanja, dejstva terapije",
+   "en": "Ask what the symptoms are, changes in condition, and the effects of therapy",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte pacijenta o njegovim životnim ciljevima",
+   "en": "Ask the patient about their life goals",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte pacijenta o zdravlju, mislima, osećanjima i strahovima",
+   "en": "Ask the patient about their health, thoughts, feelings and fears",
+   "proveren": false
+  },
+  {
+   "sr": "Pažljivo saslušajte odgovore pacijenta",
+   "en": "Listen carefully to the patient's answers",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte pacijenta da li razume Vaše preporuke",
+   "en": "Ask the patient whether they understand your recommendations",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte da li ima dodatnih pitanja",
+   "en": "Ask whether they have any additional questions",
+   "proveren": false
+  },
+  {
+   "sr": "Proverite kroz razgovor da li pacijent uzima redovno i pravilno prepisanu terapiju",
+   "en": "Check through conversation whether the patient is taking the prescribed therapy regularly and correctly",
+   "proveren": false
+  },
+  {
+   "sr": "Imajte na umu da psihički i socijalni status utiče na tok bolesti",
+   "en": "Keep in mind that psychological and social status affect the course of the illness",
+   "proveren": false
+  },
+  {
+   "sr": "Ponovite ono što je pacijent rekao i proverite da li ga dobro razumete",
+   "en": "Repeat what the patient has said and check that you have understood them correctly",
+   "proveren": false
+  },
+  {
+   "sr": "Ako je potrebno, ponovite odgovor koji je pacijent dao na Vaše pitanje kako biste se dobro razumeli",
+   "en": "If necessary, repeat the answer the patient gave to your question so that you understand each other well",
+   "proveren": false
+  },
+  {
+   "sr": "Ispričajte koji su, ili zapišite (ako je potrebno):",
+   "en": "Tell the patient, or write down (if necessary):",
+   "proveren": false
+  },
+  {
+   "sr": "Sledeći koraci;",
+   "en": "The next steps;",
+   "proveren": false
+  },
+  {
+   "sr": "Uputstva o korišćenju lekova;",
+   "en": "Instructions on using medicines;",
+   "proveren": false
+  },
+  {
+   "sr": "Preporuke za ponašanje kod kuće;",
+   "en": "Recommendations for behaviour at home;",
+   "proveren": false
+  },
+  {
+   "sr": "Napišite upute za druge doktore specijaliste (ortoped, terapeut radne/okupacione terapije, psiholog, nutricionista, itd.), ako smatrate da je potrebno.",
+   "en": "Write referrals for other specialist doctors (orthopaedist, occupational therapist, psychologist, nutritionist, etc.), if you think it is necessary.",
+   "proveren": false
+  },
+  {
+   "sr": "Podelite informativni materijal (letke o bolesti, vodiče za pacijenta, o udruženjima pacijenata)",
+   "en": "Hand out information material (leaflets about the illness, patient guides, about patient associations)",
+   "proveren": false
+  },
+  {
+   "sr": "Zaključak",
+   "en": "Conclusion",
+   "proveren": false
+  },
+  {
+   "sr": "Mnogi neuspesi i neočekivano loši rezultati nastaju zbog površnosti i grešaka u komuniciranju, odsustva empatskog stava i nepostojanja partnerskog odnosa.",
+   "en": "Many failures and unexpectedly poor results arise from superficiality and errors in communication, the absence of an empathic attitude and the lack of a partnership relationship.",
+   "proveren": false
+  },
+  {
+   "sr": "Veština komuniciranja nije genetski uslovljena, već se stiče kroz dugotrajan proces socijalizacije deteta i odrasle osobe.",
+   "en": "The skill of communicating is not genetically determined, but is acquired through the long process of socialisation of the child and the adult.",
+   "proveren": false
+  },
+  {
+   "sr": "Ukoliko se svakodnevno pridržavamo određenih pravila komunikacije sigurno ćemo postati vešti komunikatori.",
+   "en": "If we follow certain rules of communication every day, we will certainly become skilful communicators.",
+   "proveren": false
+  },
+  {
+   "sr": "Svako od nas, pacijent, lekar, ostali zdravstveni profesionalci treba da preuzme odgovornost za učinjeno/ neučinjeno i treba da gradimo mostove dobre komunikacije.",
+   "en": "Each of us, patient, doctor, other healthcare professionals, should take responsibility for what has been done or not done, and we should build bridges of good communication.",
+   "proveren": false
+  },
+  {
+   "sr": "Tekst predavanja prim. dr Mirjane Lapčević o komunikaciji lekara i bolesnika, sa kongresa UReS/ORS u Nišu ⟦0⟧.",
+   "en": "Text of the lecture by Primarius Dr Mirjana Lapčević on doctor–patient communication, from the UReS/ORS Congress in Niš ⟦0⟧.",
+   "proveren": false
+  }
+ ]
+}

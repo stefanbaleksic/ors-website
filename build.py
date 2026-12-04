@@ -45,7 +45,7 @@ CF_ANALITIKA_TOKEN = ""
 GA_ID = ""
 # Prijava za članstvo stiže u CMS (Prijave sa sajta) umesto da se priprema mejl. Pre uključivanja ispraviti
 # pasus o prijavi u Privatnosti (predlog teksta: CMS.md, „Prijave sa sajta“). Prazno = kao do sada (mejl).
-OBRASCI_URL = ""   # npr. "https://ors-cms.stefanbaleksic.com/api/plugins/ors-obrasci/prijava"
+OBRASCI_URL = "https://ors-cms.stefanbaleksic.com/api/plugins/ors-obrasci/prijava"   # prijave stižu u CMS (Prijave sa sajta); ako slanje ne uspe, obrazac pripremi mejl
 # Traka za pristanak se prikazuje kad postoji GA_ID; True je prikazuje i bez njega (za probni sajt).
 PRIKAZI_KOLACICE = True
 
@@ -416,12 +416,23 @@ CITAJ_DUGME = ('<button type="button" class="dugme dugme-obrub dugme-mali citaj-
                '<button type="button" class="dugme dugme-obrub dugme-mali citanje-dugme" data-citanje-dugme aria-pressed="false" hidden>Režim čitanja</button>'
                '<p id="citaj-napomena" class="citaj-napomena" role="status" hidden>Ovaj uređaj nema srpski, hrvatski ni bosanski glas, pa ne može da čita na srpskom. '
                'U podešavanjima telefona ili računara (Pristupačnost, Izgovor ili Glas) preuzmite srpski ili hrvatski glas, pa pokušajte ponovo.</p>')
+# Brošure i bolesti: dugme za štampu i čuvanje kao PDF (pregledač nudi „Sačuvaj kao PDF“), uz zaglavlje koje se vidi samo na papiru
+STAMPA_STRANICE = ("vodic-", "bolest-")
+def stampa_dugme(ime_fajla):
+    if not ime_fajla.startswith(STAMPA_STRANICE):
+        return ""
+    return ('<button type="button" class="dugme dugme-obrub dugme-mali stampa-dugme ne-stampaj" data-stampaj>Odštampajte ili sačuvajte PDF</button>'
+            '<div class="stampa-podnozje stampa-izvor"><p data-notr>%s/%s</p>'
+            '<p>Udruženje obolelih od reumatskih bolesti Srbije (ORS). Ovaj tekst služi za informisanje i ne zamenjuje savet vašeg lekara.</p></div>'
+            % (SAJT_URL.replace("https://", ""), ime_fajla))
+
+
 def citaj_dugme(ime_fajla, pismo, root):
     """Ako postoji snimak srpskim neuralnim glasom (alati/glas.py), dugme pušta njega umesto glasa sa uređaja."""
     mp3 = os.path.join(STATIC, "audio", ime_fajla[:-5] + ".mp3")
     if pismo != "en" and os.path.exists(mp3):
-        return CITAJ_DUGME.replace("data-citaj ", 'data-citaj data-audio="%sstatic/audio/%s.mp3" ' % (root, ime_fajla[:-5]), 1)
-    return CITAJ_DUGME
+        return CITAJ_DUGME.replace("data-citaj ", 'data-citaj data-audio="%sstatic/audio/%s.mp3" ' % (root, ime_fajla[:-5]), 1) + stampa_dugme(ime_fajla)
+    return CITAJ_DUGME + stampa_dugme(ime_fajla)
 
 
 LD_STRANE = {}   # ime stranice -> dodatni schema.org objekti (popunjavaju ih graditelji stranica)
@@ -1394,7 +1405,8 @@ def stranica_bolesti(b):
     telo = ""
     if b.get("ukratko3"):
         _par(*b["ukratko3"])
-        telo += '<section class="ukratko" aria-labelledby="ukratko-naslov"><h2 id="ukratko-naslov">Ukratko</h2><p>%s</p></section>' % b["ukratko3"][0]
+        telo += ('<section class="ukratko" aria-labelledby="ukratko-naslov"><h2 id="ukratko-naslov">Ukratko</h2><p>%s</p>'
+                 '<p class="lako-link"><a href="lako-za-citanje.html#bolest-%s">Pročitajte jednostavnije, kratkim rečenicama</a></p></section>') % (b["ukratko3"][0], b["slug"])
     if tekst and tekst.get("pregled"):
         telo += pregled_bolesti(tekst["pregled"], _izvori_slika_bolesti())
     for sid, nasl, sad in sekcije:
@@ -2914,7 +2926,7 @@ def napravi():
     if os.path.isdir(DIST):
         shutil.rmtree(DIST)
     os.makedirs(os.path.join(DIST, "cir"))
-    shutil.copytree(STATIC, os.path.join(DIST, "static"))
+    shutil.copytree(STATIC, os.path.join(DIST, "static"), ignore=shutil.ignore_patterns("ocr-zamene"))
     ctx = {"vesti": ucitaj("vesti.json"), "dogadjaji": ucitaj("dogadjaji.json"), "bolesti": ucitaj("bolesti.json"),
            "arhiva": ucitaj_clanke(), "fajlovi": ucitaj("fajlovi.json"), "lekovi": ucitaj("lekovi.json")}
     pripremi_statiku()
