@@ -38,9 +38,9 @@
 
 .jezik-lista li{ margin: 0; }
 
-.jezik-lista li::before{ display: none !important; }
+.jezik-lista li::before{ display: none; }
 
-.jezik-lista a{ display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 6px 12px; border-radius: var(--border-radius-medium); color: var(--fg-color-default) !important; text-decoration: none; font-weight: 500; }
+.jezik-lista a{ display: flex; align-items: center; gap: 10px; min-height: 40px; padding: 6px 12px; border-radius: var(--border-radius-medium); color: var(--fg-color-default); text-decoration: none; font-weight: 500; }
 
 .jezik-lista a:hover{ background: var(--bg-color-muted); }
 
@@ -50,7 +50,7 @@
 
 html[data-tema="tamna"] .jezik-lista{ background: var(--overlay-bg-color); color: var(--fg-color-default); border-color: var(--border-color-default); }
 
-html[data-tema="tamna"] .jezik-lista a{ color: var(--fg-color-default) !important; }
+html[data-tema="tamna"] .jezik-lista a{ color: var(--fg-color-default); }
 
 html[data-tema="tamna"] .jezik-lista a:hover{ background: var(--control-bg-color-hover); }
 

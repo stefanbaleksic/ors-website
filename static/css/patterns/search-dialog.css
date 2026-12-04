@@ -46,7 +46,7 @@ html[data-tema="tamna"] .pretraga select{
 
 #pocetna-rezultati li:last-child, .pretraga-rezultati li:last-child{ border-bottom: 0; }
 
-#pocetna-rezultati li::before, .pretraga-rezultati li::before{ display: none !important; }
+#pocetna-rezultati li::before, .pretraga-rezultati li::before{ display: none; }
 
 #pocetna-rezultati a, .pretraga-rezultati a{ display: grid; gap: 2px; padding: 12px 16px; text-decoration: none; color: var(--fg-color-default); }
 
@@ -66,7 +66,7 @@ html[data-tema="tamna"] .pretraga select{
 
 .pp-polje > svg{ width: 20px; height: 20px; flex: none; color: var(--fg-color-muted); }
 
-.pretraga-prozor .pp-polje input{ flex: 1; min-width: 0; min-height: 52px; border: 0 !important; box-shadow: none !important; outline: none !important; background: transparent !important; font-size: 1.15rem; padding: 0; color: var(--fg-color-default); }
+.pretraga-prozor .pp-polje input{ flex: 1; min-width: 0; min-height: 52px; border: 0; box-shadow: none; outline: none; background: transparent; font-size: 1.15rem; padding: 0; color: var(--fg-color-default); }
 
 .pretraga-prozor .pp-polje input::-webkit-search-cancel-button{ display: none; }
 
@@ -76,7 +76,7 @@ html[data-tema="tamna"] .pretraga select{
 
 .pp-rezultati li{ margin: 0; border-radius: 8px; }
 
-.pp-rezultati li::before{ display: none !important; }
+.pp-rezultati li::before{ display: none; }
 
 .pp-rezultati a{ display: grid; gap: 2px; padding: 10px 12px; text-decoration: none; color: var(--fg-color-default); border-radius: 8px; }
 
@@ -103,7 +103,7 @@ html[data-tema="tamna"] .pretraga select{
 
 .pretraga-svi{ margin: 0; }
 
-.strana-pretraga{ background: none !important; padding: 24px 0 32px; }
+.strana-pretraga{ background: none; padding: 24px 0 32px; }
 
 .strana-pretraga form{ margin: 0; }
 
@@ -140,7 +140,7 @@ html[data-tema="tamna"] .pretraga select{ background-image: url("data:image/svg+
 }
 
 /* Svi dokumenti: kartice iste visine, naslov najviše u dva reda, široka pretraga */
-.pretraga.pretraga-fajlovi{ grid-template-columns: 1fr !important; }
+.pretraga.pretraga-fajlovi{ grid-template-columns: 1fr; }
 
 .pretraga-fajlovi input{ max-width: none; width: 100%; }
 

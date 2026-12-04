@@ -145,7 +145,7 @@ dl.recnik dd{ margin: 0; }
 
 .tekst ul.saveti-mreza > li ul{ margin: 8px 0 0; padding-left: 1.2em; list-style: disc; }
 
-.tekst ul.saveti-mreza > li::before{ display: none !important; content: none !important; }
+.tekst ul.saveti-mreza > li::before{ display: none; content: none; }
 
 .tekst ul.saveti-mreza > li{ padding-left: 0; }
 
@@ -159,7 +159,7 @@ dl.recnik dd{ margin: 0; }
 
 .tekst .ishrana-pregled ul{ padding-left: 0; margin-left: 0; }
 
-.tekst .ishrana-pregled ul, .tekst ul.superhrana-izbor{ padding-left: 0 !important; margin-left: 0 !important; }
+.tekst .ishrana-pregled ul, .tekst ul.superhrana-izbor{ padding-left: 0; margin-left: 0; }
 
 .tekst .ishrana-pregled li, .tekst ul.superhrana-izbor li{ padding-left: 0 !important; }
 
@@ -174,22 +174,22 @@ dl.recnik dd{ margin: 0; }
 
 .tekst dl.mitovi dd{ margin: 0 0 8px; padding: 0 0 12px 14px; border-left: 3px solid var(--brand-color-secondary); border-bottom: 1px solid var(--border-color-default); }
 
-.tekst .mk-naslov{ margin: 0 !important; font-size: 1rem; line-height: 1.35; font-weight: 600; }
+.tekst .mk-naslov{ margin: 0; font-size: 1rem; line-height: 1.35; font-weight: 600; }
 
-.tekst .mk-opis{ margin: 0 !important; color: var(--fg-color-muted); font-size: .9375rem; line-height: 1.5; }
+.tekst .mk-opis{ margin: 0; color: var(--fg-color-muted); font-size: .9375rem; line-height: 1.5; }
 
 /* Originalne ilustracije ORS na stranicama bolesti (natpisi u HTML-u) */
 .tekst .ilustracija{ margin: 16px 0 24px; padding: 16px; background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); }
 
-.tekst .ilustracija .il-naslov{ margin: 10px 0 4px !important; font-weight: 700; font-size: 1rem; }
+.tekst .ilustracija .il-naslov{ margin: 10px 0 4px; font-weight: 700; font-size: 1rem; }
 
-.tekst .ilustracija .il-opis{ margin: 0 !important; font-size: .9375rem; line-height: 1.5; color: var(--fg-color-muted); }
+.tekst .ilustracija .il-opis{ margin: 0; font-size: .9375rem; line-height: 1.5; color: var(--fg-color-muted); }
 
-.tekst .ilustracija .il-stavke{ margin: 0 !important; padding: 0 !important; list-style: none !important; counter-reset: il; display: grid; gap: 10px; }
+.tekst .ilustracija .il-stavke{ margin: 0; padding: 0; list-style: none; counter-reset: il; display: grid; gap: 10px; }
 
-.tekst .ilustracija .il-stavke li{ counter-increment: il; position: relative; margin: 0 !important; padding: 2px 0 0 38px !important; font-size: .9375rem; line-height: 1.5; }
+.tekst .ilustracija .il-stavke li{ counter-increment: il; position: relative; margin: 0; padding: 2px 0 0 38px; font-size: .9375rem; line-height: 1.5; }
 
-.tekst .ilustracija .il-stavke li::before{ content: counter(il); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--brand-color-primary-emphasis); color: var(--fg-color-white); font-weight: 700; font-size: .875rem; display: flex !important; align-items: center; justify-content: center; }
+.tekst .ilustracija .il-stavke li::before{ content: counter(il); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--brand-color-primary-emphasis); color: var(--fg-color-white); font-weight: 700; font-size: .875rem; display: flex; align-items: center; justify-content: center; }
 
 .tekst .ilustracija .il-stavke li.il-rezeda::before{ background: var(--illustration-secondary-color); }
 

@@ -93,7 +93,7 @@ main p a, main li a, main dd a, main td a{ text-decoration-line: underline; }
 }
 
 /* Bez squircle uglova: Primer koristi obična zaobljenja (6 px kontrole, 12 px površine) */
-*{ corner-shape: round !important; }
+*{ corner-shape: round; }
 
 code{ font: var(--font-code-inline); background: var(--bg-color-neutral-muted); border-radius: var(--border-radius-medium); padding: .1em .35em; }
 

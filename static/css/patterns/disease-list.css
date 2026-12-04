@@ -40,7 +40,7 @@ html[data-tema="tamna"] .bolesti-lista svg{ filter: brightness(.88) saturate(.9)
 
 .bolesti-cipovi li{ margin: 0; }
 
-.bolesti-cipovi li::before{ display: none !important; }
+.bolesti-cipovi li::before{ display: none; }
 
 .bolesti-cipovi a{ display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 4px 14px 4px 6px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); background: var(--bg-color-default); color: var(--fg-color-default); text-decoration: none; font-weight: 600; font-size: .95rem; }
 
@@ -55,7 +55,7 @@ html[data-tema="tamna"] .bolesti-lista svg{ filter: brightness(.88) saturate(.9)
 
 .lekovi-mreza li{ margin: 0; }
 
-.lekovi-mreza li::before{ display: none !important; }
+.lekovi-mreza li::before{ display: none; }
 
 .lekovi-mreza a{ display: grid; gap: 2px; height: 100%; padding: 14px 16px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); text-decoration: none; color: var(--fg-color-default); }
 
@@ -68,7 +68,7 @@ html[data-tema="tamna"] .bolesti-lista svg{ filter: brightness(.88) saturate(.9)
 .lekovi-mreza .grupa, .lekovi-mreza .nacin{ font-size: .86rem; color: var(--fg-color-muted); }
 
 .lekovi-mreza a, .bolesti-cipovi a, .bolesti-lista a{
-  border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
+  border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: none; background-color: var(--bg-color-default);
 }
 
-.lekovi-mreza a:hover, .bolesti-cipovi a:hover, .bolesti-lista a:hover{ border-color: var(--border-color-emphasis) !important; transform: none !important; }
+.lekovi-mreza a:hover, .bolesti-cipovi a:hover, .bolesti-lista a:hover{ border-color: var(--border-color-emphasis); transform: none; }

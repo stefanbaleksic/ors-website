@@ -32,7 +32,7 @@ p.uvod, .uvod{ color: var(--fg-color-muted); font-size: 1.125rem; }
 /* Zaglavlje stranice: bez dekorativnih krugova, Primer PageHeader */
 .stranica-zaglavlje{ background: var(--bg-color-default); border-bottom: 1px solid var(--border-color-default); }
 
-.stranica-zaglavlje::before, .stranica-zaglavlje::after{ display: none !important; }
+.stranica-zaglavlje::before, .stranica-zaglavlje::after{ display: none; }
 
 /* Mobilna aplikacija (landing) */
 .stranica-zaglavlje.samo-mrvice{padding-bottom:0;border-bottom:0}

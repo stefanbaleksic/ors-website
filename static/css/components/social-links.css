@@ -3,7 +3,7 @@
 
 .mreze li{ margin: 0; }
 
-.mreze li::before{ display: none !important; }
+.mreze li::before{ display: none; }
 
 .mreze a{ display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px 6px 10px; border-radius: var(--border-radius-medium); text-decoration: none; font-weight: 600; }
 

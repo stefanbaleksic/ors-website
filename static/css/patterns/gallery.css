@@ -13,7 +13,7 @@
 
 .galerija-mreza li{ margin: 0; }
 
-.galerija-mreza li::before{ display: none !important; }
+.galerija-mreza li::before{ display: none; }
 
 .galerija-mreza a{ display: block; border-radius: var(--border-radius-medium); overflow: hidden; border: 1px solid var(--border-color-default); background: var(--bg-color-default); }
 
@@ -56,7 +56,7 @@
 
 .gal-niz > li{ flex: 0 0 clamp(270px, 36vw, 440px); margin: 0; scroll-snap-align: start; }
 
-.gal-niz > li::before{ display: none !important; }
+.gal-niz > li::before{ display: none; }
 
 .gal-kartica{ display: grid; gap: 8px; text-decoration: none; color: var(--fg-color-default); }
 
@@ -84,7 +84,7 @@
 
 .gal-mozaik li{ margin: 0 0 20px; break-inside: avoid; }
 
-.gal-mozaik li::before{ display: none !important; }
+.gal-mozaik li::before{ display: none; }
 
 .gal-mozaik img{ display: block; width: 100%; height: auto; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
 

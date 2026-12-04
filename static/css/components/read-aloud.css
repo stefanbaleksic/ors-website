@@ -28,9 +28,9 @@
 
 .citaj-brzina button[aria-pressed="true"]{ background: var(--bg-color-default); border-color: var(--border-color-default); box-shadow: var(--shadow-resting-small); font-weight: var(--font-weight-semibold); }
 
-.citam-naglas{ background: var(--read-aloud-bg-color) !important; color: var(--read-aloud-fg-color) !important; box-shadow: 0 0 0 4px var(--read-aloud-bg-color); border-radius: 2px; scroll-margin: 120px; }
+.citam-naglas{ background: var(--read-aloud-bg-color); color: var(--read-aloud-fg-color); box-shadow: 0 0 0 4px var(--read-aloud-bg-color); border-radius: 2px; scroll-margin: 120px; }
 
-html[data-tema="tamna"] .citam-naglas{ background: var(--read-aloud-bg-color) !important; color: var(--read-aloud-fg-color) !important; box-shadow: 0 0 0 4px var(--read-aloud-bg-color); }
+html[data-tema="tamna"] .citam-naglas{ background: var(--read-aloud-bg-color); color: var(--read-aloud-fg-color); box-shadow: 0 0 0 4px var(--read-aloud-bg-color); }
 
 @media (forced-colors: active) {
   .citam-naglas{ outline: 3px solid Highlight; }

@@ -46,9 +46,9 @@
 }
 
 .iznos, .uplatnica{
-  border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
+  border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: none; background-color: var(--bg-color-default);
 }
 
-.uplatnica{ border-style: solid !important; }
+.uplatnica{ border-style: solid; }
 
-.iznos:has(input:checked){ border-color: var(--brand-color-primary) !important; box-shadow: inset 0 0 0 1px var(--brand-color-primary) !important; background: var(--brand-color-primary-muted); }
+.iznos:has(input:checked){ border-color: var(--brand-color-primary); box-shadow: inset 0 0 0 1px var(--brand-color-primary); background: var(--brand-color-primary-muted); }

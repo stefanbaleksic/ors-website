@@ -43,7 +43,7 @@
 
 .superhrana-izbor a:hover{ border-color: var(--border-color-emphasis); text-decoration: underline; }
 
-.ishrana-pregled li::before, .superhrana-izbor li::before{ display: none !important; content: none !important; }
+.ishrana-pregled li::before, .superhrana-izbor li::before{ display: none; content: none; }
 
 .ishrana-pregled li, .superhrana-izbor li{ padding-left: 0; }
 

@@ -59,7 +59,7 @@
 
 .podnozje .mreze{ margin-top: 8px; }
 
-.podnozje .mreze svg{ width: 20px !important; height: 20px !important; }
+.podnozje .mreze svg{ width: 20px; height: 20px; }
 
 .podnozje .mreze a{ font-size: .95rem; }
 

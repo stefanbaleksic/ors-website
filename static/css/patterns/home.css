@@ -77,7 +77,7 @@
 
 .mediji li{ margin: 0; }
 
-.mediji li::before{ display: none !important; }
+.mediji li::before{ display: none; }
 
 .mediji a{ display: grid; gap: 4px; padding: 16px 18px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--pozadina, var(--bg-color-default)); text-decoration: none; color: var(--fg-color-default); height: 100%; }
 
@@ -110,10 +110,10 @@
 .pocetna-pretraga label{ font: var(--font-body-medium); font-weight: var(--font-weight-semibold); }
 
 .ulaz{
-  border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
+  border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: none; background-color: var(--bg-color-default);
 }
 
-.ulaz:hover{ border-color: var(--border-color-emphasis) !important; transform: none !important; }
+.ulaz:hover{ border-color: var(--border-color-emphasis); transform: none; }
 
 .pocetna-pretraga{ background: var(--bg-color-muted); }
 
@@ -183,6 +183,6 @@
 .preporuka-telo .dugme{ align-self: flex-start; }
 
 /* Pretraga na početnoj: isti razmak ispod kao iznad */
-.pocetna-pretraga{ padding-bottom: 32px !important; }
+.pocetna-pretraga{ padding-bottom: 32px; }
 
 .pocetna-pretraga .pomoc{ margin-bottom: 0; }

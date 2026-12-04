@@ -40,7 +40,7 @@
 
 .arhiva-lista .vk-telo > p{ margin: 0; color: var(--fg-color-muted); font-size: .93rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
-.arhiva-siroka{ grid-template-columns: 1fr !important; }
+.arhiva-siroka{ grid-template-columns: 1fr; }
 
 .arhiva-raspored .teme-sve{ margin-bottom: 32px; padding: 20px; background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); }
 
@@ -56,4 +56,4 @@
 
 .arhiva-lista.filtrirano + .prikazi-jos{ display: none; }
 
-.arhiva-godina > .arhiva-lista{ padding: 18px 16px !important; }
+.arhiva-godina > .arhiva-lista{ padding: 18px 16px; }

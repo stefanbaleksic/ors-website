@@ -2,4 +2,4 @@
 
 .skip:focus{ left: 8px; top: 8px; color: var(--fg-color-white); }
 
-.vidljivo-samo-citacu{ position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.vidljivo-samo-citacu{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

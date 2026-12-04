@@ -104,5 +104,5 @@
 .zajednica-foto figcaption{ font-size: .9rem; margin-top: 8px; }
 
 .kontakt-kartica, .osoba{
-  border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
+  border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: none; background-color: var(--bg-color-default);
 }
