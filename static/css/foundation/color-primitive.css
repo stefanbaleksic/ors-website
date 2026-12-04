@@ -2,6 +2,9 @@
    Skala ide od 0 (najsvetlija) ka većem broju (tamnija); -aNN je ista boja sa NN% providnosti.
    pink-* i teal-* su brend boje sa logotipa (roze #B8188A = pink-5, rezeda #3AB89A = teal-5); ostale su iz GitHub Primer-a. */
 :root {
+  --color-black-a35: #00000059;
+  --color-black-a40: #00000066;
+
   --color-blue-0: #409eff;
   --color-blue-1: #0349b4;
 
@@ -22,42 +25,35 @@
   --color-gray-9: #454c54;
   --color-gray-9-a50: #454c5480;
   --color-gray-10: #25292e;
-  --color-gray-10-a4: #25292e0a;
   --color-gray-10-a12: #25292e1f;
   --color-gray-10-a24: #25292e3d;
+  --color-gray-10-a4: #25292e0a;
   --color-gray-11: #1f2328;
   --color-gray-11-a4: #1f23280a;
   --color-gray-11-a6: #1f23280f;
   --color-gray-12: #010409;
   --color-gray-12-a4: #0104090a;
   --color-gray-12-a6: #0104090f;
-  --color-black-a35: #00000059;
-  --color-black-a40: #00000066;
 
   --color-green-0: #dafbe1;
   --color-green-1: #d2fedb;
-  --color-green-2: #4ae168;
+  --color-green-2: #0ac740;
+  --color-green-2-a15: #0ac74026;
+  --color-green-3: #26a148;
   --color-green-3-a40: #4ac26b66;
-  --color-green-4: #0ac740;
-  --color-green-4-a15: #0ac74026;
+  --color-green-4: #238636;
+  --color-green-5: #1f883d;
   --color-green-5-a15: #2ea04326;
   --color-green-5-a40: #2ea04366;
-  --color-green-6: #26a148;
-  --color-green-7: #238636;
-  --color-green-8: #1f883d;
-  --color-green-9: #109135;
-  --color-green-10: #08792b;
-  --color-green-11: #0f5a47;
-  --color-green-12: #006222;
-  --color-green-13: #055d20;
-  --color-green-14: #03501b;
-  --color-green-15: #013d14;
+  --color-green-6: #0f5a47;
+  --color-green-7: #006222;
+  --color-green-8: #055d20;
 
   --color-orange-0: #f2c27a;
   --color-orange-1: #edaa27;
   --color-orange-1-a15: #edaa2726;
-  --color-orange-2: #c98b2a;
-  --color-orange-3: #e09b13;
+  --color-orange-2: #e09b13;
+  --color-orange-3: #c98b2a;
   --color-orange-4: #9e6a03;
   --color-orange-5: #744500;
   --color-orange-6: #603700;
@@ -100,19 +96,19 @@
   --color-red-0: #fff0ee;
   --color-red-1: #ffebe9;
   --color-red-2: #ff9492;
+  --color-red-3: #ff8080;
+  --color-red-3-a10: #ff80801a;
   --color-red-3-a40: #ff818266;
-  --color-red-4: #ff8080;
-  --color-red-4-a10: #ff80801a;
-  --color-red-5: #ff6a69;
-  --color-red-6: #ee5a5d;
-  --color-red-7: #f85149;
-  --color-red-7-a10: #f851491a;
-  --color-red-7-a40: #f8514966;
-  --color-red-8: #da3633;
-  --color-red-9: #d1242f;
-  --color-red-10: #cf222e;
-  --color-red-11: #a0111f;
-  --color-red-12: #86061d;
+  --color-red-4: #ff6a69;
+  --color-red-5: #ee5a5d;
+  --color-red-6: #f85149;
+  --color-red-6-a10: #f851491a;
+  --color-red-6-a40: #f8514966;
+  --color-red-7: #da3633;
+  --color-red-8: #d1242f;
+  --color-red-9: #cf222e;
+  --color-red-10: #a0111f;
+  --color-red-11: #86061d;
 
   --color-teal-0: #E5F6F0;
   --color-teal-2: #9BEBD3;
@@ -124,11 +120,11 @@
   --color-yellow-0: #fff8c5;
   --color-yellow-1: #fcf7be;
   --color-yellow-2: #f0b72f;
+  --color-yellow-3: #d29922;
   --color-yellow-3-a40: #d4a72c66;
-  --color-yellow-4: #d29922;
+  --color-yellow-4: #b58407;
+  --color-yellow-5: #9a6700;
   --color-yellow-5-a15: #bb800926;
   --color-yellow-5-a40: #bb800966;
-  --color-yellow-6: #b58407;
-  --color-yellow-7: #9a6700;
-  --color-yellow-8: #33270f;
+  --color-yellow-6: #33270f;
 }

@@ -1,40 +1,40 @@
 .pismo a{ white-space: nowrap;
-  font: inherit; color: var(--fg-color-white); background: transparent; border: 1.5px solid rgba(255,255,255,.35);
+  font: inherit; color: var(--fg-color-white); background: transparent; border: 1.5px solid var(--border-color-on-emphasis);
   border-radius: var(--border-radius-medium); padding: 6px 14px; min-height: 36px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center;
 }
 
-.pismo a[aria-current="true"]{ background: var(--fg-color-white); color: #2B2330; border-color: var(--fg-color-white); }
+.pismo a[aria-current="true"]{ background: var(--fg-color-white); color: var(--fg-color-ink); border-color: var(--fg-color-white); }
 
 .pismo{ display: inline-flex; gap: 6px; }
 
-.pismo{ gap: 2px; padding: 3px; border: 1px solid rgba(255,255,255,.2); border-radius: var(--border-radius-medium); background: rgba(255,255,255,.06); }
+.pismo{ gap: 2px; padding: 3px; border: 1px solid var(--border-color-on-emphasis-muted); border-radius: var(--border-radius-medium); background: var(--bg-color-on-emphasis); }
 
-.pismo a{ border: 0; border-radius: var(--border-radius-medium); padding: 3px 12px; min-height: 28px; color: rgba(255,255,255,.82); font-weight: 500; transition: background .15s, color .15s; }
+.pismo a{ border: 0; border-radius: var(--border-radius-medium); padding: 3px 12px; min-height: 28px; color: var(--fg-color-on-emphasis-muted); font-weight: 500; transition: background .15s, color .15s; }
 
-.pismo a:hover{ background: rgba(255,255,255,.12); color: var(--fg-color-white); }
+.pismo a:hover{ background: var(--bg-color-on-emphasis-hover); color: var(--fg-color-white); }
 
-.pismo a[aria-current="true"]{ background: var(--fg-color-white); color: #2B2330; font-weight: 600; }
+.pismo a[aria-current="true"]{ background: var(--fg-color-white); color: var(--fg-color-ink); font-weight: 600; }
 
 .pismo a:focus-visible{ outline: 2px solid var(--fg-color-white); outline-offset: 2px; }
 
 /* Jezik: padajući meni sa zastavicom (zamenjuje segmentiranu kontrolu .pismo) */
 .jezik{ position: relative; }
 
-.jezik > summary{ list-style: none; display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 4px 12px 4px 10px; border: 1px solid rgba(255,255,255,.3); border-radius: var(--border-radius-medium); background: rgba(255,255,255,.06); color: var(--fg-color-white); font-weight: 600; cursor: pointer; white-space: nowrap; }
+.jezik > summary{ list-style: none; display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 4px 12px 4px 10px; border: 1px solid var(--border-color-on-emphasis-soft); border-radius: var(--border-radius-medium); background: var(--bg-color-on-emphasis); color: var(--fg-color-white); font-weight: 600; cursor: pointer; white-space: nowrap; }
 
 .jezik > summary::-webkit-details-marker{ display: none; }
 
-.jezik > summary:hover{ background: rgba(255,255,255,.12); }
+.jezik > summary:hover{ background: var(--bg-color-on-emphasis-hover); }
 
 .jezik > summary:focus-visible{ outline: 2px solid var(--fg-color-white); outline-offset: 2px; }
 
-.jezik .zastavica{ display: block; width: 20px; height: 15px; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.18); flex: none; }
+.jezik .zastavica{ display: block; width: 20px; height: 15px; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px var(--flag-shadow-color); flex: none; }
 
 .jezik-strelica{ margin-left: 2px; width: 16px; height: 16px; transition: transform .15s; flex: none; }
 
 .jezik[open] .jezik-strelica{ transform: rotate(180deg); }
 
-.jezik-lista{ position: absolute; right: 0; top: calc(100% + 6px); z-index: 60; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: var(--fg-color-white); color: var(--fg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); box-shadow: 0 8px 24px rgba(31,35,40,.18); }
+.jezik-lista{ position: absolute; right: 0; top: calc(100% + 6px); z-index: 60; min-width: 220px; margin: 0; padding: 6px; list-style: none; background: var(--fg-color-white); color: var(--fg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); box-shadow: 0 8px 24px var(--document-cover-shadow-color); }
 
 .jezik-lista li{ margin: 0; }
 
@@ -46,14 +46,14 @@
 
 .jezik-lista a:focus-visible{ outline: 2px solid var(--brand-color-primary-emphasis); outline-offset: -2px; }
 
-.jezik-lista a[aria-current="true"]{ font-weight: 700; background: #fbeaf5; }
+.jezik-lista a[aria-current="true"]{ font-weight: 700; background: var(--document-placeholder-bg-color); }
 
-html[data-tema="tamna"] .jezik-lista{ background: #1c2128; color: #e6edf3; border-color: #3d444d; }
+html[data-tema="tamna"] .jezik-lista{ background: var(--overlay-bg-color); color: var(--fg-color-default); border-color: var(--border-color-default); }
 
-html[data-tema="tamna"] .jezik-lista a{ color: #e6edf3 !important; }
+html[data-tema="tamna"] .jezik-lista a{ color: var(--fg-color-default) !important; }
 
-html[data-tema="tamna"] .jezik-lista a:hover{ background: #262c36; }
+html[data-tema="tamna"] .jezik-lista a:hover{ background: var(--control-bg-color-hover); }
 
-html[data-tema="tamna"] .jezik-lista a[aria-current="true"]{ background: #3a1f33; }
+html[data-tema="tamna"] .jezik-lista a[aria-current="true"]{ background: var(--document-placeholder-bg-color); }
 
 .jezik-lista{ z-index: 1000; }

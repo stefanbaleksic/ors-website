@@ -1,6 +1,6 @@
 .vest-kartica{ display: flex; flex-direction: column; background: var(--bg-color-default); border: 1.5px solid var(--border-color-default); border-radius: var(--border-radius-medium); overflow: hidden; transition: box-shadow .2s, border-color .2s; }
 
-.vest-kartica:hover{ border-color: var(--brand-color-primary-muted); box-shadow: 0 10px 24px -16px rgba(120,20,90,.4); }
+.vest-kartica:hover{ border-color: var(--brand-color-primary-muted); box-shadow: 0 10px 24px -16px var(--news-card-shadow-color-hover); }
 
 .vk-slika{ display: block; aspect-ratio: 16 / 10; background: var(--brand-color-primary-muted); overflow: hidden; }
 

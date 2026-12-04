@@ -8,18 +8,18 @@
   --bg-color-muted: var(--color-gray-1);
   --bg-color-neutral-muted: var(--color-gray-7-a12);
   --bg-color-notice: var(--color-yellow-0);
-  --bg-color-success-emphasis: var(--color-green-8);
+  --bg-color-success-emphasis: var(--color-green-5);
   --bg-color-success-muted: var(--color-green-0);
   --bg-color-warning-muted: var(--color-yellow-0);
   --border-color-accent-emphasis: var(--color-pink-7);
-  --border-color-attention-emphasis: var(--color-yellow-7);
+  --border-color-attention-emphasis: var(--color-yellow-5);
   --border-color-attention-muted: var(--color-yellow-3-a40);
-  --border-color-danger-emphasis: var(--color-red-10);
+  --border-color-danger-emphasis: var(--color-red-9);
   --border-color-danger-muted: var(--color-red-3-a40);
   --border-color-default: var(--color-gray-6);
   --border-color-emphasis: var(--color-gray-7);
   --border-color-muted: var(--color-gray-6-a70);
-  --border-color-notice: var(--color-yellow-7);
+  --border-color-notice: var(--color-yellow-5);
   --border-color-success-muted: var(--color-green-3-a40);
   --brand-color-primary: var(--color-pink-5);
   /* -emphasis: iste u svim temama, za površine sa belim tekstom (dugmad, kockice, kartice) */
@@ -49,12 +49,12 @@
   --control-track-bg-color-rest: var(--color-gray-3);
   --control-transparent-bg-color-hover: var(--color-gray-7-a10);
   --fg-color-accent: var(--color-pink-7);
-  --fg-color-attention: var(--color-yellow-7);
-  --fg-color-danger: var(--color-red-9);
+  --fg-color-attention: var(--color-yellow-5);
+  --fg-color-danger: var(--color-red-8);
   --fg-color-default: var(--color-gray-11);
   --fg-color-muted: var(--color-gray-8);
   --fg-color-on-emphasis: var(--color-gray-0);
-  --fg-color-warning: var(--color-yellow-7);
+  --fg-color-warning: var(--color-yellow-5);
   --fg-color-white: var(--color-gray-0);
   --focus-outline-color: var(--color-pink-7);
   --overlay-bg-color: var(--color-gray-0);

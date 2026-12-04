@@ -2,7 +2,7 @@
 html:not(.rezim-citanja) .izlaz-citanja{ display: none !important; }
 
 html.rezim-citanja .izlaz-citanja{ display: inline-flex; align-items: center; min-height: 36px; padding: 4px 12px; font: inherit; font-weight: 600; cursor: pointer;
-  color: #2B2330; background: var(--fg-color-white); border: 1px solid var(--fg-color-white); border-radius: var(--border-radius-medium); white-space: nowrap; }
+  color: var(--fg-color-ink); background: var(--fg-color-white); border: 1px solid var(--fg-color-white); border-radius: var(--border-radius-medium); white-space: nowrap; }
 
 html.rezim-citanja .izlaz-citanja:focus-visible{ outline: 2px solid var(--fg-color-white); outline-offset: 2px; }
 

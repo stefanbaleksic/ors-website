@@ -2,11 +2,11 @@
 
 .yt-plejeri.vise{ max-width: none; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 
-.yt-plejer{ position: relative; aspect-ratio: 16 / 9; width: 100%; border-radius: var(--border-radius-medium); overflow: hidden; background: #000; }
+.yt-plejer{ position: relative; aspect-ratio: 16 / 9; width: 100%; border-radius: var(--border-radius-medium); overflow: hidden; background: var(--video-bg-color); }
 
-.yt-fasada{ position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: var(--fg-color-white); text-decoration: none; background: radial-gradient(circle at 30% 30%, #2A8A72, #14463B 70%); font-weight: 700; }
+.yt-fasada{ position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: var(--fg-color-white); text-decoration: none; background: radial-gradient(circle at 30% 30%, var(--video-cover-bg-color-start), var(--video-cover-bg-color-end) 70%); font-weight: 700; }
 
-.yt-fasada:hover, .yt-fasada:focus-visible{ color: var(--fg-color-white); background: radial-gradient(circle at 30% 30%, #31A086, #17534A 70%); }
+.yt-fasada:hover, .yt-fasada:focus-visible{ color: var(--fg-color-white); background: radial-gradient(circle at 30% 30%, var(--video-cover-bg-color-start-hover), var(--video-cover-bg-color-end-hover) 70%); }
 
 .yt-dugme{ width: 68px; height: 48px; border-radius: 14px; background: var(--brand-color-primary-emphasis); position: relative; transition: transform .15s ease; }
 

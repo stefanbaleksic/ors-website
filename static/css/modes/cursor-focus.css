@@ -7,4 +7,4 @@ html.veliki-kursor :is(input:not([type="checkbox"]):not([type="radio"]), textare
 
 html.veliki-kursor :focus-visible{ outline: 4px solid var(--focus-outline-color) !important; outline-offset: 3px !important; box-shadow: 0 0 0 9px var(--bg-color-default) !important; }
 
-html.veliki-kursor .topbar :focus-visible{ outline-color: var(--fg-color-white) !important; box-shadow: 0 0 0 9px #2B2330 !important; }
+html.veliki-kursor .topbar :focus-visible{ outline-color: var(--fg-color-white) !important; box-shadow: 0 0 0 9px var(--fg-color-ink) !important; }

@@ -191,6 +191,6 @@ dl.recnik dd{ margin: 0; }
 
 .tekst .ilustracija .il-stavke li::before{ content: counter(il); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--brand-color-primary-emphasis); color: var(--fg-color-white); font-weight: 700; font-size: .875rem; display: flex !important; align-items: center; justify-content: center; }
 
-.tekst .ilustracija .il-stavke li.il-rezeda::before{ background: #1F7A63; }
+.tekst .ilustracija .il-stavke li.il-rezeda::before{ background: var(--illustration-secondary-color); }
 
 .tekst .ilustracija figcaption{ margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border-color-default); font-size: .875rem; color: var(--fg-color-muted); }

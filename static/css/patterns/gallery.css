@@ -25,7 +25,7 @@
 
 .galerija-prozor{ border: 0; padding: 16px; border-radius: var(--border-radius-medium); background: var(--bg-color-default); color: var(--fg-color-default); max-width: min(1100px, 96vw); width: 100%; max-height: 94vh; }
 
-.galerija-prozor::backdrop{ background: rgba(0, 0, 0, .8); }
+.galerija-prozor::backdrop{ background: var(--backdrop-color-strong); }
 
 .galerija-prozor figure{ margin: 0; }
 

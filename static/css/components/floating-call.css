@@ -1,6 +1,6 @@
 .poziv-helper{ display: none; }
 
 @media (max-width: 719px) {
-  .poziv-helper{ position: fixed; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 70; width: 56px; height: 56px; border-radius: 50%; corner-shape: round; display: grid; place-items: center; background: var(--brand-color-secondary-emphasis); color: var(--fg-color-white); box-shadow: 0 8px 24px rgba(0,0,0,.28); }
+  .poziv-helper{ position: fixed; left: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 70; width: 56px; height: 56px; border-radius: 50%; corner-shape: round; display: grid; place-items: center; background: var(--brand-color-secondary-emphasis); color: var(--fg-color-white); box-shadow: 0 8px 24px var(--floating-shadow-color); }
   .poziv-helper svg{ width: 26px; height: 26px; }
 }

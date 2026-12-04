@@ -1,0 +1,69 @@
+/* Boje pojedinih komponenti (treći nivo, kao Primer component tokeni): imaju ime komponente i koriste se samo u njoj.
+   Sve boje sajta su u foundation/; van ovog foldera nema upisanih boja (osim crne u maskama, koja nije boja nego providnost). */
+:root {
+  --app-badge-bg-color: #111;
+  --app-badge-fg-color: #111;
+  --app-screenshot-shadow-color: rgba(0,0,0,.15);
+  --avatar-bg-color: #A0157A;
+  --backdrop-color: rgba(15, 20, 28, .55);
+  --backdrop-color-light: rgba(15, 20, 28, .18);
+  --backdrop-color-strong: rgba(0, 0, 0, .8);
+  --bg-color-on-emphasis: rgba(255,255,255,.06);
+  --bg-color-on-emphasis-hover: rgba(255,255,255,.14);
+  --bg-color-on-emphasis-muted: rgba(255,255,255,.15);
+  --border-color-on-emphasis: rgba(255,255,255,.35);
+  --border-color-on-emphasis-soft: rgba(255,255,255,.3);
+  --border-color-on-emphasis-muted: rgba(255,255,255,.2);
+  --border-color-on-emphasis-strong: rgba(255,255,255,.7);
+  --border-color-on-emphasis-subtle: rgba(255,255,255,.15);
+  --button-secondary-bg-color-hover: #15604D;
+  --card-shadow-color: rgba(40,20,40,.04);
+  --card-shadow-color-hover: rgba(120,20,90,.35);
+  --cookie-banner-shadow-color: rgba(43,35,48,.25);
+  --document-cover-bg-color: #f6eef3;
+  --document-cover-shadow-color: rgba(31,35,40,.18);
+  --document-placeholder-bg-color: #fbeaf5;
+  --document-placeholder-fg-color: #8f1069;
+  --fg-color-ink: #2B2330;
+  --fg-color-on-emphasis-muted: rgba(255,255,255,.82);
+  --flag-shadow-color: rgba(0,0,0,.18);
+  --floating-shadow-color: rgba(0, 0, 0, .28);
+  --footer-fg-color: #E9E1E7;
+  --footer-logo-fg-color: #8f1069;
+  --footer-logo-fg-color-on-emphasis: #F3D3E8;
+  --illustration-bg-color: #FBF7F2;
+  --illustration-secondary-color: #1F7A63;
+  --logo-plate-bg-color: #e6edf3;
+  --membership-card-badge-bg-color: rgba(255, 255, 255, .92);
+  --membership-card-bg-color: #8f136c;
+  --membership-card-highlight-color: rgba(255, 255, 255, .18);
+  --membership-card-photo-bg-color: rgba(255, 255, 255, .2);
+  --membership-card-photo-border-color: rgba(255, 255, 255, .8);
+  --membership-card-shadow-color: rgba(120, 16, 90, .28);
+  --membership-card-stamp-border-color: rgba(255, 255, 255, .75);
+  --news-card-shadow-color-hover: rgba(120,20,90,.4);
+  --print-color: #000;
+  --read-aloud-bg-color: #FFF1B8;
+  --read-aloud-fg-color: #2B2330;
+  --reading-ruler-shadow-color: rgba(15, 20, 28, .32);
+  --toggle-knob-color: #8C7F89;
+  --topbar-fg-color: #F4EEF2;
+  --video-bg-color: #000;
+  --video-cover-bg-color-end: #14463B;
+  --video-cover-bg-color-end-hover: #17534A;
+  --video-cover-bg-color-start: #2A8A72;
+  --video-cover-bg-color-start-hover: #31A086;
+  --vision-sample-blue-color: #2f6fd6;
+  --vision-sample-yellow-color: #f2c12e;
+}
+
+html[data-tema="tamna"] {
+  --app-badge-bg-color: #f3f3f3;
+  --cookie-banner-shadow-color: rgba(0,0,0,.6);
+  --document-cover-bg-color: #2a1f28;
+  --document-placeholder-bg-color: #3a1f33;
+  --document-placeholder-fg-color: #f3b6dd;
+  --read-aloud-bg-color: #4A3B00;
+  --read-aloud-fg-color: #FFF6D6;
+  --reading-ruler-shadow-color: rgba(0, 0, 0, .5);
+}

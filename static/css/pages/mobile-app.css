@@ -15,11 +15,7 @@
   .ps-niz img{ zoom: .8; }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .ps-niz img{ filter: invert(1); opacity: 1; }
-}
-
-:root[data-theme="dark"] .ps-niz img{ filter: invert(1); opacity: 1; }
+html[data-tema="tamna"] .ps-niz img{ filter: invert(1); opacity: 1; }
 
 .app-hero{background:linear-gradient(135deg,var(--brand-color-primary-muted) 0%,var(--bg-color-default) 55%,var(--brand-color-secondary-muted) 100%);overflow:hidden}
 
@@ -29,7 +25,7 @@
 
 .app-nadnaslov{display:inline-flex;align-items:center;gap:10px;margin:0 0 16px;font-weight:600;color:var(--brand-color-primary-strong)}
 
-.app-nadnaslov img{border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.app-nadnaslov img{border-radius:10px;box-shadow:0 1px 3px var(--app-screenshot-shadow-color)}
 
 .app-hero h1{font-size:clamp(2rem,4.5vw,3.25rem);line-height:1.1;margin:0 0 16px;letter-spacing:-.01em}
 
@@ -37,11 +33,11 @@
 
 .app-prodavnice{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}
 
-.app-znak{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:10px;background:#111;color:var(--fg-color-white);line-height:1.15;font-weight:600;font-size:1.05rem}
+.app-znak{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:10px;background:var(--app-badge-bg-color);color:var(--fg-color-white);line-height:1.15;font-weight:600;font-size:1.05rem}
 
 .app-znak small{display:block;font-weight:400;font-size:.75rem;color:inherit}
 
-html[data-tema="tamna"] .app-znak{background:#f3f3f3;color:#111}
+html[data-tema="tamna"] .app-znak{background:var(--app-badge-bg-color);color:var(--app-badge-fg-color)}
 
 .app-hero-veza{margin:0;color:var(--fg-color-muted)}
 
@@ -127,7 +123,7 @@ html[data-tema="tamna"] .app-privatnost{background:var(--brand-color-secondary-m
 
 .app-privatnost h2{color:var(--fg-color-white);margin:0 0 12px;font-size:clamp(1.5rem,3vw,2rem)}
 
-.app-ikona-velika{width:64px;height:64px;flex:none;background:rgba(255,255,255,.15);color:var(--fg-color-white);border-radius:16px}
+.app-ikona-velika{width:64px;height:64px;flex:none;background:var(--bg-color-on-emphasis-muted);color:var(--fg-color-white);border-radius:16px}
 
 .app-kvacice{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}
 

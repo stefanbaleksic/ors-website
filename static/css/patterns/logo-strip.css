@@ -38,11 +38,7 @@
 
 .partneri-traka .partner-znak-tekst small{ font-size: .8rem; font-weight: 600; letter-spacing: .25em; text-transform: uppercase; }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .partneri-traka .partner-znak{ background: #e6edf3; border-color: transparent; }
-}
-
-:root[data-theme="dark"] .partneri-traka .partner-znak{ background: #e6edf3; border-color: transparent; }
+html[data-tema="tamna"] .partneri-traka .partner-znak{ background: var(--logo-plate-bg-color); border-color: transparent; }
 
 .partneri-traka .partner-znak-tekst b, .partneri-traka .partner-znak-tekst small{ color: var(--fg-color-muted) !important; }
 

@@ -1,25 +1,25 @@
 @media print { .citanje-dugme, .izlaz-citanja{ display: none !important; } }
 
 @media print {
-  .stampa-izvor{ margin: 0 0 1.2em; padding-bottom: .6em; border-bottom: 1px solid #000; font-size: 9pt; } .stampa-izvor p{ margin: 0; }
+  .stampa-izvor{ margin: 0 0 1.2em; padding-bottom: .6em; border-bottom: 1px solid var(--print-color); font-size: 9pt; } .stampa-izvor p{ margin: 0; }
   .naslov-stranice h1{ font-size: 20pt; }
   details.vise > summary{ display: none !important; }
   .brosura-slika{ break-inside: avoid; }
   .brosura-slika img{ max-height: 9cm !important; }
-  .brosura-slika figcaption{ color: #000 !important; font-size: 9pt; }
-  .napomena{ border: 1px solid #000 !important; background: none !important; break-inside: avoid; }
+  .brosura-slika figcaption{ color: var(--print-color) !important; font-size: 9pt; }
+  .napomena{ border: 1px solid var(--print-color) !important; background: none !important; break-inside: avoid; }
   .citaj-kontrole, .citaj-napomena, .stampa-dugme{ display: none !important; }
 }
 
 @media print {
   .skip, .kolacici, .topbar, .zaglavlje, .podnozje, .mrvice, aside.bocno, .ne-stampaj, .prevod-napomena, [class*="asistent"], .naslov-stranice p{ display: none !important; }
-  body{ background: var(--fg-color-white) !important; color: #000 !important; font-size: 11pt; }
+  body{ background: var(--fg-color-white) !important; color: var(--print-color) !important; font-size: 11pt; }
   .sadrzaj-raspored{ display: block !important; }
   .tabela-omot{ overflow: visible !important; border: 0 !important; }
-  .tabela-za-upis, .tabela-za-upis th, .tabela-za-upis td{ border: 1px solid #000 !important; }
+  .tabela-za-upis, .tabela-za-upis th, .tabela-za-upis td{ border: 1px solid var(--print-color) !important; }
   .tabela-omot table{ min-width: 0 !important; }
-  .linija{ border-bottom-color: #000 !important; }
-  a{ color: #000 !important; text-decoration: none !important; }
+  .linija{ border-bottom-color: var(--print-color) !important; }
+  a{ color: var(--print-color) !important; text-decoration: none !important; }
   h2{ break-after: avoid; } table, .listic{ break-inside: avoid; }
   .stampa-podnozje{ display: block; margin-top: 2em; font-size: 9pt; }
   .listic{ page-break-after: always; border: 0; padding: 0; }
@@ -36,7 +36,7 @@
   details{ display: block; } details > summary{ list-style: none; font-weight: 600; }
   details:not([open]) > *:not(summary){ display: block !important; }
   img{ max-width: 100% !important; break-inside: avoid; }
-  h1, h2, h3{ color: #000 !important; break-after: avoid; }
+  h1, h2, h3{ color: var(--print-color) !important; break-after: avoid; }
   p, li{ orphans: 3; widows: 3; }
   .dugme, button, video, iframe{ display: none !important; }
 }
@@ -46,7 +46,7 @@
 
 @media print { .dnevnik{ page: polozeno; } .dnevnik .tabela-za-upis td{ height: 1.6cm; } }
 
-@media print { .vezba{ break-inside: avoid; } .vezba-crtez{ background: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+@media print { .vezba{ break-inside: avoid; } .vezba-crtez{ background: var(--print-color); -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
 
 @media print { .ishrana-pregled, .otvori-sve, .superhrana-izbor{ display: none !important; } .hrana-kartica{ border: 0; } }
 

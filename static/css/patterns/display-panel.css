@@ -9,7 +9,7 @@
 
 .pr-vid button[aria-pressed="true"]{ border-color: var(--brand-color-primary); box-shadow: inset 0 0 0 1px var(--brand-color-primary); }
 
-.pr-vid .pr-vid-uzorak{ grid-row: span 2; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--border-color-default); background: conic-gradient(var(--brand-color-primary-emphasis) 0 25%, var(--brand-color-secondary) 0 50%, #2f6fd6 0 75%, #f2c12e 0); }
+.pr-vid .pr-vid-uzorak{ grid-row: span 2; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--border-color-default); background: conic-gradient(var(--brand-color-primary-emphasis) 0 25%, var(--brand-color-secondary) 0 50%, var(--vision-sample-blue-color) 0 75%, var(--vision-sample-yellow-color) 0); }
 
 .pr-vid [data-vid="sivo"] .pr-vid-uzorak{ filter: grayscale(1); }
 
@@ -35,11 +35,11 @@
 .pr-prijava{ display: block; margin-top: 10px; text-align: center; font-size: .9rem; font-weight: 600; }
 
 .prikaz-dugme{ display: inline-flex; align-items: center; gap: 6px; font: inherit; font-weight: var(--font-weight-semibold); color: var(--fg-color-on-emphasis); white-space: nowrap;
-  border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.06); border-radius: var(--border-radius-medium); padding: 4px 12px 4px 8px; min-height: 34px; min-width: 34px; cursor: pointer; transition: background .15s, border-color .15s; }
+  border: 1px solid var(--border-color-on-emphasis-muted); background: var(--bg-color-on-emphasis); border-radius: var(--border-radius-medium); padding: 4px 12px 4px 8px; min-height: 34px; min-width: 34px; cursor: pointer; transition: background .15s, border-color .15s; }
 
-.prikaz-dugme:hover{ background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.35); }
+.prikaz-dugme:hover{ background: var(--bg-color-on-emphasis-hover); border-color: var(--border-color-on-emphasis); }
 
-.prikaz-dugme[aria-expanded="true"]{ background: var(--fg-color-white); color: #2B2330; border-color: var(--fg-color-white); }
+.prikaz-dugme[aria-expanded="true"]{ background: var(--fg-color-white); color: var(--fg-color-ink); border-color: var(--fg-color-white); }
 
 .prikaz-dugme .ikona-pristupacnost{ width: 20px; height: 20px; flex: none; }
 
@@ -54,7 +54,7 @@
 
 .prikaz-prozor[open]{ display: block; }
 
-.prikaz-prozor::backdrop{ background: rgba(15, 20, 28, .18); }
+.prikaz-prozor::backdrop{ background: var(--backdrop-color-light); }
 
 .pr-okvir{ display: flex; flex-direction: column; height: 100%; }
 

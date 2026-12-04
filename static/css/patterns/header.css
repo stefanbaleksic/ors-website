@@ -1,7 +1,7 @@
 @keyframes meni-ulaz { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
 
 /* ---------- Gornja traka ---------- */
-.topbar{ background: var(--bg-color-emphasis); color: #F4EEF2; font-size: .85rem; }
+.topbar{ background: var(--bg-color-emphasis); color: var(--topbar-fg-color); font-size: .85rem; }
 
 .topbar .wrap{ display: flex; gap: 12px; align-items: center; justify-content: space-between; min-height: 44px; flex-wrap: wrap; padding-top: 4px; padding-bottom: 4px; }
 
@@ -12,11 +12,11 @@
 .topbar .alati{ display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
 
 .topbar button{ white-space: nowrap;
-  font: inherit; color: var(--fg-color-white); background: transparent; border: 1.5px solid rgba(255,255,255,.35);
+  font: inherit; color: var(--fg-color-white); background: transparent; border: 1.5px solid var(--border-color-on-emphasis);
   border-radius: var(--border-radius-medium); padding: 6px 14px; min-height: 36px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center;
 }
 
-.topbar button[aria-pressed="true"]{ background: var(--fg-color-white); color: #2B2330; border-color: var(--fg-color-white); }
+.topbar button[aria-pressed="true"]{ background: var(--fg-color-white); color: var(--fg-color-ink); border-color: var(--fg-color-white); }
 
 .topbar .sakrij-mob{ display: none; }
 
@@ -132,9 +132,9 @@ body:has(.glavni-meni.otvoren) .poziv-helper{ display: none; }
   html[lang="sr-Cyrl"] .glavni-meni .meni-link{ font-size: .84rem; }
 }
 
-.topbar .jezik > summary, .topbar .jezik[open] > summary{ background: rgba(255,255,255,.06); color: var(--fg-color-white); border-color: rgba(255,255,255,.3); }
+.topbar .jezik > summary, .topbar .jezik[open] > summary{ background: var(--bg-color-on-emphasis); color: var(--fg-color-white); border-color: var(--border-color-on-emphasis-soft); }
 
-.topbar .jezik[open] > summary, .topbar .jezik > summary:hover{ background: rgba(255,255,255,.14); }
+.topbar .jezik[open] > summary, .topbar .jezik > summary:hover{ background: var(--bg-color-on-emphasis-hover); }
 
 .topbar details.jezik{ background: transparent; border: 0; padding: 0; margin: 0; box-shadow: none; border-radius: 0; }
 

@@ -10,7 +10,7 @@
 
 .dugme-rezeda{ background: var(--brand-color-secondary-strong); color: var(--fg-color-white); }
 
-.dugme-rezeda:hover{ background: #135646; color: var(--fg-color-white); }
+.dugme-rezeda:hover{ background: var(--button-secondary-bg-color-hover); color: var(--fg-color-white); }
 
 .dugme-obrub{ background: transparent; color: var(--brand-color-primary-strong); border-color: var(--brand-color-primary); }
 
@@ -34,11 +34,11 @@
 
 html[data-tema="tamna"] .dugme-roze{ background: var(--brand-color-primary-emphasis); color: var(--fg-color-white); }
 
-html[data-tema="tamna"] .dugme-roze:hover{ background: #9C1475; color: var(--fg-color-white); }
+html[data-tema="tamna"] .dugme-roze:hover{ background: var(--button-primary-bg-color-hover); color: var(--fg-color-white); }
 
 html[data-tema="tamna"] .dugme-rezeda{ background: var(--brand-color-secondary-emphasis); color: var(--fg-color-white); }
 
-html[data-tema="tamna"] .dugme-rezeda:hover{ background: #15604D; color: var(--fg-color-white); }
+html[data-tema="tamna"] .dugme-rezeda:hover{ background: var(--button-secondary-bg-color-hover); color: var(--fg-color-white); }
 
 html[data-tema="tamna"] .dugme-belo{ background: var(--fg-color-white); color: var(--brand-color-primary-emphasis-strong); }
 
@@ -87,15 +87,15 @@ html[data-tema="tamna"] .dugme-belo{ background: var(--fg-color-white); color: v
 
 html[data-tema="tamna"] .dugme.dugme-rezeda{ background: var(--brand-color-secondary-emphasis); }
 
-.dugme.dugme-rezeda:hover{ background: #15604D; color: var(--fg-color-white); }
+.dugme.dugme-rezeda:hover{ background: var(--button-secondary-bg-color-hover); color: var(--fg-color-white); }
 
 .dugme.dugme-obrub{ background: var(--button-default-bg-color-rest); color: var(--button-default-fg-color-rest); border-color: var(--button-default-border-color-rest); }
 
 .dugme.dugme-belo, html[data-tema="tamna"] .dugme.dugme-belo{ background: var(--fg-color-white); color: var(--brand-color-primary-emphasis-strong); border-color: transparent; }
 
-.dugme.dugme-na-roze{ background: transparent; color: var(--fg-color-white); border-color: rgba(255,255,255,.7); box-shadow: none; }
+.dugme.dugme-na-roze{ background: transparent; color: var(--fg-color-white); border-color: var(--border-color-on-emphasis-strong); box-shadow: none; }
 
-.dugme.dugme-na-roze:hover{ background: rgba(255,255,255,.12); color: var(--fg-color-white); }
+.dugme.dugme-na-roze:hover{ background: var(--bg-color-on-emphasis-hover); color: var(--fg-color-white); }
 
 .kopiraj{ min-height: var(--control-small-size); padding: 0 var(--control-small-padding-inline-normal); font: var(--font-body-small); font-weight: var(--font-weight-semibold); border-radius: var(--border-radius-medium); border: 1px solid var(--button-default-border-color-rest); background: var(--button-default-bg-color-rest); color: var(--button-default-fg-color-rest); }
 

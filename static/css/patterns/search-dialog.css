@@ -54,11 +54,11 @@ html[data-tema="tamna"] .pretraga select{
 
 #pocetna-rezultati a span, .pretraga-rezultati a span{ color: var(--fg-color-muted); font-size: .9rem; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 
-.pretraga-prozor{ border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); padding: 0; width: min(680px, calc(100vw - 24px)); max-height: min(640px, calc(100dvh - 48px)); margin: max(8vh, 24px) auto auto; background: var(--bg-color-default); color: var(--fg-color-default); box-shadow: 0 24px 64px rgba(0, 0, 0, .28); overflow: hidden; }
+.pretraga-prozor{ border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); padding: 0; width: min(680px, calc(100vw - 24px)); max-height: min(640px, calc(100dvh - 48px)); margin: max(8vh, 24px) auto auto; background: var(--bg-color-default); color: var(--fg-color-default); box-shadow: 0 24px 64px var(--floating-shadow-color); overflow: hidden; }
 
 .pretraga-prozor[open]{ display: flex; flex-direction: column; }
 
-.pretraga-prozor::backdrop{ background: rgba(15, 20, 28, .55); }
+.pretraga-prozor::backdrop{ background: var(--backdrop-color); }
 
 .pretraga-prozor form{ display: flex; flex-direction: column; min-height: 0; flex: 1; margin: 0; }
 

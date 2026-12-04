@@ -1,5 +1,5 @@
 /* ---------- Podnožje ---------- */
-.podnozje{ background: var(--bg-color-emphasis); color: #E9E1E7; padding: 48px 0 24px; margin-top: 0; }
+.podnozje{ background: var(--bg-color-emphasis); color: var(--footer-fg-color); padding: 48px 0 24px; margin-top: 0; }
 
 .podnozje a{ color: var(--fg-color-white); }
 
@@ -32,9 +32,9 @@
 
 .podnozje .logo{ color: var(--fg-color-white); margin-bottom: 12px; }
 
-.podnozje .logo .pun{ display: block; color: #F3D3E8; }
+.podnozje .logo .pun{ display: block; color: var(--footer-logo-fg-color-on-emphasis); }
 
-.podnozje .dno{ border-top: 1px solid rgba(255,255,255,.15); margin-top: 36px; padding-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; font-size: .88rem; }
+.podnozje .dno{ border-top: 1px solid var(--border-color-on-emphasis-subtle); margin-top: 36px; padding-top: 18px; display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; font-size: .88rem; }
 
 .podnozje .dno button{ font: inherit; color: var(--fg-color-white); background: none; border: 0; text-decoration: underline; cursor: pointer; padding: 0; min-height: 36px; }
 
@@ -83,9 +83,9 @@
 
 .podnozje .jezik-lista a{ display: flex; }
 
-html[data-tema="tamna"] .podnozje .dno .prikaz-dugme, html[data-tema="tamna"] .podnozje .jezik > summary{ color: #e6edf3; background: #151b23; border-color: #3d444d; }
+html[data-tema="tamna"] .podnozje .dno .prikaz-dugme, html[data-tema="tamna"] .podnozje .jezik > summary{ color: var(--fg-color-default); background: var(--bg-color-muted); border-color: var(--border-color-default); }
 
-html[data-tema="tamna"] .podnozje .dno .prikaz-dugme:hover, html[data-tema="tamna"] .podnozje .jezik > summary:hover, html[data-tema="tamna"] .podnozje .jezik[open] > summary{ background: #262c36; }
+html[data-tema="tamna"] .podnozje .dno .prikaz-dugme:hover, html[data-tema="tamna"] .podnozje .jezik > summary:hover, html[data-tema="tamna"] .podnozje .jezik[open] > summary{ background: var(--control-bg-color-hover); }
 
 .podnozje .jezik .samo-mob{ display: none; }
 
@@ -102,7 +102,7 @@ html:not([data-tema="tamna"]) .podnozje a, html:not([data-tema="tamna"]) .podnoz
 
 html:not([data-tema="tamna"]) .podnozje li a:hover{ color: var(--fg-color-accent); }
 
-html:not([data-tema="tamna"]) .podnozje .logo .pun{ color: #8f1069; }
+html:not([data-tema="tamna"]) .podnozje .logo .pun{ color: var(--footer-logo-fg-color); }
 
 html:not([data-tema="tamna"]) .podnozje p, html:not([data-tema="tamna"]) .podnozje .dno{ color: var(--fg-color-muted); }
 
