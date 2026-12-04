@@ -1,6 +1,30 @@
 [
   {
     "datum": "2026-12-04",
+    "naslov": "Naslovne strane uz sve materijale",
+    "opis": "Na stranici Materijali svaki dokument ima sličicu naslovne strane, pa je lakše pronaći brošuru ili obrazac koji tražite.",
+    "link": "materijali.html",
+    "naslov_en": "Cover thumbnails for all materials",
+    "opis_en": "On the Materials page every document has a thumbnail of its cover, so it is easier to find the brochure or form you are looking for."
+  },
+  {
+    "datum": "2026-12-04",
+    "naslov": "ORS u medijima",
+    "opis": "Na stranici Za medije su sabrani tekstovi i prilozi o udruženju iz novina, sa televizije i portala.",
+    "link": "za-medije.html",
+    "naslov_en": "ORS in the media",
+    "opis_en": "The For the media page collects articles and reports about the association from newspapers, television and news portals."
+  },
+  {
+    "datum": "2026-12-04",
+    "naslov": "Sajt pristupačniji za sve",
+    "opis": "U meniju Prikaz su režim čitanja, filteri boja za različite probleme sa vidom, font za disleksiju, veći razmak i manje pokreta. Duže tekstove sajt može da čita naglas. Brošure i stare vesti su i na engleskom. Ako nešto ne radi, javite nam preko stranice Pristupačnost.",
+    "link": "pristupacnost.html",
+    "naslov_en": "A more accessible website",
+    "opis_en": "The Display menu now has reading mode, colour filters for different vision problems, a dyslexia font, wider spacing and reduced motion. The website can read longer texts aloud. Brochures and older news are also in English. If something does not work, let us know via the Accessibility page."
+  },
+  {
+    "datum": "2026-12-04",
     "naslov": "Stranica za novinare i kalendar za pretplatu",
     "opis": "Na stranici Za medije su logo, boje udruženja, kratak opis i kontakt za medije. Svi događaji udruženja sada mogu da stignu sami u kalendar na vašem telefonu.",
     "link": "za-medije.html",
