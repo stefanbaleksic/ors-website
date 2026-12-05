@@ -4,13 +4,9 @@ summary{ cursor: pointer; padding: 16px 20px; font-weight: 700; min-height: 52px
 
 details[open] summary{ border-bottom: 1px solid var(--border-color-default); }
 
-details > div{ padding: 16px 20px 6px; }
-
 details.pitanje{ border: 1.5px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); margin: 10px 0; padding: 0; }
 
 details.pitanje summary{ cursor: pointer; padding: 14px 16px; font-weight: 700; }
-
-details.pitanje p{ margin: 0; padding: 0 16px 14px; }
 
 details.pitanje{
   border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: none; background-color: var(--bg-color-default);
@@ -39,3 +35,25 @@ details:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > summary::after{ content: "
 details:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > summary:hover::after{ color: var(--fg-color-default); }
 
 details[open]:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > summary::after{ transform: rotate(180deg); }
+
+/* Sadržaj otvorenog accordiona: isti razmak od linije ispod pitanja i od donje ivice,
+   levo poravnat sa tekstom pitanja. Važi za <div>, <p>, <ul> i više elemenata zaredom. */
+details:not(.jezik, .vise, .arhiva-godina, .vk-ceo){ --accordion-padding-x: 20px; --accordion-padding-y: 20px; }
+
+details.pitanje{ --accordion-padding-x: 16px; }
+
+details:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > :not(summary){ margin: 0; padding: 0 var(--accordion-padding-x); }
+
+details:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > summary + :not(summary){ padding-top: var(--accordion-padding-y); }
+
+details:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > :not(summary):last-child{ padding-bottom: var(--accordion-padding-y); }
+
+details:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > :not(summary) + :not(summary){ margin-top: 12px; }
+
+details:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > :is(ul, ol){ padding-inline-start: calc(var(--accordion-padding-x) + 1.25em); }
+
+details:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > div > :first-child{ margin-top: 0; }
+
+details:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > div > :last-child{ margin-bottom: 0; }
+
+details:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > :is(ul, ol) > li:last-child{ margin-bottom: 0; }
