@@ -1,108 +1,108 @@
 /* Kontakt kartice */
-.kontakt-kartica { background: var(--bg-color-surface); border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large); padding: 22px; display: flex; flex-direction: column; gap: 6px; }
+.kontakt-kartica{ background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); padding: 22px; display: flex; flex-direction: column; gap: 6px; }
 
-.kontakt-kartica h3 { margin: 0 0 4px; }
+.kontakt-kartica h3{ margin: 0 0 4px; }
 
-.kontakt-kartica .uloga { color: var(--fg-color-content-muted); font-size: .92rem; margin: 0; }
+.kontakt-kartica .uloga{ color: var(--fg-color-muted); font-size: .92rem; margin: 0; }
 
-.kontakt-kartica .termin { font-size: .92rem; background: var(--brand-color-secondary-muted); color: var(--brand-color-secondary-strong); border-radius: var(--border-radius-medium); padding: 8px 12px; font-weight: 700; margin: 4px 0; }
+.kontakt-kartica .termin{ font-size: .92rem; background: var(--brand-color-secondary-muted); color: var(--brand-color-secondary-strong); border-radius: var(--border-radius-medium); padding: 8px 12px; font-weight: 700; margin: 4px 0; }
 
 /* Ljudi */
-.ljudi { list-style: none; padding: 0; display: grid; gap: 12px; }
+.ljudi{ list-style: none; padding: 0; display: grid; gap: 12px; }
 
-@media (min-width: 640px) {
-  .ljudi { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 768px) {
+  .ljudi{ grid-template-columns: repeat(2, 1fr); }
 }
 
-.ljudi li { background: var(--bg-color-surface); border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); padding: 14px 18px; margin: 0; }
+.ljudi li{ background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); padding: 14px 18px; margin: 0; }
 
-.ljudi b { display: block; }
+.ljudi b{ display: block; }
 
-.ljudi span { color: var(--fg-color-content-muted); font-size: .92rem; }
+.ljudi span{ color: var(--fg-color-muted); font-size: .92rem; }
 
-.kontakt-kartica { transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.kontakt-kartica{ transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
 
-.kontakt-kartica:hover { transform: translateY(-2px); box-shadow: var(--shadow-surface); }
+.kontakt-kartica:hover{ transform: translateY(-2px); box-shadow: var(--shadow-surface); }
 
 /* ---------- kartice osoba (helperi, grupe) ---------- */
-.osobe { display: grid; gap: 18px; grid-template-columns: 1fr; margin: 18px 0 8px; }
+.osobe{ display: grid; gap: 18px; grid-template-columns: 1fr; margin: 18px 0 8px; }
 
-@media (min-width: 560px) {
-  .osobe { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 544px) {
+  .osobe{ grid-template-columns: repeat(2, 1fr); }
 }
 
-.osoba { display: flex; flex-direction: column; background: var(--bg-color-surface); border: 1.5px solid var(--border-color-surface); border-radius: var(--border-radius-large); overflow: hidden; box-shadow: 0 1px 2px rgba(40,20,40,.04); transition: box-shadow .2s, transform .2s; }
+.osoba{ display: flex; flex-direction: column; background: var(--bg-color-default); border: 1.5px solid var(--border-color-default); border-radius: var(--border-radius-large); overflow: hidden; box-shadow: 0 1px 2px var(--card-shadow-color); transition: box-shadow .2s, transform .2s; }
 
-.osoba:hover { box-shadow: 0 10px 28px -14px rgba(120,20,90,.35); transform: translateY(-2px); }
+.osoba:hover{ box-shadow: 0 10px 28px -14px var(--card-shadow-color-hover); transform: translateY(-2px); }
 
-.osoba-foto { position: relative; aspect-ratio: 16 / 9; display: grid; place-items: center; overflow: hidden; }
+.osoba-foto{ position: relative; aspect-ratio: 16 / 9; display: grid; place-items: center; overflow: hidden; }
 
-.osoba-foto.roze { background: radial-gradient(circle at 78% 18%, var(--brand-color-primary-muted) 0 38%, transparent 39%), linear-gradient(135deg, var(--brand-color-primary-muted), var(--brand-color-secondary-muted)); }
+.osoba-foto.roze{ background: radial-gradient(circle at 78% 18%, var(--brand-color-primary-muted) 0 38%, transparent 39%), linear-gradient(135deg, var(--brand-color-primary-muted), var(--brand-color-secondary-muted)); }
 
-.osoba-foto.rezeda { background: radial-gradient(circle at 22% 82%, var(--brand-color-primary-muted) 0 34%, transparent 35%), linear-gradient(135deg, var(--brand-color-secondary-muted), var(--brand-color-primary-muted)); }
+.osoba-foto.rezeda{ background: radial-gradient(circle at 22% 82%, var(--brand-color-primary-muted) 0 34%, transparent 35%), linear-gradient(135deg, var(--brand-color-secondary-muted), var(--brand-color-primary-muted)); }
 
-.osoba-foto img { width: 100%; height: 100%; object-fit: cover; }
+.osoba-foto img{ width: 100%; height: 100%; object-fit: cover; }
 
-.osoba-foto .inicijali { width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; font-family: var(--font-family-display, inherit); font-weight: 800; font-size: 1.7rem; color: var(--bg-color-surface); background: var(--brand-color-primary); box-shadow: 0 0 0 6px color-mix(in srgb, var(--bg-color-surface) 60%, transparent); }
+.osoba-foto .inicijali{ width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; font-family: var(--font-family-display, inherit); font-weight: 800; font-size: 1.7rem; color: var(--bg-color-default); background: var(--brand-color-primary); box-shadow: 0 0 0 6px color-mix(in srgb, var(--bg-color-default) 60%, transparent); }
 
-.osoba-foto.rezeda .inicijali { background: var(--brand-color-secondary-strong); }
+.osoba-foto.rezeda .inicijali{ background: var(--brand-color-secondary-strong); }
 
-.osoba-foto .foto-napomena { position: absolute; right: 10px; bottom: 8px; font-size: .75rem; font-weight: 700; color: var(--fg-color-content-muted); background: color-mix(in srgb, var(--bg-color-surface) 85%, transparent); padding: 3px 8px; border-radius: var(--border-radius-medium); }
+.osoba-foto .foto-napomena{ position: absolute; right: 10px; bottom: 8px; font-size: .75rem; font-weight: 700; color: var(--fg-color-muted); background: color-mix(in srgb, var(--bg-color-default) 85%, transparent); padding: 3px 8px; border-radius: var(--border-radius-medium); }
 
-.osoba-telo { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px; flex: 1; }
+.osoba-telo{ display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px; flex: 1; }
 
-.osoba-grad { font-size: .8rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-color-secondary-strong); }
+.osoba-grad{ font-size: .8rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--brand-color-secondary-strong); }
 
-.osoba h3, .tekst .osoba h3 { margin: 0; font-size: 1.25rem; }
+.osoba h3, .tekst .osoba h3{ margin: 0; font-size: 1.25rem; }
 
-.osoba-mesto { margin: 0; color: var(--fg-color-content-muted); font-size: .95rem; }
+.osoba-mesto{ margin: 0; color: var(--fg-color-muted); font-size: .95rem; }
 
-.osoba-napomena { margin: 8px 0 0; font-size: .95rem; }
+.osoba-napomena{ margin: 8px 0 0; font-size: .95rem; }
 
-.osoba .termin { align-self: flex-start; font-size: .88rem; background: var(--brand-color-secondary-muted); color: var(--brand-color-secondary-strong); border-radius: var(--border-radius-medium); padding: 6px 10px; font-weight: 700; }
+.osoba .termin{ align-self: flex-start; font-size: .88rem; background: var(--brand-color-secondary-muted); color: var(--brand-color-secondary-strong); border-radius: var(--border-radius-medium); padding: 6px 10px; font-weight: 700; }
 
-.osoba-kontakt { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: auto; padding-top: 10px; }
+.osoba-kontakt{ display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: auto; padding-top: 10px; }
 
-.osoba-link { font-weight: 700; font-size: .92rem; }
+.osoba-link{ font-weight: 700; font-size: .92rem; }
 
-.osoba-foto .inicijali { corner-shape: round; }
+.osoba-foto .inicijali{ corner-shape: round; }
 
 /* Partneri: fotografija iznad kartice */
-.ljudi.partneri li { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.ljudi.partneri li{ padding: 0; overflow: hidden; display: flex; flex-direction: column; }
 
-.ljudi.partneri .foto-izvor { display: block; margin-top: auto; padding-top: 10px; font-size: .78rem; color: var(--fg-color-content-muted); }
+.ljudi.partneri .foto-izvor{ display: block; margin-top: auto; padding-top: 10px; font-size: .78rem; color: var(--fg-color-muted); }
 
-.ljudi.partneri .foto-izvor a { color: inherit; }
+.ljudi.partneri .foto-izvor a{ color: inherit; }
 
-.ljudi.partneri .foto-izvor span { font-size: inherit; color: inherit; }
+.ljudi.partneri .foto-izvor span{ font-size: inherit; color: inherit; }
 
 /* Portret predsednice */
-.portret { float: right; width: 180px; margin: 4px 0 12px 20px; }
+.portret{ float: right; width: 180px; margin: 4px 0 12px 20px; }
 
-.portret img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--border-radius-medium); }
+.portret img{ display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--border-radius-medium); }
 
-@media (max-width: 520px) {
-  .portret { float: none; width: 140px; margin: 0 0 14px; }
+@media (max-width: 543.98px) {
+  .portret{ float: none; width: 140px; margin: 0 0 14px; }
 }
 
-.portret + p + .citat-kratak { clear: both; }
+.portret + p + .citat-kratak{ clear: both; }
 
-.ljudi li.sa-foto { display: flex; align-items: center; gap: 14px; }
+.ljudi li.sa-foto{ display: flex; align-items: center; gap: 14px; }
 
-.ljudi-foto { width: 64px; height: 64px; flex: none; object-fit: cover; border-radius: 50%; corner-shape: round; }
+.ljudi-foto{ width: 64px; height: 64px; flex: none; object-fit: cover; border-radius: 50%; corner-shape: round; }
 
-.zajednica-foto { display: grid; gap: 16px; margin-top: 32px; }
+.zajednica-foto{ display: grid; gap: 16px; margin-top: 32px; }
 
-@media (min-width: 760px) {
-  .zajednica-foto { grid-template-columns: 1fr 1fr; }
+@media (min-width: 768px) {
+  .zajednica-foto{ grid-template-columns: 1fr 1fr; }
 }
 
-.zajednica-foto figure { margin: 0; }
+.zajednica-foto figure{ margin: 0; }
 
-.zajednica-foto img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--border-radius-large); display: block; }
+.zajednica-foto img{ width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--border-radius-large); display: block; }
 
-.zajednica-foto figcaption { font-size: .9rem; margin-top: 8px; }
+.zajednica-foto figcaption{ font-size: .9rem; margin-top: 8px; }
 
-.kontakt-kartica, .osoba {
-  border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
+.kontakt-kartica, .osoba{
+  border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: none; background-color: var(--bg-color-default);
 }

@@ -1,32 +1,32 @@
 /* ---------- Društvene mreže ---------- */
-.mreze { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.mreze{ list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 
-.mreze li { margin: 0; }
+.mreze li{ margin: 0; }
 
-.mreze li::before { display: none !important; }
+.mreze li::before{ display: none; }
 
-.mreze a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px 6px 10px; border-radius: var(--border-radius-medium); text-decoration: none; font-weight: 600; }
+.mreze a{ display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px 6px 10px; border-radius: var(--border-radius-medium); text-decoration: none; font-weight: 600; }
 
-.mreze svg { width: 22px; height: 22px; flex-shrink: 0; }
+.mreze svg{ width: 22px; height: 22px; flex-shrink: 0; }
 
-.mreze-podnozje a { color: inherit; border: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 35%, transparent); }
+.mreze-podnozje a{ color: inherit; border: 1px solid currentColor; border-color: color-mix(in srgb, currentColor 35%, transparent); }
 
-.mreze-podnozje a:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+.mreze-podnozje a:hover{ background: color-mix(in srgb, currentColor 10%, transparent); }
 
-.mreze-naslov { margin-top: 20px; }
+.mreze-naslov{ margin-top: 20px; }
 
-.mreze-velike a { background: var(--bg-color-surface); color: var(--fg-color-content); border: 1px solid var(--border-color-surface); padding: 10px 18px 10px 14px; }
+.mreze-velike a{ background: var(--bg-color-default); color: var(--fg-color-default); border: 1px solid var(--border-color-default); padding: 10px 18px 10px 14px; }
 
-.mreze-velike a:hover { border-color: var(--brand-color-primary); color: var(--brand-color-primary-strong); }
+.mreze-velike a:hover{ border-color: var(--brand-color-primary); color: var(--brand-color-primary-strong); }
 
-.mreze-velike svg { color: var(--brand-color-primary); width: 24px; height: 24px; }
+.mreze-velike svg{ color: var(--brand-color-primary); width: 24px; height: 24px; }
 
-.pratite { display: grid; gap: 16px; align-items: center; padding: 28px; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large); background: var(--bg-color-surface); }
+.pratite{ display: grid; gap: 16px; align-items: center; padding: 28px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); background: var(--bg-color-default); }
 
-.pratite h2 { margin: 0 0 4px; }
+.pratite h2{ margin: 0 0 4px; }
 
-.pratite p { margin: 0; color: var(--fg-color-content-muted); }
+.pratite p{ margin: 0; color: var(--fg-color-muted); }
 
-@media (min-width: 860px) {
-  .pratite { grid-template-columns: 1fr auto; }
+@media (min-width: 768px) {
+  .pratite{ grid-template-columns: 1fr auto; }
 }

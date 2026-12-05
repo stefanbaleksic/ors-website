@@ -1,0 +1,10 @@
+/* Kratko obaveštenje (Primer Toast): potvrda radnje („Link je kopiran“). Zona je role="status" aria-live="polite",
+   pa čitač ekrana pročita poruku. Obaveštenje ne sadrži jedino mesto za važnu radnju (WCAG 2.2.1). */
+.tost-zona{ position: fixed; z-index: 1000; inset-inline: var(--space-4); bottom: var(--space-4); display: flex; flex-direction: column; align-items: center; gap: var(--space-2); pointer-events: none; }
+.tost{ border: 1px solid var(--border-color-emphasis); display: flex; align-items: center; gap: var(--space-3); max-width: 28rem; padding: var(--space-3) var(--space-4); border-radius: var(--border-radius-medium); background: var(--bg-color-emphasis); color: var(--fg-color-on-emphasis); box-shadow: var(--shadow-floating-small); font-size: var(--font-size-body-medium); line-height: var(--line-height-body-medium); pointer-events: auto; animation: tost-ulaz .2s ease-out; }
+.tost .ikonica{ color: inherit; }
+.tost-uspeh{ border-inline-start: 4px solid var(--bg-color-success-emphasis); }
+.tost-greska{ border-inline-start: 4px solid var(--border-color-danger-emphasis); }
+.tost-zatvori{ margin-inline-start: auto; padding: var(--space-1); border: 0; border-radius: var(--border-radius-small); background: none; color: inherit; cursor: pointer; }
+@keyframes tost-ulaz{ from{ opacity: 0; transform: translateY(8px); } to{ opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce){ .tost{ animation: none; } }

@@ -1,195 +1,203 @@
 @keyframes meni-ulaz { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
 
 /* ---------- Gornja traka ---------- */
-.topbar { background: var(--bg-color-surface-emphasis); color: #F4EEF2; font-size: .85rem; }
+.topbar{ background: var(--bg-color-emphasis); color: var(--topbar-fg-color); font-size: .85rem; }
 
-.topbar .wrap { display: flex; gap: 12px; align-items: center; justify-content: space-between; min-height: 44px; flex-wrap: wrap; padding-top: 4px; padding-bottom: 4px; }
+.topbar .wrap{ display: flex; gap: 12px; align-items: center; justify-content: space-between; min-height: 44px; flex-wrap: wrap; padding-top: 4px; padding-bottom: 4px; }
 
-.topbar a { color: #fff; }
+.topbar a{ color: var(--fg-color-white); }
 
-.topbar .helper-tel { display: inline-flex; gap: 6px; align-items: center; }
+.topbar .helper-tel{ display: inline-flex; gap: 6px; align-items: center; }
 
-.topbar .alati { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.topbar .alati{ display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
 
-.topbar button { white-space: nowrap;
-  font: inherit; color: #fff; background: transparent; border: 1.5px solid rgba(255,255,255,.35);
+.topbar button{ white-space: nowrap;
+  font: inherit; color: var(--fg-color-white); background: transparent; border: 1.5px solid var(--border-color-on-emphasis);
   border-radius: var(--border-radius-medium); padding: 6px 14px; min-height: 36px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center;
 }
 
-.topbar button[aria-pressed="true"] { background: #fff; color: #2B2330; border-color: #fff; }
+.topbar button[aria-pressed="true"]{ background: var(--fg-color-white); color: var(--fg-color-ink); border-color: var(--fg-color-white); }
 
-.topbar .sakrij-mob { display: none; }
+.topbar .sakrij-mob{ display: none; }
 
-@media (min-width: 720px) {
-  .topbar .sakrij-mob { display: inline; }
-  .topbar .samo-mob { display: none; }
+@media (min-width: 768px) {
+  .topbar .sakrij-mob{ display: inline; }
+  .topbar .samo-mob{ display: none; }
 }
 
 /* ---------- Zaglavlje ---------- */
-.zaglavlje { background: var(--bg-color-surface); border-bottom: 1px solid var(--border-color-surface); position: sticky; top: 0; z-index: 50; }
+.zaglavlje{ background: var(--bg-color-default); border-bottom: 1px solid var(--border-color-default); position: sticky; top: 0; z-index: 50; }
 
-.zaglavlje .wrap { display: flex; align-items: center; gap: 16px; min-height: 76px; }
+.zaglavlje .wrap{ display: flex; align-items: center; gap: 16px; min-height: 76px; }
 
-.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--brand-color-primary); flex-shrink: 0; }
+.logo{ display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--brand-color-primary); flex-shrink: 0; }
 
-.logo svg { width: 64px; height: auto; }
+.logo svg{ width: 64px; height: auto; }
 
-.logo .ime { font-family: "Manrope", sans-serif; font-size: 2rem; font-weight: 500; letter-spacing: .08em; line-height: 1; }
+.logo .ime{ font-family: "Manrope", sans-serif; font-size: 2rem; font-weight: 500; letter-spacing: .08em; line-height: 1; }
 
-.logo .ime .s { color: var(--brand-color-secondary); }
+.logo .ime .s{ color: var(--brand-color-secondary); }
 
-.logo .pun { display: none; font-size: .72rem; line-height: 1.25; color: var(--brand-color-primary); max-width: 170px; font-weight: 500; }
+.logo .pun{ display: none; font-size: .72rem; line-height: 1.25; color: var(--brand-color-primary); max-width: 170px; font-weight: 500; }
 
-@media (min-width: 420px) {
-  .logo .pun { display: block; }
+@media (min-width: 544px) {
+  .logo .pun{ display: block; }
 }
 
-.glavni-meni { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--bg-color-surface); border-bottom: 1px solid var(--border-color-surface); box-shadow: var(--shadow-surface); }
+.glavni-meni{ display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--bg-color-default); border-bottom: 1px solid var(--border-color-default); box-shadow: var(--shadow-surface); }
 
-.glavni-meni.otvoren { display: block; }
+.glavni-meni.otvoren{ display: block; }
 
-.glavni-meni ul { list-style: none; margin: 0; padding: 8px 16px 20px; }
+.glavni-meni ul{ list-style: none; margin: 0; padding: 8px 16px 20px; }
 
-.glavni-meni li { margin: 0; }
+.glavni-meni li{ margin: 0; }
 
-:where(.glavni-meni) a { white-space: nowrap; display: flex; align-items: center; min-height: 52px; padding: 0 12px; color: var(--fg-color-content); text-decoration: none; font-weight: 600; border-radius: var(--border-radius-medium); font-size: 1.05rem; }
+:where(.glavni-meni) a{ white-space: nowrap; display: flex; align-items: center; min-height: 52px; padding: 0 12px; color: var(--fg-color-default); text-decoration: none; font-weight: 600; border-radius: var(--border-radius-medium); font-size: 1.05rem; }
 
-.glavni-meni a:hover, .glavni-meni a[aria-current="page"] { background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
+.glavni-meni a:hover, .glavni-meni a[aria-current="page"]{ background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
 
-.glavni-meni .cta-mob { display: flex; gap: 10px; padding: 12px 12px 0; flex-wrap: wrap; }
+.glavni-meni .cta-mob{ display: flex; gap: 10px; padding: 12px 12px 0; flex-wrap: wrap; }
 
-.zaglavlje .cta { display: none; gap: 10px; }
+.zaglavlje .cta{ display: none; gap: 10px; }
 
-@media (min-width: 1180px) {
-  .glavni-meni { display: block; position: static; box-shadow: none; border: 0; margin-left: auto; }
-  .glavni-meni ul { display: flex; padding: 0; gap: 2px; }
-  :where(.glavni-meni) a { min-height: 48px; font-size: .95rem; padding: 0 12px; }
-  .glavni-meni .cta-mob { display: none; }
-  .zaglavlje .cta { display: flex; }
+@media (min-width: 1280px) {
+  .glavni-meni{ display: block; position: static; box-shadow: none; border: 0; margin-left: auto; }
+  .glavni-meni ul{ display: flex; padding: 0; gap: 2px; }
+  :where(.glavni-meni) a{ min-height: 48px; font-size: .95rem; padding: 0 12px; }
+  .glavni-meni .cta-mob{ display: none; }
+  .zaglavlje .cta{ display: flex; }
 }
 
-@media (min-width: 1180px) and (max-width: 1679px) {
-  .zaglavlje .logo .pun { display: none; }
+@media (min-width: 1280px) and (max-width: 1679px) {
+  .zaglavlje .logo .pun{ display: none; }
 }
 
-.zaglavlje .dugme { font-weight: 600; }
+.zaglavlje .dugme{ font-weight: 600; }
 
-.topbar { font-weight: 400; }
+.topbar{ font-weight: 400; }
 
 /* ---------- Ilustracije ---------- */
-.zaglavlje-red { display: flex; gap: 24px; align-items: center; justify-content: space-between; }
+.zaglavlje-red{ display: flex; gap: 24px; align-items: center; justify-content: space-between; }
 
-.zaglavlje-red > div { min-width: 0; }
+.zaglavlje-red > div{ min-width: 0; }
 
-@media (max-width: 759px) {
-  .zaglavlje-red { flex-direction: column-reverse; align-items: flex-start; gap: 6px; }
+@media (max-width: 767.98px) {
+  .zaglavlje-red{ flex-direction: column-reverse; align-items: flex-start; gap: 6px; }
 }
 
 /* Gornja traka: tiši izgled, jezik i pismo kao jedna segmentirana kontrola */
-.topbar { font-size: .875rem; }
+.topbar{ font-size: .875rem; }
 
-.topbar .alati { gap: 10px; flex-wrap: nowrap; }
+.topbar .alati{ gap: 10px; flex-wrap: nowrap; }
 
 /* ---------- Glavni meni: podmeniji, poravnanje, jedno dugme ---------- */
-.glavni-meni .ima-pod { display: block; }
+.glavni-meni .ima-pod{ display: block; }
 
-.glavni-meni .pod-dugme { width: 100%; min-height: 52px; padding: 0 12px; justify-content: space-between; font-size: 1.05rem; font-weight: 600; color: var(--fg-color-content); border-radius: var(--border-radius-medium); }
+.glavni-meni .pod-dugme{ width: 100%; min-height: 52px; padding: 0 12px; justify-content: space-between; font-size: 1.05rem; font-weight: 600; color: var(--fg-color-default); border-radius: var(--border-radius-medium); }
 
-.glavni-meni .pod-dugme:hover { background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
+.glavni-meni .pod-dugme:hover{ background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
 
-.glavni-meni .podmeni { display: none; grid-column: 1 / -1; list-style: none; margin: 0 0 8px; padding: 4px 0 4px 14px; border-left: 2px solid var(--brand-color-primary-muted); }
+.glavni-meni .podmeni{ display: none; grid-column: 1 / -1; list-style: none; margin: 0 0 8px; padding: 4px 0 4px 14px; border-left: 2px solid var(--brand-color-primary-muted); }
 
-.glavni-meni .ima-pod.otvoren > .podmeni { display: block; }
+.glavni-meni .ima-pod.otvoren > .podmeni{ display: block; }
 
-.glavni-meni .podmeni a { min-height: 44px; font-size: 1rem; font-weight: 500; }
+.glavni-meni .podmeni a{ min-height: 44px; font-size: 1rem; font-weight: 500; }
 
-@media (min-width: 1180px) {
-  .zaglavlje .wrap { gap: 12px; }
-  .glavni-meni { flex: 1; margin-left: 0; display: flex; justify-content: center; }
-  .glavni-meni > ul { gap: 0; align-items: center; }
-  .glavni-meni .meni-link { font-size: .88rem; padding: 0 10px; min-height: 44px; }
-  .glavni-meni .pod-dugme { width: auto; justify-content: flex-start; padding: 0 6px 0 10px; }
-  .glavni-meni .ima-pod { display: flex; position: relative; }
+@media (min-width: 1280px) {
+  .zaglavlje .wrap{ gap: 12px; }
+  .glavni-meni{ flex: 1; margin-left: 0; display: flex; justify-content: center; }
+  .glavni-meni > ul{ gap: 0; align-items: center; }
+  .glavni-meni .meni-link{ font-size: .88rem; padding: 0 10px; min-height: 44px; }
+  .glavni-meni .pod-dugme{ width: auto; justify-content: flex-start; padding: 0 6px 0 10px; }
+  .glavni-meni .ima-pod{ display: flex; position: relative; }
 }
 
-@media (min-width: 1180px) {
-  .glavni-meni .podmeni { position: absolute; top: calc(100% + 6px); left: 0; min-width: 260px; margin: 0; padding: 8px; border: 1px solid var(--border-color-surface); border-left: 1px solid var(--border-color-surface);
-    background: var(--bg-color-surface); border-radius: var(--border-radius-medium); box-shadow: var(--shadow-surface); z-index: 60; }
-  .glavni-meni .podmeni::before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
-  .glavni-meni .podmeni a { min-height: 40px; font-size: .9rem; padding: 0 12px; white-space: nowrap; }
-  .zaglavlje .cta { align-items: center; gap: 8px; }
+@media (min-width: 1280px) {
+  .glavni-meni .podmeni{ position: absolute; top: calc(100% + 6px); left: 0; min-width: 260px; margin: 0; padding: 8px; border: 1px solid var(--border-color-default); border-left: 1px solid var(--border-color-default);
+    background: var(--bg-color-default); border-radius: var(--border-radius-medium); box-shadow: var(--shadow-surface); z-index: 60; }
+  .glavni-meni .podmeni::before{ content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 8px; }
+  .glavni-meni .podmeni a{ min-height: 40px; font-size: .9rem; padding: 0 12px; white-space: nowrap; }
+  .zaglavlje .cta{ align-items: center; gap: 8px; }
 }
 
-@media (min-width: 1180px) and (hover: hover) and (pointer: fine) {
-  .glavni-meni .ima-pod:hover > .podmeni { display: block; }
-  .glavni-meni .ima-pod.zatvoren-esc:hover > .podmeni { display: none; }
+@media (min-width: 1280px) and (hover: hover) and (pointer: fine) {
+  .glavni-meni .ima-pod:hover > .podmeni{ display: block; }
+  .glavni-meni .ima-pod.zatvoren-esc:hover > .podmeni{ display: none; }
 }
 
-body:has(.glavni-meni.otvoren) .poziv-helper { display: none; }
+body:has(.glavni-meni.otvoren) .poziv-helper{ display: none; }
 
 /* ćirilica je šira: meni malo sitniji, da stane u širinu sadržaja */
-@media (min-width: 1180px) {
-  html[lang="sr-Cyrl"] .glavni-meni .meni-link { font-size: .84rem; }
+@media (min-width: 1280px) {
+  html[lang="sr-Cyrl"] .glavni-meni .meni-link{ font-size: .84rem; }
 }
 
-.topbar .jezik > summary, .topbar .jezik[open] > summary { background: rgba(255,255,255,.06); color: #fff; border-color: rgba(255,255,255,.3); }
+.topbar .jezik > summary, .topbar .jezik[open] > summary{ background: var(--bg-color-on-emphasis); color: var(--fg-color-white); border-color: var(--border-color-on-emphasis-soft); }
 
-.topbar .jezik[open] > summary, .topbar .jezik > summary:hover { background: rgba(255,255,255,.14); }
+.topbar .jezik[open] > summary, .topbar .jezik > summary:hover{ background: var(--bg-color-on-emphasis-hover); }
 
-.topbar details.jezik { background: transparent; border: 0; padding: 0; margin: 0; box-shadow: none; border-radius: 0; }
+.topbar details.jezik{ background: transparent; border: 0; padding: 0; margin: 0; box-shadow: none; border-radius: 0; }
 
 /* ---------- 3. Gornja traka i zaglavlje ---------- */
-.topbar { background: var(--bg-color-emphasis); color: var(--fg-color-on-emphasis); font: var(--font-body-medium); }
+.topbar{ background: var(--bg-color-emphasis); color: var(--fg-color-on-emphasis); font: var(--font-body-medium); }
 
-.topbar a { color: var(--fg-color-on-emphasis); }
+.topbar a{ color: var(--fg-color-on-emphasis); }
 
-.zaglavlje { background: var(--bg-color-default); border-bottom: 1px solid var(--border-color-default); box-shadow: none; }
+.zaglavlje{ background: var(--bg-color-default); border-bottom: 1px solid var(--border-color-default); box-shadow: none; }
 
-.glavni-meni .meni-link { font: var(--font-body-medium); font-weight: var(--font-weight-semibold); color: var(--fg-color-default); border-radius: var(--border-radius-medium); padding: 6px 8px; }
+.glavni-meni .meni-link{ font: var(--font-body-medium); font-weight: var(--font-weight-semibold); color: var(--fg-color-default); border-radius: var(--border-radius-medium); padding: 6px 8px; }
 
-.glavni-meni .meni-link:hover { background: var(--control-transparent-bg-color-hover); color: var(--fg-color-default); }
+.glavni-meni .meni-link:hover{ background: var(--control-transparent-bg-color-hover); color: var(--fg-color-default); }
 
-.glavni-meni .meni-link[aria-current="page"] { background: transparent; color: var(--fg-color-default); box-shadow: inset 0 -2px 0 var(--brand-color-primary); border-radius: 0; }
+.glavni-meni .meni-link[aria-current="page"]{ background: transparent; color: var(--fg-color-default); box-shadow: inset 0 -2px 0 var(--brand-color-primary); border-radius: 0; }
 
 /* Stavka sa podmenijem = jedno dugme: natpis i strelica imaju zajednički hover i fokus */
-.glavni-meni .pod-dugme { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; cursor: pointer; text-align: left; }
+.glavni-meni .pod-dugme{ display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; cursor: pointer; text-align: left; }
 
-.glavni-meni .pod-dugme svg { flex: none; color: var(--fg-color-muted); }
+.glavni-meni .pod-dugme svg{ flex: none; color: var(--fg-color-muted); }
 
-.glavni-meni .pod-dugme:hover svg, .glavni-meni .pod-dugme[aria-expanded="true"] svg { color: currentColor; }
+.glavni-meni .pod-dugme:hover svg, .glavni-meni .pod-dugme[aria-expanded="true"] svg{ color: currentColor; }
 
-.glavni-meni .ima-pod.aktivan > .pod-dugme { box-shadow: inset 0 -2px 0 var(--brand-color-primary); border-radius: 0; }
+.glavni-meni .ima-pod.aktivan > .pod-dugme{ box-shadow: inset 0 -2px 0 var(--brand-color-primary); border-radius: 0; }
 
 /* Podmeni = Primer ActionMenu (overlay + ActionList) */
-.glavni-meni .podmeni { background: var(--overlay-bg-color, var(--bg-color-default)); border: 0; border-radius: var(--border-radius-large); box-shadow: var(--shadow-floating-small); padding: 8px; }
+.glavni-meni .podmeni{ background: var(--overlay-bg-color); border: 0; border-radius: var(--border-radius-large); box-shadow: var(--shadow-floating-small); padding: 8px; }
 
-.glavni-meni .podmeni a { font: var(--font-body-medium); color: var(--fg-color-default); text-decoration: none; border-radius: var(--border-radius-medium); padding: 6px 8px; min-height: var(--control-medium-size); display: flex; align-items: center; }
+.glavni-meni .podmeni a{ font: var(--font-body-medium); color: var(--fg-color-default); text-decoration: none; border-radius: var(--border-radius-medium); padding: 6px 8px; min-height: var(--control-medium-size); display: flex; align-items: center; }
 
-.glavni-meni .podmeni a:hover { background: var(--control-transparent-bg-color-hover); color: var(--fg-color-default); }
+.glavni-meni .podmeni a:hover{ background: var(--control-transparent-bg-color-hover); color: var(--fg-color-default); }
 
 /* ---------- Mobilni meni preko cele stranice (26. 11.) ---------- */
-@media (max-width: 1179.98px) {
-  .glavni-meni.otvoren { position: fixed; top: var(--visina-zaglavlja, 77px); left: 0; right: 0; bottom: 0; overflow-y: auto; overscroll-behavior: contain;
-    background: var(--bg-color-default, var(--bg-color-surface)); border: 0; box-shadow: none; z-index: 60; animation: meni-ulaz .18s ease-out; }
-  .glavni-meni.otvoren > ul { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
-  .glavni-meni.otvoren > ul > li { border-bottom: 1px solid var(--border-color-muted, var(--border-color-surface)); }
-  .glavni-meni.otvoren .meni-link { font-size: 1.15rem; min-height: 56px; }
-  html.meni-otvoren { overflow: hidden; }
-  .glavni-meni.otvoren .podmeni { box-shadow: none; background: transparent; border-radius: 0; border-left: 2px solid var(--brand-color-primary-muted); margin: 0 0 12px 8px; padding: 0 0 0 8px; }
-  .glavni-meni.otvoren .podmeni a { font-size: 1rem; min-height: 44px; }
+@media (max-width: 1279.98px) {
+  .glavni-meni.otvoren{ position: fixed; top: var(--visina-zaglavlja, 77px); left: 0; right: 0; bottom: 0; overflow-y: auto; overscroll-behavior: contain;
+    background: var(--bg-color-default); border: 0; box-shadow: none; z-index: 60; animation: meni-ulaz .18s ease-out; }
+  .glavni-meni.otvoren > ul{ max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
+  .glavni-meni.otvoren > ul > li{ border-bottom: 1px solid var(--border-color-muted); }
+  .glavni-meni.otvoren .meni-link{ font-size: 1.15rem; min-height: 56px; }
+  html.meni-otvoren{ overflow: hidden; }
+  .glavni-meni.otvoren .podmeni{ box-shadow: none; background: transparent; border-radius: 0; border-left: 2px solid var(--brand-color-primary-muted); margin: 0 0 12px 8px; padding: 0 0 0 8px; }
+  .glavni-meni.otvoren .podmeni a{ font-size: 1rem; min-height: 44px; }
 }
 
 /* Otvoren meni u punoj širini sadržaja, poravnat sa logotipom i dugmetom Meni (27. 11.) */
-@media (max-width: 1179.98px) {
-  .glavni-meni.otvoren > ul { max-width: var(--container-width); padding: 16px 16px 8px; }
-  .glavni-meni.otvoren .cta-mob { max-width: var(--container-width); margin: 0 auto; padding: 16px 16px 40px; display: flex; gap: 10px; flex-wrap: wrap; }
+@media (max-width: 1279.98px) {
+  .glavni-meni.otvoren > ul{ max-width: var(--container-width); padding: 16px 16px 8px; }
+  .glavni-meni.otvoren .cta-mob{ max-width: var(--container-width); margin: 0 auto; padding: 16px 16px 40px; display: flex; gap: 10px; flex-wrap: wrap; }
 }
 
-@media (max-width: 1179.98px) and (min-width: 720px) {
-  .glavni-meni.otvoren > ul, .glavni-meni.otvoren .cta-mob { padding-left: 28px; padding-right: 28px; }
+@media (max-width: 1279.98px) and (min-width: 768px) {
+  .glavni-meni.otvoren > ul, .glavni-meni.otvoren .cta-mob{ padding-left: 28px; padding-right: 28px; }
 }
 
-@media (max-width: 559.98px) {
-  .glavni-meni.otvoren .cta-mob { display: grid; grid-template-columns: 1fr; gap: 10px; }
-  .glavni-meni.otvoren .cta-mob .dugme { width: 100%; justify-content: center; text-align: center; min-height: 48px; }
+@media (max-width: 543.98px) {
+  .glavni-meni.otvoren .cta-mob{ display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .glavni-meni.otvoren .cta-mob .dugme{ width: 100%; justify-content: center; text-align: center; min-height: 48px; }
+}
+
+/* Uzan ekran (do 543px, i 320 px za WCAG 1.4.10): zaglavlje bez horizontalnog skrola */
+@media (max-width: 543.98px) {
+  .zaglavlje .wrap{ gap: 8px; }
+  .logo{ gap: 6px; }
+  .logo svg{ width: 56px; }
+  .meni-dugme{ padding: 10px 12px; }
 }

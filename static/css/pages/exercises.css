@@ -1,28 +1,28 @@
 /* ---------- Vežbe sa ilustracijama (Artritis traži vežbanje) ---------- */
-.vezbe-pravila { counter-reset: none; background: var(--brand-color-secondary-muted); border-radius: var(--border-radius-large, 12px); padding: 16px 20px 16px 40px; }
+.vezbe-pravila{ counter-reset: none; background: var(--brand-color-secondary-muted); border-radius: var(--border-radius-large); padding: 16px 20px 16px 40px; }
 
-.vezbe-mreza { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); margin: 12px 0 8px; }
+.vezbe-mreza{ display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); margin: 12px 0 8px; }
 
-.vezba { display: flex; flex-direction: column; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large, 12px); overflow: hidden; background: var(--pozadina, var(--bg-color-surface)); }
+.vezba{ display: flex; flex-direction: column; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); overflow: hidden; background: var(--pozadina, var(--bg-color-default)); }
 
-.vezba-slika { position: relative; display: flex; align-items: center; justify-content: center; height: 200px; padding: 18px; background: var(--brand-color-secondary-muted); }
+.vezba-slika{ position: relative; display: flex; align-items: center; justify-content: center; height: 200px; padding: 18px; background: var(--brand-color-secondary-muted); }
 
-.vezba:nth-child(even) .vezba-slika { background: var(--brand-color-primary-muted); }
+.vezba:nth-child(even) .vezba-slika{ background: var(--brand-color-primary-muted); }
 
-.vezba-crtez { display: block; height: 100%; max-width: 100%; background: var(--fg-color-content); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center; }
+.vezba-crtez{ display: block; height: 100%; max-width: 100%; background: var(--fg-color-default); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center; }
 
-.vezba-broj { position: absolute; top: 10px; left: 10px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .9rem; background: var(--bg-color-surface, #fff); color: var(--brand-color-primary-strong); border: 1px solid var(--border-color-surface); }
+.vezba-broj{ position: absolute; top: 10px; left: 10px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .9rem; background: var(--bg-color-default); color: var(--brand-color-primary-strong); border: 1px solid var(--border-color-default); }
 
-.vezba:nth-child(odd) .vezba-broj { color: var(--brand-color-secondary-strong); }
+.vezba:nth-child(odd) .vezba-broj{ color: var(--brand-color-secondary-strong); }
 
-.vezba-tekst { padding: 14px 16px 16px; }
+.vezba-tekst{ padding: 14px 16px 16px; }
 
-.vezba-tekst h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.vezba-tekst h3{ margin: 0 0 6px; font-size: 1.05rem; }
 
-.vezba-tekst p { margin: 0; }
+.vezba-tekst p{ margin: 0; }
 
-.vezbe-pdf { margin-top: 32px; padding: 20px 24px; border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large, 12px); background: var(--brand-color-primary-muted); }
+.vezbe-pdf{ margin-top: 32px; padding: 20px 24px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); background: var(--brand-color-primary-muted); }
 
-.vezbe-pdf h2 { margin-top: 0; }
+.vezbe-pdf h2{ margin-top: 0; }
 
-.vezbe-pdf .pomoc { font-size: .85rem; color: var(--fg-color-content-muted); margin-top: 12px; }
+.vezbe-pdf .pomoc{ font-size: .85rem; color: var(--fg-color-muted); margin-top: 12px; }

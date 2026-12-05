@@ -1,8 +1,8 @@
-.filter-polje { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.filter-polje{ display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 
-.filter-polje label { font-weight: 700; margin: 0; }
+.filter-polje label{ font-weight: 700; margin: 0; }
 
-select.polje {
+select.polje{
   -webkit-appearance: none; appearance: none;
   padding-right: 52px;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B2330' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
@@ -10,47 +10,47 @@ select.polje {
   cursor: pointer;
 }
 
-html[data-tema="tamna"] select.polje {
+html[data-tema="tamna"] select.polje{
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F2EBF1' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
 }
 
 @media (forced-colors: active) {
-  select.polje { -webkit-appearance: auto; appearance: auto; background-image: none; padding-right: 12px; }
+  select.polje{ -webkit-appearance: auto; appearance: auto; background-image: none; padding-right: 12px; }
 }
 
 /* ---- polja obrazaca, izbor grada (26. 11.) ---- */
-.polje { font: inherit; color: var(--fg-color-content); background-color: var(--bg-color-surface); border: 2px solid var(--border-color-surface); border-radius: var(--border-radius-medium); min-height: 48px; padding: 10px 14px; box-sizing: border-box; width: 100%; max-width: 100%; }
+.polje{ font: inherit; color: var(--fg-color-default); background-color: var(--bg-color-default); border: 2px solid var(--border-color-default); border-radius: var(--border-radius-medium); min-height: 48px; padding: 10px 14px; box-sizing: border-box; width: 100%; max-width: 100%; }
 
-.polje:focus { border-color: var(--brand-color-secondary-strong); outline: none; box-shadow: 0 0 0 3px var(--brand-color-secondary-muted); }
+.polje:focus{ border-color: var(--brand-color-secondary-strong); outline: none; box-shadow: 0 0 0 3px var(--brand-color-secondary-muted); }
 
-.polje[aria-invalid="true"] { border-color: var(--brand-color-primary-strong); }
+.polje[aria-invalid="true"]{ border-color: var(--brand-color-primary-strong); }
 
-textarea.polje { min-height: 110px; resize: vertical; }
+textarea.polje{ min-height: 110px; resize: vertical; }
 
-.polje-red { display: grid; gap: 6px; }
+.polje-red{ display: grid; gap: 6px; }
 
-.polje-red label { font-weight: 700; }
+.polje-red label{ font-weight: 700; }
 
-.polje-dva { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.polje-dva{ display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
 
 /* ---------- 5. Polja (Primer TextInput, Select, Checkbox, FormControl) ---------- */
-.polje, select.polje {
+.polje, select.polje{
   font: var(--font-body-large); color: var(--fg-color-default);
   min-height: var(--control-large-size); padding: 0 var(--control-large-padding-inline-normal);
   background-color: var(--bg-color-default); border: 1px solid var(--control-border-color-rest);
   border-radius: var(--border-radius-medium); box-shadow: var(--shadow-inset);
 }
 
-textarea.polje { padding-top: 8px; padding-bottom: 8px; min-height: 96px; }
+textarea.polje{ padding-top: 8px; padding-bottom: 8px; min-height: 96px; }
 
-.polje:focus, select.polje:focus {
+.polje:focus, select.polje:focus{
   border-color: var(--focus-outline-color); outline: 2px solid var(--focus-outline-color); outline-offset: -1px; box-shadow: none;
 }
 
-.polje[aria-invalid="true"] { border-color: var(--border-color-danger-emphasis); }
+.polje[aria-invalid="true"]{ border-color: var(--border-color-danger-emphasis); }
 
-select.polje { padding-right: 48px; background-position: right 16px center; background-size: 20px 20px; }
+select.polje{ padding-right: 48px; background-position: right 16px center; background-size: 20px 20px; }
 
-select.polje { background-image: url("data:image/svg+xml,%3Csvg fill='%231f2328' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M12.78 5.22a.749.749 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.06 0L3.22 6.28a.749.749 0 1 1 1.06-1.06L8 8.939l3.72-3.719a.749.749 0 0 1 1.06 0Z'/%3E%3C/svg%3E"); background-size: 16px 16px; }
+select.polje{ background-image: url("data:image/svg+xml,%3Csvg fill='%231f2328' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M12.78 5.22a.749.749 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.06 0L3.22 6.28a.749.749 0 1 1 1.06-1.06L8 8.939l3.72-3.719a.749.749 0 0 1 1.06 0Z'/%3E%3C/svg%3E"); background-size: 16px 16px; }
 
-html[data-tema="tamna"] select.polje { background-image: url("data:image/svg+xml,%3Csvg fill='%23f0f6fc' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M12.78 5.22a.749.749 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.06 0L3.22 6.28a.749.749 0 1 1 1.06-1.06L8 8.939l3.72-3.719a.749.749 0 0 1 1.06 0Z'/%3E%3C/svg%3E"); }
+html[data-tema="tamna"] select.polje{ background-image: url("data:image/svg+xml,%3Csvg fill='%23f0f6fc' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M12.78 5.22a.749.749 0 0 1 0 1.06l-4.25 4.25a.749.749 0 0 1-1.06 0L3.22 6.28a.749.749 0 1 1 1.06-1.06L8 8.939l3.72-3.719a.749.749 0 0 1 1.06 0Z'/%3E%3C/svg%3E"); }

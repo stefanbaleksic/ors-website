@@ -1,8 +1,8 @@
-.boja-uzorak { width: 44px; height: 44px; border-radius: var(--border-radius-medium); flex: none; border: 1px solid var(--border-color-surface); }
+.boja-uzorak{ width: 44px; height: 44px; border-radius: var(--border-radius-medium); flex: none; border: 1px solid var(--border-color-default); }
 
 /* Stranica komponenti */
-.uzorci { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px 16px; }
+.uzorci{ list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px 16px; }
 
-.uzorci li { display: flex; align-items: center; gap: 10px; font: var(--font-body-medium); }
+.uzorci li{ display: flex; align-items: center; gap: 10px; font: var(--font-body-medium); }
 
-.uzorak { width: 32px; height: 32px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); flex: none; }
+.uzorak{ width: 32px; height: 32px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); flex: none; }

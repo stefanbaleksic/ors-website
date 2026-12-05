@@ -1,40 +1,40 @@
 /* Senke. Kao i boje, menjaju se sa temom; vrednosti su primitive boje sa providnošću. */
 /* Semantic senke, svetla tema: ime kaže namenu, vrednost pokazuje na primitive. */
 :root {
-  --shadow-floating-large: 0px 0px 0px 1px var(--color-gray-8),0px 40px 80px 0px var(--color-gray-21-a24);
-  --shadow-floating-small: 0px 0px 0px 1px var(--color-gray-8-a50),0px 6px 12px -3px var(--color-gray-21-a4),0px 6px 18px 0px var(--color-gray-21-a12);
-  --shadow-inset: inset 0px 1px 0px 0px var(--color-gray-23-a4);
-  --shadow-resting-small: 0px 1px 1px 0px var(--color-gray-23-a6),0px 1px 3px 0px var(--color-gray-23-a6);
-  --shadow-resting-xsmall: 0px 1px 1px 0px var(--color-gray-23-a6);
-  --shadow-surface: 0px 1px 1px 0px var(--color-gray-23-a6),0px 1px 3px 0px var(--color-gray-23-a6);
+  --shadow-floating-large: 0px 0px 0px 1px var(--color-gray-6),0px 40px 80px 0px var(--color-gray-10-a24);
+  --shadow-floating-small: 0px 0px 0px 1px var(--color-gray-6-a50),0px 6px 12px -3px var(--color-gray-10-a4),0px 6px 18px 0px var(--color-gray-10-a12);
+  --shadow-inset: inset 0px 1px 0px 0px var(--color-gray-11-a4);
+  --shadow-resting-small: 0px 1px 1px 0px var(--color-gray-11-a6),0px 1px 3px 0px var(--color-gray-11-a6);
+  --shadow-resting-xsmall: 0px 1px 1px 0px var(--color-gray-11-a6);
+  --shadow-surface: 0px 1px 1px 0px var(--color-gray-11-a6),0px 1px 3px 0px var(--color-gray-11-a6);
 }
 
 /* Tamna tema: samo ono što se razlikuje od svetle. */
 html[data-tema="tamna"] {
-  --shadow-floating-large: 0px 0px 0px 1px var(--color-gray-16),0px 24px 48px 0px var(--color-gray-29);
-  --shadow-floating-small: 0px 0px 0px 1px var(--color-gray-16),0px 6px 12px -3px var(--color-gray-29-a40),0px 6px 18px 0px var(--color-gray-29-a40);
-  --shadow-inset: inset 0px 1px 0px 0px var(--color-gray-29-a24);
-  --shadow-resting-small: 0px 1px 1px 0px var(--color-gray-29-a60),0px 1px 3px 0px var(--color-gray-29-a60);
-  --shadow-resting-xsmall: 0px 1px 1px 0px var(--color-gray-29-a80);
-  --shadow-surface: 0 1px 2px var(--color-gray-30-a40),0 8px 24px var(--color-gray-30-a35);
+  --shadow-floating-large: 0px 0px 0px 1px var(--color-plum-5),0px 24px 48px 0px var(--color-plum-15);
+  --shadow-floating-small: 0px 0px 0px 1px var(--color-plum-5),0px 6px 12px -3px var(--color-plum-15-a40),0px 6px 18px 0px var(--color-plum-15-a40);
+  --shadow-inset: inset 0px 1px 0px 0px var(--color-plum-15-a24);
+  --shadow-resting-small: 0px 1px 1px 0px var(--color-plum-15-a60),0px 1px 3px 0px var(--color-plum-15-a60);
+  --shadow-resting-xsmall: 0px 1px 1px 0px var(--color-plum-15-a80);
+  --shadow-surface: 0 1px 2px var(--color-black-a40),0 8px 24px var(--color-black-a35);
 }
 
 /* Visok kontrast (meni Prikaz), svetla tema. */
 html.visok-kontrast {
-  --shadow-floating-large: 0px 0px 0px 1px var(--color-gray-15),0px 40px 80px 0px var(--color-gray-21-a24);
-  --shadow-floating-small: 0px 0px 0px 1px var(--color-gray-15-a50),0px 6px 12px -3px var(--color-gray-21-a4),0px 6px 18px 0px var(--color-gray-21-a12);
-  --shadow-inset: inset 0px 1px 0px 0px var(--color-gray-29-a4);
-  --shadow-resting-small: 0px 1px 1px 0px var(--color-gray-29-a6),0px 1px 3px 0px var(--color-gray-29-a6);
-  --shadow-resting-xsmall: 0px 1px 1px 0px var(--color-gray-29-a6);
-  --shadow-surface: 0px 1px 1px 0px var(--color-gray-29-a6),0px 1px 3px 0px var(--color-gray-29-a6);
+  --shadow-floating-large: 0px 0px 0px 1px var(--color-gray-9),0px 40px 80px 0px var(--color-gray-10-a24);
+  --shadow-floating-small: 0px 0px 0px 1px var(--color-gray-9-a50),0px 6px 12px -3px var(--color-gray-10-a4),0px 6px 18px 0px var(--color-gray-10-a12);
+  --shadow-inset: inset 0px 1px 0px 0px var(--color-gray-12-a4);
+  --shadow-resting-small: 0px 1px 1px 0px var(--color-gray-12-a6),0px 1px 3px 0px var(--color-gray-12-a6);
+  --shadow-resting-xsmall: 0px 1px 1px 0px var(--color-gray-12-a6);
+  --shadow-surface: 0px 1px 1px 0px var(--color-gray-12-a6),0px 1px 3px 0px var(--color-gray-12-a6);
 }
 
 /* Visok kontrast, tamna tema. */
 html.visok-kontrast[data-tema="tamna"] {
-  --shadow-floating-large: 0px 0px 0px 1px var(--color-gray-9),0px 24px 48px 0px var(--color-gray-29);
-  --shadow-floating-small: 0px 0px 0px 1px var(--color-gray-9),0px 6px 12px -3px var(--color-gray-29-a40),0px 6px 18px 0px var(--color-gray-29-a40);
-  --shadow-inset: inset 0px 1px 0px 0px var(--color-gray-29-a24);
-  --shadow-resting-small: 0px 1px 1px 0px var(--color-gray-29-a60),0px 1px 3px 0px var(--color-gray-29-a60);
-  --shadow-resting-xsmall: 0px 1px 1px 0px var(--color-gray-29-a80);
-  --shadow-surface: 0 1px 2px var(--color-gray-30-a40),0 8px 24px var(--color-gray-30-a35);
+  --shadow-floating-large: 0px 0px 0px 1px var(--color-plum-2),0px 24px 48px 0px var(--color-plum-15);
+  --shadow-floating-small: 0px 0px 0px 1px var(--color-plum-2),0px 6px 12px -3px var(--color-plum-15-a40),0px 6px 18px 0px var(--color-plum-15-a40);
+  --shadow-inset: inset 0px 1px 0px 0px var(--color-plum-15-a24);
+  --shadow-resting-small: 0px 1px 1px 0px var(--color-plum-15-a60),0px 1px 3px 0px var(--color-plum-15-a60);
+  --shadow-resting-xsmall: 0px 1px 1px 0px var(--color-plum-15-a80);
+  --shadow-surface: 0 1px 2px var(--color-black-a40),0 8px 24px var(--color-black-a35);
 }

@@ -1,0 +1,7 @@
+/* Prazno stanje (Primer Blankslate): kada nema rezultata, vesti ili događaja, kaže zašto i šta dalje. */
+.prazno{ display: flex; flex-direction: column; align-items: center; gap: var(--space-2); max-width: 32rem; margin: var(--space-8) auto; padding: var(--space-8) var(--space-6); text-align: center; color: var(--fg-color-muted); }
+.prazno-okvir{ max-width: none; border: 1px dashed var(--border-color-default); border-radius: var(--border-radius-large); background: var(--bg-color-muted); }
+.prazno .ikonica{ --ikonica-velicina: 2rem; margin-bottom: var(--space-2); color: var(--fg-color-muted); }
+.prazno-naslov{ margin: 0; font-size: var(--font-size-title-medium); font-weight: var(--font-weight-semibold); color: var(--fg-color-default); }
+.prazno p{ margin: 0; }
+.prazno-akcija{ margin-top: var(--space-4); }

@@ -1,3 +1,3 @@
-.mediji-boje { list-style: none; padding: 0; margin: 12px 0 18px; display: flex; flex-wrap: wrap; gap: 16px; }
+.mediji-boje{ list-style: none; padding: 0; margin: 12px 0 18px; display: flex; flex-wrap: wrap; gap: 16px; }
 
-.mediji-boje li { display: flex; align-items: center; gap: 10px; flex: 1 1 200px; }
+.mediji-boje li{ display: flex; align-items: center; gap: 10px; flex: 1 1 200px; }

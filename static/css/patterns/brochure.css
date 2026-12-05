@@ -1,23 +1,23 @@
 /* Slike iz brošura na stranicama vodic-* */
-.brosura-slika { margin: 16px 0 24px; }
+.brosura-slika{ margin: 16px 0 24px; }
 
-.brosura-slika img { display: block; width: auto; max-width: 100%; height: auto; max-height: 460px; border-radius: var(--border-radius-medium); background: #fff; }
+.brosura-slika img{ display: block; width: auto; max-width: 100%; height: auto; max-height: 460px; border-radius: var(--border-radius-medium); background: var(--fg-color-white); }
 
-.brosura-slika img[alt=""] { max-height: 260px; }
+.brosura-slika img[alt=""]{ max-height: 260px; }
 
-.brosura-slika figcaption { margin-top: 8px; font-size: .9rem; line-height: 1.45; color: var(--fg-color-content-muted); max-width: 60ch; }
+.brosura-slika figcaption{ margin-top: 8px; font-size: .9rem; line-height: 1.45; color: var(--fg-color-muted); max-width: 60ch; }
 
 /* liste i listići za štampu */
-.polja-stampa p { display: flex; flex-wrap: wrap; gap: .25em .5em; align-items: flex-end; }
+.polja-stampa p{ display: flex; flex-wrap: wrap; gap: .25em .5em; align-items: flex-end; }
 
-.linije-za-upis li { margin: .9em 0; }
+.linije-za-upis li{ margin: .9em 0; }
 
-.linije-za-upis .linija { width: 100%; }
+.linije-za-upis .linija{ width: 100%; }
 
-.kvadratici { list-style: none; padding-left: 0; }
+.kvadratici{ list-style: none; padding-left: 0; }
 
-.kvadratici li { position: relative; padding-left: 1.8em; margin: .4em 0; }
+.kvadratici li{ position: relative; padding-left: 1.8em; margin: .4em 0; }
 
-.kvadratici li::before { content: ""; position: absolute; left: 0; top: .2em; width: 1em; height: 1em; border: 1.5px solid var(--border-color-emphasis); border-radius: 3px; }
+.kvadratici li::before{ content: ""; position: absolute; left: 0; top: .2em; width: 1em; height: 1em; border: 1.5px solid var(--border-color-emphasis); border-radius: 3px; }
 
-.stampa-podnozje { display: none; }
+.stampa-podnozje{ display: none; }

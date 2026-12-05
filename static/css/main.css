@@ -6,6 +6,8 @@
 @import "foundation/color-semantic.css";
 @import "foundation/color-dark.css";
 @import "foundation/color-contrast.css";
+@import "foundation/color-data.css";
+@import "foundation/color-component.css";
 @import "foundation/typography.css";
 @import "foundation/spacing.css";
 @import "foundation/radius.css";
@@ -52,6 +54,13 @@
 @import "components/read-aloud.css";
 @import "components/segmented-control.css";
 @import "components/toggle-switch.css";
+@import "components/heading.css";
+@import "components/stack.css";
+@import "components/icon.css";
+@import "components/empty-state.css";
+@import "components/toast.css";
+@import "components/spinner.css";
+@import "components/link-card.css";
 
 /* 5. Patterns: veći delovi stranice sastavljeni od komponenti */
 @import "patterns/cookie-banner.css";

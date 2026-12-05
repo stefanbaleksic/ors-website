@@ -1,13 +1,13 @@
-html.veci-tekst { font-size: 131.25%; }
+html.veci-tekst{ font-size: 131.25%; }
 
-html.najveci-tekst { font-size: 150%; }
+html.najveci-tekst{ font-size: 150%; }
 
-html.veci-tekst { font-size: 118.75%; }
+html.veci-tekst{ font-size: 118.75%; }
 
 /* ---------- Panel „Prikaz i pristupačnost“ (Primer Dialog, sa desne strane) ---------- */
-html.najveci-tekst { font-size: 137.5%; }
+html.najveci-tekst{ font-size: 137.5%; }
 
 /* Veći razmak (WCAG 1.4.12: redovi 1,5+, pasusi 2×, slova 0,12 i reči 0,16 veličine slova) */
-html.razmak :is(main, .podnozje) :is(p, li, dd, dt, td, th, blockquote, figcaption, label, h1, h2, h3, h4) { line-height: 1.9 !important; letter-spacing: .06em !important; word-spacing: .16em !important; }
+html.razmak :is(main, .podnozje) :is(p, li, dd, dt, td, th, blockquote, figcaption, label, h1, h2, h3, h4){ line-height: 1.9 !important; letter-spacing: .06em !important; word-spacing: .16em !important; }
 
-html.razmak main p { margin-bottom: 1.6em; }
+html.razmak main p{ margin-bottom: 1.6em; }

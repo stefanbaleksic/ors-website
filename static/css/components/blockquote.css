@@ -1,15 +1,15 @@
 /* ---------- Citat ---------- */
-.citat { background: var(--bg-color-surface); border-radius: var(--border-radius-large); padding: 32px 28px; position: relative; border: 1px solid var(--border-color-surface); }
+.citat{ background: var(--bg-color-default); border-radius: var(--border-radius-large); padding: 32px 28px; position: relative; border: 1px solid var(--border-color-default); }
 
-.citat blockquote { margin: 0; font-size: clamp(1.15rem, 2.4vw, 1.45rem); font-weight: 600; line-height: 1.5; }
+.citat blockquote{ margin: 0; font-size: clamp(1.15rem, 2.4vw, 1.45rem); font-weight: 600; line-height: 1.5; }
 
-.citat blockquote::before { content: "„"; font-size: 4.5rem; line-height: 1; height: .55em; overflow: hidden; color: var(--brand-color-secondary); display: block; margin-bottom: 12px; font-family: Georgia, serif; }
+.citat blockquote::before{ content: "„"; font-size: 4.5rem; line-height: 1; height: .55em; overflow: hidden; color: var(--brand-color-secondary); display: block; margin-bottom: 12px; font-family: Georgia, serif; }
 
-.citat figcaption { margin-top: 14px; color: var(--fg-color-content-muted); }
+.citat figcaption{ margin-top: 14px; color: var(--fg-color-muted); }
 
-.citat figcaption:has(.portret-mali) { display: flex; align-items: center; gap: 12px; }
+.citat figcaption:has(.portret-mali){ display: flex; align-items: center; gap: 12px; }
 
-.citat figcaption .portret-mali { display: block; margin: 0; border-radius: 50%; flex: none; }
+.citat figcaption .portret-mali{ display: block; margin: 0; border-radius: 50%; flex: none; }
 
 /* Početna: sitne vizuelne popravke */
-.citat blockquote::before { content: "\201C"; height: .5em; line-height: 1; margin-bottom: 8px; }
+.citat blockquote::before{ content: "\201C"; height: .5em; line-height: 1; margin-bottom: 8px; }

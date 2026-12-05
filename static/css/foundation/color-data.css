@@ -1,0 +1,74 @@
+/* Boje za ilustracije i podatke (kao Primer data-vis tokeni): kategorije na karticama vesti bez fotografije i mapa podružnica.
+   Ovo su jedine boje van primitive skale: svaka kategorija ima svoj par pozadina/tekst i boju ukrasnih krugova. */
+:root {
+  /* kartica vesti bez fotografije: podrazumevana (rezeda) */
+  --category-default-bg-color: #E3F4EE;
+  --category-default-fg-color: #1B735D;
+  --category-default-accent-color: #3AB89A;
+  --category-default-accent-2-color: #B8188A;
+  --category-0-bg-color: #DDF3EC;
+  --category-0-fg-color: #145A48;
+  --category-1-bg-color: #E6F0FA;
+  --category-1-fg-color: #1D4E89;
+  --category-1-accent-color: #4A90D9;
+  --category-2-bg-color: #EFEAF8;
+  --category-2-fg-color: #4B2E83;
+  --category-2-accent-color: #8D6BD1;
+  --category-3-bg-color: #FBE6F3;
+  --category-3-fg-color: #8A1068;
+  --category-3-accent-color: #E07BBF;
+  --category-4-bg-color: #FFF1DF;
+  --category-4-fg-color: #7A4300;
+  --category-4-accent-color: #F0A23B;
+  --category-5-bg-color: #E3F4EE;
+  --category-5-fg-color: #1B735D;
+  --category-6-bg-color: #E3ECFB;
+  --category-6-fg-color: #1F3F86;
+  --category-6-accent-color: #5B84E0;
+  --category-6-accent-2-color: #F2C94C;
+  --category-7-bg-color: #E8F5F9;
+  --category-7-fg-color: #0F5568;
+  --category-7-accent-color: #3BA6C4;
+  --category-8-bg-color: #F1EFE9;
+  --category-8-fg-color: #4A4031;
+  --category-8-accent-color: #B59B6A;
+
+  /* mapa podružnica */
+  --map-sea-color: #eef4f8;
+  --map-neighbor-color: #f6f7f8;
+  --map-border-color: #c9d1d9;
+  --map-serbia-color: #e3f4ee;
+  --map-serbia-border-color: #2f9a80;
+  --map-river-color: #9cc7e4;
+}
+
+html[data-tema="tamna"] {
+  --category-default-bg-color: #1d2a27;
+  --category-default-fg-color: #CFEFE5;
+  --category-0-bg-color: #1d2a27;
+  --category-0-fg-color: #CFEFE5;
+  --category-1-bg-color: #1a2436;
+  --category-1-fg-color: #CFE0FA;
+  --category-2-bg-color: #251f33;
+  --category-2-fg-color: #E2D8F7;
+  --category-3-bg-color: #33192b;
+  --category-3-fg-color: #F7D4EA;
+  --category-4-bg-color: #2e2618;
+  --category-4-fg-color: #F6E3C6;
+  --category-5-bg-color: #1d2a27;
+  --category-5-fg-color: #CFEFE5;
+  --category-6-bg-color: #1a2436;
+  --category-6-fg-color: #CFE0FA;
+  --category-7-bg-color: #172b31;
+  --category-7-fg-color: #CDEDF5;
+  --category-8-bg-color: #2e2618;
+  --category-8-fg-color: #F6E3C6;
+
+  /* more i reke ostaju plavi; susedne zemlje i granice su iz ORS tamne palete */
+  --map-sea-color: #0f1a22;
+  --map-neighbor-color: var(--bg-color-muted);
+  --map-border-color: var(--border-color-default);
+  --map-serbia-color: #173a31;
+  --map-serbia-border-color: #3ab89a;
+  --map-river-color: #2f5f80;
+}

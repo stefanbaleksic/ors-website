@@ -1,26 +1,26 @@
-.sadrzaj-raspored { display: grid; gap: 32px; padding-top: 36px; padding-bottom: 56px; }
+.sadrzaj-raspored{ display: grid; gap: 32px; padding-top: 36px; padding-bottom: 56px; }
 
-@media (min-width: 980px) {
-  .sadrzaj-raspored { grid-template-columns: minmax(0, 1fr) 320px; gap: 48px; padding-top: 52px; padding-bottom: 80px; }
+@media (min-width: 1012px) {
+  .sadrzaj-raspored{ grid-template-columns: minmax(0, 1fr) 320px; gap: 48px; padding-top: 52px; padding-bottom: 80px; }
 }
 
-.sadrzaj-stranice { list-style: none; padding: 0; margin: 0; }
+.sadrzaj-stranice{ list-style: none; padding: 0; margin: 0; }
 
-.sadrzaj-stranice a { display: block; padding: 8px 0; text-decoration: none; font-weight: 700; color: var(--fg-color-content); border-bottom: 1px solid var(--border-color-surface); }
+.sadrzaj-stranice a{ display: block; padding: 8px 0; text-decoration: none; font-weight: 700; color: var(--fg-color-default); border-bottom: 1px solid var(--border-color-default); }
 
-.sadrzaj-stranice li:last-child a { border-bottom: 0; }
+.sadrzaj-stranice li:last-child a{ border-bottom: 0; }
 
-.sadrzaj-stranice a:hover { color: var(--brand-color-primary-strong); }
+.sadrzaj-stranice a:hover{ color: var(--brand-color-primary-strong); }
 
-.sadrzaj-raspored > * { min-width: 0; }
+.sadrzaj-raspored > *{ min-width: 0; }
 
-@media (min-width: 980px) {
-  .sadrzaj-raspored .bolesti-lista { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 1012px) {
+  .sadrzaj-raspored .bolesti-lista{ grid-template-columns: repeat(2, 1fr); }
 }
 
 /* "Na ovoj stranici" = Primer NavList */
-.sadrzaj-stranice a { display: flex; align-items: center; min-height: var(--control-medium-size); padding: 6px 8px; font: var(--font-body-medium); font-weight: var(--font-weight-normal); color: var(--fg-color-default); text-decoration: none; border-radius: var(--border-radius-medium); border: 0 !important; }
+.sadrzaj-stranice a{ display: flex; align-items: center; min-height: var(--control-medium-size); padding: 6px 8px; font: var(--font-body-medium); font-weight: var(--font-weight-normal); color: var(--fg-color-default); text-decoration: none; border-radius: var(--border-radius-medium); border: 0 !important; }
 
-.sadrzaj-stranice a:hover { background: var(--control-transparent-bg-color-hover); color: var(--fg-color-default); }
+.sadrzaj-stranice a:hover{ background: var(--control-transparent-bg-color-hover); color: var(--fg-color-default); }
 
-.sadrzaj-stranice li { border: 0 !important; margin: 0; padding: 0; }
+.sadrzaj-stranice li{ border: 0 !important; margin: 0; padding: 0; }

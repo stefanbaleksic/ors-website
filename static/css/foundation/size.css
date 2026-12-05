@@ -1,5 +1,12 @@
 /* Veličine kontrola (GitHub Primer) i širina sadržaja. */
+/* Prelomne tačke (GitHub Primer): 544 / 768 / 1012 / 1280 px. CSS promenljive ne rade u @media, pa ove vrednosti služe kao pravilo:
+   @media (min-width: 544px | 768px | 1012px | 1280px) i (max-width: 543.98px | 767.98px | 1011.98px | 1279.98px).
+   Izuzeci 1440/1600/1680 px su mesta gde dug tekst u zaglavlju tek staje (pun naziv uz logo, meni sa fontom za disleksiju). */
 :root {
+  --breakpoint-small: 544px;
+  --breakpoint-medium: 768px;
+  --breakpoint-large: 1012px;
+  --breakpoint-xlarge: 1280px;
   --control-small-size: 1.75rem;              /* 28 px */
   --control-medium-size: 2rem;                /* 32 px */
   --control-large-size: 2.5rem;               /* 40 px */

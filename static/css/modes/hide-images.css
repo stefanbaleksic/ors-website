@@ -1,4 +1,4 @@
 /* Sakrij slike (logotip i ikonice ostaju) */
-html.bez-slika main :is(img, picture, video, iframe, figure:has(img), .ilustracija, [class*="-slika"], [class*="bez-slike"], .hero-slika) { display: none !important; }
+html.bez-slika main :is(img, picture, video, iframe, figure:has(img), .ilustracija, [class*="-slika"], [class*="bez-slike"], .hero-slika){ display: none !important; }
 
-html.bez-slika .hero .wrap { grid-template-columns: 1fr !important; }
+html.bez-slika .hero .wrap{ grid-template-columns: 1fr !important; }

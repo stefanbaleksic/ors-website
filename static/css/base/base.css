@@ -1,105 +1,105 @@
-*, *::before, *::after { box-sizing: border-box; }
+*, *::before, *::after{ box-sizing: border-box; }
 
-html { font-size: 112.5%; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 110px; }
+html{ font-size: 112.5%; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 110px; }
 
 /* Podnožje je uvek na dnu prozora, i na kratkim stranicama */
-body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+body{ min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
 
-body > main { flex: 1 0 auto; }
+body > main{ flex: 1 0 auto; }
 
-body > * { flex-shrink: 0; }
+body > *{ flex-shrink: 0; }
 
-body {
-  margin: 0; background: var(--bg-color-surface-muted); color: var(--fg-color-content);
+body{
+  margin: 0; background: var(--bg-color-muted); color: var(--fg-color-default);
   font-family: var(--font-family-sans); line-height: 1.65; font-weight: 400;
 }
 
-img { max-width: 100%; height: auto; display: block; }
+img{ max-width: 100%; height: auto; display: block; }
 
-a { color: var(--brand-color-primary-strong); text-underline-offset: .18em; text-decoration-thickness: 1.5px; }
+a{ color: var(--brand-color-primary-strong); text-underline-offset: .18em; text-decoration-thickness: 1.5px; }
 
-a:hover { color: var(--brand-color-primary); }
+a:hover{ color: var(--brand-color-primary); }
 
-:focus-visible { outline: 3px solid var(--brand-color-secondary-strong); outline-offset: 3px; }
+:focus-visible{ outline: 3px solid var(--brand-color-secondary-strong); outline-offset: 3px; }
 
-h1, h2, h3, h4 { font-family: var(--font-family-display); line-height: 1.18; margin: 0 0 .5em; font-weight: 800; color: var(--fg-color-content); letter-spacing: -.015em; text-wrap: balance; }
+h1, h2, h3, h4{ font-family: var(--font-family-display); line-height: 1.18; margin: 0 0 .5em; font-weight: 800; color: var(--fg-color-default); letter-spacing: -.015em; text-wrap: balance; }
 
-h3, h4 { font-weight: 700; letter-spacing: -.005em; }
+h3, h4{ font-weight: 700; letter-spacing: -.005em; }
 
-h1 { font-size: clamp(2rem, 5vw, 3.1rem); }
+h1{ font-size: clamp(2rem, 5vw, 3.1rem); }
 
-h2 { font-size: clamp(1.5rem, 3.4vw, 2.1rem); }
+h2{ font-size: clamp(1.5rem, 3.4vw, 2.1rem); }
 
-h3 { font-size: 1.22rem; }
+h3{ font-size: 1.22rem; }
 
-p { margin: 0 0 1em; }
+p{ margin: 0 0 1em; }
 
-ul, ol { padding-left: 1.3em; margin: 0 0 1em; }
+ul, ol{ padding-left: 1.3em; margin: 0 0 1em; }
 
-li { margin-bottom: .35em; }
+li{ margin-bottom: .35em; }
 
-::selection { background: var(--brand-color-secondary-muted); color: var(--brand-color-secondary-strong); }
+::selection{ background: var(--brand-color-secondary-muted); color: var(--brand-color-secondary-strong); }
 
 /* Squircle (superellipse) uglovi. Gde corner-shape nije podržan, ostaju obični manji uglovi. */
 @supports (corner-shape: squircle) {
-  *, *::before, *::after { corner-shape: squircle; }
+  *, *::before, *::after{ corner-shape: squircle; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
   @keyframes uvod { from { translate: 0 10px; } to { translate: 0 0; } }
 }
 
-html[data-tema="tamna"] img:not([src$=".svg"]) { filter: brightness(.9); }
+html[data-tema="tamna"] img:not([src$=".svg"]){ filter: brightness(.9); }
 
 /* WCAG 2.4.11: dugme asistenta ne sme da pokrije fokusirani element pri dnu ekrana */
-html { scroll-padding-bottom: 88px; }
+html{ scroll-padding-bottom: 88px; }
 
 /* Zaštita od treperenja: <head> sakriva stranicu dok ovaj fajl ne stigne (vidi build.py). */
-html, html[data-tema] { visibility: visible; animation: none; background: none; }
+html, html[data-tema]{ visibility: visible; animation: none; background: none; }
 
 @media (forced-colors: active) {
-  html[class*="vid-"] { filter: none; }
+  html[class*="vid-"]{ filter: none; }
 }
 
 /* ---------- 2. Tipografija (Primer: sistemski font, body large 16px / 1.5) ---------- */
-html { font-size: 100%; }
+html{ font-size: 100%; }
 
-body { font: var(--font-body-large); color: var(--fg-color-default); background: var(--bg-color-default); letter-spacing: normal; }
+body{ font: var(--font-body-large); color: var(--fg-color-default); background: var(--bg-color-default); letter-spacing: normal; }
 
-h1, h2, h3, h4 { font-family: var(--font-family-display); letter-spacing: normal; color: var(--fg-color-default); }
+h1, h2, h3, h4{ font-family: var(--font-family-display); letter-spacing: normal; color: var(--fg-color-default); }
 
-h1 { font-size: clamp(var(--font-size-title-large), 4vw, 2.5rem); font-weight: var(--font-weight-semibold); line-height: 1.25; }
+h1{ font-size: clamp(var(--font-size-title-large), 4vw, 2.5rem); font-weight: var(--font-weight-semibold); line-height: 1.25; }
 
-h2 { font-size: 1.5rem; font-weight: var(--font-weight-semibold); line-height: 1.33; }
+h2{ font-size: 1.5rem; font-weight: var(--font-weight-semibold); line-height: 1.33; }
 
-h3 { font-size: var(--font-size-title-medium); font-weight: var(--font-weight-semibold); line-height: 1.4; }
+h3{ font-size: var(--font-size-title-medium); font-weight: var(--font-weight-semibold); line-height: 1.4; }
 
-h4 { font-size: var(--font-size-title-small); font-weight: var(--font-weight-semibold); }
+h4{ font-size: var(--font-size-title-small); font-weight: var(--font-weight-semibold); }
 
-small { font: var(--font-body-medium); color: var(--fg-color-muted); }
+small{ font: var(--font-body-medium); color: var(--fg-color-muted); }
 
 /* Linkovi: u tekstu uvek podvučeni (Primer: linkovi se ne razlikuju samo bojom) */
-a { color: var(--fg-color-accent); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a{ color: var(--fg-color-accent); text-decoration-thickness: 1px; text-underline-offset: .2em; }
 
-a:hover { color: var(--fg-color-accent); text-decoration-thickness: 2px; }
+a:hover{ color: var(--fg-color-accent); text-decoration-thickness: 2px; }
 
-main p a, main li a, main dd a, main td a { text-decoration-line: underline; }
+main p a, main li a, main dd a, main td a{ text-decoration-line: underline; }
 
 /* Fokus: Primer prsten, 2px pune boje, uvek vidljiv i na tastaturi i u forced-colors */
-:focus-visible { outline: 2px solid var(--focus-outline-color); outline-offset: 2px; box-shadow: none; }
+:focus-visible{ outline: 2px solid var(--focus-outline-color); outline-offset: 2px; box-shadow: none; }
 
 @media (forced-colors: active) {
-  :focus-visible { outline-color: Highlight; }
+  :focus-visible{ outline-color: Highlight; }
 }
 
 /* Bez squircle uglova: Primer koristi obična zaobljenja (6 px kontrole, 12 px površine) */
-* { corner-shape: round !important; }
+*{ corner-shape: round; }
 
-code { font: var(--font-code-inline); background: var(--bg-color-neutral-muted); border-radius: var(--border-radius-medium); padding: .1em .35em; }
+code{ font: var(--font-code-inline); background: var(--bg-color-neutral-muted); border-radius: var(--border-radius-medium); padding: .1em .35em; }
 
-.linija { flex: 1 1 12em; min-width: 8em; display: inline-block; border-bottom: 1px solid var(--border-color-emphasis); height: 1.4em; }
+.linija{ flex: 1 1 12em; min-width: 8em; display: inline-block; border-bottom: 1px solid var(--border-color-emphasis); height: 1.4em; }
 
-.linija.kratka { flex: 0 0 4em; min-width: 4em; }
+.linija.kratka{ flex: 0 0 4em; min-width: 4em; }
 
 @media (prefers-reduced-motion: no-preference) {
   @keyframes pr-uvod { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }

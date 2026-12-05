@@ -1,19 +1,19 @@
 /* ---------- Režim čitanja (4. 12.): ostaje samo tekst ---------- */
-html:not(.rezim-citanja) .izlaz-citanja { display: none !important; }
+html:not(.rezim-citanja) .izlaz-citanja{ display: none !important; }
 
-html.rezim-citanja .izlaz-citanja { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 12px; font: inherit; font-weight: 600; cursor: pointer;
-  color: #2B2330; background: #fff; border: 1px solid #fff; border-radius: var(--border-radius-medium); white-space: nowrap; }
+html.rezim-citanja .izlaz-citanja{ display: inline-flex; align-items: center; min-height: 36px; padding: 4px 12px; font: inherit; font-weight: 600; cursor: pointer;
+  color: var(--fg-color-ink); background: var(--fg-color-white); border: 1px solid var(--fg-color-white); border-radius: var(--border-radius-medium); white-space: nowrap; }
 
-html.rezim-citanja .izlaz-citanja:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+html.rezim-citanja .izlaz-citanja:focus-visible{ outline: 2px solid var(--fg-color-white); outline-offset: 2px; }
 
-html.rezim-citanja :is(.glavni-meni, .meni-dugme, .zaglavlje .cta, .podrzi-link, .trazi-dugme, .bocno, .poziv-helper, .app-baner, .svetski-dan, .cta-traka, .srodni, .clanak-nav, .podnozje .kolone, .sakrij-u-citanju) { display: none !important; }
+html.rezim-citanja :is(.glavni-meni, .meni-dugme, .zaglavlje .cta, .podrzi-link, .trazi-dugme, .bocno, .poziv-helper, .app-baner, .svetski-dan, .cta-traka, .srodni, .clanak-nav, .podnozje .kolone, .sakrij-u-citanju){ display: none !important; }
 
-html.rezim-citanja .sadrzaj-raspored { display: block !important; max-width: 46rem; margin-inline: auto; }
+html.rezim-citanja .sadrzaj-raspored{ display: block !important; max-width: 46rem; margin-inline: auto; }
 
-html.rezim-citanja .stranica-zaglavlje .wrap { max-width: 46rem; margin-inline: auto; }
+html.rezim-citanja .stranica-zaglavlje .wrap{ max-width: 46rem; margin-inline: auto; }
 
-html.rezim-citanja .sadrzaj-raspored > .tekst, html.rezim-citanja article.tekst { font-size: 1.12em; line-height: 1.8; max-width: none; }
+html.rezim-citanja .sadrzaj-raspored > .tekst, html.rezim-citanja article.tekst{ font-size: 1.12em; line-height: 1.8; max-width: none; }
 
-html.rezim-citanja .podnozje { padding-top: 24px; }
+html.rezim-citanja .podnozje{ padding-top: 24px; }
 
-html.rezim-citanja .podnozje .dno { margin-top: 0; border-top: 0; }
+html.rezim-citanja .podnozje .dno{ margin-top: 0; border-top: 0; }

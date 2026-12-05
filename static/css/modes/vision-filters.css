@@ -1,14 +1,14 @@
 /* ---------- Režimi vida: filter boja za celu stranicu ---------- */
-.vid-filteri { position: absolute; width: 0; height: 0; overflow: hidden; }
+.vid-filteri{ position: absolute; width: 0; height: 0; overflow: hidden; }
 
-html.vid-sivo { filter: grayscale(1); }
+html.vid-sivo{ filter: grayscale(1); }
 
-html.vid-prigusene { filter: saturate(.45) brightness(.96); }
+html.vid-prigusene{ filter: saturate(.45) brightness(.96); }
 
-html.vid-tople { filter: sepia(.35) saturate(.9); }
+html.vid-tople{ filter: sepia(.35) saturate(.9); }
 
-html.vid-jace { filter: saturate(1.6) contrast(1.12); }
+html.vid-jace{ filter: saturate(1.6) contrast(1.12); }
 
-html.vid-crveno-zelena { filter: url(#vid-crveno-zelena); }
+html.vid-crveno-zelena{ filter: url(#vid-crveno-zelena); }
 
-html.vid-plavo-zuta { filter: url(#vid-plavo-zuta); }
+html.vid-plavo-zuta{ filter: url(#vid-plavo-zuta); }
