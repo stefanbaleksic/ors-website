@@ -7,5 +7,5 @@
  ],
  "slika": "/static/ors-slike/images/osteoporoza-1.webp",
  "izvod": "Uradite kratki test i proverite da li ste skloni osteoporozi. Test možete pogledati ovde .",
- "html": "<p>Uradite kratki test i proverite da li ste skloni osteoporozi.\nTest možete pogledati <a href=\"{{ORS-FAJL:files/1.minute.risk_.test-SRP.pdf}}\">ovde</a>.</p>"
+ "html": "<p>Uradite kratki test i proverite da li ste skloni osteoporozi.\nTest možete pogledati <a href=\"vodic-test-rizika-osteoporoza.html\">ovde</a>.</p>"
 }

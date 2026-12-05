@@ -39,7 +39,7 @@
           "tip": "PDF"
         },
         {
-          "naslov": "Test rizika za osteoporozu za jedan minut",
+          "naslov": "Test rizika za osteoporozu za jedan minut</a> · <a href=\"vodic-test-rizika-osteoporoza.html\">čitajte na sajtu",
           "link": "https://www.ors.rs/storage/files/1.minute.risk_.test-SRP.pdf",
           "tip": "PDF"
         },
@@ -71,6 +71,16 @@
         {
           "naslov": "Torba sa alatom protiv bola</a> · <a href=\"vodic-torba-protiv-bola.html\">čitajte na sajtu",
           "link": "{{ORS-FAJL:files/Torba-sa-alatom-protiv-bola.pptx.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Sistemska skleroza: da li ste znali?</a> · <a href=\"vodic-sistemska-skleroza-cinjenice.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Sistemska%20skleroza.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Fibromijalgija: letak grupe za podršku</a> · <a href=\"vodic-fibromijalgija-letak.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/fibro-letak.pdf",
           "tip": "PDF"
         }
       ]
@@ -137,6 +147,16 @@
           "naslov": "Kako unaprediti komunikaciju lekar – bolesnik</a> · <a href=\"vodic-komunikacija.html\">čitajte na sajtu",
           "link": "{{ORS-FAJL:files/Kako-unaprediti-komunikaciju-lekar-bolesnik.pdf}}",
           "tip": "PDF"
+        },
+        {
+          "naslov": "Metotreksat: saveti i trikovi od pacijenata</a> · <a href=\"vodic-metotreksat-saveti.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/METOTREKSAT.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Procena težine zapaljenskih reumatskih bolesti</a> · <a href=\"vodic-procena-tezine.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Procena-te%C5%BEine-zapaljenskih-reumatskih-bolesti.pdf",
+          "tip": "PDF"
         }
       ]
     },
@@ -167,6 +187,16 @@
           "naslov": "Reumatoidni artritis i vežbe</a> · <a href=\"vodic-ra-vezbe.html\">čitajte na sajtu",
           "link": "{{ORS-FAJL:files/Reumatoidni-artritis-i-vezbe-1.pdf}}",
           "tip": "PDF"
+        },
+        {
+          "naslov": "Vitamin D i osteoporoza</a> · <a href=\"vodic-vitamin-d.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Vitamin-D-Brosura-za-pacijente-mart-2014.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Kalcijum u hrani</a> · <a href=\"vodic-kalcijum.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Kalcijum.pdf",
+          "tip": "PDF"
         }
       ]
     },
@@ -195,8 +225,13 @@
           "tip": "PDF"
         },
         {
-          "naslov": "Radna sposobnost obolelih od hroničnih zapaljenskih reumatskih bolesti",
+          "naslov": "Radna sposobnost obolelih od hroničnih zapaljenskih reumatskih bolesti</a> · <a href=\"vodic-radna-sposobnost.html\">čitajte na sajtu",
           "link": "https://www.ors.rs/storage/files/Radna-sposobnost-obolelih-od-hroni%C4%8Dnih-zapaljenskih-reumatskih-bolesti.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Produžena rehabilitacija: indikacije i postupak</a> · <a href=\"vodic-produzena-rehabilitacija.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Produzena-rehabilitacija.pdf",
           "tip": "PDF"
         }
       ]
@@ -220,12 +255,12 @@
       "_block": "fajlovi",
       "stavke": [
         {
-          "naslov": "Beogradska deklaracija",
+          "naslov": "Beogradska deklaracija</a> · <a href=\"vodic-beogradska-deklaracija.html\">čitajte na sajtu",
           "link": "https://www.ors.rs/storage/files/Beogradska%20deklaracija.pdf",
           "tip": "PDF"
         },
         {
-          "naslov": "Briselska deklaracija",
+          "naslov": "Briselska deklaracija</a> · <a href=\"vodic-briselska-deklaracija.html\">čitajte na sajtu",
           "link": "https://www.ors.rs/storage/files/Briselska-deklaracija-finalno.pdf",
           "tip": "PDF"
         }

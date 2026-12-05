@@ -1085,8 +1085,22 @@ def ime_naslovne(pdf):
     return re.sub(r"[^a-z0-9]+", "-", n).strip("-")
 
 
+def strana_za_pdf_link(link):
+    """Stranica sa tekstom brošure za PDF link (https://www.ors.rs/storage/files/…, {{ORS-FAJL:…}} ili files/…), ako postoji."""
+    global _STRANE_PDF
+    if _STRANE_PDF is None:
+        _STRANE_PDF = {k.lower(): v for k, v in strane_za_pdf().items()}
+    m = re.search(r"((?:files|brosure|documents)/[^}?#\"]+\.pdf)", unquote(link or ""), re.I)
+    return _STRANE_PDF.get(m.group(1).lower()) if m else None
+
+
+_STRANE_PDF = None
+
+
 def kartica_materijala(naslov, pdf=None, strana=None, kompaktno=False, tip="PDF"):
     hid = "mk-%d" % next(_MK_BR)
+    if pdf and not strana:  # brošura koja ima svoju stranicu vodi prvo na stranicu
+        strana = strana_za_pdf_link(pdf)
     slika = ""
     if pdf:
         put = os.path.join(STATIC, "img", "brosure", ime_naslovne(pdf) + ".webp")
@@ -2618,11 +2632,29 @@ def lep_naziv_fajla(n):
     return n[:1].upper() + n[1:]
 
 
+def strane_za_pdf():
+    """PDF → stranica na kojoj je tekst tog dokumenta (okvir „… u PDF-u“ u bočnoj koloni), za „Čitajte na sajtu“ u listi svih dokumenata."""
+    mapa = {}
+    for put in sorted(glob.glob(os.path.join(SRC, "podaci", "stranice", "*.json"))):
+        d = json.load(open(put, encoding="utf-8"))
+        for b in d.get("bocno", []):
+            if b.get("_block") == "okvir" and "PDF" in (b.get("naslov") or ""):
+                m = re.match(r"\{\{ORS-FAJL:([^}]+)\}\}", b.get("dugme_link") or "")
+                if m:
+                    mapa.setdefault(unquote(m.group(1)), os.path.basename(put)[:-5] + ".html")
+    for put in sorted(glob.glob(os.path.join(SRC, "stranice", "*.html"))):
+        m = re.search(r"<h2>[^<]*u PDF-u</h2>.*?href=\"\{\{ORS-FAJL:([^}]+)\}\}\"", open(put, encoding="utf-8").read(), re.S)
+        if m:
+            mapa.setdefault(unquote(m.group(1)), os.path.basename(put))
+    return mapa
+
+
 def lista_fajlova(fajlovi):
     if LOKALNI_FAJLOVI:  # dokumenti kojih nema ni na starom sajtu se ne nude
         fajlovi = [f for f in fajlovi if os.path.exists(os.path.join(STATIC, "ors-fajlovi", unquote(f["put"])))]
     # Ljudski naslovi po sadržaju dokumenta; null = duplikat ili logotip, ne prikazuje se
     naslovi = ucitaj("fajlovi-naslovi.json")
+    strane = strane_za_pdf()
     lista = []
     for f in fajlovi:
         n = naslovi.get(f["put"], lep_naziv_fajla(f["naziv"]))
@@ -2635,7 +2667,7 @@ def lista_fajlova(fajlovi):
         if gid == "udruzenje":   # dokumenti o udruženju ostaju lista linkova, bez naslovnica
             li = '<li><a href="%s" title="%s"><span class="tip">%s</span><span class="fajl-naslov">%s</span></a></li>' % (fajl(f["put"]), html.escape(n), html.escape(ext), html.escape(n))
         else:   # kartica sa sličicom prve strane (alati/dokumenti-naslovne.py)
-            li = kartica_materijala(html.escape(n), pdf=fajl(f["put"]), tip=html.escape(ext))
+            li = kartica_materijala(html.escape(n), pdf=fajl(f["put"]), strana=strane.get(unquote(f["put"])), tip=html.escape(ext))
         grupe.setdefault(gid, []).append(li)
     delovi = ""
     for i, (gid, gnaslov) in enumerate(GRUPE_FAJLOVA):
