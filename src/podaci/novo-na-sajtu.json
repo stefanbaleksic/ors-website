@@ -1,6 +1,14 @@
 [
   {
     "datum": "2026-12-05",
+    "naslov": "Brošura o biosimilarima kao stranica",
+    "opis": "Ceo tekst brošure „Biosimilari: šta treba da razmotre pacijenti?“ sada se čita na sajtu, sa sadržajem, dugmetom za štampu i napomenom ORS-a o tome šta se promenilo od nastanka brošure. Stranice lekova koji imaju biosimilare vode na nju.",
+    "link": "vodic-biosimilari.html",
+    "naslov_en": "The biosimilars brochure as a web page",
+    "opis_en": "The full text of the brochure “Biosimilars: what should patients consider?” can now be read on the website, with a table of contents, a print button and a note from ORS on what has changed since the brochure was written. The pages of medicines that have biosimilars link to it."
+  },
+  {
+    "datum": "2026-12-05",
     "naslov": "Bolesti, podrška, članstvo i donacije kao priča",
     "opis": "Stranice Reumatske bolesti, Podrška, Članstvo i Podržite ORS sada su niz kratkih sekcija sa fotografijom, a dugme „Saznajte više“ vodi na stranicu sa detaljima. Nove su stranice o helperima, grupama po bolestima, psihološkom kutku, vežbama, kursu samopomoći i pogodnostima za članove.",
     "link": "podrska.html",
