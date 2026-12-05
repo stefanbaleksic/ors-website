@@ -29,7 +29,7 @@
     {
      "vrsta": "a",
      "sr": "Pregled kod reumatologa zakazuje se uz uput izabranog lekara iz doma zdravlja. Recite lekaru jasno ako imate otok zglobova, jutarnju ukočenost dužu od pola sata ili bol koji ne prolazi, jer je rano lečenje važno. Helper vam može reći kako zakazivanje ide u vašem gradu.",
-     "en": "An appointment with a rheumatologist is made with a referral from your chosen doctor at the health centre. Tell your doctor clearly if you have swollen joints, morning stiffness lasting more than half an hour or pain that does not go away, because early treatment matters. A helper can tell you how booking works in your town."
+     "en": "An appointment with a rheumatologist is made with a referral from your GP at the health centre. Tell your doctor clearly if you have swollen joints, morning stiffness lasting more than half an hour or pain that does not go away, because early treatment matters. A helper can tell you how booking works in your town."
     },
     {
      "vrsta": "q",
@@ -254,6 +254,6 @@
  ],
  "ukratko3": {
   "sr": "Za pregled kod reumatologa treba vam uput izabranog lekara. Biološki lek predlaže reumatolog, a odobrava komisija. Za banju, bolovanje i invalidnost važe posebna pravila, pa za svoj slučaj proverite sa lekarom, RFZO-om ili helperom.",
-  "en": "To see a rheumatologist you need a referral from your chosen doctor. A biologic medicine is proposed by the rheumatologist and approved by a committee. Spa treatment, sick leave and disability have their own rules, so check your case with your doctor, the RFZO or a helper."
+  "en": "To see a rheumatologist you need a referral from your GP. A biologic medicine is proposed by the rheumatologist and approved by a committee. Spa treatment, sick leave and disability have their own rules, so check your case with your doctor, the RFZO or a helper."
  }
 }
