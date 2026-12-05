@@ -1,0 +1,320 @@
+{
+ "stranica": "mobilna-aplikacija, novi prototip, 5. 12. 2026",
+ "segmenti": [
+  {
+   "sr": "Kako vam je danas zabeležite jednim dodirom, za ⟦0⟧ sekundi. Aplikacija se prilagođava vašoj bolesti, podseća vas na lek i pregled i pravi izveštaj za lekara. Veličinu slova, boje i način čitanja podešavate po svojoj meri, a podaci ostaju na vašem telefonu.",
+   "en": "Record how you feel today with a single tap, in ⟦0⟧ seconds. The app adapts to your disease, reminds you about your medicine and check-ups and makes a report for your doctor. You set the text size, colours and reading style to suit you, and your data stays on your phone.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>⟦0⟧</strong><span>jezika i pisma: latinica, ćirilica, engleski</span>",
+   "en": "<strong>⟦0⟧</strong><span>languages and scripts: Latin, Cyrillic, English</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Dobro, osrednje ili loše, jednim dodirom. Bol, umor, ukočenost i napomenu dodajete kasnije, kucanjem ili glasom.",
+   "en": "Good, so-so or bad, with a single tap. You add pain, fatigue, stiffness and a note later, by typing or by voice.",
+   "proveren": false
+  },
+  {
+   "sr": "Na slici tela i šaka dodirnete bolne i otečene zglobove, posebno za levu i desnu stranu.",
+   "en": "On a picture of the body and hands you tap painful and swollen joints, separately for the left and right side.",
+   "proveren": false
+  },
+  {
+   "sr": "Dugmad „Uzeo sam“ i „Preskočio sam“, sa razlogom ako želite. Aplikacija upozori kad lek ponestaje.",
+   "en": "“Taken” and “Skipped” buttons, with a reason if you wish. The app warns you when your medicine is running low.",
+   "proveren": false
+  },
+  {
+   "sr": "Nedelja, mesec, godina ili lista. Boje pokazuju dobre i loše dane, a grafikon bola i umora moguće veze, na primer sa stresom.",
+   "en": "Week, month, year or list. Colours show good and bad days, and the pain and fatigue chart shows possible connections, for example with stress.",
+   "proveren": false
+  },
+  {
+   "sr": "Moji pokazatelji i tok bolesti",
+   "en": "My indicators and disease course",
+   "proveren": false
+  },
+  {
+   "sr": "Procena zglobova, uticaj bolesti na život, nalazi i mere (CRP, SE) i grafik toka lečenja sa promenama terapije.",
+   "en": "Joint assessment, impact of the disease on daily life, tests and measurements (CRP, ESR) and a chart of the treatment course with therapy changes.",
+   "proveren": false
+  },
+  {
+   "sr": "Za dnevnik, lek, preuzimanje leka, injekciju, pregled i kontrolne analize. Vreme birate vi.",
+   "en": "For the diary, medicine, picking up medicine, injections, check-ups and lab tests. You choose the time.",
+   "proveren": false
+  },
+  {
+   "sr": "Vežbe i podaci sa telefona",
+   "en": "Exercises and phone data",
+   "proveren": false
+  },
+  {
+   "sr": "Kratke vežbe iz ORS biblioteke, prilagođene dijagnozi. Koraci, san i puls iz aplikacije Zdravlje, ako to dozvolite.",
+   "en": "Short exercises from the ORS library, adapted to your diagnosis. Steps, sleep and pulse from the Health app, if you allow it.",
+   "proveren": false
+  },
+  {
+   "sr": "Pitanja za lekara na jednom mestu i kratak sažetak pred vizitu, da ništa ne zaboravite.",
+   "en": "Questions for your doctor in one place and a short summary before the visit, so you do not forget anything.",
+   "proveren": false
+  },
+  {
+   "sr": "Pregledan crno-beli PDF „Izveštaj između dva pregleda“, za štampu ili slanje lekaru. Postoji i godišnji izveštaj.",
+   "en": "A clear black-and-white PDF “Report between two check-ups”, for printing or sending to your doctor. There is also an annual report.",
+   "proveren": false
+  },
+  {
+   "sr": "Veća slova, font za disleksiju, tamni režim, visok kontrast, filteri boja za daltonizam i lenjir za čitanje.",
+   "en": "Larger text, a dyslexia font, dark mode, high contrast, colour filters for colour blindness and a reading ruler.",
+   "proveren": false
+  },
+  {
+   "sr": "Vesti i centri ORS-a",
+   "en": "ORS news and centres",
+   "proveren": false
+  },
+  {
+   "sr": "Vesti i događaji udruženja, centri za lečenje i helperi u vašem gradu.",
+   "en": "News and events of the association, treatment centres and helpers in your town.",
+   "proveren": false
+  },
+  {
+   "sr": "Jednom mesečno ili pred pregled aplikacija od toga pravi pregled toka bolesti, uz nalaze kao što su CRP i sedimentacija. Rezultat je orijentacioni i ne zamenjuje procenu lekara. Pre izlaska aplikacije formule će proveriti reumatolozi.",
+   "en": "Once a month or before a check-up, the app turns this into an overview of the disease course, together with test results such as CRP and ESR. The result is indicative and does not replace your doctor's assessment. Rheumatologists will check the formulas before the app is released.",
+   "proveren": false
+  },
+  {
+   "sr": "Terapija bez zaboravljanja",
+   "en": "Therapy without forgetting",
+   "proveren": false
+  },
+  {
+   "sr": "Za svaki lek dodirnete „Uzeo sam“ ili „Preskočio sam“. Ako ste preskočili dozu, možete da izaberete razlog, a lekar u izveštaju vidi koliko doza je uzeto.",
+   "en": "For each medicine you tap “Taken” or “Skipped”. If you skipped a dose, you can choose a reason, and your doctor sees in the report how many doses were taken.",
+   "proveren": false
+  },
+  {
+   "sr": "Aplikacija prati i zalihe i upozori vas kad lek ponestaje. Podsetnici za lek, apoteku, injekciju i pregled javljaju se jednom: ne brojimo propuštene dane i ne šaljemo poruke krivice.",
+   "en": "The app also tracks your supplies and warns you when your medicine is running low. Reminders for medicine, the pharmacy, injections and check-ups appear once: we do not count missed days and we do not send guilt messages.",
+   "proveren": false
+  },
+  {
+   "sr": "Lekar na pregledu vidi samo jedan dan. Izveštaj mu na jednoj strani pokazuje period između dva pregleda: prosečan bol i umor, broj unetih dana, stanje zglobova, uzete doze i tok lečenja.",
+   "en": "At a check-up the doctor sees only one day. On a single page the report shows the period between two check-ups: average pain and fatigue, the number of days entered, joint status, doses taken and the course of treatment.",
+   "proveren": false
+  },
+  {
+   "sr": "Reumatske bolesti često pogađaju šake i oči, a mnogi naši članovi su stariji. Zato u meniju Više › Prikaz i pristupačnost sami birate kako aplikacija izgleda. Izbor važi za celu aplikaciju i odmah se vidi.",
+   "en": "Rheumatic diseases often affect the hands and eyes, and many of our members are older. That is why, in the More › Display and accessibility menu, you choose how the app looks. Your choice applies to the whole app and is visible straight away.",
+   "proveren": false
+  },
+  {
+   "sr": "Tekst i boje",
+   "en": "Text and colours",
+   "proveren": false
+  },
+  {
+   "sr": "Veća slova i font za disleksiju",
+   "en": "Larger text and dyslexia font",
+   "proveren": false
+  },
+  {
+   "sr": "tri veličine slova ili veličina iz podešavanja telefona (Dynamic Type)",
+   "en": "three text sizes, or the size from your phone settings (Dynamic Type)",
+   "proveren": false
+  },
+  {
+   "sr": "font za disleksiju OpenDyslexic",
+   "en": "OpenDyslexic dyslexia font",
+   "proveren": false
+  },
+  {
+   "sr": "veći razmak između redova, reči i slova",
+   "en": "more space between lines, words and letters",
+   "proveren": false
+  },
+  {
+   "sr": "sav tekst poravnat uz levu ivicu",
+   "en": "all text aligned to the left edge",
+   "proveren": false
+  },
+  {
+   "sr": "tamni režim",
+   "en": "dark mode",
+   "proveren": false
+  },
+  {
+   "sr": "visok kontrast: jače boje teksta i ivica",
+   "en": "high contrast: stronger text and border colours",
+   "proveren": false
+  },
+  {
+   "sr": "crno-belo, za slabije razlikovanje boja",
+   "en": "black and white, for weaker colour perception",
+   "proveren": false
+  },
+  {
+   "sr": "prigušene boje, kod osetljivosti na svetlo i migrene",
+   "en": "muted colours, for light sensitivity and migraine",
+   "proveren": false
+  },
+  {
+   "sr": "toplije boje, sa manje plavog svetla",
+   "en": "warmer colours, with less blue light",
+   "proveren": false
+  },
+  {
+   "sr": "jače boje, za slabiji vid",
+   "en": "stronger colours, for weaker eyesight",
+   "proveren": false
+  },
+  {
+   "sr": "filteri za daltonizam: crvena i zelena, plava i žuta",
+   "en": "colour blindness filters: red and green, blue and yellow",
+   "proveren": false
+  },
+  {
+   "sr": "bez animacija i klizanja, kod vrtoglavice i migrene",
+   "en": "no animations or sliding, for dizziness and migraine",
+   "proveren": false
+  },
+  {
+   "sr": "veće dodirne površine i veća dugmad",
+   "en": "larger touch areas and bigger buttons",
+   "proveren": false
+  },
+  {
+   "sr": "jači okvir oko izabranog elementa, za tastaturu i Switch Control",
+   "en": "a thicker outline around the selected element, for keyboard and Switch Control",
+   "proveren": false
+  },
+  {
+   "sr": "Čitanje i jezik",
+   "en": "Reading and language",
+   "proveren": false
+  },
+  {
+   "sr": "lenjir za čitanje: svetla traka ističe red koji čitate",
+   "en": "reading ruler: a light band highlights the line you are reading",
+   "proveren": false
+  },
+  {
+   "sr": "VoiceOver opisuje svako dugme, klizač i grafikon",
+   "en": "VoiceOver describes every button, slider and chart",
+   "proveren": false
+  },
+  {
+   "sr": "srpski latinicom i ćirilicom i engleski",
+   "en": "Serbian in Latin and Cyrillic script, and English",
+   "proveren": false
+  },
+  {
+   "sr": "Aplikacija prati i podešavanja telefona: veličinu slova, tamni izgled i smanjeno kretanje. Ako nešto ne možete da pročitate ili koristite, javite nam iz same aplikacije. Slična podešavanja ima i ovaj sajt, u meniju Prikaz u zaglavlju. Više o tome na stranici <a href=\"⟦0⟧\">Pristupačnost</a>.",
+   "en": "The app also follows your phone settings: text size, dark appearance and reduced motion. If there is something you cannot read or use, let us know from within the app. This website has similar settings in the Display menu in the header. Read more on the <a href=\"⟦0⟧\">Accessibility</a> page.",
+   "proveren": false
+  },
+  {
+   "sr": "zaključavanje licem, otiskom prsta ili PIN-om",
+   "en": "locking with your face, fingerprint or PIN",
+   "proveren": false
+  },
+  {
+   "sr": "saglasnost možete povući kad god želite",
+   "en": "you can withdraw your consent at any time",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Izaberite jezik i svoju dijagnozu.</strong> Uvod ima nekoliko kratkih koraka, a ekrani se prilagode vašoj bolesti.",
+   "en": "<strong>Choose your language and diagnosis.</strong> The introduction has a few short steps, and the screens adapt to your disease.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Podesite prikaz.</strong> U meniju Više › Prikaz i pristupačnost izaberite veličinu slova, boje i ostalo što vam odgovara.",
+   "en": "<strong>Set up the display.</strong> In the More › Display and accessibility menu, choose the text size, colours and anything else that suits you.",
+   "proveren": false
+  },
+  {
+   "sr": "Mogu li da povećam slova ili promenim boje?",
+   "en": "Can I make the text bigger or change the colours?",
+   "proveren": false
+  },
+  {
+   "sr": "Možete. U meniju Više › Prikaz i pristupačnost birate veličinu slova, font za disleksiju, tamni režim, visok kontrast, filtere boja za daltonizam i lenjir za čitanje. Aplikacija radi i sa čitačem ekrana VoiceOver.",
+   "en": "Yes. In the More › Display and accessibility menu you choose the text size, a dyslexia font, dark mode, high contrast, colour filters for colour blindness and a reading ruler. The app also works with the VoiceOver screen reader.",
+   "proveren": false
+  },
+  {
+   "sr": "Moja terapija: procenat uzetih doza, lekovi sa dugmadima Uzeo sam i Preskočio sam i upozorenje da lek ponestaje",
+   "en": "My therapy: percentage of doses taken, medicines with Taken and Skipped buttons and a warning that the medicine is running low",
+   "proveren": false
+  },
+  {
+   "sr": "Prikaz i pristupačnost: veličina teksta Obična, Veća i Najveća, font za disleksiju, veći razmak, poravnanje levo, tamni režim i visok kontrast",
+   "en": "Display and accessibility: text size Normal, Larger and Largest, dyslexia font, more spacing, left alignment, dark mode and high contrast",
+   "proveren": false
+  },
+  {
+   "sr": "Režimi vida: obične boje, crno-belo, prigušene, toplije i jače boje i filteri za crvenu i zelenu i za plavu i žutu",
+   "en": "Vision modes: normal colours, black and white, muted, warmer and stronger colours, and filters for red and green and for blue and yellow",
+   "proveren": false
+  },
+  {
+   "sr": "Ekran Danas sa većim slovima i fontom za disleksiju OpenDyslexic",
+   "en": "Today screen with larger text and the OpenDyslexic dyslexia font",
+   "proveren": false
+  },
+  {
+   "sr": "Ekran Danas u tamnom režimu",
+   "en": "Today screen in dark mode",
+   "proveren": false
+  },
+  {
+   "sr": "Ekran Danas sa visokim kontrastom i jačim ivicama",
+   "en": "Today screen with high contrast and stronger borders",
+   "proveren": false
+  },
+  {
+   "sr": "Istorija sa grafikonom bola i umora za poslednjih ⟦0⟧ dana i mogućim vezama sa stresom",
+   "en": "History with a chart of pain and fatigue for the last ⟦0⟧ days and possible connections with stress",
+   "proveren": false
+  },
+  {
+   "sr": "Moja bolest: dnevna briga, za lekara i ORS, prilagođeno reumatoidnom artritisu",
+   "en": "My disease: daily care, for the doctor and ORS, adapted to rheumatoid arthritis",
+   "proveren": false
+  },
+  {
+   "sr": "Moja terapija: uzete i preskočene doze i zalihe leka",
+   "en": "My therapy: taken and skipped doses and medicine supplies",
+   "proveren": false
+  },
+  {
+   "sr": "Vežbe za vas: kratke vežbe i veza ka ORS biblioteci",
+   "en": "Exercises for you: short exercises and a link to the ORS library",
+   "proveren": false
+  },
+  {
+   "sr": "Podsetnici za dnevnik, lek, apoteku, injekciju, pregled i analize",
+   "en": "Reminders for the diary, medicine, pharmacy, injections, check-ups and lab tests",
+   "proveren": false
+  },
+  {
+   "sr": "Zaključavanje aplikacije licem, otiskom prsta ili PIN-om",
+   "en": "Locking the app with your face, fingerprint or PIN",
+   "proveren": false
+  },
+  {
+   "sr": "Šifrovana rezervna kopija podataka",
+   "en": "Encrypted data backup",
+   "proveren": false
+  },
+  {
+   "sr": "Nova aplikacija ORS-a za sve reumatske pacijente: dnevnik za ⟦0⟧ sekundi, mapa zglobova, terapija, vežbe, podsetnici, izveštaj za lekara u PDF-u i podešavanja pristupačnosti. Podaci ostaju na telefonu.",
+   "en": "The new ORS app for all rheumatic patients: a ⟦0⟧-second diary, joint map, therapy, exercises, reminders, a PDF report for your doctor and accessibility settings. Your data stays on your phone.",
+   "proveren": false
+  }
+ ]
+}
