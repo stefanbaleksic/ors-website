@@ -2,6 +2,6 @@ html.visok-kontrast a{ text-decoration-line: underline; }
 
 html.visok-kontrast .glavni-meni .meni-link, html.visok-kontrast .podmeni a, html.visok-kontrast .sadrzaj-stranice a{ text-decoration: none; }
 
-html.visok-kontrast .okvir-roze, html.visok-kontrast .okvir-rezeda{ border: 1px solid var(--border-color-default) !important; }
+html.visok-kontrast .okvir-roze, html.visok-kontrast .okvir-rezeda, html.visok-kontrast .poziv-roze, html.visok-kontrast .poziv-rezeda{ border: 1px solid var(--border-color-default) !important; }
 
 html.visok-kontrast .medij-logo{ opacity: 1; }
