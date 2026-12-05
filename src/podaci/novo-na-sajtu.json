@@ -1,6 +1,14 @@
 [
   {
     "datum": "2026-12-05",
+    "naslov": "Nova stranica mobilne aplikacije",
+    "opis": "Stranica aplikacije ORS-a prikazuje novi prototip: terapiju sa uzetim i preskočenim dozama, pokazatelje i tok bolesti i podešavanja pristupačnosti, od većih slova i fonta za disleksiju do filtera boja za daltonizam.",
+    "link": "mobilna-aplikacija.html#pristupacnost-app",
+    "naslov_en": "New mobile app page",
+    "opis_en": "The ORS app page shows the new prototype: therapy with taken and skipped doses, indicators and disease course, and accessibility settings, from larger text and a dyslexia font to colour filters for colour blindness."
+  },
+  {
+    "datum": "2026-12-05",
     "naslov": "Prvi koraci posle dijagnoze, za svaku bolest",
     "opis": "Za devet bolesti postoji vodič korak po korak: šta uraditi prvih nedelja, koja pitanja postaviti lekaru i kada se odmah javiti lekaru.",
     "link": "nova-dijagnoza.html#vasa-bolest",
