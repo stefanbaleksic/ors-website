@@ -31,8 +31,10 @@ html.mirno .ps-niz{ flex-wrap: wrap; justify-content: center; gap: 24px 56px; pa
 
 html.mirno .ps-kopija{ display: none; }
 
+html.mirno details > summary::after{ transition: none; }
+
 @media (prefers-reduced-motion:reduce) {
-  html:not(.pokreti) .app-pitanja summary::after{transition:none}
+  html:not(.pokreti) details > summary::after{transition:none}
 }
 
 @media (prefers-reduced-motion: no-preference) {
