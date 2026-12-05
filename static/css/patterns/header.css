@@ -105,8 +105,8 @@
 
 @media (min-width: 1280px) {
   .zaglavlje .wrap{ gap: 12px; }
-  .glavni-meni{ flex: 1; margin-left: 0; display: flex; justify-content: center; }
-  .glavni-meni > ul{ gap: 0; align-items: center; }
+  .glavni-meni{ flex: 1; margin-left: 0; display: flex; justify-content: center; background: none; }
+  .glavni-meni > ul{ gap: var(--space-2); align-items: center; }
   .glavni-meni .meni-link{ font-size: .88rem; padding: 0 10px; min-height: 44px; }
   .glavni-meni .pod-dugme{ width: auto; justify-content: flex-start; padding: 0 6px 0 10px; }
   .glavni-meni .ima-pod{ display: flex; position: relative; }
