@@ -26,7 +26,7 @@ from datetime import date, timedelta
 from ilustracije import ILUSTRACIJE
 from octicons import OCTICONS
 from prevod_en import PrevodilacEn, kljuc
-from blokovi import stranica_iz_blokova
+from blokovi import stranica_iz_blokova, prica as blok_prica
 from cms_podaci import iz_cms
 
 KOREN = os.path.dirname(os.path.abspath(__file__))
@@ -51,7 +51,7 @@ OBRASCI_URL = "https://ors-cms.stefanbaleksic.com/api/plugins/ors-obrasci/prijav
 # Prazno = bez Turnstile-a (ostaju skriveno polje i provera vremena).
 TURNSTILE_SITEKEY = ""
 # Izveštaji o prekršajima bezbednosne politike (CSP) stižu u CMS (Prijave sa sajta › Bezbednost). Prazno = bez izveštaja.
-CSP_IZVESTAJI_URL = OBRASCI_URL.split("/api/")[0] + "/ors/csp" if OBRASCI_URL else ""
+CSP_IZVESTAJI_URL = OBRASCI_URL.split("/api/")[0] + "/api/ors-csp" if OBRASCI_URL else ""
 # Traka za pristanak se prikazuje kad postoji GA_ID; True je prikazuje i bez njega (za probni sajt).
 PRIKAZI_KOLACICE = True
 
@@ -1225,6 +1225,32 @@ def pretplata_kalendar():
 def lista_bolesti(bolesti):
     return '<ul class="bolesti-lista">%s</ul>' % "".join(
         '<li><a href="bolest-%s.html">%s<div>%s<span>%s</span></div></a></li>' % (b["slug"], ILUSTRACIJE[b["slug"]]() if b["slug"] in ILUSTRACIJE else "", b["naziv"], b["ukratko"]) for b in bolesti)
+
+
+FOTO_PRICE_BOLESTI = {"reumatoidni-artritis": "ra-jutro", "lupus": "lup-sunce", "sistemska-skleroza": "ss-krema",
+                      "aksijalni-spondiloartritis": "spa-ledja", "psorijazni-artritis": "psa-koza", "fibromijalgija": "fm-umor",
+                      "osteoporoza": "op-kost", "osteoartroza": "oa-koleno", "juvenilni-artritis": "jia-dete"}
+
+
+def prica_bolesti(bolesti):
+    """Stranica Reumatske bolesti kao priča: jedna bolest po sekciji, fotografija, kratak opis i „Saznajte više →“."""
+    izvori = _izvori_slika_bolesti()
+    utm = "?utm_source=ors_rs&utm_medium=referral"
+    out, n = [], 0
+    for b in bolesti:
+        x = izvori.get(FOTO_PRICE_BOLESTI.get(b["slug"], ""))
+        blok = {"id": b["slug"], "naslov": b["naziv"], "link": "bolest-%s.html" % b["slug"],
+                "tekst": '<p class="prica-lid">%s</p><p>%s</p>' % (b["ukratko"], b["uvod"])}
+        if x:
+            _par(x["alt_sr"], x["alt_en"])
+            ime = x["ime"]
+            blok.update(slika="/static/img/bolesti/%s.jpg" % ime, alt=x["alt_sr"], sirina=1200, visina=800,
+                        srcset="{{ROOT}}static/img/bolesti/%s-640.jpg 640w, {{ROOT}}static/img/bolesti/%s.jpg 1200w" % (ime, ime),
+                        izvor='Foto: <a href="%s%s" rel="noopener"><span data-notr>%s</span></a>, <a href="https://unsplash.com/%s" rel="noopener">Unsplash</a>'
+                        % (html.escape(x["autor_url"]), utm, html.escape(x["autor"]), utm))
+        out.append(blok_prica(blok, n % 2 == 1))
+        n += 1
+    return "\n".join(out)
 
 
 # ---------------------------------------------------------------- prošireni tekstovi o bolestima
@@ -2690,6 +2716,8 @@ def zameni_oznake(s, ctx):
     s = s.replace("{{DOGADJAJI:3}}", lista_dogadjaja(ctx["dogadjaji"][:3]))
     s = s.replace("{{DOGADJAJI:SVE}}", lista_dogadjaja(ctx["dogadjaji"]) + pretplata_kalendar())
     s = s.replace("{{BOLESTI}}", lista_bolesti(ctx["bolesti"]))
+    if "{{BOLESTI:PRICA}}" in s:
+        s = s.replace("{{BOLESTI:PRICA}}", prica_bolesti(ctx["bolesti"]))
     cipovi = ""
     for b in ctx["bolesti"]:
         ilu = re.sub(r'\s(role|aria-label)="[^"]*"', "", ILUSTRACIJE[b["slug"]]() if b["slug"] in ILUSTRACIJE else "").replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1)
