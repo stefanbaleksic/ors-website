@@ -46,6 +46,12 @@ GA_ID = ""
 # Prijava za članstvo stiže u CMS (Prijave sa sajta) umesto da se priprema mejl. Pre uključivanja ispraviti
 # pasus o prijavi u Privatnosti (predlog teksta: CMS.md, „Prijave sa sajta“). Prazno = kao do sada (mejl).
 OBRASCI_URL = "https://ors-cms.stefanbaleksic.com/api/plugins/ors-obrasci/prijava"   # prijave stižu u CMS (Prijave sa sajta); ako slanje ne uspe, obrazac pripremi mejl
+# Cloudflare Turnstile (zaštita obrazaca od robota, bez kolačića i bez slagalica). Site key (javni) iz
+# Cloudflare › Turnstile › Add widget; tajni ključ ide SAMO u Worker ors-cms: npx wrangler secret put TURNSTILE_SECRET.
+# Prazno = bez Turnstile-a (ostaju skriveno polje i provera vremena).
+TURNSTILE_SITEKEY = ""
+# Izveštaji o prekršajima bezbednosne politike (CSP) stižu u CMS (Prijave sa sajta › Bezbednost). Prazno = bez izveštaja.
+CSP_IZVESTAJI_URL = OBRASCI_URL.split("/api/")[0] + "/ors/csp" if OBRASCI_URL else ""
 # Traka za pristanak se prikazuje kad postoji GA_ID; True je prikazuje i bez njega (za probni sajt).
 PRIKAZI_KOLACICE = True
 
@@ -289,9 +295,10 @@ KOL_TRAKA = """<div class="kolacici" id="kolacici" role="region" aria-labelledby
 
 
 def logo(root):
-    return ('<a class="logo" href="%sindex.html" aria-label="ORS Udruženje obolelih od reumatskih bolesti Srbije, početna strana">%s'
-            '<span class="ime" data-notr>OR<span class="s">S</span></span>'
-            '<span class="pun">Udruženje obolelih od reumatskih bolesti Srbije</span></a>') % (root, ZNAK)
+    # ime linka je vidljiv tekst (WCAG 2.5.3 „Label in Name“), a „početna strana“ čuje samo čitač ekrana
+    return ('<a class="logo" href="%sindex.html">%s'
+            '<span class="ime" data-notr>OR<span class="s">S</span></span> '
+            '<span class="pun">Udruženje obolelih od reumatskih bolesti Srbije</span><span class="vidljivo-samo-citacu">, početna strana</span></a>') % (root, ZNAK)
 
 
 PREFIKS = {"lat": "", "cir": "cir/", "en": "en/"}
@@ -382,7 +389,7 @@ PRIKAZ_PROZOR = f"""<dialog class="prikaz-prozor" id="prikaz-prozor" aria-labell
     </div>
     <div class="pr-podnozje">
       <button type="button" class="dugme pr-vrati">Vrati podrazumevano</button>
-      <a class="pr-prijava" data-prijava href="mailto:udruzenje@ors.rs?subject=Problem%20sa%20pristupa%C4%8Dno%C5%A1%C4%87u%20sajta">Nešto ne mogu da pročitam ili koristim</a>
+      <a class="pr-prijava" data-prijava-problem aria-haspopup="dialog" href="mailto:udruzenje@ors.rs?subject=Problem%20sa%20pristupa%C4%8Dno%C5%A1%C4%87u%20sajta">Nešto ne mogu da pročitam ili koristim</a>
       <p class="pr-status vidljivo-samo-citacu" role="status"></p>
       <p class="pr-poruka" hidden>Prikaz je vraćen na podrazumevani.</p>
     </div>
@@ -422,6 +429,7 @@ def stampa_dugme(ime_fajla):
     if not ime_fajla.startswith(STAMPA_STRANICE):
         return ""
     return ('<button type="button" class="dugme dugme-obrub dugme-mali stampa-dugme ne-stampaj" data-stampaj>Odštampajte ili sačuvajte PDF</button>'
+            '<button type="button" class="dugme dugme-obrub dugme-mali ne-stampaj" data-sacuvaj-offline aria-pressed="false" hidden>Sačuvaj za čitanje bez interneta</button>'
             '<div class="stampa-podnozje stampa-izvor"><p data-notr>%s/%s</p>'
             '<p>Udruženje obolelih od reumatskih bolesti Srbije (ORS). Ovaj tekst služi za informisanje i ne zamenjuje savet vašeg lekara.</p></div>'
             % (SAJT_URL.replace("https://", ""), ime_fajla))
@@ -491,10 +499,32 @@ MED_STRANE = ("index.html", "bolesti.html", "lekovi.html", "nova-dijagnoza.html"
 
 
 def medicinska_napomena(ime):
-    if ime in MED_STRANE or ime.startswith(("bolest-", "lek-")):
+    if ime in MED_STRANE or ime.startswith(("bolest-", "lek-", "dijagnoza-")):
         return ('<aside class="med-napomena" aria-label="Medicinska napomena"><div class="wrap"><div class="med-napomena-okvir">' + OCTICONS["info"] + ''
                 '<p>%s</p></div></div></aside>\n' % MED_NAPOMENA)
     return ""
+
+
+# „Da li vam je ova stranica pomogla?“ na dnu stranica sa sadržajem (ne na vestima, listama i stranicama grešaka).
+# Šalje se samo stranica i Da/Ne (i razlog sa spiska), bez ikakvih podataka o posetiocu; zbir je u CMS-u (Ocene i bezbednost).
+# Bez JavaScript-a ili bez OBRASCI_URL deo ostaje skriven.
+BEZ_OCENE = ("index.html", "404.html", "offline.html", "pretraga.html", "komponente.html", "arhiva.html", "vesti.html", "dogadjaji.html", "galerija.html", "novo-na-sajtu.html")
+
+
+def pomogla_html(ime, meta):
+    if not OBRASCI_URL or ime in BEZ_OCENE or ime.startswith(("vest-", "tema-", "greska-", "bilten")) or meta.get("noindex") or meta.get("greska"):
+        return ""
+    razlozi = [("nejasno", "Nejasno je napisano"), ("nedostaje", "Nedostaje mi informacija"), ("zastarelo", "Nešto je zastarelo"),
+               ("tesko-citati", "Teško se čita"), ("drugo", "Nešto drugo")]
+    return ('<section class="pomogla" aria-labelledby="pomogla-naslov" data-pomogla hidden><div class="wrap"><div class="pomogla-okvir">'
+            '<h2 id="pomogla-naslov">Da li vam je ova stranica pomogla?</h2>'
+            '<div class="pomogla-dugmad" data-pomogla-korak="1"><button type="button" class="dugme dugme-obrub dugme-mali" data-ocena="da">Da</button>'
+            '<button type="button" class="dugme dugme-obrub dugme-mali" data-ocena="ne">Ne</button></div>'
+            '<div class="pomogla-razlog" data-pomogla-korak="2" hidden><p id="pomogla-razlog-naslov">Šta je bio problem? Izaberite jedno.</p>'
+            '<div class="pomogla-dugmad" role="group" aria-labelledby="pomogla-razlog-naslov">%s</div></div>'
+            '<p class="pomogla-hvala" role="status" tabindex="-1"></p>'
+            '<p class="pomogla-napomena">Šaljemo samo odgovor, bez podataka o vama. Za pitanje ili problem <a href="kontakt.html">pišite nam</a> ili pozovite helpera.</p>'
+            '</div></div></section>\n') % "".join('<button type="button" class="dugme dugme-obrub dugme-mali" data-razlog="%s">%s</button>' % r for r in razlozi)
 
 
 # Jezici u zaglavlju (padajući meni sa zastavicom). Novi jezik: dodati red ovde i prefiks u PREFIKS.
@@ -555,6 +585,8 @@ def stranica_html(meta, telo, ime_fajla, pismo):
           zaglavlje_str = ('<div class="stranica-zaglavlje"><div class="wrap"><nav class="mrvice breadcrumbs" aria-label="Putanja"><ol>%s</ol></nav>'
                          '<div class="zaglavlje-red"><div><h1>%s</h1>%s%s%s</div>%s</div></div></div>') % (mrv, naslov, ('<p class="uvod">%s</p>' % meta["uvod"]) if meta.get("uvod") else "", meta.get("autor", ""),
                                                                                        citaj_dugme(ime_fajla, pismo, root) if '<article class="tekst' in telo else "", meta.get("ilustracija", ""))
+    # više bočnih kolona (complementary) na stranici: čitač ekrana ih razlikuje po imenu
+    telo = re.sub(r'<aside class="(bocno[^"]*)"(?![^>]*aria-)', r'<aside class="\1" aria-label="Dodatno uz tekst"', telo)
     put = "" if ime_fajla == "index.html" else ime_fajla
     kanon = SAJT_URL + "/" + PREFIKS[pismo] + put
     godina = date.today().year
@@ -626,7 +658,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <main id="sadrzaj">
 {zaglavlje_str}
 {telo}
-{medicinska_napomena(ime_fajla)}</main>
+{medicinska_napomena(ime_fajla)}{pomogla_html(ime_fajla, meta)}</main>
 <footer class="podnozje"><div class="wrap">
   <div class="kolone">
     <div>
@@ -682,13 +714,13 @@ def stranica_html(meta, telo, ime_fajla, pismo):
       <li class="hitno">Hitna pomoć: <a href="tel:194" data-notr>194</a></li></ul></div>
   </div>
   <div class="dno">
-    <div class="podnozje-alati"><button type="button" class="prikaz-dugme" aria-haspopup="dialog" aria-controls="prikaz-prozor" aria-expanded="false">{IKONA_PRISTUPACNOST}<span>Prikaz i pristupačnost</span></button><a class="prijava-problema" data-prijava href="mailto:udruzenje@ors.rs?subject=Problem%20sa%20pristupa%C4%8Dno%C5%A1%C4%87u%20sajta">Nešto ne mogu da pročitam</a>{jezik_meni(pismo, linkovi).replace('<details class="jezik">', '<details class="jezik jezik-gore">', 1)}</div>
+    <div class="podnozje-alati"><button type="button" class="prikaz-dugme" aria-haspopup="dialog" aria-controls="prikaz-prozor" aria-expanded="false">{IKONA_PRISTUPACNOST}<span>Prikaz i pristupačnost</span></button><button type="button" class="link-dugme instaliraj-dugme" data-instaliraj hidden>Instalirajte ORS na telefon</button><a class="prijava-problema" data-prijava-problem aria-haspopup="dialog" href="mailto:udruzenje@ors.rs?subject=Problem%20sa%20pristupa%C4%8Dno%C5%A1%C4%87u%20sajta">Nešto ne mogu da pročitam</a>{jezik_meni(pismo, linkovi).replace('<details class="jezik">', '<details class="jezik jezik-gore">', 1)}</div>
     <span>© {godina} Udruženje obolelih od reumatskih bolesti Srbije</span>{'<span data-notr>English pages are machine translated from Serbian. The Serbian version is authoritative.</span>' if en else ''}
     <span><a href="privatnost.html">Privatnost</a> · <a href="pristupacnost.html">Pristupačnost</a>{' · <button type="button" class="link-dugme" data-kol="otvori">Kolačići</button>' if (GA_ID or PRIKAZI_KOLACICE) else ''}</span>
   </div>
 </div></footer>
-{KOL_TRAKA if (GA_ID or PRIKAZI_KOLACICE) else ''}<a class="poziv-helper" data-ors-poziv href="tel:+381603344692" aria-label="Pozovite helpera: 060 33 44 692">{OCTICONS["telefon24"]}</a>
-<script src="{root}static/js/site.js?v={VERZIJA['js']}" defer{(' data-ga="%s"' % GA_ID) if GA_ID else ''}{(' data-obrasci="%s"' % OBRASCI_URL) if OBRASCI_URL else ''}></script>
+{PRIJAVA_PROBLEMA}{KOL_TRAKA if (GA_ID or PRIKAZI_KOLACICE) else ''}<a class="poziv-helper" data-ors-poziv href="tel:+381603344692" aria-label="Pozovite helpera: 060 33 44 692">{OCTICONS["telefon24"]}</a>
+<script src="{root}static/js/site.js?v={VERZIJA['js']}" defer{(' data-ga="%s"' % GA_ID) if GA_ID else ''}{(' data-obrasci="%s"' % OBRASCI_URL) if OBRASCI_URL else ''}{(' data-turnstile="%s"' % TURNSTILE_SITEKEY) if TURNSTILE_SITEKEY else ''}></script>
 {('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "%s"}\' data-notr></script>' % CF_ANALITIKA_TOKEN) if CF_ANALITIKA_TOKEN else ''}
 </body>
 </html>
@@ -1709,12 +1741,71 @@ def stranica_recnika(d):
     return _meta_podataka(d, "recnik"), '<div class="wrap sadrzaj-raspored"><article class="tekst">%s</article><aside class="bocno sidebar">%s</aside></div>' % (telo, BOCNO_HELPER)
 
 
+# ---------------------------------------------------------------- „Upravo sam dobio dijagnozu“ po bolesti
+# Podaci: src/podaci/dijagnoza-koraci.json (srpski i engleski zajedno). NACRT: medicinski tekst čeka stručnu proveru.
+def _sr_en(x):
+    return (x["sr"], x["en"]) if isinstance(x, dict) else tuple(x)
+
+
+def ucitaj_dijagnoze():
+    put = os.path.join(SRC, "podaci", "dijagnoza-koraci.json")
+    return json.load(open(put, encoding="utf-8"))["bolesti"] if os.path.exists(put) else []
+
+
+def izbor_dijagnoze_html(bolesti, osim=None):
+    """Lista linkova „Izaberite svoju bolest“ (na nova-dijagnoza.html i u bočnoj koloni stranica po bolesti)."""
+    stavke = ""
+    for b in bolesti:
+        if b["slug"] == osim:
+            continue
+        sr, en_ = _sr_en(b["naziv"])
+        _par(sr, en_)
+        stavke += "<li>%s</li>" % _par('<a href="dijagnoza-%s.html">%s</a>' % (b["slug"], sr), '<a href="dijagnoza-%s.html">%s</a>' % (b["slug"], en_))
+    return stavke
+
+
+def stranica_dijagnoze(b, sve):
+    naziv_sr, naziv_en = _sr_en(b["naziv"])
+    naslov = _par("Prvi koraci: %s" % naziv_sr, "First steps: %s" % naziv_en)
+    _par(naslov + " | ORS", "First steps: %s | ORS" % naziv_en)
+    opis = _par("Upravo ste dobili dijagnozu %s? Prvi koraci, pitanja za lekara i kada se odmah javiti lekaru." % naziv_sr.split(" (")[0].lower(),
+                "Just been diagnosed with %s? First steps, questions for your doctor and when to seek help straight away." % naziv_en.split(" (")[0].lower())
+    uvod = _par(*_sr_en(b["uvod"]))
+    tekst = '<h2 id="koraci">%s</h2><ol class="koraci">' % _par("Korak po korak", "Step by step")
+    for k in b["koraci"]:
+        tekst += "<li><h3>%s</h3><p>%s</p></li>" % (_par(*_sr_en(k["naslov"])), _par(*_sr_en(k["tekst"])))
+    tekst += "</ol>"
+    tekst += '<h2 id="pitanja">%s</h2><ul>%s</ul>' % (_par("Pitanja za lekara", "Questions for your doctor"),
+                                                      "".join("<li>%s</li>" % _par(*_sr_en(q)) for q in b["pitanja"]))
+    tekst += "<p>%s</p>" % _par('Ponesite ih na pregled uz listu <a href="priprema-za-pregled.html">Pripremite se za pregled</a>.',
+                                 'Take them to your appointment with the <a href="priprema-za-pregled.html">Prepare for your appointment</a> checklist.')
+    tekst += ('<div class="napomena napomena-upozorenje napomena-hitno" role="note"><h2 id="hitno">%s</h2><ul>%s</ul><p>%s</p></div>'
+              % (_par("Odmah se javite lekaru ako primetite", "Contact a doctor straight away if you notice"),
+                 "".join("<li>%s</li>" % _par(*_sr_en(h)) for h in b["hitno"]),
+                 _par('Van radnog vremena pozovite hitnu pomoć na <a href="tel:194" data-notr>194</a>.',
+                      'Outside working hours, call the emergency service on <a href="tel:194" data-notr>194</a>.')))
+    tekst += '<h2 id="dalje">%s</h2><ul class="srodni">%s</ul>' % (_par("Pročitajte dalje", "Read more"), "".join(
+        "<li>%s</li>" % _par('<a href="%s">%s</a>' % (l["href"], l["sr"]), '<a href="%s">%s</a>' % (l["href"], l["en"])) for l in b["linkovi"]))
+    tekst += "<p>%s</p>" % _par('Opšti saveti za prve nedelje, osećanja i prava su u vodiču <a href="nova-dijagnoza.html">Tek ste dobili dijagnozu?</a>',
+                                 'General advice for the first weeks, feelings and rights is in the guide <a href="nova-dijagnoza.html">Just been diagnosed?</a>')
+    druge = '<div class="okvir"><h2>%s</h2><ul class="sadrzaj-stranice">%s</ul></div>' % (_par("Druge bolesti", "Other diseases"), izbor_dijagnoze_html(sve, osim=b["slug"]))
+    meta = {"naslov": naslov, "opis": opis, "uvod": uvod, "meni": "bolesti",
+            "mrvice": [("Reumatske bolesti", "bolesti.html"), ("Tek ste dobili dijagnozu?", "nova-dijagnoza.html")]}
+    return meta, '<div class="wrap sadrzaj-raspored"><article class="tekst">%s</article><aside class="bocno sidebar">%s%s</aside></div>' % (tekst, BOCNO_HELPER, druge)
+
+
 # Linkovi iz teksta ka rečniku: prvo pojavljivanje svakog pojma u <main>, posle prevoda (po jeziku)
 RECNIK_OBRASCI = {}   # pismo -> [(regex, id)]
 _PRESKOCI = {"a", "h1", "h2", "h3", "h4", "h5", "h6", "summary", "button", "dt", "script", "style", "title", "nav", "label", "option", "select", "figcaption", "strong"}
 
 
+RECNIK_KRATKO = {}    # pismo -> {id: [pojam, objašnjenje]} za oblačić u tekstu (recnik-kratko.json)
+
+
 def pripremi_recnik(d):
+    for pismo, i in (("lat", 0), ("en", 1)):
+        RECNIK_KRATKO[pismo] = {p["id"]: [p["termin"][i], re.sub(r"<[^>]+>", "", p["opis"][i])] for p in d["pojmovi"]}
+    RECNIK_KRATKO["cir"] = {k: [u_cirilicu(t), u_cirilicu(o)] for k, (t, o) in RECNIK_KRATKO["lat"].items()}
     for pismo, i in (("lat", 0), ("en", 1)):
         RECNIK_OBRASCI[pismo] = [(re.compile(r"(?<![\w-])(%s)" % o), p["id"]) for p in d["pojmovi"] for o in p["osnove"][i]]
     RECNIK_OBRASCI["cir"] = [(re.compile(r"(?<![\w-])(%s)" % u_cirilicu_obrazac(o)), p["id"]) for p in d["pojmovi"] for o in p["osnove"][0]]
@@ -1731,7 +1822,7 @@ def u_cirilicu_obrazac(o):
 def poveži_recnik(s, pismo, ime):
     if ime == "recnik.html" or not RECNIK_OBRASCI.get(pismo):
         return s
-    if not (ime.startswith(("bolest-", "lek-")) or ime in ("lekovi.html", "nova-dijagnoza.html", "cesta-pitanja.html")):
+    if not (ime.startswith(("bolest-", "lek-", "vodic-", "dijagnoza-")) or ime in ("lekovi.html", "nova-dijagnoza.html", "cesta-pitanja.html", "priprema-za-pregled.html", "bioloska-prva-godina.html")):
         return s
     a, b = s.find('<main id="sadrzaj">'), s.find("</main>")
     glavni = s[a:b]
@@ -1764,7 +1855,7 @@ def poveži_recnik(s, pismo, ime):
                 continue
             m = rx.search(tok)
             if m:
-                tok = tok[:m.start(1)] + '<a class="pojam" href="recnik.html#pojam-%s">%s</a>' % (pid, m.group(1)) + tok[m.end(1):]
+                tok = tok[:m.start(1)] + '<a class="pojam" href="recnik.html#pojam-%s" data-pojam="%s">%s</a>' % (pid, pid, m.group(1)) + tok[m.end(1):]
                 iskorisceno.add(pid)
                 break   # jedan pojam po tekstualnom čvoru, da ne bismo ulazili u upravo dodat link
         out.append(tok)
@@ -2642,15 +2733,53 @@ STARE_STRANICE = {"O-nama": "o-nama.html", "Clanstvo": "clanstvo.html", "Predsed
 
 TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.add('js');var g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno')}catch(e){}})()"
 
+# Prijava problema sa pristupačnošću (link u podnožju i u panelu Prikaz). Bez JavaScript-a link otvara mejl.
+PRIJAVA_PROBLEMA = """<dialog class="prijava-prozor" id="prijava-prozor" aria-labelledby="pp-prijava-naslov">
+  <form class="obrazac" method="dialog" novalidate data-prijava-problem-forma>
+    <h2 id="pp-prijava-naslov">Nešto ne možete da pročitate ili koristite?</h2>
+    <p class="pomoc" id="pp-prijava-opis">Opišite šta ne radi. Adresa ove stranice se šalje sama. Ne upisujte dijagnozu ni druge podatke o zdravlju.</p>
+    <div class="polje-red"><label for="pp-opis">Šta ne radi <span aria-hidden="true">*</span></label>
+      <textarea class="polje" id="pp-opis" name="Opis" rows="4" required maxlength="2000" aria-describedby="pp-prijava-opis pp-g-opis"></textarea>
+      <p class="greska" id="pp-g-opis" hidden>Opišite ukratko šta ne radi.</p></div>
+    <div class="polje-red"><label for="pp-mejl">E-pošta za odgovor (nije obavezno)</label>
+      <input class="polje" id="pp-mejl" name="E-pošta" type="email" autocomplete="email" aria-describedby="pp-g-mejl">
+      <p class="greska" id="pp-g-mejl" hidden>Adresa e-pošte nije ispravna.</p></div>
+    <div class="turnstile-mesto" data-turnstile-mesto></div>
+    <p class="prijava-prozor-dugmad"><button type="submit" class="dugme dugme-roze">Pošaljite</button> <button type="button" class="dugme dugme-obrub" data-zatvori>Zatvorite</button></p>
+    <p class="obrazac-status" role="status" tabindex="-1" hidden></p>
+  </form>
+</dialog>
+"""
+
+
 # Bezbednosna zaglavlja (Cloudflare Pages/Workers čitaju _headers; za Apache vidi bezbednost_htaccess)
 def csp():
+    """Content-Security-Policy: svaki spoljni izvor je naveden po imenu (bez džokera *.workers.dev ili celog https:).
+    Spoljne skripte (Cloudflare analitika, Google Analytics posle pristanka, Turnstile) menjaju se bez najave na istoj
+    adresi, pa za njih SRI (integrity) nije moguć: Cloudflare i Google to izričito ne podržavaju. Zato ih štiti
+    spisak dozvoljenih adresa ovde. Inline stil ('unsafe-inline' u style-src) ostaje dok se style="" ne prebaci u CSS."""
     import hashlib, base64
     sha = base64.b64encode(hashlib.sha256(TEMA_SKRIPTA.encode("utf-8")).digest()).decode()
-    return ("default-src 'self'; script-src 'self' 'sha256-%s' https://static.cloudflareinsights.com https://www.googletagmanager.com; "
-            "style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; "
-            "connect-src 'self' https://cloudflareinsights.com https://*.workers.dev https://ors-cms.stefanbaleksic.com https://cms.ors.rs https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; "
-            "frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'self'; "
-            "form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests") % sha
+    cms = "https://ors-cms.stefanbaleksic.com https://cms.ors.rs"
+    ga = "https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com"
+    ts = "https://challenges.cloudflare.com"
+    slike = " ".join(sorted({SAJT_URL, BILTEN_ADRESA.rstrip("/"), "https://www.ors.rs", "https://ors.rs",
+                             "https://presscentar.uns.org.rs", "https://*.googleusercontent.com"}))
+    pravila = [
+        "default-src 'self'",
+        "script-src 'self' 'sha256-%s' https://static.cloudflareinsights.com https://www.googletagmanager.com %s" % (sha, ts),
+        "script-src-attr 'none'",
+        "style-src 'self' 'unsafe-inline'",
+        "img-src 'self' data: blob: %s %s" % (slike, ga),
+        "font-src 'self'",
+        "connect-src 'self' https://cloudflareinsights.com https://ors-asistent.ors.workers.dev %s %s" % (cms, ga),
+        "frame-src https://www.youtube-nocookie.com %s" % ts,
+        "worker-src 'self'", "manifest-src 'self'", "media-src 'self'", "object-src 'none'", "base-uri 'self'",
+        "form-action 'self' mailto:", "frame-ancestors 'none'", "upgrade-insecure-requests",
+    ]
+    if CSP_IZVESTAJI_URL:
+        pravila += ["report-uri %s" % CSP_IZVESTAJI_URL, "report-to csp"]
+    return "; ".join(pravila)
 
 
 # Kontakt za prijavu bezbednosnih propusta (RFC 9116); promeniti kad udruženje dobije svoju adresu.
@@ -2664,7 +2793,7 @@ ZAGLAVLJA = [
     ("X-Frame-Options", "DENY"),
     ("Cross-Origin-Opener-Policy", "same-origin"),
     ("X-Permitted-Cross-Domain-Policies", "none"),
-]
+] + ([("Reporting-Endpoints", 'csp="%s"' % CSP_IZVESTAJI_URL)] if CSP_IZVESTAJI_URL else [])
 
 
 def bezbednost_headers():
@@ -3051,7 +3180,7 @@ def napravi_sw(strane):
     import hashlib
     unapred = ["./", "offline.html", "static/css/style.css?v=" + VERZIJA["css"], "static/js/site.js?v=" + VERZIJA["js"],
                "static/img/favicon.svg", "static/img/icon-192.png"]
-    unapred += [i for i, m, _ in strane if i.startswith(("bolest-", "lek-")) or i in (
+    unapred += [i for i, m, _ in strane if i.startswith(("bolest-", "lek-", "dijagnoza-")) or i in (
         "bolesti.html", "lekovi.html", "cesta-pitanja.html", "recnik.html", "nova-dijagnoza.html", "priprema-za-pregled.html", "dnevnik-simptoma.html", "kontakt.html")]
     verzija = hashlib.sha1(("|".join(unapred) + VERZIJA["css"] + VERZIJA["js"] + date.today().isoformat()).encode()).hexdigest()[:10]
     sw = """// Napravljeno automatski (build.py). Rad bez interneta za sajt ORS.
@@ -3200,6 +3329,10 @@ def napravi():
     pripremi_recnik(rec)
     meta, telo = stranica_recnika(rec)
     strane.append(("recnik.html", meta, telo))
+    dijagnoze = ucitaj_dijagnoze()
+    for b in dijagnoze:
+        meta, telo = stranica_dijagnoze(b, dijagnoze)
+        strane.append(("dijagnoza-%s.html" % b["slug"], meta, telo))
     for b in ctx["bolesti"]:
         meta, telo = stranica_bolesti(b)
         strane.append(("bolest-%s.html" % b["slug"], meta, telo))
@@ -3293,6 +3426,9 @@ def napravi():
     for pismo, stavke in indeks_pretrage.items():
         with open(os.path.join(DIST, PREFIKS[pismo], "pretraga.json"), "w", encoding="utf-8") as f:
             json.dump([x for x in stavke if x], f, ensure_ascii=False, separators=(",", ":"))
+    for pismo, mapa in RECNIK_KRATKO.items():
+        with open(os.path.join(DIST, PREFIKS[pismo], "recnik-kratko.json"), "w", encoding="utf-8") as f:
+            json.dump(mapa, f, ensure_ascii=False, separators=(",", ":"))
     for pismo, mapa in tekst_pretrage.items():
         with open(os.path.join(DIST, PREFIKS[pismo], "pretraga-tekst.json"), "w", encoding="utf-8") as f:
             json.dump(mapa, f, ensure_ascii=False, separators=(",", ":"))
@@ -3302,8 +3438,14 @@ def napravi():
     napravi_rss(ARHIVA, "cir")
     napravi_rss(ARHIVA, "en", en=en)
     with open(os.path.join(DIST, "manifest.webmanifest"), "w", encoding="utf-8") as f:
-        json.dump({"name": "ORS — Udruženje obolelih od reumatskih bolesti Srbije", "short_name": "ORS", "lang": "sr-Latn",
+        json.dump({"name": "ORS — Udruženje obolelih od reumatskih bolesti Srbije", "short_name": "ORS", "lang": "sr-Latn", "id": "/",
+                   "description": "Podrška, informacije o reumatskim bolestima i lekovima, helperi i brošure koje rade i bez interneta.",
                    "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#FFFFFF", "theme_color": "#B8188A",
+                   "categories": ["health", "medical"],
+                   "shortcuts": [{"name": "Pozovite helpera", "url": "kontakt.html#podruznice"},
+                                 {"name": "Reumatske bolesti", "url": "bolesti.html"},
+                                 {"name": "Sačuvane brošure", "url": "offline.html"},
+                                 {"name": "Pretraga", "url": "pretraga.html"}],
                    "icons": [{"src": "static/img/icon-192.png", "sizes": "192x192", "type": "image/png"},
                              {"src": "static/img/icon-512.png", "sizes": "512x512", "type": "image/png"},
                              {"src": "static/img/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]},

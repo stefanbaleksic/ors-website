@@ -44,6 +44,7 @@
 @import "components/text-input.css";
 @import "components/news-card.css";
 @import "components/video-embed.css";
+@import "components/glossary-tooltip.css";
 @import "components/link.css";
 @import "components/pagination.css";
 @import "components/link-list.css";
@@ -85,6 +86,9 @@
 @import "patterns/membership-card.css";
 @import "patterns/brochure.css";
 @import "patterns/bulletin.css";
+@import "patterns/report-dialog.css";
+@import "patterns/page-feedback.css";
+@import "patterns/diagnosis-guide.css";
 
 /* 6. Pages: stranice sa sasvim svojim izgledom */
 @import "pages/media-kit.css";

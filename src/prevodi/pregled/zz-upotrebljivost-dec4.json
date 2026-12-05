@@ -1,0 +1,205 @@
+{
+ "stranica": "(više stranica) bezbednost i upotrebljivost, 4. 12. 2026",
+ "segmenti": [
+  {
+   "sr": "Instalirajte ORS na telefon",
+   "en": "Install ORS on your phone",
+   "proveren": false
+  },
+  {
+   "sr": "Nešto ne možete da pročitate ili koristite?",
+   "en": "Something you cannot read or use?",
+   "proveren": false
+  },
+  {
+   "sr": "Opišite šta ne radi. Adresa ove stranice se šalje sama. Ne upisujte dijagnozu ni druge podatke o zdravlju.",
+   "en": "Describe what does not work. The address of this page is sent automatically. Please do not enter your diagnosis or other health information.",
+   "proveren": false
+  },
+  {
+   "sr": "Šta ne radi <span aria-hidden=\"⟦0⟧\">*</span>",
+   "en": "What does not work <span aria-hidden=\"⟦0⟧\">*</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Opišite ukratko šta ne radi.",
+   "en": "Briefly describe what does not work.",
+   "proveren": false
+  },
+  {
+   "sr": "E-pošta za odgovor (nije obavezno)",
+   "en": "Email for a reply (optional)",
+   "proveren": false
+  },
+  {
+   "sr": "Pošaljite",
+   "en": "Send",
+   "proveren": false
+  },
+  {
+   "sr": "Zatvorite",
+   "en": "Close",
+   "proveren": false
+  },
+  {
+   "sr": "Da li vam je ova stranica pomogla?",
+   "en": "Was this page helpful?",
+   "proveren": false
+  },
+  {
+   "sr": "Šta je bio problem? Izaberite jedno.",
+   "en": "What was the problem? Choose one.",
+   "proveren": false
+  },
+  {
+   "sr": "Nejasno je napisano",
+   "en": "It is unclear",
+   "proveren": false
+  },
+  {
+   "sr": "Nedostaje mi informacija",
+   "en": "Information is missing",
+   "proveren": false
+  },
+  {
+   "sr": "Nešto je zastarelo",
+   "en": "Something is out of date",
+   "proveren": false
+  },
+  {
+   "sr": "Teško se čita",
+   "en": "It is hard to read",
+   "proveren": false
+  },
+  {
+   "sr": "Nešto drugo",
+   "en": "Something else",
+   "proveren": false
+  },
+  {
+   "sr": "Šaljemo samo odgovor, bez podataka o vama. Za pitanje ili problem <a href=\"⟦0⟧\">pišite nam</a> ili pozovite helpera.",
+   "en": "We only send your answer, with no information about you. For a question or a problem, <a href=\"⟦0⟧\">write to us</a> or call a helper.",
+   "proveren": false
+  },
+  {
+   "sr": "Vodič korak po korak za vašu bolest",
+   "en": "A step-by-step guide for your disease",
+   "proveren": false
+  },
+  {
+   "sr": "Izaberite bolest i dobićete prve korake, pitanja za lekara i znake zbog kojih treba odmah da se javite lekaru.",
+   "en": "Choose a disease to see the first steps, questions for your doctor and the signs that mean you should contact a doctor straight away.",
+   "proveren": false
+  },
+  {
+   "sr": "Sačuvaj za čitanje bez interneta",
+   "en": "Save for reading offline",
+   "proveren": false
+  },
+  {
+   "sr": "<svg class=\"⟦0⟧\" width=\"⟦1⟧\" height=\"⟦2⟧\" aria-hidden=\"⟦3⟧\" focusable=\"⟦4⟧\" fill=\"⟦5⟧\" xmlns=\"⟦6⟧\" viewBox=\"⟦7⟧\"><path d=\"⟦8⟧\"></path></svg><span class=\"⟦9⟧\">da</span>",
+   "en": "<svg class=\"⟦0⟧\" width=\"⟦1⟧\" height=\"⟦2⟧\" aria-hidden=\"⟦3⟧\" focusable=\"⟦4⟧\" fill=\"⟦5⟧\" xmlns=\"⟦6⟧\" viewBox=\"⟦7⟧\"><path d=\"⟦8⟧\"></path></svg><span class=\"⟦9⟧\">yes</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Dodatno uz tekst",
+   "en": "More on this topic",
+   "proveren": false
+  },
+  {
+   "sr": ", početna strana",
+   "en": ", home page",
+   "proveren": false
+  },
+  {
+   "sr": "Izjava je pripremljena ⟦0⟧. ⟦1⟧. ⟦2⟧, a poslednji put dopunjena ⟦3⟧. ⟦4⟧. ⟦5⟧. Proverava se posle svake veće izmene sajta, a najmanje jednom godišnje.",
+   "en": "This statement was prepared on ⟦0⟧.⟦1⟧.⟦2⟧ and last updated on ⟦3⟧.⟦4⟧.⟦5⟧. It is reviewed after every major change to the website, and at least once a year.",
+   "proveren": false
+  },
+  {
+   "sr": "Cilj je da sajt ispunjava evropski standard <strong>EN ⟦0⟧ ⟦1⟧</strong> (verzija ⟦2⟧), poglavlje ⟦3⟧ za veb stranice i poglavlje ⟦4⟧ za dokumente, kao i smernice za pristupačnost veb sadržaja <strong>WCAG ⟦5⟧ na nivou AA</strong>. EN ⟦6⟧ ⟦7⟧ za veb traži WCAG ⟦8⟧ AA, pa ispunjavanjem WCAG ⟦9⟧ AA sajt ispunjava i taj deo standarda.",
+   "en": "The goal is for the website to meet the European standard <strong>EN ⟦0⟧ ⟦1⟧</strong> (version ⟦2⟧), clause ⟦3⟧ for web pages and clause ⟦4⟧ for documents, as well as the Web Content Accessibility Guidelines <strong>WCAG ⟦5⟧ at level AA</strong>. For the web, EN ⟦6⟧ ⟦7⟧ requires WCAG ⟦8⟧ AA, so by meeting WCAG ⟦9⟧ AA the website also meets that part of the standard.",
+   "proveren": false
+  },
+  {
+   "sr": "Sajt je <strong>delimično usklađen</strong>: nove stranice ispunjavaju standard, a izuzeci su navedeni niže u delu „Šta još nije pristupačno“.",
+   "en": "The website is <strong>partially conformant</strong>: new pages meet the standard, and the exceptions are listed below under “What is not yet accessible”.",
+   "proveren": false
+  },
+  {
+   "sr": "Stručni pojmovi u tekstovima o bolestima i lekovima imaju oblačić sa kratkim objašnjenjem. Pojavljuje se i kad na pojam dođete tasterom Tab, ostaje dok ga čitate i sklanja se tasterom Esc.",
+   "en": "Technical terms in the texts about diseases and medicines have a tooltip with a short explanation. It also appears when you reach the term with the Tab key, stays while you read it and closes with the Esc key.",
+   "proveren": false
+  },
+  {
+   "sr": "Pretraga razume ćirilicu i latinicu zajedno, skraćenice i nazive lekova (na primer RA, SLE, Humira) i ispravlja manje greške u kucanju.",
+   "en": "Search understands Cyrillic and Latin script together, abbreviations and medicine names (for example RA, SLE, Humira), and corrects small typing mistakes.",
+   "proveren": false
+  },
+  {
+   "sr": "Brošure i stranice o bolestima možete sačuvati za čitanje bez interneta, a sajt možete dodati na početni ekran telefona.",
+   "en": "You can save brochures and disease pages to read without an internet connection, and you can add the website to your phone's home screen.",
+   "proveren": false
+  },
+  {
+   "sr": "Problem sa pristupačnošću možete prijaviti kratkim obrascem sa svake stranice, bez slanja ličnih podataka.",
+   "en": "You can report an accessibility problem with a short form from any page, without sending personal information.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Zaštita obrazaca od robota</strong> (Cloudflare Turnstile) većini posetilaca nije vidljiva, ali u retkim slučajevima traži potvrdu klikom. Ako ne možete da je prođete, prijavu pošaljite mejlom ili telefonom helperu.",
+   "en": "<strong>Protection of forms against bots</strong> (Cloudflare Turnstile) is invisible to most visitors, but in rare cases it asks you to confirm with a click. If you cannot get past it, send your application by email or by phone to a helper.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Mapa podružnica</strong> je slika; isti podaci (gradovi, telefoni i adrese) su i u spisku ispod mape.",
+   "en": "<strong>The branch map</strong> is an image; the same information (towns, phone numbers and addresses) is also in the list below the map.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Sadržaj sa drugih sajtova</strong> (YouTube plejer, prozor za kolačiće Google-a ako ga uključimo) ne kontrolišemo mi, pa ne možemo da garantujemo njegovu pristupačnost.",
+   "en": "<strong>Content from other websites</strong> (the YouTube player, Google's cookie window if we turn it on) is not under our control, so we cannot guarantee its accessibility.",
+   "proveren": false
+  },
+  {
+   "sr": "Ocena je samoprocena udruženja. Sajt je proveren:",
+   "en": "This assessment is a self-assessment by the association. The website was checked:",
+   "proveren": false
+  },
+  {
+   "sr": "automatskim alatom axe (WCAG ⟦0⟧, ⟦1⟧ i ⟦2⟧ AA) na svih oko ⟦3⟧ stranica, u svetloj i tamnoj temi i u visokom kontrastu, a nova provera se pokreće svake nedelje;",
+   "en": "with the automated tool axe (WCAG ⟦0⟧, ⟦1⟧ and ⟦2⟧ AA) on all of the approximately ⟦3⟧ pages, in the light and dark themes and in high contrast, with a new check run every week;",
+   "proveren": false
+  },
+  {
+   "sr": "ručno: samo tastaturom, uvećanjem do ⟦0⟧% i širinom ekrana od ⟦1⟧ piksela;",
+   "en": "manually: with the keyboard only, at up to ⟦0⟧% zoom and at a screen width of ⟦1⟧ pixels;",
+   "proveren": false
+  },
+  {
+   "sr": "simulacijom čitača ekrana na ⟦0⟧ najvažnijih stranica (početna, bolesti, lekovi, prvi koraci posle dijagnoze, podrška, članstvo, kontakt, pretraga, rečnik, brošura): oznake delova stranice, redosled naslova, redosled fokusa i nazivi dugmadi i linkova, na latinici, ćirilici i engleskom.",
+   "en": "by simulating a screen reader on the ⟦0⟧ most important pages (home, diseases, medicines, first steps after diagnosis, support, membership, contact, search, glossary, a brochure): page landmarks, heading order, focus order and the names of buttons and links, in Latin script, Cyrillic and English.",
+   "proveren": false
+  },
+  {
+   "sr": "Provera sa ljudima koji svakodnevno koriste čitač ekrana i sa starijim članovima udruženja je u planu pre zvaničnog pokretanja sajta.",
+   "en": "Testing with people who use a screen reader every day and with older members of the association is planned before the official launch of the website.",
+   "proveren": false
+  },
+  {
+   "sr": "Ako nešto na sajtu ne možete da koristite, izaberite <strong>„Nešto ne mogu da pročitam“</strong> na dnu bilo koje stranice, javite nam na <a href=\"⟦0⟧\">udruzenje@ors.rs</a> ili pozovite helpera na <a href=\"⟦1⟧\" data-notr>⟦2⟧ ⟦3⟧ ⟦4⟧ ⟦5⟧</a>. Napišite koju stranicu ste otvorili, šta ste pokušali da uradite i, ako želite, koji uređaj i pomoćnu tehnologiju koristite. Odgovorićemo u roku od ⟦6⟧ dana, a sadržaj koji vam treba poslaćemo i u drugom obliku, na primer kao tekst u poruci.",
+   "en": "If you cannot use something on the website, choose <strong>“Something I can't read”</strong> at the bottom of any page, write to us at <a href=\"⟦0⟧\">udruzenje@ors.rs</a> or call a helper on <a href=\"⟦1⟧\" data-notr>⟦2⟧ ⟦3⟧ ⟦4⟧ ⟦5⟧</a>. Tell us which page you opened, what you tried to do and, if you like, which device and assistive technology you use. We will reply within ⟦6⟧ days, and we will send you the content you need in another format, for example as text in a message.",
+   "proveren": false
+  },
+  {
+   "sr": "Ako niste zadovoljni odgovorom",
+   "en": "If you are not satisfied with our reply",
+   "proveren": false
+  },
+  {
+   "sr": "Ako ne odgovorimo u roku ili niste zadovoljni odgovorom, možete se obratiti <a href=\"⟦0⟧\">Povereniku za zaštitu ravnopravnosti</a>, koji postupa po pritužbama zbog diskriminacije osoba sa invaliditetom.",
+   "en": "If we do not reply in time or you are not satisfied with our reply, you can contact the <a href=\"⟦0⟧\">Commissioner for the Protection of Equality</a>, who handles complaints about discrimination against persons with disabilities.",
+   "proveren": false
+  }
+ ]
+}

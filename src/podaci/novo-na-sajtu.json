@@ -1,5 +1,45 @@
 [
   {
+    "datum": "2026-12-05",
+    "naslov": "Prvi koraci posle dijagnoze, za svaku bolest",
+    "opis": "Za devet bolesti postoji vodič korak po korak: šta uraditi prvih nedelja, koja pitanja postaviti lekaru i kada se odmah javiti lekaru.",
+    "link": "nova-dijagnoza.html#vasa-bolest",
+    "naslov_en": "First steps after diagnosis, for each disease",
+    "opis_en": "For nine diseases there is a step-by-step guide: what to do in the first weeks, which questions to ask your doctor and when to contact a doctor straight away."
+  },
+  {
+    "datum": "2026-12-05",
+    "naslov": "Objašnjenje pojma odmah u tekstu",
+    "opis": "Stručne reči u tekstovima o bolestima, lekovima i u brošurama imaju oblačić sa kratkim objašnjenjem iz Rečnika pojmova. Radi mišem, dodirom i tastaturom.",
+    "link": "recnik.html",
+    "naslov_en": "Term explanations right in the text",
+    "opis_en": "Technical words in the texts about diseases, medicines and in the brochures have a tooltip with a short explanation from the Glossary. It works with a mouse, touch and keyboard."
+  },
+  {
+    "datum": "2026-12-05",
+    "naslov": "Brošure i bez interneta",
+    "opis": "Brošuru ili stranicu o bolesti sačuvajte dugmetom „Sačuvaj za čitanje bez interneta“, a sajt dodajte na početni ekran telefona kao aplikaciju. Sačuvane brošure su na jednom mestu.",
+    "link": "materijali.html",
+    "naslov_en": "Brochures without internet",
+    "opis_en": "Save a brochure or a disease page with the “Save for reading offline” button, and add the website to your phone's home screen as an app. Saved brochures are in one place."
+  },
+  {
+    "datum": "2026-12-05",
+    "naslov": "Pretraga oprašta greške u kucanju",
+    "opis": "Pretraga sada prepoznaje i reči sa greškom (na primer „fibromialgija“), kao i više narodnih naziva i imena lekova.",
+    "link": "pretraga.html",
+    "naslov_en": "Search forgives typing mistakes",
+    "opis_en": "Search now also recognises words with mistakes (for example “fibromialgija”), as well as more everyday terms and medicine names."
+  },
+  {
+    "datum": "2026-12-05",
+    "naslov": "Recite nam da li vam je stranica pomogla",
+    "opis": "Na dnu stranica možete jednim klikom reći da li vam je tekst pomogao, a ako nije, zašto. Ne šaljemo nikakve podatke o vama. Problem sa čitanjem sajta prijavljujete kratkim obrascem preko linka „Nešto ne mogu da pročitam“.",
+    "link": "pristupacnost.html#prijava",
+    "naslov_en": "Tell us whether a page helped you",
+    "opis_en": "At the bottom of pages you can tell us with one click whether the text helped you, and if not, why. We do not send any information about you. You can report a problem reading the website with a short form via the “Something I can't read” link."
+  },
+  {
     "datum": "2026-12-04",
     "naslov": "Naslovne strane uz sve materijale",
     "opis": "Na stranici Materijali svaki dokument ima sličicu naslovne strane, pa je lakše pronaći brošuru ili obrazac koji tražite.",

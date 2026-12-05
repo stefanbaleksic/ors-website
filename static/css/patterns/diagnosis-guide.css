@@ -1,0 +1,25 @@
+/* Vodič „Upravo sam dobio dijagnozu“: izbor bolesti na nova-dijagnoza.html */
+.dijagnoza-izbor { list-style: none; padding: 0; margin: var(--space-4) 0 var(--space-8); display: grid; gap: var(--space-2); }
+
+@media (min-width: 544px) {
+  .dijagnoza-izbor { grid-template-columns: repeat(2, 1fr); }
+}
+
+.dijagnoza-izbor li { margin: 0; }
+
+.dijagnoza-izbor li::before { display: none; }
+
+.dijagnoza-izbor a { display: flex; align-items: center; min-height: 48px; height: 100%; box-sizing: border-box; padding: var(--space-3) var(--space-4); border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); background: var(--bg-color-surface); font-weight: 600; text-decoration: none; }
+
+.dijagnoza-izbor a:hover { border-color: var(--brand-color-primary); background: var(--brand-color-primary-muted); }
+
+.dijagnoza-izbor a::after { content: ""; flex: none; width: 16px; height: 16px; margin-left: auto; background: var(--brand-color-primary-strong); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z'%3E%3C/path%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z'%3E%3C/path%3E%3C/svg%3E") center / contain no-repeat; }
+
+/* „Odmah se javite lekaru“: ikonica upozorenja (Octicons alert) ispred naslova */
+.napomena-hitno h2 { display: flex; align-items: center; gap: var(--space-2); margin-top: 0; font-size: 1.2rem; }
+
+.napomena-hitno h2::before { content: ""; flex: none; width: 20px; height: 20px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z'%3E%3C/path%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z'%3E%3C/path%3E%3C/svg%3E") center / contain no-repeat; }
+
+@media (forced-colors: active) {
+  .dijagnoza-izbor a::after, .napomena-hitno h2::before { background: CanvasText; }
+}
