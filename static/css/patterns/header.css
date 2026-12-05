@@ -129,7 +129,7 @@ body:has(.glavni-meni.otvoren) .poziv-helper{ display: none; }
 
 /* ćirilica je šira: meni malo sitniji, da stane u širinu sadržaja */
 @media (min-width: 1280px) {
-  html[lang="sr-Cyrl"] .glavni-meni .meni-link{ font-size: .84rem; }
+  html[lang="sr-Cyrl"] .glavni-meni .meni-link, html[lang="sr-Cyrl"] .trazi-dugme{ font-size: .84rem; }
 }
 
 .topbar .jezik > summary, .topbar .jezik[open] > summary{ background: var(--bg-color-on-emphasis); color: var(--fg-color-white); border-color: var(--border-color-on-emphasis-soft); }

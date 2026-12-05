@@ -1,7 +1,7 @@
 /* „Da li vam je ova stranica pomogla?“ na dnu stranice. */
 .pomogla { padding: var(--space-8) 0 var(--space-2); }
 
-.pomogla-okvir { display: grid; gap: var(--space-3); padding: var(--space-5) var(--space-6); border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-large); background: var(--bg-color-surface); max-width: 760px; }
+.pomogla-okvir { display: grid; gap: var(--space-3); padding: var(--space-5) var(--space-6); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); background: var(--bg-color-default); max-width: 760px; }
 
 .pomogla h2 { margin: 0; font-size: 1.15rem; }
 
@@ -11,10 +11,17 @@
 
 .pomogla-dugmad .dugme { min-width: 72px; }
 
+/* Ponuđeni razlozi posle „Ne“ staju u jedan red na računaru */
+@media (min-width: 1012px) {
+  .pomogla-okvir { max-width: 1012px; }
+  .pomogla-dugmad { flex-wrap: nowrap; }
+  .pomogla-dugmad .dugme { white-space: nowrap; }
+}
+
 .pomogla-hvala:empty { display: none; }
 
 .pomogla-hvala { font-weight: 600; }
 
-.pomogla-napomena { font-size: .9rem; color: var(--fg-color-content-muted); }
+.pomogla-napomena { font-size: .9rem; color: var(--fg-color-muted); }
 
 @media print { .pomogla { display: none; } }

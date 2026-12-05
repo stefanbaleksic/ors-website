@@ -10,7 +10,7 @@
 }
 
 @media (min-width: 768px) {
-  .podnozje .kolone > div:first-child{ grid-column: 1 / -1; max-width: 560px; }
+  .podnozje .kolone > div:first-child{ grid-column: 1 / -1; max-width: none; }
 }
 
 @media (min-width: 1012px) {
@@ -107,3 +107,9 @@ html:not([data-tema="tamna"]) .podnozje .logo .pun{ color: var(--footer-logo-fg-
 html:not([data-tema="tamna"]) .podnozje p, html:not([data-tema="tamna"]) .podnozje .dno{ color: var(--fg-color-muted); }
 
 html:not([data-tema="tamna"]) .podnozje .dno{ border-top-color: var(--border-color-default); }
+
+/* Donja traka: Prikaz i jezik levo, Instalirajte i Nešto ne mogu da pročitam desno */
+.podnozje-pomoc{ display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+@media (min-width: 768px) {
+  .podnozje-pomoc{ margin-left: auto; }
+}
