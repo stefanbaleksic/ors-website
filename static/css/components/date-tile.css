@@ -1,15 +1,42 @@
 .datum{ font-size: .85rem; color: var(--fg-color-muted); font-weight: 600; }
 
-.dani{ list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.dani{ list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-3); grid-template-columns: minmax(0, 1fr); }
 
 .dani li{ margin: 0; }
 
 .dani li::before{ display: none; }
 
-.dani a{ display: grid; gap: 4px; height: 100%; padding: 14px 16px; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); background: var(--pozadina, var(--bg-color-default)); text-decoration: none; color: var(--fg-color-default); }
+/* Važni datumi: pločica sa danom i mesecom (kao list kalendara), naslov i ceo datum ispod */
+.dani a{ display: flex; align-items: center; gap: var(--space-4); height: 100%; padding: var(--space-3) var(--space-4) var(--space-3) var(--space-3); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); background: var(--bg-color-default); color: var(--fg-color-default); text-decoration: none; transition: border-color .15s, box-shadow .15s; }
 
-.dani a:hover{ border-color: var(--brand-color-secondary-strong); }
+.dani a:hover{ border-color: var(--brand-color-primary-strong); box-shadow: var(--shadow-resting-small); }
 
-.dani .datum-dan{ font-size: .82rem; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: var(--brand-color-primary-strong); }
+.dani a:focus-visible{ outline: 2px solid var(--fg-color-accent); outline-offset: 2px; }
 
-.dani strong{ font-size: 1.02rem; }
+.dan-plocica{ flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; width: 3.5rem; height: 3.75rem; border-radius: var(--border-radius-medium); background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); line-height: 1; }
+
+.dani li:nth-child(even) .dan-plocica{ background: var(--brand-color-secondary-muted); color: var(--brand-color-secondary-strong); }
+
+.dan-broj{ font-family: var(--font-family-display, inherit); font-size: 1.5rem; font-weight: var(--font-weight-bold); }
+
+.dan-ikona svg{ display: block; width: 1.5rem; height: 1.5rem; fill: currentColor; }
+
+.dan-mesec{ margin-top: var(--space-1); font-size: var(--font-size-body-small); font-weight: var(--font-weight-semibold); letter-spacing: .06em; text-transform: uppercase; }
+
+.dan-tekst{ display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+
+.dani strong{ font-size: var(--font-size-body-large); line-height: 1.35; font-weight: var(--font-weight-semibold); }
+
+.dani .datum-dan{ font-size: var(--font-size-body-medium); color: var(--fg-color-muted); }
+
+@media (min-width: 544px) {
+  .dani{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1012px) {
+  .dani{ grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dani a{ transition: none; }
+}
