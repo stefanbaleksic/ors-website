@@ -8,7 +8,7 @@
 
 .pr-prekidac .pr-opis{ grid-column: 1; font-size: .8rem; line-height: 1.35; color: var(--fg-color-muted); }
 
-.pr-prekidac::after{ content: ""; grid-column: 2; grid-row: 1 / span 2; width: 40px; height: 24px; border-radius: 12px; flex: none;
+.pr-prekidac::after{ content: ""; grid-column: 2; grid-row: 1 / span 2; width: 40px; height: 24px; border-radius: var(--border-radius-full); corner-shape: round; flex: none;
   background: radial-gradient(circle 8px at 12px 50%, var(--fg-color-white) 96%, transparent) no-repeat, var(--toggle-knob-color); transition: background .15s; }
 
 .pr-prekidac[aria-pressed="true"]{ border-color: var(--brand-color-secondary-strong); background: var(--brand-color-secondary-muted); }
