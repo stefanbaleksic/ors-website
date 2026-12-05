@@ -63,6 +63,7 @@
 @import "components/spinner.css";
 @import "components/link-card.css";
 @import "components/story-section.css";
+@import "components/logo-image.css";
 
 /* 5. Patterns: veći delovi stranice sastavljeni od komponenti */
 @import "patterns/cookie-banner.css";
