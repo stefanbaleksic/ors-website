@@ -3,181 +3,117 @@
   "meni": "podrska",
   "opis": "Helperi ORS-a, grupe za sistemsku sklerozu i fibromijalgiju, psihološki kutak, kurs samopomoći, vežbe i prava pacijenata.",
   "uvod": "Ne morate sami da tražite odgovore. Helperi, grupe po bolestima i psihološki kutak tu su za članove i za sve koji se prvi put susreću sa reumatskom bolešću.",
-  "siroko": true,
+  "raspored": "prica",
   "blokovi": [
     {
       "_block": "ukratko",
       "tekst": "Helperi ORS-a i sami žive sa reumatskom bolešću. Pozovite ih da vas saslušaju i upute na prava mesta, ali dijagnozu i terapiju određuje lekar. Postoje i grupe za sistemsku sklerozu i fibromijalgiju, psihološki kutak, vežbe za članove i šestonedeljni kurs samopomoći."
     },
     {
-      "_block": "naslov",
-      "tekst": "Razgovarajte sa helperom",
-      "nivo": "2",
+      "_block": "prica",
+      "korak": "Prvi razgovor",
+      "naslov": "Razgovarajte sa helperom",
       "id": "helperi",
-      "u_sadrzaju": "Helperi"
+      "tekst": "<p>Helper je obučeni volonter ORS-a koji i sam ima reumatsku bolest. Može da vas sasluša, objasni kako funkcioniše sistem, uputi vas na prava mesta i pomogne oko učlanjenja. Helper ne postavlja dijagnozu i ne menja terapiju.</p>\n<p>U Beogradu pozovite <a href=\"tel:+381603344692\" data-notr>060 33 44 692</a>, radnim danima od 8 do 12 h. Kontakti za Novi Sad, Niš, Kragujevac i Užice su na stranici helpera.</p>",
+      "link": "podrska-helperi.html",
+      "slika": "/static/ors-slike/pocetna/novi-sad-720.webp",
+      "alt": "Članovi ORS-a na obeležavanju Svetskog dana borbe protiv artritisa u Novom Sadu",
+      "sirina": 720,
+      "visina": 540
     },
     {
-      "_block": "tekst",
-      "sadrzaj": "<p>Helper je obučeni volonter ORS-a koji i sam ima reumatsku bolest. Može da vas sasluša, objasni kako funkcioniše sistem, uputi vas na prava mesta i pomogne oko učlanjenja. Helper ne postavlja dijagnozu i ne menja terapiju.</p>"
-    },
-    {
-      "_block": "osobe",
-      "stavke": [
-        {
-          "ime": "Tijana Bojanić",
-          "grad": "Beograd",
-          "boja": "roze",
-          "inicijali": "TB",
-          "mesto": "Institut za reumatologiju, Resavska 69, kabinet za radnu terapiju, 1. sprat",
-          "termin": "Naizmenično: jedne nedelje ponedeljak, sreda i petak, sledeće utorak i četvrtak, 8–12 h",
-          "napomena": "Za razgovor uživo i preuzimanje članske karte prvo pozovite helpera, radnim danima od 8 do 12 h.",
-          "telefon": "060 33 44 692",
-          "mejl": "helper.bg@ors.rs"
-        },
-        {
-          "ime": "Kancelarija ORS-a",
-          "grad": "Novi Sad, Jodna banja",
-          "boja": "rezeda",
-          "inicijali": "NS",
-          "mesto": "Specijalna bolnica za reumatske bolesti",
-          "telefon": "060 33 44 672"
-        },
-        {
-          "ime": "Danijela Janković",
-          "grad": "Niš, Niška banja",
-          "boja": "rezeda",
-          "inicijali": "DJ",
-          "telefon": "060 33 66 842"
-        },
-        {
-          "ime": "Gordana Matić",
-          "grad": "Kragujevac",
-          "boja": "roze",
-          "inicijali": "GM",
-          "telefon": "060 33 44 628"
-        }
-      ]
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p class=\"mt\">Kontakt za Užice je na stranici <a href=\"kontakt.html#podruznice\">Kontakt i podružnice</a>.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Grupe po bolestima",
-      "nivo": "2",
+      "_block": "prica",
+      "korak": "Isto iskustvo",
+      "naslov": "Grupe po bolestima",
       "id": "grupe",
-      "u_sadrzaju": "Grupe po bolestima"
+      "tekst": "<p>Za sistemsku sklerozu i fibromijalgiju ORS ima posebne grupe. Svaka grupa ima kontakt osobu kojoj možete da se javite.</p>",
+      "link": "podrska-grupe.html",
+      "slika": "/static/ors-slike/pocetna/zajednica-izlet.webp",
+      "alt": "Članovi ORS-a za stolom na izletu",
+      "sirina": 720,
+      "visina": 480
     },
     {
-      "_block": "osobe",
+      "_block": "prica",
+      "korak": "Kad je teško",
+      "naslov": "Psihološki kutak",
+      "id": "psiholoski-kutak",
+      "tekst": "<p>Hronična bolest utiče i na raspoloženje, odnose i posao. U Psihološkom kutku objavljujemo tekstove o suočavanju sa bolom, stresom i promenama, a članovi mogu da učestvuju u radionicama psihosocijalne podrške.</p>",
+      "link": "podrska-psiholoski-kutak.html",
+      "slika": "/static/img/bolesti/fm-razgovor.jpg",
+      "srcset": "{{ROOT}}static/img/bolesti/fm-razgovor-640.jpg 640w, {{ROOT}}static/img/bolesti/fm-razgovor.jpg 1200w",
+      "alt": "Terapeutkinja sa beležnicom sluša ženu tokom savetovanja",
+      "sirina": 1200,
+      "visina": 800,
+      "izvor": "Foto: <a href=\"https://unsplash.com/@silverkblack?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Vitaly Gariev</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "_block": "prica",
+      "korak": "Kretanje",
+      "naslov": "Vežbe za članove",
+      "id": "vezbe",
+      "tekst": "<p>Tai-Chi i joga na Institutu za reumatologiju i onlajn časovi zdravstvenog pilatesa, za članove sa overenom članskom kartom. Prijavljujete se kod helpera.</p>",
+      "link": "podrska-vezbe.html",
+      "slika": "/static/img/bolesti/fm-joga.jpg",
+      "srcset": "{{ROOT}}static/img/bolesti/fm-joga-640.jpg 640w, {{ROOT}}static/img/bolesti/fm-joga.jpg 1200w",
+      "alt": "Grupa odraslih vežba tai či na trgu u parku",
+      "sirina": 1200,
+      "visina": 800,
+      "izvor": "Foto: <a href=\"https://unsplash.com/@shisong?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Cheng Shi Song</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "_block": "prica",
+      "korak": "Šest nedelja",
+      "naslov": "Kurs samopomoći",
+      "id": "kurs-samopomoci",
+      "tekst": "<p>Želite sebi da pomognete, a ne znate kako? Na radionicama kursa učite kako da upravljate bolom, umorom i svakodnevnim obavezama.</p>",
+      "link": "podrska-kurs-samopomoci.html",
+      "slika": "/static/img/bolesti/ss-ruke.jpg",
+      "srcset": "{{ROOT}}static/img/bolesti/ss-ruke-640.jpg 640w, {{ROOT}}static/img/bolesti/ss-ruke.jpg 1200w",
+      "alt": "Dve šake obuhvataju toplu belu šolju na drvenom stolu",
+      "sirina": 1200,
+      "visina": 800,
+      "izvor": "Foto: <a href=\"https://unsplash.com/@dtopkin1?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Dayne Topkin</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "_block": "veze",
+      "naslov": "I još",
+      "id": "jos",
       "stavke": [
         {
-          "ime": "Tijana Bojanić",
-          "grad": "Grupa za sistemsku sklerozu",
-          "boja": "roze",
-          "inicijali": "TB",
-          "mesto": "Kontakt osoba",
-          "telefon": "060 33 44 692",
-          "link": "bolest-sistemska-skleroza.html",
-          "link_tekst": "O sistemskoj sklerozi"
+          "naslov": "Prava pacijenata",
+          "opis": "Lekovi, bolovanje, invalidnost i banjsko lečenje.",
+          "link": "prava-pacijenata.html"
         },
         {
-          "ime": "Marija Bučić",
-          "grad": "Grupa za fibromijalgiju",
-          "boja": "rezeda",
-          "inicijali": "MB",
-          "mesto": "Kontakt osoba",
-          "telefon": "060 33 66 840",
-          "mejl": "mbucic@ors.rs",
-          "link": "bolest-fibromijalgija.html",
-          "link_tekst": "O fibromijalgiji"
+          "naslov": "Saveti",
+          "opis": "Ishrana, kretanje, lekovi, putovanja i svakodnevni život.",
+          "link": "tema-saveti.html"
+        },
+        {
+          "naslov": "Najčešća pitanja",
+          "opis": "Pitanja koja helperi najčešće dobijaju.",
+          "link": "cesta-pitanja.html"
+        },
+        {
+          "naslov": "Svakodnevni život",
+          "opis": "Posao, kuća, putovanja i odmor sa reumatskom bolešću.",
+          "link": "svakodnevni-zivot.html"
+        },
+        {
+          "naslov": "Za porodicu i prijatelje",
+          "opis": "Kako da budete podrška nekome ko je bolestan.",
+          "link": "porodica.html"
+        },
+        {
+          "naslov": "Rečnik pojmova",
+          "opis": "Reči iz nalaza i razgovora sa lekarom.",
+          "link": "recnik.html"
         }
       ]
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Psihološki kutak",
-      "nivo": "2",
-      "id": "psiholoski-kutak",
-      "u_sadrzaju": "Psihološki kutak"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Hronična bolest utiče i na raspoloženje, odnose i posao. U Psihološkom kutku objavljujemo tekstove o suočavanju sa bolom, stresom i promenama, a članovi mogu da učestvuju u radionicama psihosocijalne podrške.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Najnoviji tekstovi",
-      "nivo": "3"
-    },
-    {
-      "_block": "tekstovi_teme",
-      "tema": "psiholoski-kutak",
-      "broj": 5
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Saveti",
-      "nivo": "2",
-      "id": "saveti",
-      "u_sadrzaju": "Saveti"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Praktični tekstovi o ishrani, kretanju, lekovima, putovanjima i svakodnevnom životu sa reumatskom bolešću.</p>"
-    },
-    {
-      "_block": "tekstovi_teme",
-      "tema": "saveti",
-      "broj": 6
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Vežbe i kurs samopomoći",
-      "nivo": "2",
-      "id": "vezbe",
-      "u_sadrzaju": "Vežbe i kurs samopomoći"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n      <li><strong>Tai-Chi (ćigong)</strong> utorkom i četvrtkom od 18 do 19 h na Institutu za reumatologiju. Postoji i snimljeni onlajn paket časova: odvežbate ga u roku od mesec dana, u terminima koje sami izaberete.</li>\n      <li><strong>Joga</strong> ponedeljkom i sredom od 18 do 19 h i petkom od 17 do 18 h na Institutu za reumatologiju. Birate dva ili tri termina nedeljno.</li>\n      <li>Vežbe su za članove sa overenom članskom kartom, a prijavljujete se kod helpera.</li>\n      <li><strong>Onlajn časovi zdravstvenog pilatesa</strong> za članove.</li>\n      <li><strong>Kurs samopomoći</strong>: radionice na kojima učite kako da upravljate bolom, umorom i svakodnevnim obavezama.</li>\n    </ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Kurs samopomoći",
-      "nivo": "3",
-      "id": "kurs-samopomoci"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Želite sebi da pomognete, a ne znate kako? Kurs traje šest nedelja, a program po nedeljama je u tabeli ispod. Prijavite se preko <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfzwV0g7ooFzENfKoUj32uejZH0fDSkyrETrIfQpvPN768wcw/viewform\">onlajn prijave</a> ili kod helpera.</p>"
-    },
-    {
-      "_block": "html",
-      "kod": "<div class=\"tabela-omot\" tabindex=\"0\" role=\"region\" aria-label=\"Tabela: Program kursa samopomoći\"><table class=\"kurs-tabela\">\n      <caption>Program kursa samopomoći po nedeljama</caption>\n      <thead><tr><th scope=\"col\">Tema</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>1.</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>2.</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>3.</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>4.</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>5.</th><th scope=\"col\"><span class=\"vidljivo-samo-citacu\">Nedelja </span>6.</th></tr></thead>\n      <tbody>\n        <tr><th scope=\"row\">Plan za samopomoć</th><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Procesi</th><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Vežbanje za bolje zdravlje i bolji život</th><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Kontrola bola i relaksacione tehnike</th><td></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td></tr>\n        <tr><th scope=\"row\">Osećanja i zamor</th><td></td><td></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Kako se nositi sa gubitkom</th><td></td><td></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Zdrave kosti i ishrana</th><td></td><td></td><td></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td></tr>\n        <tr><th scope=\"row\">Alternativne metode lečenja</th><td></td><td></td><td></td><td></td><td></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td></tr>\n        <tr><th scope=\"row\">Rešavanje problema</th><td></td><td></td><td></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td></td></tr>\n        <tr><th scope=\"row\">Komunikacija</th><td></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td></td><td></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td></td></tr>\n        <tr><th scope=\"row\">Zajednički rad sa doktorom</th><td></td><td></td><td></td><td></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td></td></tr>\n        <tr><th scope=\"row\">Lekovi</th><td></td><td></td><td></td><td></td><td></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td></tr>\n        <tr><th scope=\"row\">Zaključci i ciljevi</th><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td><td class=\"kurs-da\"><svg class=\"ikona-kvacica\" width=\"18\" height=\"18\" aria-hidden=\"true\" focusable=\"false\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 16 16\"><path d=\"M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z\"></path></svg><span class=\"vidljivo-samo-citacu\">da</span></td></tr>\n      </tbody>\n    </table></div>"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Snimljena predavanja o vežbanju, kao što je predavanje o tai čiju sa kongresa UReS/ORS, nalaze se u <a href=\"tema-kongres.html\">arhivi kongresa</a>.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Prava pacijenata",
-      "nivo": "2",
-      "id": "prava",
-      "u_sadrzaju": "Prava pacijenata"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Šta vam pripada kod lekova, bolovanja, invalidnosti i banjskog lečenja, i kako da podnesete prigovor, objasnili smo na posebnoj stranici sa linkovima na propise.</p>\n<ul>\n      <li><a href=\"prava-pacijenata.html\">Prava pacijenata: lekovi, bolovanje, invalidnost, banje</a></li>\n      <li><a href=\"cesta-pitanja.html\">Najčešća pitanja koja dobijaju helperi</a></li>\n      <li><a href=\"recnik.html\">Rečnik pojmova iz nalaza i razgovora sa lekarom</a></li>\n    </ul>"
     }
   ],
   "bocno": [
-    {
-      "_block": "sadrzaj",
-      "naslov": "Na ovoj stranici"
-    },
     {
       "_block": "okvir",
       "boja": "roze",

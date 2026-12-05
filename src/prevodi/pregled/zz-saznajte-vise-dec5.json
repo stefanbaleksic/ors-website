@@ -1,0 +1,485 @@
+{
+ "stranica": "priča i podstranice „Saznajte više“ (bolesti, podrška, članstvo, donacije), 5. 12. 2026",
+ "segmenti": [
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Reumatoidni artritis</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Rheumatoid arthritis</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Sistemski eritemski lupus</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Systemic lupus erythematosus</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Sistemska skleroza (sklerodermija)</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Systemic sclerosis (scleroderma)</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Aksijalni spondiloartritis (Behterevljeva bolest)</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Axial spondyloarthritis (ankylosing spondylitis)</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Psorijazni artritis</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Psoriatic arthritis</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Fibromijalgija</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Fibromyalgia</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Osteoporoza</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Osteoporosis</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Osteoartroza (artroza)</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Osteoarthritis</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Juvenilni idiopatski artritis</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Juvenile idiopathic arthritis</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Informacije i podrška</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Information and support</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Vežbe po nižim cenama</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Exercise at lower prices</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Popusti kod partnera</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Discounts with partners</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Druženje i kongresi</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Socialising and congresses</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Helperi i dežurstva</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Helpers and office hours</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Brošure i priručnici</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Brochures and handbooks</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Radionice i vežbe</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Workshops and exercise</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Glas pacijenata</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: The patients' voice</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Razgovarajte sa helperom</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Talk to a helper</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Grupe po bolestima</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Disease groups</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Psihološki kutak</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Psychology corner</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Vežbe za članove</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Exercise for members</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Kurs samopomoći</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Self-help course</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Tek ste dobili dijagnozu?</span><span class=\"⟦1⟧\">Šta da pitate lekara, gde da potražite podršku i kako da se organizujete.</span>",
+   "en": "<span class=\"⟦0⟧\">Just diagnosed?</span><span class=\"⟦1⟧\">What to ask your doctor, where to find support and how to get organised.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Lekovi i terapije</span><span class=\"⟦1⟧\">Klasični i biološki lekovi, biosimilari i JAK inhibitori, sa nazivima koje ćete videti na receptu.</span>",
+   "en": "<span class=\"⟦0⟧\">Medicines and treatments</span><span class=\"⟦1⟧\">Conventional and biological medicines, biosimilars and JAK inhibitors, with the names you will see on your prescription.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Brošure i priručnici</span><span class=\"⟦1⟧\">Ishrana, vežbe, posao, lekovi. Sve na jednom mestu, za preuzimanje.</span>",
+   "en": "<span class=\"⟦0⟧\">Brochures and handbooks</span><span class=\"⟦1⟧\">Diet, exercise, work, medicines. All in one place, to download.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Mobilna aplikacija</span><span class=\"⟦1⟧\">Dnevnik simptoma, terapija i izveštaj za lekara na telefonu.</span>",
+   "en": "<span class=\"⟦0⟧\">Mobile app</span><span class=\"⟦1⟧\">Symptom diary, treatment and a report for your doctor on your phone.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Rečnik pojmova</span><span class=\"⟦1⟧\">Reči iz nalaza i razgovora sa lekarom.</span>",
+   "en": "<span class=\"⟦0⟧\">Glossary</span><span class=\"⟦1⟧\">Words from test results and conversations with your doctor.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Podrška</span><span class=\"⟦1⟧\">Helperi, grupe po bolestima i psihološki kutak.</span>",
+   "en": "<span class=\"⟦0⟧\">Support</span><span class=\"⟦1⟧\">Helpers, disease groups and the psychology corner.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Kako da se učlanite</span><span class=\"⟦1⟧\">Uplata, prijava i članska karta u tri koraka.</span>",
+   "en": "<span class=\"⟦0⟧\">How to join</span><span class=\"⟦1⟧\">Payment, application and membership card in three steps.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Vežbe za članove</span><span class=\"⟦1⟧\">Tai-Chi, joga i onlajn pilates.</span>",
+   "en": "<span class=\"⟦0⟧\">Exercise for members</span><span class=\"⟦1⟧\">Tai chi, yoga and online Pilates.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Helperi</span><span class=\"⟦1⟧\">Kome da se javite za kartu i popuste.</span>",
+   "en": "<span class=\"⟦0⟧\">Helpers</span><span class=\"⟦1⟧\">Who to contact about your card and discounts.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Helperi</span><span class=\"⟦1⟧\">Razgovor sa nekim ko i sam živi sa reumatskom bolešću.</span>",
+   "en": "<span class=\"⟦0⟧\">Helpers</span><span class=\"⟦1⟧\">A conversation with someone who lives with a rheumatic disease too.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Psihološki kutak</span><span class=\"⟦1⟧\">Tekstovi o suočavanju sa bolom, stresom i promenama.</span>",
+   "en": "<span class=\"⟦0⟧\">Psychology corner</span><span class=\"⟦1⟧\">Articles on coping with pain, stress and change.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Kurs samopomoći</span><span class=\"⟦1⟧\">Šest nedelja radionica o bolu, umoru i obavezama.</span>",
+   "en": "<span class=\"⟦0⟧\">Self-help course</span><span class=\"⟦1⟧\">Six weeks of workshops on pain, fatigue and daily tasks.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Grupe po bolestima</span><span class=\"⟦1⟧\">Grupe za sistemsku sklerozu i fibromijalgiju.</span>",
+   "en": "<span class=\"⟦0⟧\">Disease groups</span><span class=\"⟦1⟧\">Groups for systemic sclerosis and fibromyalgia.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Prava pacijenata</span><span class=\"⟦1⟧\">Lekovi, bolovanje, invalidnost i banjsko lečenje.</span>",
+   "en": "<span class=\"⟦0⟧\">Patients' rights</span><span class=\"⟦1⟧\">Medicines, sick leave, disability and spa treatment.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Saveti</span><span class=\"⟦1⟧\">Ishrana, kretanje, lekovi, putovanja i svakodnevni život.</span>",
+   "en": "<span class=\"⟦0⟧\">Tips</span><span class=\"⟦1⟧\">Diet, exercise, medicines, travel and everyday life.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Najčešća pitanja</span><span class=\"⟦1⟧\">Pitanja koja helperi najčešće dobijaju.</span>",
+   "en": "<span class=\"⟦0⟧\">Frequently asked questions</span><span class=\"⟦1⟧\">The questions helpers are asked most often.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Svakodnevni život</span><span class=\"⟦1⟧\">Posao, kuća, putovanja i odmor sa reumatskom bolešću.</span>",
+   "en": "<span class=\"⟦0⟧\">Everyday life</span><span class=\"⟦1⟧\">Work, home, travel and holidays with a rheumatic disease.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Za porodicu i prijatelje</span><span class=\"⟦1⟧\">Kako da budete podrška nekome ko je bolestan.</span>",
+   "en": "<span class=\"⟦0⟧\">For family and friends</span><span class=\"⟦1⟧\">How to support someone who is ill.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Izaberite bolest",
+   "en": "Choose a disease",
+   "proveren": false
+  },
+  {
+   "sr": "Članarina je ⟦0⟧ dinara godišnje. Za nju dobijate informacije, podršku i druženje, a uz overenu člansku kartu i popuste kod partnera.",
+   "en": "Membership costs ⟦0⟧ dinars a year. For that you get information, support and company, and with a validated membership card also discounts with partners.",
+   "proveren": false
+  },
+  {
+   "sr": "Sve pogodnosti",
+   "en": "All benefits",
+   "proveren": false
+  },
+  {
+   "sr": "Prijavite se za članstvo",
+   "en": "Apply for membership",
+   "proveren": false
+  },
+  {
+   "sr": "Pogodnosti za članove ORS-a: informacije, podrška, vežbe po nižim cenama, popusti kod partnera, izleti i kongresi.",
+   "en": "Benefits for ORS members: information, support, exercise at lower prices, discounts with partners, outings and congresses.",
+   "proveren": false
+  },
+  {
+   "sr": "Znanje",
+   "en": "Knowledge",
+   "proveren": false
+  },
+  {
+   "sr": "Informacije i podrška",
+   "en": "Information and support",
+   "proveren": false
+  },
+  {
+   "sr": "Kao član dobijate najnovije informacije o lečenju reumatskih bolesti u Srbiji i svetu, brošure o ishrani i fizičkoj aktivnosti i psihosocijalnu podršku kroz radionice i predavanja.",
+   "en": "As a member you get the latest information on the treatment of rheumatic diseases in Serbia and around the world, brochures on diet and physical activity, and psychosocial support through workshops and lectures.",
+   "proveren": false
+  },
+  {
+   "sr": "Foto: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>Cheng Shi Song</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>",
+   "en": "Photo: <a href=\"⟦0⟧\" rel=\"⟦1⟧\"><span data-notr>Cheng Shi Song</span></a>, <a href=\"⟦2⟧\" rel=\"⟦3⟧\">Unsplash</a>",
+   "proveren": false
+  },
+  {
+   "sr": "Kretanje",
+   "en": "Movement",
+   "proveren": false
+  },
+  {
+   "sr": "Vežbe po nižim cenama",
+   "en": "Exercise at lower prices",
+   "proveren": false
+  },
+  {
+   "sr": "Tai-Chi, jogu i onlajn pilates članovi plaćaju po sniženim cenama. Časovi su na Institutu za reumatologiju i preko interneta.",
+   "en": "Members pay reduced prices for tai chi, yoga and online Pilates. Classes are held at the Institute of Rheumatology and online.",
+   "proveren": false
+  },
+  {
+   "sr": "Popusti kod partnera",
+   "en": "Discounts with partners",
+   "proveren": false
+  },
+  {
+   "sr": "Uz overenu člansku kartu dobijate popuste na laboratorijske analize, preglede vida i sluha i druge usluge kod partnera.",
+   "en": "With a validated membership card you get discounts on laboratory tests, eye and hearing checks and other services from our partners.",
+   "proveren": false
+  },
+  {
+   "sr": "Zajedno",
+   "en": "Together",
+   "proveren": false
+  },
+  {
+   "sr": "Druženje i kongresi",
+   "en": "Socialising and congresses",
+   "proveren": false
+  },
+  {
+   "sr": "Podružnice povremeno organizuju izlete, a aktivisti učestvuju na kongresima i seminarima ORS-a.",
+   "en": "Branches organise outings from time to time, and activists take part in ORS congresses and seminars.",
+   "proveren": false
+  },
+  {
+   "sr": "Predavači za stolom na Kongresu UReS/ORS ⟦0⟧ na Zlatiboru",
+   "en": "Speakers at the table at the UReS/ORS Congress ⟦0⟧ on Zlatibor",
+   "proveren": false
+  },
+  {
+   "sr": "Grupa odraslih vežba tai či na trgu u parku",
+   "en": "Group of adults practicing tai chi on a square in a park",
+   "proveren": false
+  },
+  {
+   "sr": "Da pacijenti u više gradova imaju kome da se obrate. Donacija pomaže da helperi budu dostupni telefonom i na dežurstvima.",
+   "en": "So that patients in several towns have someone to turn to. Your donation helps helpers stay available by phone and during office hours.",
+   "proveren": false
+  },
+  {
+   "sr": "Štampa i besplatna podela materijala u ordinacijama, gde brošure dobijaju novi pacijenti. Sve brošure možete da pročitate i na sajtu.",
+   "en": "Printing and free distribution of materials in doctors' offices, where new patients receive the brochures. You can also read all the brochures on this website.",
+   "proveren": false
+  },
+  {
+   "sr": "Naslovne strane tri brošure ORS-a: vodič za obolele od lupusa, brošura o hroničnim artritisima i brošura o biološkim lekovima",
+   "en": "Covers of three ORS brochures: a guide for people with lupus, a brochure on chronic arthritis and a brochure on biological medicines",
+   "proveren": false
+  },
+  {
+   "sr": "Predstavnici ORS-a na kongresu EULAR ⟦0⟧",
+   "en": "ORS representatives at the EULAR ⟦0⟧ congress",
+   "proveren": false
+  },
+  {
+   "sr": "Za sistemsku sklerozu i fibromijalgiju ORS ima posebne grupe. Svaka grupa ima kontakt osobu kojoj možete da se javite.",
+   "en": "ORS has dedicated groups for systemic sclerosis and fibromyalgia. Each group has a contact person you can get in touch with.",
+   "proveren": false
+  },
+  {
+   "sr": "Kontakt osobe",
+   "en": "Contact persons",
+   "proveren": false
+  },
+  {
+   "sr": "Tekstovi o sistemskoj sklerozi",
+   "en": "Articles on systemic sclerosis",
+   "proveren": false
+  },
+  {
+   "sr": "Tekstovi o fibromijalgiji",
+   "en": "Articles on fibromyalgia",
+   "proveren": false
+  },
+  {
+   "sr": "Ostali oblici podrške",
+   "en": "Other kinds of support",
+   "proveren": false
+  },
+  {
+   "sr": "Pozovite helpera radnim danima od ⟦0⟧ do ⟦1⟧ h.",
+   "en": "Call a helper on weekdays from ⟦0⟧ to ⟦1⟧ h.",
+   "proveren": false
+  },
+  {
+   "sr": "Grupe ORS-a za sistemsku sklerozu i fibromijalgiju: kontakt osobe i tekstovi o ovim bolestima.",
+   "en": "ORS groups for systemic sclerosis and fibromyalgia: contact persons and articles about these diseases.",
+   "proveren": false
+  },
+  {
+   "sr": "Helperi ORS-a",
+   "en": "ORS helpers",
+   "proveren": false
+  },
+  {
+   "sr": "Helper je obučeni volonter ORS-a koji i sam ima reumatsku bolest. Pozovite ga kada vam treba neko ko razume.",
+   "en": "A helper is a trained ORS volunteer who has a rheumatic disease too. Call one when you need someone who understands.",
+   "proveren": false
+  },
+  {
+   "sr": "Šta helper radi",
+   "en": "What a helper does",
+   "proveren": false
+  },
+  {
+   "sr": "Helperi u vašem gradu",
+   "en": "Helpers in your town",
+   "proveren": false
+  },
+  {
+   "sr": "Pre nego što pozovete",
+   "en": "Before you call",
+   "proveren": false
+  },
+  {
+   "sr": "Odgovore na pitanja koja helperi najčešće dobijaju, o uputima, lekovima, bolovanju i članstvu, pronaći ćete i na stranici <a href=\"⟦0⟧\">Najčešća pitanja</a>.",
+   "en": "You will also find answers to the questions helpers are asked most often, about referrals, medicines, sick leave and membership, on the <a href=\"⟦0⟧\">Frequently asked questions</a> page.",
+   "proveren": false
+  },
+  {
+   "sr": "Helperi ORS-a u Beogradu, Novom Sadu, Nišu, Kragujevcu i Užicu: ko su, kada rade i kako da ih pozovete.",
+   "en": "ORS helpers in Belgrade, Novi Sad, Niš, Kragujevac and Užice: who they are, when they are available and how to call them.",
+   "proveren": false
+  },
+  {
+   "sr": "Želite sebi da pomognete, a ne znate kako? Na radionicama kursa učite kako da upravljate bolom, umorom i svakodnevnim obavezama.",
+   "en": "Do you want to help yourself but don't know how? In the course workshops you learn how to manage pain, fatigue and everyday tasks.",
+   "proveren": false
+  },
+  {
+   "sr": "Program i prijava",
+   "en": "Programme and registration",
+   "proveren": false
+  },
+  {
+   "sr": "Šestonedeljni kurs samopomoći ORS-a: program po nedeljama i prijava.",
+   "en": "The six-week ORS self-help course: week-by-week programme and registration.",
+   "proveren": false
+  },
+  {
+   "sr": "Hronična bolest utiče i na raspoloženje, odnose i posao. Ovde su tekstovi o tome kako da se nosite sa tim.",
+   "en": "A chronic disease also affects your mood, relationships and work. Here are articles on how to cope with that.",
+   "proveren": false
+  },
+  {
+   "sr": "Svi tekstovi Psihološkog kutka",
+   "en": "All Psychology corner articles",
+   "proveren": false
+  },
+  {
+   "sr": "Radionice za članove",
+   "en": "Workshops for members",
+   "proveren": false
+  },
+  {
+   "sr": "Članovi mogu da učestvuju u radionicama psihosocijalne podrške i na <a href=\"⟦0⟧\">kursu samopomoći</a>. Prijavljujete se kod helpera.",
+   "en": "Members can take part in psychosocial support workshops and in the <a href=\"⟦0⟧\">self-help course</a>. You sign up with a helper.",
+   "proveren": false
+  },
+  {
+   "sr": "Psihološki kutak ORS-a: tekstovi o suočavanju sa bolom, stresom i promenama i radionice psihosocijalne podrške za članove.",
+   "en": "The ORS Psychology corner: articles on coping with pain, stress and change, and psychosocial support workshops for members.",
+   "proveren": false
+  },
+  {
+   "sr": "Tai-Chi i joga na Institutu za reumatologiju i onlajn časovi zdravstvenog pilatesa, za članove sa overenom članskom kartom.",
+   "en": "Tai chi and yoga at the Institute of Rheumatology and online health Pilates classes, for members with a validated membership card.",
+   "proveren": false
+  },
+  {
+   "sr": "Termini",
+   "en": "Schedule",
+   "proveren": false
+  },
+  {
+   "sr": "Vežbe kod kuće",
+   "en": "Exercise at home",
+   "proveren": false
+  },
+  {
+   "sr": "Vežbe koje možete da radite sami, uz slike i objašnjenja, su na stranici <a href=\"⟦0⟧\">Vežbe za zglobove</a>.",
+   "en": "Exercises you can do on your own, with pictures and explanations, are on the <a href=\"⟦0⟧\">Joint exercises</a> page.",
+   "proveren": false
+  },
+  {
+   "sr": "Tai-Chi, joga i onlajn pilates za članove ORS-a: termini na Institutu za reumatologiju i kako da se prijavite.",
+   "en": "Tai chi, yoga and online Pilates for ORS members: the schedule at the Institute of Rheumatology and how to sign up.",
+   "proveren": false
+  },
+  {
+   "sr": "Prvi razgovor",
+   "en": "A first conversation",
+   "proveren": false
+  },
+  {
+   "sr": "U Beogradu pozovite <a href=\"⟦0⟧\" data-notr>⟦1⟧ ⟦2⟧ ⟦3⟧ ⟦4⟧</a>, radnim danima od ⟦5⟧ do ⟦6⟧ h. Kontakti za Novi Sad, Niš, Kragujevac i Užice su na stranici helpera.",
+   "en": "In Belgrade call <a href=\"⟦0⟧\" data-notr>⟦1⟧ ⟦2⟧ ⟦3⟧ ⟦4⟧</a> on weekdays from ⟦5⟧ to ⟦6⟧ h. Contacts for Novi Sad, Niš, Kragujevac and Užice are on the helpers page.",
+   "proveren": false
+  },
+  {
+   "sr": "Isto iskustvo",
+   "en": "Shared experience",
+   "proveren": false
+  },
+  {
+   "sr": "Kad je teško",
+   "en": "When it gets hard",
+   "proveren": false
+  },
+  {
+   "sr": "Tai-Chi i joga na Institutu za reumatologiju i onlajn časovi zdravstvenog pilatesa, za članove sa overenom članskom kartom. Prijavljujete se kod helpera.",
+   "en": "Tai chi and yoga at the Institute of Rheumatology and online health Pilates classes, for members with a validated membership card. You sign up with a helper.",
+   "proveren": false
+  },
+  {
+   "sr": "Šest nedelja",
+   "en": "Six weeks",
+   "proveren": false
+  }
+ ]
+}

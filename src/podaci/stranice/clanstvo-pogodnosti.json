@@ -1,0 +1,74 @@
+{
+  "naslov": "Šta dobijate kao član",
+  "meni": "",
+  "mrvice": [
+    {
+      "tekst": "Članstvo",
+      "link": "clanstvo.html"
+    }
+  ],
+  "opis": "Pogodnosti za članove ORS-a: informacije, podrška, vežbe po nižim cenama, popusti kod partnera, izleti i kongresi.",
+  "uvod": "Članarina je 1000 dinara godišnje. Za nju dobijate informacije, podršku i druženje, a uz overenu člansku kartu i popuste kod partnera.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Sve pogodnosti",
+      "nivo": "2",
+      "id": "pogodnosti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>najnovije informacije o lečenju reumatskih bolesti u Srbiji i svetu</li>\n      <li>psihosocijalnu podršku kroz radionice i predavanja</li>\n      <li>uputstva i brošure o ishrani i fizičkoj aktivnosti</li>\n      <li>Tai-Chi, jogu i onlajn pilates po sniženim cenama</li>\n      <li>popuste na laboratorijske analize, 10% popusta na usluge Poliklinike Da Medika u Beogradu, preglede vida i sluha i druge usluge kod partnera</li>\n      <li>povremene izlete koje organizuju podružnice</li>\n      <li>za aktiviste: učešće na kongresima i seminarima ORS-a</li>\n    </ul>\n<p>Spisak partnera i visinu popusta proverite kod helpera, jer se ponude menjaju.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Članska karta",
+      "nivo": "2",
+      "id": "karta"
+    },
+    {
+      "_block": "html",
+      "kod": "<figure class=\"clanska-karta-primer\">\n      <div class=\"clanska-karta\" role=\"img\" aria-label=\"Primer članske karte ORS-a: logotip udruženja, fotografija i ime člana Stefan Baleksić, članstvo za 2026. godinu i polje za overu\">\n        <div class=\"ck-vrh\">{{ORS-ZNAK}}<span class=\"ck-ime-org\"><span data-notr>ORS</span><small>Udruženje obolelih od reumatskih bolesti Srbije</small></span></div>\n        <div class=\"ck-telo\">\n          <span class=\"ck-foto\" aria-hidden=\"true\">SB</span>\n          <span class=\"ck-podaci\"><small>Članska karta</small><strong>Stefan Baleksić</strong><span>Član za 2026. godinu</span><span class=\"ck-broj\">Br. 0000 · primer</span></span>\n        </div>\n        <div class=\"ck-dno\"><span>Overa helpera</span><span class=\"ck-pecat\" aria-hidden=\"true\"></span></div>\n      </div>\n      <figcaption>Primer članske karte. Karta važi uz overu za tekuću godinu i pokazuje se partnerima za popuste.</figcaption>\n    </figure>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Kartu preuzimate i overavate kod helpera na Institutu za reumatologiju u Beogradu ili kod helpera u svojoj podružnici. Karta vam je potrebna za popuste.</p>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><a class=\"dugme dugme-roze\" href=\"clanstvo.html#prijava\">Prijavite se za članstvo</a></p>"
+    },
+    {
+      "_block": "veze",
+      "naslov": "Pročitajte i",
+      "id": "jos",
+      "stavke": [
+        {
+          "naslov": "Kako da se učlanite",
+          "opis": "Uplata, prijava i članska karta u tri koraka.",
+          "link": "clanstvo.html#kako"
+        },
+        {
+          "naslov": "Vežbe za članove",
+          "opis": "Tai-Chi, joga i onlajn pilates.",
+          "link": "podrska-vezbe.html"
+        },
+        {
+          "naslov": "Helperi",
+          "opis": "Kome da se javite za kartu i popuste.",
+          "link": "podrska-helperi.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje o članstvu?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Javite se helperu, rado će vam pomoći.</p>"
+    }
+  ]
+}

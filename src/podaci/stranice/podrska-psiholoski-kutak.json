@@ -1,0 +1,80 @@
+{
+  "naslov": "Psihološki kutak",
+  "meni": "podrska",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    }
+  ],
+  "opis": "Psihološki kutak ORS-a: tekstovi o suočavanju sa bolom, stresom i promenama i radionice psihosocijalne podrške za članove.",
+  "uvod": "Hronična bolest utiče i na raspoloženje, odnose i posao. Ovde su tekstovi o tome kako da se nosite sa tim.",
+  "blokovi": [
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Hronična bolest utiče i na raspoloženje, odnose i posao. U Psihološkom kutku objavljujemo tekstove o suočavanju sa bolom, stresom i promenama, a članovi mogu da učestvuju u radionicama psihosocijalne podrške.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Najnoviji tekstovi",
+      "nivo": "2",
+      "id": "tekstovi"
+    },
+    {
+      "_block": "tekstovi_teme",
+      "tema": "psiholoski-kutak",
+      "broj": 8
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><a href=\"tema-psiholoski-kutak.html\">Svi tekstovi Psihološkog kutka</a></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Radionice za članove",
+      "nivo": "2",
+      "id": "radionice"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Članovi mogu da učestvuju u radionicama psihosocijalne podrške i na <a href=\"podrska-kurs-samopomoci.html\">kursu samopomoći</a>. Prijavljujete se kod helpera.</p>"
+    },
+    {
+      "_block": "veze",
+      "naslov": "Ostali oblici podrške",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Helperi",
+          "opis": "Razgovor sa nekim ko i sam živi sa reumatskom bolešću.",
+          "link": "podrska-helperi.html"
+        },
+        {
+          "naslov": "Grupe po bolestima",
+          "opis": "Grupe za sistemsku sklerozu i fibromijalgiju.",
+          "link": "podrska-grupe.html"
+        },
+        {
+          "naslov": "Vežbe za članove",
+          "opis": "Tai-Chi, joga i onlajn pilates.",
+          "link": "podrska-vezbe.html"
+        },
+        {
+          "naslov": "Kurs samopomoći",
+          "opis": "Šest nedelja radionica o bolu, umoru i obavezama.",
+          "link": "podrska-kurs-samopomoci.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}
