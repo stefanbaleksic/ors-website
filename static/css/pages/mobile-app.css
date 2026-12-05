@@ -139,7 +139,9 @@ html[data-tema="tamna"] .app-privatnost{background:var(--brand-color-secondary-m
 
 .app-pitanja summary{cursor:pointer;padding:14px 18px;font-weight:600;font-size:1.05rem}
 
-.app-pitanja details p{margin:0;padding:14px 18px 16px;color:var(--fg-color-muted)}
+.app-pitanja details{--accordion-padding-x:18px}
+
+.app-pitanja details p{color:var(--fg-color-muted)}
 
 .app-poziv{background:linear-gradient(135deg,var(--brand-color-primary-muted),var(--brand-color-secondary-muted))}
 
