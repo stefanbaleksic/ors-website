@@ -200,49 +200,77 @@ html[data-tema="tamna"] .app-baner-slika .tel-tamna{display:block}
   .app-baner-red{grid-template-columns:1fr;gap:8px}
 }
 
-/* Prikaz i pristupačnost u aplikaciji */
-.app-pristup{background:var(--bg-color-muted);border-top:1px solid var(--border-color-default);border-bottom:1px solid var(--border-color-default);padding:56px 0 48px;margin:0 0 56px}
+/* Prikaz i pristupačnost u aplikaciji: 2 x 2 kartice, telefon pored liste */
+.app-pristup{background:var(--bg-color-muted);border-top:1px solid var(--border-color-default);border-bottom:1px solid var(--border-color-default);padding:64px 0 48px;margin:0 0 56px}
 
 .app-pristup h2{font-size:clamp(1.5rem,3vw,2rem);margin:0 0 8px}
 
-.app-pristup-ekrani{list-style:none;padding:0;margin:0 0 40px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.app-pristup-kartice{list-style:none;padding:0;margin:8px 0 24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 
-.app-pristup-ekrani li{margin:0;padding:0}
+.app-pristup-kartica{margin:0;padding:28px;display:grid;grid-template-columns:170px minmax(0,1fr);gap:28px;align-items:center;border:1px solid var(--border-color-default);border-radius:16px;background:var(--bg-color-default)}
 
-.app-pristup-ekrani li::before{display:none}
+.app-pristup-kartica::before{display:none}
 
-.app-pristup-ekrani figure{margin:0;text-align:center}
+.app-pristup-kartica img{display:block;width:100%;height:auto}
 
-.app-pristup-ekrani img{display:block;width:100%;max-width:240px;height:auto;margin:0 auto 8px}
+.app-pristup-kartica h3{margin:0 0 12px;font-size:1.25rem;color:var(--brand-color-primary-strong)}
 
-.app-pristup-ekrani figcaption{font-weight:600;color:var(--fg-color-muted)}
+.app-kvacice-lista{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 
-.app-pristup-grupe{list-style:none;padding:0;margin:0 0 24px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
-
-.app-pristup-grupe > li{margin:0;padding:20px 24px;border:1px solid var(--border-color-default);border-radius:12px;background:var(--bg-color-default)}
-
-.app-pristup-grupe > li::before{display:none}
-
-.app-pristup-grupe h3{margin:0 0 10px;font-size:1.1rem;color:var(--brand-color-primary-strong)}
-
-.app-kvacice-lista{list-style:none;padding:0;margin:0;display:grid;gap:6px}
-
-.app-kvacice-lista li{margin:0;padding-left:24px;position:relative}
+.app-kvacice-lista li{margin:0;padding-left:26px;position:relative;font-size:1.05rem}
 
 .app-kvacice-lista li::before{content:"";position:absolute;left:2px;top:.4em;width:12px;height:7px;border-left:2px solid var(--brand-color-secondary-strong);border-bottom:2px solid var(--brand-color-secondary-strong);transform:rotate(-45deg);background:none;border-radius:0}
 
-.app-pristup-napomena{margin:0;max-width:48em;color:var(--fg-color-muted)}
+.app-red-tekst .app-kvacice-lista{margin:0 0 16px}
 
-@media (max-width: 1279.98px) {
-  .app-pristup-grupe{grid-template-columns:repeat(3,minmax(0,1fr))}
-}
+.app-vise{margin:16px 0 0}
+
+.app-problem{max-width:46rem;margin:0 0 64px}
+
+.app-problem .app-podnaslov{font-size:1.25rem;line-height:1.6;margin:0}
+
+.app-jos{margin:0 0 64px}
+
+.app-jos-lista{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 24px}
+
+.app-jos-lista li{margin:0;padding:0;display:flex;gap:12px;align-items:flex-start}
+
+.app-jos-lista li::before{display:none}
+
+.app-jos-lista .app-ikona{width:36px;height:36px;flex:none;border-radius:8px}
+
+.app-jos-lista h3{font-size:1.05rem;margin:4px 0 2px}
+
+.app-jos-lista p{margin:0;color:var(--fg-color-muted)}
+
+.app-detalj .app-red:first-child{margin-top:8px}
+
+.app-saveti{max-width:52rem;margin:0 0 48px}
+
+.app-napomena{color:var(--fg-color-muted);font-size:.95rem;margin:0 0 48px}
+
+.app-upozorenje{max-width:52rem;padding:16px 20px;border-left:4px solid var(--brand-color-secondary-strong);background:var(--bg-color-muted);border-radius:8px;margin:0 0 48px}
+
+.app-ostale{background:var(--bg-color-muted);border-top:1px solid var(--border-color-default);padding:48px 0}
+
+.app-ostale h2{margin:0 0 16px}
+
+.app-ostale-niz{list-style:none;padding:0;margin:0 0 24px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+
+.app-ostale-niz li{margin:0;padding:0}
+
+.app-ostale-niz li::before{display:none}
+
+.app-ostale-niz .kartica-veza{height:100%}
 
 @media (max-width: 1011.98px) {
-  .app-pristup-ekrani{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .app-pristup-grupe{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .app-pristup-kartice{grid-template-columns:1fr}
+  .app-jos-lista{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .app-ostale-niz{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
 @media (max-width: 543.98px) {
-  .app-pristup-ekrani{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .app-pristup-grupe{grid-template-columns:1fr}
+  .app-pristup-kartica{grid-template-columns:110px minmax(0,1fr);gap:16px;padding:20px 16px}
+  .app-jos-lista{grid-template-columns:1fr}
+  .app-ostale-niz{grid-template-columns:1fr}
 }

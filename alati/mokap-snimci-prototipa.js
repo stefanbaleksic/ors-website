@@ -13,6 +13,9 @@ const specs=[
  ['kontrast','pris',"document.querySelector('[data-a=\"acc:hc\"]').click();A.tab(0)"],
 ['kalendar-tamno','pris',"document.querySelector('[data-a=\"accdark\"]').click();A.tab(1)"],
  ['moja-bolest-tamno','pris',"document.querySelector('[data-a=\"accdark\"]').click();A.tab(3)"],
+['detalji','detalji',""],
+ ['pitanja','bol',"A.go('ques')"],['vizita','bol',"A.go('visit')"],['nalazi','bol',"A.go('labs')"],['tok','bol',"A.go('course')"],['zdravlje','bol',"A.go('health')"],['privatnost','priv',""],
+ ['godina','kal',"[...document.querySelectorAll('#scr button')].find(b=>b.textContent.trim()==='Godina').click()"],
 ];
 (async()=>{const b=await chromium.launch();
 for(const [n,f,js,extra] of specs.filter(x=>!process.argv[2]||process.argv.slice(2).includes(x[0]))){const p=await b.newPage({viewport:{width:500,height:1020},deviceScaleFactor:3});

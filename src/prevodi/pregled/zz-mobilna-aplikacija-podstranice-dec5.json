@@ -1,0 +1,865 @@
+{
+ "stranica": "mobilna-aplikacija i podstranice aplikacija-*, 5. 12. 2026",
+ "segmenti": [
+  {
+   "sr": "Kad ste umorni ili vas bole šake, formular je poslednje što vam treba. Zato je dnevnik u aplikaciji ORS-a napravljen tako da je jedan dodir dovoljan.",
+   "en": "When you are tired or your hands hurt, a form is the last thing you need. That is why the diary in the ORS app is designed so that a single tap is enough.",
+   "proveren": false
+  },
+  {
+   "sr": "Brzi unos",
+   "en": "Quick entry",
+   "proveren": false
+  },
+  {
+   "sr": "Jedan dodir i dan je zabeležen",
+   "en": "One tap and the day is recorded",
+   "proveren": false
+  },
+  {
+   "sr": "Na pitanje „Kako vam je danas?“ birate dobro, osrednje ili loše. Time je dnevnik za taj dan gotov.",
+   "en": "To the question “How are you today?” you choose good, so-so or bad. That completes the diary for the day.",
+   "proveren": false
+  },
+  {
+   "sr": "Ako želite, odmah pomerite klizače za bol i umor od ⟦0⟧ do ⟦1⟧. Uz broj stoji i reč, na primer „umeren“, pa ne morate da razmišljate šta znači pet.",
+   "en": "If you like, move the pain and fatigue sliders from ⟦0⟧ to ⟦1⟧ straight away. Each number comes with a word, for example “moderate”, so you do not have to wonder what five means.",
+   "proveren": false
+  },
+  {
+   "sr": "Detaljan unos",
+   "en": "Detailed entry",
+   "proveren": false
+  },
+  {
+   "sr": "Detalji kad imate snage",
+   "en": "Details when you have the energy",
+   "proveren": false
+  },
+  {
+   "sr": "Dugme „Dodaj detalje“ vodi kroz nekoliko kratkih koraka. Svaki možete da preskočite.",
+   "en": "The “Add details” button takes you through a few short steps. You can skip any of them.",
+   "proveren": false
+  },
+  {
+   "sr": "gde vas boli: dodir na zglob na slici tela, spreda ili otpozadi, ili izbor sa liste",
+   "en": "where it hurts: tap a joint on the body picture, front or back, or choose from a list",
+   "proveren": false
+  },
+  {
+   "sr": "koliko je trajala jutarnja ukočenost",
+   "en": "how long morning stiffness lasted",
+   "proveren": false
+  },
+  {
+   "sr": "napomena, kucanjem ili glasom",
+   "en": "a note, typed or spoken",
+   "proveren": false
+  },
+  {
+   "sr": "Početni ekran",
+   "en": "Home screen",
+   "proveren": false
+  },
+  {
+   "sr": "Cela nedelja na jednom mestu",
+   "en": "The whole week in one place",
+   "proveren": false
+  },
+  {
+   "sr": "Na ekranu Danas vidite kako vam je bilo prethodnih dana, da li ste uzeli jutarnju dozu i kada je sledeći pregled.",
+   "en": "On the Today screen you see how you felt in the past days, whether you took your morning dose and when your next check-up is.",
+   "proveren": false
+  },
+  {
+   "sr": "Ako lek ponestaje, upozorenje je tu, a ne u posebnoj poruci.",
+   "en": "If your medicine is running low, the warning is right there, not in a separate message.",
+   "proveren": false
+  },
+  {
+   "sr": "Kako da dnevnik postane navika",
+   "en": "How to make the diary a habit",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Izaberite jedno vreme u danu.</strong> Na primer uveče, posle večere. Podsetnik se javlja jednom, u vreme koje vi odredite.",
+   "en": "<strong>Choose one time of day.</strong> For example in the evening, after dinner. The reminder appears once, at the time you set.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Na loš dan dodajte detalje.</strong> Za lekara su najvažniji upravo loši dani: gde je bolelo i koliko je trajala ukočenost.",
+   "en": "<strong>On a bad day, add details.</strong> Bad days are exactly what matters most to your doctor: where it hurt and how long the stiffness lasted.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Ne brinite ako preskočite dan.</strong> Aplikacija ne broji propuštene dane i ne šalje poruke krivice.",
+   "en": "<strong>Do not worry if you skip a day.</strong> The app does not count missed days and does not send guilt messages.",
+   "proveren": false
+  },
+  {
+   "sr": "Ekrani su iz klikabilnog prototipa za iPhone. Datumi, brojevi i lekovi su izmišljeni primeri. Aplikacija je u pripremi i još nije u prodavnicama.",
+   "en": "The screens are from a clickable iPhone prototype. Dates, numbers and medicines are made-up examples. The app is in preparation and not yet in the app stores.",
+   "proveren": false
+  },
+  {
+   "sr": "Ostale mogućnosti aplikacije",
+   "en": "Other app features",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Mapa zglobova i pokazatelji</span><span class=\"⟦1⟧\">Pokažite gde boli i pratite tok bolesti.</span>",
+   "en": "<span class=\"⟦0⟧\">Joint map and indicators</span><span class=\"⟦1⟧\">Show where it hurts and follow the course of the disease.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Kalendar i istorija</span><span class=\"⟦1⟧\">Dobri i loši dani na prvi pogled.</span>",
+   "en": "<span class=\"⟦0⟧\">Calendar and history</span><span class=\"⟦1⟧\">Good and bad days at a glance.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Terapija i podsetnici</span><span class=\"⟦1⟧\">Uzete doze, zalihe leka i podsetnici.</span>",
+   "en": "<span class=\"⟦0⟧\">Therapy and reminders</span><span class=\"⟦1⟧\">Doses taken, medicine supplies and reminders.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Izveštaj i priprema za pregled</span><span class=\"⟦1⟧\">Rezime, pitanja i PDF za lekara.</span>",
+   "en": "<span class=\"⟦0⟧\">Report and check-up preparation</span><span class=\"⟦1⟧\">Summary, questions and a PDF for your doctor.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Prikaz i pristupačnost</span><span class=\"⟦1⟧\">Slova, boje i čitanje po vašoj meri.</span>",
+   "en": "<span class=\"⟦0⟧\">Display and accessibility</span><span class=\"⟦1⟧\">Text, colours and reading to suit you.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Privatnost i bezbednost</span><span class=\"⟦1⟧\">Podaci ostaju samo na vašem telefonu.</span>",
+   "en": "<span class=\"⟦0⟧\">Privacy and security</span><span class=\"⟦1⟧\">Your data stays only on your phone.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span aria-hidden=\"⟦0⟧\">←</span> Nazad na stranicu aplikacije",
+   "en": "<span aria-hidden=\"⟦0⟧\">←</span> Back to the app page",
+   "proveren": false
+  },
+  {
+   "sr": "Detaljan unos: slika tela sa prednje strane na kojoj se dodiruju bolni zglobovi",
+   "en": "Detailed entry: a front view of the body where you tap painful joints",
+   "proveren": false
+  },
+  {
+   "sr": "Ekran Danas: pozdrav, izbor Dobro, Osrednje i Loše, pregled nedelje, terapija i zakazana vizita",
+   "en": "Today screen: greeting, Good, So-so and Bad choice, week overview, therapy and a scheduled visit",
+   "proveren": false
+  },
+  {
+   "sr": "Dnevnik u aplikaciji ORS-a: kako vam je danas beležite jednim dodirom, a bol, umor, ukočenost, bolne zglobove i napomenu dodajete kad imate vremena.",
+   "en": "The diary in the ORS app: record how you feel today with a single tap, and add pain, fatigue, stiffness, painful joints and a note when you have time.",
+   "proveren": false
+  },
+  {
+   "sr": "Izveštaj i priprema za pregled",
+   "en": "Report and check-up preparation",
+   "proveren": false
+  },
+  {
+   "sr": "Pregled kod reumatologa traje kratko, a između dva pregleda prođu meseci. Aplikacija sve što ste beležili svodi na rezime i jednu stranu za lekara.",
+   "en": "A visit to the rheumatologist is short, and months pass between two check-ups. The app turns everything you recorded into a summary and one page for your doctor.",
+   "proveren": false
+  },
+  {
+   "sr": "Pred pregled",
+   "en": "Before the check-up",
+   "proveren": false
+  },
+  {
+   "sr": "Rezime od prethodnog pregleda",
+   "en": "Summary since the last check-up",
+   "proveren": false
+  },
+  {
+   "sr": "Pred zakazani pregled aplikacija sama pravi rezime: prosečan bol i umor, broj loših dana, propuštene doze, zglobove koji su najčešće boleli i poslednje pokazatelje.",
+   "en": "Before a scheduled check-up, the app makes a summary on its own: average pain and fatigue, the number of bad days, missed doses, the joints that hurt most often and your latest indicators.",
+   "proveren": false
+  },
+  {
+   "sr": "Rezime možete da pokažete lekaru na telefonu ili da ga podelite.",
+   "en": "You can show the summary to your doctor on your phone or share it.",
+   "proveren": false
+  },
+  {
+   "sr": "Pitanja",
+   "en": "Questions",
+   "proveren": false
+  },
+  {
+   "sr": "Pitanja koja ne zaboravite",
+   "en": "Questions you will not forget",
+   "proveren": false
+  },
+  {
+   "sr": "Kad vam pitanje padne na pamet, upišite ga. Aplikacija nudi i česta pitanja za vašu bolest, a pred pregled označite ona koja želite da postavite.",
+   "en": "When a question comes to mind, write it down. The app also suggests common questions for your disease, and before the check-up you tick the ones you want to ask.",
+   "proveren": false
+  },
+  {
+   "sr": "Izveštaj u PDF-u",
+   "en": "PDF report",
+   "proveren": false
+  },
+  {
+   "sr": "Jedna strana za lekara",
+   "en": "One page for your doctor",
+   "proveren": false
+  },
+  {
+   "sr": "Izveštaj „Između dva pregleda“ je crno-beli PDF koji se lako štampa. Na njemu su prosečan bol i umor, broj unetih dana, stanje zglobova, uzete doze i tok lečenja.",
+   "en": "The “Between two check-ups” report is a black-and-white PDF that is easy to print. It shows average pain and fatigue, the number of days entered, joint status, doses taken and the course of treatment.",
+   "proveren": false
+  },
+  {
+   "sr": "Vi birate da li se na izveštaju vide ime i godište. Niko ne vidi vaše podatke dok sami ne podelite PDF. Postoji i godišnji izveštaj.",
+   "en": "You choose whether your name and year of birth appear on the report. Nobody sees your data unless you share the PDF yourself. There is also an annual report.",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Dnevnik za ⟦2⟧ sekundi</span><span class=\"⟦1⟧\">Kako vam je danas zabeležite jednim dodirom.</span>",
+   "en": "<span class=\"⟦0⟧\">A ⟦2⟧-second diary</span><span class=\"⟦1⟧\">Record how you feel today with a single tap.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Priprema za vizitu: prosečan bol i umor, broj loših dana i propuštenih doza, najčešće problematični zglobovi i pokazatelji",
+   "en": "Visit preparation: average pain and fatigue, number of bad days and missed doses, most often affected joints and indicators",
+   "proveren": false
+  },
+  {
+   "sr": "Pitanja za lekara: lista pitanja koja se označavaju pre pregleda i dugme Dodaj pitanje",
+   "en": "Questions for the doctor: a list of questions to tick before the check-up and an Add question button",
+   "proveren": false
+  },
+  {
+   "sr": "Izveštaj za lekara u aplikaciji ORS-a: rezime od prethodnog pregleda, pitanja za lekara i crno-beli PDF između dva pregleda.",
+   "en": "The doctor's report in the ORS app: a summary since the last check-up, questions for the doctor and a black-and-white PDF covering the time between two check-ups.",
+   "proveren": false
+  },
+  {
+   "sr": "Posle nekoliko nedelja dnevnika počinje da se vidi slika: koliko je bilo loših dana, da li je bol veći u određene dane i kako je bilo posle promene terapije.",
+   "en": "After a few weeks of keeping the diary, a picture starts to emerge: how many bad days there were, whether pain is worse on certain days and how things went after a change of therapy.",
+   "proveren": false
+  },
+  {
+   "sr": "Mesec",
+   "en": "Month",
+   "proveren": false
+  },
+  {
+   "sr": "Boje umesto brojeva",
+   "en": "Colours instead of numbers",
+   "proveren": false
+  },
+  {
+   "sr": "Svaki dan u kalendaru ima boju: zelenu za dobar, žutu za osrednji i roze za loš dan. Pored boje stoji i oznaka, pa se dani razlikuju i bez boja.",
+   "en": "Every day in the calendar has a colour: green for a good day, yellow for so-so and pink for a bad day. Each colour also has a symbol, so the days can be told apart without colour too.",
+   "proveren": false
+  },
+  {
+   "sr": "Dodirom na dan vidite šta ste tada upisali. Ispod kalendara je kratka statistika za mesec.",
+   "en": "Tap a day to see what you entered. Below the calendar are short statistics for the month.",
+   "proveren": false
+  },
+  {
+   "sr": "Cela godina na jednom ekranu",
+   "en": "The whole year on one screen",
+   "proveren": false
+  },
+  {
+   "sr": "Pregled godine pokazuje periode pogoršanja i mirnije mesece. To je dobar podsetnik kad lekar pita „kako je bilo od prošlog pregleda?“.",
+   "en": "The year view shows flare-ups and calmer months. It is a good reminder when your doctor asks “how have things been since the last check-up?”.",
+   "proveren": false
+  },
+  {
+   "sr": "Kalendar ima i prikaz po nedeljama i listu svih unosa.",
+   "en": "The calendar also has a week view and a list of all entries.",
+   "proveren": false
+  },
+  {
+   "sr": "Istorija",
+   "en": "History",
+   "proveren": false
+  },
+  {
+   "sr": "Moguće veze u vašim podacima",
+   "en": "Possible connections in your data",
+   "proveren": false
+  },
+  {
+   "sr": "Grafikon pokazuje bol i umor za poslednjih ⟦0⟧ dana. Filteri brzo izdvajaju loše dane ili dane sa jakim bolom.",
+   "en": "The chart shows pain and fatigue for the last ⟦0⟧ days. Filters quickly pick out bad days or days with severe pain.",
+   "proveren": false
+  },
+  {
+   "sr": "Aplikacija ukazuje i na moguće veze, na primer da je bol veći u danima sa stresom ili određenim danom u nedelji. To nije uzrok, ali je dobra tema za razgovor sa lekarom.",
+   "en": "The app also points out possible connections, for example that pain is worse on stressful days or on a certain day of the week. That is not a cause, but it is a good topic to discuss with your doctor.",
+   "proveren": false
+  },
+  {
+   "sr": "Pregled cele godine: za svaki mesec mreža dana u bojama",
+   "en": "Whole-year view: a grid of coloured days for each month",
+   "proveren": false
+  },
+  {
+   "sr": "Kalendar i istorija u aplikaciji ORS-a: dobri, osrednji i loši dani po nedelji, mesecu i godini, grafikon bola i umora i moguće veze.",
+   "en": "Calendar and history in the ORS app: good, so-so and bad days by week, month and year, a pain and fatigue chart and possible connections.",
+   "proveren": false
+  },
+  {
+   "sr": "Slova i čitanje",
+   "en": "Text and reading",
+   "proveren": false
+  },
+  {
+   "sr": "Slova koja lako čitate",
+   "en": "Text that is easy to read",
+   "proveren": false
+  },
+  {
+   "sr": "Izaberite jednu od tri veličine slova ili pustite da aplikacija prati podešavanje telefona. Font OpenDyslexic ima teža dna slova, pa se slova manje mešaju.",
+   "en": "Choose one of three text sizes or let the app follow your phone settings. The OpenDyslexic font has heavier letter bottoms, so letters are less easily confused.",
+   "proveren": false
+  },
+  {
+   "sr": "Sve na jednom ekranu",
+   "en": "Everything on one screen",
+   "proveren": false
+  },
+  {
+   "sr": "Svako podešavanje je prekidač sa kratkim objašnjenjem čemu služi. Dugme „Vrati podrazumevano“ vraća sve kako je bilo.",
+   "en": "Each setting is a switch with a short explanation of what it does. The “Restore defaults” button puts everything back as it was.",
+   "proveren": false
+  },
+  {
+   "sr": "Ako nešto ne možete da pročitate ili koristite, javite nam iz istog ekrana.",
+   "en": "If there is something you cannot read or use, let us know from the same screen.",
+   "proveren": false
+  },
+  {
+   "sr": "Filteri boja za različite probleme sa vidom",
+   "en": "Colour filters for different vision problems",
+   "proveren": false
+  },
+  {
+   "sr": "Filter menja boje u celoj aplikaciji. Kalendar i grafikoni ne zavise samo od boje: uz svaku boju stoji i oznaka ili ikonica.",
+   "en": "A filter changes the colours across the whole app. The calendar and charts do not rely on colour alone: each colour also has a symbol or icon.",
+   "proveren": false
+  },
+  {
+   "sr": "Tamni izgled za veče",
+   "en": "A dark look for the evening",
+   "proveren": false
+  },
+  {
+   "sr": "Tamni režim ima svetla slova na tamnoj pozadini i manje zamara oči uveče. Uključuje se u aplikaciji ili prati podešavanje telefona.",
+   "en": "Dark mode has light text on a dark background and is easier on the eyes in the evening. You turn it on in the app, or it follows your phone settings.",
+   "proveren": false
+  },
+  {
+   "sr": "Jače ivice i tamniji tekst",
+   "en": "Stronger borders and darker text",
+   "proveren": false
+  },
+  {
+   "sr": "Visok kontrast pojačava boju teksta i ivice kartica i dugmadi, pa se lakše vidi gde počinje i gde se završava svaki deo ekrana.",
+   "en": "High contrast strengthens the text colour and the borders of cards and buttons, making it easier to see where each part of the screen begins and ends.",
+   "proveren": false
+  },
+  {
+   "sr": "Kretanje, dodir i glas",
+   "en": "Motion, touch and voice",
+   "proveren": false
+  },
+  {
+   "sr": "Slična podešavanja ima i ovaj sajt, u meniju Prikaz u zaglavlju. Više o tome na stranici <a href=\"⟦0⟧\">Pristupačnost</a>.",
+   "en": "This website has similar settings in the Display menu in the header. Read more on the <a href=\"⟦0⟧\">Accessibility</a> page.",
+   "proveren": false
+  },
+  {
+   "sr": "Prikaz i pristupačnost: veličina teksta Obična, Veća i Najveća, prekidači za font za disleksiju, veći razmak, poravnanje levo, tamni režim i visok kontrast",
+   "en": "Display and accessibility: text size Normal, Larger and Largest, switches for the dyslexia font, more spacing, left alignment, dark mode and high contrast",
+   "proveren": false
+  },
+  {
+   "sr": "Pristupačnost aplikacije ORS-a: veličina slova, font za disleksiju, tamni režim, visok kontrast, filteri boja za daltonizam, lenjir za čitanje i VoiceOver.",
+   "en": "Accessibility of the ORS app: text size, a dyslexia font, dark mode, high contrast, colour filters for colour blindness, a reading ruler and VoiceOver.",
+   "proveren": false
+  },
+  {
+   "sr": "Privatnost i bezbednost",
+   "en": "Privacy and security",
+   "proveren": false
+  },
+  {
+   "sr": "Podaci o zdravlju su osetljivi. Zato aplikacija ORS-a nema nalog ni server: sve što upišete ostaje na vašem telefonu dok sami ne odlučite drugačije.",
+   "en": "Health data is sensitive. That is why the ORS app has no account and no server: everything you enter stays on your phone unless you decide otherwise.",
+   "proveren": false
+  },
+  {
+   "sr": "Saglasnost",
+   "en": "Consent",
+   "proveren": false
+  },
+  {
+   "sr": "Vi odlučujete",
+   "en": "You decide",
+   "proveren": false
+  },
+  {
+   "sr": "Na prvom pokretanju aplikacija traži samo saglasnost da podatke čuva na telefonu. Politika privatnosti je uvek u meniju Više.",
+   "en": "When you first open it, the app only asks for consent to store data on your phone. The privacy policy is always in the More menu.",
+   "proveren": false
+  },
+  {
+   "sr": "Saglasnost možete da povučete kad god želite. Tada se jednim dodirom brišu svi podaci.",
+   "en": "You can withdraw your consent at any time. All data is then deleted with a single tap.",
+   "proveren": false
+  },
+  {
+   "sr": "Zaključavanje",
+   "en": "Locking",
+   "proveren": false
+  },
+  {
+   "sr": "Dnevnik samo za vaše oči",
+   "en": "A diary for your eyes only",
+   "proveren": false
+  },
+  {
+   "sr": "Aplikaciju možete da zaključate licem, otiskom prsta ili PIN-om od četiri cifre. Birate i kada traži otključavanje: odmah ili posle jednog ili pet minuta.",
+   "en": "You can lock the app with your face, fingerprint or a four-digit PIN. You also choose when it asks to be unlocked: immediately or after one or five minutes.",
+   "proveren": false
+  },
+  {
+   "sr": "Aplikacija nikad ne vidi vaše lice ni otisak prsta, to radi sam telefon.",
+   "en": "The app never sees your face or fingerprint; the phone itself handles that.",
+   "proveren": false
+  },
+  {
+   "sr": "Rezervna kopija",
+   "en": "Backup",
+   "proveren": false
+  },
+  {
+   "sr": "Šifrovana kopija koju čuvate vi",
+   "en": "An encrypted copy that you keep",
+   "proveren": false
+  },
+  {
+   "sr": "Pošto podaci nisu na serveru, nestali bi sa izgubljenim telefonom. Zato aplikacija pravi šifrovanu datoteku sa lozinkom koju znate samo vi.",
+   "en": "Because the data is not on a server, it would disappear with a lost phone. That is why the app makes an encrypted file with a password only you know.",
+   "proveren": false
+  },
+  {
+   "sr": "Kopiju sačuvajte u Datoteke ili iCloud Drive ili je pošaljite sebi e-poštom. Iz nje vraćate podatke na novi telefon. Podatke možete i da izvezete u tabelu.",
+   "en": "Save the copy to Files or iCloud Drive, or email it to yourself. You restore your data to a new phone from it. You can also export your data to a spreadsheet.",
+   "proveren": false
+  },
+  {
+   "sr": "Privatnost i saglasnost: datum saglasnosti, politika privatnosti i dugme Povuci saglasnost i obriši sve",
+   "en": "Privacy and consent: consent date, privacy policy and a Withdraw consent and delete everything button",
+   "proveren": false
+  },
+  {
+   "sr": "Zaključavanje aplikacije: Face ID, Touch ID ili PIN i e-pošta za vraćanje PIN-a",
+   "en": "App lock: Face ID, Touch ID or PIN and an email address for PIN recovery",
+   "proveren": false
+  },
+  {
+   "sr": "Rezervna kopija: objašnjenje zašto je važna, datum poslednje kopije i dugmad za šifrovanu kopiju i vraćanje podataka",
+   "en": "Backup: why it matters, the date of the last backup and buttons for an encrypted backup and restoring data",
+   "proveren": false
+  },
+  {
+   "sr": "Privatnost u aplikaciji ORS-a: podaci ostaju na telefonu, nema naloga ni servera, zaključavanje licem, otiskom ili PIN-om i šifrovana rezervna kopija.",
+   "en": "Privacy in the ORS app: data stays on your phone, no account and no server, locking with face, fingerprint or PIN, and an encrypted backup.",
+   "proveren": false
+  },
+  {
+   "sr": "Terapija i podsetnici",
+   "en": "Therapy and reminders",
+   "proveren": false
+  },
+  {
+   "sr": "Redovna terapija je pola uspeha lečenja. Aplikacija vam pomaže da ne zaboravite dozu, da na vreme podignete lek i da lekaru iskreno kažete kada ste preskočili.",
+   "en": "Taking therapy regularly is half the success of treatment. The app helps you not to forget a dose, to pick up your medicine on time and to tell your doctor honestly when you skipped one.",
+   "proveren": false
+  },
+  {
+   "sr": "Moja terapija",
+   "en": "My therapy",
+   "proveren": false
+  },
+  {
+   "sr": "Uzeo sam ili preskočio sam",
+   "en": "Taken or skipped",
+   "proveren": false
+  },
+  {
+   "sr": "Za svaki lek je dovoljan jedan dodir. Ako ste dozu preskočili, možete da izaberete razlog, na primer neželjeno dejstvo ili lek koji nije bio u apoteci.",
+   "en": "One tap is enough for each medicine. If you skipped a dose, you can choose a reason, for example a side effect or the medicine not being available at the pharmacy.",
+   "proveren": false
+  },
+  {
+   "sr": "Aplikacija računa koliko doza je uzeto u poslednjih ⟦0⟧ dana i prati zalihe. Kada lek ponestaje, upozori vas i ponudi podsetnik za apoteku.",
+   "en": "The app calculates how many doses were taken in the last ⟦0⟧ days and tracks supplies. When your medicine is running low, it warns you and offers a pharmacy reminder.",
+   "proveren": false
+  },
+  {
+   "sr": "Podsetnik koji ne prigovara",
+   "en": "A reminder that does not nag",
+   "proveren": false
+  },
+  {
+   "sr": "Uključite samo podsetnike koji vam trebaju: dnevnik, uzimanje leka, preuzimanje leka iz apoteke, injekciju, pregled i kontrolne analize.",
+   "en": "Turn on only the reminders you need: diary, taking medicine, picking up medicine from the pharmacy, injections, check-ups and lab tests.",
+   "proveren": false
+  },
+  {
+   "sr": "Svaki se javlja jednom, u vreme koje sami izaberete. Ne brojimo propuštene dane i ne šaljemo poruke krivice.",
+   "en": "Each appears once, at a time you choose. We do not count missed days and we do not send guilt messages.",
+   "proveren": false
+  },
+  {
+   "sr": "Kratke vežbe za vašu bolest",
+   "en": "Short exercises for your disease",
+   "proveren": false
+  },
+  {
+   "sr": "Aplikacija predlaže nekoliko kratkih vežbi prilagođenih dijagnozi, od pet do petnaest minuta. Označite šta ste danas uradili.",
+   "en": "The app suggests a few short exercises adapted to your diagnosis, from five to fifteen minutes. Tick what you did today.",
+   "proveren": false
+  },
+  {
+   "sr": "Slike, video i PDF uputstva su u ORS biblioteci vežbi na sajtu.",
+   "en": "Pictures, videos and PDF instructions are in the ORS exercise library on the website.",
+   "proveren": false
+  },
+  {
+   "sr": "Podaci sa telefona",
+   "en": "Phone data",
+   "proveren": false
+  },
+  {
+   "sr": "Koraci i san uz dnevnik",
+   "en": "Steps and sleep alongside the diary",
+   "proveren": false
+  },
+  {
+   "sr": "Ako želite, aplikacija može da čita korake, san i puls iz aplikacije Zdravlje na iPhone-u. Podaci se čitaju samo uz vašu dozvolu i ostaju na telefonu.",
+   "en": "If you wish, the app can read steps, sleep and pulse from the Health app on your iPhone. The data is read only with your permission and stays on your phone.",
+   "proveren": false
+  },
+  {
+   "sr": "Podsetnici za dnevnik, lek, apoteku, injekciju, pregled i analize, svaki sa svojim vremenom",
+   "en": "Reminders for the diary, medicine, pharmacy, injections, check-ups and lab tests, each with its own time",
+   "proveren": false
+  },
+  {
+   "sr": "Vežbe za vas: kratke vežbe za reumatoidni artritis sa trajanjem i veza ka ORS biblioteci",
+   "en": "Exercises for you: short exercises for rheumatoid arthritis with their duration and a link to the ORS library",
+   "proveren": false
+  },
+  {
+   "sr": "Podaci sa telefona: uključivanje aplikacije Zdravlje za korake, san i puls",
+   "en": "Phone data: turning on the Health app for steps, sleep and pulse",
+   "proveren": false
+  },
+  {
+   "sr": "Terapija u aplikaciji ORS-a: uzete i preskočene doze sa razlogom, zalihe leka, podsetnici, vežbe i podaci sa telefona.",
+   "en": "Therapy in the ORS app: taken and skipped doses with a reason, medicine supplies, reminders, exercises and phone data.",
+   "proveren": false
+  },
+  {
+   "sr": "Mapa zglobova i pokazatelji",
+   "en": "Joint map and indicators",
+   "proveren": false
+  },
+  {
+   "sr": "Reč „boli me“ lekaru malo govori. Mapa zglobova pokazuje tačno koji zglobovi su bolni ili otečeni, a pokazatelji kako se to menja od meseca do meseca.",
+   "en": "“It hurts” tells a doctor little. The joint map shows exactly which joints are painful or swollen, and the indicators show how this changes from month to month.",
+   "proveren": false
+  },
+  {
+   "sr": "Procena zglobova",
+   "en": "Joint assessment",
+   "proveren": false
+  },
+  {
+   "sr": "Dodirnite zglobove koji bole",
+   "en": "Tap the joints that hurt",
+   "proveren": false
+  },
+  {
+   "sr": "Na slici tela i posebno na levoj i desnoj šaci dodirnete zglobove koji su bolni na pritisak, pa one koji su otečeni.",
+   "en": "On the body picture, and separately on the left and right hand, you tap the joints that are tender to pressure, and then those that are swollen.",
+   "proveren": false
+  },
+  {
+   "sr": "Za reumatoidni artritis aplikacija broji ⟦0⟧ zglobova i uz sedimentaciju ili CRP računa orijentacioni rezultat. Za druge bolesti menjaju se zglobovi i upitnici.",
+   "en": "For rheumatoid arthritis the app counts ⟦0⟧ joints and, together with ESR or CRP, calculates an indicative score. For other diseases the joints and questionnaires change.",
+   "proveren": false
+  },
+  {
+   "sr": "Moji pokazatelji",
+   "en": "My indicators",
+   "proveren": false
+  },
+  {
+   "sr": "Brojevi koje lekar prepoznaje",
+   "en": "Numbers your doctor recognises",
+   "proveren": false
+  },
+  {
+   "sr": "Jednom mesečno ili pred pregled popunite kratku procenu. Aplikacija čuva rezultate i pokazuje da li je bolje ili lošije nego prošli put.",
+   "en": "Once a month or before a check-up, fill in a short assessment. The app keeps the results and shows whether things are better or worse than last time.",
+   "proveren": false
+  },
+  {
+   "sr": "Neki poznati upitnici smeju da se koriste tek uz dozvolu vlasnika prava. Za njih ORS i lekari traže licencu.",
+   "en": "Some well-known questionnaires may only be used with the rights holder's permission. ORS and doctors are seeking a licence for them.",
+   "proveren": false
+  },
+  {
+   "sr": "Tok bolesti",
+   "en": "Disease course",
+   "proveren": false
+  },
+  {
+   "sr": "Ceo tok lečenja na jednom grafiku",
+   "en": "The whole course of treatment on one chart",
+   "proveren": false
+  },
+  {
+   "sr": "Grafik pokazuje kako se bolest ponašala kroz mesece, a na njemu su označeni događaji u lečenju: početak leka, promena doze, prekid i pregledi.",
+   "en": "The chart shows how the disease behaved over the months, with treatment events marked on it: starting a medicine, dose changes, stopping and check-ups.",
+   "proveren": false
+  },
+  {
+   "sr": "Tako se vidi da li je posle promene terapije postalo bolje.",
+   "en": "This shows whether things improved after a change of therapy.",
+   "proveren": false
+  },
+  {
+   "sr": "Nalazi",
+   "en": "Test results",
+   "proveren": false
+  },
+  {
+   "sr": "Nalazi uvek pri ruci",
+   "en": "Test results always at hand",
+   "proveren": false
+  },
+  {
+   "sr": "Upišite vrednosti sa laboratorijskih nalaza, na primer CRP i sedimentaciju. Aplikacija pamti datume i pokazuje promenu od prethodnog nalaza.",
+   "en": "Enter values from your lab results, for example CRP and ESR. The app remembers the dates and shows the change since the previous result.",
+   "proveren": false
+  },
+  {
+   "sr": "Referentne vrednosti određuje vaša laboratorija, zato ih aplikacija ne tumači.",
+   "en": "Reference values are set by your laboratory, so the app does not interpret them.",
+   "proveren": false
+  },
+  {
+   "sr": "Rezultati u aplikaciji su orijentacioni i ne zamenjuju procenu lekara. Pre izlaska aplikacije formule će proveriti reumatolozi.",
+   "en": "Results in the app are indicative and do not replace your doctor's assessment. Rheumatologists will check the formulas before the app is released.",
+   "proveren": false
+  },
+  {
+   "sr": "Moji pokazatelji: rezultat procene zglobova i uticaja bolesti na život sa promenom od prethodnog merenja",
+   "en": "My indicators: joint assessment score and impact of the disease on daily life, with the change since the previous measurement",
+   "proveren": false
+  },
+  {
+   "sr": "Tok bolesti i lečenja: grafik aktivnosti bolesti kroz godinu sa oznakama za početak leka, promenu doze i vizitu",
+   "en": "Disease and treatment course: a chart of disease activity through the year with markers for starting a medicine, dose changes and visits",
+   "proveren": false
+  },
+  {
+   "sr": "Nalazi i mere: vrednosti CRP i sedimentacije sa promenom od prethodnog nalaza",
+   "en": "Tests and measurements: CRP and ESR values with the change since the previous result",
+   "proveren": false
+  },
+  {
+   "sr": "Mapa zglobova u aplikaciji ORS-a: bolni i otečeni zglobovi na slici tela i šaka, pokazatelji aktivnosti bolesti, nalazi i grafik toka lečenja.",
+   "en": "The joint map in the ORS app: painful and swollen joints on a picture of the body and hands, disease activity indicators, test results and a chart of the treatment course.",
+   "proveren": false
+  },
+  {
+   "sr": "Između dva pregleda prođu meseci",
+   "en": "Months pass between two check-ups",
+   "proveren": false
+  },
+  {
+   "sr": "Kod reumatologa se ide na tri do četiri meseca. Na pregledu se teško setite kako vam je bilo pre šest nedelja, a lekar vidi samo dan kada ste kod njega. Aplikacija ORS-a čuva taj period umesto vas.",
+   "en": "Rheumatology check-ups are every three to four months. At the visit it is hard to remember how you felt six weeks ago, and the doctor only sees the day you are there. The ORS app keeps that period for you.",
+   "proveren": false
+  },
+  {
+   "sr": "Svaki dan",
+   "en": "Every day",
+   "proveren": false
+  },
+  {
+   "sr": "Bol, umor, jutarnju ukočenost i napomenu dodajete samo kad imate vremena.",
+   "en": "You add pain, fatigue, morning stiffness and a note only when you have time.",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više <span aria-hidden=\"⟦0⟧\">→</span>",
+   "en": "Learn more <span aria-hidden=\"⟦0⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Kad boli",
+   "en": "When it hurts",
+   "proveren": false
+  },
+  {
+   "sr": "Pokažite tačno gde boli",
+   "en": "Show exactly where it hurts",
+   "proveren": false
+  },
+  {
+   "sr": "Na slici tela i šaka dodirnete zglobove koji su bolni ili otečeni. Jednom mesečno aplikacija od toga pravi pokazatelje aktivnosti bolesti, uz nalaze kao što su CRP i sedimentacija.",
+   "en": "On a picture of the body and hands you tap the joints that are painful or swollen. Once a month the app turns this into disease activity indicators, together with test results such as CRP and ESR.",
+   "proveren": false
+  },
+  {
+   "sr": "Posle nekoliko nedelja",
+   "en": "After a few weeks",
+   "proveren": false
+  },
+  {
+   "sr": "Kalendar bojama pokazuje dobre i loše dane, po nedelji, mesecu ili godini. Aplikacija ukazuje i na moguće veze, na primer da je bol veći u danima sa stresom.",
+   "en": "The calendar uses colours to show good and bad days, by week, month or year. The app also points out possible connections, for example that pain is worse on stressful days.",
+   "proveren": false
+  },
+  {
+   "sr": "Svakog jutra",
+   "en": "Every morning",
+   "proveren": false
+  },
+  {
+   "sr": "Za svaki lek dodirnete „Uzeo sam“ ili „Preskočio sam“. Aplikacija prati zalihe i podseti vas na lek, apoteku i pregled, jednom i bez prigovaranja.",
+   "en": "For each medicine you tap “Taken” or “Skipped”. The app tracks supplies and reminds you about your medicine, the pharmacy and check-ups, once and without nagging.",
+   "proveren": false
+  },
+  {
+   "sr": "Na pregledu",
+   "en": "At the check-up",
+   "proveren": false
+  },
+  {
+   "sr": "Lekar vidi ceo period, ne samo jedan dan",
+   "en": "Your doctor sees the whole period, not just one day",
+   "proveren": false
+  },
+  {
+   "sr": "Pred pregled dobijate rezime i listu pitanja, a za lekara crno-beli PDF na jednoj strani: bol i umor, zglobovi, uzete doze i tok lečenja.",
+   "en": "Before the check-up you get a summary and a list of questions, and for your doctor a one-page black-and-white PDF: pain and fatigue, joints, doses taken and the course of treatment.",
+   "proveren": false
+  },
+  {
+   "sr": "Reumatske bolesti često pogađaju šake i oči, a mnogi naši članovi su stariji. Zato sami birate veličinu slova, boje i način čitanja. Izbor važi za celu aplikaciju.",
+   "en": "Rheumatic diseases often affect the hands and eyes, and many of our members are older. That is why you choose the text size, colours and reading style yourself. Your choice applies to the whole app.",
+   "proveren": false
+  },
+  {
+   "sr": "Tamni režim i kontrast",
+   "en": "Dark mode and contrast",
+   "proveren": false
+  },
+  {
+   "sr": "tamni režim: svetla slova na tamnoj pozadini",
+   "en": "dark mode: light text on a dark background",
+   "proveren": false
+  },
+  {
+   "sr": "oba prate i podešavanje telefona",
+   "en": "both also follow your phone settings",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više o pristupačnosti <span aria-hidden=\"⟦0⟧\">→</span>",
+   "en": "Learn more about accessibility <span aria-hidden=\"⟦0⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "I još",
+   "en": "And more",
+   "proveren": false
+  },
+  {
+   "sr": "RA, aksijalni SpA, psorijatični artritis, lupus ili druga bolest.",
+   "en": "RA, axial SpA, psoriatic arthritis, lupus or another disease.",
+   "proveren": false
+  },
+  {
+   "sr": "Lek, apoteka, injekcija, pregled i analize.",
+   "en": "Medicine, pharmacy, injections, check-ups and lab tests.",
+   "proveren": false
+  },
+  {
+   "sr": "Kratke vežbe iz ORS biblioteke.",
+   "en": "Short exercises from the ORS library.",
+   "proveren": false
+  },
+  {
+   "sr": "Nalazi i tok bolesti",
+   "en": "Test results and disease course",
+   "proveren": false
+  },
+  {
+   "sr": "CRP, SE i grafik lečenja.",
+   "en": "CRP, ESR and a treatment chart.",
+   "proveren": false
+  },
+  {
+   "sr": "Lista pitanja pred pregled.",
+   "en": "A list of questions before the check-up.",
+   "proveren": false
+  },
+  {
+   "sr": "Koraci, san i puls, uz dozvolu.",
+   "en": "Steps, sleep and pulse, with your permission.",
+   "proveren": false
+  },
+  {
+   "sr": "Događaji, centri i helperi.",
+   "en": "Events, centres and helpers.",
+   "proveren": false
+  },
+  {
+   "sr": "Prenos iz MojRA",
+   "en": "Import from MojRA",
+   "proveren": false
+  },
+  {
+   "sr": "Ranije vrednosti upisujete ručno.",
+   "en": "You enter earlier values by hand.",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više o privatnosti <span aria-hidden=\"⟦0⟧\">→</span>",
+   "en": "Learn more about privacy <span aria-hidden=\"⟦0⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Prikaz i pristupačnost: veličina teksta, font za disleksiju, veći razmak, poravnanje levo, tamni režim i visok kontrast",
+   "en": "Display and accessibility: text size, dyslexia font, more spacing, left alignment, dark mode and high contrast",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Izaberite jezik i svoju dijagnozu.</strong> Uvod ima nekoliko kratkih koraka, a ekrani se prilagode vašoj bolesti. Veličinu slova i boje podesite u meniju Više › Prikaz i pristupačnost.",
+   "en": "<strong>Choose your language and diagnosis.</strong> The introduction has a few short steps, and the screens adapt to your disease. Set the text size and colours in the More › Display and accessibility menu.",
+   "proveren": false
+  }
+ ]
+}

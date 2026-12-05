@@ -2,10 +2,10 @@
   {
     "datum": "2026-12-05",
     "naslov": "Nova stranica mobilne aplikacije",
-    "opis": "Stranica aplikacije ORS-a prikazuje novi prototip: terapiju sa uzetim i preskočenim dozama, pokazatelje i tok bolesti i podešavanja pristupačnosti, od većih slova i fonta za disleksiju do filtera boja za daltonizam.",
-    "link": "mobilna-aplikacija.html#pristupacnost-app",
+    "opis": "Stranica aplikacije ORS-a prikazuje novi prototip kroz pet ključnih ekrana, a svaka funkcija ima svoju stranicu sa više ekrana i objašnjenja: dnevnik, mapa zglobova, kalendar, terapija, izveštaj, pristupačnost i privatnost.",
+    "link": "mobilna-aplikacija.html",
     "naslov_en": "New mobile app page",
-    "opis_en": "The ORS app page shows the new prototype: therapy with taken and skipped doses, indicators and disease course, and accessibility settings, from larger text and a dyslexia font to colour filters for colour blindness."
+    "opis_en": "The ORS app page shows the new prototype through five key screens, and each feature has its own page with more screens and explanations: diary, joint map, calendar, therapy, report, accessibility and privacy."
   },
   {
     "datum": "2026-12-05",
