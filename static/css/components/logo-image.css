@@ -1,0 +1,14 @@
+/* Slika-znak: vektorski logo (npr. kongresa) na mestu fotografije. Prikazuje se ceo (contain), nikad isečen,
+   sa praznim prostorom od najmanje 10% sa svake strane. Procenat u padding-u se računa od širine, pa je i
+   vertikalni razmak uvek ≥ 10% visine okvira (okviri su širi nego viši ili ih contain dodatno centrira). */
+:is(.vk-slika, .kartica, .clanak, .preporuka-slika) img.slika-znak{
+  object-fit: contain;
+  object-position: center;
+  padding: 11% 12%;
+  box-sizing: border-box;
+  background: var(--bg-color-muted);
+}
+
+.clanak img.slika-znak{ aspect-ratio: 16 / 9; max-height: 420px; border-radius: var(--border-radius-large); }
+
+html[data-tema="tamna"] img.slika-znak{ filter: brightness(.92); }
