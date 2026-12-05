@@ -1,0 +1,28 @@
+/* Poziv (CTA traka): okvir iz „bocno“ na stranicama-pričama (Podrška, Članstvo, Donacije), npr. „Članovi dobijaju više“.
+   Ide preko cele širine sadržaja kao „Da li vam je ova stranica pomogla?“: tekst levo, dugme ili kontakt desno;
+   na telefonu jedno ispod drugog. Klase: .poziv (+ -roze, -rezeda), .poziv-tekst, .poziv-akcije. */
+.prica-okviri{ display: grid; gap: var(--space-4); }
+/* Isti razmak iznad i ispod: ispod sledi „Da li vam je ova stranica pomogla?“ sa svojim gornjim razmakom (space-8). */
+.prica-strana:has(> .prica-okviri:last-child){ padding-bottom: var(--space-4); }
+
+.poziv{
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-4) var(--space-8);
+  padding: var(--space-6) var(--space-8); border: 1px solid var(--border-color-default);
+  border-radius: var(--border-radius-large); background: var(--bg-color-default);
+}
+.poziv-roze{ background: var(--brand-color-primary-muted); border-color: transparent; }
+.poziv-rezeda{ background: var(--brand-color-secondary-muted); border-color: transparent; }
+
+.poziv-tekst{ max-width: 40rem; }
+.poziv h2{ margin: 0 0 var(--space-1); font-size: var(--font-size-title-medium); line-height: 1.3; }
+.poziv-tekst p{ margin: 0; color: var(--fg-color-muted); }
+
+.poziv-akcije{ display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-6); flex: none; }
+.poziv-akcije .dugme{ white-space: nowrap; }
+
+@media (max-width: 767.98px){
+  .poziv{ flex-direction: column; align-items: stretch; padding: var(--space-5); }
+  .poziv-akcije{ flex-direction: column; align-items: flex-start; gap: 0; }
+  .poziv-akcije .dugme{ margin-top: var(--space-2); }
+  .poziv-akcije .dugme{ width: 100%; }
+}

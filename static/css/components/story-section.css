@@ -1,7 +1,7 @@
 /* Story section (priča): pregledna stranica kao niz sekcija, jedna ideja po sekciji.
    Slika i tekst se smenjuju levo/desno, ispod teksta je providno dugme „Saznajte više →“ ka podstranici.
    Klase: .prica-strana (omot), .prica-red (+ -obrnuto, -bez-slike), .prica-slika, .prica-tekst, .prica-korak,
-   .prica-vise, .prica-izvor, .prica-sadrzaj (obični blokovi između sekcija), .prica-veze (kartice-veza na kraju), .prica-okviri. */
+   .prica-vise, .prica-izvor, .prica-sadrzaj (obični blokovi između sekcija), .prica-veze (kartice-veza na kraju); .prica-okviri i .poziv su u cta-banner.css. */
 .prica-strana{ padding-top: var(--space-12); padding-bottom: var(--space-16); }
 
 .prica-red{ display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-12); align-items: center; margin: 0 0 var(--space-16); }
@@ -29,8 +29,6 @@
 .prica-veze{ margin: 0 0 var(--space-12); }
 .prica-veze h2{ margin: 0 0 var(--space-4); font-size: clamp(1.4rem, 2.6vw, 1.75rem); }
 
-.prica-okviri{ max-width: 56rem; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: var(--space-4); }
-.prica-okviri > .okvir{ margin: 0; }
 
 @media (max-width: 767.98px){
   .prica-strana{ padding-top: var(--space-8); }
