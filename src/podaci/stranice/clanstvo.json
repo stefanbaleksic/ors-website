@@ -3,24 +3,83 @@
   "meni": "",
   "opis": "Kako postati član ORS-a: šta dobijate, koliko košta članarina (1000 dinara godišnje) i kako se uplaćuje.",
   "uvod": "Kroz članstvo dobijate informacije, podršku i druženje, a zajedno se borimo za bolji položaj obolelih od reumatskih bolesti u Srbiji. Članarina je 1000 dinara godišnje.",
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje o članstvu?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Javite se helperu, rado će vam pomoći.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Ne možete da postanete član?",
+      "dugme_boja": "obrub",
+      "dugme_link": "donacije.html",
+      "dugme_tekst": "Podrži nas",
+      "tekst": "<p>Udruženje možete podržati i donacijom ili kao volonter.</p>"
+    }
+  ],
+  "raspored": "prica",
   "blokovi": [
     {
       "_block": "ukratko",
       "tekst": "Članarina je 1000 dinara godišnje. Uplatite je, pošaljite svoje podatke helperu i preuzmite člansku kartu. Članovi dobijaju predavanja, vežbe po nižim cenama i popuste kod partnera, a aktivisti učestvuju na kongresima."
     },
     {
-      "_block": "naslov",
-      "tekst": "Šta dobijate kao član",
-      "nivo": "2"
+      "_block": "prica",
+      "korak": "Znanje",
+      "naslov": "Informacije i podrška",
+      "id": "informacije",
+      "tekst": "<p>Kao član dobijate najnovije informacije o lečenju reumatskih bolesti u Srbiji i svetu, brošure o ishrani i fizičkoj aktivnosti i psihosocijalnu podršku kroz radionice i predavanja.</p>",
+      "link": "podrska.html",
+      "slika": "/static/img/galerija/kongres-2024.webp",
+      "alt": "Predavači za stolom na Kongresu UReS/ORS 2024 na Zlatiboru",
+      "sirina": 960,
+      "visina": 640
     },
     {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n      <li>najnovije informacije o lečenju reumatskih bolesti u Srbiji i svetu</li>\n      <li>psihosocijalnu podršku kroz radionice i predavanja</li>\n      <li>uputstva i brošure o ishrani i fizičkoj aktivnosti</li>\n      <li>Tai-Chi, jogu i onlajn pilates po sniženim cenama</li>\n      <li>popuste na laboratorijske analize, 10% popusta na usluge Poliklinike Da Medika u Beogradu, preglede vida i sluha i druge usluge kod partnera</li>\n      <li>povremene izlete koje organizuju podružnice</li>\n      <li>za aktiviste: učešće na kongresima i seminarima ORS-a</li>\n    </ul>\n<p>Spisak partnera i visinu popusta proverite kod helpera, jer se ponude menjaju.</p>"
+      "_block": "prica",
+      "korak": "Kretanje",
+      "naslov": "Vežbe po nižim cenama",
+      "id": "vezbe",
+      "tekst": "<p>Tai-Chi, jogu i onlajn pilates članovi plaćaju po sniženim cenama. Časovi su na Institutu za reumatologiju i preko interneta.</p>",
+      "link": "podrska-vezbe.html",
+      "slika": "/static/img/bolesti/fm-joga.jpg",
+      "srcset": "{{ROOT}}static/img/bolesti/fm-joga-640.jpg 640w, {{ROOT}}static/img/bolesti/fm-joga.jpg 1200w",
+      "alt": "Grupa odraslih vežba tai či na trgu u parku",
+      "sirina": 1200,
+      "visina": 800,
+      "izvor": "Foto: <a href=\"https://unsplash.com/@shisong?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Cheng Shi Song</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "_block": "prica",
+      "korak": "Članska karta",
+      "naslov": "Popusti kod partnera",
+      "id": "popusti",
+      "tekst": "<p>Uz overenu člansku kartu dobijate popuste na laboratorijske analize, preglede vida i sluha i druge usluge kod partnera.</p>",
+      "link": "clanstvo-pogodnosti.html",
+      "slika_kod": "<figure class=\"clanska-karta-primer\">\n      <div class=\"clanska-karta\" role=\"img\" aria-label=\"Primer članske karte ORS-a: logotip udruženja, fotografija i ime člana Stefan Baleksić, članstvo za 2026. godinu i polje za overu\">\n        <div class=\"ck-vrh\">{{ORS-ZNAK}}<span class=\"ck-ime-org\"><span data-notr>ORS</span><small>Udruženje obolelih od reumatskih bolesti Srbije</small></span></div>\n        <div class=\"ck-telo\">\n          <span class=\"ck-foto\" aria-hidden=\"true\">SB</span>\n          <span class=\"ck-podaci\"><small>Članska karta</small><strong>Stefan Baleksić</strong><span>Član za 2026. godinu</span><span class=\"ck-broj\">Br. 0000 · primer</span></span>\n        </div>\n        <div class=\"ck-dno\"><span>Overa helpera</span><span class=\"ck-pecat\" aria-hidden=\"true\"></span></div>\n      </div>\n      <figcaption>Primer članske karte. Karta važi uz overu za tekuću godinu i pokazuje se partnerima za popuste.</figcaption>\n    </figure>"
+    },
+    {
+      "_block": "prica",
+      "korak": "Zajedno",
+      "naslov": "Druženje i kongresi",
+      "id": "druzenje",
+      "tekst": "<p>Podružnice povremeno organizuju izlete, a aktivisti učestvuju na kongresima i seminarima ORS-a.</p>",
+      "link": "dogadjaji.html",
+      "slika": "/static/ors-slike/pocetna/zajednica-izlet.webp",
+      "alt": "Članovi ORS-a za stolom na izletu",
+      "sirina": 720,
+      "visina": 480
     },
     {
       "_block": "naslov",
       "tekst": "Kako da se učlanite",
-      "nivo": "2"
+      "nivo": "2",
+      "id": "kako"
     },
     {
       "_block": "koraci",
@@ -39,10 +98,6 @@
           "tekst": "<p>Kartu preuzimate i overavate kod helpera na Institutu za reumatologiju u Beogradu ili kod helpera u svojoj podružnici. U Beogradu prvo pozovite helpera radnim danima od 8 do 12 h, da se dogovorite kada da dođete. Karta vam je potrebna za popuste.</p>"
         }
       ]
-    },
-    {
-      "_block": "html",
-      "kod": "<figure class=\"clanska-karta-primer\">\n      <div class=\"clanska-karta\" role=\"img\" aria-label=\"Primer članske karte ORS-a: logotip udruženja, fotografija i ime člana Stefan Baleksić, članstvo za 2026. godinu i polje za overu\">\n        <div class=\"ck-vrh\">{{ORS-ZNAK}}<span class=\"ck-ime-org\"><span data-notr>ORS</span><small>Udruženje obolelih od reumatskih bolesti Srbije</small></span></div>\n        <div class=\"ck-telo\">\n          <span class=\"ck-foto\" aria-hidden=\"true\">SB</span>\n          <span class=\"ck-podaci\"><small>Članska karta</small><strong>Stefan Baleksić</strong><span>Član za 2026. godinu</span><span class=\"ck-broj\">Br. 0000 · primer</span></span>\n        </div>\n        <div class=\"ck-dno\"><span>Overa helpera</span><span class=\"ck-pecat\" aria-hidden=\"true\"></span></div>\n      </div>\n      <figcaption>Primer članske karte. Karta važi uz overu za tekuću godinu i pokazuje se partnerima za popuste.</figcaption>\n    </figure>"
     },
     {
       "_block": "naslov",
@@ -78,25 +133,6 @@
     {
       "_block": "html",
       "kod": "<form class=\"obrazac\" id=\"prijava-forma\" action=\"mailto:helper.bg@ors.rs?subject=Prijava%20za%20%C4%8Dlanstvo\" method=\"post\" enctype=\"text/plain\" novalidate data-prijava>\n      <div class=\"greske-sazetak\" id=\"greske-sazetak\" tabindex=\"-1\" hidden>\n        <h3>Prijava još nije spremna</h3>\n        <p>Ispravite sledeća polja:</p>\n        <ul></ul>\n      </div>\n      <div class=\"polje-red\"><label for=\"p-ime\">Ime i prezime <span aria-hidden=\"true\">*</span></label>\n        <input class=\"polje\" id=\"p-ime\" name=\"Ime i prezime\" autocomplete=\"name\" required aria-describedby=\"g-ime\">\n        <p class=\"greska\" id=\"g-ime\" hidden>Upišite ime i prezime.</p></div>\n      <div class=\"polje-red\"><label for=\"p-mesto\">Mesto i adresa <span aria-hidden=\"true\">*</span></label>\n        <input class=\"polje\" id=\"p-mesto\" name=\"Mesto i adresa\" autocomplete=\"street-address\" required aria-describedby=\"g-mesto\">\n        <p class=\"greska\" id=\"g-mesto\" hidden>Upišite mesto i adresu, da bismo znali gde da vam pošaljemo kartu.</p></div>\n      <div class=\"polje-dva\">\n        <div class=\"polje-red\"><label for=\"p-tel\">Telefon</label>\n          <input class=\"polje\" id=\"p-tel\" name=\"Telefon\" type=\"tel\" autocomplete=\"tel\" inputmode=\"tel\" aria-describedby=\"g-kontakt\"></div>\n        <div class=\"polje-red\"><label for=\"p-mejl\">E-pošta</label>\n          <input class=\"polje\" id=\"p-mejl\" name=\"E-pošta\" type=\"email\" autocomplete=\"email\" aria-describedby=\"g-kontakt g-mejl\">\n          <p class=\"greska\" id=\"g-mejl\" hidden>Adresa e-pošte nije ispravna.</p></div>\n      </div>\n      <p class=\"greska\" id=\"g-kontakt\" hidden>Upišite telefon ili e-poštu, da bismo mogli da vam se javimo.</p>\n      <div class=\"polje-red\"><label for=\"p-podruznica\">Podružnica</label>\n        <select class=\"polje\" id=\"p-podruznica\" name=\"Podružnica\">\n          <option>Beograd</option><option>Novi Sad</option><option>Niš</option><option>Kragujevac</option><option>Užice</option><option>Ne znam</option>\n        </select></div>\n      <div class=\"polje-red\"><label for=\"p-dijagnoza\">Dijagnoza (nije obavezno)</label>\n        <input class=\"polje\" id=\"p-dijagnoza\" name=\"Dijagnoza\" aria-describedby=\"o-dijagnoza\">\n        <p class=\"pomoc\" id=\"o-dijagnoza\">Pomaže nam da vas povežemo sa grupom za vašu bolest. Ne morate da je upišete.</p></div>\n      <div class=\"polje-red\"><label for=\"p-poruka\">Poruka (nije obavezno)</label>\n        <textarea class=\"polje\" id=\"p-poruka\" name=\"Poruka\" rows=\"3\"></textarea></div>\n      <div class=\"polje-red polje-potvrda\"><input type=\"checkbox\" id=\"p-saglasnost\" name=\"Saglasnost\" value=\"Da\" required aria-describedby=\"g-saglasnost\">\n        <label for=\"p-saglasnost\">Saglasan sam, odnosno saglasna sam, da ORS obrađuje ove podatke, uključujući dijagnozu ako sam je upisao ili upisala, radi vođenja evidencije članova, izdavanja članske karte i slanja obaveštenja. Pročitao sam, odnosno pročitala sam <a href=\"privatnost.html#clanstvo\">obaveštenje o privatnosti</a>. <span aria-hidden=\"true\">*</span></label>\n        <p class=\"greska\" id=\"g-saglasnost\" hidden>Za prijavu je potrebna vaša saglasnost.</p></div>\n      <div class=\"turnstile-mesto\" data-turnstile-mesto></div>\n      <p><button type=\"submit\" class=\"dugme dugme-roze\">Pošaljite prijavu</button></p>\n      <div class=\"obrazac-status\" role=\"status\" hidden>\n        <p><strong>Poruka je pripremljena.</strong> Ako se program za e-poštu nije otvorio, kopirajte tekst ispod i pošaljite ga na <a href=\"mailto:helper.bg@ors.rs\">helper.bg@ors.rs</a>. Ne zaboravite potvrdu o uplati članarine.</p>\n        <textarea class=\"polje\" readonly aria-label=\"Tekst prijave\" data-prijava-tekst rows=\"8\"></textarea>\n        <p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali\" data-prijava-kopiraj data-gotovo=\"Kopirano\">Kopiraj tekst</button></p>\n      </div>\n    </form>"
-    }
-  ],
-  "bocno": [
-    {
-      "_block": "okvir",
-      "boja": "rezeda",
-      "naslov": "Imate pitanje o članstvu?",
-      "telefon": "060 33 44 692",
-      "mejl": "helper.bg@ors.rs",
-      "tekst": "<p>Javite se helperu, rado će vam pomoći.</p>"
-    },
-    {
-      "_block": "okvir",
-      "boja": "obican",
-      "naslov": "Ne možete da postanete član?",
-      "dugme_boja": "obrub",
-      "dugme_link": "donacije.html",
-      "dugme_tekst": "Podrži nas",
-      "tekst": "<p>Udruženje možete podržati i donacijom ili kao volonter.</p>"
     }
   ]
 }

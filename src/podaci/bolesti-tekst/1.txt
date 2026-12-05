@@ -193,8 +193,8 @@ li: trudnoća: planirajte je sa reumatologom, jer se neki lekovi (npr. metotreks
 = pregnancy: plan it with your rheumatologist, because some medicines (such as methotrexate) must be stopped months in advance
 li: psiha: umor, bol i neizvesnost mogu da iscrpe; razgovor sa helperom ili psihologom zaista pomaže
 = mental health: fatigue, pain and uncertainty can be exhausting; talking to a helper or psychologist really helps
-p: Za pitanja o radnoj sposobnosti, invalidnosti i pravima iz zdravstvenog osiguranja pogledajte <a href="podrska.html#prava">prava pacijenata</a>.
-= For questions about work capacity, disability and health insurance rights, see <a href="podrska.html#prava">patients' rights</a>.
+p: Za pitanja o radnoj sposobnosti, invalidnosti i pravima iz zdravstvenog osiguranja pogledajte <a href="prava-pacijenata.html">prava pacijenata</a>.
+= For questions about work capacity, disability and health insurance rights, see <a href="prava-pacijenata.html">patients' rights</a>.
 
 ## bol-umor | Umor, bol i raspoloženje | Fatigue, pain and mood | dodatak
 p: Umor je kod RA čest i može da bude teži od bola. Nastaje zbog zapaljenja, slabokrvnosti, lošeg sna i brige. Kada se bolest smiri, i umor se obično smanji, a pomažu i redovno kretanje i dobar raspored obaveza.

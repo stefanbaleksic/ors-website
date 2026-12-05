@@ -189,6 +189,39 @@ def kontakti(b):
     return '<div class="mreza mreza-3">%s</div>' % "".join(out)
 
 
+def prica(b, obrnuto=False):
+    """Jedna sekcija priče: slika levo ili desno, kratak tekst i providno dugme „Saznajte više →“ ka podstranici.
+    Sekcije se same smenjuju levo/desno (raspored „prica“); u svakoj je jedna ideja."""
+    sid = b.get("id") or ""
+    if b.get("slika_kod"):
+        slika = b["slika_kod"].strip()
+    elif b.get("slika"):
+        srcset = _atr("srcset", b.get("srcset"))
+        slika = '<img src="%s"%s sizes="(min-width: 1012px) 480px, 100vw" alt="%s" width="%s" height="%s" loading="lazy" decoding="async">' % (
+            slika_src(b["slika"]), srcset, esc(b.get("alt")), b.get("sirina") or 1200, b.get("visina") or 800)
+    else:
+        slika = ""
+    izvor = '<p class="prica-izvor">%s</p>' % b["izvor"] if b.get("izvor") else ""
+    korak = '<p class="prica-korak">%s</p>' % b["korak"] if b.get("korak") else ""
+    vise = ""
+    if b.get("link"):
+        vise = ('<p class="prica-vise"><a class="dugme dugme-providno" href="%s">%s<span class="vidljivo-samo-citacu">: %s</span> <span aria-hidden="true">→</span></a></p>'
+                % (b["link"], b.get("link_tekst") or "Saznajte više", re.sub(r"<[^>]+>", "", b["naslov"])))
+    return ('<section class="%s"%s>\n  <div class="prica-slika">%s%s</div>\n  <div class="prica-tekst tekst">%s<h2%s>%s</h2>%s%s</div>\n</section>'
+            % (_klase("prica-red", "prica-red-obrnuto" if obrnuto else "", "prica-red-bez-slike" if not slika else ""),
+               _atr("aria-labelledby", sid), slika, izvor, korak, _atr("id", sid), b["naslov"], (b.get("tekst") or "").strip(), vise))
+
+
+def veze(b):
+    """Kartice-veze (cela kartica je link): „I još“ na kraju priče ili „Ostale teme“ na podstranici."""
+    stavke = "".join('<li><a class="%s" href="%s"><span class="kartica-veza-naslov">%s</span>%s</a></li>'
+                     % (_klase("kartica-veza", "kartica-veza-rezeda" if s.get("rezeda") else ""), s["link"], s["naslov"],
+                        '<span class="kartica-veza-opis">%s</span>' % s["opis"] if s.get("opis") else "") for s in b.get("stavke", []))
+    sid = b.get("id") or ""
+    naslov = "<h2%s>%s</h2>" % (_atr("id", sid), b["naslov"]) if b.get("naslov") else ""
+    return '<section class="prica-veze"%s>%s<ul class="kartice-veza">%s</ul></section>' % (_atr("aria-labelledby", sid if naslov else ""), naslov, stavke)
+
+
 def html_blok(b):
     return (b.get("kod") or "").strip()
 
@@ -196,7 +229,8 @@ def html_blok(b):
 BLOKOVI = {"naslov": naslov, "tekst": tekst, "ukratko": ukratko, "napomena": napomena, "citat": citat,
            "koraci": koraci, "kartice": kartice, "kartice_sa_slikom": kartice_sa_slikom, "brojke": brojke,
            "ljudi": ljudi, "fajlovi": fajlovi, "portret": portret, "partneri": partneri, "donatori": donatori,
-           "uplata": uplata, "tekstovi_teme": tekstovi_teme, "osobe": osobe, "kontakti": kontakti, "html": html_blok}
+           "uplata": uplata, "tekstovi_teme": tekstovi_teme, "osobe": osobe, "kontakti": kontakti, "html": html_blok,
+           "prica": prica, "veze": veze}
 
 
 def sadrzaj_stranice(b, blokovi):
@@ -227,6 +261,8 @@ def telo_stranice(d):
     glavno = "\n    ".join(x for x in (BLOKOVI[b["_block"]](b) for b in blokovi) if x)
     if d.get("raspored") == "sekcije":   # početna: sekcije jedna ispod druge, bez okvira stranice
         return "\n".join(glavno.split("\n    "))
+    if d.get("raspored") == "prica":
+        return telo_price(d, blokovi)
     if d.get("raspored") == "ceo":
         return '<div class="wrap" style="padding-top:36px;padding-bottom:64px">\n  %s\n</div>' % glavno.replace("\n    ", "\n  ")
     bocno = []
@@ -236,6 +272,35 @@ def telo_stranice(d):
     article = '<article class="tekst%s"%s>' % (" " + d["klasa"] if d.get("klasa") else "", ' style="max-width:none"' if d.get("siroko") else "")
     aside = ('\n  <aside class="bocno%s">\n    %s\n  </aside>' % (" sidebar" if d.get("bocno_sidebar") else "", "\n    ".join(bocno))) if bocno else ""
     return ('<div class="wrap sadrzaj-raspored">\n  %s\n    %s\n  </article>%s\n</div>' % (article, glavno, aside))
+
+
+def telo_price(d, blokovi):
+    """Pregledna stranica kao priča (Podrška, Članstvo, Donacije): sekcije sa slikom idu preko cele širine
+    i smenjuju strane, a ostali blokovi (koraci, uplata, obrazac) idu u kolonu za čitanje između njih."""
+    delovi, obicni, n = [], [], 0
+
+    def isprazni():
+        if obicni:
+            delovi.append('<div class="tekst prica-sadrzaj">\n    %s\n  </div>' % "\n    ".join(obicni))
+            obicni.clear()
+    for b in blokovi:
+        vrsta = b["_block"]
+        if vrsta == "prica":
+            isprazni()
+            delovi.append(prica(b, n % 2 == 1))
+            n += 1
+        elif vrsta == "veze":
+            isprazni()
+            delovi.append(veze(b))
+        else:
+            x = BLOKOVI[vrsta](b)
+            if x:
+                obicni.append(x)
+    isprazni()
+    okviri = [html_blok(b) if b.get("_block") == "html" else okvir(b) for b in d.get("bocno", []) if b.get("_block") != "sadrzaj"]
+    if okviri:
+        delovi.append('<div class="prica-okviri">%s</div>' % "".join(okviri))
+    return '<div class="wrap prica-strana">\n  %s\n</div>' % "\n  ".join(delovi)
 
 
 META_POLJA = ("naslov", "tip", "meni", "mrvice", "opis", "uvod", "noindex")

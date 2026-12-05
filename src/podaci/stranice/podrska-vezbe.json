@@ -1,0 +1,84 @@
+{
+  "naslov": "Vežbe za članove",
+  "meni": "podrska",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    }
+  ],
+  "opis": "Tai-Chi, joga i onlajn pilates za članove ORS-a: termini na Institutu za reumatologiju i kako da se prijavite.",
+  "uvod": "Tai-Chi i joga na Institutu za reumatologiju i onlajn časovi zdravstvenog pilatesa, za članove sa overenom članskom kartom.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Termini",
+      "nivo": "2",
+      "id": "termini"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li><strong>Tai-Chi (ćigong)</strong> utorkom i četvrtkom od 18 do 19 h na Institutu za reumatologiju. Postoji i snimljeni onlajn paket časova: odvežbate ga u roku od mesec dana, u terminima koje sami izaberete.</li>\n      <li><strong>Joga</strong> ponedeljkom i sredom od 18 do 19 h i petkom od 17 do 18 h na Institutu za reumatologiju. Birate dva ili tri termina nedeljno.</li>\n      <li>Vežbe su za članove sa overenom članskom kartom, a prijavljujete se kod helpera.</li>\n      <li><strong>Onlajn časovi zdravstvenog pilatesa</strong> za članove.</li>\n    </ul>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Snimljena predavanja o vežbanju, kao što je predavanje o tai čiju sa kongresa UReS/ORS, nalaze se u <a href=\"tema-kongres.html\">arhivi kongresa</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe kod kuće",
+      "nivo": "2",
+      "id": "kod-kuce"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Vežbe koje možete da radite sami, uz slike i objašnjenja, su na stranici <a href=\"vezbe-za-zglobove.html\">Vežbe za zglobove</a>.</p>"
+    },
+    {
+      "_block": "veze",
+      "naslov": "Ostali oblici podrške",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Helperi",
+          "opis": "Razgovor sa nekim ko i sam živi sa reumatskom bolešću.",
+          "link": "podrska-helperi.html"
+        },
+        {
+          "naslov": "Grupe po bolestima",
+          "opis": "Grupe za sistemsku sklerozu i fibromijalgiju.",
+          "link": "podrska-grupe.html"
+        },
+        {
+          "naslov": "Psihološki kutak",
+          "opis": "Tekstovi o suočavanju sa bolom, stresom i promenama.",
+          "link": "podrska-psiholoski-kutak.html"
+        },
+        {
+          "naslov": "Kurs samopomoći",
+          "opis": "Šest nedelja radionica o bolu, umoru i obavezama.",
+          "link": "podrska-kurs-samopomoci.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Članovi dobijaju više",
+      "dugme_boja": "roze",
+      "dugme_link": "clanstvo.html",
+      "dugme_tekst": "Učlani se",
+      "tekst": "<p>Vežbe po sniženim cenama, predavanja i popuste kod partnera.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}

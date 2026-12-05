@@ -317,6 +317,37 @@ components:
       - { name: blokovi, component: blokovi-teksta }
       - { name: provera, label: Napomena o stručnoj proveri, type: string }
 
+  b-prica:
+    label: 'Sekcija priče (slika + tekst + „Saznajte više →“)'
+    fields:
+      - { name: korak, label: 'Mala oznaka iznad naslova (npr. Prvi razgovor)', type: string }
+      - { name: naslov, label: Naslov, type: string, required: true }
+      - { name: id, label: 'Sidro za link (npr. helperi)', type: string }
+      - { name: tekst, component: bogat-tekst }
+      - { name: link, label: 'Link dugmeta „Saznajte više“ (podstranica)', type: string }
+      - { name: link_tekst, label: 'Tekst dugmeta (prazno = Saznajte više)', type: string }
+      - { name: slika, label: Slika, type: image, options: { media: slike } }
+      - { name: alt, label: Opis slike, type: string }
+      - { name: sirina, label: Širina slike (px), type: number }
+      - { name: visina, label: Visina slike (px), type: number }
+      - { name: srcset, type: string, hidden: true }
+      - { name: izvor, label: 'Izvor fotografije (npr. Foto: …, Unsplash)', type: string }
+      - { name: slika_kod, label: 'Umesto slike: HTML (napredno)', type: code, options: { format: html } }
+
+  b-veze:
+    label: 'Kartice-veze („I još“, „Ostale teme“)'
+    fields:
+      - { name: naslov, label: Naslov, type: string }
+      - { name: id, label: Sidro, type: string }
+      - name: stavke
+        label: Kartice
+        type: object
+        list: true
+        fields:
+          - { name: naslov, label: Naslov, type: string, required: true }
+          - { name: opis, label: Kratak opis, type: string }
+          - { name: link, label: Link, type: string, required: true }
+
   b-html:
     label: HTML (napredno)
     fields:
@@ -358,6 +389,8 @@ content:
           - { name: tekstovi_teme, component: b-tekstovi-teme }
           - { name: osobe, component: b-osobe }
           - { name: kontakti, component: b-kontakti }
+          - { name: prica, component: b-prica }
+          - { name: veze, component: b-veze }
           - { name: html, component: b-html }
       - name: bocno
         label: Bočna kolona
@@ -416,7 +449,7 @@ content:
       - { name: bocno_sidebar, type: boolean, hidden: true }
       - { name: klasa, type: string, hidden: true }
       - { name: tip, type: string, hidden: true }
-      - { name: raspored, type: string, hidden: true }
+      - { name: raspored, type: string, hidden: true }   # „prica“: sekcije priče preko cele širine (Podrška, Članstvo, Donacije)
       - { name: beleska, label: Beleška za urednike (ne prikazuje se na sajtu), type: text }
 
 
@@ -596,6 +629,41 @@ content:
         label: Podrška
         type: file
         path: src/podaci/stranice/podrska.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-podrska-helperi
+        label: 'Podrška › Helperi'
+        type: file
+        path: src/podaci/stranice/podrska-helperi.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-podrska-grupe
+        label: 'Podrška › Grupe po bolestima'
+        type: file
+        path: src/podaci/stranice/podrska-grupe.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-podrska-psiholoski-kutak
+        label: 'Podrška › Psihološki kutak'
+        type: file
+        path: src/podaci/stranice/podrska-psiholoski-kutak.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-podrska-vezbe
+        label: 'Podrška › Vežbe za članove'
+        type: file
+        path: src/podaci/stranice/podrska-vezbe.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-podrska-kurs-samopomoci
+        label: 'Podrška › Kurs samopomoći'
+        type: file
+        path: src/podaci/stranice/podrska-kurs-samopomoci.json
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice
@@ -1018,6 +1086,13 @@ content:
         label: Postanite član
         type: file
         path: src/podaci/stranice/clanstvo.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-clanstvo-pogodnosti
+        label: 'Članstvo › Šta dobijate'
+        type: file
+        path: src/podaci/stranice/clanstvo-pogodnosti.json
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice

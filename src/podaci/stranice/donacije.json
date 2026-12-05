@@ -3,32 +3,68 @@
   "meni": "",
   "opis": "Podržite Udruženje obolelih od reumatskih bolesti Srbije donacijom, volontiranjem ili partnerstvom.",
   "uvod": "ORS je neprofitno udruženje koje radi zahvaljujući članarinama, donacijama i volonterima. Vaša podrška ide direktno na pomoć pacijentima.",
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Postanite član",
+      "dugme_boja": "roze",
+      "dugme_link": "clanstvo.html",
+      "dugme_tekst": "Učlani se",
+      "tekst": "<p>Članarina od 1000 dinara godišnje je najjednostavniji način da podržite udruženje.</p>"
+    }
+  ],
+  "raspored": "prica",
   "blokovi": [
     {
-      "_block": "naslov",
-      "tekst": "Na šta idu donacije",
-      "nivo": "2"
+      "_block": "prica",
+      "korak": "Na šta idu donacije",
+      "naslov": "Helperi i dežurstva",
+      "id": "helperi",
+      "tekst": "<p>Da pacijenti u više gradova imaju kome da se obrate. Donacija pomaže da helperi budu dostupni telefonom i na dežurstvima.</p>",
+      "link": "podrska-helperi.html",
+      "slika": "/static/ors-slike/pocetna/novi-sad-720.webp",
+      "alt": "Članovi ORS-a na obeležavanju Svetskog dana borbe protiv artritisa u Novom Sadu",
+      "sirina": 720,
+      "visina": 540
     },
     {
-      "_block": "kartice",
-      "stavke": [
-        {
-          "naslov": "Helperi i dežurstva",
-          "tekst": "<p>Da pacijenti u više gradova imaju kome da se obrate.</p>"
-        },
-        {
-          "naslov": "Brošure i priručnici",
-          "tekst": "<p>Štampa i besplatna podela materijala u ordinacijama.</p>"
-        },
-        {
-          "naslov": "Radionice i vežbe",
-          "tekst": "<p>Kurs samopomoći, psihološka podrška, Tai-Chi i joga.</p>"
-        },
-        {
-          "naslov": "Glas pacijenata",
-          "tekst": "<p>Učešće u EULAR-u i AGORA-i i zagovaranje boljeg pristupa lečenju u Srbiji.</p>"
-        }
-      ]
+      "_block": "prica",
+      "korak": "Na šta idu donacije",
+      "naslov": "Brošure i priručnici",
+      "id": "brosure",
+      "tekst": "<p>Štampa i besplatna podela materijala u ordinacijama, gde brošure dobijaju novi pacijenti. Sve brošure možete da pročitate i na sajtu.</p>",
+      "link": "materijali.html",
+      "slika": "/static/img/prica/brosure.webp",
+      "alt": "Naslovne strane tri brošure ORS-a: vodič za obolele od lupusa, brošura o hroničnim artritisima i brošura o biološkim lekovima",
+      "sirina": 1200,
+      "visina": 900
+    },
+    {
+      "_block": "prica",
+      "korak": "Na šta idu donacije",
+      "naslov": "Radionice i vežbe",
+      "id": "radionice",
+      "tekst": "<p>Kurs samopomoći, psihološka podrška, Tai-Chi i joga.</p>",
+      "link": "podrska-kurs-samopomoci.html",
+      "slika": "/static/img/bolesti/op-tegovi.jpg",
+      "srcset": "{{ROOT}}static/img/bolesti/op-tegovi-640.jpg 640w, {{ROOT}}static/img/bolesti/op-tegovi.jpg 1200w",
+      "alt": "Grupa starijih ljudi vežba sa elastičnim trakama sedeći na stolicama",
+      "sirina": 1200,
+      "visina": 800,
+      "izvor": "Foto: <a href=\"https://unsplash.com/@ageing_better?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Centre for Ageing Better</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "_block": "prica",
+      "korak": "Na šta idu donacije",
+      "naslov": "Glas pacijenata",
+      "id": "glas",
+      "tekst": "<p>Učešće u EULAR-u i AGORA-i i zagovaranje boljeg pristupa lečenju u Srbiji.</p>",
+      "link": "projekti.html",
+      "slika": "/static/img/galerija/eular-2024.webp",
+      "alt": "Predstavnici ORS-a na kongresu EULAR 2024",
+      "sirina": 960,
+      "visina": 640
     },
     {
       "_block": "naslov",
@@ -107,17 +143,6 @@
     {
       "_block": "tekst",
       "sadrzaj": "<p>Sarađujemo sa zdravstvenim ustanovama, stručnim udruženjima i kompanijama na edukativnim projektima, uz punu nezavisnost udruženja. Pogledajte <a href=\"projekti.html\">naše projekte</a> i <a href=\"o-nama.html#izvestaji\">izveštaje o radu</a>.</p>"
-    }
-  ],
-  "bocno": [
-    {
-      "_block": "okvir",
-      "boja": "roze",
-      "naslov": "Postanite član",
-      "dugme_boja": "roze",
-      "dugme_link": "clanstvo.html",
-      "dugme_tekst": "Učlani se",
-      "tekst": "<p>Članarina od 1000 dinara godišnje je najjednostavniji način da podržite udruženje.</p>"
     }
   ]
 }
