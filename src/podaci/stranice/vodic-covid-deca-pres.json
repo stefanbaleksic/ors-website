@@ -1,0 +1,78 @@
+{
+  "naslov": "Preporuke PRES-a za decu sa reumatskim bolestima u eri COVID-19",
+  "meni": "bolesti",
+  "opis": "Deset preporuka Evropskog udruženja za dečiju reumatologiju (PRES) iz marta 2020. za decu sa reumatskim bolestima i njihove roditelje.",
+  "uvod": "Preporuke Evropskog udruženja za dečiju reumatologiju (Paediatric Rheumatology European Society, PRES) u eri koronavirusa, iz marta 2020, u prevodu na srpski.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p><strong>Ovo je arhivski dokument s početka epidemije 2020. godine.</strong> Za važeće preporuke pitajte pedijatrijskog reumatologa. Ovo je tekst preporuka prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original: <a href=\"{{ORS-FAJL:files/pres recommendation for COVID-19 14 march - PREVOD.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Higijena i zaštita",
+      "nivo": "2",
+      "id": "higijena",
+      "u_sadrzaju": "Higijena i zaštita"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ol>\n<li>Sledite uputstva i preporuke Ministarstva zdravlja i Instituta za javno zdravlje vaše zemlje.</li>\n<li>Proverite da li pažljivo sledite sve preporuke koje se odnose na higijenu. Imajte na umu da se novi koronavirus može održati satima ili danima na mnogim površinama, kao što su ručice, kvake, prekidači za svetlo, mobilni telefoni, tastature računara, daljinski upravljači, tasteri za pozivanje lifta, toaleti, sudopere i lavaboi, stolovi, stolice sa čvrstim naslonom itd.</li>\n</ol><p>Jednostavne mere mogu pomoći da očuvate sopstveno zdravlje, kao i zdravlje članova porodice i prijatelja:</p><ul>\n<li>Redovno perite ruke sapunom i vodom, najmanje 20 sekundi. Temeljno osušite ruke.</li>\n<li>Izbegavajte da dodirujete lice.</li>\n<li>Pri kijanju i kašljanju pokrijte usta i nos papirnom maramicom ili rukavom u pregibu lakta. Papirne maramice bacite u smeće.</li>\n<li>Koristite papirne maramice za jednokratnu upotrebu.</li>\n<li>Ako ste bolesni, nosite masku; ako nemate nikakvih simptoma, nije potrebno da nosite masku. Maska ne može u potpunosti da spreči prenos virusa, ali služi kao podsetnik da ne dodirujete lice i kao znak upozorenja drugima da se ne osećate dobro.</li>\n<li>Održavajte udaljenost u društvenim kontaktima, posebno ako je druga osoba naizgled bolesna, to jest kija ili kašlje. Preporučuje se udaljenost od jednog metra.</li>\n<li>Izbegavajte rukovanje i grljenje.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Terapija",
+      "nivo": "2",
+      "id": "terapija",
+      "u_sadrzaju": "Terapija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ol start=\"3\">\n<li>U ovom trenutku preporučuje se deci koja boluju od reumatskih bolesti da nastave svoju redovnu terapiju.</li>\n<li>Ne prekidajte terapiju metotreksatom i biološkim lekovima bez prethodne konsultacije sa svojim reumatologom. Može doći do pogoršanja reumatske bolesti.</li>\n<li>Ako koristite kortikosteroidnu terapiju, konsultujte reumatologa oko prilagođavanja doze.</li>\n<li>Pacijenti u izolaciji ili karantinu (bez simptoma) nastavljaju svoju uobičajenu terapiju.</li>\n<li>Ako se javi povišena telesna temperatura i sumnja na infektivnu bolest, sledite nacionalne preporuke koje se odnose na COVID-19. U međuvremenu prekinite terapiju metotreksatom ili biološkim lekovima i stupite u kontakt sa svojim reumatologom.</li>\n</ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kontrole i putovanja",
+      "nivo": "2",
+      "id": "kontrole",
+      "u_sadrzaju": "Kontrole i putovanja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ol start=\"8\">\n<li>Ako imate rutinsku reumatološku kontrolu, posavetujte se sa pedijatrom ili reumatologom da li je kontrola neophodna i da li je moguće odložiti je ili obaviti telefonom ili na drugi način, što zavisi od opremljenosti zdravstvene službe.</li>\n<li>Svima se, uključujući pacijente obolele od pedijatrijskih reumatskih bolesti, preporučuje da izbegavaju nepotrebna putovanja i gužve.</li>\n<li>Želimo vam dobro zdravlje i brz povratak redovnim aktivnostima.</li>\n</ol><p>Pogledajte i preporuke EULAR-a za pacijente na sajtu eular.org.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Preporuke u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/pres recommendation for COVID-19 14 march - PREVOD.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Prevod preporuka PRES-a.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"bolest-juvenilni-artritis.html\">Juvenilni idiopatski artritis</a></p>\n<p><a href=\"vodic-covid-uputstvo.html\">COVID-19: uputstvo Instituta za reumatologiju</a></p>\n<p><a href=\"porodica.html\">Za porodicu</a></p>"
+    }
+  ]
+}

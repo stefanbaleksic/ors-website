@@ -1,0 +1,177 @@
+{
+  "naslov": "Analiza ličnosti i uticaj optimizma na pozitivan ishod lečenja",
+  "meni": "podrska",
+  "opis": "Brošura asist. dr Vere Milić o psihosomatskim bolestima, tipovima ličnosti, petofaktorskom modelu, stresu i optimizmu u lečenju reumatskih bolesti, sa upitnikom o stresu.",
+  "uvod": "Brošura asist. dr sci. med. Vere Milić iz Instituta za reumatologiju i Medicinskog fakulteta Univerziteta u Beogradu (Beograd, septembar 2018).",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Autorka: asist. dr sci. med. Vera Milić, Institut za reumatologiju, Medicinski fakultet Univerziteta u Beogradu. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"{{ORS-FAJL:files/Brošura-ANALIZA-LIČNOSTI-I-UTICAJ-OPTIMIZMA.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Reč predsednice ORS-a",
+      "nivo": "2",
+      "id": "predgovor",
+      "u_sadrzaju": "Reč predsednice ORS-a"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>„Budi ti ta promena koju želiš da vidiš u svetu.“ (Gandi)</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Reč predsednice ORS-a</span></summary><p>Čitajući brošuru „Analiza ličnosti i uticaj optimizma na pozitivan ishod lečenja“ asist. dr sci. med. Vere Milić, osećala sam potrebu da joj se zahvalim u ime Udruženja obolelih od reumatskih bolesti Srbije (ORS) što se zainteresovala za ovu temu, proučila je i istraživanjem potvrdila potrebu obolelih od hroničnih zapaljenskih artritisa za holističkim pristupom u lečenju.</p><p>Prilikom obeležavanja Svetskog dana borbe protiv artritisa, 12. oktobra 2009. na Kolarčevom narodnom univerzitetu, imali smo čast da čujemo izlaganje akademika prof. Vladete Jerotića, koji je, govoreći o psihosomatskim bolestima, između ostalog rekao: „Ne može svako da se razboli od reumatoidnog artritisa, mogu samo ljudi posebnog mentalnog sklopa.“</p><p>Mi iz ORS-a često smo govorili da, ako želimo bolji kvalitet lečenja obolelih od hroničnih zapaljenskih artritisa, u Institutu za reumatologiju treba zaposliti psihijatra i psihologa. Prema sadržaju ove brošure, na našu radost, shvatamo da neki reumatolozi uviđaju potrebu za holističkim pristupom lečenju obolelih od RA. To treba da shvate i u Ministarstvu zdravlja i RFZO.</p><p>U međuvremenu, ORS je na volonterskoj osnovi, kako bi pomogao svojim članovima, organizovao jednom nedeljno radionicu za psihosocijalnu podršku obolelima. Povremeno organizujemo i radionice za samopomoć. U Institutu za reumatologiju u Beogradu, Jodnoj Banji u Novom Sadu i Kragujevcu organizujemo vežbe joge i taj čija (či gonga).</p><p>Mi pacijenti ćemo uz ovu brošuru bolje shvatiti koliko je važno da u potpunosti slušamo savete reumatologa i aktivno učestvujemo u svom lečenju.</p><p>Prim. dr Mirjana Lapčević, predsednica ORS-a</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Uvod: psihosomatska medicina",
+      "nivo": "2",
+      "id": "uvod",
+      "u_sadrzaju": "Uvod: psihosomatska medicina"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Poslednjih nekoliko decenija dosta se govori o psihosomatskoj medicini. To je oblast medicine koja proučava, dijagnostikuje i leči fizičke poremećaje proizašle iz emotivnih problema. Ona insistira na jedinstvu uma i tela, kako u zdravlju tako i u bolesti. Zbog toga je otkrivanje psiholoških uzroka bolesti često ključ za razumevanje i lečenje fizičkih simptoma.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Uvod: psihosomatska medicina</span></summary><p>Velika je zabluda potcenjivati psihosomatske poremećaje po principu „sve je to u nečijem umu“. Kada kažete „ma, to je psihosomatski“, to je zapravo samo uljudan način da nekome kažete da mislite da umišlja sve do poslednjeg simptoma. A to su stvarni poremećaji i treba ih brzo lečiti, kao i bilo koju drugu bolest.</p><p>Stari Rimljani su koristili poslovicu <em>Mens sana in corpore sano</em>: u zdravom telu zdrav duh. Psihosomatska medicina smatra da je tačnija obrnuta verzija: u zdravom duhu zdravo je i telo.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta su psihosomatske bolesti",
+      "nivo": "2",
+      "id": "definicija",
+      "u_sadrzaju": "Šta su psihosomatske bolesti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Psihosomatska oboljenja su telesna (somatska) oboljenja prouzrokovana psihogenim faktorima, koji dovode do poremećaja funkcije organa. Kada postoji samo funkcionalni (trenutni) poremećaj rada organa, kažemo da se radi o psihosomatskoj reakciji. To su, na primer, ubrzan rad srca, znojenje dlanova, crvenilo lica, kožni osipi, vrtoglavice, glavobolje i ubrzano disanje. One su vrlo česte u svakodnevnom životu i ne označavaju bolest. Prisustvo nepovratne (trajne) promene funkcije organa označava psihosomatsku bolest. Često se kaže da je to bolest koja uključuje i dušu i telo.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Šta su psihosomatske bolesti</span></summary><p>Jedan od prvih zagovornika psihosomatike, Franc Aleksander, smatrao je da postoji sedam psihosomatskih bolesti: bronhijalna astma, arterijska hipertenzija, čir na želucu i dvanaestopalačnom crevu, oboljenja debelog creva (ulcerozni kolitis i spastični kolon), oboljenja štitne žlezde, reumatoidni artritis i neurodermatitis. Tokom vremena spisak se proširio, tako da sadašnji koncept obuhvata gotovo sve telesne bolesti, od koronarne i šećerne do alergijskih, autoimunskih i malignih.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Istorijat",
+      "nivo": "2",
+      "id": "istorijat",
+      "u_sadrzaju": "Istorijat"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Termin „psihosomatske bolesti“ prvi je upotrebio nemački psihijatar Johan Hajnrot 1818. godine. „Psiho“ na grčkom znači duša, a „soma“ telo. Razmišljanje o udelu psihičkih faktora u nastanku i lečenju telesnih oboljenja staro je koliko i najstarije civilizacije. Još je Sokrat smatrao da se telo ne može izlečiti ukoliko se ne leči duša, a Hipokrat je zastupao lečenje bolesnika, a ne bolesti.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Istorijat</span></summary><p>Pojedini psihoanalitičari su tvrdili da sve telesne bolesti imaju poreklo u nesvesnim procesima i da je svaki organski bolesnik psihosomatski bolesnik. Kineski mislioci pojavu i održavanje bolesti objašnjavaju delovanjem spoljnih faktora koji remete ravnotežu jina i janga, a time i telesnu harmoniju; disbalans blokira životnu energiju (či), što se manifestuje bolešću. Slično tome, indijski mislioci smatraju da svako uznemirenje emocionalnog ili duhovnog zdravlja stvara stres u energetskim centrima. Neki autori smatraju da su simptomi način da nam telo pošalje poruku da nešto psihološki nije u redu, i da je razumevanje te poruke prvi korak ka izlečenju.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako nastaju: uloga stresa",
+      "nivo": "2",
+      "id": "stres",
+      "u_sadrzaju": "Kako nastaju: uloga stresa"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Sigurno je da postoji uska povezanost bolesti sa ljudskom psihom, ali je mehanizam transformacije emocija i doživljaja u bolest vrlo složen. Glavnu ulogu u nastanku psihosomatskih oboljenja ima stres. Smatra se da je preko 90% poseta lekaru posledica zdravstvenih problema bar delimično uzrokovanih stresom. Međutim, samo je dugotrajan stres odgovoran za nastanak psihosomatske bolesti; kratkotrajan stres, pa i snažan, ne izaziva je.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Kako nastaju: uloga stresa</span></summary><p>Šta je stres? Verovatno najbolja definicija je da stres nije ono što se događa oko nas ili u nama, nego kako mi na to reagujemo. Stres je odgovor organizma na situaciju, a ne situacija kao takva. Ukoliko se od nas traži više nego što možemo, nastaje stres. Svaka osoba vidi stvari drugačije, pa čak i ista osoba u različito vreme može istu situaciju videti drugačije.</p><p>Ako stres traje dugo, može imati negativne posledice na zdravlje. Manifestuje se emocionalnom napetošću, osećanjem krivice ili manje vrednosti, naglašenom ambicioznošću itd. Stres povećava tonus simpatikusa, dela autonomnog nervnog sistema koji direktno ili preko adrenalina kontroliše rad srca, krvni pritisak i puls, povećava šećer u krvi, napetost mišića, budnost i broj belih krvnih zrnaca, ubrzava disanje i širi disajne puteve. Tako organizam priprema za reakciju „bori se ili beži“.</p><p>U produženom stresu povećana je i aktivnost žlezda sa unutrašnjim lučenjem. Povećan nivo kortizola, hormona nadbubrežne žlezde, negativno utiče na ćelije imunskog (odbrambenog) sistema. I lučenje proinflamatornih citokina (čiji se blokatori poslednjih godina uspešno koriste u lečenju više reumatskih bolesti) pod uticajem je negativnih emocija i stresnih iskustava. S druge strane, pozitivno emocionalno stanje deluje stimulativno na imunski sistem i odbranu organizma.</p><p>U nastanku psihosomatskih bolesti značajnu ulogu imaju i psihički činioci: specifične crte ličnosti ili određeni psihološki sklop, sklonost depresivnom ili anksioznom raspoloženju i traumatska iskustva iz prošlosti, često iz detinjstva. Na sreću, ne razvija svaka osoba određenog psihičkog sklopa psihosomatsku bolest. To zavisi i od bioloških faktora (sklonost organizma, nasleđe), socijalnih faktora (visok nivo stresa, egzistencijalna neizvesnost, sagorevanje na poslu i sl.), načina života i modela ponašanja.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kliničke manifestacije",
+      "nivo": "2",
+      "id": "manifestacije",
+      "u_sadrzaju": "Kliničke manifestacije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Nepovoljni psihološki i psihosocijalni uticaji doprinose nastanku i održavanju esencijalne arterijske hipertenzije (povišenog krvnog pritiska). Ako se ona ne leči, dolazi do srčanih smetnji i mogućeg infarkta i srčane slabosti. U lečenju vaskularnih oboljenja, posebno hipertenzije, primena anksiolitika (lekova za smanjenje psihičke napetosti) trebalo bi da bude sastavni deo lečenja.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Kliničke manifestacije</span></summary><p>Nepovoljni emocionalni uticaji mogu dovesti do šećerne bolesti tipa 1 kod osoba sklonih tom oboljenju. Snažan emocionalni naboj stimuliše hipotalamusno-hipofizno-kortikotropnu osovinu i simpatikus, što dovodi do produžene hiperglikemije i blokade dejstva insulina. Često izlaganje akutnom stresu i/ili dugotrajna izloženost stresu može dovesti i do šećerne bolesti tipa 2.</p><p>U lečenju hipertireoze primena anksiolitika je obavezna, jer su anksiozne smetnje redovno deo kliničke slike, pa čak i dominiraju. Uticaj emocija na nervnu kontrolu želudačne sekrecije može dovesti do zapaljenja, pa i do čira želuca ili dvanaestopalačnog creva. Na sličan način objašnjava se i nastanak ulceroznog kolitisa.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Tipovi ličnosti",
+      "nivo": "2",
+      "id": "tipovi-licnosti",
+      "u_sadrzaju": "Tipovi ličnosti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Podelu na tip A i tip B ličnosti dali su kardiolozi Fridman i Rozenman sredinom 20. veka, posmatrajući pacijente sa koronarnim problemima u čekaonici. Neki bolesnici nisu mogli da se smire na stolici, često su ustajali, cupkali nogama i sedeli na ivici stolice, u vrlo napetom stanju. Takvo ponašanje nazvali su tip A ličnosti. Ove osobe su ambiciozne, sklone dominaciji, nestrpljive, žele da urade što više u kratkom roku, radoholičari su, a zapravo imaju problema sa samopouzdanjem i često sa kontrolom besa.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Tipovi ličnosti</span></summary><p>Tip B su smirene i strpljive osobe, koje obično izveštavaju o većem zadovoljstvu u životu. Kasnije je opisan i tip C, sklon potiskivanju emocija, naročito negativnih, kao što su ljutnja i bes. Ove osobe su sklone razvoju psihosomatskih bolesti. Obično su preterano ljubazne, strpljive i prilagođene kako bi izbegle neprijatnosti u kontaktu sa ljudima. Zapravo nemaju dovoljno samopouzdanja, ne govore ono što misle da bi udovoljile drugima i sklone su doživljavanju bespomoćnosti i beznađa. To govori o značaju osećanja, koja treba da upozore osobu na pozitivne i negativne aspekte sveta oko nas.</p><p>U naučnim krugovima mnogo se raspravlja o tome da li takvi tipovi ličnosti zaista postoje i da li se mogu vršiti takve generalizacije. Neka istraživanja su negirala vezu između tipova ličnosti i određenih oboljenja, što je zadatak za buduća istraživanja.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Petofaktorski model ličnosti",
+      "nivo": "2",
+      "id": "petofaktorski-model",
+      "u_sadrzaju": "Petofaktorski model ličnosti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Petofaktorski model ličnosti jedan je od modela za merenje individualnih razlika u psihologiji. On tvrdi da se ličnost može opisati pomoću pet osnovnih dimenzija (domena), u okviru kojih postoje uže crte koje bliže određuju sadržaj domena.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Petofaktorski model ličnosti</span></summary><h3>Neuroticizam (N)</h3><p>Neuroticizam razlikuje emocionalnu stabilnost i prilagođenost od emocionalne nestabilnosti i neprilagođenosti. Predstavlja veću sklonost doživljavanju negativnih osećanja kao što su tuga, strah, uznemirenost, gnev i krivica. Osobe sa visokim neuroticizmom imaju slabije kapacitete za prevladavanje stresa i često reaguju impulsivno. Osobe sa niskim neuroticizmom su emocionalno stabilne, staložene i opuštene.</p><table class=\"slozena\"><caption>Tabela 1. Crte ličnosti neuroticizma</caption><thead><tr><th scope=\"col\">Crta</th><th scope=\"col\">Osnovni sadržaj</th></tr></thead><tbody><tr><th scope=\"row\">Anksioznost (N1)</th><td>Napetost, zabrinutost</td></tr><tr><th scope=\"row\">Hostilnost (N2)</th><td>Osećaj gneva, ogorčenosti, iritiranosti</td></tr><tr><th scope=\"row\">Depresivnost (N3)</th><td>Osećanje tuge, krivice, bespomoćnosti i usamljenosti</td></tr><tr><th scope=\"row\">Socijalna nelagodnost (N4)</th><td>Stid, uznemirenost, nelagodnost u kontaktu sa ljudima, osećaj niže vrednosti</td></tr><tr><th scope=\"row\">Impulsivnost (N5)</th><td>Nemogućnost kontrole impulsa i nagona</td></tr><tr><th scope=\"row\">Vulnerabilnost (N6)</th><td>Osetljivost na stres, slab kapacitet prevazilaženja stresa, beznadežnost i panična reakcija u stresnim situacijama</td></tr></tbody></table><h3>Ekstraverzija (E)</h3><p>Ekstraverzija se pre svega odnosi na društvenost. Osobe sa visokom ekstraverzijom vole velike skupove ljudi, pričljive su, samopouzdane, aktivne, vole uzbuđenja, vesele su, optimistične i pune energije. Introvertne osobe su rezervisane, zatvorene, nezavisnije i umerenije.</p><table class=\"slozena\"><caption>Tabela 2. Crte ličnosti ekstraverzije</caption><thead><tr><th scope=\"col\">Crta</th><th scope=\"col\">Osnovni sadržaj</th></tr></thead><tbody><tr><th scope=\"row\">Toplina (E1)</th><td>Emocionalnost, prijateljska nastrojenost, lako stvaranje emocionalnih veza i naklonost prema drugim ljudima</td></tr><tr><th scope=\"row\">Druželjubivost (E2)</th><td>Druželjubivost</td></tr><tr><th scope=\"row\">Asertivnost (E3)</th><td>Dominacija, snaga, socijalni uspon</td></tr><tr><th scope=\"row\">Aktivitet (E4)</th><td>Brz tempo, snažni, energetski nabijeni pokreti, nastojanje da se stalno nešto radi</td></tr><tr><th scope=\"row\">Potraga za uzbuđenjima (E5)</th><td>Žudnja za uzbuđenjima i stimulacijom</td></tr><tr><th scope=\"row\">Pozitivne emocije (E6)</th><td>Nastojanje da se iskuse pozitivne emocije kao što su radost, ljubav i uzbuđenje</td></tr></tbody></table><h3>Otvorenost (O)</h3><p>Otvorenost podrazumeva estetsku osetljivost, intelektualnu radoznalost, potrebu za promenom i nezavisnost mišljenja. Ovakve osobe su otvorenog duha, radoznale, sklone eksperimentisanju i novim idejama. Osobe sa niskom otvorenošću su konvencionalnog ponašanja, sklone konzervativnim stavovima i radije biraju poznato nego novo. Iako je ova dimenzija povezana sa obrazovanjem, ona nije mera inteligencije.</p><table class=\"slozena\"><caption>Tabela 3. Crte ličnosti otvorenosti</caption><thead><tr><th scope=\"col\">Crta</th><th scope=\"col\">Osnovni sadržaj</th></tr></thead><tbody><tr><th scope=\"row\">Fantazija (O1)</th><td>Živa imaginacija, česta dnevna sanjarenja</td></tr><tr><th scope=\"row\">Estetika (O2)</th><td>Jaka naklonost ili oduševljenje za umetnost i lepo</td></tr><tr><th scope=\"row\">Osećanja (O3)</th><td>Vrednovanje emocija kao važnog aspekta života, dublje proživljavanje sopstvenog iskustva</td></tr><tr><th scope=\"row\">Akcija (O4)</th><td>Želja da se probaju različite aktivnosti, vide nova mesta, jede neobična hrana</td></tr><tr><th scope=\"row\">Ideje (O5)</th><td>Intelektualna radoznalost, otvorenost uma, želja da se razmotre nove ideje</td></tr><tr><th scope=\"row\">Vrednosti (O6)</th><td>Spremnost da se preispitaju socijalne, političke i religiozne vrednosti</td></tr></tbody></table><h3>Saradljivost (A)</h3><p>Saradljivost je dimenzija međuljudskih odnosa. Uključuje poverenje, altruizam, saosećajnost i potrebu da se pomogne drugima, nasuprot cinizmu, sebičnosti i sumnjičavosti.</p><table class=\"slozena\"><caption>Tabela 4. Crte ličnosti saradljivosti</caption><thead><tr><th scope=\"col\">Crta</th><th scope=\"col\">Osnovni sadržaj</th></tr></thead><tbody><tr><th scope=\"row\">Poverenje (A1)</th><td>Verovanje da su drugi ljudi pošteni i dobronamerni</td></tr><tr><th scope=\"row\">Iskrenost (A2)</th><td>Iskrenost, poštenje, čestitost</td></tr><tr><th scope=\"row\">Altruizam (A3)</th><td>Aktivna briga za dobrobit drugih, velikodušnost, spremnost da se pomogne</td></tr><tr><th scope=\"row\">Popustljivost (A4)</th><td>Poštovanje drugih, sklonost da se oprosti i zaboravi, blagost</td></tr><tr><th scope=\"row\">Skromnost (A5)</th><td>Skromnost, povučenost</td></tr><tr><th scope=\"row\">Blaga narav (A6)</th><td>Simpatija i briga za druge</td></tr></tbody></table><h3>Savesnost (C)</h3><p>Savesnost je sposobnost samokontrole u smislu disciplinovane težnje ka ciljevima i pridržavanja sopstvenih principa. Savesne osobe su usmerene ka cilju, tačne i pouzdane, a visoka savesnost povezana je sa profesionalnim i akademskim uspehom. Negativni aspekti su sitničavost i radoholičarsko ponašanje. Osobe sa niskom savesnošću su bezbrižnije u pogledu ciljeva.</p><table class=\"slozena\"><caption>Tabela 5. Crte ličnosti savesnosti</caption><thead><tr><th scope=\"col\">Crta</th><th scope=\"col\">Osnovni sadržaj</th></tr></thead><tbody><tr><th scope=\"row\">Kompetencija (C1)</th><td>Osećaj sopstvene snage, efikasnosti, poverenje u sebe</td></tr><tr><th scope=\"row\">Red (C2)</th><td>Čistoća, urednost, dobra organizovanost</td></tr><tr><th scope=\"row\">Dužnost (C3)</th><td>Ponašanje vođeno osećajem dužnosti, poštovanje etičkih principa</td></tr><tr><th scope=\"row\">Postignuće (C4)</th><td>Razvijen motiv za postignućem, spremnost na naporan rad</td></tr><tr><th scope=\"row\">Samodisciplina (C5)</th><td>Sposobnost da se motiviše sam sebe da se posao završi</td></tr><tr><th scope=\"row\">Promišljenost (C6)</th><td>Sposobnost da se pažljivo promisli pre akcije</td></tr></tbody></table></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Naša iskustva: istraživanje u Institutu za reumatologiju",
+      "nivo": "2",
+      "id": "istrazivanje",
+      "u_sadrzaju": "Naša iskustva: istraživanje u Institutu za reumatologiju"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U Institutu za reumatologiju u Beogradu urađena je petofaktorska analiza ličnosti 105 bolesnika sa primarnim Šegrenovim sindromom, 52 bolesnika sa reumatoidnim artritisom i 54 zdrave osobe. Grupe su bile uporedive po godinama i dužini trajanja bolesti. Svi ispitanici su popunili upitnik za petofaktorsku analizu ličnosti (NEO PI-R) od 240 pitanja, kao i upitnike o depresivnosti i anksioznosti.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Naša iskustva: istraživanje u Institutu za reumatologiju</span></summary><p>Rezultati su pokazali da bolesnici sa Šegrenovim sindromom i reumatoidnim artritisom imaju slične psihološke karakteristike, različite od zdravih osoba, što ukazuje na određen psihološki model osobe podložne razvoju autoimunske bolesti:</p><ul>\n<li>oboleli su imali veći stepen neuroticizma, a manji stepen ekstraverzije i otvorenosti za nova iskustva</li>\n<li>nije bilo značajnih razlika u saradljivosti i savesnosti</li>\n<li>u okviru neuroticizma, crte vezane za gnev, ogorčenost i iritiranost i za tugu, krivicu i bespomoćnost bile su značajno izraženije kod obolelih</li>\n<li>u okviru ekstraverzije, toplina (E1) i druželjubivost (E2) bile su značajno manje izražene kod obolelih</li>\n<li>u okviru otvorenosti, crte O5 (intelektualna radoznalost) i O6 (spremnost da se preispitaju vrednosti) bile su značajno niže kod obolelih</li>\n<li>stepen anksioznosti (napetosti) bio je veći kod obolelih, a stepen depresivnosti sličan u svim grupama</li>\n</ul><p>Dodatna analiza je pokazala da osobe koje ne žive u bračnoj zajednici imaju veći neuroticizam, a da su mlađe životno doba i veće zadovoljstvo porodičnim odnosima povezani sa većom ekstraverzijom i otvorenošću, koja je povezana i sa višim obrazovanjem.</p><p>Poznavanje ovih dimenzija, uz stručnu pomoć psihologa ili psihijatra, može pomoći ovim osobama da prevaziđu probleme u prilagođavanju.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lečenje i uticaj optimizma na ishod",
+      "nivo": "2",
+      "id": "lecenje-optimizam",
+      "u_sadrzaju": "Lečenje i uticaj optimizma na ishod"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U lečenju bolesnika sa psihosomatskim bolestima, pored osnovnog lečenja kod kliničara, dragocena je pomoć psihologa i/ili psihijatra. Stručno lice treba da pomogne pacijentu da poveže psihičko stanje i telesne smetnje, i time pomogne u psihološkom i telesnom oporavku.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Lečenje i uticaj optimizma na ishod</span></summary><p>Uključivanje psihoterapije ponekad izaziva otpor bolesnika. Ljudima je teško da priznaju da su njihove misli i osećanja doprineli razvoju bolesti i ne žele da budu „pacijenti psihologa“, pa često poriču postojanje problema. Lekar koji je postavio dijagnozu treba da ukaže na postojanje psihološke veze sa oboljenjem i da pokrene temu osećanja, raspoloženja, angažovanja porodice i načina samopomoći (sport, meditacija, joga). Ukoliko prepozna potrebu, lekar može preporučiti psihološko savetovanje ili razgovor sa psihijatrom. Tako bolesnik dobija priliku da promeni neka svoja uverenja i životni stil i da se osnaži za borbu sa bolešću.</p><p>Stres ne možemo da izbegnemo, ali možemo da biramo kako se sa njim suočavamo. Suština je pokazati emocije na društveno prihvatljiv način, a negativne emocije prazniti vežbanjem, sportom, hobijima, jogom i drugim aktivnostima.</p><p>Lečenje se sastoji od lekova i različitih psihoterapijskih tehnika. Napredak tehnologije doveo je do „otuđenja“ lekara od pacijenta, pa se često čuje da lekari leče bolest, a ne bolesnika. Zato lekari koji se bave psihosomatskim bolestima insistiraju na holističkom pristupu: sagledavanju čoveka kao jedinstva duše i tela.</p><p>U akutnoj fazi bolesti, zbog osećaja bespomoćnosti, lečenje je prepušteno lekovima i klasičnim medicinskim metodama. U hroničnoj fazi važnije je psihoterapijsko lečenje, koje treba da sprovodi dobro edukovani psihoterapeut, uz blage antidepresive kada su potrebni. Istraživanja pokazuju da psihoterapija dodata lekovima ima snažan sinergistički efekat, uključujući i bolesnike sa reumatskim oboljenjima.</p><p>Sigurno je da se ne treba prepustiti bolesti, već treba raditi na sebi i negovati pozitivan, optimističan stav prema ishodu lečenja i budućem životu. Davno je rečeno da je optimizam najbolji lek. Smatra se da loše psihičko stanje za oko 30% usporava lečenje i doprinosi nastanku komplikacija. Često se dešava da se pacijentima koji uzimaju terapiju bez poboljšanja opšte stanje znatno poboljša tek posle psihološke terapije. U ishodu lečenja značajnu ulogu ima i volja.</p><p>Terapija lekovima koju preporučuje konvencionalna medicina obavezna je za dobar ishod lečenja hroničnih bolesti. Ne možemo promeniti svet, ali možemo promeniti sopstveni pristup stvarnosti i nadati se boljem sutra: sačuvati veru i prisebnost, učiniti sve što zavisi od nas i verovati u konačnu pobedu. Čovek treba da prihvati bolest kao mogućnost i izazov da promeni sebe, da postane bolji i jači.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Upitnik: koliko ste pod stresom?",
+      "nivo": "2",
+      "id": "upitnik-stres",
+      "u_sadrzaju": "Upitnik: koliko ste pod stresom?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Primer jednog od mnogobrojnih upitnika za merenje stresa. Na svako pitanje odgovorite sa DA ili NE. Da li vi često:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Upitnik: koliko ste pod stresom?</span></summary><ol>\n<li>pokušavate da uradite sve sami?</li>\n<li>postavljate sebi nerealne zadatke ili ciljeve?</li>\n<li>lako gubite kontrolu nad sobom?</li>\n<li>propustite da se nasmejete kada se većina smeje?</li>\n<li>zapostavljate svoju ishranu?</li>\n<li>reagujete neočekivano grubo?</li>\n<li>kažete „vrlo važno“ za većinu stvari?</li>\n<li>gledate da drugi nešto učine?</li>\n<li>imate problema da donesete odluku?</li>\n<li>trpite kritiku da ste neorganizovani?</li>\n<li>izbegavate ljude sa drugačijim idejama?</li>\n<li>držite sve za sebe?</li>\n<li>zapostavljate vežbe i rekreaciju?</li>\n<li>imate vrlo malo onih koji vas podržavaju?</li>\n<li>koristite pilule za smirenje bez znanja lekara?</li>\n<li>ne odmarate se dovoljno?</li>\n<li>previše se nervirate kada morate nekog da čekate?</li>\n<li>ignorišete simptome stresa?</li>\n<li>odlažete mnoge stvari za posle?</li>\n<li>mislite da postoji samo jedan pravi način?</li>\n<li>ne planirate vreme za opuštanje?</li>\n<li>trčite po ceo dan za obavezama?</li>\n<li>često trošite vreme na ćaskanje?</li>\n<li>često se žalite na prošlost?</li>\n<li>nastavljate da radite i kad je gužva i kad je buka?</li>\n</ol><h3>Tumačenje: koliko puta ste odgovorili DA</h3><ul>\n<li><strong>1–6:</strong> Nemate mnogo problema. Ipak, proverite da li bežeći od problema propuštate izazove i šanse za uspeh. Preterano ste opušteni.</li>\n<li><strong>7–13:</strong> Vaš život je pod vašom kontrolom, ali vaš izbor i navike mogu vam stvoriti nepotreban stres.</li>\n<li><strong>14–20:</strong> Na pragu ste opasne zone i vrlo verovatno patite od simptoma stresa. Ojačajte odnose sa ljudima, razmislite o svom opterećenju, opuštajte se svaki dan. Preispitajte svoj život!</li>\n<li><strong>Preko 20:</strong> Upomoć! Morate odmah stati. Preispitajte se, promenite pristup životu, obratite pažnju na vežbe, ishranu i opuštanje. Potražite savet lekara koji hoće i ume da vas sasluša. Zaslužujete zdraviji i srećniji život.</li>\n</ul></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta možemo uraditi ako smo pod stresom?",
+      "nivo": "2",
+      "id": "sta-uraditi",
+      "u_sadrzaju": "Šta možemo uraditi ako smo pod stresom?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Možemo uraditi mnogo. Važno je da realno pristupimo životu i napravimo listu prioriteta.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Šta možemo uraditi ako smo pod stresom?</span></summary><ul>\n<li><strong>Posvetimo se sebi.</strong> Nakon radnih obaveza nađimo vremena za odmor, opuštanje i rekreaciju, za svoje misli, emocije i duhovnost. Vežbajmo najmanje tri puta nedeljno po pola sata. Jedimo male obroke zdrave hrane i pijmo dosta tečnosti. Dobra muzika je odličan način opuštanja.</li>\n<li><strong>Vreme za važnu osobu:</strong> bračnog druga, partnera, prijatelja. Kvalitet odnosa je važniji od količine vremena. Zdrav odnos se gradi dugo i zasniva se na poverenju, razumevanju, poštovanju i ljubavi.</li>\n<li><strong>Vreme za porodicu.</strong> Razgovor uz kafu, zajednički obrok, razmena osećanja i iskustava, planova, uspeha, padova, nada i strahova. Podela radosti i tuge jača vezu među članovima porodice i daje smisao zajedničkom životu.</li>\n<li><strong>Planiranje budućnosti.</strong> Planirajmo naredni dan, nedelju i mesec za sebe i porodicu: aktivnosti, rad, učenje, vikende i godišnje odmore.</li>\n<li><strong>Društvene aktivnosti.</strong> Aktivnosti u raznim organizacijama važne su i za pojedinca i za zajednicu. U ophođenju prema drugima ponašajte se onako kako biste voleli da se oni ophode prema vama.</li>\n</ul><p>Literatura (13 izvora, između ostalih Dreher 2004, Alexander 1950, McCrae i Costa 1999, Knežević i sar. 2004) navedena je u originalnom PDF-u. Kontakti udruženja iz brošure su zastareli; ažurne kontakte naći ćete na stranici <a href=\"kontakt.html\">Kontakt</a>, a članarinu na stranici <a href=\"clanstvo.html\">Članstvo</a>.</p></details>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Brošura-ANALIZA-LIČNOSTI-I-UTICAJ-OPTIMIZMA.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa ilustracijama i literaturom.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"podrska-psiholoski-kutak.html\">Psihološki kutak</a></p>\n<p><a href=\"vodic-moji-koraci.html\">Moji koraci za uživanje u životu</a></p>\n<p><a href=\"vodic-komunikacija.html\">Komunikacija lekar – bolesnik</a></p>"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "naslov": "Radna sposobnost obolelih od hroničnih zapaljenskih reumatskih bolesti",
+  "meni": "podrska",
+  "opis": "Predavanje prim. dr Mirjane Lapčević (Kongres UReS/ORS, Niš 2019) o ranoj dijagnozi, lečenju, zapošljavanju obolelih i biološkoj terapiji.",
+  "uvod": "Tekst prema predavanju prim. dr Mirjane Lapčević, predsednice ORS-a, na Kongresu UReS/ORS u Nišu 22. 9. 2019, prilagođen za čitanje na sajtu.",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html#posao"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Autorka: prim. dr Mirjana Lapčević, predsednica ORS-a. Ovo je tekst predavanja prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slajdovima: <a href=\"{{ORS-FAJL:files/Radna-sposobnost-obolelih-od-hroničnih-zapaljenskih-reumatskih-bolesti.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "„Ne odlaži, uoči rano“",
+      "nivo": "2",
+      "id": "ne-odlazi-uoci-rano",
+      "u_sadrzaju": "„Ne odlaži, uoči rano“"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Projekat „Ne odlaži, uoči rano“ kroz 20 programa kontinuirane medicinske edukacije (KME) edukovao je izabrane lekare u 14 gradova u Srbiji o značaju rane dijagnoze hroničnih artritisa. Projekat je bio pobednički poster na EULAR PARE konferenciji u Pragu.</p><ul>\n<li>Na X kongresu lekara opšte/porodične medicine 28. 9. 2019. na Zlatiboru jedna od tri glavne teme bila je „Prednosti rane dijagnoze hroničnih artritisa“.</li>\n<li>Na edukaciji izabranih lekara treba stalno raditi.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vodič za RA i preporuke EULAR-a",
+      "nivo": "2",
+      "id": "vodic-eular",
+      "u_sadrzaju": "Vodič za RA i preporuke EULAR-a"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U cilju postavljanja rane dijagnoze i savremenog lečenja obolelih od reumatoidnog artritisa (RA):</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Vodič za RA i preporuke EULAR-a</span></summary><ul>\n<li>Izabrani lekari, koristeći Vodič za RA iz 2013. godine, treba da prepoznaju simptome hroničnih artritisa i upute pacijenta odmah reumatologu, uputom bez termina.</li>\n<li>Reumatolozi tako upućene pacijente primaju istog dana u klinikama za rani artritis, prema dogovoru sa Udruženjem reumatologa Srbije (UReS).</li>\n<li>Reumatolozi po postavljanju dijagnoze preduzimaju lečenje prema preporukama EULAR-a.</li>\n<li>Pacijenti treba da se pridržavaju vodiča za pacijente (T2T, AGORA, vodiči ORS-a) i da daju lični doprinos uspešnosti lečenja.</li>\n</ul></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Dinamika lečenja",
+      "nivo": "2",
+      "id": "dinamika-lecenja",
+      "u_sadrzaju": "Dinamika lečenja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Što pre postaviti dijagnozu.</li>\n<li>Što pre započeti terapiju lekovima koji modifikuju tok bolesti (LMTB). Metotreksat (MTX) je zlatni standard.</li>\n<li>Što pre, ako je potrebno, uvesti drugi, a ako je potrebno i moguće i treći LMTB.</li>\n<li>Edukovati pacijenta da bude partner u lečenju.</li>\n</ul><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Dinamika lečenja</span></summary><p>Ako posle šest meseci primene LMTB nije postignut odgovarajući klinički odgovor, tj. nije postignuta remisija ili bar poboljšanje DAS28 skora za najmanje 1,2, ili postoje elementi nepodnošljivosti LMTB, reumatolog pripremljenog pacijenta upućuje na konzilijum za biološku terapiju.</p><p>Potrebno je objasniti bolesniku da aktivnim učešćem u lečenju pomaže doktoru da ga uspešno leči.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Svako treba da uradi svoj deo posla",
+      "nivo": "2",
+      "id": "svako-svoj-deo",
+      "u_sadrzaju": "Svako treba da uradi svoj deo posla"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Izabrani lekar prepozna hronični artritis i odmah uputi pacijenta reumatologu.</li>\n<li>Reumatolog što pre postavi dijagnozu.</li>\n<li>Reumatolog započne lečenje prema preporukama EULAR-a.</li>\n<li>Pacijent aktivno učestvuje u svom lečenju.</li>\n</ul><p>Najveći procenat obolelih će zajedno sa reumatologom staviti bolest pod kontrolu i ući u remisiju. Na taj način će se sprečiti invalidnost i očuvati radna sposobnost obolelih i kvalitet života u vezi sa zdravljem.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "„Ne odlaži, vreme je za rad“: šta kažu oboleli",
+      "nivo": "2",
+      "id": "anketa-oboleli",
+      "u_sadrzaju": "„Ne odlaži, vreme je za rad“: šta kažu oboleli"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U anketi je učestvovalo 136 obolelih od hroničnih artritisa:</p><ul>\n<li>četvrtina anketiranih je nezaposlena, a kao razlog polovina njih navodi slabiji učinak od osoba bez invaliditeta</li>\n<li>87% zaposlenih bi prihvatilo prekvalifikaciju</li>\n<li>trećina izjavljuje da poslodavci ne poznaju njihovu bolest i njenu prognozu</li>\n<li>isto toliko njih kaže da poslodavci nisu fleksibilni po pitanju njihovih potreba</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "„Ne odlaži, vreme je za rad“: šta kažu poslodavci",
+      "nivo": "2",
+      "id": "anketa-poslodavci",
+      "u_sadrzaju": "„Ne odlaži, vreme je za rad“: šta kažu poslodavci"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Od 75 anketiranih poslodavaca:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: „Ne odlaži, vreme je za rad“: šta kažu poslodavci</span></summary><ul>\n<li>88% tvrdi da bi zaposlili osobu za koju znaju da boluje od reumatske bolesti</li>\n<li>60% je upoznato sa merama države u oblasti podsticaja zapošljavanja osoba sa invaliditetom</li>\n<li>68% nije koristilo beneficije za zapošljavanje osoba sa invaliditetom</li>\n<li>89% smatra da osobe sa invaliditetom podjednako mogu da doprinesu ostvarenju poslovnih rezultata</li>\n<li>96% bi omogućilo prekvalifikaciju obolelog za rad na drugom radnom mestu</li>\n</ul></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta treba uraditi",
+      "nivo": "2",
+      "id": "sta-uraditi",
+      "u_sadrzaju": "Šta treba uraditi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Ohrabriti obolele od RA i poslodavce: postoji zajednički interes za zapošljavanje obolelih.</li>\n<li>Uputiti obolele od hroničnih artritisa u Nacionalnu službu za zapošljavanje da dobiju procenu invaliditeta.</li>\n<li>Ohrabriti ih da rade.</li>\n<li>Preporučiti im banjsko lečenje i rehabilitaciju.</li>\n<li>Uputiti ih što pre na ortopedsko-hirurške intervencije kada su potrebne.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Biološka terapija: podaci RFZO-a",
+      "nivo": "2",
+      "id": "rfzo",
+      "u_sadrzaju": "Biološka terapija: podaci RFZO-a"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Prema izveštaju RFZO-a, biološkom terapijom lečeno je 2018. godine 1.478 pacijenata (od toga 828 sa RA), a 2019. godine 1.775 pacijenata (985 sa RA).</p><p>Budžet je zajednički, a odnos uloženog i dobijenog najpovoljniji je kod hroničnih artritisa.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Multicentrična studija o biološkoj terapiji i radnoj produktivnosti",
+      "nivo": "2",
+      "id": "studija",
+      "u_sadrzaju": "Multicentrična studija o biološkoj terapiji i radnoj produktivnosti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>„Multicentrična studija ispitivanja uticaja biološke terapije na radnu produktivnost i kvalitet života obolelih od reumatoidnog artritisa“: anketiranje pacijenata obavljeno je u julu i avgustu 2019. godine.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Multicentrična studija o biološkoj terapiji i radnoj produktivnosti</span></summary><table class=\"uska\"><caption>Broj anketiranih pacijenata po centrima</caption><thead><tr><th scope=\"col\">Centar</th><th scope=\"col\">Na biološkoj terapiji</th><th scope=\"col\">Na konvencionalnim lekovima</th></tr></thead><tbody><tr><th scope=\"row\">Beograd</th><td>369</td><td>85</td></tr><tr><th scope=\"row\">Klinički centar Vojvodine</th><td>29</td><td>20</td></tr><tr><th scope=\"row\">Specijalna bolnica za reumatske bolesti Novi Sad (Jodna Banja)</th><td>0 (207)</td><td>0</td></tr><tr><th scope=\"row\">Kragujevac</th><td>25</td><td>18</td></tr><tr><th scope=\"row\">Niš</th><td>105</td><td>30</td></tr><tr><th scope=\"row\">Ukupno</th><td>528</td><td>153</td></tr></tbody></table><p>Ukupno je anketirano 528 od 985 pacijenata sa RA na biološkoj terapiji, od kojih je 457 (54%) odgovorilo: svaki drugi oboleli od RA na biološkoj terapiji.</p><p>Od 90 pacijenata na biološkoj terapiji rituksimabom (MabThera) u Institutu za reumatologiju Beograd, anketirano je 59 (66%). Ostali nisu anketirani jer pošta nije vraćena (14), zbog bolesti ili smrti (3), očekivane promene terapije (1), odbijanja (2), nepostojećeg telefona ili adrese (6), pogrešne adrese (1), odsustva iz Srbije (3) ili rada u inostranstvu (1).</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "ORS i helperi",
+      "nivo": "2",
+      "id": "helperi",
+      "u_sadrzaju": "ORS i helperi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Potrebno je da reumatolozi, fizijatri, medicinske sestre i tehničari, fizioterapeuti i radni terapeuti edukuju pacijente.</li>\n<li>Potrebno je da svi upućuju pacijente na ORS.</li>\n<li>Edukovan pacijent je partner u lečenju i preuzima odgovornost.</li>\n</ul><p>HELPER (pomoćnik pacijentu) je edukovani aktivista ORS-a. U vreme predavanja helperi su radili u Institutu za reumatologiju Beograd, u Kliničkom centru Vojvodine i Jodnoj Banji, u Kliničkom centru Kragujevac i u Institutu Niška Banja. Današnji raspored helpera je na stranici <a href=\"podrska-helperi.html\">Helperi</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zaključak",
+      "nivo": "2",
+      "id": "zakljucak",
+      "u_sadrzaju": "Zaključak"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Svi zajedno moramo raditi na tome da se što veći procenat obolelih od hroničnih artritisa leči biološkom terapijom, i da se što više obolelih od reumatskih bolesti učlani u ORS, jer je to korisno za njih, a pomoć je i za lekare.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Predavanje u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Radna-sposobnost-obolelih-od-hroničnih-zapaljenskih-reumatskih-bolesti.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Originalni slajdovi.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"posao-prirucnik.html\">Za one koji rade kada im je otkrivena bolest</a></p>\n<p><a href=\"posao-povratak.html\">Povratak na posao posle rehabilitacije</a></p>\n<p><a href=\"posao-mladi.html\">Za mlade koji prvi put traže posao</a></p>\n<p><a href=\"vodic-t2t.html\">Lečenje do cilja (T2T)</a></p>"
+    }
+  ]
+}

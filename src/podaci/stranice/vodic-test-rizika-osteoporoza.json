@@ -1,0 +1,133 @@
+{
+  "naslov": "Jednominutni test rizika za osteoporozu",
+  "meni": "bolesti",
+  "opis": "IOF test od 19 pitanja o porodičnoj istoriji, ličnim činiocima i načinu života, sa tumačenjem odgovora i računanjem indeksa telesne mase.",
+  "uvod": "Novi jednominutni test Međunarodne fondacije za osteoporozu (IOF): 19 lakih pitanja koja će Vam pomoći da razumete u kakvom su stanju Vaše kosti.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Test je pripremila Međunarodna fondacija za osteoporozu (IOF). Ovo je tekst testa prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"{{ORS-FAJL:files/1.minute.risk_.test-SRP.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se popunjava test",
+      "nivo": "2",
+      "id": "kako",
+      "u_sadrzaju": "Kako se popunjava test"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Na svako pitanje odgovorite sa „da“ ili „ne“. Pitanja 11–13 su samo za žene, a pitanje 14 samo za muškarce. Na kraju pročitajte tumačenje odgovora.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta ne možete da promenite: porodična anamneza",
+      "nivo": "2",
+      "id": "porodica",
+      "u_sadrzaju": "Šta ne možete da promenite: porodična anamneza"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ol>\n<li>Da li je bilo ko od Vaših roditelja imao dijagnozu osteoporoze ili je slomio kost nakon manje povrede (pad sa svoje ili niže visine)?</li>\n<li>Da li je bilo ko od Vaših roditelja imao „grbu“?</li>\n</ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vaši lični činioci",
+      "nivo": "2",
+      "id": "licni-cinioci",
+      "u_sadrzaju": "Vaši lični činioci"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ovo su standardni faktori rizika sa kojima se svako od nas rađa ili na koje ne može da utiče. Ipak, ne možemo ih ignorisati. Neophodno je da prepoznamo ove faktore rizika i da preduzmemo mere koje će smanjiti gubitak koštanih minerala.</p><ol start=\"3\">\n<li>Da li imate 40 ili više godina?</li>\n<li>Da li ste ikada u odraslom dobu slomili kost nakon manjeg pada?</li>\n<li>Da li često padate (više od jednom u prethodnih godinu dana) i da li imate strah od pada zbog toga što ste fragilni?</li>\n<li>Da li se Vaša visina smanjila za više od 3 cm nakon 40. godine života?</li>\n<li>Da li ste mršavi (da li je Vaš indeks telesne mase, BMI, manji od 19 kg/m²)? Vidi „Kako da izračunate Vaš BMI“.</li>\n<li>Da li ste ikad uzimali kortikosteroide (kortizon, prednizon i sl.) u toku 3 ili više uzastopnih meseci? Kortikosteroidi se često propisuju za oboljenja kao što su astma, reumatoidni artritis i neka zapaljenska oboljenja.</li>\n<li>Da li Vam je ikad dijagnostikovan reumatoidni artritis?</li>\n<li>Da li Vam je ikad dijagnostikovan pojačan rad tiroidne ili paratiroidne žlezde?</li>\n</ol><h3>Za žene</h3><ol start=\"11\">\n<li>Za žene starije od 45 godina: da li ste u menopauzi od pre 45. godine života?</li>\n<li>Da li su Vam mesečni ciklusi ikada izostajali duže od 12 meseci (osim zbog trudnoće, menopauze ili histerektomije)?</li>\n<li>Da li su Vam jajnici odstranjeni pre 50. godine života, a da niste uzimali hormonsku supstituciju?</li>\n</ol><h3>Za muškarce</h3><ol start=\"14\">\n<li>Da li ste ikad patili od impotencije, smanjenja libida ili drugih simptoma vezanih za nizak nivo testosterona?</li>\n</ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta možete da promenite: način života",
+      "nivo": "2",
+      "id": "nacin-zivota",
+      "u_sadrzaju": "Šta možete da promenite: način života"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ol start=\"15\">\n<li>Da li redovno pijete alkohol u većoj količini (više od 2 jedinice dnevno)? Vidi „Kako da izračunate unos alkohola“.</li>\n<li>Da li ste ikada pušili cigarete?</li>\n<li>Da li se manje od 30 minuta dnevno bavite fizičkom aktivnošću (rad u bašti, hodanje, trčanje i sl.)?</li>\n<li>Da li izbegavate mlečne proizvode (zbog alergije ili drugog razloga) i ne uzimate nadoknadu kalcijuma?</li>\n<li>Da li manje od 10 minuta dnevno provodite napolju (delimično izloženi suncu) i ne uzimate nadoknadu vitamina D?</li>\n</ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Tumačenje odgovora",
+      "nivo": "2",
+      "id": "tumacenje",
+      "u_sadrzaju": "Tumačenje odgovora"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ako ste odgovorili „da“ na bilo koje od ovih pitanja, to ne znači da imate osteoporozu. Pozitivni odgovori prosto znače da imate klinički dokazane faktore rizika koji mogu da dovedu do osteoporoze i preloma.</p><p>Molimo Vas da pokažete ovaj test rizika Vašem lekaru, koji može da Vas ohrabri da uradite pregled koštane mineralne gustine i da Vas posavetuje da li Vam je i koja terapija potrebna.</p><p>Čak i ako nemate faktore rizika ili ih imate malo, treba da porazgovarate o zdravlju Vaših kostiju sa lekarom koji će pratiti Vaš rizik u budućnosti. Takođe, trebalo bi da razgovarate o osteoporozi sa Vašim ukućanima i prijateljima i da ih ohrabrite da popune ovaj test.</p><p>Na adresi www.iofbonehealth.org možete dobiti više informacija, izračunati Vaš BMI i naći kontakt nacionalnog udruženja za osteoporozu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako da izračunate Vaš indeks telesne mase (BMI)",
+      "nivo": "2",
+      "id": "bmi",
+      "u_sadrzaju": "Kako da izračunate Vaš indeks telesne mase (BMI)"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Indeks telesne mase (Body Mass Index, BMI) zasniva se na visini i težini i odnosi se i na muškarce i na žene. Računa se tako što se težina u kilogramima podeli kvadratom visine u metrima: BMI = težina (kg) / visina (m)².</p><table class=\"uska\"><caption>Kategorije indeksa telesne mase</caption><thead><tr><th scope=\"col\">Kategorija</th><th scope=\"col\">BMI (kg/m²)</th></tr></thead><tbody><tr><td>Mršavost</td><td>ispod 18,5</td></tr><tr><td>Normalna težina</td><td>18,5–24,9</td></tr><tr><td>Prekomerna težina</td><td>25–29,9</td></tr><tr><td>Gojaznost</td><td>30 i više</td></tr></tbody></table><p>Primer: osoba od 65 kg i 1,70 m ima BMI 65 / (1,70 × 1,70) = 22,5, što je normalna težina.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako da izračunate unos alkohola",
+      "nivo": "2",
+      "id": "alkohol",
+      "u_sadrzaju": "Kako da izračunate unos alkohola"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Jedinica alkohola je ekvivalentna 10 ml (približno 8 grama) čistog etanola, aktivnog sastojka alkoholnih pića. Prekomerni unos alkohola povećava rizik od osteoporoze i preloma.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Kako da izračunate unos alkohola</span></summary><table class=\"uska\"><caption>Okvirni vodič: jedinice alkohola po čaši pića</caption><thead><tr><th scope=\"col\">Piće</th><th scope=\"col\">Količina</th><th scope=\"col\">Jedinica</th></tr></thead><tbody><tr><td>Pivo (4% alkohola)</td><td>250 ml</td><td>1</td></tr><tr><td>Vino (12,5% alkohola)</td><td>80 ml</td><td>1</td></tr><tr><td>Žestoka pića (40% alkohola)</td><td>25 ml</td><td>1</td></tr></tbody></table><p>Standardne čaše i sadržaj alkohola u pićima variraju od zemlje do zemlje, pa su zapremine i procenti okvirni.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je osteoporoza?",
+      "nivo": "2",
+      "id": "sta-je",
+      "u_sadrzaju": "Šta je osteoporoza?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Osteoporoza je oboljenje u kome su gustina i kvalitet kosti smanjeni, što dovodi do slabljenja skeleta i povećava rizik od preloma, posebno kičme, ručja, kuka, karlice i ramena. Osteoporoza i prelomi povezani sa njom su važan uzrok obolevanja i smrtnosti.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Šta je osteoporoza?</span></summary><h3>Neki važni podaci</h3><ul>\n<li>Osteoporoza, tiha epidemija, globalni je problem.</li>\n<li>Oko 1,6 miliona preloma kuka dešava se svake godine širom sveta. Do 2050. godine taj broj može dostići između 4,5 i 6,3 miliona.</li>\n<li>Kod žena posle 45. godine života osteoporoza uzrokuje više dana provedenih u bolnici nego bilo koje drugo oboljenje, uključujući dijabetes i infarkt miokarda.</li>\n<li>Procenjuje se da se klinički prepozna samo jedan od tri preloma pršljena.</li>\n<li>Žene koje zadobiju prelom pršljena su pod velikim rizikom da zadobiju još jedan prelom u toku naredne godine.</li>\n<li>Osteoporoza će pogoditi jednu od tri žene i jednog od pet muškaraca širom sveta.</li>\n</ul><p>Izvori podataka navedeni su u originalnom PDF-u (Gullberg i sar. 1997; Cooper i sar. 1992; Kanis i sar. 1997; Lindsay i sar. 2001).</p></details>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Test u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/1.minute.risk_.test-SRP.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original za štampu, sa poljima za zaokruživanje.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-osteoporoza.html\">Vodič o osteoporozi</a></p>\n<p><a href=\"bolest-osteoporoza.html\">Osteoporoza</a></p>\n<p><a href=\"vodic-vitamin-d.html\">Vitamin D i osteoporoza</a></p>\n<p><a href=\"vodic-kalcijum.html\">Kalcijum u hrani</a></p>"
+    }
+  ]
+}
