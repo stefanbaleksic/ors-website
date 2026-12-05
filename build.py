@@ -51,7 +51,7 @@ OBRASCI_URL = "https://ors-cms.stefanbaleksic.com/api/plugins/ors-obrasci/prijav
 # Prazno = bez Turnstile-a (ostaju skriveno polje i provera vremena).
 TURNSTILE_SITEKEY = ""
 # Izveštaji o prekršajima bezbednosne politike (CSP) stižu u CMS (Prijave sa sajta › Bezbednost). Prazno = bez izveštaja.
-CSP_IZVESTAJI_URL = OBRASCI_URL.split("/api/")[0] + "/ors/csp" if OBRASCI_URL else ""
+CSP_IZVESTAJI_URL = OBRASCI_URL.split("/api/")[0] + "/api/ors-csp" if OBRASCI_URL else ""
 # Traka za pristanak se prikazuje kad postoji GA_ID; True je prikazuje i bez njega (za probni sajt).
 PRIKAZI_KOLACICE = True
 

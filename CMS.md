@@ -176,5 +176,5 @@ Actions; ključ se pravi kako piše na vrhu `alati/prevedi.py`). Prevodi se odma
   Turnstile štiti prijavu za članstvo i obrazac „Nešto ne mogu da pročitam“.
 - **„Da li vam je ova stranica pomogla?“** stoji na dnu stranica sa sadržajem (ne na vestima i listama; spisak izuzetaka je
   `BEZ_OCENE` u build.py). Šalje se samo stranica i Da/Ne (i razlog sa spiska), zbir je u CMS-u na stranici **Ocene i bezbednost**.
-- **CSP izveštaji**: pregledači javljaju blokiran sadržaj na `CSP_IZVESTAJI_URL` (CMS, `/ors/csp`); vide se na istoj stranici u CMS-u.
+- **CSP izveštaji**: pregledači javljaju blokiran sadržaj na `CSP_IZVESTAJI_URL` (CMS, `/api/ors-csp`); vide se na istoj stranici u CMS-u.
   Nova spoljna usluga (skripta, slika, okvir) mora da se doda u `csp()` u build.py, inače je pregledač blokira.
