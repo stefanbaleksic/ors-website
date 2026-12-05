@@ -105,3 +105,10 @@ html[data-tema="tamna"] .dugme.dugme-rezeda{ background: var(--brand-color-secon
 }
 
 .dugmad-zaglavlje{ display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* Providno („ghost“) dugme: bez pozadine i okvira, za „Saznajte više →“ ispod teksta. Strelica se pomera na prelaz mišem. */
+.dugme.dugme-providno{ background: transparent; color: var(--brand-color-primary-strong); border-color: transparent; box-shadow: none; padding: 0 12px; margin-left: -12px; min-height: 44px; }
+.dugme.dugme-providno:hover{ background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
+.dugme.dugme-providno span[aria-hidden]{ transition: transform .15s; }
+.dugme.dugme-providno:hover span[aria-hidden]{ transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce){ .dugme.dugme-providno span[aria-hidden]{ transition: none; } }
