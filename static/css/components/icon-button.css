@@ -29,7 +29,8 @@
 }
 
 @media (min-width: 1280px) {
-  .trazi-dugme{ border-color: transparent; }
+  .trazi-dugme{ border-color: transparent; font: var(--font-body-medium); font-weight: var(--font-weight-semibold); }
+  .trazi-dugme svg{ width: 16px; height: 16px; }
 }
 
 .pp-zatvori{ flex: none; font: inherit; font-size: .8rem; font-weight: 600; color: var(--fg-color-muted); background: transparent; border: 1px solid var(--border-color-default); border-radius: 6px; padding: 4px 8px; min-height: 32px; min-width: 44px; cursor: pointer; }
