@@ -782,6 +782,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 {telo}
 {medicinska_napomena(ime_fajla)}{pomogla_html(ime_fajla, meta)}</main>
 <footer class="podnozje"><div class="wrap">
+  {BILTEN_PODNOZJE}
   <div class="kolone">
     <div>
       {logo(root)}
@@ -3032,6 +3033,52 @@ def stranica_clanka(a, arhiva, i):
     return meta, telo
 
 
+# ---------------------------------------------------------------- Pregled pre čuvanja (CMS)
+# Dve stranice samo za CMS (noindex, samo latinica): isti raspored kao prava vest i lista događaja,
+# a static/js/cms-pregled.js u njih upisuje ono što urednik upravo kuca, pre čuvanja (poruka iz CMS-a).
+# CMS ih otvara sa probne adrese (grana nacrt), jedine koja sme da se prikaže u okviru u CMS-u (objava.yml).
+CMS_PREGLED_CLANKA = "cms-pregled-clanka.html"
+CMS_PREGLED_DOGADJAJA = "cms-pregled-dogadjaja.html"
+CMS_PREGLED_OZNAKA = "ORSPREGLED"
+
+
+def _cms_pregled_podaci():
+    """Teme, autori i opisi slika za skriptu pregleda (JSON u <script type="application/json">, ne izvršava se)."""
+    autor_iz_liste("")   # učitava AUTORI
+    podaci = {
+        "teme": {k: [v[0], v[2] == "udruzenje"] for k, v in TEME.items()},
+        "autori": {k: {x: a.get(x, "") for x in ("ime", "uloga", "slika", "link")} for k, a in AUTORI.items()},
+        "alt": SLIKE_ALT,
+        "meseci": MESECI_GEN,
+        "meseci_kratko": MESECI_KRATKO,
+    }
+    return ('<script type="application/json" id="cms-pregled-podaci">%s</script>'
+            % json.dumps(podaci, ensure_ascii=False).replace("</", "<\\/"))
+
+
+def stranice_cms_pregleda(arhiva, ctx):
+    o = CMS_PREGLED_OZNAKA
+    lazni = {"id": 0, "naslov": o + "NASLOV", "datum": date.today().isoformat(), "teme": ["vesti"],
+             "html": "<p>%sTELO</p>" % o, "izvod": "", "ukratko": o + "UKRATKO"}
+    sacuvano = dict(LD_STRANE)
+    meta, telo = stranica_clanka(lazni, [lazni] + arhiva, 0)
+    LD_STRANE.clear()
+    LD_STRANE.update(sacuvano)
+    import hashlib
+    with open(os.path.join(STATIC, "js", "cms-pregled.js"), "rb") as f:
+        v = hashlib.sha1(f.read()).hexdigest()[:10]   # /static/js/* se kešira godinu dana
+    skripta = '<script src="{{ROOT}}static/js/cms-pregled.js?v=%s" defer></script>' % v
+    traka = ('<div class="cms-pregled-traka" role="note"><div class="wrap">Pregled iz CMS-a: ovako će izgledati posle čuvanja. '
+             'Stranica još nije na sajtu.</div></div>')
+    meta = dict(meta, noindex=True, seo_naslov=None, og_slika=None, mrvice=[("Događaji i vesti", "dogadjaji.html"), ("Arhiva vesti", "arhiva.html")])
+    out = [(CMS_PREGLED_CLANKA, meta, traka + telo + _cms_pregled_podaci() + skripta)]
+    telo_d = ('<div class="wrap sadrzaj-raspored"><div><h2>Kalendar</h2><div data-cms-dogadjaji>{{DOGADJAJI:SVE}}</div></div></div>')
+    meta_d = {"naslov": "Događaji i vesti", "meni": "dogadjaji", "noindex": True, "opis": "Pregled događaja iz CMS-a.",
+              "uvod": "Redovne aktivnosti, najavljeni skupovi i dani svesti koje obeležavamo svake godine."}
+    out.append((CMS_PREGLED_DOGADJAJA, meta_d, traka + zameni_oznake(telo_d, ctx) + _cms_pregled_podaci() + skripta))
+    return out
+
+
 def stranica_godine(g, clanci):
     """Kompaktni način (za prototip): svi tekstovi godine kao kartice, ceo tekst se otvara u kartici."""
     delovi = []
@@ -3287,6 +3334,31 @@ PRIJAVA_PROBLEMA = """<dialog class="prijava-prozor" id="prijava-prozor" aria-la
 
 
 # Bezbednosna zaglavlja (Cloudflare Pages/Workers čitaju _headers; za Apache vidi bezbednost_htaccess)
+def bilten_forma(pref, naslov_nivo=None):
+    """Prijava na mesečni bilten (e-pošta + dugme). Šalje je site.js u CMS (ors-bilten, dvostruka potvrda mejlom);
+    bez JavaScript-a ili bez OBRASCI_URL obrazac priprema mejl udruženju. pref razlikuje više obrazaca na istoj stranici."""
+    return ('<form class="bilten-prijava" data-bilten action="mailto:udruzenje@ors.rs?subject=Prijava%20na%20bilten" method="post" enctype="text/plain" novalidate>'
+            '<label class="bilten-oznaka" for="{p}-eposta">Vaša e-pošta</label>'
+            '<div class="bilten-red"><input class="polje" id="{p}-eposta" name="eposta" type="email" autocomplete="email" inputmode="email" spellcheck="false" required aria-describedby="{p}-opis {p}-greska">'
+            '<button type="submit" class="dugme dugme-roze">Prijavite se</button></div>'
+            '<p class="greska" id="{p}-greska" hidden>Upišite ispravnu adresu e-pošte, na primer ime@primer.rs.</p>'
+            '<p class="bilten-opis" id="{p}-opis">Jednom mesečno, bez reklama. Poslaćemo vam mejl za potvrdu, a odjava je jednim klikom u svakom biltenu. <a href="privatnost.html#bilten">Kako čuvamo adresu</a></p>'
+            '<div class="bilten-zamka" aria-hidden="true"><label for="{p}-web">Ne popunjavajte</label><input id="{p}-web" name="_web" tabindex="-1" autocomplete="off"></div>'
+            '<div class="turnstile-mesto" data-turnstile-mesto></div>'
+            '<div class="bilten-status" role="status" tabindex="-1" hidden></div>'
+            '<p hidden data-bilten-poruka="poslato"><strong>Proverite e-poštu.</strong> Poslali smo vam link za potvrdu. Bilten počinje da stiže tek kada kliknete na njega. Ako mejl ne stigne za nekoliko minuta, pogledajte i folder za neželjenu poštu.</p>'
+            '<p hidden data-bilten-poruka="greska"><strong>Prijava nije uspela.</strong> Pokušajte ponovo za nekoliko minuta ili nam pišite na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>.</p>'
+            '<p hidden data-bilten-poruka="mejl">Trebalo bi da se otvori program za e-poštu sa porukom za prijavu. Ako se ne otvori, pišite na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>.</p>'
+            '</form>').replace("{p}", pref)
+
+
+BILTEN_PODNOZJE = """<section class="podnozje-bilten" aria-labelledby="bilten-podnozje-naslov">
+    <div class="podnozje-bilten-tekst"><h2 id="bilten-podnozje-naslov">Mesečni bilten ORS-a</h2>
+      <p>Vesti, događaji i novi materijali sa sajta, jednom mesečno na vašu e-poštu.</p></div>
+    %s
+  </section>""" % bilten_forma("bp")
+
+
 def csp():
     """Content-Security-Policy: svaki spoljni izvor je naveden po imenu (bez džokera *.workers.dev ili celog https:).
     Spoljne skripte (Cloudflare analitika, Google Analytics posle pristanka, Turnstile) menjaju se bez najave na istoj
@@ -3444,6 +3516,8 @@ def stranica_biltena(arhiva, broj_meseci=12):
             meseci.append((k, []))
         meseci[-1][1].append(a)
     _par("Pratite preko RSS-a", "Follow via RSS")
+    _par("Bilten na e-poštu", "Newsletter by email")
+    _par("Svakog prvog u mesecu šaljemo pregled svih vesti iz prethodnog meseca.", "On the first of every month we send a summary of all the news from the previous month (in Serbian).")
     _par("Svi meseci", "All months")
     _par("Mesečni bilten", "Monthly bulletin")
     sadrzaj, telo = [], ""
@@ -3462,7 +3536,8 @@ def stranica_biltena(arhiva, broj_meseci=12):
             telo += ('<li data-vest="%d"><a href="%s">%s</a><time datetime="%s">%s</time><p>%s</p></li>'
                      % (a["id"], VEST_LINK[a["id"]], html.escape(a["naslov"], quote=False), a["datum"], lep_datum(a["datum"]), izvod))
         telo += "</ul></section>"
-    bocno = ('<aside class="bocno sidebar"><div class="okvir"><h2>Na ovoj stranici</h2><ul class="sadrzaj-stranice">%s</ul></div>'
+    bocno = ('<aside class="bocno sidebar"><div class="okvir okvir-bilten"><h2>Bilten na e-poštu</h2><p>Svakog prvog u mesecu šaljemo pregled svih vesti iz prethodnog meseca.</p>' + bilten_forma("bs").replace("%", "%%") + '</div>'
+             '<div class="okvir"><h2>Na ovoj stranici</h2><ul class="sadrzaj-stranice">%s</ul></div>'
              '<div class="okvir"><h2>Pratite preko RSS-a</h2><p>Novi tekstovi stižu sami u vaš čitač vesti (npr. Feedly, Inoreader ili aplikaciju za podkaste i vesti na telefonu).</p>'
              '<a class="dugme dugme-obrub dugme-mali" href="rss.xml">RSS izvor</a></div>'
              '<div class="okvir"><h2>Sve vesti</h2><p><a href="arhiva.html">Arhiva vesti po godinama i temama</a></p></div></aside>') % "".join(sadrzaj)
@@ -3474,9 +3549,9 @@ def stranica_biltena(arhiva, broj_meseci=12):
     _par("Arhiva vesti po godinama i temama", "News archive by year and topic")
     meta = {"naslov": "Mesečni bilten", "meni": "dogadjaji", "mrvice": [("Događaji i vesti", "dogadjaji.html")],
             "opis": "Pregled vesti Udruženja obolelih od reumatskih bolesti Srbije po mesecima, za poslednjih godinu dana. Pratite i preko RSS-a.",
-            "uvod": "Sve što je udruženje objavilo, mesec po mesec. Ako ne stignete da pratite sajt, ovde za par minuta vidite šta je novo."}
+            "uvod": "Sve što je udruženje objavilo, mesec po mesec. Ako ne stignete da pratite sajt, ovde za par minuta vidite šta je novo, a možete i da se prijavite da vam bilten stiže na e-poštu."}
     _par(meta["opis"], "News from the Association of People with Rheumatic Diseases of Serbia, month by month, for the past year. Also available via RSS.")
-    _par(meta["uvod"], "Everything the association has published, month by month. If you can't follow the site regularly, see what's new here in a couple of minutes.")
+    _par(meta["uvod"], "Everything the association has published, month by month. If you can't follow the site regularly, see what's new here in a couple of minutes, or subscribe to receive the newsletter by email.")
     return meta, '<div class="wrap sadrzaj-raspored"><div class="tekst bilten">%s</div>%s</div>' % (telo, bocno)
 
 
@@ -3917,6 +3992,8 @@ def napravi():
         for i, a in enumerate(arhiva):
             meta, telo = stranica_clanka(a, arhiva, i)
             strane.append(("vest-%d.html" % a["id"], meta, telo))
+    if not KOMPAKTNO:
+        strane.extend(stranice_cms_pregleda(arhiva, ctx))
     for t in TEME:
         if any(t in a["teme"] for a in arhiva):
             meta, telo = stranica_teme(t, arhiva)
@@ -3947,7 +4024,8 @@ def napravi():
             og = og_iz_tela(ime, telo)
             if og:
                 meta["og_slika"] = og
-        for pismo in (("lat",) if meta.get("noindex") else ("en", "lat", "cir")):
+        # noindex stranice postoje samo latinicom, osim ako imaju "sva_pisma" (npr. potvrda i odjava biltena: link iz mejla vodi na pismo prijave)
+        for pismo in (("lat",) if meta.get("noindex") and not meta.get("sva_pisma") else ("en", "lat", "cir")):
             root = "" if pismo == "lat" else "../"
             s = stranica_html(meta, telo, ime, pismo).replace("{{ROOT}}", root)
             if pismo == "cir":
@@ -3967,7 +4045,7 @@ def napravi():
             s = s.replace("<!--HERO-JEZICI-->", HERO_JEZICI[pismo])
             s = poveži_recnik(s, pismo, ime)
             s = lokalni_storage(s, root, pismo)
-            if meta.get("noindex"):  # samo latinica: izbor pisma/jezika vodi na početnu tog pisma
+            if meta.get("noindex") and not meta.get("sva_pisma"):  # samo latinica: izbor pisma/jezika vodi na početnu tog pisma
                 s = s.replace('href="cir/%s"' % ime, 'href="cir/"').replace('href="en/%s"' % ime, 'href="en/"')
                 s = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', "", s)   # nema drugih verzija
             s = seo_dorada(s, ime, pismo)

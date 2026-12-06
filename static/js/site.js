@@ -1234,6 +1234,69 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
   });
 })();
 
+/* --- Mesečni bilten: prijava (podnožje i stranica bilten.html) i stranice za potvrdu i odjavu.
+   Šalje samo adresu i pismo stranice u CMS (ors-bilten); CMS šalje mejl za potvrdu (dvostruka potvrda, GDPR/ZZPL).
+   Token iz mejla je u delu adrese posle # (ne šalje se serveru sajta ni u Referer), a posle čitanja se briše iz adrese. --- */
+(function () {
+  var skr = document.querySelector('script[data-obrasci]');
+  var API = skr ? skr.getAttribute('data-obrasci').replace(/ors-obrasci\/prijava$/, 'ors-bilten/') : '';
+  var lang = document.documentElement.lang, jezik = lang === 'en' ? 'en' : lang === 'sr-Cyrl' ? 'cir' : 'sr';
+  var ucitano = Date.now();
+  function prikazi(okvir, st, kljuc) {
+    var izvor = okvir.querySelector('[data-bilten-poruka="' + kljuc + '"]');
+    st.innerHTML = izvor ? izvor.innerHTML : ''; st.hidden = false; st.focus();
+  }
+  document.querySelectorAll('form[data-bilten]').forEach(function (f) {
+    var polje = f.querySelector('input[type="email"]'), greska = f.querySelector('.greska'), st = f.querySelector('.bilten-status');
+    var b = f.querySelector('button[type="submit"]');
+    /* Turnstile se učitava tek kad posetilac krene da piše (obrazac je u podnožju svake stranice) */
+    f.addEventListener('focusin', function () { orsTurnstile(f); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var adresa = polje.value.trim();
+      var los = !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(adresa);
+      if (los) { polje.setAttribute('aria-invalid', 'true'); greska.hidden = false; polje.focus(); return; }
+      polje.removeAttribute('aria-invalid'); greska.hidden = true;
+      if (!API || !window.fetch) {
+        location.href = 'mailto:udruzenje@ors.rs?subject=' + encodeURIComponent('Prijava na bilten') + '&body=' + encodeURIComponent('Molim da me prijavite na mesečni bilten ORS-a: ' + adresa);
+        prikazi(f, st, 'mejl'); return;
+      }
+      var telo = new URLSearchParams();
+      telo.append('eposta', adresa); telo.append('jezik', jezik);
+      telo.append('_web', f.querySelector('input[name="_web"]').value); telo.append('_pocetak', String(ucitano));
+      telo.append('_stranica', location.pathname);
+      var z = orsTurnstileZeton(f); if (z) telo.append('_turnstile', z);
+      b.disabled = true; b.setAttribute('aria-busy', 'true');
+      fetch(API + 'prijava', { method: 'POST', body: telo }).then(function (o) { return o.json().catch(function () { return { ok: false }; }); }).then(function (o) {
+        b.disabled = false; b.removeAttribute('aria-busy');
+        if (o.ok) { polje.value = ''; prikazi(f, st, 'poslato'); return; }
+        if (o.greska === 'eposta') { polje.setAttribute('aria-invalid', 'true'); greska.hidden = false; polje.focus(); return; }
+        orsTurnstileIznova(f); prikazi(f, st, 'greska');
+      }).catch(function () { b.disabled = false; b.removeAttribute('aria-busy'); orsTurnstileIznova(f); prikazi(f, st, 'greska'); });
+    });
+  });
+
+  var okvir = document.querySelector('[data-bilten-akcija]');
+  if (!okvir) return;
+  var akcija = okvir.getAttribute('data-bilten-akcija'), st = okvir.querySelector('.bilten-status');
+  var korak = okvir.querySelector('[data-korak="pitanje"]'), dugme = okvir.querySelector('[data-bilten-dugme]');
+  var m = /(?:^|[#&])t=([\w-]{20,64})/.exec(location.hash), t = m ? m[1] : '';
+  if (t && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+  if (!t) { korak.hidden = true; prikazi(okvir, st, 'bez-linka'); return; }
+  if (!API || !window.fetch) { korak.hidden = true; prikazi(okvir, st, 'greska'); return; }
+  /* Potvrda i odjava tek na klik: programi za zaštitu pošte otvaraju linkove iz mejlova sami, pa ne smeju ništa da promene */
+  dugme.addEventListener('click', function () {
+    dugme.disabled = true; dugme.setAttribute('aria-busy', 'true');
+    fetch(API + (akcija === 'odjava' ? 'odjava' : 'potvrdi'), { method: 'POST', body: new URLSearchParams({ t: t }) })
+      .then(function (o) { return o.json().catch(function () { return { ok: false }; }); })
+      .then(function (o) {
+        korak.hidden = true;
+        prikazi(okvir, st, o.ok ? 'uspeh' : o.greska === 'nevazeci' ? 'nevazeci' : 'greska');
+      })
+      .catch(function () { dugme.disabled = false; dugme.removeAttribute('aria-busy'); prikazi(okvir, st, 'greska'); });
+  });
+})();
+
 /* --- „Da li vam je ova stranica pomogla?“: šalje samo stranicu i Da/Ne (i razlog sa spiska), bez podataka o posetiocu --- */
 (function () {
   var s = document.querySelector('[data-pomogla]');
