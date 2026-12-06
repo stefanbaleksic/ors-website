@@ -579,6 +579,62 @@ def dodaj_text_reveal(s):
     return re.sub(r"<(h[12])(\s[^>]*)?>", zameni, s)
 
 
+# Otkrivanje fotografija odozdo nagore (components/image-reveal.css, site.js): klasu image-reveal dobijaju
+# samo fotografije u sadržaju. Okviri u kojima se slika otkriva i oblasti/klase koje se preskaču:
+IMAGE_REVEAL_OKVIRI = {"hero-slika", "kartica", "vest-kartica", "preporuka-slika", "zajednica-foto", "predsednica-foto",
+                       "prica-slika", "gal-slika", "hrana-slika", "clanak-figura", "mk-slika", "app-red-slika", "tekst"}
+IMAGE_REVEAL_BEZ = {"slajd", "partneri-slajder", "galerija-prozor", "ips-qr", "ishrana-pregled", "okvir", "bocno",
+                    "ljudi", "citat", "uplatnica", "app-pristup-kartice", "mediji-logo", "il-raspored", "il-paneli", "okvir-pdf",
+                    "slika-znak", "vk-cela", "zastavica", "portret-mali", "ljudi-foto", "partner-slika", "tel-svetla", "tel-tamna"}
+_PRAZNI_TAGOVI = {"img", "br", "hr", "meta", "link", "input", "source", "wbr", "area", "col", "embed", "param", "track"}
+
+
+class _ImageRevealParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stek, self.mesta = [], []
+
+    def handle_starttag(self, tag, attrs):
+        klase = set((dict(attrs).get("class") or "").split())
+        if tag == "img":
+            preci = set().union(*[k for _, k in self.stek]) if self.stek else set()
+            if preci & IMAGE_REVEAL_OKVIRI and not (preci | klase) & IMAGE_REVEAL_BEZ and "image-reveal" not in klase:
+                self.mesta.append(self.getpos())
+        elif tag not in _PRAZNI_TAGOVI:
+            self.stek.append((tag, klase))
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.stek) - 1, -1, -1):
+            if self.stek[i][0] == tag:
+                del self.stek[i:]
+                break
+
+
+def dodaj_image_reveal(s):
+    """Dodaje klasu image-reveal fotografijama u sadržaju (vidi IMAGE_REVEAL_OKVIRI / IMAGE_REVEAL_BEZ)."""
+    if "<img" not in s:
+        return s
+    p = _ImageRevealParser()
+    p.feed(s)
+    p.close()
+    if not p.mesta:
+        return s
+    pocetci = [0]
+    for red in s.split("\n"):
+        pocetci.append(pocetci[-1] + len(red) + 1)
+    delovi, prethodni = [], 0
+    for red, kol in p.mesta:
+        i = pocetci[red - 1] + kol  # početak "<img"
+        kraj = s.index(">", i)
+        tag = s[i:kraj]
+        m = re.search(r'\sclass="([^"]*)"', tag)
+        tag = (tag[:m.start(1)] + "image-reveal " + tag[m.start(1):]) if m else tag[:4] + ' class="image-reveal"' + tag[4:]
+        delovi += [s[prethodni:i], tag]
+        prethodni = kraj
+    delovi.append(s[prethodni:])
+    return "".join(delovi)
+
+
 def stranica_html(meta, telo, ime_fajla, pismo):
     cir = pismo == "cir"
     en = pismo == "en"
@@ -3530,7 +3586,7 @@ def napravi():
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
                     tekst_pretrage[pismo][ime] = reci_za_pretragu(s)
-            s = verzija_slika(bez_mrtvih_linkova(s))
+            s = dodaj_image_reveal(verzija_slika(bez_mrtvih_linkova(s)))
             cilj = os.path.join(DIST, PREFIKS[pismo], ime)
             with open(cilj, "w", encoding="utf-8") as f:
                 f.write(s)

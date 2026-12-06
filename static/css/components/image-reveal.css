@@ -1,0 +1,52 @@
+/* Image reveal: fotografija se otkriva odozdo nagore kad uđe u ekran (po uzoru na GSAP „image reveal“,
+   ali bez biblioteke). Ivica otkrivanja ide od dna ka vrhu, a slika se istovremeno smanjuje sa 1.3 na 1,
+   pa deluje kao da „sleće“ u svoj okvir.
+   Klasu image-reveal dodaje build.py (dodaj_image_reveal) samo fotografijama u sadržaju: naslovna, kartice,
+   vesti, članci, galerija, priče… Logotipi (slika-znak), zastavice, QR kodovi, telefoni i slajder je nemaju.
+   site.js dodaje .image-reveal-ready, a kad slika uđe u ekran i učita se (jednom) dodaje .is-revealed;
+   kad animacija završi, sve klase se skidaju i slika ostaje potpuno obična.
+   Bez pomeranja rasporeda (CLS): menjaju se samo scale i clip-path, okvir slike je od početka iste veličine.
+   Bez JS-a, uz „Smanji pokrete“ (klasa mirno na <html>) i pri štampi slika je odmah vidljiva. */
+@property --image-reveal-progress {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 1;
+}
+
+.image-reveal{
+  --image-reveal-duration: 1.5s;
+  --image-reveal-easing: cubic-bezier(.25, .46, .45, .94); /* power2.out */
+  --image-reveal-scale-from: 1.3;
+  --image-reveal-radius: 0px;
+}
+
+/* dok site.js ne preuzme sliku: sakrivena, ali se sama pojavi posle 2,5 s ako se skripta ne učita */
+html.js:not(.mirno) .image-reveal:not(.image-reveal-ready){ opacity: 0; animation: image-reveal-failsafe 0s 2.5s forwards; }
+
+/* Pre otkrivanja samo opacity 0 (ne clip-path): pregledač tako i dalje vidi sliku u ekranu, pa radi
+   lazy loading i IntersectionObserver. */
+html:not(.mirno) .image-reveal-ready:not(.is-revealed){ opacity: 0; }
+
+/* Napredak 0 → 1. Iz njega se računaju veličina i maska: maska je u koordinatama uvećane slike, pa je
+   bočni i donji isečak (1 - 1/scale) / 2 i vidljivi deo uvek tačno pokriva prvobitni okvir slike. */
+html:not(.mirno) .image-reveal-ready.is-revealed{
+  --image-reveal-current-scale: calc(var(--image-reveal-scale-from) - (var(--image-reveal-scale-from) - 1) * var(--image-reveal-progress));
+  --image-reveal-edge: calc((1 - 1 / var(--image-reveal-current-scale)) * 50%);
+  scale: var(--image-reveal-current-scale);
+  clip-path: inset(
+    calc(var(--image-reveal-edge) + (100% - 2 * var(--image-reveal-edge)) * (1 - var(--image-reveal-progress)))
+    var(--image-reveal-edge) var(--image-reveal-edge) var(--image-reveal-edge)
+    round calc(var(--image-reveal-radius) / var(--image-reveal-current-scale))
+  );
+}
+html:not(.mirno) .image-reveal-ready.is-revealed{ animation: image-reveal var(--image-reveal-duration) var(--image-reveal-easing) both; }
+
+@keyframes image-reveal{
+  from{ --image-reveal-progress: 0; }
+  to{ --image-reveal-progress: 1; }
+}
+@keyframes image-reveal-failsafe{ to{ opacity: 1; } }
+
+@media print {
+  .image-reveal{ opacity: 1 !important; animation: none !important; scale: none !important; clip-path: none !important; }
+}
