@@ -6,7 +6,7 @@ html[data-tema="tamna"] .ilustracija{ filter: brightness(.88) saturate(.9); }
   .ilustracija.il-3 .il-paneli{ grid-template-columns: repeat(3, 1fr); }
 }
 
-.ilustracija .il-panel img{ display: block; width: 100%; height: auto; margin: 0; border: 0; border-radius: 12px; background: var(--illustration-bg-color); }
+.ilustracija .il-panel img{ display: block; width: 100%; height: auto; margin: 0; border: 0; border-radius: var(--border-radius-large); background: var(--illustration-bg-color); }
 
 .ilustracija.il-1 .il-panel img{ max-width: 420px; margin: 0 auto; }
 

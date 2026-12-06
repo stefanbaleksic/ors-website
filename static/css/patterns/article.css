@@ -107,7 +107,7 @@ dl.recnik dd{ margin: 0; }
 /* Priručnik o ishrani: preporučene porcije, spisak namirnica, potpis, literatura */
 .tekst p.namirnice{ color: var(--fg-color-muted); font-style: italic; margin-top: -4px; }
 
-.tekst ul.preporuka{ list-style: none; padding: 12px 16px; margin: 0 0 16px; border-left: 4px solid var(--brand-color-secondary); background: var(--bg-color-muted); border-radius: 6px; }
+.tekst ul.preporuka{ list-style: none; padding: 12px 16px; margin: 0 0 16px; border-left: 4px solid var(--brand-color-secondary); background: var(--bg-color-muted); border-radius: var(--border-radius-medium); }
 
 .tekst ul.preporuka li{ margin: 2px 0; }
 
@@ -117,7 +117,7 @@ dl.recnik dd{ margin: 0; }
 
 .tekst details.vise{ margin: 4px 0 20px; }
 
-.tekst details.vise > summary{ display: inline-flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; font-weight: 600; color: var(--fg-color-accent); padding: 6px 12px; border: 1px solid var(--border-color-default); border-radius: 6px; background: var(--bg-color-default); }
+.tekst details.vise > summary{ display: inline-flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; font-weight: 600; color: var(--fg-color-accent); padding: 6px 12px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); }
 
 .tekst details.vise > summary::-webkit-details-marker{ display: none; }
 
@@ -139,7 +139,7 @@ dl.recnik dd{ margin: 0; }
 
 .tekst ul.saveti-mreza{ list-style: none; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
 
-.tekst ul.saveti-mreza > li{ margin: 0; padding: 12px 16px; border: 1px solid var(--border-color-default); border-left: 4px solid var(--brand-color-secondary); border-radius: 6px; background: var(--bg-color-default); }
+.tekst ul.saveti-mreza > li{ margin: 0; padding: 12px 16px; border: 1px solid var(--border-color-default); border-left: 4px solid var(--brand-color-secondary); border-radius: var(--border-radius-medium); background: var(--bg-color-default); }
 
 .tekst ul.saveti-mreza > li:has(ul){ grid-column: 1 / -1; }
 
@@ -166,7 +166,7 @@ dl.recnik dd{ margin: 0; }
 .tekst .hrana-kartica .hrana-slika img{ aspect-ratio: 2 / 1; }
 
 /* Vodič za osteoporozu: oznaka dodatka i mitovi */
-.tekst .dodatak-oznaka{ display: inline-block; margin: -4px 0 14px; padding: 2px 10px; font-size: .8rem; font-weight: 600; color: var(--fg-color-attention); background: var(--bg-color-attention-muted); border: 1px solid var(--border-color-attention-muted); border-radius: 6px; }
+.tekst .dodatak-oznaka{ display: inline-block; margin: -4px 0 14px; padding: 2px 10px; font-size: .8rem; font-weight: 600; color: var(--fg-color-attention); background: var(--bg-color-attention-muted); border: 1px solid var(--border-color-attention-muted); border-radius: var(--border-radius-medium); }
 
 .tekst dl.mitovi{ margin: 0 0 1.5em; display: grid; gap: 10px; }
 
@@ -189,7 +189,7 @@ dl.recnik dd{ margin: 0; }
 
 .tekst .ilustracija .il-stavke li{ counter-increment: il; position: relative; margin: 0; padding: 2px 0 0 38px; font-size: .9375rem; line-height: 1.5; }
 
-.tekst .ilustracija .il-stavke li::before{ content: counter(il); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--brand-color-primary-emphasis); color: var(--fg-color-white); font-weight: 700; font-size: .875rem; display: flex; align-items: center; justify-content: center; }
+.tekst .ilustracija .il-stavke li::before{ content: counter(il); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; corner-shape: round; background: var(--brand-color-primary-emphasis); color: var(--fg-color-white); font-weight: 700; font-size: .875rem; display: flex; align-items: center; justify-content: center; }
 
 .tekst .ilustracija .il-stavke li.il-rezeda::before{ background: var(--illustration-secondary-color); }
 

@@ -1,7 +1,7 @@
 /* ---------- Unutrašnje stranice ---------- */
 .stranica-zaglavlje{ background: var(--bg-color-default); border-bottom: 1px solid var(--border-color-default); padding: 28px 0 32px; position: relative; overflow: hidden; }
 
-.stranica-zaglavlje::before, .stranica-zaglavlje::after{ content: ""; position: absolute; aspect-ratio: 1; border-radius: 50%; }
+.stranica-zaglavlje::before, .stranica-zaglavlje::after{ content: ""; position: absolute; aspect-ratio: 1; border-radius: 50%; corner-shape: round; }
 
 .stranica-zaglavlje::before{ width: 220px; background: var(--brand-color-secondary-muted); right: 40px; top: -110px; }
 
@@ -13,9 +13,6 @@
 
 .stranica-zaglavlje .uvod{ font-size: 1.12rem; color: var(--fg-color-muted); max-width: 44em; margin: 0; }
 
-@supports (corner-shape: squircle) {
-  .stranica-zaglavlje::before, .stranica-zaglavlje::after{ corner-shape: round; }
-}
 
 .stranica-zaglavlje .ilustracija{ width: 104px; height: 104px; flex-shrink: 0; }
 

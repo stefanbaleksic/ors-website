@@ -1,7 +1,23 @@
-/* Zaobljenja (GitHub Primer): male kontrole 6 px, površine 12 px. Bez pill dugmadi. */
+/* Zaobljenja (GitHub Primer): male kontrole 6 px, površine 12 px. Bez pill dugmadi.
+   Uglovi su glatki (squircle, superelipsa) gde pregledač podržava corner-shape
+   (Chrome i Edge 139+). Squircle ugao istog radijusa izgleda oštrije, pa se radijus
+   tada uveća ~1,7 puta: ugao je vizuelno iste veličine kao pre, samo mekši.
+   Gde corner-shape nije podržan (Safari, Firefox), ostaju obični okrugli uglovi.
+   Krugovi (50 % ili --border-radius-full) uvek uz to dobijaju corner-shape: round. */
 :root {
   --border-radius-small: 0.1875rem;    /* 3 px */
   --border-radius-medium: 0.375rem;    /* 6 px: dugmad, polja */
   --border-radius-large: 0.75rem;      /* 12 px: kartice, okviri */
+  --border-radius-xlarge: 1rem;        /* 16 px: velike površine (članska karta, mokapi) */
   --border-radius-full: 624.9375rem;   /* krug ili oznaka */
+}
+
+@supports (corner-shape: squircle) {
+  :root {
+    --border-radius-small: 0.3125rem;  /* 5 px */
+    --border-radius-medium: 0.625rem;  /* 10 px */
+    --border-radius-large: 1.25rem;    /* 20 px */
+    --border-radius-xlarge: 1.75rem;   /* 28 px */
+  }
+  *, *::before, *::after{ corner-shape: squircle; }
 }

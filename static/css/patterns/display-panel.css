@@ -9,7 +9,7 @@
 
 .pr-vid button[aria-pressed="true"]{ border-color: var(--brand-color-primary); box-shadow: inset 0 0 0 1px var(--brand-color-primary); }
 
-.pr-vid .pr-vid-uzorak{ grid-row: span 2; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--border-color-default); background: conic-gradient(var(--brand-color-primary-emphasis) 0 25%, var(--brand-color-secondary) 0 50%, var(--vision-sample-blue-color) 0 75%, var(--vision-sample-yellow-color) 0); }
+.pr-vid .pr-vid-uzorak{ grid-row: span 2; width: 28px; height: 28px; border-radius: 50%; corner-shape: round; border: 1px solid var(--border-color-default); background: conic-gradient(var(--brand-color-primary-emphasis) 0 25%, var(--brand-color-secondary) 0 50%, var(--vision-sample-blue-color) 0 75%, var(--vision-sample-yellow-color) 0); }
 
 .pr-vid [data-vid="sivo"] .pr-vid-uzorak{ filter: grayscale(1); }
 

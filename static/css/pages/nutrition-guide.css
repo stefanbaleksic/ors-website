@@ -39,7 +39,7 @@
 
 .superhrana-izbor li{ margin: 0; }
 
-.superhrana-izbor a{ display: inline-block; padding: 4px 12px; border: 1px solid var(--border-color-default); border-radius: 6px; text-decoration: none; background: var(--brand-color-secondary-muted); color: var(--fg-color-default); }
+.superhrana-izbor a{ display: inline-block; padding: 4px 12px; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); text-decoration: none; background: var(--brand-color-secondary-muted); color: var(--fg-color-default); }
 
 .superhrana-izbor a:hover{ border-color: var(--border-color-emphasis); text-decoration: underline; }
 

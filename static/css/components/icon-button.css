@@ -33,7 +33,7 @@
   .trazi-dugme svg{ width: 16px; height: 16px; }
 }
 
-.pp-zatvori{ flex: none; font: inherit; font-size: .8rem; font-weight: 600; color: var(--fg-color-muted); background: transparent; border: 1px solid var(--border-color-default); border-radius: 6px; padding: 4px 8px; min-height: 32px; min-width: 44px; cursor: pointer; }
+.pp-zatvori{ flex: none; font: inherit; font-size: .8rem; font-weight: 600; color: var(--fg-color-muted); background: transparent; border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); padding: 4px 8px; min-height: 32px; min-width: 44px; cursor: pointer; }
 
 @media (pointer: coarse) {
   .meni-dugme{ min-height: var(--control-min-target-coarse); }
