@@ -1,0 +1,133 @@
+{
+  "naslov": "Procena težine zapaljenskih reumatskih bolesti",
+  "meni": "bolesti",
+  "opis": "Kako lekari mere aktivnost i težinu reumatoidnog artritisa i ankilozirajućeg spondilitisa: DAS28, SDAI, CDAI, HAQ, RAQoL, BASDAI, ASDAS i BASFI.",
+  "uvod": "Tekst prema predavanju asist. dr sci. med. Predraga Ostojića iz Instituta za reumatologiju, prilagođen za čitanje na sajtu.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Autor: asist. dr sci. med. Predrag Ostojić, Institut za reumatologiju. Ovo je tekst predavanja prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slajdovima i slikama: <a href=\"{{ORS-FAJL:files/Procena-težine-zapaljenskih-reumatskih-bolesti.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je težina bolesti",
+      "nivo": "2",
+      "id": "tezina-bolesti",
+      "u_sadrzaju": "Šta je težina bolesti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Težina bolesti (engl. <em>severity</em>) zbir je dva dela: aktivnosti bolesti i oštećenja.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Šta je težina bolesti</span></summary><ul>\n<li><strong>Aktivnost artritisa</strong> (engl. <em>activity</em>) je stepen zapaljenja: poremećaji funkcije zgloba koji se mogu povratiti (reverzibilni).</li>\n<li><strong>Oštećenje</strong> (engl. <em>damage</em>) je nepovratno oštećenje i poremećaj funkcije (ireverzibilno).</li>\n</ul><p>Tokom hroničnog artritisa aktivnost bolesti se menja, a oštećenje zglobova se vremenom nagomilava i vodi u invalidnost. Zato u lečenju hroničnih artritisa važi: <strong>što pre, to bolje!</strong> Terapija započeta rano smanjuje zapaljenje i čuva funkciju zglobova pre nego što nastane trajno oštećenje.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se procenjuje aktivnost reumatoidnog artritisa",
+      "nivo": "2",
+      "id": "aktivnost-ra",
+      "u_sadrzaju": "Kako se procenjuje aktivnost reumatoidnog artritisa"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U proceni aktivnosti reumatoidnog artritisa (RA) koriste se tri grupe podataka:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Kako se procenjuje aktivnost reumatoidnog artritisa</span></summary><ul>\n<li><strong>Subjektivna procena bolesnika:</strong> trajanje jutarnje ukočenosti i bolesnikova procena aktivnosti na vizuelno-analognoj skali (VAS).</li>\n<li><strong>Broj zapaljenih zglobova:</strong> broj zglobova bolno osetljivih na pritisak pri pregledu, broj otečenih zglobova i lekareva procena aktivnosti na VAS.</li>\n<li><strong>Laboratorijski pokazatelji:</strong> brzina sedimentacije eritrocita (SE), C-reaktivni protein (CRP) i koncentracija hemoglobina u krvi.</li>\n</ul><p>Iz ovih podataka računaju se kompozitni indeksi (pokazatelji) aktivnosti: DAS28 (Disease Activity Score), SDAI (Simplified Disease Activity Index) i CDAI (Clinical Disease Activity Index).</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "DAS28, SDAI i CDAI",
+      "nivo": "2",
+      "id": "indeksi",
+      "u_sadrzaju": "DAS28, SDAI i CDAI"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong>DAS28</strong> se računa iz broja bolnih i otečenih zglobova (od 28 zglobova koji se pregledaju), sedimentacije i bolesnikove procene aktivnosti na VAS.</li>\n<li><strong>SDAI</strong> se računa iz broja bolnih i otečenih zglobova, bolesnikove i lekareve procene aktivnosti na VAS i CRP-a. Vrednosti idu od 0 do 86.</li>\n<li><strong>CDAI</strong> koristi iste podatke kao SDAI, ali bez laboratorijskog nalaza. Vrednosti idu od 0 do 76.</li>\n</ul><table><caption>Upoređivanje kompozitnih indeksa aktivnosti RA</caption><thead><tr><th scope=\"col\">Aktivnost</th><th scope=\"col\">DAS28</th><th scope=\"col\">SDAI</th><th scope=\"col\">CDAI</th></tr></thead><tbody><tr><th scope=\"row\">Remisija</th><td>manje od 2,6</td><td>0–3,3</td><td>0–2,8</td></tr><tr><th scope=\"row\">Niska</th><td>2,6–3,2</td><td>3,4–11,0</td><td>2,9–10,0</td></tr><tr><th scope=\"row\">Umerena</th><td>3,2–5,1</td><td>11,1–26,0</td><td>10,1–22,0</td></tr><tr><th scope=\"row\">Visoka</th><td>više od 5,1</td><td>26,1–86,0</td><td>22,1–76,0</td></tr></tbody></table>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Strategija lečenja do cilja",
+      "nivo": "2",
+      "id": "strategija",
+      "u_sadrzaju": "Strategija lečenja do cilja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Cilj lečenja je remisija, a ako ona nije moguća, niska aktivnost bolesti.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Strategija lečenja do cilja</span></summary><ul>\n<li>Dok je RA aktivan, aktivnost treba meriti jednom u 1–3 meseca.</li>\n<li>Kada se postigne remisija ili niska aktivnost, aktivnost se meri jednom u 6 meseci, uz održavanje postignutog stanja.</li>\n<li>Jednom godišnje treba uraditi rendgenski snimak šaka i stopala, uključujući i bolesnike u remisiji.</li>\n</ul><h3>Moguće poteškoće</h3><ul>\n<li>Da li remisija po DAS28 u svim slučajevima podrazumeva odsustvo aktivnosti?</li>\n<li>DAS28 nije dobar pokazatelj aktivnosti u dugotrajnom RA.</li>\n<li>Kada cilj lečenja treba da bude remisija, a kada je potrebno spustiti cilj i zadovoljiti se niskom aktivnošću bolesti?</li>\n</ul><h3>Remisija ili niska aktivnost kao cilj</h3><p>Potrebno je spustiti terapijski cilj i zadovoljiti se niskom aktivnošću bolesti ako je:</p><ul>\n<li>RA kasno dijagnostikovan i lečenje kasno započeto,</li>\n<li>prisutna nepodnošljivost lekova ili bolesnik ima pridružene bolesti koje onemogućavaju dovoljno „agresivno“ lečenje,</li>\n<li>saradnja bolesnika u lečenju nezadovoljavajuća.</li>\n</ul></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Funkcijska sposobnost: HAQ upitnik",
+      "nivo": "2",
+      "id": "haq",
+      "u_sadrzaju": "Funkcijska sposobnost: HAQ upitnik"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>HAQ (Health Assessment Questionnaire) je najčešće korišćen upitnik za procenu fizičke funkcije bolesnika sa reumatskim bolestima.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Funkcijska sposobnost: HAQ upitnik</span></summary><ul>\n<li>Bolesnik ga popunjava samostalno, za 5 do 10 minuta.</li>\n<li>Sadrži 2–3 pitanja iz 8 kategorija: oblačenje i lična nega, ustajanje, hranjenje, hodanje, lična higijena, dohvatanje predmeta, hvatanje i uobičajene dnevne aktivnosti.</li>\n<li>Iz odgovora se izračuna srednja vrednost, HAQ indeks, koji pokazuje funkcionalnu sposobnost bolesnika.</li>\n</ul><p>HAQ indeks ide od 0,0 (bez ograničenja) do 3,0 (potpuna invalidnost).</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kvalitet života: RAQoL",
+      "nivo": "2",
+      "id": "raqol",
+      "u_sadrzaju": "Kvalitet života: RAQoL"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Za procenu kvaliteta života u Institutu za reumatologiju koristi se srpska verzija upitnika RAQoL (Rheumatoid Arthritis Quality of Life):</p><ul>\n<li>30 pitanja na koja bolesnik odgovara sa DA ili NE,</li>\n<li>pitanja pokrivaju fizičku i psihičku komponentu kvaliteta života,</li>\n<li>rezultat ide od 0 do 30: što je manji broj, to je kvalitet života bolji.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Primeri iz ambulante za klinička merenja",
+      "nivo": "2",
+      "id": "primeri",
+      "u_sadrzaju": "Primeri iz ambulante za klinička merenja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Predavanje prikazuje tri bolesnika iz ambulante za klinička merenja Instituta za reumatologiju. Kada se vrednosti indeksa uporede sa tabelom, dobijaju se ovakvi zaključci:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Primeri iz ambulante za klinička merenja</span></summary><ul>\n<li>RA je nisko aktivan, funkcijska sposobnost je značajno ograničena, a kvalitet života izrazito narušen.</li>\n<li>RA je u remisiji (bez aktivnosti), bez ograničenja funkcijske sposobnosti, uz očuvan kvalitet života.</li>\n<li>RA je umereno aktivan (zahteva korekciju antizapaljenske terapije), funkcijska sposobnost je značajno ograničena, a kvalitet života narušen.</li>\n</ul><p>Primeri pokazuju da aktivnost bolesti, funkcijska sposobnost i kvalitet života ne idu uvek zajedno, pa se zato mere odvojeno.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Procena ankilozirajućeg spondilitisa",
+      "nivo": "2",
+      "id": "as",
+      "u_sadrzaju": "Procena ankilozirajućeg spondilitisa"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>I kod ankilozirajućeg spondilitisa težina bolesti ima dva dela: aktivnost (zapaljenje) i oštećenje (srastanje).</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Procena ankilozirajućeg spondilitisa</span></summary><p>Aktivnost se procenjuje sa tri pokazatelja:</p><ul>\n<li><strong>BASDAI</strong> (Bath Ankylosing Spondylitis Disease Activity Index): upitnik sa vrednostima od 0 do 10.</li>\n<li><strong>ASDAS</strong> (Ankylosing Spondylitis Disease Activity Score): računa se iz odgovora na pitanja BASDAI upitnika i CRP-a.</li>\n<li><strong>SPARCC</strong>: broj bolno osetljivih enteza (mesta gde se tetive pripajaju za kost), od 0 do 16.</li>\n</ul><table class=\"uska\"><caption>Aktivnost ankilozirajućeg spondilitisa po ASDAS</caption><thead><tr><th scope=\"col\">ASDAS</th><th scope=\"col\">Aktivnost</th></tr></thead><tbody><tr><td>manje od 1,3</td><td>Remisija bolesti</td></tr><tr><td>1,3–2,1</td><td>Umerena aktivnost</td></tr><tr><td>2,1–3,5</td><td>Visoka aktivnost</td></tr><tr><td>više od 3,5</td><td>Veoma visoka aktivnost</td></tr></tbody></table><p>Funkcijska sposobnost bolesnika sa ankilozirajućim spondilitisom procenjuje se upitnikom <strong>BASFI</strong> (Bath Ankylosing Spondylitis Functional Index), sa vrednostima od 0 do 10.</p><p>Primer iz predavanja: ankilozirajući spondilitis je visoko aktivan, uz značajno ograničenje funkcijske sposobnosti.</p></details>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Predavanje u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Procena-težine-zapaljenskih-reumatskih-bolesti.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Originalni slajdovi sa grafikonima.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-t2t.html\">Lečenje do cilja (T2T)</a></p>\n<p><a href=\"vodic-pracenje.html\">Praćenje bolesnika sa zapaljenskim reumatskim bolestima</a></p>\n<p><a href=\"priprema-za-pregled.html\">Pripremite se za pregled</a></p>"
+    }
+  ]
+}

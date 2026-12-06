@@ -33,7 +33,7 @@
   @page { margin: 1.6cm; }
   article.tekst a[href^="http"]:not([href*="ors.rs"])::after{ content: " (" attr(href) ")"; font-size: 9pt; word-break: break-all; }
   article.tekst a[href^="mailto:"]::after{ content: " (" attr(href) ")"; font-size: 9pt; }
-  details{ display: block; } details > summary{ list-style: none; font-weight: 600; }
+  details{ display: block; } details > summary{ list-style: none; font-weight: 600; } details > summary::after{ display: none !important; }
   details:not([open]) > *:not(summary){ display: block !important; }
   img{ max-width: 100% !important; break-inside: avoid; }
   h1, h2, h3{ color: var(--print-color) !important; break-after: avoid; }

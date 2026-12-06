@@ -11,3 +11,16 @@
 .kartica-veza-rezeda:hover{ border-color: var(--brand-color-secondary-strong); }
 @media (prefers-reduced-motion: reduce){ .kartica-veza, .kartica-veza-naslov::after{ transition: none; } }
 .tekst a.kartica-veza{ text-decoration: none; }
+
+/* Mreža kartica-veza („I još“, „Ostale teme“): tri kolone, dve na tabletu, jedna na telefonu. */
+.kartice-veza{ list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); }
+:where(.tekst) .kartice-veza{ padding-left: 0; }
+.kartice-veza > li{ margin: 0; padding: 0; display: flex; }
+.kartice-veza > li::before{ display: none; }
+.kartice-veza .kartica-veza{ flex: 1; }
+@media (max-width: 1011.98px){ .kartice-veza{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767.98px){ .kartice-veza{ grid-template-columns: minmax(0, 1fr); } }
+/* U koloni za čitanje (podstranice sa bočnom kolonom) dve kolone su dovoljno široke */
+.tekst .kartice-veza{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tekst .prica-veze{ margin-top: var(--space-10); }
+@media (max-width: 543.98px){ .tekst .kartice-veza{ grid-template-columns: minmax(0, 1fr); } }

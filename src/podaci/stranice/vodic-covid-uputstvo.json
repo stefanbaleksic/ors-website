@@ -1,0 +1,111 @@
+{
+  "naslov": "COVID-19: uputstvo Instituta za reumatologiju za bolesnike",
+  "meni": "bolesti",
+  "opis": "Uputstvo Instituta za reumatologiju iz 2020. godine za bolesnike sa autoimunskim bolestima i imunosupresivnom terapijom: kako se virus prenosi, simptomi i mere zaštite.",
+  "uvod": "Uputstvo Instituta za reumatologiju bolesnicima sa hroničnim autoimunskim bolestima, sa preporukama Svetske zdravstvene organizacije i Instituta za javno zdravlje Srbije „Batut“ s početka epidemije COVID-19 (2020).",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p><strong>Ovo je arhivski dokument s početka epidemije 2020. godine.</strong> Za važeće preporuke pratite Institut za javno zdravlje Srbije „Batut“ i pitajte svog reumatologa. Ovo je tekst uputstva prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa spiskom zavoda za javno zdravlje i slikama: <a href=\"{{ORS-FAJL:files/COVID19 UPUTSTVO INSTITUTA ZA REUMATOLOGIJU.PDF}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Dragi bolesnici",
+      "nivo": "2",
+      "id": "uvod",
+      "u_sadrzaju": "Dragi bolesnici"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>S obzirom na to da bolujete od hronične autoimunske bolesti i/ili primate imunosupresivnu terapiju, podložni ste infekcijama više od zdravih osoba. Zato vas upoznajemo sa preporukama Svetske zdravstvene organizacije i Instituta za javno zdravlje Republike Srbije „Batut“ u vezi sa novonastalom epidemiološkom situacijom (infekcija COVID-19).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta znači „novi koronavirus“?",
+      "nivo": "2",
+      "id": "novi-koronavirus",
+      "u_sadrzaju": "Šta znači „novi koronavirus“?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Koronavirusi (CoV) su velika porodica virusa koji izazivaju bolesti od onih sličnih običnoj prehladi do ozbiljnih oboljenja sa ugrožavanjem funkcije disanja. COVID-19 je oboljenje izazvano novim koronavirusom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako možemo da se zarazimo?",
+      "nivo": "2",
+      "id": "prenosenje",
+      "u_sadrzaju": "Kako možemo da se zarazimo?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Mogući putevi prenošenja novog koronavirusa su:</p><ol>\n<li><strong>Direktno</strong>, kontaktom sa zaraženom osobom: među osobama koje su u bliskom kontaktu, na udaljenosti manjoj od 2 m, i preko kapljica iz disajnih organa koje nastaju pri kijanju, kašljanju ili disanju.</li>\n<li><strong>Indirektno</strong>, dodirivanjem površina ili predmeta sveže kontaminiranih sekretima disajnih organa zaražene osobe, na kojima se nalazi virus, a potom dodirivanjem usta, nosa ili očiju.</li>\n</ol><p>Period inkubacije (vreme od nastanka infekcije do pojave prvih simptoma bolesti) prema tadašnjim informacijama može biti do 14 dana.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koji su simptomi i znaci bolesti?",
+      "nivo": "2",
+      "id": "simptomi",
+      "u_sadrzaju": "Koji su simptomi i znaci bolesti?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Simptomi oboljenja COVID-19 obuhvataju povišenu telesnu temperaturu i kašalj. U ozbiljnijim slučajevima virus može da izazove upalu pluća, pa čak i da dovede do smrtnog ishoda.</p><p>Starije osobe i osobe koje imaju neko hronično oboljenje, kao što je šećerna bolest ili bolesti srca i krvnih sudova, koje imaju autoimunsko oboljenje ili su na imunosupresivnoj ili biološkoj terapiji, osetljivije su na razvijanje težeg oblika bolesti.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koje su mere zaštite?",
+      "nivo": "2",
+      "id": "mere-zastite",
+      "u_sadrzaju": "Koje su mere zaštite?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Izbegavajte kontakt sa osobama koje imaju simptome respiratorne infekcije.</li>\n<li>Izbegavajte masovna okupljanja i boravak u prostoru gde je veliki broj ljudi, na otvorenom ili u zatvorenom.</li>\n<li>Perite ruke često i temeljno: vodom i sapunom najmanje 20 sekundi, a ako to nije moguće, gelom za dezinfekciju ruku sa 70% alkohola, naročito nakon kontakta sa obolelima ili boravka u potencijalno ugroženom području.</li>\n<li>Može se preporučiti nošenje maske preko usta i nosa ako boravite u prostoru gde su masovna okupljanja (aerodromi, železničke i autobuske stanice, gradski i međugradski prevoz i sl.).</li>\n<li>Sve osobe koje osete simptome infekcije organa za disanje treba da se pridržavaju mera zaštite: održavanje rastojanja od drugih, pokrivanje usta i nosa papirnom maramicom ili odećom pri kašljanju i kijanju, često pranje ruku.</li>\n<li>Izbegavajte kontakt sa živim ili mrtvim divljim ili domaćim životinjama.</li>\n<li>Ako imate zakazan lekarski pregled ili hospitalizaciju, ili vam je potreban recept za lekove koje redovno uzimate, a imate simptome respiratorne infekcije, kontaktirajte lekara telefonom.</li>\n<li>Ne uzimajte antibiotike na svoju ruku.</li>\n<li>Održavajte higijenu životnog prostora.</li>\n</ul><p>Uputstvo iz 2020. sadrži i broj telefona za putnike iz zahvaćenih područja i spisak zavoda za javno zdravlje sa adresama i telefonima. Ti podaci su u originalnom PDF-u i možda više nisu važeći.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako pravilno oprati ruke",
+      "nivo": "2",
+      "id": "pranje-ruku",
+      "u_sadrzaju": "Kako pravilno oprati ruke"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ol>\n<li>Nakvasite ruke vodom.</li>\n<li>Uzmite dovoljno tečnog sapuna da pokrije sve površine dlanova.</li>\n<li>Trljajte ruke dlanom o dlan.</li>\n<li>Isprepletanih prstiju trljajte dlan jedne šake o nadlanicu druge, pa obrnuto.</li>\n<li>Isprepletanih prstiju trljajte dlanove jedan o drugi.</li>\n<li>Spojite prste i savijene ih trljajte o dlan druge šake.</li>\n<li>Šakom obuhvatite palac druge ruke i trljajte ga kružnim pokretima, pa obrnuto.</li>\n<li>Skupite prste i trljajte ih kružnim pokretima o dlan druge šake, pa obrnuto.</li>\n<li>Isperite ruke vodom.</li>\n<li>Osušite ruke papirnim ubrusom i njime zatvorite slavinu.</li>\n</ol><p>I vaše ruke su čiste.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Uputstvo u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/COVID19 UPUTSTVO INSTITUTA ZA REUMATOLOGIJU.PDF}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa spiskom zavoda za javno zdravlje (2020) i slikama pranja ruku.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-covid-deca-pres.html\">Preporuke PRES-a za decu</a></p>\n<p><a href=\"vodic-imunizacija.html\">Imunizacija imunokompromitovanih pacijenata</a></p>"
+    }
+  ]
+}

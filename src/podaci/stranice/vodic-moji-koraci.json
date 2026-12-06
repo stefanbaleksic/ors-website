@@ -1,0 +1,122 @@
+{
+  "naslov": "Moji koraci za uživanje u životu",
+  "meni": "podrska",
+  "opis": "Lična priča Verice Đurić, članice ORS-a, o životu sa reumatoidnim artritisom 24 godine: vežbanje, druženje, porodica i mali koraci svaki dan.",
+  "uvod": "Život sa reumatskim i koštano-mišićnim bolestima: lična priča članice ORS-a Verice Đurić, koja 24 godine živi sa reumatoidnim artritisom.",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Autorka: Verica Đurić, članica ORS-a. Ovo je tekst priče prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original: <a href=\"{{ORS-FAJL:files/Moji-koraci-za-uzivanje-u-zivotu-Verica-Djuric.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kad sam shvatila da sve zavisi od nas",
+      "nivo": "2",
+      "id": "pocetak",
+      "u_sadrzaju": "Kad sam shvatila da sve zavisi od nas"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Moj život se potpuno promenio onog trenutka kad sam shvatila da sve što radimo i mislimo ima ogroman uticaj na nas. Bolujem od reumatoidnog artritisa 24 godine. Odmah mi je uspostavljena dijagnoza. Tok moje bolesti se kretao od stanja potpune ukočenosti do faze remisije u kojoj se trenutno nalazim.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Kad sam shvatila da sve zavisi od nas</span></summary><p>Uspela sam sve ove godine da se naviknem na svog pratioca i da živim u skladu sa svojom bolešću. Dobro se snalazim u ulozi pacijenta, redovno uzimam prepisane lekove. Velika podrška su mi moja deca sa kojima živim. Imam tri odrasla sina, od kojih je jedan sa autizmom. Da bismo funkcionisali kao uspešna porodica, mi se skladno dopunjujemo. Pružamo jedni drugima pomoć, ravnomerno preuzimajući obaveze u skladu sa sposobnostima.</p><p>Ranije sam sasvim pogrešnim tokom išla kroz život. Isuviše sam bila u grču da sve postignem sama. Tok bolesti je išao u sve negativnijem smeru, uz manjak energije i volje za život.</p><p>Mislim da se pravac toka bolesti preokrenuo onog trenutka kada sam shvatila da on najviše zavisi od mog stava i moje ogromne volje. Potrudila sam se da dosta naučim o svojoj bolesti i primenjujem pozitivna saznanja. Redovno idem na fizikalnu terapiju, časove či gonga i joge.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Svakodnevna trka koja prija",
+      "nivo": "2",
+      "id": "svakodnevica",
+      "u_sadrzaju": "Svakodnevna trka koja prija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Zdrav način života primenjujem od detinjstva, mada priznajem da su nauka i umetnost bili moji favoriti, a ne sport. Sada, sa 57 godina, mnogi koji me upoznaju pomisle da se ja bavim sportom. Iako ne mogu da potrčim već 24 godine, ja zapravo po ceo dan na neki način jurim.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Svakodnevna trka koja prija</span></summary><p>Shvatila sam da mi ta trka sa dnevnim obavezama prija. Voditi računa o finansijama, kupovini, kuvanju, pranju, higijeni i zdravlju može da bude jako zanimljivo i opuštajuće.</p><p>Pored onoga što čini svakodnevni život i obaveze prema porodici, potrebna nam je i hrana za dušu: nešto što ne moramo da radimo, ali nas ispunjava pozitivnim emocijama i energijom.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbanje i druženje",
+      "nivo": "2",
+      "id": "vezbanje-druzenje",
+      "u_sadrzaju": "Vežbanje i druženje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Redovan odlazak na trening taj čija i joge je najvažniji korak. Odavno je postao ritual koji podrazumeva i pešačenje od pola sata u jednom pravcu. Pozitivna atmosfera je nezamenljiva kada vežbate sa prijateljima. Plivanje u bazenu je prava relaksacija.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Vežbanje i druženje</span></summary><p>Član sam nekoliko klubova za podršku starijima. Tu se družimo, čitamo poeziju, razgovaramo, igramo šah, domine i društvene igre. Često organizujemo drugarske večeri uz muziku i ples.</p><p>Nekoliko drugarica i ja pratimo bioskopski i pozorišni repertoar, i kad odaberemo šta ćemo da gledamo, to je veliko uživanje. Obično biramo neku dobru komediju, pa se slatko nasmejemo. Te provale smeha nam bude pozitivne emocije, a ujedno hrane dušu i telo.</p><p>Kad god mogu, idem u prirodu jer me dodir prirode opušta. Izleti koje organizuje ORS su mi naročito značajni, jer se mi oboleli od reumatskih bolesti tu najbolje upoznajemo, družimo i razmenjujemo iskustva, a usput se divno opustimo.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Podrška ORS-a",
+      "nivo": "2",
+      "id": "ors",
+      "u_sadrzaju": "Podrška ORS-a"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Veoma mi je važno što sam član ORS-a, jer tu dobijam sjajnu podršku za svoju bolest. Osim stalne edukacije, najznačajnije mi je što sam u prilici da učestvujem u mnogobrojnim radionicama, od kojih bih izdvojila samopomoć, dekupaž, osteoporozu, psihološku podršku i vežbe taj či čuana i joge. U svim tim aktivnostima se osećam kao riba u vodi, aktivno učestvujem i zaista uživam.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Porodica",
+      "nivo": "2",
+      "id": "porodica",
+      "u_sadrzaju": "Porodica"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Najveće uživanje mi pruža moja porodica. Imati tri zlatna, savršena sina je izvor najvećeg zadovoljstva. Od njih dobijam sjajnu podršku u svim naporima u životu, a naročito za prevazilaženje bolesti. Oni se raduju svakom mom napretku i pomažu u borbi sa bolešću. Raduju se mom aktivnom načinu života, valjda zato što i sami neguju zdrave stilove života.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Porodica</span></summary><p>Kad izjavim da nešto baš ne mogu da uradim, moj najmlađi sin ume da kaže: „Da li si sigurna? A jesi li zaista probala, sada, ovog trenutka?“ Iznenadim se koliko je često u pravu. Zaista previše često, po inerciji, kažem da nešto ne mogu. A kad probam, desi se drugačije. Na taj način sam shvatila da stalno moram da pomeram granice i da to jača moje mogućnosti, a time i strukturu ličnosti.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pomeranje granica",
+      "nivo": "2",
+      "id": "granice",
+      "u_sadrzaju": "Pomeranje granica"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ja 24 godine nisam potrčala, ali me to ne sprečava da svake godine učestvujem na Beogradskom maratonu u Trci zadovoljstva, makar da hodajući pređem tih 5 km. Mnogi mi kažu: „Ma šta će ti to? Šta se mučiš?“, a ne znaju da je to meni pravo uživanje.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Pomeranje granica</span></summary><p>Kolena su mi slaba tačka. Od početka bolesti do sada nisam uradila čučanj. Pošto stalno vežbam, nadam se da ću jednog dana i to uraditi. Važno je da ni u čemu ne odustajem. Svaki uspeh u onome što radim daje mi novi podstrek.</p><p>Kad hoću da se opustim, nešto crtam, slikam ili čitam dobru knjigu. Muziku slušam usput dok radim kućne poslove. Odlazak na koncert dobre muzike je sjajna stvar, a tek videti izložbu nekog sjajnog slikara, to je već pravi užitak.</p><p>Izlazak sunca na početku dana je nezaboravan događaj. Zalazak sunca mu je dostojna konkurencija. Šta reći za šum talasa, ili opojni miris ruža u nekom vrtu? Jednako je sjajan zvonki smeh srećne dece dok se igraju, a možda ipak radosni glas moje majke dok razgovaram sa njom, a ona me kao i uvek bodri da uspravno i snažno hodam kroz život i da nikad ne odustajem, ma šta radila. I na kraju, moja deca, koja me podsećaju da uvek iznova probam i prokrčim put do uspeha.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Mali koraci, uvek iznova",
+      "nivo": "2",
+      "id": "mali-koraci",
+      "u_sadrzaju": "Mali koraci, uvek iznova"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Mali koraci koje svakodnevno i uvek iznova činim veliki su koraci da živim punim plućima i zaista uživam u životu. Život je samo jedan i treba ga maksimalno iskoristiti na lepe stvari, preokrenuti svaku situaciju u svoju korist, što nije nemoguće. Treba uložiti napor, ali dobitak je ogroman. Podići samopouzdanje na najviši nivo i hrabro koračati kroz život, jedini koji imamo.</p><p>Uživajmo u njemu sa svojom porodicom, prijateljima i nama dragim ljudima. Imamo neku ili više bolesti, i teško je to. Da li smo svesni da kod sebe imamo mnogo više dobrih, sjajnih stvari na koje ne obraćamo pažnju? Neka te sjajne stvari čiji smo vlasnici budu dominantne u našem životu.</p><p>Život je jedinstven. Potrudimo se da uživamo u njemu na najsjajniji način, dostojno Sunca koje nas greje. Dovoljno je praviti i sitne, male korake, ali uvek iznova.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Tekst u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Moji-koraci-za-uzivanje-u-zivotu-Verica-Djuric.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Originalni tekst.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"podrska-psiholoski-kutak.html\">Psihološki kutak</a></p>\n<p><a href=\"podrska-vezbe.html\">Vežbe i rekreacija</a></p>\n<p><a href=\"vodic-10-koraka.html\">10 koraka za dobar život sa artritisom</a></p>"
+    }
+  ]
+}

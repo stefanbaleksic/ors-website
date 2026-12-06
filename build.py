@@ -26,7 +26,7 @@ from datetime import date, timedelta
 from ilustracije import ILUSTRACIJE
 from octicons import OCTICONS
 from prevod_en import PrevodilacEn, kljuc
-from blokovi import stranica_iz_blokova
+from blokovi import stranica_iz_blokova, prica as blok_prica
 from cms_podaci import iz_cms
 
 KOREN = os.path.dirname(os.path.abspath(__file__))
@@ -51,7 +51,7 @@ OBRASCI_URL = "https://ors-cms.stefanbaleksic.com/api/plugins/ors-obrasci/prijav
 # Prazno = bez Turnstile-a (ostaju skriveno polje i provera vremena).
 TURNSTILE_SITEKEY = ""
 # Izveštaji o prekršajima bezbednosne politike (CSP) stižu u CMS (Prijave sa sajta › Bezbednost). Prazno = bez izveštaja.
-CSP_IZVESTAJI_URL = OBRASCI_URL.split("/api/")[0] + "/ors/csp" if OBRASCI_URL else ""
+CSP_IZVESTAJI_URL = OBRASCI_URL.split("/api/")[0] + "/api/ors-csp" if OBRASCI_URL else ""
 # Traka za pristanak se prikazuje kad postoji GA_ID; True je prikazuje i bez njega (za probni sajt).
 PRIKAZI_KOLACICE = True
 
@@ -811,9 +811,23 @@ def slika(put):
 OG_SLIKE = {}   # ime fajla -> izvorna slika; pravi se na kraju build-a u dist/static/og/
 
 
+def je_znak(put):
+    """Vektorski znak/logo (SVG): na karticama se prikazuje ceo, sa praznim prostorom oko njega (klasa slika-znak)."""
+    return str(put or "").split("?")[0].lower().endswith(".svg")
+
+
+def raster_za(put):
+    """Za SVG vraća PNG iste putanje (ako postoji), za mejl i sliku za deljenje; inače put."""
+    if je_znak(put):
+        png = os.path.splitext(put)[0] + ".png"
+        if os.path.exists(os.path.join(STATIC, "ors-slike", unquote(png.lstrip("/").replace("static/ors-slike/", "", 1)))):
+            return png
+    return put
+
+
 def og_slika_za(id_vesti, put):
     """Adresa naslovne fotografije za deljenje (1200×630) ako je izvorna slika dovoljno velika; inače None (ostaje opšta slika)."""
-    put = _cms_put(put)
+    put = raster_za(_cms_put(put))
     if not put or put.startswith("http") or not LOKALNE_SLIKE:
         return None
     for p in (_bez_sudara(os.path.splitext(put)[0] + ".webp"), _bez_sudara(put)):
@@ -847,7 +861,7 @@ def napravi_og_slike():
 def mala_slika(put, sirina=800):
     """Umanjena WebP kopija (static/ors-slike/_male/) za kartice; pravi se pri prvom build-u ako postoji Pillow."""
     put = _cms_put(put)
-    if not put or put.startswith("http") or not LOKALNE_SLIKE:
+    if not put or put.startswith("http") or not LOKALNE_SLIKE or je_znak(put):
         return slika(put)
     izvor = None
     for p in (_bez_sudara(os.path.splitext(put)[0] + ".webp"), _bez_sudara(put)):
@@ -970,11 +984,14 @@ def stranice_galerije():
     return out
 
 
-def istaknuto_html():
-    """Početna: najnoviji događaj sa velikom fotografijom (prva stavka u galerija.json), umesto klizača."""
-    d = ucitaj("galerija.json")[0]
-    put = d.get("naslovna") or d.get("istaknuta") or d["slike"][0]
+SLAJDER_BROJ = 5          # najviše događaja u slajderu na početnoj
+SLAJDER_SEKUNDE = 8       # koliko dugo stoji jedan događaj (linija napretka)
+
+
+def _istaknuto_slajd(d, i):
+    """Jedan događaj u slajderu na početnoj."""
     from PIL import Image
+    put = d.get("naslovna") or d.get("istaknuta") or d["slike"][0]
     m = mala_slika(put, 1200)
     lok = os.path.join(STATIC, unquote(m.replace("{{ROOT}}static/", ""))) if m.startswith("{{ROOT}}static/") else None
     w, h = Image.open(lok).size if lok and os.path.exists(lok) else (1200, 900)
@@ -983,11 +1000,45 @@ def istaknuto_html():
     alt = html.escape(SLIKE_ALT.get(_cms_put(put), _bez_html(d["naslov"])), quote=True)
     opis = "<p>%s</p>" % d["opis"] if d.get("opis") else ""
     vest = '<a class="dugme dugme-roze" href="{{VEST:%d}}">Pročitajte vest</a>' % d["vest"] if d.get("vest") else ""
-    return ('<section class="sekcija sekcija-bela istaknuto-dogadjaj" aria-labelledby="istaknuto-naslov"><div class="wrap">'
-            '<figure class="istaknuto-slika"><img src="%s" alt="%s" width="%d" height="%d" decoding="async"></figure>'
-            '<div class="istaknuto-tekst"><p class="nadnaslov">Najnoviji događaj · %s</p><h2 id="istaknuto-naslov">%s</h2>%s'
+    nad = ("Najnoviji događaj · %s" % d["datum"]) if i == 0 else d["datum"]
+    ucitaj_sliku = 'decoding="async"' if i == 0 else 'loading="lazy" decoding="async"'
+    return ('<div class="slajd%s" id="slajd-%d" role="group" aria-labelledby="slajd-%d-naslov"%s>'
+            '<figure class="istaknuto-slika"><img src="%s" alt="%s" width="%d" height="%d" %s></figure>'
+            '<div class="istaknuto-tekst"><p class="nadnaslov">%s</p><h3 class="istaknuto-naslov" id="slajd-%d-naslov">%s</h3>%s'
             '<div class="dugmad">%s<a class="dugme dugme-obrub" href="galerija-%s.html">Fotografije</a></div></div>'
-            '</div></section>') % (m, alt, w, h, d["datum"], d["naslov"], opis, vest, d["slug"])
+            '</div>') % (" aktivan" if i == 0 else "", i + 1, i + 1, "" if i == 0 else " inert",
+                         m, alt, w, h, ucitaj_sliku, nad, i + 1, d["naslov"], opis, vest, d["slug"])
+
+
+def istaknuto_html():
+    """Početna: slajder sa do SLAJDER_BROJ najnovijih događaja (prve stavke u galerija.json).
+    Bez JavaScript-a vidi se samo najnoviji. Linija napretka se popunjava pa prelazi na sledeći;
+    strelice levo/desno kruže (bez kraja). Pauza na hover/fokus i dugme Zaustavi (WCAG 2.2.2);
+    uz „Smanji pokrete“ slajder ne kreće sam."""
+    G = [d for d in ucitaj("galerija.json") if d.get("slike")][:SLAJDER_BROJ]
+    slajdovi = "".join(_istaknuto_slajd(d, i) for i, d in enumerate(G))
+    if len(G) < 2:
+        kontrole = ""
+    else:
+        crte = "".join(
+            '<li><button type="button" class="slajder-crta" data-slajd="%d" aria-controls="slajd-%d"%s>'
+            '<span class="vidljivo-samo-citacu">%s</span><span class="slajder-crta-traka" aria-hidden="true"><span></span></span></button></li>'
+            % (i, i + 1, ' aria-current="true"' if i == 0 else "", _bez_html(d["naslov"])) for i, d in enumerate(G))
+        kontrole = ('<div class="slajder-kontrole" hidden>'
+                    '<ol class="slajder-crte">%s</ol>'
+                    '<div class="slajder-dugmad">'
+                    '<button type="button" class="slajder-dugme" data-slajder="pauza" aria-pressed="false">'
+                    '<span class="slajder-ikona-pauza">%s</span><span class="slajder-ikona-pusti" hidden>%s</span>'
+                    '<span class="vidljivo-samo-citacu">Zaustavi automatsko menjanje</span></button>'
+                    '<button type="button" class="slajder-dugme" data-slajder="nazad">%s<span class="vidljivo-samo-citacu">Prethodni događaj</span></button>'
+                    '<button type="button" class="slajder-dugme" data-slajder="napred">%s<span class="vidljivo-samo-citacu">Sledeći događaj</span></button>'
+                    '</div></div>'
+                    '<p class="vidljivo-samo-citacu" data-slajder="najava" aria-live="polite" aria-atomic="true"></p>') % (
+            crte, OCTICONS["pauza"], OCTICONS["pusti"], OCTICONS["chevron-levo"], OCTICONS["chevron-desno"])
+    return ('<section class="sekcija sekcija-bela istaknuto-dogadjaj" aria-labelledby="istaknuto-naslov"><div class="wrap">'
+            '<h2 class="vidljivo-samo-citacu" id="istaknuto-naslov">Najnoviji događaji</h2>'
+            '<div class="slajder" data-slajder-sekunde="%d"><div class="slajdovi">%s</div>%s</div>'
+            '</div></section>') % (SLAJDER_SEKUNDE, slajdovi, kontrole)
 
 
 _MRTVI = None
@@ -1071,8 +1122,22 @@ def ime_naslovne(pdf):
     return re.sub(r"[^a-z0-9]+", "-", n).strip("-")
 
 
+def strana_za_pdf_link(link):
+    """Stranica sa tekstom brošure za PDF link (https://www.ors.rs/storage/files/…, {{ORS-FAJL:…}} ili files/…), ako postoji."""
+    global _STRANE_PDF
+    if _STRANE_PDF is None:
+        _STRANE_PDF = {k.lower(): v for k, v in strane_za_pdf().items()}
+    m = re.search(r"((?:files|brosure|documents)/[^}?#\"]+\.pdf)", unquote(link or ""), re.I)
+    return _STRANE_PDF.get(m.group(1).lower()) if m else None
+
+
+_STRANE_PDF = None
+
+
 def kartica_materijala(naslov, pdf=None, strana=None, kompaktno=False, tip="PDF"):
     hid = "mk-%d" % next(_MK_BR)
+    if pdf and not strana:  # brošura koja ima svoju stranicu vodi prvo na stranicu
+        strana = strana_za_pdf_link(pdf)
     slika = ""
     if pdf:
         put = os.path.join(STATIC, "img", "brosure", ime_naslovne(pdf) + ".webp")
@@ -1157,7 +1222,7 @@ def istaknuti_clanci(arhiva, najvise=9):
 def kartice_vesti(vesti):
     out = []
     for v in vesti:
-        img = ('<img src="%s" alt="" loading="lazy" width="640" height="400">' % slika(v["slika"])) if v.get("slika") else \
+        img = ('<img%s src="%s" alt="" loading="lazy" width="640" height="400">' % (' class="slika-znak"' if je_znak(v["slika"]) else "", slika(v["slika"]))) if v.get("slika") else \
             '<div class="kartica-bez-slike" aria-hidden="true"><span></span><span></span></div>'
         out.append('<article class="kartica">%s<div class="kartica-telo"><span class="oznaka%s">%s</span>'
                    '<h3><a href="%s">%s</a></h3><p>%s</p><span class="datum">%s</span></div></article>'
@@ -1225,6 +1290,32 @@ def pretplata_kalendar():
 def lista_bolesti(bolesti):
     return '<ul class="bolesti-lista">%s</ul>' % "".join(
         '<li><a href="bolest-%s.html">%s<div>%s<span>%s</span></div></a></li>' % (b["slug"], ILUSTRACIJE[b["slug"]]() if b["slug"] in ILUSTRACIJE else "", b["naziv"], b["ukratko"]) for b in bolesti)
+
+
+FOTO_PRICE_BOLESTI = {"reumatoidni-artritis": "ra-jutro", "lupus": "lup-sunce", "sistemska-skleroza": "ss-krema",
+                      "aksijalni-spondiloartritis": "spa-ledja", "psorijazni-artritis": "psa-koza", "fibromijalgija": "fm-umor",
+                      "osteoporoza": "op-kost", "osteoartroza": "oa-koleno", "juvenilni-artritis": "jia-dete"}
+
+
+def prica_bolesti(bolesti):
+    """Stranica Reumatske bolesti kao priča: jedna bolest po sekciji, fotografija, kratak opis i „Saznajte više →“."""
+    izvori = _izvori_slika_bolesti()
+    utm = "?utm_source=ors_rs&utm_medium=referral"
+    out, n = [], 0
+    for b in bolesti:
+        x = izvori.get(FOTO_PRICE_BOLESTI.get(b["slug"], ""))
+        blok = {"id": b["slug"], "naslov": b["naziv"], "link": "bolest-%s.html" % b["slug"],
+                "tekst": '<p class="prica-lid">%s</p><p>%s</p>' % (b["ukratko"], b["uvod"])}
+        if x:
+            _par(x["alt_sr"], x["alt_en"])
+            ime = x["ime"]
+            blok.update(slika="/static/img/bolesti/%s.jpg" % ime, alt=x["alt_sr"], sirina=1200, visina=800,
+                        srcset="{{ROOT}}static/img/bolesti/%s-640.jpg 640w, {{ROOT}}static/img/bolesti/%s.jpg 1200w" % (ime, ime),
+                        izvor='Foto: <a href="%s%s" rel="noopener"><span data-notr>%s</span></a>, <a href="https://unsplash.com/%s" rel="noopener">Unsplash</a>'
+                        % (html.escape(x["autor_url"]), utm, html.escape(x["autor"]), utm))
+        out.append(blok_prica(blok, n % 2 == 1))
+        n += 1
+    return "\n".join(out)
 
 
 # ---------------------------------------------------------------- prošireni tekstovi o bolestima
@@ -2141,7 +2232,7 @@ def napravi_biltene(arhiva, dana=400):
         link = a_ + "vest-%d.html" % a["id"]
         sl = ""
         if a.get("slika"):
-            src = mejl_slika(slika(a["slika"]), a_)
+            src = mejl_slika(slika(raster_za(a["slika"])), a_)
             alt = html.escape(a.get("slika_opis") or SLIKE_ALT.get(a["slika"], ""), quote=True)
             sl = ('<div style="height:22px;line-height:22px;font-size:22px;">&nbsp;</div><a href="%s" target="_blank"><img src="%s" width="520" alt="%s" class="fluid" '
                   'style="width:100%%;max-width:520px;height:auto;border-radius:14px;"></a>' % (link, src, alt))
@@ -2183,7 +2274,7 @@ def napravi_mesecne_biltene(arhiva, broj_meseci=13):
         if prva:
             sl = ('<div style="height:22px;line-height:22px;font-size:22px;">&nbsp;</div><a href="%svest-%d.html" target="_blank"><img src="%s" width="520" alt="%s" class="fluid" '
                   'style="width:100%%;max-width:520px;height:auto;border-radius:14px;"></a>' % (
-                      a_, prva["id"], mejl_slika(slika(prva["slika"]), a_), html.escape(prva.get("slika_opis") or SLIKE_ALT.get(prva["slika"], ""), quote=True)))
+                      a_, prva["id"], mejl_slika(slika(raster_za(prva["slika"])), a_), html.escape(prva.get("slika_opis") or SLIKE_ALT.get(prva["slika"], ""), quote=True)))
         tekst = ""
         for a in reversed(vesti):
             link = a_ + "vest-%d.html" % a["id"]
@@ -2259,7 +2350,7 @@ def slika_kartice(a):
     if not s or u_listi_slika(s, SLIKE_OPIS.get("logo", [])):
         return naslovna_kartice(a)
     m = mala_slika(s)
-    klasa = "vk-grafika" if u_listi_slika(s, SLIKE_OPIS.get("grafika", [])) else ""
+    klasa = "slika-znak" if je_znak(s) else "vk-grafika" if u_listi_slika(s, SLIKE_OPIS.get("grafika", [])) else ""
     lok = os.path.join(STATIC, unquote(m.replace("{{ROOT}}static/", ""))) if m.startswith("{{ROOT}}static/") else None
     if klasa and lok and os.path.exists(lok):
         try:
@@ -2398,8 +2489,8 @@ def telo_clanka(a):
     sl = ""
     slika_kartice(a)  # učitava SLIKE_OPIS
     if a.get("slika") and not slika_u_html(a["slika"], a["html"]) and not u_listi_slika(a["slika"], SLIKE_OPIS.get("logo", [])):
-        sl = '<img class="clanak-slika" src="%s" alt="%s" loading="lazy">' % (
-            slika(a["slika"]), html.escape(a.get("slika_opis") or SLIKE_ALT.get(a["slika"], ""), quote=True))
+        sl = '<img class="clanak-slika%s" src="%s" alt="%s" loading="lazy">' % (
+            " slika-znak" if je_znak(a["slika"]) else "", slika(a["slika"]), html.escape(a.get("slika_opis") or SLIKE_ALT.get(a["slika"], ""), quote=True))
     nap = ""
     if a.get("slike_na_starom_sajtu"):
         nap = '<p class="napomena">Fotografije iz ovog teksta još nisu prenete na novi sajt.</p>'
@@ -2509,7 +2600,7 @@ def stranica_clanka(a, arhiva, i):
                  "publisher": {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/",
                                "logo": {"@type": "ImageObject", "url": SAJT_URL + "/static/img/icon-512.png"}}}
     if a.get("slika"):
-        s = slika(a["slika"])
+        s = slika(raster_za(a["slika"]))
         if s:
             clanak_ld["image"] = s.replace("{{ROOT}}", SAJT_URL + "/") if not s.startswith("http") else s
     if len(_bez_html(opis)) >= 50:
@@ -2578,11 +2669,29 @@ def lep_naziv_fajla(n):
     return n[:1].upper() + n[1:]
 
 
+def strane_za_pdf():
+    """PDF → stranica na kojoj je tekst tog dokumenta (okvir „… u PDF-u“ u bočnoj koloni), za „Čitajte na sajtu“ u listi svih dokumenata."""
+    mapa = {}
+    for put in sorted(glob.glob(os.path.join(SRC, "podaci", "stranice", "*.json"))):
+        d = json.load(open(put, encoding="utf-8"))
+        for b in d.get("bocno", []):
+            if b.get("_block") == "okvir" and "PDF" in (b.get("naslov") or ""):
+                m = re.match(r"\{\{ORS-FAJL:([^}]+)\}\}", b.get("dugme_link") or "")
+                if m:
+                    mapa.setdefault(unquote(m.group(1)), os.path.basename(put)[:-5] + ".html")
+    for put in sorted(glob.glob(os.path.join(SRC, "stranice", "*.html"))):
+        m = re.search(r"<h2>[^<]*u PDF-u</h2>.*?href=\"\{\{ORS-FAJL:([^}]+)\}\}\"", open(put, encoding="utf-8").read(), re.S)
+        if m:
+            mapa.setdefault(unquote(m.group(1)), os.path.basename(put))
+    return mapa
+
+
 def lista_fajlova(fajlovi):
     if LOKALNI_FAJLOVI:  # dokumenti kojih nema ni na starom sajtu se ne nude
         fajlovi = [f for f in fajlovi if os.path.exists(os.path.join(STATIC, "ors-fajlovi", unquote(f["put"])))]
     # Ljudski naslovi po sadržaju dokumenta; null = duplikat ili logotip, ne prikazuje se
     naslovi = ucitaj("fajlovi-naslovi.json")
+    strane = strane_za_pdf()
     lista = []
     for f in fajlovi:
         n = naslovi.get(f["put"], lep_naziv_fajla(f["naziv"]))
@@ -2595,7 +2704,7 @@ def lista_fajlova(fajlovi):
         if gid == "udruzenje":   # dokumenti o udruženju ostaju lista linkova, bez naslovnica
             li = '<li><a href="%s" title="%s"><span class="tip">%s</span><span class="fajl-naslov">%s</span></a></li>' % (fajl(f["put"]), html.escape(n), html.escape(ext), html.escape(n))
         else:   # kartica sa sličicom prve strane (alati/dokumenti-naslovne.py)
-            li = kartica_materijala(html.escape(n), pdf=fajl(f["put"]), tip=html.escape(ext))
+            li = kartica_materijala(html.escape(n), pdf=fajl(f["put"]), strana=strane.get(unquote(f["put"])), tip=html.escape(ext))
         grupe.setdefault(gid, []).append(li)
     delovi = ""
     for i, (gid, gnaslov) in enumerate(GRUPE_FAJLOVA):
@@ -2672,7 +2781,7 @@ def preporuka_meseca(arhiva):
     _par(*uk)
     _par("Pročitajte ceo tekst", "Read the full article")
     sl = mala_slika(a["slika"]) if a.get("slika") else ""
-    slika_html = ('<img src="%s" alt="" width="640" height="400" loading="lazy" decoding="async">' % sl) if sl else '<span class="preporuka-motiv" aria-hidden="true"><span></span><span></span></span>'
+    slika_html = ('<img%s src="%s" alt="" width="640" height="400" loading="lazy" decoding="async">' % (' class="slika-znak"' if je_znak(sl) else "", sl)) if sl else '<span class="preporuka-motiv" aria-hidden="true"><span></span><span></span></span>'
     return ('<article class="preporuka"><div class="preporuka-slika">%s</div><div class="preporuka-telo"><p class="clanak-meta"><time datetime="%s">%s</time></p>'
             '<h3><a href="%s">%s</a></h3><p>%s</p><p><a class="dugme dugme-obrub dugme-mali" href="%s">Pročitajte ceo tekst</a></p></div></article>'
             % (slika_html, a["datum"], lep_datum(a["datum"]), VEST_LINK.get(i, "arhiva.html"), html.escape(a["naslov"], quote=False), uk[0], VEST_LINK.get(i, "arhiva.html")))
@@ -2690,6 +2799,8 @@ def zameni_oznake(s, ctx):
     s = s.replace("{{DOGADJAJI:3}}", lista_dogadjaja(ctx["dogadjaji"][:3]))
     s = s.replace("{{DOGADJAJI:SVE}}", lista_dogadjaja(ctx["dogadjaji"]) + pretplata_kalendar())
     s = s.replace("{{BOLESTI}}", lista_bolesti(ctx["bolesti"]))
+    if "{{BOLESTI:PRICA}}" in s:
+        s = s.replace("{{BOLESTI:PRICA}}", prica_bolesti(ctx["bolesti"]))
     cipovi = ""
     for b in ctx["bolesti"]:
         ilu = re.sub(r'\s(role|aria-label)="[^"]*"', "", ILUSTRACIJE[b["slug"]]() if b["slug"] in ILUSTRACIJE else "").replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1)

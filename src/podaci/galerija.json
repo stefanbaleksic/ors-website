@@ -2,8 +2,7 @@
   {
     "naslov": "Konferencija EULAR PARE 2026",
     "opis": "ORS virtuelni asistent osvojio je prvo mesto u izboru primera dobre prakse na konferenciji EULAR PARE. Predstavnici ORS-a su ga predstavili udruženjima pacijenata iz cele Evrope.",
-    "datum": "novembar 2026.",
-    "vest": 832,
+    "datum": "oktobar 2026.",
     "slike": [
       "/static/ors-slike/posts/November2026/bSfYqUf0P1LfN1mkxRE0.webp",
       "/static/ors-slike/posts/November2026/DISPLEJ.webp"
@@ -11,6 +10,34 @@
     "istaknuta": "/static/ors-slike/posts/November2026/DISPLEJ.webp",
     "slug": "eular-pare-2026",
     "naslovna": "/static/ors-slike/posts/November2026/bSfYqUf0P1LfN1mkxRE0.webp",
+    "fokus": [
+      0.5,
+      0.5
+    ],
+    "obradjena": true
+  },
+  {
+    "naslov": "Konferencija AGORA 2026, Sofija",
+    "opis": "ORS virtuelni asistent osvojio je prvo mesto u izboru primera dobre prakse, a Beograd će biti domaćin konferencije AGORA 2027.",
+    "datum": "septembar 2026.",
+    "vest": 832,
+    "slike": [
+      "/static/ors-slike/posts/November2026/agora-2026-prvo-mesto.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-sertifikat.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-ucesnici.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-ors-na-konferenciji.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-obracanje.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-program-i-vodic.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-rad-u-grupama.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-od-straha-do-poverenja.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-mentalno-zdravlje.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-seksualno-zdravlje.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-sofija-katedrala.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-vecernji-program.webp",
+      "/static/ors-slike/posts/November2026/agora-2026-ucesnici-snimanje.webp"
+    ],
+    "slug": "agora-2026",
+    "naslovna": "/static/ors-slike/posts/November2026/agora-2026-ucesnici.webp",
     "fokus": [
       0.5,
       0.5

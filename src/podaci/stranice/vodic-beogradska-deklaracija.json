@@ -1,0 +1,133 @@
+{
+  "naslov": "Beogradska deklaracija",
+  "meni": "o-nama",
+  "opis": "Poziv udruženja pacijenata Srbije na sistemske promene u zdravstvu: prevencija, rana detekcija, vakcinacija, primarna zaštita i inovativni lekovi.",
+  "uvod": "Poziv za sistemske promene u zdravstvu Srbije. Udruženja pacijenata Srbije upućuju ovaj dokument donosiocima odluka sa ciljem unapređenja zdravstvenog sistema i dostupnosti kvalitetne zdravstvene zaštite svim građanima.",
+  "mrvice": [
+    {
+      "tekst": "Udruženje",
+      "link": "o-nama.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Deklaraciju su objavila udruženja pacijenata Srbije u Beogradu, 4. 2. 2026. Ovo je tekst deklaracije prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original: <a href=\"{{ORS-FAJL:files/Beogradska deklaracija.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Stanje zdravlja naroda",
+      "nivo": "2",
+      "id": "stanje",
+      "u_sadrzaju": "Stanje zdravlja naroda"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Po stopi smrtnosti nalazimo se na samom vrhu Evrope, iako nismo rekorderi po oboljevanju. Suočavamo se sa problemom nezdrave ishrane, visokog procenta pušača, prekomerne upotrebe alkohola i nedovoljne fizičke aktivnosti.</p><p>Građani uglavnom kasno traže lekarsku pomoć, kada bolest već uzme maha. Zdravstveni sistem ne funkcioniše optimalno ni za pacijente, ni za zdravstvene radnike. Kada se konačno postavi dijagnoza, često nedostaju adekvatni lekovi koji bi omogućili oporavak i poboljšanje kvaliteta života.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Prevencija i životne navike",
+      "nivo": "2",
+      "id": "prevencija",
+      "u_sadrzaju": "Prevencija i životne navike"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Prevencija je ključ boljeg zdravlja, a za njenu primenu nisu neophodna velika finansijska sredstva: potrebna je pre svega politička volja i sistematski pristup. Dok god ne promenimo životne navike stanovništva, imaćemo visok nivo rizika od oboljevanja od najtežih bolesti.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Prevencija i životne navike</span></summary><p>Ključni problemi u ponašanju:</p><ul>\n<li>nezdrava ishrana i nedovoljna zastupljenost voća i povrća</li>\n<li>visok procenat pušača, uključujući pasivno pušenje u zatvorenim prostorima</li>\n<li>prekomerna upotreba alkohola</li>\n<li>dostupnost i masovno korišćenje psihoaktivnih supstanci</li>\n<li>nedovoljna fizička aktivnost</li>\n</ul><p>Sve navedeno negativno utiče na javno zdravlje i zahteva sistemske mere prevencije.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Rana detekcija bolesti",
+      "nivo": "2",
+      "id": "rana-detekcija",
+      "u_sadrzaju": "Rana detekcija bolesti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Rana detekcija je od vitalnog značaja za bolju prognozu pacijenta. Kod nas dominira kasno otkrivanje bolesti, kada je mnogo teže postići ozdravljenje.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Rana detekcija bolesti</span></summary><p>Problemi:</p><ul>\n<li>odsustvo obaveznih sistematskih pregleda</li>\n<li>kasno otkrivanje melanoma i drugih malignih oboljenja</li>\n<li>dijagnostikovanje bolesti u uznapredovalim stadijumima</li>\n<li>nedovoljno razvijeni skrining programi</li>\n</ul><p><strong>Potrebno je:</strong> sistemska kampanja za prevenciju i ranu detekciju bolesti. Bez toga će i dalje biti previše pacijenata u terminalnim stadijumima kojima nećemo moći da pružimo adekvatnu pomoć.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vakcinacija",
+      "nivo": "2",
+      "id": "vakcinacija",
+      "u_sadrzaju": "Vakcinacija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Obuhvat vakcinacijom dece i odraslih postaje ozbiljan problem javnog zdravlja. Antivakserski pokret dobija na snazi, što dovodi do alarmantnih posledica.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Vakcinacija</span></summary><p>Posledice:</p><ul>\n<li>učestala pojava malih boginja</li>\n<li>nepotrebna smrtnost starijih od gripa, pneumokoknih infekcija i drugih bolesti koje se mogu sprečiti</li>\n<li>katastrofalan obuhvat HPV vakcinom: 8% (u Hrvatskoj 50%)</li>\n<li>zemlje koje sistematski primenjuju HPV vakcinu gotovo su eliminisale rak grlića materice</li>\n<li>Srbiji će, ovim tempom, trebati nekoliko stotina godina da postigne slične rezultate</li>\n</ul></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Primarna zdravstvena zaštita",
+      "nivo": "2",
+      "id": "primarna-zastita",
+      "u_sadrzaju": "Primarna zdravstvena zaštita"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Primarna zdravstvena zaštita je prvi nivo kontakta građana sa zdravstvenim sistemom. U Srbiji se sprovodi kroz domove zdravlja koji obuhvataju opštu medicinu, pedijatriju, ginekologiju, patronažu, kućno lečenje, stomatologiju, dijagnostiku i specijalističke službe.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Primarna zdravstvena zaštita</span></summary><p>Načela zdravstvene zaštite: poštovanje ljudskih prava, pravičnost, sveobuhvatnost, pristupačnost, kontinuiranost, stalno unapređenje kvaliteta i efikasnost.</p><p>Ključne komponente:</p><ul>\n<li>preventivne mere: vakcinacija, sistematski pregledi, savetovanje, rano otkrivanje</li>\n<li>kurativne mere: dijagnostika i lečenje akutnih i hroničnih bolesti</li>\n<li>patronaža i kućno lečenje: nega i lečenje u kućnim uslovima</li>\n<li>dentalna medicina: osnovna stomatološka zaštita</li>\n<li>specijalističke službe</li>\n</ul></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Uloga izabranog lekara",
+      "nivo": "2",
+      "id": "izabrani-lekar",
+      "u_sadrzaju": "Uloga izabranog lekara"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Izabrani lekar opšte medicine ima široke kompetencije, ali nedovoljno vremena i sistemske podrške da svoje znanje iskoristi optimalno.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Uloga izabranog lekara</span></summary><p><strong>Potencijal.</strong> Uz adekvatnu organizaciju rada, smanjenje opterećenja (do 26 pregleda dnevno) i odgovarajuću materijalnu nadoknadu:</p><ul>\n<li>lekar opšte medicine bi mogao da reši 80% zdravstvenih zahteva</li>\n<li>specijalista opšte medicine do 95% zdravstvenih zahteva</li>\n<li>ostalih 5–20% bi se uputilo na viši nivo zaštite</li>\n</ul><p><strong>Značaj.</strong> Uspešno rešavanje zdravstvenih potreba na nivou primarne zaštite je najkorisnije i najjeftinije za građane i državu, a čuva kapacitete specijalizovanih ustanova za strogo definisana stanja. Primarna zdravstvena zaštita je čuvar zdravlja naroda i čuvar državne kase.</p><p><strong>Trenutni problemi:</strong></p><ul>\n<li>poželjan odnos lekar : specijalista je 30 : 70, a trenutno je obrnut</li>\n<li>mladi lekari nisu motivisani zbog prevelikog broja pregleda, ogromne administracije i niskih primanja</li>\n<li>nedostaje mogućnost za akademski razvoj u primarnoj zdravstvenoj zaštiti</li>\n</ul></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Inovativni lekovi",
+      "nivo": "2",
+      "id": "inovativni-lekovi",
+      "u_sadrzaju": "Inovativni lekovi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Inovativni lekovi menjaju tok bolesti i predstavljaju najvažnije oružje savremene medicine u borbi za poboljšanje javnog zdravlja.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Inovativni lekovi</span></summary><p>Ključna postignuća:</p><ul>\n<li>HIV: transformacija iz smrtonosne u hroničnu bolest</li>\n<li>hepatitis C: izlečenje u 95% slučajeva nakon 12 nedelja terapije</li>\n<li>karcinomi: u razvijenim zemljama petogodišnje preživljavanje preko 75%</li>\n<li>HPV vakcina: 95% smanjenje smrtnosti</li>\n</ul><p><strong>Društveni uticaj.</strong> Inovativni lekovi smanjuju potrebu za bolničkim lečenjem, skraćuju bolovanja, omogućavaju duži radni vek i povećavaju produktivnost. Postoji direktna veza između ulaganja u lekove, zdravstvenih ishoda i ekonomskog prosperiteta.</p><p>Srbija se po dostupnosti inovativnih lekova nalazi pri samom dnu Evrope: Bugarska ima 6 puta više inovativnih lekova, Hrvatska i Mađarska 3 puta više, a Rumunija dvostruko više.</p><p>Ulaganja u lekove po glavi stanovnika godišnje: Srbija oko 130 evra, prosek Centralne i Istočne Evrope skoro dvostruko više, a prosek EU skoro četiri puta više.</p><p>Medicina ulazi u eru personalizovane terapije sa biološkim, genskim, CAR-T terapijama i mRNK vakcinama. Broj novih lekova godišnje povećao se sa 10–20 na 40–50. Da bi naše društvo koristilo ove napretke, akcija je potrebna danas.</p><p>Predložena rešenja:</p><ul>\n<li><strong>Povećanje ulaganja u zdravstvo.</strong> Ovo mora postati prioritet. Sadašnjim tempom nikada nećemo dostići ni zemlje regiona.</li>\n<li><strong>Sistemsko finansiranje inovativnih lekova.</strong> Formiranje izdvojene budžetske linije u Finansijskom planu RFZO za ulazak inovativnih lekova na Listu lekova. Ovo rešenje je dokazano uspešno u većini evropskih zemalja i obezbeđuje potpunu kontrolu troškova.</li>\n</ul></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zaključak i poziv na akciju",
+      "nivo": "2",
+      "id": "poziv",
+      "u_sadrzaju": "Zaključak i poziv na akciju"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pozivamo donosioce odluka da:</p><ul>\n<li>prepoznaju hitnost reforme zdravstvenog sistema</li>\n<li>povećaju ulaganja u prevenciju i ranu detekciju</li>\n<li>unaprede primarnu zdravstvenu zaštitu i uslove rada</li>\n<li>obezbede sistemsko finansiranje inovativnih lekova</li>\n<li>shvate da je ulaganje u zdravstvo investicija, a ne trošak</li>\n</ul><p>Jer zdravlje naroda je osnova prosperiteta društva.</p><p>U Beogradu, 4. 2. 2026.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Deklaracija u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Beogradska deklaracija.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original dokumenta.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-briselska-deklaracija.html\">Briselska deklaracija</a></p>\n<p><a href=\"tema-agora.html\">Agora: zagovaranje u regionu</a></p>"
+    }
+  ]
+}

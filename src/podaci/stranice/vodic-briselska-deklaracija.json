@@ -1,0 +1,78 @@
+{
+  "naslov": "Briselska deklaracija o reumatskim i mišićno-koštanim bolestima",
+  "meni": "o-nama",
+  "opis": "Evropska deklaracija koja traži prioritet za reumatske i mišićno-koštane bolesti, istraživanja, uključenost obolelih i brz pristup kvalitetnom lečenju.",
+  "uvod": "Deklaracija predstavnika obolelih, lekara i drugih zdravstvenih radnika u Evropi, upućena Evropskom savetu, Komisiji i državama članicama EU.",
+  "mrvice": [
+    {
+      "tekst": "Udruženje",
+      "link": "o-nama.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Ovo je tekst deklaracije prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original: <a href=\"{{ORS-FAJL:files/Briselska-deklaracija-finalno.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Budući da",
+      "nivo": "2",
+      "id": "buduci-da",
+      "u_sadrzaju": "Budući da"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Budući da reumatske bolesti i bolesti mišićno-koštanog sistema pogađaju više od četvrtine Evropljana (približno 120 miliona) svih uzrasta i da su najčešći pojedinačni uzrok telesnog invaliditeta, a zbog dugotrajnih odsustvovanja sa radnog mesta i plaćanja invalidskih naknada one su prve među bolestima po društvenim i ekonomskim posledicama;</li>\n<li>Budući da ljudi sa reumatskim bolestima i bolestima mišićno-koštanog sistema često imaju ozbiljna ograničenja u samostalnom funkcionisanju i suočavaju se sa diskriminacijom i stavovima koji ograničavaju njihovo potpuno učešće u društvenom životu,</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Predlažemo",
+      "nivo": "2",
+      "id": "predlazemo",
+      "u_sadrzaju": "Predlažemo"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Mi, kao predstavnici lica sa bolestima mišićno-koštanog sistema, obolelih od artritisa, lekara i drugih zdravstvenih radnika u Evropi, predlažemo sledeće:</p><ol>\n<li>Evropska unija i njene države članice trebalo bi da prepoznaju socijalno-ekonomski značaj reumatskih i bolesti mišićno-koštanog sistema kod bolesnika svih starosnih doba i da im daju odgovarajući prioritet.</li>\n<li>Hitno je potrebno dati prednost osnovnim i kliničkim ispitivanjima vezanim za uzroke, pokazatelje ishoda bolesti, lečenje i posledice ovih hroničnih bolesti.</li>\n<li>Evropska unija i njene države članice trebalo bi da omoguće da svi ljudi sa invaliditetom uzrokovanim reumatskim bolestima i bolestima mišićno-koštanog sistema imaju pravo da se u potpunosti uključe u društvo. To znači da bi trebalo poboljšati sve činioce koji utiču na životnu sredinu i način života obolelih, raspoloživost sredstava koja omogućuju samostalnost obolelih i poštovanje njihovih prava na prilagodljive uslove u obrazovnim institucijama i na radnom mestu.</li>\n<li>Obolelima od reumatskih bolesti i bolesti mišićno-koštanog sistema trebalo bi odmah omogućiti pristup visokokvalitetnom lečenju i nezi, idealno u specijalizovanim centrima, čime bi se dugoročno maksimalno unapredio njihov kvalitet života.</li>\n<li>Lečenje reumatskih bolesti i bolesti mišićno-koštanog sistema u svakoj od država članica Evropske unije trebalo bi da bude u skladu sa preporukama utemeljenim na naučnim dokazima.</li>\n<li>Oboleli od reumatskih bolesti i bolesti mišićno-koštanog sistema najbolje znaju kako je živeti sa tim bolestima, pa bi trebalo da budu uključeni u osmišljavanje, pružanje i ocenjivanje usluga koje im se pružaju.</li>\n</ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zato tražimo",
+      "nivo": "2",
+      "id": "trazimo",
+      "u_sadrzaju": "Zato tražimo"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>I zato tražimo od Evropskog saveta, Komisije i država članica da omoguće sprovođenje ovih preporuka kroz evropsku strategiju i nacionalne akcione planove.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Deklaracija u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Briselska-deklaracija-finalno.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Srpski prevod i <a href=\"{{ORS-FAJL:files/Brussels-Declaration.pdf}}\">original na engleskom</a>.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-beogradska-deklaracija.html\">Beogradska deklaracija</a></p>\n<p><a href=\"tema-eular.html\">EULAR</a></p>"
+    }
+  ]
+}

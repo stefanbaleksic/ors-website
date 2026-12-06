@@ -1,6 +1,30 @@
 [
   {
     "datum": "2026-12-05",
+    "naslov": "Ceo izveštaj sa konferencije AGORA 2026",
+    "opis": "Vest o prvom mestu ORS virtuelnog asistenta na konferenciji AGORA 2026 u Sofiji sada donosi ceo izveštaj Ljiljane Stupar: radionice o veštačkoj inteligenciji, vakcinaciji, poverenju u lečenje, ishrani, mentalnom zdravlju i remisiji, sa fotografijama i pobedničkim posterom.",
+    "link": "vest-832.html",
+    "naslov_en": "The full report from the AGORA 2026 conference",
+    "opis_en": "The news item about the ORS Virtual Assistant winning first place at the AGORA 2026 conference in Sofia now includes Ljiljana Stupar's full report: workshops on artificial intelligence, vaccination, trust in treatment, nutrition, mental health and remission, with photos and the winning poster."
+  },
+  {
+    "datum": "2026-12-05",
+    "naslov": "Brošura o biosimilarima kao stranica",
+    "opis": "Ceo tekst brošure „Biosimilari: šta treba da razmotre pacijenti?“ sada se čita na sajtu, sa sadržajem, dugmetom za štampu i napomenom ORS-a o tome šta se promenilo od nastanka brošure. Stranice lekova koji imaju biosimilare vode na nju.",
+    "link": "vodic-biosimilari.html",
+    "naslov_en": "The biosimilars brochure as a web page",
+    "opis_en": "The full text of the brochure “Biosimilars: what should patients consider?” can now be read on the website, with a table of contents, a print button and a note from ORS on what has changed since the brochure was written. The pages of medicines that have biosimilars link to it."
+  },
+  {
+    "datum": "2026-12-05",
+    "naslov": "Bolesti, podrška, članstvo i donacije kao priča",
+    "opis": "Stranice Reumatske bolesti, Podrška, Članstvo i Podržite ORS sada su niz kratkih sekcija sa fotografijom, a dugme „Saznajte više“ vodi na stranicu sa detaljima. Nove su stranice o helperima, grupama po bolestima, psihološkom kutku, vežbama, kursu samopomoći i pogodnostima za članove.",
+    "link": "podrska.html",
+    "naslov_en": "Diseases, support, membership and donations as a story",
+    "opis_en": "The Rheumatic diseases, Support, Membership and Support ORS pages are now a series of short sections with a photo, and the “Learn more” button leads to a page with the details. There are new pages about helpers, disease groups, the psychology corner, exercise, the self-management course and member benefits."
+  },
+  {
+    "datum": "2026-12-05",
     "naslov": "Nova stranica mobilne aplikacije",
     "opis": "Stranica aplikacije ORS-a prikazuje novi prototip kroz pet ključnih ekrana, a svaka funkcija ima svoju stranicu sa više ekrana i objašnjenja: dnevnik, mapa zglobova, kalendar, terapija, izveštaj, pristupačnost i privatnost.",
     "link": "mobilna-aplikacija.html",

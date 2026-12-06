@@ -1,0 +1,105 @@
+{
+  "naslov": "Grupe po bolestima",
+  "meni": "podrska",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    }
+  ],
+  "opis": "Grupe ORS-a za sistemsku sklerozu i fibromijalgiju: kontakt osobe i tekstovi o ovim bolestima.",
+  "uvod": "Za sistemsku sklerozu i fibromijalgiju ORS ima posebne grupe. Svaka grupa ima kontakt osobu kojoj možete da se javite.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Kontakt osobe",
+      "nivo": "2",
+      "id": "kontakt"
+    },
+    {
+      "_block": "osobe",
+      "stavke": [
+        {
+          "ime": "Tijana Bojanić",
+          "grad": "Grupa za sistemsku sklerozu",
+          "boja": "roze",
+          "inicijali": "TB",
+          "mesto": "Kontakt osoba",
+          "telefon": "060 33 44 692",
+          "link": "bolest-sistemska-skleroza.html",
+          "link_tekst": "O sistemskoj sklerozi"
+        },
+        {
+          "ime": "Marija Bučić",
+          "grad": "Grupa za fibromijalgiju",
+          "boja": "rezeda",
+          "inicijali": "MB",
+          "mesto": "Kontakt osoba",
+          "telefon": "060 33 66 840",
+          "mejl": "mbucic@ors.rs",
+          "link": "bolest-fibromijalgija.html",
+          "link_tekst": "O fibromijalgiji"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Tekstovi o sistemskoj sklerozi",
+      "nivo": "2",
+      "id": "sistemska-skleroza"
+    },
+    {
+      "_block": "tekstovi_teme",
+      "tema": "sistemska-skleroza",
+      "broj": 4
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Tekstovi o fibromijalgiji",
+      "nivo": "2",
+      "id": "fibromijalgija"
+    },
+    {
+      "_block": "tekstovi_teme",
+      "tema": "fibromijalgija",
+      "broj": 4
+    },
+    {
+      "_block": "veze",
+      "naslov": "Ostali oblici podrške",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Helperi",
+          "opis": "Razgovor sa nekim ko i sam živi sa reumatskom bolešću.",
+          "link": "podrska-helperi.html"
+        },
+        {
+          "naslov": "Psihološki kutak",
+          "opis": "Tekstovi o suočavanju sa bolom, stresom i promenama.",
+          "link": "podrska-psiholoski-kutak.html"
+        },
+        {
+          "naslov": "Vežbe za članove",
+          "opis": "Tai-Chi, joga i onlajn pilates.",
+          "link": "podrska-vezbe.html"
+        },
+        {
+          "naslov": "Kurs samopomoći",
+          "opis": "Šest nedelja radionica o bolu, umoru i obavezama.",
+          "link": "podrska-kurs-samopomoci.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}

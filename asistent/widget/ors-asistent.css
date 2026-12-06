@@ -1,19 +1,19 @@
 /* ORS asistent: izgled widgeta. Koristi boje (tokene) sajta, pa sam prati tamni režim,
    font za disleksiju i veći tekst. Rezervne vrednosti važe ako se widget ugradi na drugi sajt. */
 .orsa {
-  --orsa-roze: var(--roze, #B8188A);
-  --orsa-roze-tamna: var(--roze-tamna, #8E0F69);
-  --orsa-roze-svetla: var(--roze-svetla, #FBEAF4);
-  --orsa-rezeda-tamna: var(--rezeda-tamna, #1B735D);
-  --orsa-rezeda-svetla: var(--rezeda-svetla, #E5F6F0);
-  --orsa-pozadina: var(--bela, #fff);
-  --orsa-krem: var(--krem, #FFFAF6);
-  --orsa-tekst: var(--tekst, #2B2330);
-  --orsa-tekst-2: var(--tekst-2, #5A5060);
-  --orsa-linija: var(--linija, #EADDE5);
-  --orsa-napomena: var(--napomena, #FFF6E5);
-  --orsa-napomena-ivica: var(--napomena-ivica, #E0A23A);
-  font-family: var(--font, system-ui, sans-serif);
+  --orsa-roze: var(--brand-color-primary-emphasis, var(--roze, #B8188A));
+  --orsa-roze-tamna: var(--brand-color-primary-strong, var(--roze-tamna, #8E0F69));
+  --orsa-roze-svetla: var(--brand-color-primary-muted, var(--roze-svetla, #FBEAF4));
+  --orsa-rezeda-tamna: var(--brand-color-secondary-strong, var(--rezeda-tamna, #1B735D));
+  --orsa-rezeda-svetla: var(--brand-color-secondary-muted, var(--rezeda-svetla, #E5F6F0));
+  --orsa-pozadina: var(--overlay-bg-color, var(--bela, #fff));
+  --orsa-krem: var(--bg-color-muted, var(--krem, #FFFAF6));
+  --orsa-tekst: var(--fg-color-default, var(--tekst, #2B2330));
+  --orsa-tekst-2: var(--fg-color-muted, var(--tekst-2, #5A5060));
+  --orsa-linija: var(--border-color-default, var(--linija, #EADDE5));
+  --orsa-napomena: var(--bg-color-attention-muted, var(--napomena, #FFF6E5));
+  --orsa-napomena-ivica: var(--border-color-attention-emphasis, var(--napomena-ivica, #E0A23A));
+  font-family: var(--font-family-sans, var(--font, system-ui, sans-serif));
   color: var(--orsa-tekst);
   line-height: 1.55;
 }
@@ -110,7 +110,7 @@ html[data-tema="tamna"] .orsa-hitno { color: #1d1720; }
   min-height: 48px; padding: 0 18px; align-self: flex-end;
   background: var(--orsa-roze); color: #fff; border: 2px solid transparent; border-radius: var(--r-sm, 8px); font-weight: 700;
 }
-.orsa-posalji:hover { background: var(--orsa-roze-tamna); }
+.orsa-posalji:hover { background: var(--brand-color-primary-emphasis-strong, var(--orsa-roze-tamna)); }
 html[data-tema="tamna"] .orsa-posalji:hover { background: #A0127A; }
 .orsa-posalji:disabled { opacity: .55; cursor: wait; }
 
@@ -125,3 +125,4 @@ html[data-tema="tamna"] .orsa-posalji:hover { background: #A0127A; }
 }
 @media print { .orsa { display: none; } }
 .orsa-demo { display: inline-block; vertical-align: middle; margin-left: 4px; padding: 2px 8px; font-size: .72rem; font-weight: 700; letter-spacing: .02em; border-radius: var(--r-xs, 6px); background: var(--orsa-napomena); color: #7A4500; border: 1px solid var(--orsa-napomena-ivica); }
+html[data-tema="tamna"] .orsa-demo { color: var(--fg-color-attention, #F2CC60); }

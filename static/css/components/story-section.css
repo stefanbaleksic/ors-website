@@ -1,0 +1,42 @@
+/* Story section (priča): pregledna stranica kao niz sekcija, jedna ideja po sekciji.
+   Slika i tekst se smenjuju levo/desno, ispod teksta je providno dugme „Saznajte više →“ ka podstranici.
+   Klase: .prica-strana (omot), .prica-red (+ -obrnuto, -bez-slike), .prica-slika, .prica-tekst, .prica-korak,
+   .prica-vise, .prica-izvor, .prica-sadrzaj (obični blokovi između sekcija), .prica-veze (kartice-veza na kraju); .prica-okviri i .poziv su u cta-banner.css. */
+.prica-strana{ padding-top: var(--space-12); padding-bottom: var(--space-16); }
+
+.prica-red{ display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-12); align-items: center; margin: 0 0 var(--space-16); }
+.prica-red-obrnuto .prica-slika{ order: 2; }
+.prica-red-bez-slike{ grid-template-columns: minmax(0, 1fr); }
+
+.prica-slika{ margin: 0; padding: 0 var(--space-4) var(--space-4) 0; }
+.prica-red-obrnuto .prica-slika{ padding: 0 0 var(--space-4) var(--space-4); }
+/* Pomerena obojena pozadina iza slike: roze, pa rezeda u obrnutim sekcijama */
+.prica-slika > img{ display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--border-radius-large); box-shadow: var(--space-4) var(--space-4) 0 var(--brand-color-primary-muted); }
+.prica-red-obrnuto .prica-slika > img{ box-shadow: calc(-1 * var(--space-4)) var(--space-4) 0 var(--brand-color-secondary-muted); }
+.prica-slika > figure{ margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
+.prica-izvor{ margin: var(--space-6) 0 0; font-size: var(--font-size-body-small); color: var(--fg-color-muted); }
+
+.prica-tekst{ max-width: 34em; }
+.prica-red .prica-tekst h2{ margin: 0 0 var(--space-3); font-size: clamp(1.5rem, 3vw, 2rem); line-height: 1.2; }
+.prica-tekst p{ font-size: 1.05rem; }
+/* .prica-tekst ispred, da pobedi veličinu pasusa iznad bez !important */
+.prica-tekst .prica-korak, .prica-korak{ margin: 0 0 var(--space-2); font-weight: var(--font-weight-semibold); color: var(--brand-color-secondary-strong); text-transform: uppercase; letter-spacing: .06em; font-size: var(--font-size-body-medium); }
+.prica-vise{ margin: var(--space-4) 0 0; }
+
+.prica-sadrzaj{ max-width: 56rem; margin: 0 auto var(--space-16); }
+.prica-sadrzaj > h2:first-child{ margin-top: 0; }
+
+.prica-veze{ margin: 0 0 var(--space-12); }
+.prica-veze h2{ margin: 0 0 var(--space-4); font-size: clamp(1.4rem, 2.6vw, 1.75rem); }
+
+
+@media (max-width: 767.98px){
+  .prica-strana{ padding-top: var(--space-8); }
+  .prica-red{ grid-template-columns: minmax(0, 1fr); gap: var(--space-8); margin-bottom: var(--space-12); }
+  .prica-red-obrnuto .prica-slika{ order: 0; }
+}
+
+/* Brzi izbor iznad priče (npr. čipovi bolesti) i istaknuta prva rečenica sekcije */
+.prica-izbor{ margin: 0 0 var(--space-16); }
+.prica-izbor-naslov{ margin: 0 0 var(--space-3); font-size: var(--font-size-title-small); }
+.prica-tekst .prica-lid{ font-size: var(--font-size-title-medium); font-weight: var(--font-weight-semibold); line-height: 1.4; }

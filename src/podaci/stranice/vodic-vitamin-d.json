@@ -1,0 +1,111 @@
+{
+  "naslov": "Vitamin D i osteoporoza",
+  "meni": "bolesti",
+  "opis": "Zašto je vitamin D važan kod osteoporoze, koliko vam je potrebno, kako ga dobiti iz sunca i hrane i kratak upitnik o unosu vitamina D.",
+  "uvod": "Imate osteoporozu? Ne zaboravite vitamin D. Saznajte na koji način vitamin D pomaže da se zaštitite od osteoporoze.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Brošuru je 2009. pripremila kompanija Merck Sharp & Dohme. Ona ne zamenjuje savet vašeg lekara ili farmaceuta. Ovo je tekst brošure prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"{{ORS-FAJL:files/Vitamin-D-Brosura-za-pacijente-mart-2014.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je osteoporoza?",
+      "nivo": "2",
+      "id": "sta-je",
+      "u_sadrzaju": "Šta je osteoporoza?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Osteoporoza predstavlja slabljenje kostiju koje postaju krte zbog gubitka kalcijuma u koštanom tkivu. Zbog toga kosti postaju znatno tanje, krte i lomljive.</p><p><strong>Kako ona utiče na mene?</strong> Kada žena prolazi kroz menopauzu, promene u nivou hormona imaju značajno dejstvo na njene kosti. Ovo povećava rizik od osteoporoze.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Držite osteoporozu pod kontrolom",
+      "nivo": "2",
+      "id": "pod-kontrolom",
+      "u_sadrzaju": "Držite osteoporozu pod kontrolom"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U borbi protiv osteoporoze bitna su četiri osnovna elementa, koja su u službi prevencije preloma kostiju: terapija, vitamin D, kalcijum i fizička aktivnost.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Držite osteoporozu pod kontrolom</span></summary><p><strong>Vaša terapija.</strong> Vaš doktor vam je možda propisao terapiju kao deo lečenja osteoporoze. Postoji nekoliko načina lečenja. Suplementi kalcijuma i vitamina D se takođe često preporučuju kako bi se obezbedio njihov neophodan unos i poboljšalo delovanje leka. Bez obzira na vrstu propisane terapije, bitno je da lekove uzimate tačno prema uputstvu lekara.</p><p><strong>Vitamin D</strong> je neophodan za apsorpciju kalcijuma iz hrane i suplemenata koje unosimo. On takođe reguliše količinu kalcijuma u krvi i količinu kalcijuma koja se ugrađuje u kosti.</p><p><strong>Kalcijum</strong> je važan hranljivi sastojak za vaše telo i zdravlje. Pomaže rad srca, mišića i nerava, a važan je i za očuvanje zdravih kostiju: 99% kalcijuma u telu skladišti se u kostima i zubima.</p><p><strong>Fizička aktivnost.</strong> Možda ste sa lekarom razgovarali o promeni načina života, kao što je uvođenje fizičke aktivnosti. Vežbe opterećenja, kao što su kućni poslovi, baštovanstvo, šetnja, ples i upotreba sprava za vežbanje, mogu da pomognu u sprečavanju gubitka gustine kostiju. Vežbanje takođe poboljšava snagu mišića, koordinaciju i ravnotežu. Potražite savet lekara o fizičkoj aktivnosti koja vam najviše odgovara prema godinama i zdravstvenom stanju.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zašto je vitamin D tako važan?",
+      "nivo": "2",
+      "id": "zasto-vitamin-d",
+      "u_sadrzaju": "Zašto je vitamin D tako važan?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Vitamin D pomaže da vaše kosti dobiju kalcijum iz hrane i suplemenata, održavajući ih zdravim. Osobe koje ne unose dovoljnu količinu vitamina D gube koštanu gustinu. Zato je vitamin D neophodan u lečenju osteoporoze.</p><p>Važno je naglasiti da bi žene u postmenopauzi koje imaju osteoporozu trebalo da uzimaju dovoljnu količinu vitamina D. Razgovarajte sa svojim lekarom da biste saznali da li uzimate dovoljno vitamina D.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako dobijam vitamin D?",
+      "nivo": "2",
+      "id": "kako-dobijam",
+      "u_sadrzaju": "Kako dobijam vitamin D?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Izlaganje sunčevoj svetlosti i unošenje određenih namirnica može da poboljša vaš unos vitamina D. Ukoliko ne možete da obezbedite dovoljnu količinu vitamina D, potrebno je da uzimate suplement vitamina D.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Kako dobijam vitamin D?</span></summary><p><strong>Sunčeva svetlost.</strong> Vaša koža proizvodi vitamin D uz pomoć ultraljubičaste svetlosti (UVB zraka) sunca, a zatim ga telo skladišti da bi ga kasnije iskoristilo. Količina vitamina D koju telo proizvede zavisi od doba dana, godišnjeg doba, mesta izlaganja i pigmentacije kože. Bez obzira na značaj sunca u stvaranju vitamina D, pametno je ograničiti izlaganje suncu da biste smanjili rizik od raka kože.</p><p><strong>Hrana.</strong> Vitamin D je u prirodnom obliku prisutan u samo nekoliko namirnica. Može se naći u masnoj ribi, kao što su skuša, losos i tuna, kao i u žumancu i maslacu.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koliko vitamina D mi je potrebno?",
+      "nivo": "2",
+      "id": "koliko",
+      "u_sadrzaju": "Koliko vitamina D mi je potrebno?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ukoliko imate osteoporozu, potrebno je da povećate unos vitamina D u odnosu na prosečnu osobu: oko 800 i.j. (internacionalnih jedinica) dnevno.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Koliko vitamina D mi je potrebno?</span></summary><p>Čak i ako svakog dana unesete sve dole navedene namirnice, to će još uvek biti samo polovina potrebnog dnevnog unosa vitamina D. Zato vam dopunski vitamin D može biti neophodan, a lekar može da vam ga propiše kao deo lečenja osteoporoze.</p><table class=\"uska\"><caption>Vitamin D u pojedinim namirnicama</caption><thead><tr><th scope=\"col\">Namirnica</th><th scope=\"col\">Količina</th><th scope=\"col\">Vitamin D</th></tr></thead><tbody><tr><td>Jaje</td><td>1 jaje</td><td>36 i.j.</td></tr><tr><td>Ovsene pahuljice</td><td>30 g</td><td>52 i.j.</td></tr><tr><td>Maslac</td><td>10 g</td><td>6 i.j.</td></tr><tr><td>Pržena jagnjeća džigerica</td><td>100 g</td><td>36 i.j.</td></tr><tr><td>Riba</td><td>100 g</td><td>284–352 i.j.</td></tr><tr><td>Švajcarski sir</td><td>25 g</td><td>11 i.j.</td></tr></tbody></table></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li dobijate dovoljno vitamina D?",
+      "nivo": "2",
+      "id": "upitnik",
+      "u_sadrzaju": "Da li dobijate dovoljno vitamina D?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Odgovorite brzo sa „da“ ili „ne“ na ova pitanja da biste saznali više o svom nivou vitamina D:</p><ol>\n<li>Da li provodite manje od 10 minuta dnevno napolju (sa delom tela izloženim sunčevoj svetlosti)?</li>\n<li>Da li ste razgovarali sa lekarom o tome da li unosite dovoljno kalcijuma i vitamina D?</li>\n<li>Da li u vašoj dnevnoj ishrani ima malo namirnica koje sadrže vitamin D, kao što su masna riba ili džigerica?</li>\n</ol><p>Ova pitanja su osmišljena da vam pomognu da razmišljate o svom zdravlju, a nisu predviđena da daju dijagnozu. Ukoliko ste zabrinuti ili niste sigurni da li dobijate dovoljno vitamina D, razgovarajte o tome sa svojim lekarom.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Brošura u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Vitamin-D-Brosura-za-pacijente-mart-2014.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa slikama i literaturom.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-osteoporoza.html\">Vodič o osteoporozi</a></p>\n<p><a href=\"vodic-kalcijum.html\">Kalcijum u hrani</a></p>\n<p><a href=\"vodic-test-rizika-osteoporoza.html\">Test rizika za osteoporozu</a></p>"
+    }
+  ]
+}

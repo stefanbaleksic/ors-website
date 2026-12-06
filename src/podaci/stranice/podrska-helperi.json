@@ -1,0 +1,120 @@
+{
+  "naslov": "Helperi ORS-a",
+  "meni": "podrska",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    }
+  ],
+  "opis": "Helperi ORS-a u Beogradu, Novom Sadu, Nišu, Kragujevcu i Užicu: ko su, kada rade i kako da ih pozovete.",
+  "uvod": "Helper je obučeni volonter ORS-a koji i sam ima reumatsku bolest. Pozovite ga kada vam treba neko ko razume.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Šta helper radi",
+      "nivo": "2",
+      "id": "sta-radi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Helper je obučeni volonter ORS-a koji i sam ima reumatsku bolest. Može da vas sasluša, objasni kako funkcioniše sistem, uputi vas na prava mesta i pomogne oko učlanjenja. Helper ne postavlja dijagnozu i ne menja terapiju.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Helperi u vašem gradu",
+      "nivo": "2",
+      "id": "gradovi"
+    },
+    {
+      "_block": "osobe",
+      "stavke": [
+        {
+          "ime": "Tijana Bojanić",
+          "grad": "Beograd",
+          "boja": "roze",
+          "inicijali": "TB",
+          "mesto": "Institut za reumatologiju, Resavska 69, kabinet za radnu terapiju, 1. sprat",
+          "termin": "Naizmenično: jedne nedelje ponedeljak, sreda i petak, sledeće utorak i četvrtak, 8–12 h",
+          "napomena": "Za razgovor uživo i preuzimanje članske karte prvo pozovite helpera, radnim danima od 8 do 12 h.",
+          "telefon": "060 33 44 692",
+          "mejl": "helper.bg@ors.rs"
+        },
+        {
+          "ime": "Kancelarija ORS-a",
+          "grad": "Novi Sad, Jodna banja",
+          "boja": "rezeda",
+          "inicijali": "NS",
+          "mesto": "Specijalna bolnica za reumatske bolesti",
+          "telefon": "060 33 44 672"
+        },
+        {
+          "ime": "Danijela Janković",
+          "grad": "Niš, Niška banja",
+          "boja": "rezeda",
+          "inicijali": "DJ",
+          "telefon": "060 33 66 842"
+        },
+        {
+          "ime": "Gordana Matić",
+          "grad": "Kragujevac",
+          "boja": "roze",
+          "inicijali": "GM",
+          "telefon": "060 33 44 628"
+        }
+      ]
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p class=\"mt\">Kontakt za Užice je na stranici <a href=\"kontakt.html#podruznice\">Kontakt i podružnice</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pre nego što pozovete",
+      "nivo": "2",
+      "id": "pre-poziva"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Odgovore na pitanja koja helperi najčešće dobijaju, o uputima, lekovima, bolovanju i članstvu, pronaći ćete i na stranici <a href=\"cesta-pitanja.html\">Najčešća pitanja</a>.</p>"
+    },
+    {
+      "_block": "veze",
+      "naslov": "Ostali oblici podrške",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Grupe po bolestima",
+          "opis": "Grupe za sistemsku sklerozu i fibromijalgiju.",
+          "link": "podrska-grupe.html"
+        },
+        {
+          "naslov": "Psihološki kutak",
+          "opis": "Tekstovi o suočavanju sa bolom, stresom i promenama.",
+          "link": "podrska-psiholoski-kutak.html"
+        },
+        {
+          "naslov": "Vežbe za članove",
+          "opis": "Tai-Chi, joga i onlajn pilates.",
+          "link": "podrska-vezbe.html"
+        },
+        {
+          "naslov": "Kurs samopomoći",
+          "opis": "Šest nedelja radionica o bolu, umoru i obavezama.",
+          "link": "podrska-kurs-samopomoci.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Članovi dobijaju više",
+      "dugme_boja": "roze",
+      "dugme_link": "clanstvo.html",
+      "dugme_tekst": "Učlani se",
+      "tekst": "<p>Vežbe po sniženim cenama, predavanja i popuste kod partnera.</p>"
+    }
+  ]
+}

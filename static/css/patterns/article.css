@@ -194,3 +194,10 @@ dl.recnik dd{ margin: 0; }
 .tekst .ilustracija .il-stavke li.il-rezeda::before{ background: var(--illustration-secondary-color); }
 
 .tekst .ilustracija figcaption{ margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border-color-default); font-size: .875rem; color: var(--fg-color-muted); }
+
+/* Dve fotografije sa potpisom jedna pored druge (uspravne fotografije u izveštajima) */
+.clanak-figure-par{ display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 1.4em 0; align-items: start; }
+
+.clanak-figure-par .clanak-figura{ margin: 0; }
+
+@media (max-width: 520px){ .clanak-figure-par{ grid-template-columns: 1fr; } }

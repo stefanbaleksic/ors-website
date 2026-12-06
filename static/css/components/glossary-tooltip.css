@@ -1,5 +1,5 @@
 /* Oblačić sa objašnjenjem pojma iz rečnika (a.pojam u tekstu). Pozicija se računa u site.js. */
-.pojam-oblacic { position: absolute; z-index: 60; display: grid; gap: var(--space-1); padding: var(--space-3) var(--space-4); border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); background: var(--bg-color-surface); color: var(--fg-color-content); box-shadow: var(--shadow-floating-small); font-size: .95rem; line-height: 1.5; }
+.pojam-oblacic { position: absolute; z-index: 60; display: grid; gap: var(--space-1); padding: var(--space-3) var(--space-4); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--overlay-bg-color); color: var(--fg-color-default); box-shadow: var(--shadow-floating-small); font-size: .95rem; line-height: 1.5; }
 
 .pojam-oblacic[hidden] { display: none; }
 
