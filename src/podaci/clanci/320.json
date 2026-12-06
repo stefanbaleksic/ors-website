@@ -7,5 +7,5 @@
  ],
  "slika": "/static/ors-slike/images/ciljano-lečenje.webp",
  "izvod": "Vodič za ciljano lečenje reumatoidnog artritisa možete pogledati ovde .",
- "html": "<p>Vodič za ciljano lečenje reumatoidnog artritisa možete pogledati <a href=\"{{ORS-FAJL:files/Brosura-Razumevanje-T2T-final-boldirano.pdf}}\">ovde</a>.</p>"
+ "html": "<p>Vodič za ciljano lečenje reumatoidnog artritisa možete pogledati <a href=\"vodic-t2t.html\">ovde</a>.</p>"
 }

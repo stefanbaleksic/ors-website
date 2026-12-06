@@ -1,0 +1,78 @@
+{
+  "naslov": "Sistemska skleroza: da li ste znali?",
+  "meni": "bolesti",
+  "opis": "Kratke činjenice o sistemskoj sklerozi (sklerodermi): koliko je česta, koga pogađa i zašto je važno pratiti pluća.",
+  "uvod": "Sistemska skleroza, poznata i kao skleroderma, retka je hronična autoimunska bolest koja zahvata vezivna tkiva u organizmu.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Letak je pripremila kompanija Boehringer Ingelheim Srbija (jun 2024), kao materijal za opštu javnost. Ovo je tekst letka prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original: <a href=\"{{ORS-FAJL:files/Sistemska skleroza.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je sistemska skleroza",
+      "nivo": "2",
+      "id": "sta-je",
+      "u_sadrzaju": "Šta je sistemska skleroza"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Sistemska skleroza može izazvati ožiljke (fibrozu) kože, ali i organa poput srca, pluća, digestivnog trakta i bubrega, i time dovesti do životno ugrožavajućih komplikacija.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Činjenice",
+      "nivo": "2",
+      "id": "cinjenice",
+      "u_sadrzaju": "Činjenice"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>U svetu od sistemske skleroze boluje oko 2,5 miliona ljudi.</li>\n<li>Uzrok nastanka sistemske skleroze je nepoznat.</li>\n<li>Najčešće se javlja kod osoba starosti od 25 do 55 godina.</li>\n<li>Kod žena je četiri puta učestalija nego kod muškaraca.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Sistemska skleroza i pluća",
+      "nivo": "2",
+      "id": "pluca",
+      "u_sadrzaju": "Sistemska skleroza i pluća"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Jedna od četiri osobe sa sistemskom sklerozom razvije značajnu bolest pluća u prve tri godine od postavljanja dijagnoze.</li>\n<li>Plućna fibroza je vodeći uzrok smrti u sistemskoj sklerozi.</li>\n<li>Najčešći simptomi bolesti pluća kod obolelih od sistemske skleroze su otežano disanje, umor i suv kašalj.</li>\n</ul><p>Za sva dodatna pitanja o lečenju sistemske skleroze obratite se svom ordinirajućem lekaru.</p><p>Literatura (Denton i sar. 2017, Lancet; Cottin i sar. 2019; preporuke EULAR-a 2017; World Scleroderma Foundation; Scleroderma Foundation; McNearney i sar. 2007; Tyndall i sar. 2010, EUSTAR) navedena je u originalnom PDF-u.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Letak u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Sistemska skleroza.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa ilustracijama i literaturom.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"bolest-sistemska-skleroza.html\">Sistemska skleroza</a></p>\n<p><a href=\"vodic-sistemska-skleroza.html\">Sistemska skleroza: priručnik za bolesnike</a></p>\n<p><a href=\"tema-sistemska-skleroza.html\">Grupa za sistemsku sklerozu</a></p>"
+    }
+  ]
+}

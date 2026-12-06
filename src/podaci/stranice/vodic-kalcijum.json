@@ -1,0 +1,89 @@
+{
+  "naslov": "Korisni saveti o količini kalcijuma u hrani",
+  "meni": "bolesti",
+  "opis": "Koliko kalcijuma je potrebno dnevno, koje namirnice ga imaju najviše, primeri dnevnog menija i tablica poena za računanje unosa.",
+  "uvod": "Kostima je potreban kalcijum zajedno sa vitaminom D da bi bile zdrave. Bez dovoljne količine kalcijuma i vitamina D, starije osobe su podložnije lomljenju kostiju.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Letak je 2009. pripremila kompanija Merck Sharp & Dohme, prema podacima Međunarodne fondacije za osteoporozu (IOF). Ovo je tekst letka prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original sa svim slikama i tabelama: <a href=\"{{ORS-FAJL:files/Kalcijum.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koliko kalcijuma je potrebno?",
+      "nivo": "2",
+      "id": "koliko",
+      "u_sadrzaju": "Koliko kalcijuma je potrebno?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Najbolji način da obezbedite dovoljnu količinu kalcijuma kostima i zubima je hrana i piće bogati kalcijumom, uz dopunu kalcijuma ukoliko je potrebno.</p><p>Opšteprihvaćena uputstva su da odrasle žene pre menopauze i odrasli muškarci do 65 godina unose 1.000 mg kalcijuma dnevno, a žene posle menopauze i muškarci stariji od 65 godina 1.300 mg dnevno.</p><table class=\"uska\"><caption>Preporučeni dnevni unos kalcijuma (1 poen = 50 mg kalcijuma)</caption><thead><tr><th scope=\"col\">Grupa</th><th scope=\"col\">Kalcijum (mg)</th><th scope=\"col\">Poena</th></tr></thead><tbody><tr><td>Žene od 19 godina do menopauze</td><td>1.000</td><td>20</td></tr><tr><td>Žene posle menopauze</td><td>1.300</td><td>26</td></tr><tr><td>Muškarci od 19 do 65 godina</td><td>1.000</td><td>20</td></tr><tr><td>Muškarci stariji od 65 godina</td><td>1.300</td><td>26</td></tr></tbody></table>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Namirnice bogate kalcijumom",
+      "nivo": "2",
+      "id": "namirnice",
+      "u_sadrzaju": "Namirnice bogate kalcijumom"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Mleko i ostali mlečni proizvodi su bogati izvori kalcijuma, ali i mnoge druge namirnice sadrže kalcijum. Evo nekih dobrih primera:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Namirnice bogate kalcijumom</span></summary><table class=\"uska\"><caption>Mlečni proizvodi</caption><thead><tr><th scope=\"col\">Namirnica</th><th scope=\"col\">Kalcijum (mg)</th></tr></thead><tbody><tr><td>Plavi sir (40 g)</td><td>195</td></tr><tr><td>Čedar sir (40 g)</td><td>296</td></tr><tr><td>Pica sir (1/4 pice od 410 g)</td><td>218</td></tr><tr><td>Sveži sir (112 g)</td><td>142</td></tr><tr><td>Edamer sir (40 g)</td><td>318</td></tr><tr><td>Feta sir (40 g)</td><td>318</td></tr><tr><td>Sladoled (75 g)</td><td>75</td></tr><tr><td>Makarone sa sirom (220 g)</td><td>374</td></tr><tr><td>Obrano mleko (200 ml)</td><td>244</td></tr><tr><td>Mocarela sir (6 g)</td><td>203</td></tr><tr><td>Parmezan sir (30 g)</td><td>308</td></tr><tr><td>Niskomasni jogurt (150 g)</td><td>243</td></tr><tr><td>Niskomasni jogurt sa voćem (200 g)</td><td>345</td></tr></tbody></table><table class=\"uska\"><caption>Povrće</caption><thead><tr><th scope=\"col\">Namirnica</th><th scope=\"col\">Kalcijum (mg)</th></tr></thead><tbody><tr><td>Brokoli, sveže kuvani (240 ml)</td><td>36</td></tr><tr><td>Lišće slačice (240 ml)</td><td>52</td></tr><tr><td>Leblebije (90 g)</td><td>41</td></tr><tr><td>Kelj (240 ml)</td><td>47</td></tr><tr><td>Spanać (240 ml)</td><td>138</td></tr></tbody></table><table class=\"uska\"><caption>Žitarice, koštunjavo voće i njihovi proizvodi</caption><thead><tr><th scope=\"col\">Namirnica</th><th scope=\"col\">Kalcijum (mg)</th></tr></thead><tbody><tr><td>Pšenični hleb (1 kriška)</td><td>32</td></tr><tr><td>Bademi (oko 12)</td><td>62</td></tr><tr><td>Susamovo zrno</td><td>80</td></tr><tr><td>Susamova pasta (19 g)</td><td>129</td></tr></tbody></table><table class=\"uska\"><caption>Morski plodovi i ostale namirnice</caption><thead><tr><th scope=\"col\">Namirnica</th><th scope=\"col\">Kalcijum (mg)</th></tr></thead><tbody><tr><td>Losos sa kostima, iz konzerve (75 g)</td><td>185</td></tr><tr><td>Sardine u ulju, iz konzerve (100 g)</td><td>500</td></tr><tr><td>Smokve, suve (oko 4)</td><td>506</td></tr><tr><td>Tofu, sir od sojinog mleka (100 g)</td><td>510</td></tr></tbody></table></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Primeri dnevnog menija",
+      "nivo": "2",
+      "id": "meni",
+      "u_sadrzaju": "Primeri dnevnog menija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Dva primera dnevnog menija sa namirnicama bogatim kalcijumom:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Primeri dnevnog menija</span></summary><table class=\"uska\"><caption>Dnevni meni 1: ukupno 1.485 mg kalcijuma (30 poena)</caption><thead><tr><th scope=\"col\">Namirnica</th><th scope=\"col\">Kalcijum (mg)</th></tr></thead><tbody><tr><td>200 g niskomasnog jogurta sa voćem</td><td>345</td></tr><tr><td>2 kriške pšeničnog hleba</td><td>64</td></tr><tr><td>40 g čedar sira</td><td>296</td></tr><tr><td>240 ml brokolija</td><td>36</td></tr><tr><td>200 ml (čaša) obranog mleka</td><td>244</td></tr><tr><td>100 g sardina iz konzerve</td><td>500</td></tr></tbody></table><table class=\"uska\"><caption>Dnevni meni 2: ukupno 1.337 mg kalcijuma (27 poena)</caption><thead><tr><th scope=\"col\">Namirnica</th><th scope=\"col\">Kalcijum (mg)</th></tr></thead><tbody><tr><td>150 g niskomasnog jogurta</td><td>243</td></tr><tr><td>12 badema</td><td>62</td></tr><tr><td>40 g feta sira</td><td>144</td></tr><tr><td>240 ml spanaća</td><td>138</td></tr><tr><td>200 ml (čaša) obranog mleka</td><td>244</td></tr><tr><td>Suve smokve (oko 4)</td><td>506</td></tr></tbody></table></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Tablica za izračunavanje unosa kalcijuma",
+      "nivo": "2",
+      "id": "tablica",
+      "u_sadrzaju": "Tablica za izračunavanje unosa kalcijuma"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pomozite svojim kostima: odaberite namirnice bogate kalcijumom. Saberite poene namirnica koje ste pojeli tokom dana. Ako vam je dnevno potrebno 1.000 do 1.300 mg kalcijuma, potrebno je 20 do 26 poena svakog dana (1 poen = 50 mg kalcijuma).</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Tablica za izračunavanje unosa kalcijuma</span></summary><table class=\"uska\"><caption>Kalcijum i poeni po namirnici</caption><thead><tr><th scope=\"col\">Namirnica</th><th scope=\"col\">Kalcijum (mg)</th><th scope=\"col\">Poena</th></tr></thead><tbody><tr><td>Obogaćen ovseni obrok (240 ml)</td><td>163</td><td>3</td></tr><tr><td>Sardine iz konzerve u ulju, sa jestivim kostima (100 g)</td><td>500</td><td>10</td></tr><tr><td>Čedar sir (40 g)</td><td>296</td><td>6</td></tr><tr><td>Obrano mleko (200 ml)</td><td>244</td><td>5</td></tr><tr><td>Milkšejk, mlečni napitak (300 ml)</td><td>387</td><td>8</td></tr><tr><td>Jogurt sa niskim sadržajem masti (150 g)</td><td>243</td><td>5</td></tr><tr><td>Tofu, sir od sojinog mleka (240 ml)</td><td>258</td><td>5</td></tr><tr><td>Sok od narandže obogaćen kalcijumom (240 ml)</td><td>300</td><td>6</td></tr><tr><td>Losos iz konzerve sa jestivim kostima (75 g)</td><td>185</td><td>4</td></tr><tr><td>Puding (120 g)</td><td>166</td><td>3</td></tr><tr><td>Pasulj (135 g)</td><td>72</td><td>1</td></tr><tr><td>Sveži sir (112 g)</td><td>142</td><td>3</td></tr><tr><td>Testenina (230 g)</td><td>85</td><td>2</td></tr><tr><td>Smrznuti jogurt (240 ml)</td><td>240</td><td>5</td></tr><tr><td>Pica sa sirom (1/4 pice od 410 g)</td><td>218</td><td>4</td></tr><tr><td>Lišće slačice, sveže kuvano (240 ml)</td><td>52</td><td>1</td></tr><tr><td>Brokoli, kuvan (85 g)</td><td>34</td><td>1</td></tr><tr><td>Sladoled od vanile (75 g)</td><td>75</td><td>2</td></tr><tr><td>Sojino mleko obogaćeno kalcijumom (200 ml)</td><td>178</td><td>4</td></tr></tbody></table><p>Izvori: Međunarodna fondacija za osteoporozu, FAO/SZO i Britanska dijetetska asocijacija (literatura je navedena u originalnom PDF-u).</p></details>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Letak u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Kalcijum.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Original sa tablicom za upisivanje dnevnog unosa.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-vitamin-d.html\">Vitamin D i osteoporoza</a></p>\n<p><a href=\"vodic-osteoporoza.html\">Vodič o osteoporozi</a></p>\n<p><a href=\"vodic-ishrana.html\">Priručnik ORS: ishrana</a></p>"
+    }
+  ]
+}

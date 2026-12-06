@@ -1,0 +1,89 @@
+{
+  "naslov": "Fibromijalgija: grupa za podršku",
+  "meni": "bolesti",
+  "opis": "Letak ORS-ove grupe za podršku obolelima od fibromijalgije: prepoznajte simptome i javite se da vas uputimo lekarima koji mogu da pomognu.",
+  "uvod": "Grupa za podršku obolelima od fibromijalgije: tu smo da vam pomognemo.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Ovo je tekst letka prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original: <a href=\"{{ORS-FAJL:files/fibro-letak.pdf}}\">preuzmite PDF</a>.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "O grupi",
+      "nivo": "2",
+      "id": "o-grupi",
+      "u_sadrzaju": "O grupi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Grupa za podršku obolelima od fibromijalgije osnovana je sa ciljem da informiše i edukuje svoje članove, njihove porodice i druga zainteresovana lica. Na taj način želimo da podignemo kvalitet života obolelih od fibromijalgije.</p><p>Grupa je osnovana i sa ciljem da podigne svest javnosti i zdravstvenih profesionalaca, tako da sve osobe sa fibromijalgijom mogu da dobiju pomoć koja im je neophodna.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Fibromijalgija",
+      "nivo": "2",
+      "id": "fibromijalgija",
+      "u_sadrzaju": "Fibromijalgija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Bolest ima svoju šifru u Međunarodnoj klasifikaciji bolesti, ali su ponekad potrebne godine da pacijent dobije dijagnozu. U velikom broju slučajeva, i kada je dobije, osoba nije sigurna šta treba i može da uradi da sebi pomogne.</p><ul>\n<li>Da li vaš doktor i sve analize mesecima pokazuju da ste zdravi?</li>\n<li>Da li osećate hronični bol u celom telu, stalni umor, nemate životne energije ni volje?</li>\n<li>Da li imate nesanicu, budite se neispavani i ukočeni, a ukočenost traje veći deo dana?</li>\n<li>Da li vaše telo nije isto kao pre i imate dodatne zdravstvene probleme?</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pozovite nas",
+      "nivo": "2",
+      "id": "pozovite-nas",
+      "u_sadrzaju": "Pozovite nas"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pozovite nas da vas uputimo na doktore u vašim domovima zdravlja i klinikama koji će moći da vam pomognu, ili da se više informišete.</p><p>Kontakte grupe i podružnica ORS-a, sa ažurnim brojevima telefona, naći ćete na stranicama <a href=\"podrska-grupe.html\">Grupe za podršku</a> i <a href=\"kontakt.html\">Kontakt</a>. Letak u PDF-u sadrži kontakte iz vremena kada je štampan, koji možda više nisu važeći.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "O udruženju",
+      "nivo": "2",
+      "id": "o-udruzenju",
+      "u_sadrzaju": "O udruženju"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Udruženje obolelih od reumatskih bolesti Srbije osnovano je sa ciljem da informiše i edukuje svoje članove, njihove porodice i druga zainteresovana lica. Na taj način želimo da podignemo kvalitet života obolelih od reumatoidnog artritisa, ankilozirajućeg spondilitisa (Behterevljeve bolesti), fibromijalgije i drugih reumatskih bolesti.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Letak u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/fibro-letak.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Originalni letak ORS-a.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"bolest-fibromijalgija.html\">Fibromijalgija</a></p>\n<p><a href=\"podrska-grupe.html\">Grupe za podršku</a></p>\n<p><a href=\"kontakt.html\">Kontakt i podružnice</a></p>"
+    }
+  ]
+}

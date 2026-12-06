@@ -256,6 +256,24 @@ def okvir(b):
     return '<div class="%s">%s</div>' % (_klase("okvir", "okvir-" + boja if boja and boja != "obican" else ""), "".join(delovi))
 
 
+def poziv(b):
+    """Okvir iz „bocno“ na stranici-priči: traka preko cele širine, tekst levo, dugme/kontakt desno (components/cta-banner.css)."""
+    tekst = ["<h2>%s</h2>" % b["naslov"]]
+    if b.get("tekst"):
+        tekst.append(b["tekst"].strip())
+    akcije = []
+    if b.get("telefon"):
+        akcije.append('<a class="tel" href="%s" data-notr>%s</a>' % (tel_link(b["telefon"]), b["telefon"]))
+    if b.get("mejl"):
+        akcije.append('<a class="mejl" href="mailto:%s">%s</a>' % (b["mejl"], b["mejl"]))
+    if b.get("dugme_tekst"):
+        akcije.append('<a class="dugme dugme-%s" href="%s">%s</a>' % (b.get("dugme_boja") or "roze", b.get("dugme_link") or "", b["dugme_tekst"]))
+    boja = b.get("boja") or ""
+    return '<div class="%s"><div class="poziv-tekst">%s</div>%s</div>' % (
+        _klase("poziv", "poziv-" + boja if boja and boja != "obican" else ""), "".join(tekst),
+        '<div class="poziv-akcije">%s</div>' % "".join(akcije) if akcije else "")
+
+
 def telo_stranice(d):
     blokovi = d.get("blokovi", [])
     glavno = "\n    ".join(x for x in (BLOKOVI[b["_block"]](b) for b in blokovi) if x)
@@ -297,7 +315,7 @@ def telo_price(d, blokovi):
             if x:
                 obicni.append(x)
     isprazni()
-    okviri = [html_blok(b) if b.get("_block") == "html" else okvir(b) for b in d.get("bocno", []) if b.get("_block") != "sadrzaj"]
+    okviri = [html_blok(b) if b.get("_block") == "html" else poziv(b) for b in d.get("bocno", []) if b.get("_block") != "sadrzaj"]
     if okviri:
         delovi.append('<div class="prica-okviri">%s</div>' % "".join(okviri))
     return '<div class="wrap prica-strana">\n  %s\n</div>' % "\n  ".join(delovi)

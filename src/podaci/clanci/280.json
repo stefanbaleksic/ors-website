@@ -7,5 +7,5 @@
  ],
  "slika": "/static/ors-slike/images/Kalcijum.jpg",
  "izvod": "Ukoliko Vas zanima koja hrana sadrži kalcijum i u kojim količinama, to možete pogledati ovde .",
- "html": "<p>Ukoliko Vas zanima koja hrana sadrži kalcijum i u kojim količinama, to možete pogledati <a href=\"{{ORS-FAJL:files/Kalcijum.pdf}}\">ovde</a>.</p>"
+ "html": "<p>Ukoliko Vas zanima koja hrana sadrži kalcijum i u kojim količinama, to možete pogledati <a href=\"vodic-kalcijum.html\">ovde</a>.</p>"
 }

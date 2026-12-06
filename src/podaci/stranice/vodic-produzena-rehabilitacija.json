@@ -1,0 +1,111 @@
+{
+  "naslov": "Produžena rehabilitacija: indikacije i postupak",
+  "meni": "podrska",
+  "opis": "Ko može na produženu rehabilitaciju o trošku osiguranja, kontraindikacije, kako se upućuje, žalba i lista indikacija za reumatska oboljenja.",
+  "uvod": "Izvod iz pravilnika o medicinskoj rehabilitaciji u stacionarnim zdravstvenim ustanovama: indikaciona područja, kontraindikacije, postupak upućivanja i lista indikacija za reumatska oboljenja.",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html#posao"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p><strong>Proverite da li su pravila još važeća.</strong> Dokument prenosi odredbe pravilnika iz vremena kada je objavljen; aktuelni pravilnik objavljuje RFZO. Ovo je tekst dokumenta prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original: <a href=\"{{ORS-FAJL:files/Produzena-rehabilitacija.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Za koje bolesti",
+      "nivo": "2",
+      "id": "indikaciona-podrucja",
+      "u_sadrzaju": "Za koje bolesti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Produžena rehabilitacija obezbeđuje se obolelom ili povređenom osiguranom licu u slučaju bolesti, povreda i stanja utvrđenih pravilnikom, za sledeća indikaciona područja:</p><ol>\n<li>neurološka oboljenja</li>\n<li>oboljenja srca i krvnih sudova</li>\n<li>reumatska oboljenja</li>\n<li>oboljenja respiratornog sistema</li>\n<li>povrede i oboljenja lokomotornog sistema</li>\n<li>endokrinološka oboljenja</li>\n</ol>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada se ne može uputiti (kontraindikacije)",
+      "nivo": "2",
+      "id": "kontraindikacije",
+      "u_sadrzaju": "Kada se ne može uputiti (kontraindikacije)"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Na produženu rehabilitaciju ne može biti upućeno osigurano lice kod koga je prisutno neko od sledećih oboljenja ili stanja:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Kada se ne može uputiti (kontraindikacije)</span></summary><ol>\n<li>psihoza, asocijalno ponašanje ili sklonost ka samoubistvu</li>\n<li>nekontrolisani epileptični napadi</li>\n<li>bolesti zavisnosti</li>\n<li>akutna infektivna bolest i febrilno stanje</li>\n<li>aktivni i evolutivni oblici plućne i vanplućne tuberkuloze</li>\n<li>dekompenzacija vitalnih organa</li>\n<li>dijabetesna ketoacidoza i hiperosmolarni sindrom</li>\n<li>maligne bolesti u fazi lečenja ili odmakloj fazi bolesti</li>\n<li>trudnoća</li>\n<li>senilni marazam i teži oblici generalizovane arterioskleroze</li>\n<li>akutna faza reumatske bolesti</li>\n<li>nestabilna angina pektoris</li>\n<li>ozbiljni poremećaji srčanog ritma, odnosno nekontrolisane aritmije</li>\n<li>loše regulisana arterijska hipertenzija</li>\n<li>flebotromboza dubokih vena nogu</li>\n<li>embolija pluća</li>\n<li>imobilizacija</li>\n</ol></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se upućuje",
+      "nivo": "2",
+      "id": "upucivanje",
+      "u_sadrzaju": "Kako se upućuje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Predlog za upućivanje na produženu rehabilitaciju daje izabrani lekar primarne zdravstvene zaštite, na uputu koji važi najduže 30 dana od dana izdavanja. Uput, uz uputnu dijagnozu, obavezno mora da sadrži i sva hronična stanja i oboljenja evidentirana u zdravstvenom kartonu.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Kako se upućuje</span></summary><p>Ako se osigurano lice nalazi na bolničkom lečenju osnovne bolesti, po sprovedenoj ranoj rehabilitaciji bolnica direktno filijali dostavlja predlog tri lekara specijalista odgovarajuće specijalnosti (od kojih je jedan obavezno specijalista fizikalne medicine i rehabilitacije). To je direktno upućivanje. U predlogu moraju da budu navedene sve dijagnoze bolesti i stanja iz istorije bolesti.</p><p>Ako su tokom produžene rehabilitacije postignuti očekivani rezultati, a produženjem se mogu poboljšati, ustanova za rehabilitaciju za slučajeve predviđene Listom indikacija dostavlja filijali predlog nadležnog lekara za nastavak rehabilitacije.</p><p>Ustanova dostavlja predlog lekarskoj komisiji filijale pre isteka bolničkog lečenja osnovne bolesti, odnosno u toku trajanja produžene rehabilitacije. Predlog obavezno sadrži i odgovarajuću medicinsku dokumentaciju prema Listi indikacija.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Odluka lekarske komisije",
+      "nivo": "2",
+      "id": "komisija",
+      "u_sadrzaju": "Odluka lekarske komisije"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Opravdanost upućivanja na produženu rehabilitaciju, kao i dužinu već započete rehabilitacije, ocenjuje lekarska komisija filijale, na predlog izabranog lekara ili zdravstvene ustanove. Na predlog zdravstvene ustanove komisija odlučuje po hitnom postupku, na osnovu priložene medicinske dokumentacije.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Odluka lekarske komisije</span></summary><p>Lekarska komisija određuje ustanovu za rehabilitaciju, dužinu trajanja rehabilitacije, potrebu za pratiocem (u putu ili za vreme rehabilitacije), vrstu prevoza i rok u kome se rehabilitacija mora sprovesti.</p><p>Filijala konačnu ocenu lekarske komisije, sa utvrđenom visinom učešća, dostavlja osiguranom licu na kućnu adresu, zdravstvenoj ustanovi i ustanovi za rehabilitaciju.</p><p>Dužina produžene rehabilitacije određena je Listom indikacija i iznosi do 30 kalendarskih dana, odnosno još do 60 dana kod nastavka već započete rehabilitacije.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Ako se ne slažete sa ocenom",
+      "nivo": "2",
+      "id": "prigovor",
+      "u_sadrzaju": "Ako se ne slažete sa ocenom"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Protiv ocene prvostepene lekarske komisije osigurano lice može izjaviti prigovor drugostepenoj lekarskoj komisiji u roku od <strong>tri dana</strong> od dana prijema ocene.</p><p>Ako niste zadovoljni ni ocenom drugostepene lekarske komisije, možete zahtevati od filijale izdavanje rešenja.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lista indikacija: reumatska oboljenja",
+      "nivo": "2",
+      "id": "lista-indikacija",
+      "u_sadrzaju": "Lista indikacija: reumatska oboljenja"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Lista indikacija za korišćenje medicinske rehabilitacije u stacionarnim zdravstvenim ustanovama za rehabilitaciju (produžena rehabilitacija), deo 3, reumatska oboljenja:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Lista indikacija: reumatska oboljenja</span></summary><table class=\"slozena\"><caption>Reumatska oboljenja: potrebna dokumentacija i trajanje rehabilitacije</caption><thead><tr><th scope=\"col\">Oboljenje (šifra)</th><th scope=\"col\">Medicinska dokumentacija</th><th scope=\"col\">Trajanje</th></tr></thead><tbody><tr><th scope=\"row\">3.1. Seropozitivni reumatoidni artritis, drugi oblici (M05.8)</th><td>Otpusna lista uz odgovarajuće laboratorijske analize i rendgenski snimak šaka i stopala</td><td>21 dan</td></tr><tr><th scope=\"row\">3.2. Seropozitivni reumatoidni artritis, neoznačen (M05.9)</th><td>Otpusna lista uz odgovarajuće laboratorijske analize i rendgenski snimak šaka i stopala</td><td>21 dan</td></tr><tr><th scope=\"row\">3.3. Juvenilni artritis, do 18 godina (M08, osim M08.0 i M08.9)</th><td>Otpusna lista uz odgovarajuće laboratorijske analize. Pratilac radi obuke za dalji kućni tretman kod dece sa većim funkcionalnim oštećenjima.</td><td>21 dan</td></tr><tr><th scope=\"row\">3.4. Progresivna difuzna sistemska skleroza (M34.0)</th><td>Otpusna lista ili mišljenje 2 lekara (1 specijalista interne medicine i 1 specijalista fizikalne medicine i rehabilitacije) uz patološki (pozitivan) EMG nalaz, ANA, rendgenski snimak pluća i biopsiju kože</td><td>21 dan</td></tr><tr><th scope=\"row\">3.5. CREST sindrom (M34.1)</th><td>Kao za 3.4</td><td>21 dan</td></tr><tr><th scope=\"row\">3.6. Ankilozirajući spondilitis (M45)</th><td>Otpusna lista ili mišljenje 2 lekara (1 specijalista interne medicine i 1 specijalista fizikalne medicine i rehabilitacije) uz laboratorijske analize (SE, CRP), spirometriju i rendgenski snimak kičmenog stuba i sakroilijačnih zglobova</td><td>21 dan</td></tr><tr><th scope=\"row\">3.7. Psorijazne i enteropatske artropatije (M07, osim M07.0, M07.3 i M07.6)</th><td>Otpusna lista uz odgovarajuće laboratorijske analize i rendgenski snimak zahvaćenih zglobova</td><td>21 dan</td></tr><tr><th scope=\"row\">3.8. Rajterova bolest, hronični oblik (M02.3)</th><td>Otpusna lista uz odgovarajuće laboratorijske analize i rendgenski snimak zahvaćenih zglobova</td><td>21 dan</td></tr><tr><th scope=\"row\">3.9. Dermatopolimiozitis, neoznačen (M33.9)</th><td>Otpusna lista</td><td>21 dan</td></tr><tr><th scope=\"row\">3.10. Juvenilni dermatomiozitis (M33.0)</th><td>Otpusna lista uz odgovarajuće laboratorijske analize. Pratilac radi obuke za dalji kućni tretman kod dece sa većim funkcionalnim oštećenjima.</td><td>21 dan</td></tr><tr><th scope=\"row\">3.12. Stanje posle operacije diskus hernije</th><td>Otpusna lista</td><td>21 dan</td></tr><tr><th scope=\"row\">3.13. Stanje posle operacije stenoze spinalnog kanala, sa ili bez diskektomije</th><td>Otpusna lista</td><td>21 dan</td></tr><tr><th scope=\"row\">3.14. Stanje posle instrumentacije kičme, sa ili bez umetka (kejdža), uz stabilizaciju i fiksaciju</th><td>Otpusna lista</td><td>21 dan</td></tr><tr><th scope=\"row\">3.15. Kifoza i lordoza posle operacije, do 16 godina (M40)</th><td>Otpusna lista uz mišljenje 1 specijaliste ortopedije ili 1 specijaliste fizikalne medicine i rehabilitacije</td><td>21 dan</td></tr><tr><th scope=\"row\">3.16. Stanje posle ugradnje endoproteze kuka ili kolena, uključujući reviziju i delimičnu zamenu</th><td>Otpusna lista</td><td>28 dana</td></tr><tr><th scope=\"row\">3.17. Stanje posle korektivne osteotomije karlice, butne kosti i golenjače</th><td>Otpusna lista</td><td>28 dana</td></tr><tr><th scope=\"row\">3.18. Skolioza (Kobov ugao veći od 20°), do 16 godina (M41)</th><td>Otpusna lista ili mišljenje 2 lekara (1 specijalista fizikalne medicine i rehabilitacije i 1 specijalista ortopedije) uz rendgenski snimak kičme</td><td>21 dan</td></tr><tr><th scope=\"row\">3.19. Urođena artrogripoza, do 18 godina (Q74.3)</th><td>Otpusna lista ili mišljenje 2 lekara (1 specijalista pedijatrije i 1 specijalista fizikalne medicine i rehabilitacije)</td><td>21 dan</td></tr></tbody></table><p>Tačka 3.11 ne postoji ni u originalnom dokumentu.</p></details>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Dokument u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/Produzena-rehabilitacija.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Izvod iz pravilnika.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"prava-pacijenata.html\">Prava pacijenata</a></p>\n<p><a href=\"vodic-radna-sposobnost.html\">Radna sposobnost obolelih</a></p>"
+    }
+  ]
+}

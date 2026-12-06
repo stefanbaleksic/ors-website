@@ -1,0 +1,111 @@
+{
+  "naslov": "Metotreksat: saveti i trikovi od pacijenata pacijentima",
+  "meni": "bolesti",
+  "opis": "Iskustva pacijenata sa metotreksatom: kako deluje, kako ljudi prilagođavaju uzimanje, folna kiselina, hrana i kada razgovarati sa lekarom.",
+  "uvod": "Metotreksat (zovu ga i MTX) je dokazani lek. Ovaj letak sakuplja iskustva i savete pacijenata koji ga uzimaju.",
+  "mrvice": [
+    {
+      "tekst": "Bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "NACRT 5. 12. 2026: tekst preuzet iz PDF-a, čeka stručnu proveru (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Ovo je tekst letka prenet na sajt radi lakšeg čitanja na telefonu i čitačem ekrana. Original: <a href=\"{{ORS-FAJL:files/METOTREKSAT.pdf}}\">preuzmite PDF</a>.</p></div><p><button type=\"button\" class=\"dugme dugme-obrub dugme-mali otvori-sve\" hidden>Otvorite sve delove teksta</button></p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Metotreksat je dokazani lek",
+      "nivo": "2",
+      "id": "dokazani-lek",
+      "u_sadrzaju": "Metotreksat je dokazani lek"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Metotreksat se koristi za lečenje nekoliko stanja, uključujući reumatoidni artritis, psorijazni artritis i psorijazu. MTX se često koristi kao jedna od prvih linija odbrane u lečenju artritisa i uzima se u malim dozama.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Metotreksat je dokazani lek</span></summary><p>MTX se može uzimati sam ili u kombinaciji sa drugim lekovima. Bezbedno je uzimati ga sa antiinflamatornim lekovima, lekovima za želudac i antibioticima, sa izuzetkom trimetoprima (sulfa-antibiotici, na primer Septra i Bactrim).</p><p>MTX ne bi trebalo koristiti tokom trudnoće. Neki lekari savetuju da se sačeka 1 do 3 meseca posle prestanka uzimanja MTX da bismo bili sigurni da je lek uklonjen iz organizma. Nema izveštaja da su rođene bebe sa nedostacima povezanim sa MTX kada je žena prestala da uzima ovaj lek pre začeća.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "MTX sporo deluje",
+      "nivo": "2",
+      "id": "sporo-deluje",
+      "u_sadrzaju": "MTX sporo deluje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pošto se ljudi razlikuju, MTX može malo drugačije delovati na vas nego na nekog drugog. Možda ćete primetiti početak poboljšanja simptoma već posle 6 nedelja od početka uzimanja, a nekom drugom će trebati do 12 nedelja da oseti razliku.</p><p>Važno je dati MTX-u vremena da deluje i nastaviti sa uzimanjem čak i ako ne osećate trenutno poboljšanje.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "MTX je temeljno proučen",
+      "nivo": "2",
+      "id": "proucen",
+      "u_sadrzaju": "MTX je temeljno proučen"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Poznate su nam njegove prednosti, ali znamo i koje njegove potencijalne posledice možemo da očekujemo. Jedno istraživanje pokazalo je da 44% ljudi koji uzimaju MTX nastavlja da ga koristi zato što im pomaže da se nose sa svojim stanjem.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Saveti i trikovi",
+      "nivo": "2",
+      "id": "saveti",
+      "u_sadrzaju": "Saveti i trikovi"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ljudi iz različitih razloga prilagođavaju uzimanje MTX. Najčešće navedeni razlozi su:</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Saveti i trikovi</span></summary><table class=\"uska\"><caption>Razlozi za prilagođavanje uzimanja MTX</caption><thead><tr><th scope=\"col\">Razlog</th><th scope=\"col\">Udeo</th></tr></thead><tbody><tr><td>Neka posebna prilika ili želja da se konzumira alkohol</td><td>49%</td></tr><tr><td>Obaveze ili putovanje</td><td>24%</td></tr><tr><td>Olakšavanje neželjenih posledica</td><td>14%</td></tr><tr><td>Bolest</td><td>7%</td></tr><tr><td>Drugi razlozi</td><td>6%</td></tr></tbody></table><p>Nemojte se ustručavati da svom lekaru kažete ako imate loše posledice.</p><p><strong>Važno:</strong> kada razmišljate da promenite način uzimanja MTX, obavezno razgovarajte o tome sa svojim lekarom.</p><p>Tri najčešća prilagođavanja koja primenjuju korisnici MTX:</p><ol>\n<li>uzimaju i folnu kiselinu (76%)</li>\n<li>uzimaju MTX uveče pred spavanje (43%)</li>\n<li>uzimaju MTX vikendom (36%)</li>\n</ol><p>Neki drugi načini koje biste mogli uzeti u obzir: da MTX uzimate putem injekcija, a ne tableta; da delite dozu (deo MTX uzimate uveče pre spavanja, a ostatak ujutru); da MTX uzimate sa lekom protiv mučnine ili da uzimate dekstrometorfan. Postoje i druge opcije koje vam mogu odgovarati. Ako mislite da vam treba promena, ili da ono što trenutno pokušavate ne deluje dobro, razgovarajte o tome sa lekarom.</p></details>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Da li hrana stvari poboljšava ili pogoršava?",
+      "nivo": "2",
+      "id": "hrana",
+      "u_sadrzaju": "Da li hrana stvari poboljšava ili pogoršava?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ljudi eksperimentišu sa različitim kombinacijama hrane i MTX. Evo šta su rekli kada su pitani da li to funkcioniše:</p><table class=\"uska\"><caption>Hrana uz MTX prema iskustvu pacijenata</caption><thead><tr><th scope=\"col\">Pomaže (DA)</th><th scope=\"col\">Ne pomaže (NE)</th></tr></thead><tbody><tr><td>Proteini</td><td>Mleko, laktoza, crveno meso</td></tr><tr><td>Mleko</td><td>Kisela hrana, alkohol</td></tr><tr><td>Ugljeni hidrati</td><td>Začinjena hrana, gluten</td></tr><tr><td></td><td>Masna hrana</td></tr></tbody></table><p>Uzimajte MTX na pun stomak.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta bi onda bilo dobro za vas?",
+      "nivo": "2",
+      "id": "za-vas",
+      "u_sadrzaju": "Šta bi onda bilo dobro za vas?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>To je pravo pitanje! Svi smo mi različiti. To znači da vi, recimo, nemate nikakvih problema sa uzimanjem MTX, a neko drugi ima. Vi ćete možda videti da vam sasvim odgovara da MTX uzimate preko vikenda, a nekom drugom ne. Možda ćete se osećati dobro kada imate svoj raspored, a prilagođavate ga u posebnim situacijama.</p><details class=\"vise\"><summary>Pročitajte ceo deo<span class=\"vidljivo-samo-citacu\">: Šta bi onda bilo dobro za vas?</span></summary><p>Neke od sugestija, kao što je da vidite koja vrsta hrane poboljšava ili pogoršava uzimanje MTX, možete sami da isprobate. Druge, kao što su promene u doziranju ili vremenu, treba da razmotrite sa lekarom.</p><p><strong>Važno:</strong> svi se razlikujemo. Ono što deluje kod vas, možda ne deluje kod drugih. Kada se radi o lekovima, vremenu i dozi uzimanja (uključujući i podelu doze), uvek razgovarajte sa lekarom.</p><p>Mnogima je lakše da MTX uzimaju putem injekcija. Neka vam prioritet bude briga o sopstvenom zdravlju!</p></details>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Letak u PDF-u",
+      "dugme_boja": "obrub",
+      "dugme_link": "{{ORS-FAJL:files/METOTREKSAT.pdf}}",
+      "dugme_tekst": "Preuzmite PDF",
+      "tekst": "<p>Originalni letak.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vodic-metotreksat.html\">Optimalna primena metotreksata</a></p>\n<p><a href=\"vodic-mtx-injekcije.html\">Metotreksat: primena injekcijom</a></p>\n<p><a href=\"lek-metotreksat.html\">Metotreksat (lek)</a></p>"
+    }
+  ]
+}
