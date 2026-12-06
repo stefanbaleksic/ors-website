@@ -984,11 +984,14 @@ def stranice_galerije():
     return out
 
 
-def istaknuto_html():
-    """Početna: najnoviji događaj sa velikom fotografijom (prva stavka u galerija.json), umesto klizača."""
-    d = ucitaj("galerija.json")[0]
-    put = d.get("naslovna") or d.get("istaknuta") or d["slike"][0]
+SLAJDER_BROJ = 5          # najviše događaja u slajderu na početnoj
+SLAJDER_SEKUNDE = 8       # koliko dugo stoji jedan događaj (linija napretka)
+
+
+def _istaknuto_slajd(d, i):
+    """Jedan događaj u slajderu na početnoj."""
     from PIL import Image
+    put = d.get("naslovna") or d.get("istaknuta") or d["slike"][0]
     m = mala_slika(put, 1200)
     lok = os.path.join(STATIC, unquote(m.replace("{{ROOT}}static/", ""))) if m.startswith("{{ROOT}}static/") else None
     w, h = Image.open(lok).size if lok and os.path.exists(lok) else (1200, 900)
@@ -997,11 +1000,45 @@ def istaknuto_html():
     alt = html.escape(SLIKE_ALT.get(_cms_put(put), _bez_html(d["naslov"])), quote=True)
     opis = "<p>%s</p>" % d["opis"] if d.get("opis") else ""
     vest = '<a class="dugme dugme-roze" href="{{VEST:%d}}">Pročitajte vest</a>' % d["vest"] if d.get("vest") else ""
-    return ('<section class="sekcija sekcija-bela istaknuto-dogadjaj" aria-labelledby="istaknuto-naslov"><div class="wrap">'
-            '<figure class="istaknuto-slika"><img src="%s" alt="%s" width="%d" height="%d" decoding="async"></figure>'
-            '<div class="istaknuto-tekst"><p class="nadnaslov">Najnoviji događaj · %s</p><h2 id="istaknuto-naslov">%s</h2>%s'
+    nad = ("Najnoviji događaj · %s" % d["datum"]) if i == 0 else d["datum"]
+    ucitaj_sliku = 'decoding="async"' if i == 0 else 'loading="lazy" decoding="async"'
+    return ('<div class="slajd%s" id="slajd-%d" role="group" aria-labelledby="slajd-%d-naslov"%s>'
+            '<figure class="istaknuto-slika"><img src="%s" alt="%s" width="%d" height="%d" %s></figure>'
+            '<div class="istaknuto-tekst"><p class="nadnaslov">%s</p><h3 class="istaknuto-naslov" id="slajd-%d-naslov">%s</h3>%s'
             '<div class="dugmad">%s<a class="dugme dugme-obrub" href="galerija-%s.html">Fotografije</a></div></div>'
-            '</div></section>') % (m, alt, w, h, d["datum"], d["naslov"], opis, vest, d["slug"])
+            '</div>') % (" aktivan" if i == 0 else "", i + 1, i + 1, "" if i == 0 else " inert",
+                         m, alt, w, h, ucitaj_sliku, nad, i + 1, d["naslov"], opis, vest, d["slug"])
+
+
+def istaknuto_html():
+    """Početna: slajder sa do SLAJDER_BROJ najnovijih događaja (prve stavke u galerija.json).
+    Bez JavaScript-a vidi se samo najnoviji. Linija napretka se popunjava pa prelazi na sledeći;
+    strelice levo/desno kruže (bez kraja). Pauza na hover/fokus i dugme Zaustavi (WCAG 2.2.2);
+    uz „Smanji pokrete“ slajder ne kreće sam."""
+    G = [d for d in ucitaj("galerija.json") if d.get("slike")][:SLAJDER_BROJ]
+    slajdovi = "".join(_istaknuto_slajd(d, i) for i, d in enumerate(G))
+    if len(G) < 2:
+        kontrole = ""
+    else:
+        crte = "".join(
+            '<li><button type="button" class="slajder-crta" data-slajd="%d" aria-controls="slajd-%d"%s>'
+            '<span class="vidljivo-samo-citacu">%s</span><span class="slajder-crta-traka" aria-hidden="true"><span></span></span></button></li>'
+            % (i, i + 1, ' aria-current="true"' if i == 0 else "", _bez_html(d["naslov"])) for i, d in enumerate(G))
+        kontrole = ('<div class="slajder-kontrole" hidden>'
+                    '<ol class="slajder-crte">%s</ol>'
+                    '<div class="slajder-dugmad">'
+                    '<button type="button" class="slajder-dugme" data-slajder="pauza" aria-pressed="false">'
+                    '<span class="slajder-ikona-pauza">%s</span><span class="slajder-ikona-pusti" hidden>%s</span>'
+                    '<span class="vidljivo-samo-citacu">Zaustavi automatsko menjanje</span></button>'
+                    '<button type="button" class="slajder-dugme" data-slajder="nazad">%s<span class="vidljivo-samo-citacu">Prethodni događaj</span></button>'
+                    '<button type="button" class="slajder-dugme" data-slajder="napred">%s<span class="vidljivo-samo-citacu">Sledeći događaj</span></button>'
+                    '</div></div>'
+                    '<p class="vidljivo-samo-citacu" data-slajder="najava" aria-live="polite" aria-atomic="true"></p>') % (
+            crte, OCTICONS["pauza"], OCTICONS["pusti"], OCTICONS["chevron-levo"], OCTICONS["chevron-desno"])
+    return ('<section class="sekcija sekcija-bela istaknuto-dogadjaj" aria-labelledby="istaknuto-naslov"><div class="wrap">'
+            '<h2 class="vidljivo-samo-citacu" id="istaknuto-naslov">Najnoviji događaji</h2>'
+            '<div class="slajder" data-slajder-sekunde="%d"><div class="slajdovi">%s</div>%s</div>'
+            '</div></section>') % (SLAJDER_SEKUNDE, slajdovi, kontrole)
 
 
 _MRTVI = None
