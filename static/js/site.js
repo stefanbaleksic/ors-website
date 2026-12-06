@@ -1548,14 +1548,43 @@ var ORS_SACUVANO = 'sacuvano-ors';
       document.head.appendChild(s); return;
     }
     lenis = new window.Lenis({
-      autoRaf: true, lerp: 0.12, wheelMultiplier: 1,
+      autoRaf: false, /* petlju vodi vozac() ispod, sa ujednačenim korakom vremena */
+      lerp: 0.12, wheelMultiplier: 1,
       respectReducedMotion: false, /* odluku donosi html.mirno (uz ručni izbor u panelu Prikaz) */
       allowNestedScroll: true, stopInertiaOnNavigate: true,
       prevent: function (el) { return el.matches && el.matches(NATIVNO); },
       /* Bočni skrol (galerija, klizač, široke tabele, Shift + točkić) ostaje pregledaču */
       virtualScroll: function (d) { var e = d.event; return !(e && (e.shiftKey || (e.type === 'wheel' && Math.abs(e.deltaX) > Math.abs(e.deltaY)))); }
     });
+    vozac(lenis);
     if (zakljucan()) lenis.stop();
+  }
+  /* Petlja animacije. Vremenske oznake requestAnimationFrame-a u Chrome-u na Mac-u (120 Hz) šetaju ±1–2 ms
+     (7,4 / 9,4 ms umesto 8,3), a ekran se ipak osvežava u pravilnom ritmu. Sa autoRaf Lenis pomera stranicu
+     srazmerno tim nepravilnim razmacima, pa brzina skrola trza iz frejma u frejm (izmereno: 2–21 trzaja po
+     potezu). Ovde se korak zaokružuje na ceo broj frejmova (srednji razmak poslednjih 40), pa je pomeraj
+     ravnomeran (0–1 trzaj). Kad do cilja ostane manje od pola piksela (jedan fizički piksel na Retina ekranu),
+     animacija se završava odmah, umesto da još ~0,3 s „puzi“ korakom koji se ne vidi pa se odjednom vidi. */
+  function vozac(l) {
+    var period = 1000 / 60, poslednje = null, vreme = 0, id = null, mirnih = 0, uzorci = [];
+    function frejm(t) {
+      if (l !== lenis) { id = null; return; }
+      if (poslednje === null) { poslednje = t; vreme = t; l.time = vreme - period; }
+      var razmak = t - poslednje; poslednje = t;
+      if (razmak > 0 && razmak < 50) {
+        uzorci.push(razmak); if (uzorci.length > 40) uzorci.shift();
+        var s = uzorci.slice().sort(function (a, b) { return a - b; }); period = s[s.length >> 1];
+      }
+      vreme += Math.max(1, Math.round(razmak / period)) * period;
+      l.raf(vreme);
+      if (l.animate.isRunning && Math.abs(l.animate.to - l.animate.value) < 0.5) { vreme += 1000; l.raf(vreme); }
+      mirnih = l.isScrolling === 'smooth' ? 0 : mirnih + 1;
+      if (mirnih < 10) id = requestAnimationFrame(frejm); else { id = null; poslednje = null; }
+    }
+    function kreni() { if (id === null) id = requestAnimationFrame(frejm); }
+    l.on('virtual-scroll', kreni);
+    var scrollTo = l.scrollTo.bind(l);
+    l.scrollTo = function (cilj, opcije) { scrollTo(cilj, opcije); kreni(); };
   }
   function iskljuci() { if (lenis) { lenis.destroy(); lenis = null; } }
   function osvezi() {
