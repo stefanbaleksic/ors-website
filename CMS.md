@@ -147,6 +147,14 @@ Grana nacrt nastaje sama pri prvoj objavi glavne grane i sama prati sajt dok u n
 Izmene direktno na glavnoj grani i dalje idu odmah na sajt. Saradnici sa ograničenim pristupom vide samo
 granu nacrt i ne vide dugme za objavu (podešavanje u ors-cms, UPUTSTVO.md).
 
+### Pregled pre čuvanja (vesti i događaji)
+
+U CMS-u, kod članka i kod Događaja, dugme **Pregled pre čuvanja** otvara stranicu sa probne adrese
+(`cms-pregled-clanka.html` ili `cms-pregled-dogadjaja.html`) i u nju upisuje ono što urednik upravo kuca, bez čuvanja.
+Raspored je isti kao na pravoj stranici. Stranice pravi `build.py` (`stranice_cms_pregleda`), a sadržaj upisuje
+`static/js/cms-pregled.js`, koji prima poruke samo od adresa CMS-a. Stranice imaju noindex, nisu u pretrazi ni u mapi
+sajta i niko ih ne vidi osim kroz CMS. Nova fotografija se u pregledu vidi tek kad stigne na probnu adresu (par minuta).
+
 ### Kad objava ne uspe
 
 Ako pravljenje ili provera sajta ne prođe (najčešće neispravan link), sajt ostaje kakav je bio, a na GitHub-u
