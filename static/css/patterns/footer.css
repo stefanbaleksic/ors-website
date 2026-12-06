@@ -116,3 +116,14 @@ html:not([data-tema="tamna"]) .podnozje .dno{ border-top-color: var(--border-col
 @media (min-width: 768px) {
   .podnozje-pomoc{ margin-left: auto; }
 }
+
+/* ---------- Prijava na bilten na vrhu podnožja (components/newsletter-form.css) ---------- */
+.podnozje-bilten{ display: grid; gap: var(--space-4) var(--space-8); padding-bottom: var(--space-8); margin-bottom: var(--space-8); border-bottom: 1px solid var(--border-color-on-emphasis-subtle); }
+
+@media (min-width: 1012px) {
+  .podnozje-bilten{ grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; }
+}
+
+.podnozje-bilten h2{ font-size: var(--font-size-title-small); margin: 0 0 var(--space-1); }
+
+.podnozje-bilten-tekst p{ margin: 0; }

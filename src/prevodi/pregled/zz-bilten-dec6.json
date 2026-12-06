@@ -1,0 +1,190 @@
+{
+ "stranica": "(više stranica) prijava na mesečni bilten, 6. 12. 2026",
+ "segmenti": [
+  {
+   "sr": "Mesečni bilten ORS-a",
+   "en": "ORS monthly newsletter",
+   "proveren": false
+  },
+  {
+   "sr": "Vesti, događaji i novi materijali sa sajta, jednom mesečno na vašu e-poštu.",
+   "en": "News, events and new materials from the website, once a month in your inbox.",
+   "proveren": false
+  },
+  {
+   "sr": "Vaša e-pošta",
+   "en": "Your email",
+   "proveren": false
+  },
+  {
+   "sr": "Prijavite se",
+   "en": "Subscribe",
+   "proveren": false
+  },
+  {
+   "sr": "Upišite ispravnu adresu e-pošte, na primer ime@primer.rs.",
+   "en": "Enter a valid email address, for example name@example.com.",
+   "proveren": false
+  },
+  {
+   "sr": "Jednom mesečno, bez reklama. Poslaćemo vam mejl za potvrdu, a odjava je jednim klikom u svakom biltenu. <a href=\"⟦0⟧\">Kako čuvamo adresu</a>",
+   "en": "Once a month, no advertising. We will send you a confirmation email, and every newsletter has a one-click unsubscribe link. <a href=\"⟦0⟧\">How we store your address</a>",
+   "proveren": false
+  },
+  {
+   "sr": "Ne popunjavajte",
+   "en": "Do not fill in",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Proverite e-poštu.</strong> Poslali smo vam link za potvrdu. Bilten počinje da stiže tek kada kliknete na njega. Ako mejl ne stigne za nekoliko minuta, pogledajte i folder za neželjenu poštu.",
+   "en": "<strong>Check your email.</strong> We have sent you a confirmation link. The newsletter only starts arriving after you click it. If the email does not arrive within a few minutes, please also check your spam folder.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Prijava nije uspela.</strong> Pokušajte ponovo za nekoliko minuta ili nam pišite na <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "en": "<strong>The subscription did not go through.</strong> Please try again in a few minutes or write to us at <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "Trebalo bi da se otvori program za e-poštu sa porukom za prijavu. Ako se ne otvori, pišite na <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "en": "Your email program should open with a subscription message. If it does not, write to <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "Odjava sa biltena",
+   "en": "Unsubscribe from the newsletter",
+   "proveren": false
+  },
+  {
+   "sr": "Žao nam je što odlazite. Posle odjave vaša adresa se briše i više nećete dobijati bilten.",
+   "en": "We are sorry to see you go. After you unsubscribe, your address is deleted and you will no longer receive the newsletter.",
+   "proveren": false
+  },
+  {
+   "sr": "Da li sigurno želite da se odjavite sa mesečnog biltena ORS-a?",
+   "en": "Are you sure you want to unsubscribe from the ORS monthly newsletter?",
+   "proveren": false
+  },
+  {
+   "sr": "Odjavite me",
+   "en": "Unsubscribe me",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Odjavljeni ste.</strong> Vaša adresa je obrisana i više nećete dobijati bilten. Ako se predomislite, prijavite se ponovo na stranici <a href=\"⟦0⟧\">Mesečni bilten</a>.",
+   "en": "<strong>You have been unsubscribed.</strong> Your address has been deleted and you will no longer receive the newsletter. If you change your mind, you can subscribe again on the <a href=\"⟦0⟧\">Monthly bulletin</a> page.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Link nije ispravan.</strong> Otvorite link „Odjavite se“ iz poslednjeg biltena ili nam pišite na <a href=\"⟦0⟧\">udruzenje@ors.rs</a> i obrisaćemo vašu adresu.",
+   "en": "<strong>This link is not valid.</strong> Open the “Unsubscribe” link from the latest newsletter or write to us at <a href=\"⟦0⟧\">udruzenje@ors.rs</a> and we will delete your address.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Odjava trenutno ne radi.</strong> Pokušajte ponovo za nekoliko minuta ili nam pišite na <a href=\"⟦0⟧\">udruzenje@ors.rs</a> i obrisaćemo vašu adresu.",
+   "en": "<strong>Unsubscribing is not working right now.</strong> Please try again in a few minutes or write to us at <a href=\"⟦0⟧\">udruzenje@ors.rs</a> and we will delete your address.",
+   "proveren": false
+  },
+  {
+   "sr": "Za odjavu otvorite link „Odjavite se“ na dnu bilo kog biltena. Možete nam pisati i na <a href=\"⟦0⟧\">udruzenje@ors.rs</a> i obrisaćemo vašu adresu.",
+   "en": "To unsubscribe, open the “Unsubscribe” link at the bottom of any newsletter. You can also write to us at <a href=\"⟦0⟧\">udruzenje@ors.rs</a> and we will delete your address.",
+   "proveren": false
+  },
+  {
+   "sr": "Za odjavu na ovoj stranici potreban je JavaScript. Možete nam pisati i na <a href=\"⟦0⟧\">udruzenje@ors.rs</a> i obrisaćemo vašu adresu.",
+   "en": "Unsubscribing on this page requires JavaScript. You can also write to us at <a href=\"⟦0⟧\">udruzenje@ors.rs</a> and we will delete your address.",
+   "proveren": false
+  },
+  {
+   "sr": "Odjava sa mesečnog biltena Udruženja obolelih od reumatskih bolesti Srbije.",
+   "en": "Unsubscribe from the monthly newsletter of the Association of People with Rheumatic Diseases of Serbia.",
+   "proveren": false
+  },
+  {
+   "sr": "Potvrda prijave na bilten",
+   "en": "Confirm your newsletter subscription",
+   "proveren": false
+  },
+  {
+   "sr": "Još samo jedan korak: potvrdite da želite da vam mesečni bilten ORS-a stiže na e-poštu.",
+   "en": "Just one more step: confirm that you would like to receive the ORS monthly newsletter by email.",
+   "proveren": false
+  },
+  {
+   "sr": "Bilten stiže jednom mesečno, sa vestima, događajima i novim materijalima sa sajta. Odjava je jednim klikom, u svakom biltenu.",
+   "en": "The newsletter arrives once a month with news, events and new materials from the website. Every newsletter has a one-click unsubscribe link.",
+   "proveren": false
+  },
+  {
+   "sr": "Potvrdite prijavu",
+   "en": "Confirm subscription",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Hvala, prijava je potvrđena.</strong> Prvi bilten stiže prvog dana sledećeg meseca. Do tada, sve vesti su na stranici <a href=\"⟦0⟧\">Mesečni bilten</a>.",
+   "en": "<strong>Thank you, your subscription is confirmed.</strong> The first newsletter arrives on the first day of next month. Until then, all the news is on the <a href=\"⟦0⟧\">Monthly bulletin</a> page.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Link nije ispravan ili je istekao.</strong> Link za potvrdu važi ⟦1⟧ dana i može se iskoristiti samo za adresu za koju je poslat. Prijavite se ponovo na stranici <a href=\"⟦0⟧\">Mesečni bilten</a>, pa ćemo vam poslati novi.",
+   "en": "<strong>This link is not valid or has expired.</strong> The confirmation link is valid for ⟦1⟧ days and only works for the address it was sent to. Subscribe again on the <a href=\"⟦0⟧\">Monthly bulletin</a> page and we will send you a new one.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Potvrda trenutno ne radi.</strong> Pokušajte ponovo za nekoliko minuta ili nam pišite na <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "en": "<strong>Confirmation is not working right now.</strong> Please try again in a few minutes or write to us at <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "Na ovu stranicu se dolazi preko linka iz mejla koji smo vam poslali posle prijave. Otvorite taj mejl i kliknite na „Potvrdite prijavu“, ili se prijavite na stranici <a href=\"⟦0⟧\">Mesečni bilten</a>.",
+   "en": "You reach this page through the link in the email we sent you after you subscribed. Open that email and click “Confirm subscription”, or subscribe on the <a href=\"⟦0⟧\">Monthly bulletin</a> page.",
+   "proveren": false
+  },
+  {
+   "sr": "Za potvrdu je potreban JavaScript. Ako ne možete da ga uključite, pišite nam na <a href=\"⟦0⟧\">udruzenje@ors.rs</a> i upisaćemo vas.",
+   "en": "Confirming requires JavaScript. If you cannot turn it on, write to us at <a href=\"⟦0⟧\">udruzenje@ors.rs</a> and we will add you.",
+   "proveren": false
+  },
+  {
+   "sr": "Potvrda prijave na mesečni bilten Udruženja obolelih od reumatskih bolesti Srbije.",
+   "en": "Confirmation of your subscription to the monthly newsletter of the Association of People with Rheumatic Diseases of Serbia.",
+   "proveren": false
+  },
+  {
+   "sr": "Važi od ⟦0⟧. ⟦1⟧. ⟦2⟧. (izmenjeno ⟦3⟧. ⟦4⟧. ⟦5⟧: Google Analytics samo uz vaš pristanak, izbor kolačića; ⟦6⟧. ⟦7⟧. ⟦8⟧: mesečni bilten)",
+   "en": "Effective from ⟦0⟧.⟦1⟧.⟦2⟧ (changed ⟦3⟧.⟦4⟧.⟦5⟧: Google Analytics only with your consent, cookie choice; ⟦6⟧.⟦7⟧.⟦8⟧: monthly newsletter)",
+   "proveren": false
+  },
+  {
+   "sr": "Adresa e-pošte, pismo na kom ste se prijavili (latinica, ćirilica ili engleski), vreme prijave i potvrde i stranica sa koje ste se prijavili. Ne tražimo ime i ne pratimo da li ste otvorili mejl ili kliknuli na link",
+   "en": "Email address, the script you subscribed in (Latin, Cyrillic or English), the time of subscription and confirmation, and the page you subscribed from. We do not ask for your name and we do not track whether you opened the email or clicked a link",
+   "proveren": false
+  },
+  {
+   "sr": "Slanje mesečnog biltena sa vestima i događajima udruženja",
+   "en": "Sending the monthly newsletter with the association's news and events",
+   "proveren": false
+  },
+  {
+   "sr": "Vaš pristanak (čl. ⟦0⟧. st. ⟦1⟧. tač. ⟦2⟧) ZZPL, čl. ⟦3⟧(⟦4⟧)(a) GDPR), dat dvostrukom potvrdom: posle prijave dobijate mejl i tek klikom na link u njemu počinjete da dobijate bilten",
+   "en": "Your consent (Art. ⟦0⟧(⟦1⟧)(⟦2⟧) of the Serbian Personal Data Protection Act, Art. ⟦3⟧(⟦4⟧)(a) GDPR), given by double opt-in: after subscribing you receive an email, and you only start receiving the newsletter after clicking the link in it",
+   "proveren": false
+  },
+  {
+   "sr": "Dok se ne odjavite; odjavom se adresa briše odmah. Nepotvrđena prijava briše se posle ⟦0⟧ dana",
+   "en": "Until you unsubscribe; unsubscribing deletes the address immediately. An unconfirmed subscription is deleted after ⟦0⟧ days",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Bilten</strong> možete da otkažete u svakom trenutku, linkom „Odjavite se“ na dnu svakog biltena ili porukom na <a href=\"⟦0⟧\">udruzenje@ors.rs</a>. Odjava ne utiče na zakonitost slanja pre nje. Spisak adresa vidi samo ovlašćeno lice u udruženju i ne ustupamo ga nikome.",
+   "en": "You can cancel <strong>the newsletter</strong> at any time, using the “Unsubscribe” link at the bottom of every newsletter or by writing to <a href=\"⟦0⟧\">udruzenje@ors.rs</a>. Unsubscribing does not affect the lawfulness of sending before it. Only an authorised person in the association can see the list of addresses, and we do not share it with anyone.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Resend</strong> (SAD): slanje mejlova sa sajta: potvrda prijave na bilten, mesečni bilten i obaveštenja udruženju o prijavama.",
+   "en": "<strong>Resend</strong> (USA): sending emails from the website: newsletter subscription confirmations, the monthly newsletter and notifications to the association about applications.",
+   "proveren": false
+  }
+ ]
+}
