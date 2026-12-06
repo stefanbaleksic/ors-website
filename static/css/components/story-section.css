@@ -11,8 +11,8 @@
 .prica-slika{ margin: 0; padding: 0 var(--space-4) var(--space-4) 0; }
 .prica-red-obrnuto .prica-slika{ padding: 0 0 var(--space-4) var(--space-4); }
 /* Pomerena obojena pozadina iza slike: roze, pa rezeda u obrnutim sekcijama */
-.prica-slika > img{ display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--border-radius-large); box-shadow: var(--space-4) var(--space-4) 0 var(--brand-color-primary-muted); }
-.prica-red-obrnuto .prica-slika > img{ box-shadow: calc(-1 * var(--space-4)) var(--space-4) 0 var(--brand-color-secondary-muted); }
+.prica-slika > img, .prica-slika > picture > img{ display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--border-radius-large); box-shadow: var(--space-4) var(--space-4) 0 var(--brand-color-primary-muted); }
+.prica-red-obrnuto .prica-slika > img, .prica-red-obrnuto .prica-slika > picture > img{ box-shadow: calc(-1 * var(--space-4)) var(--space-4) 0 var(--brand-color-secondary-muted); }
 .prica-slika > figure{ margin: 0 auto; display: flex; flex-direction: column; align-items: center; }
 .prica-izvor{ margin: var(--space-6) 0 0; font-size: var(--font-size-body-small); color: var(--fg-color-muted); }
 
