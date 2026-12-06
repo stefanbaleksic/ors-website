@@ -15,6 +15,9 @@ body{
 }
 
 img{ max-width: 100%; height: auto; display: block; }
+/* <picture> samo nudi AVIF izvor (build.py, uz_avif); bez sopstvene kutije, pa raspored ostaje kao da je tu samo <img> */
+picture{ display: contents; }
+picture > source{ display: none !important; }   /* inače neka pravila za „svu decu“ od <source> naprave praznu kutiju u gridu */
 
 a{ color: var(--brand-color-primary-strong); text-underline-offset: .18em; text-decoration-thickness: 1.5px; }
 

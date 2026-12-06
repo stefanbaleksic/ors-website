@@ -200,6 +200,7 @@ components:
     label: Podaci za uplatu
     fields:
       - { name: primalac, label: Primalac, type: string }
+      - { name: adresa, label: 'Adresa primaoca (ulazi u IPS QR kod i uplatnicu)', type: string }
       - { name: racun, label: Račun, type: string }
       - { name: iznos, label: Iznos, type: string }
       - { name: sifra, label: Šifra plaćanja, type: string }
@@ -215,6 +216,7 @@ components:
           - { name: skriven, label: Skriven dok se ne izabere iznos, type: boolean }
       - { name: qr_opis, label: Tekst ispod QR koda, type: text }
       - { name: qr_po_iznosu, label: QR kod se menja sa izabranim iznosom, type: boolean }
+      - { name: nalog, label: 'Prikaži popunjenu uplatnicu za štampu', type: boolean }
 
   b-tekstovi-teme:
     label: Najnoviji tekstovi iz teme
@@ -348,6 +350,23 @@ components:
           - { name: opis, label: Kratak opis, type: string }
           - { name: link, label: Link, type: string, required: true }
 
+  b-raspodela:
+    label: 'Raspodela novca (odakle dolazi, na šta se troši)'
+    fields:
+      - { name: godina, label: 'Godina (npr. 2025)', type: string }
+      - { name: jedinica, label: 'Jedinica: % ili RSD', type: select, options: { values: ['%', RSD] } }
+      - { name: izvor, label: 'Izvor podataka (npr. Finansijski izveštaj predat APR-u)', type: string }
+      - { name: prazno_naslov, label: 'Naslov dok nema brojeva', type: string }
+      - { name: prazno_tekst, label: 'Tekst dok nema brojeva', type: text }
+      - name: stavke
+        label: Stavke
+        type: object
+        list: true
+        fields:
+          - { name: naziv, label: Naziv, type: string, required: true }
+          - { name: vrednost, label: 'Vrednost (npr. 35 ili 1.250.000); prazno dok se ne zna', type: string }
+          - { name: opis, label: Kratak opis, type: string }
+
   b-html:
     label: HTML (napredno)
     fields:
@@ -391,6 +410,7 @@ content:
           - { name: kontakti, component: b-kontakti }
           - { name: prica, component: b-prica }
           - { name: veze, component: b-veze }
+          - { name: raspodela, component: b-raspodela }
           - { name: html, component: b-html }
       - name: bocno
         label: Bočna kolona

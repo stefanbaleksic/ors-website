@@ -1,0 +1,129 @@
+{
+  "naslov": "Kako se troši novac",
+  "meni": "",
+  "mrvice": [
+    {
+      "tekst": "Podržite ORS",
+      "link": "donacije.html"
+    }
+  ],
+  "opis": "Odakle Udruženje obolelih od reumatskih bolesti Srbije dobija novac i na šta ga troši: članarine, donacije, helperi, brošure, radionice i glas pacijenata.",
+  "uvod": "ORS je neprofitno udruženje koje radi zahvaljujući članarinama, donacijama i volonterima. Ovde pokazujemo odakle novac dolazi i na šta odlazi.",
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Podržite nas",
+      "tekst": "<p>Izaberite ili upišite iznos i platite IPS QR kodom ili uplatnicom.</p>",
+      "dugme_boja": "roze",
+      "dugme_link": "donacije.html#znacaj",
+      "dugme_tekst": "Donirajte"
+    }
+  ],
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Odakle dolazi novac",
+      "nivo": "2",
+      "id": "prihodi"
+    },
+    {
+      "_block": "raspodela",
+      "godina": "",
+      "jedinica": "%",
+      "izvor": "",
+      "prazno_naslov": "Brojke se pripremaju",
+      "prazno_tekst": "Udruženje će ovde objaviti udeo svakog izvora čim usvoji finansijski izveštaj za prethodnu godinu.",
+      "stavke": [
+        {
+          "naziv": "Članarine",
+          "vrednost": "",
+          "opis": "Godišnja članarina je 1.000 dinara."
+        },
+        {
+          "naziv": "Donacije građana",
+          "vrednost": "",
+          "opis": "Uplate preko IPS QR koda, uplatnice ili na događajima."
+        },
+        {
+          "naziv": "Donacije kompanija i fondacija",
+          "vrednost": "",
+          "opis": "Uz punu nezavisnost udruženja u izboru tema i sadržaja."
+        },
+        {
+          "naziv": "Projekti",
+          "vrednost": "",
+          "opis": "Novac namenjen određenom projektu, koji se troši samo za tu namenu."
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Na šta se troši",
+      "nivo": "2",
+      "id": "rashodi"
+    },
+    {
+      "_block": "raspodela",
+      "godina": "",
+      "jedinica": "%",
+      "izvor": "",
+      "prazno_naslov": "Brojke se pripremaju",
+      "prazno_tekst": "Udruženje će ovde objaviti koliki deo novca je otišao na svaku namenu čim usvoji finansijski izveštaj za prethodnu godinu.",
+      "stavke": [
+        {
+          "naziv": "<a href=\"podrska-helperi.html\">Helperi i dežurstva</a>",
+          "vrednost": "",
+          "opis": "Da pacijenti u više gradova imaju kome da se obrate telefonom i na dežurstvima."
+        },
+        {
+          "naziv": "<a href=\"materijali.html\">Brošure i priručnici</a>",
+          "vrednost": "",
+          "opis": "Štampa i besplatna podela materijala u ordinacijama."
+        },
+        {
+          "naziv": "<a href=\"podrska-kurs-samopomoci.html\">Radionice i vežbe</a>",
+          "vrednost": "",
+          "opis": "Kurs samopomoći, psihološka podrška, Tai-Chi i joga."
+        },
+        {
+          "naziv": "<a href=\"projekti.html\">Glas pacijenata</a>",
+          "vrednost": "",
+          "opis": "Učešće u EULAR-u i AGORA-i i zagovaranje boljeg pristupa lečenju u Srbiji."
+        },
+        {
+          "naziv": "Rad udruženja",
+          "vrednost": "",
+          "opis": "Telefon, knjigovodstvo, bankarske provizije i drugi troškovi bez kojih udruženje ne može da radi."
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako to možete da proverite",
+      "nivo": "2",
+      "id": "provera"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Udruženje svake godine predaje finansijski izveštaj <a href=\"https://www.apr.gov.rs/\" rel=\"noopener\">Agenciji za privredne registre (APR)</a>, gde je javno dostupan. Šta smo uradili tokom godine pročitajte u <a href=\"o-nama.html#izvestaji\">izveštajima o radu</a>.</p><p>Za pitanja o finansijama, donacije kompanija i potvrdu o donaciji pišite nam na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.</p>"
+    },
+    {
+      "_block": "veze",
+      "naslov": "Pročitajte i",
+      "id": "jos",
+      "stavke": [
+        {
+          "naslov": "Podržite ORS",
+          "link": "donacije.html",
+          "opis": "Donacija IPS QR kodom ili uplatnicom, volontiranje i partnerstvo."
+        },
+        {
+          "naslov": "Članstvo",
+          "link": "clanstvo.html",
+          "opis": "Pogodnosti za članove i prijava."
+        }
+      ]
+    }
+  ]
+}

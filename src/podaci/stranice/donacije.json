@@ -74,11 +74,11 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Izaberite iznos. Primeri pokazuju na šta idu donacije, a ne tačnu cenu jedne usluge. Svaki iznos pomaže, i manji od ponuđenih.</p>"
+      "sadrzaj": "<p>Izaberite ili upišite iznos. Primeri pokazuju na šta idu donacije, a ne tačnu cenu jedne usluge. Svaki iznos pomaže, i manji od ponuđenih. Kako udruženje troši novac i odakle ga dobija pročitajte na stranici <a href=\"kako-se-trosi-novac.html\">Kako se troši novac</a>.</p>"
     },
     {
       "_block": "html",
-      "kod": "<fieldset class=\"iznosi\" data-iznosi>\n      <legend class=\"vidljivo-samo-citacu\">Izaberite iznos donacije</legend>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"500\"><span class=\"iznos-broj\">500 din</span><span class=\"iznos-opis\">Pomaže štampu brošura koje novi pacijenti dobijaju u ordinacijama.</span></label>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"1000\" checked><span class=\"iznos-broj\">1.000 din</span><span class=\"iznos-opis\">Koliko i godišnja članarina. Pomaže da helperi budu dostupni telefonom i na dežurstvima.</span></label>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"2000\"><span class=\"iznos-broj\">2.000 din</span><span class=\"iznos-opis\">Doprinos radionicama, kursu samopomoći i psihološkoj podršci.</span></label>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"5000\"><span class=\"iznos-broj\">5.000 din</span><span class=\"iznos-opis\">Pomaže da glas pacijenata iz Srbije stigne do EULAR-a i AGORA-e.</span></label>\n    </fieldset>"
+      "kod": "<fieldset class=\"iznosi\" data-iznosi>\n      <legend class=\"vidljivo-samo-citacu\">Izaberite iznos donacije</legend>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"500\"><span class=\"iznos-broj\">500 din</span><span class=\"iznos-opis\">Pomaže štampu brošura koje novi pacijenti dobijaju u ordinacijama.</span></label>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"1000\" checked><span class=\"iznos-broj\">1.000 din</span><span class=\"iznos-opis\">Koliko i godišnja članarina. Pomaže da helperi budu dostupni telefonom i na dežurstvima.</span></label>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"2000\"><span class=\"iznos-broj\">2.000 din</span><span class=\"iznos-opis\">Doprinos radionicama, kursu samopomoći i psihološkoj podršci.</span></label>\n      <label class=\"iznos\"><input type=\"radio\" name=\"iznos\" value=\"5000\"><span class=\"iznos-broj\">5.000 din</span><span class=\"iznos-opis\">Pomaže da glas pacijenata iz Srbije stigne do EULAR-a i AGORA-e.</span></label>\n      <label class=\"iznos iznos-drugi\" data-iznos-drugi hidden><input type=\"radio\" name=\"iznos\" value=\"drugi\"><span class=\"iznos-broj\">Drugi iznos</span><span class=\"iznos-opis\">Upišite koliko želite da date. Svaki iznos pomaže.</span></label>\n    </fieldset>\n    <div class=\"iznos-unos\" data-iznos-unos hidden>\n      <label for=\"drugi-iznos\">Iznos u dinarima</label>\n      <div class=\"iznos-unos-polje\"><input id=\"drugi-iznos\" class=\"polje\" type=\"text\" inputmode=\"decimal\" autocomplete=\"off\" spellcheck=\"false\" maxlength=\"14\" aria-describedby=\"drugi-iznos-pomoc drugi-iznos-greska\" placeholder=\"npr. 1.500\"><span class=\"iznos-unos-valuta\" aria-hidden=\"true\" data-notr>RSD</span></div>\n      <p id=\"drugi-iznos-pomoc\" class=\"tekst-mali tekst-prigusen\">Od 10 do 10.000.000 dinara. QR kod i uplatnica se menjaju dok kucate.</p>\n      <p id=\"drugi-iznos-greska\" class=\"iznos-greska\" hidden>Upišite iznos u dinarima, na primer 1500 ili 1.500,50.</p>\n    </div>"
     },
     {
       "_block": "naslov",
@@ -118,7 +118,9 @@
         }
       ],
       "qr_po_iznosu": true,
-      "qr_opis": "Skenirajte kod u aplikaciji svoje banke (opcija „IPS skeniraj“). Iznos možete promeniti u aplikaciji pre potvrde."
+      "qr_opis": "Skenirajte kod u aplikaciji svoje banke (opcija „IPS skeniraj“). Iznos možete promeniti u aplikaciji pre potvrde.",
+      "adresa": "Resavska 69, Beograd",
+      "nalog": true
     },
     {
       "_block": "tekst",
@@ -143,6 +145,23 @@
     {
       "_block": "tekst",
       "sadrzaj": "<p>Sarađujemo sa zdravstvenim ustanovama, stručnim udruženjima i kompanijama na edukativnim projektima, uz punu nezavisnost udruženja. Pogledajte <a href=\"projekti.html\">naše projekte</a> i <a href=\"o-nama.html#izvestaji\">izveštaje o radu</a>.</p>"
+    },
+    {
+      "_block": "veze",
+      "stavke": [
+        {
+          "naslov": "Kako se troši novac",
+          "link": "kako-se-trosi-novac.html",
+          "opis": "Odakle udruženje dobija novac i na šta ga troši."
+        },
+        {
+          "naslov": "Izveštaji o radu",
+          "link": "o-nama.html#izvestaji",
+          "opis": "Šta je udruženje uradilo prethodnih godina."
+        }
+      ],
+      "naslov": "Pročitajte i",
+      "id": "jos"
     }
   ]
 }

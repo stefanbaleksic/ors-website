@@ -43,7 +43,15 @@ jobs:
           python-version: "3.12"
 
       - name: Python biblioteke
-        run: pip install "pillow>=11" "numpy>=2"
+        run: pip install "pillow>=11.3" "numpy>=2"
+
+      # AVIF kopije fotografija (build.py, uz_avif) se čuvaju između objava; prvi put se prave ~5 minuta.
+      - name: AVIF keš
+        uses: actions/cache@v4
+        with:
+          path: avif-kes
+          key: avif-${{ github.run_id }}
+          restore-keys: avif-
 
       - name: Dokumenti (PDF, Word) iz izdanja „dokumenti“
         env:

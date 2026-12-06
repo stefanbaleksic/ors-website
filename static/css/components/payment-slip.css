@@ -1,0 +1,67 @@
+/* Popunjena uplatnica (nalog za uplatu, obrazac 1) na stranici Donacije: izgleda kao papirni obrazac,
+   štampa se sama (html.stampa-nalog, dugme „Odštampajte uplatnicu“). Polje „uplatilac“ ostaje prazno. */
+.nalog-omot{ margin: var(--space-6) 0 0; }
+
+.nalog-omot > :not(summary){ margin-inline: var(--space-4); }
+
+.nalog-omot > p{ margin-block: var(--space-3); }
+
+.nalog-omot > p:last-child{ margin-bottom: var(--space-4); }
+
+.nalog{ container-type: inline-size; margin-block: var(--space-4); padding: var(--space-4) var(--space-5) var(--space-5); background: var(--bg-color-default); color: var(--fg-color-default); border: 1px solid var(--border-color-emphasis); border-radius: var(--border-radius-medium); font-size: var(--font-size-body-small); }
+
+.nalog-naslov{ margin: 0 0 var(--space-3); padding-top: var(--space-1); text-align: right; font-weight: var(--font-weight-bold); text-transform: uppercase; letter-spacing: .06em; }
+
+.nalog-telo{ display: grid; grid-template-columns: 1fr; gap: var(--space-3) var(--space-6); }
+
+.nalog-levo, .nalog-desno{ display: grid; gap: var(--space-3); align-content: start; }
+
+.nalog-red{ display: grid; grid-template-columns: auto auto minmax(8em, 1fr); gap: var(--space-3); }
+
+.nalog-red:last-child{ grid-template-columns: auto minmax(0, 1fr); }
+
+.nalog-polje{ display: grid; gap: 2px; min-width: 0; }
+
+.nalog-oznaka{ font-size: .78rem; color: var(--fg-color-muted); }
+
+.nalog-vrednost{ display: block; min-height: 2.1em; padding: 6px 8px; border: 1px solid var(--border-color-emphasis); font-weight: var(--font-weight-semibold); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+.nalog-usko .nalog-vrednost{ min-width: 3.6em; }
+
+.nalog-red .nalog-vrednost{ white-space: nowrap; }
+
+.nalog-visoko .nalog-vrednost{ min-height: 4.4em; }
+
+.nalog-srednje .nalog-vrednost{ min-height: 3.2em; }
+
+.nalog-qr{ justify-self: start; }
+
+.nalog-qr img{ display: block; width: 120px; height: 120px; padding: 4px; background: var(--fg-color-white); border: 1px solid var(--border-color-default); box-sizing: border-box; }
+
+.nalog-dno{ display: grid; grid-template-columns: 1fr; gap: var(--space-4); margin-top: var(--space-6); }
+
+.nalog-potpis{ display: grid; gap: 4px; font-size: .78rem; color: var(--fg-color-muted); }
+
+.nalog-potpis span{ display: block; height: 1.8em; border-bottom: 1px solid var(--border-color-emphasis); }
+
+@container (min-width: 620px) {
+  .nalog-telo{ grid-template-columns: 1fr 1fr auto; padding-top: var(--space-2); }
+  .nalog-levo{ padding-right: var(--space-6); border-right: 1px solid var(--border-color-emphasis); }
+  .nalog-qr{ align-self: end; }
+  .nalog-dno{ grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+}
+
+/* Štampa samo uplatnice: site.js stavlja kopiju naloga (.nalog-stampa) direktno u body, a sve ostalo se ne štampa */
+.nalog-stampa{ display: none; }
+
+@media print {
+  html.stampa-nalog body > :not(.nalog-stampa){ display: none !important; }
+  html.stampa-nalog .nalog-stampa{ display: block; }
+  .nalog-stampa .nalog{ width: 18cm; margin: 0; padding: .6cm; border: 1px solid var(--print-color) !important; color: var(--print-color) !important; font-size: 10pt; container-type: normal; break-inside: avoid; }
+  .nalog-stampa .nalog-telo{ grid-template-columns: 1fr 1fr auto; }
+  .nalog-stampa .nalog-levo{ padding-right: .5cm; border-right: 1px solid var(--print-color); }
+  .nalog-stampa .nalog-qr{ align-self: end; }
+  .nalog-stampa .nalog-dno{ grid-template-columns: repeat(3, 1fr); gap: .6cm; }
+  .nalog-stampa .nalog-vrednost, .nalog-stampa .nalog-potpis span{ border-color: var(--print-color) !important; }
+  .nalog-stampa .nalog-oznaka, .nalog-stampa .nalog-potpis{ color: var(--print-color) !important; }
+}
