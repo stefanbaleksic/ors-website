@@ -1,0 +1,85 @@
+/* Link underline: animirana podvlaka linkova (po uzoru na annnimate „text underline“: linija ulazi s leva, izlazi udesno).
+   Linija je pozadinska slika (linear-gradient u boji teksta), pa radi i za linkove u više redova:
+   box-decoration-break: slice (podrazumevano) vodi liniju red po red, kao jednu traku.
+   Animira se samo background-size/position na samom linku (samo iscrtavanje, bez layout-a), zato je jeftino i uz Lenis.
+
+   Dve vrste:
+   1. Linkovi u tekstu (pasusi, liste u člancima, podnožje, mrvice, kolačići…): podvlaka je VIDLJIVA I U MIROVANJU
+      (WCAG 1.4.1, link se ne razlikuje samo bojom). Na hover/fokus linija „pobegne“ udesno i ponovo se iscrta s leva, deblja.
+   2. Naslovi u karticama vesti i karticama (link bez podvlake u mirovanju; kartica je sama po sebi prepoznatljiva):
+      na hover/fokus linija raste s leva, a kad miš ode, povlači se udesno.
+
+   Ne dira: dugmad (.dugme), kartice-linkove (.kartica-veza i ostale blok kartice), logo, glavni meni, podmeni,
+   sadržaj stranice, čipove, oznake i sve linkove sa klasom. Pojmovi iz rečnika (a.pojam) zadržavaju tačkastu liniju.
+   Fokus prsten ostaje (base.css). Uz „Smanji pokrete“ (html.mirno) nema animacije, linija je odmah u krajnjem stanju.
+   Visok kontrast, Istaknuti linkovi, forced-colors i štampa: obična text-decoration podvlaka. */
+
+:root{
+  --link-underline-thickness-rest: 1px;
+  --link-underline-thickness-active: 2px;
+  --link-underline-offset: .06em;
+  --link-underline-duration: .55s;
+  --link-underline-easing: cubic-bezier(.65, 0, .35, 1);
+}
+
+/* ---------- 1. Linkovi u tekstu ---------- */
+:is(p:not(.dodaj-kal), dd, td, th, figcaption, small, label, span, b, strong, em, blockquote) > a:not([class]),
+:is(.tekst, .okvir, .podnozje, .mrvice, .napomena, details) :is(ul, ol):not([class], .korisni-linkovi *, .ishrana-pregled *) > li > a:not([class]){
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-size: 100% var(--link-underline-thickness-rest);
+  background-position: 0 calc(100% - var(--link-underline-offset));
+}
+
+:is(p:not(.dodaj-kal), dd, td, th, figcaption, small, label, span, b, strong, em, blockquote) > a:not([class]):is(:hover, :focus-visible),
+:is(.tekst, .okvir, .podnozje, .mrvice, .napomena, details) :is(ul, ol):not([class], .korisni-linkovi *, .ishrana-pregled *) > li > a:not([class]):is(:hover, :focus-visible){
+  text-decoration: none;
+  background-size: 100% var(--link-underline-thickness-active);
+  animation: link-underline-redraw var(--link-underline-duration) var(--link-underline-easing) both;
+}
+
+/* linija izađe udesno (do 45%), pa uđe s leva (od 45%) */
+@keyframes link-underline-redraw{
+  0%{ background-size: 100% var(--link-underline-thickness-rest); background-position: 100% calc(100% - var(--link-underline-offset)); }
+  45%{ background-size: 0% var(--link-underline-thickness-rest); background-position: 100% calc(100% - var(--link-underline-offset)); }
+  45.01%{ background-size: 0% var(--link-underline-thickness-active); background-position: 0 calc(100% - var(--link-underline-offset)); }
+  100%{ background-size: 100% var(--link-underline-thickness-active); background-position: 0 calc(100% - var(--link-underline-offset)); }
+}
+
+/* ---------- 2. Naslovi kartica: linija samo na hover/fokus ---------- */
+:is(.vest-kartica h2, .kartica h3, .arhiva-lista h2, .arhiva-lista h3) > a:not([class]){
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-size: 0% var(--link-underline-thickness-active);
+  background-position: 100% calc(100% - var(--link-underline-offset));
+  transition: background-size var(--link-underline-duration) var(--link-underline-easing);
+}
+
+:is(.vest-kartica h2, .kartica h3, .arhiva-lista h2, .arhiva-lista h3) > a:not([class]):is(:hover, :focus-visible){
+  text-decoration: none;
+  background-size: 100% var(--link-underline-thickness-active);
+  background-position: 0 calc(100% - var(--link-underline-offset));
+}
+
+/* ---------- Režimi u kojima je obična podvlaka bolja ---------- */
+html:is(.visok-kontrast, .istaknuti-linkovi) :is(p:not(.dodaj-kal), dd, td, th, figcaption, small, label, span, b, strong, em, blockquote) > a:not([class]),
+html:is(.visok-kontrast, .istaknuti-linkovi) :is(.tekst, .okvir, .podnozje, .mrvice, .napomena, details) :is(ul, ol):not([class], .korisni-linkovi *, .ishrana-pregled *) > li > a:not([class]),
+html:is(.visok-kontrast, .istaknuti-linkovi) :is(.vest-kartica h2, .kartica h3, .arhiva-lista h2, .arhiva-lista h3) > a:not([class]){
+  background-image: none; text-decoration-line: underline;
+}
+
+@media (forced-colors: active) {
+  :is(p:not(.dodaj-kal), dd, td, th, figcaption, small, label, span, b, strong, em, blockquote) > a:not([class]),
+  :is(.tekst, .okvir, .podnozje, .mrvice, .napomena, details) :is(ul, ol):not([class], .korisni-linkovi *, .ishrana-pregled *) > li > a:not([class]){
+    background-image: none; text-decoration: underline;
+  }
+}
+
+@media print {
+  :is(p:not(.dodaj-kal), dd, td, th, figcaption, small, label, span, b, strong, em, blockquote) > a:not([class]),
+  :is(.tekst, .okvir, .podnozje, .mrvice, .napomena, details) :is(ul, ol):not([class], .korisni-linkovi *, .ishrana-pregled *) > li > a:not([class]){
+    background-image: none; text-decoration: underline;
+  }
+}

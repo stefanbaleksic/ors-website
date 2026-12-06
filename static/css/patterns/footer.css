@@ -40,8 +40,11 @@
 
 .na-vrh{ font-size: .9rem; margin-top: 16px; }
 
-/* WCAG 2.2 – 2.5.8 Veličina cilja: linkovi u podnožju i putanji najmanje 24 px visine */
-.podnozje li a{ display: inline-block; min-height: 24px; padding-block: 2px; }
+/* WCAG 2.2 – 2.5.8 Veličina cilja: linkovi u podnožju najmanje 24 px visine (red teksta + 3 px gore i dole).
+   Inline, a ne inline-block: animirana podvlaka (link-underline.css) tako prati svaki red linka koji se prelama. */
+.podnozje li a{ display: inline; padding-block: 3px; --link-underline-offset: calc(.06em + 3px); }
+
+.podnozje a[href^="tel:"]{ white-space: nowrap; }
 
 /* Dugmad društvenih mreža u podnožju: ikonica centrirana uz tekst, sa razmakom (jače od pravila iznad) */
 .podnozje .mreze li a{ display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 14px 6px 12px; line-height: 1.2; }
