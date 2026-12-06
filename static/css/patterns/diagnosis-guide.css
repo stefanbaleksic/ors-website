@@ -9,7 +9,7 @@
 
 .dijagnoza-izbor li::before { display: none; }
 
-.dijagnoza-izbor a { display: flex; align-items: center; min-height: 48px; height: 100%; box-sizing: border-box; padding: var(--space-3) var(--space-4); border: 1px solid var(--border-color-surface); border-radius: var(--border-radius-medium); background: var(--bg-color-surface); font-weight: 600; text-decoration: none; }
+.dijagnoza-izbor a { display: flex; align-items: center; min-height: 48px; height: 100%; box-sizing: border-box; padding: var(--space-3) var(--space-4); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); font-weight: 600; text-decoration: none; }
 
 .dijagnoza-izbor a:hover { border-color: var(--brand-color-primary); background: var(--brand-color-primary-muted); }
 
