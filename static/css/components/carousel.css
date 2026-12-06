@@ -2,3 +2,91 @@
   .klizac{ display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding-bottom: 10px; margin-right: -16px; padding-right: 16px; scrollbar-width: thin; }
   .klizac > *{ flex: 0 0 84%; scroll-snap-align: start; }
 }
+
+/* ---------- Slajder događaja na početnoj (.slajder): niz kartica ----------
+   Istaknuta kartica u sredini, susedne manje i zatamnjene sa strane (bez naginjanja).
+   Sve kartice stoje u istoj ćeliji mreže (visina = najviša kartica), a raspored daje --o
+   (mesto u nizu: 0 sredina, -1/1 pored, -2/2 iza) i --a (udaljenost od sredine), iz build.py i site.js.
+   Bez JavaScript-a niz stoji, kontrole ostaju skrivene. */
+.istaknuto-dogadjaj{ overflow-x: clip; }
+
+.istaknuto-zaglavlje{ text-align: center; margin: 0 0 32px; }
+
+.slajder{ --slajd-sirina: min(78vw, 400px); --slajd-korak: 42vw; display: grid; gap: 28px; }
+
+.slajdovi{ display: grid; }
+
+.slajd{
+  grid-area: 1 / 1; justify-self: center; width: var(--slajd-sirina); position: relative; display: flex; flex-direction: column;
+  padding: 12px 12px 20px; background: var(--bg-color-default); border: 1px solid var(--border-color-default);
+  border-radius: var(--border-radius-large); box-shadow: var(--shadow-floating-small);
+  z-index: calc(10 - var(--a)); transform-origin: center center;
+  transform: translateX(calc(var(--o) * var(--slajd-korak))) scale(calc(1 - var(--a) * .08));
+  transition: transform .6s cubic-bezier(.2, .7, .2, 1), opacity .6s ease, visibility 0s;
+}
+
+/* Bočne kartice: zatamnjene (bez fokusa i klikova, inert) */
+.slajd::after{ content: ""; position: absolute; inset: 0; border-radius: inherit; background: var(--bg-color-muted); opacity: 0; pointer-events: none; transition: opacity .6s ease; }
+
+.slajd:not(.aktivan)::after{ opacity: .7; }
+
+.slajd.aktivan{ box-shadow: var(--shadow-floating-large); }
+
+.slajd.daleko{ visibility: hidden; opacity: 0; }
+
+.slajd-slika{ margin: 0; border-radius: var(--border-radius-medium); overflow: hidden; background: var(--bg-color-muted); }
+
+.slajd-slika img{ display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+
+.slajd-tekst{ padding: 16px 8px 0; display: flex; flex-direction: column; flex: 1; }
+
+.slajd-datum{ margin: 0; font-weight: 600; color: var(--brand-color-primary-strong); }
+
+.slajd-naslov{ font-size: clamp(1.3rem, 2.2vw, 1.6rem); line-height: 1.25; margin: 6px 0 10px; }
+
+.slajd-opis{ margin: 0; color: var(--fg-color-muted); }
+
+.slajd .dugmad{ display: flex; gap: 10px; flex-wrap: wrap; margin-top: auto; padding-top: 16px; }
+
+/* Kontrole: Zaustavi, strelica levo, tačkice, strelica desno (strelice uvek aktivne, kruže) */
+.slajder-kontrole{ display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
+
+.slajder-kontrole[hidden]{ display: none; }
+
+.slajder-tacke{ list-style: none; margin: 0 4px; padding: 0; display: flex; gap: 2px; }
+
+.slajder-tacka{ display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; padding: 0; border: 0; background: transparent; cursor: pointer; border-radius: var(--border-radius-small); }
+
+.slajder-tacka::before{ content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--border-color-emphasis); transition: transform .2s ease, background-color .2s ease; }
+
+.slajder-tacka:hover::before{ transform: scale(1.25); }
+
+.slajder-tacka[aria-current="true"]::before{ background: var(--brand-color-primary); transform: scale(1.3); }
+
+.slajder-dugme{ display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--button-default-border-color-rest); border-radius: var(--border-radius-medium); background: var(--button-default-bg-color-rest); color: var(--button-default-fg-color-rest); cursor: pointer; }
+
+.slajder-dugme:hover{ background: var(--button-default-bg-color-hover); }
+
+.slajder-dugme:active{ background: var(--button-default-bg-color-active); }
+
+.slajder-dugme svg{ width: 20px; height: 20px; }
+
+.slajder-dugme > span:not(.vidljivo-samo-citacu){ display: inline-flex; }
+
+.slajder-dugme > span[hidden], .slajder-dugme[hidden]{ display: none; }
+
+@media (min-width: 768px) {
+  .slajder{ --slajd-sirina: 380px; --slajd-korak: 180px; }
+  .slajd.daleko:not(.van){ visibility: visible; opacity: 1; }
+}
+
+@media (min-width: 1012px) {
+  .slajder{ --slajd-sirina: 440px; --slajd-korak: 210px; }
+}
+
+@media (pointer: coarse) {
+  .slajder-dugme{ width: var(--control-min-target-coarse); height: var(--control-min-target-coarse); }
+}
+
+/* Smanji pokrete: bez animacije premeštanja; slajder ne kreće sam (vidi site.js) */
+html.mirno .slajd, html.mirno .slajd::after{ transition: none; }

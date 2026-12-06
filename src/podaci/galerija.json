@@ -1,8 +1,25 @@
 [
   {
+    "naslov": "19. NAPSer kongres, Zlatibor",
+    "opis": "Predsednica ORS-a Prim. dr Mirjana Lapčević govori studentima farmacije o tome ko i kako doprinosi ranoj dijagnozi i uspešnom lečenju reumatoidnog artritisa.",
+    "datum": "decembar 2026.",
+    "vest": 833,
+    "slike": [
+      "/static/ors-slike/posts/December2026/napser-2026.webp"
+    ],
+    "slug": "napser-2026",
+    "naslovna": "/static/ors-slike/posts/December2026/napser-2026.webp",
+    "fokus": [
+      0.5,
+      0.5
+    ],
+    "obradjena": true,
+    "bez_galerije": true
+  },
+  {
     "naslov": "Konferencija EULAR PARE 2026",
     "opis": "ORS virtuelni asistent osvojio je prvo mesto u izboru primera dobre prakse na konferenciji EULAR PARE. Predstavnici ORS-a su ga predstavili udruženjima pacijenata iz cele Evrope.",
-    "datum": "novembar 2026.",
+    "datum": "oktobar 2026.",
     "slike": [
       "/static/ors-slike/posts/November2026/bSfYqUf0P1LfN1mkxRE0.webp",
       "/static/ors-slike/posts/November2026/DISPLEJ.webp"
