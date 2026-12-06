@@ -48,6 +48,7 @@
   --reading-ruler-shadow-color: rgba(15, 20, 28, .32);
   --toggle-knob-color: #8C7F89;
   --topbar-fg-color: #F4EEF2;
+  --text-reveal-curtain-color: var(--brand-color-primary);
   --video-bg-color: #000;
   --video-cover-bg-color-end: #14463B;
   --video-cover-bg-color-end-hover: #17534A;

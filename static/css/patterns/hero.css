@@ -5,7 +5,7 @@
 
 .hero .nadnaslov{ display: inline-block; background: var(--brand-color-secondary-muted); color: var(--brand-color-secondary-strong); font-weight: 700; border-radius: var(--border-radius-medium); padding: 6px 14px; font-size: .85rem; margin-bottom: 14px; }
 
-.hero h1 span{ color: var(--brand-color-primary); }
+.hero h1 span:not(.text-reveal-text, .text-reveal-content){ color: var(--brand-color-primary); }
 
 .hero .uvod{ font-size: 1.15rem; color: var(--fg-color-muted); max-width: 36em; }
 
@@ -32,7 +32,7 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .hero h1, .hero .uvod, .hero .dugmad, .hero-slika{ animation: uvod .7s cubic-bezier(.2,.7,.2,1) both; }
+  .hero h1:not(.text-reveal), .hero .uvod, .hero .dugmad, .hero-slika{ animation: uvod .7s cubic-bezier(.2,.7,.2,1) both; }
   .hero .uvod{ animation-delay: .08s; }
   .hero .dugmad{ animation-delay: .16s; }
   .hero-slika{ animation-delay: .1s; }

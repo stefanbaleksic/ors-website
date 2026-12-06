@@ -1,0 +1,44 @@
+/* Text reveal, „zavesa u boji“: roze traka prođe preko svakog reda naslova s leva na desno i otkrije tekst iza sebe.
+   Naslov dobija klasu text-reveal u build.py (h1 u zaglavlju stranice, h1 i h2 na početnoj).
+   site.js umotava tekst u .text-reveal-content i dodaje .text-reveal-ready; kad naslov uđe u ekran (jednom)
+   izmeri redove teksta, doda po jednu traku .text-reveal-curtain (aria-hidden) za svaki red i klasu .is-revealed.
+   Trake se uklanjaju kad animacija završi. Tekst je sve vreme u DOM-u (čitač ekrana ga čita odmah).
+   Bez JS-a, uz „Smanji pokrete“ (klasa mirno na <html>, sistemska ili iz panela Prikaz) i pri štampi naslov je odmah vidljiv. */
+.text-reveal{
+  --text-reveal-duration: 1s;
+  --text-reveal-easing: cubic-bezier(.65, 0, .35, 1);
+}
+
+/* dok site.js ne preuzme naslov: sakriven, ali se sam pojavi posle 2,5 s ako se skripta ne učita */
+html.js:not(.mirno) .text-reveal:not(.text-reveal-ready){ opacity: 0; animation: text-reveal-failsafe 0s 2.5s forwards; }
+
+.text-reveal-ready{ position: relative; }
+
+.text-reveal-curtain{
+  position: absolute; pointer-events: none;
+  background: var(--text-reveal-curtain-color); border-radius: var(--border-radius-small);
+  transform: scaleX(0); transform-origin: left center;
+}
+
+html:not(.mirno) .text-reveal-ready:not(.is-revealed) .text-reveal-content{ opacity: 0; }
+html:not(.mirno) .text-reveal.is-revealed .text-reveal-content{ animation: text-reveal-content var(--text-reveal-duration) linear both; }
+html:not(.mirno) .text-reveal.is-revealed .text-reveal-curtain{ animation: text-reveal-curtain var(--text-reveal-duration) var(--text-reveal-easing) both; }
+html.mirno .text-reveal-curtain{ display: none; }
+
+/* prva polovina: traka raste s leva; druga: tekst je tu, traka se povlači udesno */
+@keyframes text-reveal-curtain{
+  0%{ transform: scaleX(0); transform-origin: left center; }
+  50%{ transform: scaleX(1); transform-origin: left center; }
+  50.1%{ transform: scaleX(1); transform-origin: right center; }
+  100%{ transform: scaleX(0); transform-origin: right center; }
+}
+@keyframes text-reveal-content{
+  0%, 49.9%{ opacity: 0; }
+  50%, 100%{ opacity: 1; }
+}
+@keyframes text-reveal-failsafe{ to{ opacity: 1; } }
+
+@media print {
+  .text-reveal, .text-reveal-content{ opacity: 1 !important; animation: none !important; }
+  .text-reveal-curtain{ display: none !important; }
+}
