@@ -37,9 +37,17 @@ jobs:
 
       - name: Biblioteke
         run: |
-          pip install "pillow>=11" "numpy>=2"
+          pip install "pillow>=11.3" "numpy>=2"
           cd alati && npm install --no-save --no-audit --no-fund axe-core@4.10.2 playwright@1.49.1
           npx playwright install --with-deps chromium
+
+      # AVIF kopije fotografija (build.py, uz_avif) se čuvaju između objava; prvi put se prave ~5 minuta.
+      - name: AVIF keš
+        uses: actions/cache@v4
+        with:
+          path: avif-kes
+          key: avif-${{ github.run_id }}
+          restore-keys: avif-
 
       - name: Pravljenje sajta
         run: python3 build.py

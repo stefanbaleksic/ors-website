@@ -1290,7 +1290,7 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
 var ORS_SACUVANO = 'sacuvano-ors';
 (function () {
   var lang = document.documentElement.lang, en = lang === 'en', cir = lang === 'sr-Cyrl';
-  if (!('caches' in window) || !window.isSecureContext) return;
+  if (!('caches' in window) || !window.isSecureContext) { document.querySelectorAll('[data-sacuvaj-offline]').forEach(function (b) { b.classList.add('sacuvaj-nema'); }); return; }
   function spisak() { try { return JSON.parse(localStorage.getItem('ors-sacuvano') || '{}'); } catch (e) { return {}; } }
   function upisi(s) { try { localStorage.setItem('ors-sacuvano', JSON.stringify(s)); } catch (e) {} }
   var adresa = location.href.split('#')[0].split('?')[0];
@@ -1497,7 +1497,8 @@ var ORS_SACUVANO = 'sacuvano-ors';
   function ocisti(img) { img.classList.remove('image-reveal', 'image-reveal-ready', 'is-revealed', 'image-reveal-clipped'); }
   /* slika u okviru koji je seče (overflow) samo se pojavi, bez pomeranja, da se ne vidi prazna traka okvira */
   function isecena(img) {
-    for (var el = img.parentElement, i = 0; el && i < 3; el = el.parentElement, i++) {
+    var od = img.parentElement && img.parentElement.tagName === 'PICTURE' ? img.parentElement.parentElement : img.parentElement; // <picture> nema kutiju
+    for (var el = od, i = 0; el && i < 3; el = el.parentElement, i++) {
       if (getComputedStyle(el).overflow !== 'visible') return true;
     }
     return false;

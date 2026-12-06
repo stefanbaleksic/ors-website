@@ -53,6 +53,7 @@ Skripta vraća grešku ako nešto nije u redu, pa se ništa ne objavljuje dok sv
 
 - Sve slike sa ors.rs su preuzete i pretvorene u WebP (`static/ors-slike/`, 286 naslovnih slika vesti). Ponovno preuzimanje: `python3 alati/preuzmi.py` (koristi `cwebp` ako postoji, inače Pillow: `pip install pillow`).
 - Za kartice vesti `build.py` sam pravi umanjene kopije širine 800 px u `static/ors-slike/_male/` (potreban Pillow). Ako promenite sliku, obrišite njenu umanjenu kopiju.
+- **AVIF**: pri svakom build-u fotografije sa stranica dobijaju i AVIF kopiju (~30 % manju), a `<img>` se umotava u `<picture>`; pregledač koji ne zna AVIF uzima WebP/JPG kao i ranije. Kopije su u `avif-kes/` (nije u gitu, GitHub Actions ga pamti), ime sadrži heš fotografije, pa se zamenjena fotografija sama obnovi. Prvi build na novom računaru traje ~5 minuta duže. Bez AVIF-a: `ORS_BEZ_AVIF=1 python3 build.py`. Slika koja ne sme u `<picture>` dobija atribut `data-bez-avif`.
 - `src/podaci/slike-opis.json`: spisak naslovnih slika koje su samo ORS logo (na kartici se umesto njih prikazuju dva kruga iz logotipa) i spisak grafika/plakata (prikazuju se od vrha, a mali logoi celi).
 
 ## Tekstovi o bolestima

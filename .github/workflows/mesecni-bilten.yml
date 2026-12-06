@@ -31,6 +31,8 @@ jobs:
           python-version: "3.12"
       - run: pip install "pillow>=11" "numpy>=2"
       - name: Pravljenje sajta (zbog biltena)
+        env:
+          ORS_BEZ_AVIF: "1"
         run: python3 build.py
       - name: Slanje
         env:

@@ -22,6 +22,8 @@ jobs:
           python-version: "3.12"
       - run: pip install "pillow>=11" "numpy>=2"
       - name: Pravljenje sajta (bez dokumenata, samo za proveru linkova)
+        env:
+          ORS_BEZ_AVIF: "1"
         run: python3 build.py
       - name: Spoljni linkovi
         id: provera

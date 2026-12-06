@@ -1389,6 +1389,163 @@ def verzija_slika(s):
         return m.group(0) + ("?v=" + h if h else "")
     return re.sub(r'(?<![\w/])(?:\.\./)*(static/(?:ors-slike|img)/[^"\'\s?#)<>]+\.(?:webp|jpe?g|png|gif|svg|avif))(?![?\w])', z, s)
 
+# --- AVIF: svaka lokalna fotografija (WebP/JPG/PNG) dobija i AVIF kopiju, a <img> se umotava u
+# <picture><source type="image/avif" ...><img ...></picture>. Pregledač koji ne zna AVIF uzima isti <img> kao do sada.
+# <picture> ima display: contents (base.css), pa raspored, animacije i CSS selektori za img ostaju isti.
+# AVIF kopije se čuvaju u avif-kes/ (nije u gitu; GitHub Actions ga pamti između objava), ime sadrži heš izvora,
+# pa zamenjena fotografija automatski dobija novu kopiju. Bez Pillow-a sa AVIF podrškom sajt ostaje samo sa WebP.
+AVIF_KVALITET = 58        # Pillow 0–100; 58 ≈ WebP 74 po izgledu, a ~30 % manje
+AVIF_NAJMANJE = 6000      # manje slike (zastavice, ikonice) ne vrede posebnu kopiju
+AVIF_KES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "avif-kes")
+AVIF_POTREBNE = {}        # "ors-slike/x/y.webp" -> "ors-slike/x/y.<heš>.avif"
+_AVIF_IME = {}
+_AVIF_LOSE = set()        # izvori za koje AVIF nije manji (ili ne može da se napravi): ostaju samo WebP
+
+
+def _avif_moguc():
+    if "_m" not in _avif_moguc.__dict__:
+        if os.environ.get("ORS_BEZ_AVIF"):   # npr. bilten i provera linkova: AVIF im ne treba
+            _avif_moguc._m = False
+            return False
+        try:
+            from PIL import features
+            _avif_moguc._m = bool(features.check("avif"))
+        except Exception:
+            _avif_moguc._m = False
+    return _avif_moguc._m
+
+
+def _avif_ime(rel):
+    """rel: putanja ispod static/ (bez ?v=). Vraća putanju AVIF kopije ispod static/ ili None."""
+    if rel in _AVIF_IME:
+        return _AVIF_IME[rel]
+    ime = None
+    lok = os.path.join(STATIC, unquote(rel))
+    if re.search(r"\.(webp|jpe?g|png)$", rel, re.I) and os.path.isfile(lok) and os.path.getsize(lok) >= AVIF_NAJMANJE:
+        import hashlib
+        with open(lok, "rb") as fh:
+            h = hashlib.md5(fh.read()).hexdigest()[:8]
+        ime = "avif/" + os.path.splitext(rel)[0] + "." + h + ".avif"
+        if os.path.exists(os.path.join(AVIF_KES, unquote(ime)) + ".lose"):
+            _AVIF_LOSE.add(ime)
+            ime = None
+    _AVIF_IME[rel] = ime
+    return ime
+
+
+_AVIF_IMG = re.compile(r"<img\b[^>]*>")
+_AVIF_URL = re.compile(r"^((?:\.\./)*)static/((?:ors-slike|img)/[^\s?#]+)$")
+
+
+def uz_avif(s):
+    """Umotava <img> sa lokalnim fotografijama u <picture> sa AVIF izvorom (vidi gore)."""
+    if not _avif_moguc() or "<img" not in s:
+        return s
+
+    def avif_url(u):
+        m = _AVIF_URL.match(u)
+        if not m:
+            return None
+        ime = _avif_ime(m.group(2))
+        if not ime:
+            return None
+        AVIF_POTREBNE[m.group(2)] = ime
+        return m.group(1) + "static/" + ime
+
+    def zameni(m):
+        tag = m.group(0)
+        if "data-bez-avif" in tag:
+            return tag
+        pre = s[max(0, m.start() - 400):m.start()]
+        if pre.rfind("<picture") > pre.rfind("</picture>"):
+            return tag
+        src = re.search(r'\ssrc="([^"]+)"', tag)
+        if not src:
+            return tag
+        srcset = re.search(r'\ssrcset="([^"]+)"', tag)
+        if srcset:
+            delovi = []
+            for d in srcset.group(1).split(","):
+                d = d.strip().split()
+                a = avif_url(d[0]) if d else None
+                if not a:
+                    return tag
+                delovi.append(" ".join([a] + d[1:]))
+            novi = ", ".join(delovi)
+        else:
+            novi = avif_url(src.group(1))
+            if not novi:
+                return tag
+        sizes = re.search(r'\ssizes="([^"]+)"', tag)
+        return '<picture><source type="image/avif" srcset="%s"%s>%s</picture>' % (
+            novi, (' sizes="%s"' % sizes.group(1)) if sizes else "", tag)
+    return _AVIF_IMG.sub(zameni, s)
+
+
+def _avif_napravi(zadatak):
+    izvor, cilj = zadatak
+    try:
+        from PIL import Image, ImageOps
+        im = ImageOps.exif_transpose(Image.open(izvor))
+        providna = im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info)
+        im = im.convert("RGBA" if providna else "RGB")
+        os.makedirs(os.path.dirname(cilj), exist_ok=True)
+        privremeni = cilj + ".tmp"
+        im.save(privremeni, "AVIF", quality=AVIF_KVALITET, speed=6)
+        if os.path.getsize(privremeni) > 0.85 * os.path.getsize(izvor):   # ne isplati se: ostaje samo WebP
+            os.remove(privremeni)
+            open(cilj + ".lose", "w").close()
+            return False
+        os.replace(privremeni, cilj)
+        return True
+    except Exception:
+        return False
+
+
+def napravi_avif():
+    """Pravi AVIF kopije koje stranice traže (paralelno, samo nove), kopira ih u dist/ i, za retke slike gde AVIF
+    nije manji, vraća stranice na običan <img>. Vraća (novih, ukupno)."""
+    if not AVIF_POTREBNE:
+        return 0, 0
+    zadaci = [(os.path.join(STATIC, unquote(rel)), os.path.join(AVIF_KES, unquote(ime)))
+              for rel, ime in AVIF_POTREBNE.items() if not os.path.exists(os.path.join(AVIF_KES, unquote(ime)))]
+    if zadaci:
+        from concurrent.futures import ProcessPoolExecutor
+        with ProcessPoolExecutor() as ex:
+            list(ex.map(_avif_napravi, zadaci, chunksize=4))
+    lose = set()
+    for rel, ime in AVIF_POTREBNE.items():
+        izvor = os.path.join(AVIF_KES, unquote(ime))
+        if os.path.exists(izvor):
+            cilj = os.path.join(DIST, "static", unquote(ime))
+            os.makedirs(os.path.dirname(cilj), exist_ok=True)
+            shutil.copyfile(izvor, cilj)
+        else:
+            lose.add("static/" + ime)
+    if lose:   # stranice koje pokazuju na AVIF kog nema vraćaju se na običan <img>
+        obrazac = re.compile(r'<picture><source type="image/avif" srcset="([^"]*)"[^>]*>(<img\b[^>]*>)</picture>')
+        for koren, _, fajlovi in os.walk(DIST):
+            for f in fajlovi:
+                if not f.endswith(".html"):
+                    continue
+                put = os.path.join(koren, f)
+                with open(put, encoding="utf-8") as fh:
+                    t = fh.read()
+                if "image/avif" not in t:
+                    continue
+                n = obrazac.sub(lambda m: m.group(2) if any(l in m.group(1) for l in lose) else m.group(0), t)
+                if n != t:
+                    with open(put, "w", encoding="utf-8") as fh:
+                        fh.write(n)
+    # stare kopije (zamenjene ili obrisane fotografije) se brišu iz keša
+    koriste = {os.path.normpath(os.path.join(AVIF_KES, unquote(i))) for i in list(AVIF_POTREBNE.values()) + list(_AVIF_LOSE)}
+    for koren, _, fajlovi in os.walk(AVIF_KES):
+        for f in fajlovi:
+            p = os.path.normpath(os.path.join(koren, f))
+            if p not in koriste and os.path.normpath(p[:-5]) not in koriste:
+                os.remove(p)
+    return len(zadaci), len(AVIF_POTREBNE) - len(lose)
+
 
 NEDOSTUPNO = {"lat": "(dokument više nije dostupan)", "cir": "(документ више није доступан)", "en": "(document no longer available)"}
 
@@ -3153,7 +3310,7 @@ STARE_STRANICE = {"O-nama": "o-nama.html", "Clanstvo": "clanstvo.html", "Predsed
 
 
 
-TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.add('js');var g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno')}catch(e){}})()"
+TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.add('js');var g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);if(c.contains('disleksija')){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='anonymous';f.href=(/\\/(cir|en)\\//.test(location.pathname)?'../':'')+'static/fonts/opendyslexic-latin-400-normal.woff2';document.head.appendChild(f)}var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno')}catch(e){}})()"
 
 # Prijava problema sa pristupačnošću (link u podnožju i u panelu Prikaz). Bez JavaScript-a link otvara mejl.
 PRIJAVA_PROBLEMA = """<dialog class="prijava-prozor" id="prijava-prozor" aria-labelledby="pp-prijava-naslov">
@@ -3225,6 +3382,7 @@ def bezbednost_headers():
     mesec = "  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800\n"   # slike imaju ?v=heš u adresi
     kes = ("\n/static/css/*\n" + godina + "/static/js/*\n" + godina + "/static/fonts/*\n" + godina +
            "/sw.js\n  Cache-Control: no-cache\n/static/img/*\n" + nedelja + "/static/ors-slike/*\n" + mesec +
+           "/static/avif/*\n" + godina +   # ime AVIF kopije sadrži heš izvora
            "/static/kalendar/*\n  Cache-Control: public, max-age=86400\n  Content-Type: text/calendar; charset=utf-8\n")
     if not INDEKSIRANJE:   # probna adresa: pretraživači ne pamte nijedan fajl (i PDF-ove), vidi INDEKSIRANJE
         z = z + [("X-Robots-Tag", "noindex")]
@@ -3835,12 +3993,13 @@ def napravi():
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
                     tekst_pretrage[pismo][ime] = reci_za_pretragu(s)
-            s = dodaj_image_reveal(verzija_slika(bez_mrtvih_linkova(s)))
+            s = dodaj_image_reveal(verzija_slika(uz_avif(bez_mrtvih_linkova(s))))
             cilj = os.path.join(DIST, PREFIKS[pismo], ime)
             with open(cilj, "w", encoding="utf-8") as f:
                 f.write(s)
     razlikuj_naslove(naslovi_jezik)
     razlikuj_opise(opisi_jezik)
+    avif_novih, avif_ukupno = napravi_avif()
     # sitemap i robots
     danas = date.today().isoformat()
     izmene = git_izmene()
@@ -3907,6 +4066,8 @@ def napravi():
         f.write("Contact: mailto:%s\nExpires: %s\nPreferred-Languages: sr, en\nCanonical: %s/.well-known/security.txt\n" % (BEZBEDNOST_KONTAKT, istek, SAJT_URL))
     napravi_og_slike()
     en.sacuvaj_nedostaje()
+    if avif_ukupno:
+        print("AVIF: %d fotografija (%d novih)" % (avif_ukupno, avif_novih))
     print("Napravljeno %d stranica (latinica, ćirilica, engleski) u %s. Slike: %s" % (len(strane), DIST, "lokalne" if LOKALNE_SLIKE else "sa ors.rs"))
     print("Engleski: %d stranica nije potpuno prevedeno, %d segmenata čeka prevod (src/prevodi/en-nedostaje.json)" % (nepotpune, len(en.nedostaje)))
 
