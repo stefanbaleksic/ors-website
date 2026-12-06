@@ -67,6 +67,7 @@
 @import "components/logo-image.css";
 @import "components/text-reveal.css";
 @import "components/image-reveal.css";
+@import "components/smooth-scroll.css";
 
 /* 5. Patterns: veći delovi stranice sastavljeni od komponenti */
 @import "patterns/cookie-banner.css";
