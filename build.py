@@ -703,7 +703,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
             zaglavlje_str = '<div class="stranica-zaglavlje samo-mrvice"><div class="wrap"><nav class="mrvice breadcrumbs" aria-label="Putanja"><ol>%s</ol></nav></div></div>' % mrv
         else:
           zaglavlje_str = ('<div class="stranica-zaglavlje"><div class="wrap"><nav class="mrvice breadcrumbs" aria-label="Putanja"><ol>%s</ol></nav>'
-                         '<div class="zaglavlje-red"><div><h1 class="text-reveal">%s</h1>%s%s%s</div>%s</div></div></div>') % (mrv, naslov, ('<p class="uvod">%s</p>' % meta["uvod"]) if meta.get("uvod") else "", meta.get("autor", ""),
+                         '<div class="zaglavlje-red"><div><h1%s>%s</h1>%s%s%s</div>%s</div></div></div>') % (mrv, "" if meta.get("tip") == "clanak" else ' class="text-reveal"', naslov, ('<p class="uvod">%s</p>' % meta["uvod"]) if meta.get("uvod") else "", meta.get("autor", ""),
                                                                                        citaj_dugme(ime_fajla, pismo, root) if '<article class="tekst' in telo else "", meta.get("ilustracija", ""))
     if meta.get("tip") == "pocetna":  # zavesa u boji (components/text-reveal.css) na h1 i naslovima sekcija početne
         telo = dodaj_text_reveal(telo)

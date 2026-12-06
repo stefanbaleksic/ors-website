@@ -55,11 +55,11 @@ Probna adresa nacrta (Worker `ors-sajt-nacrt`) i dalje dobija `Disallow: /` u `r
 |---|---|---|
 | Početna | 2,7 s | 0 |
 | Bolest (lupus) | 2,1 s | 0 |
-| Vest (AGORA 2026) | 3,0 s | 0,03 |
+| Vest (AGORA 2026) | 2,2 s (bilo 3,0 s) | 0 |
 | Kontakt, Članstvo, Događaji, O nama | 1,6–1,8 s | 0 |
 | Brošura (kalcijum) | 1,8 s | 0,006 |
 
-Na vestima je LCP najveći tekst naslova, koji se pojavljuje tek posle animacije „zavesa u boji“ (text reveal), a na početnoj fotografija sa otkrivanjem (image reveal). To je svestan izbor izgleda; ako bude važnije za Google, može se isključiti animacija samo za prvi ekran.
+Na vestima je naslov (h1) najveći element, pa je 6. 12. animacija „zavesa u boji“ na naslovu vesti isključena (Stefan): LCP 3,0 → 2,2 s. Ostale stranice i dalje imaju animaciju naslova. Na početnoj je LCP fotografija sa otkrivanjem (image reveal), namerno ostavljeno.
 
 ## Ostalo za kasnije
 
