@@ -73,6 +73,15 @@ Predlog teksta:
 > Dijagnozu upisujete samo ako želite. Pristanak za obradu dijagnoze možete povući u svakom trenutku porukom na
 > udruzenje@ors.rs.
 
+## Prijava na mesečni bilten (pretplatnici)
+
+U podnožju svake stranice i na stranici `bilten.html` posetilac upisuje e-poštu. CMS mu šalje mejl za potvrdu
+(stranica `bilten-potvrda.html`), a tek posle klika adresa dobija mesečni bilten (dvostruka potvrda, GDPR/ZZPL).
+Svaki bilten ima svoj link za odjavu (`bilten-odjava.html`) i odjavu jednim klikom u Gmail-u i sličnim programima;
+odjava briše adresu. Spisak pretplatnika je u CMS-u, meni **Bilten** (vidi samo vlasnik).
+Podešavanje: tajna `ORS_BILTEN_KLJUC` u CMS-u i ista vrednost kao GitHub tajna `BILTEN_KLJUC` (vidi UPUTSTVO.md u ors-cms).
+Mesečni bilten (`.github/workflows/mesecni-bilten.yml`) šalje svim potvrđenim pretplatnicima prvog dana u mesecu.
+
 ## Bilten (HTML mejl za članove)
 
 Za svaki članak iz poslednjih 13 meseci sajt pri objavi napravi gotov HTML mejl u ORS šablonu
