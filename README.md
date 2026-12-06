@@ -167,6 +167,6 @@ Engleski pojmovi (pregled 5. 12. 2026): Association of People with Rheumatic Dis
 
 ## Dodato 26. 11. 2026 (početna, 65–72)
 - Početna: Alati za pacijente, Brzo do odgovora (izbor leka i grada), 3 najčešća pitanja ({{PITANJA:3}}), Preporuka meseca ({{PREPORUKA}}, menja se po mesecu, PREPORUKA_IDS u build.py), traka partnera, dugme Mesečni bilten.
-- Slajder događaja na početnoj: do 5 najnovijih iz `galerija.json` (`SLAJDER_BROJ`, `SLAJDER_SEKUNDE` u `build.py`). Linija napretka se puni pa prelazi na sledeći, strelice kruže, pauza na miš/fokus i dugme Zaustavi; uz „Smanji pokrete“ ne kreće sam.
+- Slajder događaja na početnoj: do 5 najnovijih iz `galerija.json` (`SLAJDER_BROJ`, `SLAJDER_SEKUNDE` u `build.py`), niz kartica sa istaknutom u sredini i zatamnjenim susednim. Menja se sam na 8 s, tačkice i strelice kruže, pauza na miš/fokus i dugme Zaustavi; uz „Smanji pokrete“ ne kreće sam. Događaj sa `bez_galerije` je samo u slajderu (bez stranice u Galeriji).
 - Baner za svetski dan: `data-svetski-dani` na vrhu početne, prikazuje se 7 dana pre datuma (datumi u data-od/data-do, MM-DD).
 - ORS u medijima: monohromatski SVG logotipi u static/img/mediji/ (N1 sa sajta n1info.rs; Danas i Novosti vektorizovani iz zvaničnih PNG logotipa). Kad stignu zvanični SVG fajlovi, samo zameniti fajlove.
