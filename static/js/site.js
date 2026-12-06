@@ -753,13 +753,119 @@ var orsPretraga = (function () {
   if (h && sel.querySelector('option[value="' + h[1] + '"]')) { sel.value = h[1]; prikazi(); }
 })();
 
-/* Donacije: izbor iznosa menja IPS QR kod */
+/* Donacije: izbor ili upis iznosa menja IPS QR kod, iznos u podacima za uplatu i popunjenu uplatnicu.
+   Ponuđeni iznosi imaju gotove SVG kodove (rade i bez JS-a); za „drugi iznos“ kod se pravi u pregledaču
+   (static/js/vendor/qrcode-generator, učitava se tek kada zatreba). Tekst koda je u data-ips, iznos ide umesto {IZNOS}. */
 (function () {
   var f = document.querySelector('[data-iznosi]'), qr = document.querySelector('[data-qr-donacija]');
   if (!f || !qr) return;
+  var lang = document.documentElement.lang, en = lang === 'en', cir = lang === 'sr-Cyrl';
+  var T = en ? { gotovo: 'The QR code and payment slip are ready for RSD ', greska: 'Enter an amount between 10 and 10,000,000 dinars.', alt: 'IPS QR code for a donation of RSD ' }
+    : cir ? { gotovo: 'QR код и уплатница су припремљени за износ од ', greska: 'Упишите износ од 10 до 10.000.000 динара.', alt: 'IPS QR код за донацију од ' }
+    : { gotovo: 'QR kod i uplatnica su pripremljeni za iznos od ', greska: 'Upišite iznos od 10 do 10.000.000 dinara.', alt: 'IPS QR kod za donaciju od ' };
+  var drugi = f.querySelector('[data-iznos-drugi]'), unos = document.querySelector('[data-iznos-unos]');
+  var polje = unos && unos.querySelector('input'), greska = unos && unos.querySelector('.iznos-greska');
+  var dinamicki = qr.querySelector('[data-qr-dinamicki]'), sacuvaj = qr.querySelector('[data-qr-sacuvaj]');
+  var najava = document.querySelector('[data-uplata-najava]');
+  var skripta = document.querySelector('script[src*="static/js/site.js"]');
+  var biblioteka = skripta ? skripta.src.replace(/site\.js.*$/, 'vendor/qrcode-generator-2.0.4.js') : '';
+  var blobUrl = null, tajmer = null;
+  if (drugi && unos && polje && biblioteka) drugi.hidden = false;
+
+  function lepo(n) { /* 1500.5 -> „1.500,50“ (kako piše na uplatnici) */
+    var c = Math.round(n * 100), cela = String(Math.floor(c / 100)), dec = String(c % 100);
+    return cela.replace(/\B(?=(\d{3})+(?!\d))/g, '.') + ',' + (dec.length < 2 ? '0' + dec : dec);
+  }
+  function procitaj(t) { /* „1.500“, „1 500“, „1500,50“ -> 1500 / 1500.5; inače NaN */
+    t = (t || '').replace(/[\s ]/g, '').replace(/(din\.?|rsd)$/i, '');
+    if (/^\d{1,3}(,\d{3})+(\.\d{1,2})?$|^\d+\.\d{1,2}$/.test(t)) return parseFloat(t.replace(/,/g, '')); /* engleski zapis: 1,500.50 */
+    if (!/^\d{1,3}(\.\d{3})*(,\d{1,2})?$|^\d+(,\d{1,2})?$/.test(t)) return NaN;
+    return parseFloat(t.replace(/\./g, '').replace(',', '.'));
+  }
+  function postaviIznos(n) {
+    document.querySelectorAll('[data-uplata-iznos]').forEach(function (s) { s.textContent = lepo(n); });
+  }
+  function najavi(n) { if (najava) najava.textContent = T.gotovo + lepo(n) + (en ? '.' : (cir ? ' динара.' : ' dinara.')); }
+  function nalogQr(cvor) { /* QR kod i na uplatnici za štampu */
+    var mesto = document.querySelector('[data-nalog-qr]');
+    if (!mesto) return;
+    mesto.innerHTML = '';
+    if (cvor) { var k = cvor.cloneNode(true); k.removeAttribute('hidden'); k.removeAttribute('loading'); k.removeAttribute('id'); mesto.appendChild(k); }
+  }
+  function gotovi(v) {
+    var slika = null;
+    dinamicki.hidden = true;
+    qr.querySelectorAll('img[data-iznos]').forEach(function (i) { var da = i.getAttribute('data-iznos') === v; i.hidden = !da; if (da) slika = i; });
+    if (sacuvaj && slika) { sacuvaj.href = slika.getAttribute('src'); sacuvaj.setAttribute('download', 'ors-donacija-' + v + '.svg'); }
+    nalogQr(slika);
+    postaviIznos(+v); najavi(+v);
+  }
+  function napravi(n) {
+    var q = window.qrcode(0, 'M');
+    /* standard NBS traži CRLF između imena i adrese primaoca; HTML ga svodi na LF */
+    q.addData(qr.getAttribute('data-ips').replace(/\r?\n/g, '\r\n').replace('{IZNOS}', lepo(n).replace(/\./g, '')), 'Byte');
+    q.make();
+    var br = q.getModuleCount(), m = 4, vel = br + 2 * m, d = '';
+    for (var r = 0; r < br; r++) for (var c = 0; c < br; c++) if (q.isDark(r, c)) d += 'M' + (c + m) + ' ' + (r + m) + 'h1v1h-1z';
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + vel + ' ' + vel + '" shape-rendering="crispEdges">' +
+      '<rect width="' + vel + '" height="' + vel + '" fill="#fff"/><path fill="#000" d="' + d + '"/></svg>';
+    if (blobUrl) URL.revokeObjectURL(blobUrl);
+    blobUrl = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
+    var img = document.createElement('img');
+    img.src = blobUrl; img.width = 200; img.height = 200; img.alt = T.alt + lepo(n) + (en ? '' : (cir ? ' динара' : ' dinara'));
+    dinamicki.innerHTML = ''; dinamicki.appendChild(img); dinamicki.hidden = false;
+    qr.querySelectorAll('img[data-iznos]').forEach(function (i) { i.hidden = true; });
+    if (sacuvaj) { sacuvaj.href = blobUrl; sacuvaj.setAttribute('download', 'ors-donacija-' + lepo(n).replace(/\./g, '').replace(',00', '') + '.svg'); }
+    nalogQr(img);
+    postaviIznos(n); najavi(n);
+  }
+  var ucitava = null;
+  function biblio(gotovo) {
+    if (window.qrcode) return gotovo();
+    if (!ucitava) {
+      ucitava = [];
+      var s = document.createElement('script'); s.src = biblioteka; s.async = true;
+      s.onload = function () { var l = ucitava; ucitava = null; l.forEach(function (fn) { fn(); }); };
+      document.head.appendChild(s);
+    }
+    ucitava.push(gotovo);
+  }
+  function izDrugog(odmah) {
+    var n = procitaj(polje.value), los = polje.value.trim() !== '' && !(n >= 10 && n <= 10000000);
+    greska.hidden = !los; greska.textContent = T.greska;
+    if (los) polje.setAttribute('aria-invalid', 'true'); else polje.removeAttribute('aria-invalid');
+    if (los || !(n >= 10)) return;
+    clearTimeout(tajmer);
+    tajmer = setTimeout(function () { biblio(function () { napravi(n); }); }, odmah ? 0 : 350);
+  }
   f.addEventListener('change', function (e) {
-    if (!e.target.value) return;
-    qr.querySelectorAll('img[data-iznos]').forEach(function (i) { i.hidden = i.getAttribute('data-iznos') !== e.target.value; });
+    var v = e.target.value;
+    if (!v || e.target.name !== 'iznos') return;
+    if (unos) unos.hidden = v !== 'drugi';
+    if (v === 'drugi') { biblio(function () {}); if (polje.value.trim()) izDrugog(true); return; }
+    clearTimeout(tajmer);
+    gotovi(v);
+  });
+  if (polje) {
+    polje.addEventListener('input', function () { izDrugog(false); });
+    polje.addEventListener('change', function () { izDrugog(true); });
+  }
+  var pocetni = f.querySelector('input[name="iznos"]:checked');
+  if (pocetni && pocetni.value !== 'drugi') nalogQr(qr.querySelector('img[data-iznos="' + pocetni.value + '"]'));
+  else if (pocetni) { unos.hidden = false; izDrugog(true); } /* povratak na stranicu: pregledač pamti izbor */
+
+  /* Štampa samo uplatnice */
+  var dugme = document.querySelector('[data-stampaj-nalog]');
+  if (dugme) dugme.addEventListener('click', function () {
+    var h = document.documentElement, kopija = document.createElement('div');
+    kopija.className = 'nalog-stampa';
+    kopija.appendChild(document.querySelector('[data-nalog]').cloneNode(true));
+    document.body.appendChild(kopija);
+    h.classList.add('stampa-nalog');
+    var kraj = function () { h.classList.remove('stampa-nalog'); if (kopija.parentNode) kopija.parentNode.removeChild(kopija); window.removeEventListener('afterprint', kraj); };
+    window.addEventListener('afterprint', kraj);
+    window.print();
+    setTimeout(kraj, 1000);
   });
 })();
 
