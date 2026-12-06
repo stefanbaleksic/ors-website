@@ -14,7 +14,7 @@
 }
 
 .image-reveal{
-  --image-reveal-duration: 1.5s;
+  --image-reveal-duration: .8s;
   --image-reveal-easing: cubic-bezier(.25, .46, .45, .94); /* power2.out */
   --image-reveal-scale-from: 1.3;
   --image-reveal-radius: 0px;
