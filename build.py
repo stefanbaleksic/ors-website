@@ -2920,6 +2920,52 @@ def stranica_clanka(a, arhiva, i):
     return meta, telo
 
 
+# ---------------------------------------------------------------- Pregled pre čuvanja (CMS)
+# Dve stranice samo za CMS (noindex, samo latinica): isti raspored kao prava vest i lista događaja,
+# a static/js/cms-pregled.js u njih upisuje ono što urednik upravo kuca, pre čuvanja (poruka iz CMS-a).
+# CMS ih otvara sa probne adrese (grana nacrt), jedine koja sme da se prikaže u okviru u CMS-u (objava.yml).
+CMS_PREGLED_CLANKA = "cms-pregled-clanka.html"
+CMS_PREGLED_DOGADJAJA = "cms-pregled-dogadjaja.html"
+CMS_PREGLED_OZNAKA = "ORSPREGLED"
+
+
+def _cms_pregled_podaci():
+    """Teme, autori i opisi slika za skriptu pregleda (JSON u <script type="application/json">, ne izvršava se)."""
+    autor_iz_liste("")   # učitava AUTORI
+    podaci = {
+        "teme": {k: [v[0], v[2] == "udruzenje"] for k, v in TEME.items()},
+        "autori": {k: {x: a.get(x, "") for x in ("ime", "uloga", "slika", "link")} for k, a in AUTORI.items()},
+        "alt": SLIKE_ALT,
+        "meseci": MESECI_GEN,
+        "meseci_kratko": MESECI_KRATKO,
+    }
+    return ('<script type="application/json" id="cms-pregled-podaci">%s</script>'
+            % json.dumps(podaci, ensure_ascii=False).replace("</", "<\\/"))
+
+
+def stranice_cms_pregleda(arhiva, ctx):
+    o = CMS_PREGLED_OZNAKA
+    lazni = {"id": 0, "naslov": o + "NASLOV", "datum": date.today().isoformat(), "teme": ["vesti"],
+             "html": "<p>%sTELO</p>" % o, "izvod": "", "ukratko": o + "UKRATKO"}
+    sacuvano = dict(LD_STRANE)
+    meta, telo = stranica_clanka(lazni, [lazni] + arhiva, 0)
+    LD_STRANE.clear()
+    LD_STRANE.update(sacuvano)
+    import hashlib
+    with open(os.path.join(STATIC, "js", "cms-pregled.js"), "rb") as f:
+        v = hashlib.sha1(f.read()).hexdigest()[:10]   # /static/js/* se kešira godinu dana
+    skripta = '<script src="{{ROOT}}static/js/cms-pregled.js?v=%s" defer></script>' % v
+    traka = ('<div class="cms-pregled-traka" role="note"><div class="wrap">Pregled iz CMS-a: ovako će izgledati posle čuvanja. '
+             'Stranica još nije na sajtu.</div></div>')
+    meta = dict(meta, noindex=True, seo_naslov=None, og_slika=None, mrvice=[("Događaji i vesti", "dogadjaji.html"), ("Arhiva vesti", "arhiva.html")])
+    out = [(CMS_PREGLED_CLANKA, meta, traka + telo + _cms_pregled_podaci() + skripta)]
+    telo_d = ('<div class="wrap sadrzaj-raspored"><div><h2>Kalendar</h2><div data-cms-dogadjaji>{{DOGADJAJI:SVE}}</div></div></div>')
+    meta_d = {"naslov": "Događaji i vesti", "meni": "dogadjaji", "noindex": True, "opis": "Pregled događaja iz CMS-a.",
+              "uvod": "Redovne aktivnosti, najavljeni skupovi i dani svesti koje obeležavamo svake godine."}
+    out.append((CMS_PREGLED_DOGADJAJA, meta_d, traka + zameni_oznake(telo_d, ctx) + _cms_pregled_podaci() + skripta))
+    return out
+
+
 def stranica_godine(g, clanci):
     """Kompaktni način (za prototip): svi tekstovi godine kao kartice, ceo tekst se otvara u kartici."""
     delovi = []
@@ -3772,6 +3818,8 @@ def napravi():
         for i, a in enumerate(arhiva):
             meta, telo = stranica_clanka(a, arhiva, i)
             strane.append(("vest-%d.html" % a["id"], meta, telo))
+    if not KOMPAKTNO:
+        strane.extend(stranice_cms_pregleda(arhiva, ctx))
     for t in TEME:
         if any(t in a["teme"] for a in arhiva):
             meta, telo = stranica_teme(t, arhiva)
