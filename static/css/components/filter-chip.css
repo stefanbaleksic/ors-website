@@ -1,0 +1,20 @@
+/* Filter čip (Primer: ToggleButton u grupi). Dugme sa aria-pressed; izabrani je pun u boji brenda.
+   Upotreba: Galerija (godina, vrsta događaja). */
+.filter-cipovi{ display: flex; flex-wrap: wrap; gap: 8px; }
+
+.filter-cip{ display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; font: inherit; font-size: .92rem; font-weight: var(--font-weight-semibold); line-height: 1.2;
+  color: var(--fg-color-default); background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); cursor: pointer; }
+
+.filter-cip:hover{ border-color: var(--brand-color-primary); background: var(--brand-color-primary-muted); }
+
+.filter-cip[aria-pressed="true"]{ color: var(--fg-color-white); background: var(--brand-color-primary-strong); border-color: var(--brand-color-primary-strong); }
+
+.filter-cip[aria-pressed="true"]::before{ content: ""; width: 10px; height: 6px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(-45deg); }
+
+.filter-cip:focus-visible{ outline: 2px solid var(--focus-outline-color, var(--brand-color-primary)); outline-offset: 2px; }
+
+html[data-tema="tamna"] .filter-cip[aria-pressed="true"]{ background: var(--brand-color-primary-emphasis); border-color: var(--brand-color-primary-emphasis); }
+
+@media (forced-colors: active) {
+  .filter-cip[aria-pressed="true"]{ outline: 2px solid Highlight; forced-color-adjust: none; background: Highlight; color: HighlightText; }
+}

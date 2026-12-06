@@ -1,5 +1,13 @@
 [
   {
+    "datum": "2026-12-06",
+    "naslov": "Galerija po godinama i dodavanje događaja u kalendar",
+    "opis": "Galerija sada ima arhivu svih događaja po godinama, sa filterima po godini i vrsti (kongresi i konferencije, svetski dani, skupovi). Svaki događaj u kalendaru možete jednim klikom dodati u Google kalendar ili u Apple i Outlook kalendar, uz podsetnik.",
+    "link": "galerija.html",
+    "naslov_en": "Gallery by year and adding events to your calendar",
+    "opis_en": "The gallery now has an archive of all events by year, with filters by year and type (congresses and conferences, world days, gatherings). Each event in the calendar can be added to Google Calendar or to Apple and Outlook calendars in one click, with a reminder."
+  },
+  {
     "datum": "2026-12-05",
     "naslov": "Ceo izveštaj sa konferencije AGORA 2026",
     "opis": "Vest o prvom mestu ORS virtuelnog asistenta na konferenciji AGORA 2026 u Sofiji sada donosi ceo izveštaj Ljiljane Stupar: radionice o veštačkoj inteligenciji, vakcinaciji, poverenju u lečenje, ishrani, mentalnom zdravlju i remisiji, sa fotografijama i pobedničkim posterom.",

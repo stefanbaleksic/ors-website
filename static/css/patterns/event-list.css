@@ -28,9 +28,28 @@ html[data-tema="tamna"] .dogadjaj.rezeda .kal{ background: var(--brand-color-sec
 
 .dodaj-kal{ margin: 10px 0 0 !important; font-size: .92rem !important; }
 
-.dodaj-kal a{ display: inline-flex; align-items: center; gap: 6px; font-weight: 700; min-height: 32px; }
+p.dodaj-kal a{ display: inline-flex; align-items: center; gap: 6px; font-weight: 700; min-height: 32px; }
 
 .dodaj-kal svg{ width: 18px; height: 18px; }
+
+/* Dodaj u kalendar: Google i .ics (Apple, Outlook) kao dva mala dugmeta */
+div.dodaj-kal{ display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px !important; }
+
+.dodaj-kal-naslov{ display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--fg-color-default); margin-right: 4px; }
+
+div.dodaj-kal .dugme-mali{ min-height: 36px; padding: 0 12px; font-size: .88rem; }
+
+@media (pointer: coarse) {
+  div.dodaj-kal .dugme-mali{ min-height: 44px; }
+}
+
+.kal-napomena{ display: flex; gap: 8px; align-items: flex-start; margin: 0 0 20px; color: var(--fg-color-muted); font-size: .92rem; max-width: 44em; }
+
+.kal-napomena svg{ flex: none; width: 18px; height: 18px; margin-top: 2px; color: var(--brand-color-primary); }
+
+.kal-grupa{ margin: 0 0 24px; }
+
+.kal-grupa-naslov{ font-size: 1.1rem; margin: 0 0 10px; color: var(--fg-color-muted); }
 
 /* Kockica sa datumom: uvek dan, mesec i godina, sve iste veličine */
 .dogadjaj .kal{ width: 84px; height: 84px; box-sizing: border-box; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; overflow: hidden; }

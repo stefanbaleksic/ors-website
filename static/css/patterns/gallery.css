@@ -72,7 +72,13 @@
 
 .gal-kartica:hover .gal-naslov, .gal-kartica:focus-visible .gal-naslov{ text-decoration: underline; text-underline-offset: 3px; }
 
-.gal-meta{ color: var(--fg-color-muted); margin: 24px 0 16px; }
+.gal-meta{ list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 0; padding: 0; color: var(--fg-color-muted); margin: 24px 0 16px; }
+
+.gal-meta > li{ margin: 0; }
+
+.gal-meta > li::before{ display: none; }
+
+.gal-meta > li + li::before{ display: inline; content: "·"; margin: 0 10px; position: static; background: none; width: auto; height: auto; }
 
 .gal-velika{ margin: 0 0 20px; }
 
@@ -99,3 +105,50 @@
 .gal-dalje a:hover strong{ text-decoration: underline; }
 
 .gal-dalje .gal-sledeci{ text-align: right; }
+
+/* ---------- Galerija: arhiva po godinama sa filterima ---------- */
+.gal-sve{ margin: 4px 0 0; }
+
+.gal-arhiva{ margin: 16px 0 40px; padding-top: 32px; border-top: 1px solid var(--border-color-default); scroll-margin-top: 90px; }
+
+.gal-arhiva > h2{ margin: 0 0 16px; }
+
+.gal-filteri{ display: grid; gap: 16px; margin: 0 0 28px; padding: 20px; background: var(--bg-color-muted); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); }
+
+.gal-filteri[hidden]{ display: none; }
+
+.gal-filter{ display: grid; gap: 8px; }
+
+.gal-filter-naslov{ font-weight: var(--font-weight-semibold); font-size: .95rem; }
+
+.gal-filter-stanje{ margin: 0; color: var(--fg-color-muted); font-size: .92rem; }
+
+.gal-godina{ margin: 0 0 36px; scroll-margin-top: 90px; }
+
+.gal-godina[hidden]{ display: none; }
+
+.gal-godina > h3{ display: flex; align-items: center; gap: 12px; margin: 0 0 16px; font-size: 1.5rem; }
+
+.gal-godina-broj{ font-family: var(--font-family-sans); font-size: .85rem; font-weight: 700; color: var(--brand-color-secondary-strong); background: var(--brand-color-secondary-muted); padding: 3px 10px; border-radius: var(--border-radius-medium); }
+
+.gal-mreza{ list-style: none; margin: 0; padding: 0; display: grid; gap: 24px 20px; grid-template-columns: 1fr; }
+
+@media (min-width: 544px) {
+  .gal-mreza{ grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1012px) {
+  .gal-mreza{ grid-template-columns: repeat(3, 1fr); }
+}
+
+.gal-mreza > li{ margin: 0; min-width: 0; }
+
+.gal-mreza > li::before{ display: none; }
+
+.gal-mreza > li[hidden]{ display: none; }
+
+.gal-mreza .gal-naslov{ font-size: 1.08rem; }
+
+.gal-prazno{ margin: 0 0 32px; }
+
+.gal-prazno[hidden]{ display: none; }
