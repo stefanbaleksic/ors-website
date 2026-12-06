@@ -7,9 +7,9 @@
 .dani li::before{ display: none; }
 
 /* Važni datumi: pločica sa danom i mesecom (kao list kalendara), naslov i ceo datum ispod */
-.dani a{ display: flex; align-items: center; gap: var(--space-4); height: 100%; padding: var(--space-3) var(--space-4) var(--space-3) var(--space-3); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); background: var(--bg-color-default); color: var(--fg-color-default); text-decoration: none; transition: border-color .15s, box-shadow .15s; }
+.dani a{ display: flex; align-items: center; gap: var(--space-4); height: 100%; padding: var(--space-3) var(--space-4) var(--space-3) var(--space-3); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); background: var(--bg-color-default); color: var(--fg-color-default); text-decoration: none; transition: transform var(--motion-duration-short) var(--motion-easing-out), border-color var(--motion-duration-short) ease; }
 
-.dani a:hover{ border-color: var(--brand-color-primary-strong); box-shadow: var(--shadow-resting-small); }
+.dani a:hover{ border-color: var(--brand-color-primary-strong); transform: translateY(var(--motion-hover-lift)); }
 
 .dani a:focus-visible{ outline: 2px solid var(--fg-color-accent); outline-offset: 2px; }
 

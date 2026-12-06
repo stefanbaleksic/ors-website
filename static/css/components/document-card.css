@@ -9,9 +9,9 @@
 
 .fajlovi li{ margin: 0; }
 
-.fajlovi a{ transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.fajlovi a{ transition: transform var(--motion-duration-short) var(--motion-easing-out), border-color var(--motion-duration-short) ease; }
 
-.fajlovi a:hover{ transform: translateY(-2px); box-shadow: var(--shadow-surface); }
+.fajlovi a:hover{ transform: translateY(var(--motion-hover-lift)); }
 
 .fajlovi-svi{ display: block; columns: 1; }
 

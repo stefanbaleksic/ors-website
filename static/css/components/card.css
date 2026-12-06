@@ -37,18 +37,11 @@
 .okvir ul:not([class]){ padding-left: 1.1em; }
 
 /* ---------- Pokret ---------- */
-.kartica{ transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+/* Hover: kartica se blago podigne (bez senke i bez pomeranja udesno, Stefan 6. 12.).
+   Ulazak pri skrolu je u components/scroll-reveal.css. */
+.kartica{ transition: transform var(--motion-duration-short) var(--motion-easing-out), border-color var(--motion-duration-short) ease; }
 
-.kartica:hover{ transform: translateY(-2px); box-shadow: var(--shadow-surface); }
-
-@media (prefers-reduced-motion: no-preference) {
-  @supports (animation-timeline: view()) {
-    .kartica, .ulaz, .dogadjaj, .brojka, .kontakt-kartica, .koraci > li{
-      animation: pojava linear both; animation-timeline: view(); animation-range: entry 0% entry 35%;
-    }
-    @keyframes pojava { from { translate: 0 12px; } to { translate: 0 0; } }
-  }
-}
+.kartica:hover{ transform: translateY(var(--motion-hover-lift)); }
 
 /* ---------- Početna: istaknut najnoviji događaj ---------- */
 /* ---------- 6. Površine: kartice, okviri, kontakt (Primer Box) ---------- */
@@ -56,7 +49,7 @@
   border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
 }
 
-.kartica:hover{ border-color: var(--border-color-emphasis) !important; transform: none !important; }
+.kartica:hover{ border-color: var(--border-color-emphasis) !important; }
 
 .okvir-roze{ background: var(--brand-color-primary-muted); border-color: transparent !important; }
 

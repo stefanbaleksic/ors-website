@@ -106,9 +106,19 @@ html[data-tema="tamna"] .dugme.dugme-rezeda{ background: var(--brand-color-secon
 
 .dugmad-zaglavlje{ display: flex; gap: 8px; flex-wrap: wrap; }
 
-/* Providno („ghost“) dugme: bez pozadine i okvira, za „Saznajte više →“ ispod teksta. Strelica se pomera na prelaz mišem. */
+/* Providno („ghost“) dugme: bez pozadine i okvira, za „Saznajte više →“ ispod teksta. Strelica miruje (Stefan 6. 12.). */
 .dugme.dugme-providno{ background: transparent; color: var(--brand-color-primary-strong); border-color: transparent; box-shadow: none; padding: 0 12px; margin-left: -12px; min-height: 44px; }
 .dugme.dugme-providno:hover{ background: var(--brand-color-primary-muted); color: var(--brand-color-primary-strong); }
-.dugme.dugme-providno span[aria-hidden]{ transition: transform .15s; }
-.dugme.dugme-providno:hover span[aria-hidden]{ transform: translateX(3px); }
-@media (prefers-reduced-motion: reduce){ .dugme.dugme-providno span[aria-hidden]{ transition: none; } }
+
+/* Mikrointerakcije (6. 12.): dugme se blago utisne na klik, ikonica u dugmetu se malo uveća na hover.
+   Bez pomeranja udesno. Uz „Smanji pokrete“ (html.mirno) nema prelaza, ali ni pokreta. */
+:is(.dugme, .dugme-roze, .dugme-rezeda, .dugme-obrub, .dugme-belo, .dugme-mali, .pod-dugme, .kopiraj, .trazi-dugme){
+  transition-property: background-color, border-color, color, scale;
+  transition-duration: var(--motion-duration-instant);
+  transition-timing-function: var(--motion-easing-standard);
+}
+html:not(.mirno) :is(.dugme, .dugme-roze, .dugme-rezeda, .dugme-obrub, .dugme-belo, .dugme-mali, .pod-dugme, .kopiraj, .trazi-dugme):active:not(:disabled, [aria-disabled="true"]){ scale: var(--motion-press-scale); }
+:is(.dugme, .dugme-roze, .dugme-rezeda, .dugme-obrub, .dugme-belo, .dugme-mali, .pod-dugme, .kopiraj, .trazi-dugme, .pr-zatvori) svg{ transition: scale var(--motion-duration-short) var(--motion-easing-out), rotate var(--motion-duration-short) ease; }
+@media (hover: hover) {
+  html:not(.mirno) :is(.dugme, .dugme-roze, .dugme-rezeda, .dugme-obrub, .dugme-belo, .dugme-mali, .pod-dugme, .kopiraj, .trazi-dugme, .pr-zatvori):hover svg{ scale: var(--motion-icon-hover-scale); }
+}

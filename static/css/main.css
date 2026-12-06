@@ -14,6 +14,7 @@
 @import "foundation/shadow.css";
 @import "foundation/size.css";
 @import "foundation/icons.css";
+@import "foundation/motion.css";
 
 /* 2. Base: elementi bez klasa (body, naslovi, linkovi, fokus) */
 @import "base/base.css";
@@ -68,6 +69,8 @@
 @import "components/logo-image.css";
 @import "components/text-reveal.css";
 @import "components/image-reveal.css";
+@import "components/scroll-reveal.css";
+@import "components/count-up.css";
 @import "components/smooth-scroll.css";
 
 /* 5. Patterns: veći delovi stranice sastavljeni od komponenti */

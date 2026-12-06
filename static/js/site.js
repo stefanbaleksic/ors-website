@@ -1488,21 +1488,27 @@ var ORS_SACUVANO = 'sacuvano-ors';
   naslovi.forEach(function (h) { io.observe(h); });
 })();
 
-/* --- Otkrivanje fotografija odozdo nagore (components/image-reveal.css). Slika sa klasom image-reveal:
+/* --- Blago izranjanje fotografija (components/image-reveal.css). Slika sa klasom image-reveal:
    kad uđe u ekran i učita se (jednom), dobija is-revealed; posle animacije klase se skidaju.
    Uz „Smanji pokrete“ CSS ne animira ništa, slika se samo prikaže. --- */
 (function () {
   var slike = document.querySelectorAll('img.image-reveal');
   if (!slike.length) return;
-  function ocisti(img) { img.classList.remove('image-reveal', 'image-reveal-ready', 'is-revealed'); img.style.removeProperty('--image-reveal-radius'); }
+  function ocisti(img) { img.classList.remove('image-reveal', 'image-reveal-ready', 'is-revealed', 'image-reveal-clipped'); }
+  /* slika u okviru koji je seče (overflow) samo se pojavi, bez pomeranja, da se ne vidi prazna traka okvira */
+  function isecena(img) {
+    for (var el = img.parentElement, i = 0; el && i < 3; el = el.parentElement, i++) {
+      if (getComputedStyle(el).overflow !== 'visible') return true;
+    }
+    return false;
+  }
   slike.forEach(function (img) {
+    if (isecena(img)) img.classList.add('image-reveal-clipped');
     img.classList.add('image-reveal-ready');
     img.addEventListener('animationend', function (e) { if (e.animationName === 'image-reveal') ocisti(img); });
   });
   function pokreni(img) {
     if (document.documentElement.classList.contains('mirno')) { ocisti(img); return; }
-    var r = getComputedStyle(img).borderTopLeftRadius;
-    if (r && r !== '0px') img.style.setProperty('--image-reveal-radius', r);
     img.classList.add('is-revealed');
     setTimeout(function () { ocisti(img); }, 2500); // ako animationend izostane
   }
@@ -1519,6 +1525,145 @@ var ORS_SACUVANO = 'sacuvano-ors';
     stavke.forEach(function (s) { if (s.isIntersecting) { otkrij(s.target); io.unobserve(s.target); } });
   }, { threshold: 0.15 });
   slike.forEach(function (img) { io.observe(img); });
+})();
+
+/* --- Ulazak sadržaja pri skrolu (components/scroll-reveal.css): pasusi, kartice, stavke liste, citati.
+   Obeležavaju se SAMO elementi koji su pri učitavanju ispod vidljivog dela ekrana (ono što je odmah vidljivo,
+   uključujući LCP, nikad se ne sakriva). Kad uđu u ekran, izranjaju jedan za drugim (--motion-stagger), jednom.
+   Element unutar kartice koja već ulazi ne animira se posebno. Uz „Smanji pokrete“ ne radi ništa. --- */
+(function () {
+  var html = document.documentElement, glavni = document.getElementById('sadrzaj');
+  if (!glavni || html.classList.contains('mirno') || !window.IntersectionObserver) return;
+  var SEL = '.kartica, .vest-kartica, .kartica-veza, .ulaz, .brojka, .kontakt-kartica, .osoba, .dogadjaj, .dani > li, .fajlovi > li, ' +
+            '.bolesti-lista > li, .koraci > li, details.pitanje, blockquote, figure, p, li, h2:not(.text-reveal), h3';
+  var BEZ = 'nav, dialog, form, table, details:not([open]), .stranica-zaglavlje, .hero, .slajd, .partneri-slajder, .galerija-prozor, ' +
+            '.ps-niz, .jezik-lista, .vidljivo-samo-citacu, .text-reveal, [data-bez-ulaza], .kolacici, .glavni-meni';
+  var MAX = 800, POMAK = 60, NAJVISE = 6;
+  var vis = window.innerHeight, izabrani = [], skup = new Set();
+  var kandidati = glavni.querySelectorAll(SEL);
+  for (var i = 0; i < kandidati.length && izabrani.length < MAX; i++) {
+    var el = kandidati[i];
+    if (el.matches('.vidljivo-samo-citacu, .text-reveal, [data-bez-ulaza]') || (el.parentElement && el.parentElement.closest(BEZ))) continue;
+    var pretek = false;
+    for (var p = el.parentElement; p && p !== glavni; p = p.parentElement) { if (skup.has(p)) { pretek = true; break; } }
+    if (pretek) continue;
+    skup.add(el);   /* i element u ekranu ulazi u skup, da se njegova deca ne bi animirala posebno */
+    var r = el.getBoundingClientRect();
+    if (!r.height || r.top < vis) continue;
+    izabrani.push(el);
+  }
+  if (!izabrani.length) return;
+  izabrani.forEach(function (el) { el.classList.add('scroll-reveal'); });
+  function ocisti(el) { el.classList.remove('scroll-reveal', 'is-revealed'); el.style.removeProperty('--scroll-reveal-delay'); }
+  var io = new IntersectionObserver(function (stavke) {
+    var n = 0;
+    stavke.forEach(function (s) {
+      if (!s.isIntersecting) return;
+      var el = s.target; io.unobserve(el);
+      if (html.classList.contains('mirno')) { ocisti(el); return; }
+      var kasni = Math.min(n++, NAJVISE) * POMAK;
+      el.style.setProperty('--scroll-reveal-delay', kasni + 'ms');
+      el.classList.add('is-revealed');
+      setTimeout(function () { ocisti(el); }, kasni + 700);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  izabrani.forEach(function (el) { io.observe(el); });
+  /* „Smanji pokrete“ uključen usred čitanja: sve odmah vidljivo */
+  new MutationObserver(function () {
+    if (html.classList.contains('mirno')) izabrani.forEach(function (el) { io.unobserve(el); ocisti(el); });
+  }).observe(html, { attributes: true, attributeFilter: ['class'] });
+})();
+
+/* --- Brojači (components/count-up.css): broj u .brojka se odbroji od 0 do vrednosti kad uđe u ekran, jednom.
+   Godine (npr. 2007.) se ne odbrojavaju. Čitač ekrana dobija samo konačnu vrednost. --- */
+(function () {
+  var html = document.documentElement;
+  var brojke = document.querySelectorAll('.brojka > b');
+  if (!brojke.length || html.classList.contains('mirno') || !window.IntersectionObserver || !window.requestAnimationFrame) return;
+  var spremne = [];
+  brojke.forEach(function (b) {
+    if (b.children.length) return;
+    var t = b.textContent.trim(), m = t.match(/^(\D*)(\d{1,3}(?:[.,\s]\d{3})+|\d+)(\D*)$/);
+    if (!m) return;
+    var vrednost = parseInt(m[2].replace(/\D/g, ''), 10);
+    if (!vrednost || (vrednost >= 1900 && vrednost <= 2100 && !/[.,\s]/.test(m[2]))) return; /* godina */
+    var razdvajac = (m[2].match(/\D/) || [''])[0];
+    var cilj = document.createElement('span'); cilj.className = 'vidljivo-samo-citacu'; cilj.textContent = t;
+    var vidljivo = document.createElement('span'); vidljivo.setAttribute('aria-hidden', 'true'); vidljivo.textContent = t;
+    b.textContent = ''; b.classList.add('count-up'); b.appendChild(vidljivo); b.appendChild(cilj);
+    spremne.push({ b: b, el: vidljivo, v: vrednost, pre: m[1], posle: m[3], raz: razdvajac, tekst: t });
+  });
+  function pisi(x, n) {
+    var s = String(n);
+    if (x.raz) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, x.raz);
+    x.el.textContent = x.pre + s + x.posle;
+  }
+  function brojanje(x) {
+    if (html.classList.contains('mirno')) { x.el.textContent = x.tekst; return; }
+    var trajanje = 1200, pocetak = null;
+    function korak(ts) {
+      if (pocetak === null) pocetak = ts;
+      var k = Math.min((ts - pocetak) / trajanje, 1), e = 1 - Math.pow(1 - k, 3);
+      pisi(x, Math.round(x.v * e));
+      if (k < 1) requestAnimationFrame(korak); else x.el.textContent = x.tekst;
+    }
+    pisi(x, 0);
+    requestAnimationFrame(korak);
+  }
+  var io = new IntersectionObserver(function (stavke) {
+    stavke.forEach(function (s) {
+      if (!s.isIntersecting) return;
+      io.unobserve(s.target);
+      spremne.forEach(function (x) { if (x.b === s.target) brojanje(x); });
+    });
+  }, { threshold: 0.6 });
+  spremne.forEach(function (x) {
+    var r = x.b.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < window.innerHeight * 0.9) { brojanje(x); return; } /* već u ekranu: odmah */
+    pisi(x, 0);
+    io.observe(x.b);
+  });
+})();
+
+/* --- Accordion (components/accordion.css): glatko otvaranje i zatvaranje (animira se visina), chevron se
+   samo okrene. Važi za details sa chevronom (ne za jezik, vise, arhiva-godina, vk-ceo ni details u zaglavlju/meniju).
+   Uz „Smanji pokrete“, „Otvori sve“ i pretragu u stranici (Ctrl+F) details se otvara odmah, kao ranije. --- */
+(function () {
+  var html = document.documentElement;
+  if (!document.body.animate) return;
+  var SEL = 'details:not(.jezik, .vise, .arhiva-godina, .vk-ceo)';
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || html.classList.contains('mirno')) return;
+    var s = e.target.closest && e.target.closest('summary');
+    if (!s) return;
+    var d = s.parentElement;
+    if (!d || d.tagName !== 'DETAILS' || d.firstElementChild !== s || !d.matches(SEL) || d.closest('header, nav, dialog, .glavni-meni')) return;
+    if (e.target.closest('a, button, input, select, textarea') && e.target.closest('a, button, input, select, textarea') !== s) return;
+    e.preventDefault();
+    var pocetak = d.offsetHeight;
+    if (d._anim) { d._anim.cancel(); d._anim = null; }
+    var otvara = !d.open || d.classList.contains('is-closing');
+    d.classList.remove('is-closing');
+    /* krajnja visina: privremeno postavi konačno stanje (bez iscrtavanja između) */
+    var bilo = d.open;
+    d.open = true; var otvoreno = d.offsetHeight;
+    d.open = false; var zatvoreno = d.offsetHeight;
+    d.open = bilo;
+    var kraj = otvara ? otvoreno : zatvoreno;
+    if (otvara) d.open = true; else d.classList.add('is-closing');
+    var razlika = Math.abs(kraj - pocetak);
+    var trajanje = Math.max(200, Math.min(420, 160 + razlika * 0.4));
+    d.style.overflow = 'hidden';
+    var a = d.animate({ height: [pocetak + 'px', kraj + 'px'] }, { duration: trajanje, easing: 'cubic-bezier(.22, .61, .36, 1)' });
+    d._anim = a;
+    a.onfinish = function () {
+      if (!otvara) d.open = false;
+      d.classList.remove('is-closing');
+      d.style.overflow = '';
+      d._anim = null;
+    };
+    a.oncancel = function () { d.style.overflow = ''; };
+  });
 })();
 
 /* --- Smooth scroll (Lenis, self-hostovan u static/js/vendor/; CSP dozvoljava samo 'self').

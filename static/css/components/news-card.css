@@ -1,6 +1,6 @@
-.vest-kartica{ display: flex; flex-direction: column; background: var(--bg-color-default); border: 1.5px solid var(--border-color-default); border-radius: var(--border-radius-medium); overflow: hidden; transition: box-shadow .2s, border-color .2s; }
+.vest-kartica{ display: flex; flex-direction: column; background: var(--bg-color-default); border: 1.5px solid var(--border-color-default); border-radius: var(--border-radius-medium); overflow: hidden; transition: transform var(--motion-duration-short) var(--motion-easing-out), border-color var(--motion-duration-short) ease; }
 
-.vest-kartica:hover{ border-color: var(--brand-color-primary-muted); box-shadow: 0 10px 24px -16px var(--news-card-shadow-color-hover); }
+.vest-kartica:hover{ border-color: var(--brand-color-primary-muted); transform: translateY(var(--motion-hover-lift)); }
 
 .vk-slika{ display: block; aspect-ratio: 16 / 10; background: var(--brand-color-primary-muted); overflow: hidden; }
 
@@ -67,7 +67,7 @@
   border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
 }
 
-.vest-kartica:hover{ border-color: var(--border-color-emphasis) !important; transform: none !important; }
+.vest-kartica:hover{ border-color: var(--border-color-emphasis) !important; }
 
 /* Naslovne za tekstove bez fotografije: boja teme, motiv dva kruga i naslov (27. 11.) */
 .vk-slika:has(.vk-naslovna){ container-type: inline-size; }

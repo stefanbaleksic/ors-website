@@ -1,0 +1,19 @@
+/* Scroll reveal: pasusi, kartice, stavke liste i citati blago izranjaju kad uđu u ekran, jedan za drugim
+   (razmak --motion-stagger), samo jednom. site.js (deo „Ulazak sadržaja“) obeležava SAMO elemente koji su pri
+   učitavanju ispod vidljivog dela ekrana, pa se ono što je odmah vidljivo (i LCP) nikad ne sakriva.
+   Bez JS-a, uz „Smanji pokrete“ i pri štampi sve je odmah vidljivo; fokus tastaturom odmah prikazuje element. */
+html:not(.mirno) .scroll-reveal{
+  opacity: 0;
+  translate: 0 var(--motion-reveal-distance);
+}
+html:not(.mirno) .scroll-reveal.is-revealed{
+  opacity: 1;
+  translate: 0 0;
+  transition: opacity var(--motion-duration-medium) var(--motion-easing-out) var(--scroll-reveal-delay, 0ms),
+              translate var(--motion-duration-medium) var(--motion-easing-out) var(--scroll-reveal-delay, 0ms);
+}
+html .scroll-reveal:focus-within{ opacity: 1; translate: 0 0; }
+
+@media print {
+  .scroll-reveal{ opacity: 1 !important; translate: none !important; transition: none !important; }
+}

@@ -10,7 +10,7 @@
   padding: 24px; text-decoration: none; color: var(--fg-color-default); transition: border-color .15s, transform .15s;
 }
 
-.ulaz:hover{ border-color: var(--brand-color-primary); color: var(--fg-color-default); transform: translateY(-2px); }
+.ulaz:hover{ border-color: var(--brand-color-primary); color: var(--fg-color-default); transform: translateY(var(--motion-hover-lift)); }
 
 .ulaz .ikona{ width: 56px; height: 56px; border-radius: 50%; corner-shape: round; display: grid; place-items: center; margin-bottom: 8px; }
 
@@ -110,7 +110,7 @@
   border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: none; background-color: var(--bg-color-default);
 }
 
-.ulaz:hover{ border-color: var(--border-color-emphasis); transform: none; }
+.ulaz:hover{ border-color: var(--border-color-emphasis); }
 
 .pocetna-pretraga{ background: var(--bg-color-muted); }
 

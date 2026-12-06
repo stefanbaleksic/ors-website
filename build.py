@@ -629,7 +629,7 @@ def dodaj_text_reveal(s):
     return re.sub(r"<(h[12])(\s[^>]*)?>", zameni, s)
 
 
-# Otkrivanje fotografija odozdo nagore (components/image-reveal.css, site.js): klasu image-reveal dobijaju
+# Blago izranjanje fotografija (components/image-reveal.css, site.js): klasu image-reveal dobijaju
 # samo fotografije u sadržaju. Okviri u kojima se slika otkriva i oblasti/klase koje se preskaču:
 IMAGE_REVEAL_OKVIRI = {"hero-slika", "kartica", "vest-kartica", "preporuka-slika", "zajednica-foto", "predsednica-foto",
                        "prica-slika", "gal-slika", "hrana-slika", "clanak-figura", "mk-slika", "app-red-slika", "tekst"}
