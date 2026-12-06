@@ -2,6 +2,8 @@
 
 /* čitanje naglas */
 .citaj-naglas{ margin-top: var(--space-4); }
+/* Dok site.js ne proveri čitanje, dugme zauzima mesto (nevidljivo), da se dugme za štampu i tekst ne pomere (CLS) */
+html.js .citaj-naglas[hidden]:not(.citaj-nema), html.js .citanje-dugme[hidden]{ display: inline-flex !important; visibility: hidden; }
 
 .citaj-naglas::before{ content: ""; width: 16px; height: 16px; margin-right: 8px; background: currentColor; -webkit-mask: var(--icon-sound) center / contain no-repeat; mask: var(--icon-sound) center / contain no-repeat; }
 
@@ -37,4 +39,4 @@ html[data-tema="tamna"] .citam-naglas{ background: var(--read-aloud-bg-color); c
   .citaj-brzina button[aria-pressed="true"]{ outline: 2px solid Highlight; }
 }
 
-.citaj-naglas, .citanje-dugme{ vertical-align: top; }
+.citaj-naglas, .citanje-dugme, .stampa-dugme, [data-sacuvaj-offline]{ vertical-align: top; }

@@ -900,7 +900,7 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
     window.addEventListener('pagehide', function () { if (zvuk) zvuk.pause(); });
     return;
   }
-  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
+  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') { dugme.classList.add('citaj-nema'); return; }
   var jezik = document.documentElement.lang || 'sr';
   var osnovni = jezik.slice(0, 2);
   /* Najbolji dostupan glas: srpski, pa hrvatski i bosanski (isti izgovor); među njima prednost imaju
