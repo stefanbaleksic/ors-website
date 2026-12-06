@@ -1,0 +1,15 @@
+/* Pokret: trajanja i krive za mikrointerakcije (Primer „motion“ tokeni, ORS vrednosti).
+   Sve animacije se gase uz „Smanji pokrete“ (klasa mirno na <html>, prati i sistemsko podešavanje). */
+:root{
+  --motion-duration-instant: .1s;   /* utiskivanje dugmeta */
+  --motion-duration-short: .2s;     /* hover, chevron */
+  --motion-duration-medium: .5s;    /* ulazak sadržaja i fotografija */
+  --motion-duration-long: 1.2s;     /* brojači */
+  --motion-easing-out: cubic-bezier(.22, .61, .36, 1);
+  --motion-easing-standard: cubic-bezier(.4, 0, .2, 1);
+  --motion-reveal-distance: 14px;   /* koliko sadržaj „izranja“ odozdo */
+  --motion-stagger: 60ms;           /* razmak između elemenata koji ulaze zajedno */
+  --motion-hover-lift: -2px;        /* kartica se blago podigne na hover (bez senke) */
+  --motion-press-scale: .97;        /* dugme na klik */
+  --motion-icon-hover-scale: 1.1;   /* ikonica u dugmetu na hover */
+}

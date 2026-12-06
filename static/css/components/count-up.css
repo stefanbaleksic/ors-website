@@ -1,0 +1,4 @@
+/* Brojač: broj u .brojka se odbroji od 0 do vrednosti kad uđe u ekran (site.js, „Brojači“).
+   Čitač ekrana čita samo konačnu vrednost (.vidljivo-samo-citacu); brojke koje se menjaju su aria-hidden.
+   Godine (2007., 2009.) se ne odbrojavaju. Uz „Smanji pokrete“ broj je odmah konačan. */
+.count-up{ font-variant-numeric: tabular-nums; }

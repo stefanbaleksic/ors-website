@@ -36,6 +36,10 @@ details:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > summary:hover::after{ colo
 
 details[open]:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > summary::after{ transform: rotate(180deg); }
 
+/* Glatko otvaranje i zatvaranje (site.js, „Accordion“): visina se animira, chevron se samo okrene.
+   Dok se zatvara, details je još open, pa klasa is-closing odmah vraća chevron. Na hover se ne pomera. */
+details.is-closing:not(.jezik, .vise, .arhiva-godina, .vk-ceo) > summary::after{ transform: none; }
+
 /* Sadržaj otvorenog accordiona: isti razmak od linije ispod pitanja i od donje ivice,
    levo poravnat sa tekstom pitanja. Važi za <div>, <p>, <ul> i više elemenata zaredom. */
 details:not(.jezik, .vise, .arhiva-godina, .vk-ceo){ --accordion-padding-x: 20px; --accordion-padding-y: 20px; }

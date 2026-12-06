@@ -28,9 +28,9 @@
 
 .bolesti-lista .ilustracija{ width: 64px; height: 64px; flex-shrink: 0; }
 
-.bolesti-lista a{ transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.bolesti-lista a{ transition: transform var(--motion-duration-short) var(--motion-easing-out), border-color var(--motion-duration-short) ease; }
 
-.bolesti-lista a:hover{ transform: translateY(-2px); box-shadow: var(--shadow-surface); }
+.bolesti-lista a:hover{ transform: translateY(var(--motion-hover-lift)); }
 
 html[data-tema="tamna"] .bolesti-lista svg{ filter: brightness(.88) saturate(.9); }
 
@@ -71,4 +71,4 @@ html[data-tema="tamna"] .bolesti-lista svg{ filter: brightness(.88) saturate(.9)
   border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: none; background-color: var(--bg-color-default);
 }
 
-.lekovi-mreza a:hover, .bolesti-cipovi a:hover, .bolesti-lista a:hover{ border-color: var(--border-color-emphasis); transform: none; }
+.lekovi-mreza a:hover, .bolesti-cipovi a:hover, .bolesti-lista a:hover{ border-color: var(--border-color-emphasis); }
