@@ -1,0 +1,12 @@
+/* Pregled iz CMS-a (cms-pregled-*.html, static/js/cms-pregled.js): urednik vidi vest ili događaje pre čuvanja.
+   Ove stranice nisu deo sajta za posetioce (noindex, bez linkova ka njima). */
+.cms-pregled-traka{ background: var(--brand-color-primary-muted); color: var(--fg-color-default); border-bottom: 1px solid var(--border-color-default); font-weight: 600; font-size: .92rem; padding: 10px 0; }
+
+.cms-pregled-prazno{ color: var(--fg-color-muted); font-style: italic; }
+
+.cms-pregled-istaknuto{ outline: 3px solid var(--brand-color-primary); outline-offset: 4px; border-radius: var(--border-radius-medium); }
+
+.cms-pregled-slika-ceka{ min-height: 120px; background: var(--bg-color-muted); border: 1px dashed var(--border-color-default); }
+
+/* traka o kolačićima ne smeta pregledu (stranica se otvara samo u CMS-u) */
+.cms-pregled .kolacici{ display: none !important; }
