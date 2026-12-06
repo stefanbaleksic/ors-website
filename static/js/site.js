@@ -1487,3 +1487,36 @@ var ORS_SACUVANO = 'sacuvano-ors';
   }, { rootMargin: '0px 0px -12% 0px' });
   naslovi.forEach(function (h) { io.observe(h); });
 })();
+
+/* --- Otkrivanje fotografija odozdo nagore (components/image-reveal.css). Slika sa klasom image-reveal:
+   kad uđe u ekran i učita se (jednom), dobija is-revealed; posle animacije klase se skidaju.
+   Uz „Smanji pokrete“ CSS ne animira ništa, slika se samo prikaže. --- */
+(function () {
+  var slike = document.querySelectorAll('img.image-reveal');
+  if (!slike.length) return;
+  function ocisti(img) { img.classList.remove('image-reveal', 'image-reveal-ready', 'is-revealed'); img.style.removeProperty('--image-reveal-radius'); }
+  slike.forEach(function (img) {
+    img.classList.add('image-reveal-ready');
+    img.addEventListener('animationend', function (e) { if (e.animationName === 'image-reveal') ocisti(img); });
+  });
+  function pokreni(img) {
+    if (document.documentElement.classList.contains('mirno')) { ocisti(img); return; }
+    var r = getComputedStyle(img).borderTopLeftRadius;
+    if (r && r !== '0px') img.style.setProperty('--image-reveal-radius', r);
+    img.classList.add('is-revealed');
+    setTimeout(function () { ocisti(img); }, 2500); // ako animationend izostane
+  }
+  function otkrij(img) {
+    if (img.complete) { pokreni(img); return; }
+    var gotovo = false;
+    function jednom() { if (!gotovo) { gotovo = true; pokreni(img); } }
+    img.addEventListener('load', jednom, { once: true });
+    img.addEventListener('error', jednom, { once: true });
+    setTimeout(jednom, 4000); // spora mreža: bolje otkriti prazan okvir nego ostaviti sakrivenu sliku
+  }
+  if (!window.IntersectionObserver) { slike.forEach(otkrij); return; }
+  var io = new IntersectionObserver(function (stavke) {
+    stavke.forEach(function (s) { if (s.isIntersecting) { otkrij(s.target); io.unobserve(s.target); } });
+  }, { threshold: 0.15 });
+  slike.forEach(function (img) { io.observe(img); });
+})();
