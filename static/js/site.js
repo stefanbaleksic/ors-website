@@ -1353,75 +1353,82 @@ var ORS_SACUVANO = 'sacuvano-ors';
   window.addEventListener('appinstalled', function () { dugmad.forEach(function (x) { x.hidden = true; }); });
 })();
 
-/* --- Slajder događaja na početnoj. Linija napretka se puni (CSS animacija), na kraju prelazi na sledeći.
-   Strelice kruže bez kraja. Staje dok je miš ili fokus u slajderu, i trajno dugmetom Zaustavi (WCAG 2.2.2).
+/* --- Slajder događaja na početnoj: niz kartica (--o mesto, --a udaljenost od sredine).
+   Menja se sam na N sekundi (data-slajder-sekunde); tačkice i strelice kruže bez kraja.
+   Staje dok je miš ili fokus u slajderu, kad kartica nije na ekranu, i trajno dugmetom Zaustavi (WCAG 2.2.2).
    Uz „Smanji pokrete“ (sistem ili panel Prikaz) ne kreće sam. Najava za čitač ekrana samo kad posetilac sam menja. --- */
 (function () {
   var s = document.querySelector('.slajder');
   if (!s) return;
-  var slajdovi = s.querySelectorAll('.slajd'), crte = s.querySelectorAll('.slajder-crta');
+  var slajdovi = s.querySelectorAll('.slajd'), tacke = s.querySelectorAll('.slajder-tacka');
   var kontrole = s.querySelector('.slajder-kontrole'), najava = s.querySelector('[data-slajder="najava"]');
   var pauza = s.querySelector('[data-slajder="pauza"]');
-  if (slajdovi.length < 2 || !kontrole) return;
-  var html = document.documentElement, i = 0, zaustavljen = false, mis = false, fokus = false;
-  s.style.setProperty('--slajder-trajanje', (parseFloat(s.getAttribute('data-slajder-sekunde')) || 8) + 's');
+  var L = slajdovi.length;
+  if (L < 2 || !kontrole) return;
+  var html = document.documentElement, i = 0, zaustavljen = false, mis = false, fokus = false, vidljiv = true, proteklo = 0;
+  var trajanje = (parseFloat(s.getAttribute('data-slajder-sekunde')) || 8) * 1000, KORAK = 100;
   kontrole.hidden = false;
 
   function mirno() { return html.classList.contains('mirno'); }
+  function tece() { return !zaustavljen && !mirno(); }
   function stanje() {
-    var tece = !zaustavljen && !mirno();
-    s.classList.toggle('tece', tece);
-    s.classList.toggle('stoji', tece && (mis || fokus));
-    var z = !tece;
+    var z = !tece();
     pauza.hidden = mirno();   /* uz „Smanji pokrete“ nema automatskog menjanja, pa ni dugmeta */
     pauza.setAttribute('aria-pressed', z ? 'true' : 'false');
     pauza.querySelector('.slajder-ikona-pauza').hidden = z;
     pauza.querySelector('.slajder-ikona-pusti').hidden = !z;
   }
   function idi(n, najavi) {
-    n = (n + slajdovi.length) % slajdovi.length;
+    n = ((n % L) + L) % L;
     slajdovi.forEach(function (sl, k) {
-      var a = k === n;
-      sl.classList.toggle('aktivan', a);
-      if (a) sl.removeAttribute('inert'); else sl.setAttribute('inert', '');
+      var o = ((k - n) % L + L) % L;
+      if (o > L / 2) o -= L;
+      var a = Math.abs(o);
+      sl.style.setProperty('--o', o); sl.style.setProperty('--a', a);
+      sl.classList.toggle('aktivan', a === 0);
+      sl.classList.toggle('daleko', a >= 2);
+      sl.classList.toggle('van', a > 2);
+      if (a === 0) sl.removeAttribute('inert'); else sl.setAttribute('inert', '');
     });
-    crte.forEach(function (c, k) {
-      if (k === n) c.setAttribute('aria-current', 'true'); else c.removeAttribute('aria-current');
-      c.classList.toggle('puna', k < n);
-      /* ponovo pokreni animaciju punjenja */
-      var t = c.querySelector('.slajder-crta-traka > span'); t.style.animation = 'none'; void t.offsetWidth; t.style.animation = '';
-    });
-    i = n;
+    tacke.forEach(function (t, k) { if (k === n) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); });
+    i = n; proteklo = 0;
     if (najavi && najava) {
-      var nas = slajdovi[n].querySelector('.istaknuto-naslov');
-      najava.textContent = (n + 1) + ' / ' + slajdovi.length + ': ' + (nas ? nas.textContent : '');
+      var nas = slajdovi[n].querySelector('.slajd-naslov');
+      najava.textContent = (n + 1) + ' / ' + L + ': ' + (nas ? nas.textContent : '');
     }
   }
-  crte.forEach(function (c) {
-    c.querySelector('.slajder-crta-traka > span').addEventListener('animationend', function () {
-      if (c.getAttribute('aria-current') === 'true' && s.classList.contains('tece')) idi(i + 1, false);
-    });
-    c.addEventListener('click', function () { idi(+c.getAttribute('data-slajd'), true); });
-  });
+  /* sat: broji samo dok slajder sme da se menja */
+  setInterval(function () {
+    if (!tece() || mis || fokus || !vidljiv || document.hidden) return;
+    proteklo += KORAK;
+    if (proteklo >= trajanje) idi(i + 1, false);
+  }, KORAK);
+  if (window.IntersectionObserver) new IntersectionObserver(function (e) { vidljiv = e[0].isIntersecting; }).observe(s);
+
+  tacke.forEach(function (t) { t.addEventListener('click', function () { idi(+t.getAttribute('data-slajd'), true); }); });
   s.querySelector('[data-slajder="nazad"]').addEventListener('click', function () { idi(i - 1, true); });
   s.querySelector('[data-slajder="napred"]').addEventListener('click', function () { idi(i + 1, true); });
-  pauza.addEventListener('click', function () {
-    zaustavljen = !zaustavljen; stanje();
+  pauza.addEventListener('click', function () { zaustavljen = !zaustavljen; proteklo = 0; stanje(); });
+  s.addEventListener('mouseenter', function () { mis = true; });
+  s.addEventListener('mouseleave', function () { mis = false; });
+  s.addEventListener('focusin', function () { fokus = true; });
+  s.addEventListener('focusout', function (e) { if (!s.contains(e.relatedTarget)) fokus = false; });
+  /* klik na bočnu karticu je dovodi u sredinu (inert kartice ne primaju klik, pa se gleda mesto klika) */
+  s.querySelector('.slajdovi').addEventListener('click', function (e) {
+    if (e.target.closest('.slajd.aktivan')) return;
+    var akt = slajdovi[i].getBoundingClientRect();
+    if (e.clientX < akt.left) idi(i - 1, true); else if (e.clientX > akt.right) idi(i + 1, true);
   });
-  s.addEventListener('mouseenter', function () { mis = true; stanje(); });
-  s.addEventListener('mouseleave', function () { mis = false; stanje(); });
-  s.addEventListener('focusin', function () { fokus = true; stanje(); });
-  s.addEventListener('focusout', function (e) { if (!s.contains(e.relatedTarget)) { fokus = false; stanje(); } });
   /* strelice na tastaturi kad je fokus na kontrolama */
   kontrole.addEventListener('keydown', function (e) {
     if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
     e.preventDefault(); idi(i + (e.key === 'ArrowLeft' ? -1 : 1), true);
-    if (e.target.classList.contains('slajder-crta')) crte[i].focus();
+    if (e.target.classList.contains('slajder-tacka')) tacke[i].focus();
   });
   /* prevlačenje prstom */
-  var x0 = null, y0 = 0;
-  s.querySelector('.slajdovi').addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
-  s.querySelector('.slajdovi').addEventListener('touchend', function (e) {
+  var x0 = null, y0 = 0, okvir = s.querySelector('.slajdovi');
+  okvir.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  okvir.addEventListener('touchend', function (e) {
     if (x0 === null) return;
     var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
     if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) idi(i + (dx < 0 ? 1 : -1), true);

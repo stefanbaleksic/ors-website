@@ -3,46 +3,65 @@
   .klizac > *{ flex: 0 0 84%; scroll-snap-align: start; }
 }
 
-/* ---------- Slajder događaja na početnoj (.slajder) ----------
-   Svi slajdovi stoje u istoj ćeliji mreže, pa visina ne skače pri promeni.
-   Bez JavaScript-a vidi se samo prvi (.aktivan), kontrole ostaju skrivene. */
-.slajder{ display: grid; gap: 24px; }
+/* ---------- Slajder događaja na početnoj (.slajder): niz kartica ----------
+   Istaknuta kartica u sredini, susedne manje i zatamnjene sa strane (bez naginjanja).
+   Sve kartice stoje u istoj ćeliji mreže (visina = najviša kartica), a raspored daje --o
+   (mesto u nizu: 0 sredina, -1/1 pored, -2/2 iza) i --a (udaljenost od sredine), iz build.py i site.js.
+   Bez JavaScript-a niz stoji, kontrole ostaju skrivene. */
+.istaknuto-dogadjaj{ overflow-x: clip; }
+
+.istaknuto-zaglavlje{ text-align: center; margin: 0 0 32px; }
+
+.slajder{ --slajd-sirina: min(78vw, 400px); --slajd-korak: 42vw; display: grid; gap: 28px; }
 
 .slajdovi{ display: grid; }
 
-.slajd{ grid-area: 1 / 1; display: grid; gap: 24px; align-items: center; opacity: 0; visibility: hidden; transition: opacity .45s ease, visibility 0s linear .45s; }
+.slajd{
+  grid-area: 1 / 1; justify-self: center; width: var(--slajd-sirina); position: relative; display: flex; flex-direction: column;
+  padding: 12px 12px 20px; background: var(--bg-color-default); border: 1px solid var(--border-color-default);
+  border-radius: var(--border-radius-large); box-shadow: var(--shadow-floating-small);
+  z-index: calc(10 - var(--a)); transform-origin: center center;
+  transform: translateX(calc(var(--o) * var(--slajd-korak))) scale(calc(1 - var(--a) * .08));
+  transition: transform .6s cubic-bezier(.2, .7, .2, 1), opacity .6s ease, visibility 0s;
+}
 
-.slajd.aktivan{ opacity: 1; visibility: visible; transition: opacity .45s ease, visibility 0s; }
+/* Bočne kartice: zatamnjene (bez fokusa i klikova, inert) */
+.slajd::after{ content: ""; position: absolute; inset: 0; border-radius: inherit; background: var(--bg-color-muted); opacity: 0; pointer-events: none; transition: opacity .6s ease; }
 
-.slajder-kontrole{ display: flex; align-items: center; gap: 16px; }
+.slajd:not(.aktivan)::after{ opacity: .7; }
+
+.slajd.aktivan{ box-shadow: var(--shadow-floating-large); }
+
+.slajd.daleko{ visibility: hidden; opacity: 0; }
+
+.slajd-slika{ margin: 0; border-radius: var(--border-radius-medium); overflow: hidden; background: var(--bg-color-muted); }
+
+.slajd-slika img{ display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+
+.slajd-tekst{ padding: 16px 8px 0; display: flex; flex-direction: column; flex: 1; }
+
+.slajd-datum{ margin: 0; font-weight: 600; color: var(--brand-color-primary-strong); }
+
+.slajd-naslov{ font-size: clamp(1.3rem, 2.2vw, 1.6rem); line-height: 1.25; margin: 6px 0 10px; }
+
+.slajd-opis{ margin: 0; color: var(--fg-color-muted); }
+
+.slajd .dugmad{ display: flex; gap: 10px; flex-wrap: wrap; margin-top: auto; padding-top: 16px; }
+
+/* Kontrole: Zaustavi, strelica levo, tačkice, strelica desno (strelice uvek aktivne, kruže) */
+.slajder-kontrole{ display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
 
 .slajder-kontrole[hidden]{ display: none; }
 
-/* Linija napretka: jedna crta po događaju; prethodne pune, trenutna se puni, sledeće prazne */
-.slajder-crte{ list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; flex: 1 1 0; min-width: 0; }
+.slajder-tacke{ list-style: none; margin: 0 4px; padding: 0; display: flex; gap: 2px; }
 
-.slajder-crte li{ flex: 1; min-width: 0; }
+.slajder-tacka{ display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; padding: 0; border: 0; background: transparent; cursor: pointer; border-radius: var(--border-radius-small); }
 
-.slajder-crta{ display: flex; align-items: center; width: 100%; min-height: 24px; padding: 0; border: 0; background: transparent; cursor: pointer; border-radius: var(--border-radius-small); }
+.slajder-tacka::before{ content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--border-color-emphasis); transition: transform .2s ease, background-color .2s ease; }
 
-.slajder-crta-traka{ display: block; position: relative; width: 100%; height: 4px; border-radius: 2px; overflow: hidden; background: var(--border-color-emphasis); }
+.slajder-tacka:hover::before{ transform: scale(1.25); }
 
-.slajder-crta-traka > span{ position: absolute; inset: 0; background: var(--brand-color-primary); transform: scaleX(0); transform-origin: left center; }
-
-.slajder-crta:hover .slajder-crta-traka{ height: 6px; }
-
-.slajder-crta.puna .slajder-crta-traka > span,
-.slajder-crta[aria-current="true"] .slajder-crta-traka > span{ transform: scaleX(1); }
-
-/* Trenutna crta se puni dok se ne promeni događaj; zaustavljen slajder = puna crta */
-.slajder.tece .slajder-crta[aria-current="true"] .slajder-crta-traka > span{ animation: slajder-puni var(--slajder-trajanje, 8s) linear forwards; }
-
-.slajder.stoji .slajder-crta[aria-current="true"] .slajder-crta-traka > span{ animation-play-state: paused; }
-
-@keyframes slajder-puni{ from{ transform: scaleX(0); } to{ transform: scaleX(1); } }
-
-/* Dugmad: zaustavi/pokreni i strelice levo/desno (uvek aktivne, kruže) — kvadrat sa malim uglovima, ne pilula */
-.slajder-dugmad{ display: flex; gap: 8px; flex: none; margin-left: auto; }
+.slajder-tacka[aria-current="true"]::before{ background: var(--brand-color-primary); transform: scale(1.3); }
 
 .slajder-dugme{ display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--button-default-border-color-rest); border-radius: var(--border-radius-medium); background: var(--button-default-bg-color-rest); color: var(--button-default-fg-color-rest); cursor: pointer; }
 
@@ -54,16 +73,20 @@
 
 .slajder-dugme > span:not(.vidljivo-samo-citacu){ display: inline-flex; }
 
-.slajder-dugme > span[hidden]{ display: none; }
+.slajder-dugme > span[hidden], .slajder-dugme[hidden]{ display: none; }
 
 @media (min-width: 768px) {
-  .slajd{ grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; }
-  .slajder{ gap: 32px; }
+  .slajder{ --slajd-sirina: 380px; --slajd-korak: 180px; }
+  .slajd.daleko:not(.van){ visibility: visible; opacity: 1; }
+}
+
+@media (min-width: 1012px) {
+  .slajder{ --slajd-sirina: 440px; --slajd-korak: 210px; }
 }
 
 @media (pointer: coarse) {
   .slajder-dugme{ width: var(--control-min-target-coarse); height: var(--control-min-target-coarse); }
 }
 
-/* Smanji pokrete: bez pretapanja; slajder ne kreće sam (vidi site.js) */
-html.mirno .slajd{ transition: none; }
+/* Smanji pokrete: bez animacije premeštanja; slajder ne kreće sam (vidi site.js) */
+html.mirno .slajd, html.mirno .slajd::after{ transition: none; }

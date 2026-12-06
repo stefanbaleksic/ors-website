@@ -1012,6 +1012,9 @@ content:
             list: { min: 2, max: 2 }
             options: { min: 0, max: 1, step: 0.05 }
           - { name: zum, label: 'Uvećanje naslovne (1 = cela fotografija, 0,7 = bliže)', type: number, options: { min: 0.2, max: 1, step: 0.05 } }
+          - name: bez_galerije
+            label: Samo na početnoj, bez stranice u Galeriji (npr. dok još nema fotografija sa događaja)
+            type: boolean
           - name: obradjena
             label: Naslovna je već obrađena (bez automatske obrade boja i kontrasta)
             type: boolean
