@@ -8,6 +8,14 @@
     "opis_en": "On the Support ORS page you can now enter any amount, and an IPS QR code and a pre-filled payment slip to print are created instantly. A new page shows where the association’s money comes from and what it is spent on."
   },
   {
+    "datum": "2026-12-06",
+    "naslov": "Prijava na mesečni bilten",
+    "opis": "U podnožju svake stranice i na stranici Mesečni bilten možete da upišete e-poštu i da vam pregled vesti stiže jednom mesečno. Prijavu potvrđujete klikom na link iz mejla, a odjava je jednim klikom u svakom biltenu.",
+    "link": "bilten.html",
+    "naslov_en": "Sign up for the monthly newsletter",
+    "opis_en": "At the bottom of every page and on the Monthly bulletin page you can enter your email address to receive a summary of the news once a month. You confirm the subscription by clicking the link in the email, and every newsletter has a one-click unsubscribe link."
+  },
+  {
     "datum": "2026-12-05",
     "naslov": "Ceo izveštaj sa konferencije AGORA 2026",
     "opis": "Vest o prvom mestu ORS virtuelnog asistenta na konferenciji AGORA 2026 u Sofiji sada donosi ceo izveštaj Ljiljane Stupar: radionice o veštačkoj inteligenciji, vakcinaciji, poverenju u lečenje, ishrani, mentalnom zdravlju i remisiji, sa fotografijama i pobedničkim posterom.",
