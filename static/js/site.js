@@ -1,4 +1,4 @@
-/* ORS — skripte sajta (bez spoljnih biblioteka) */
+/* ORS — skripte sajta (jedina spoljna biblioteka je Lenis za glatki skrol, self-hostovan u static/js/vendor/) */
 
 /* Sinonimi i skraćenice za pretragu (sve malim slovima, bez kvačica).
    Reč levo se traži i kao bilo koja reč desno. Dodajte nove po potrebi. */
@@ -1519,4 +1519,81 @@ var ORS_SACUVANO = 'sacuvano-ors';
     stavke.forEach(function (s) { if (s.isIntersecting) { otkrij(s.target); io.unobserve(s.target); } });
   }, { threshold: 0.15 });
   slike.forEach(function (img) { io.observe(img); });
+})();
+
+/* --- Smooth scroll (Lenis, self-hostovan u static/js/vendor/; CSP dozvoljava samo 'self').
+   Uključuje se samo na uređaju sa mišem ili tačpedom (hover + fine pointer) i bez „Smanji pokrete“ (html.mirno,
+   koja već prati i sistemsko prefers-reduced-motion i ručni izbor u panelu Prikaz). Na telefonu/tabletu nativni skrol.
+   Lenis glatko vodi samo točkić miša; tastatura (Space, PageDown, Home/End, strelice), fokus (Tab), skip link,
+   sticky zaglavlje i IntersectionObserver (text/image reveal) rade na pravom skrolu dokumenta kao i ranije.
+   Paneli koji se sami skroluju (prozori, meni, rezultati pretrage, kolačići) skroluju se nativno. --- */
+(function () {
+  var html = document.documentElement;
+  var mq = window.matchMedia ? window.matchMedia('(hover: hover) and (pointer: fine)') : null;
+  var skripta = document.querySelector('script[src*="static/js/site.js"]');
+  if (!mq || !skripta || !window.requestAnimationFrame || !('IntersectionObserver' in window)) return;
+  var putanja = skripta.src.replace(/site\.js.*$/, 'vendor/lenis-1.3.30.min.js');
+  var lenis = null, ucitava = false;
+  /* Ovde Lenis ne preuzima točkić: dijalozi, meni, panel Prikaz, pretraga, kolačići i sve sa data-lenis-prevent */
+  var NATIVNO = 'dialog, [data-lenis-prevent], .glavni-meni.otvoren, .pr-telo, .pp-rezultati, .kolacici, [role="dialog"], [role="listbox"]';
+  function treba() { return mq.matches && !html.classList.contains('mirno'); }
+  function zakljucan() { return html.classList.contains('bez-skrola') || !!document.querySelector('dialog[open]:modal'); }
+  function ukljuci() {
+    if (lenis || !treba()) return;
+    if (!window.Lenis) {
+      if (ucitava) return; ucitava = true;
+      var s = document.createElement('script'); s.src = putanja; s.async = true;
+      s.onload = function () { ucitava = false; ukljuci(); };
+      s.onerror = function () { ucitava = false; };
+      document.head.appendChild(s); return;
+    }
+    lenis = new window.Lenis({
+      autoRaf: true, lerp: 0.12, wheelMultiplier: 1,
+      respectReducedMotion: false, /* odluku donosi html.mirno (uz ručni izbor u panelu Prikaz) */
+      allowNestedScroll: true, stopInertiaOnNavigate: true,
+      prevent: function (el) { return el.matches && el.matches(NATIVNO); },
+      /* Bočni skrol (galerija, klizač, široke tabele, Shift + točkić) ostaje pregledaču */
+      virtualScroll: function (d) { var e = d.event; return !(e && (e.shiftKey || (e.type === 'wheel' && Math.abs(e.deltaX) > Math.abs(e.deltaY)))); }
+    });
+    if (zakljucan()) lenis.stop();
+  }
+  function iskljuci() { if (lenis) { lenis.destroy(); lenis = null; } }
+  function osvezi() {
+    if (!treba()) { iskljuci(); return; }
+    ukljuci();
+    if (lenis) { if (zakljucan()) lenis.stop(); else lenis.start(); }
+  }
+  /* Klase na <html>: mirno (Smanji pokrete) i bez-skrola (otvorena pretraga) */
+  var poslednje = '';
+  new MutationObserver(function () {
+    var k = (html.classList.contains('mirno') ? 'm' : '') + (html.classList.contains('bez-skrola') ? 'b' : '');
+    if (k !== poslednje) { poslednje = k; osvezi(); }
+  }).observe(html, { attributes: true, attributeFilter: ['class'] });
+  /* Modalni <dialog> (galerija, prijava greške, Prikaz…): stranica iza ne sme da klizi */
+  new MutationObserver(function (m) {
+    for (var i = 0; i < m.length; i++) if (m[i].target.tagName === 'DIALOG') { osvezi(); return; }
+  }).observe(document.body, { attributes: true, attributeFilter: ['open'], subtree: true });
+  if (mq.addEventListener) mq.addEventListener('change', osvezi);
+
+  /* Sidra (#) na istoj stranici: glatko do cilja (poštuje scroll-padding-top zbog zaglavlja), pa pravi hash
+     da bi :target, fokus i otvaranje harmonike (hashchange) radili kao i bez Lenisa.
+     Skip link i ciljevi u zatvorenim harmonikama idu nativno (odmah). */
+  document.addEventListener('click', function (e) {
+    if (!lenis || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href*="#"]');
+    if (!a || a.classList.contains('skip') || a.target || a.hasAttribute('download')) return;
+    if (a.origin !== location.origin || a.pathname !== location.pathname || a.search !== location.search) return;
+    var id = decodeURIComponent(a.hash.slice(1)); if (!id) return;
+    var cilj = document.getElementById(id);
+    if (!cilj || cilj.closest('details:not([open])') || !cilj.getClientRects().length) return;
+    e.preventDefault();
+    lenis.scrollTo(cilj, { onComplete: function () {
+      /* isti hash dvaput: prvo ga skloni, da bi pregledač opet pomerio početnu tačku za Tab na cilj */
+      if (location.hash === a.hash) history.replaceState(history.state, '', location.pathname + location.search);
+      location.hash = a.hash;
+      if (cilj.matches('a[href], button, input, select, textarea, summary, [tabindex]')) cilj.focus({ preventScroll: true });
+    } });
+  });
+
+  ukljuci();
 })();
