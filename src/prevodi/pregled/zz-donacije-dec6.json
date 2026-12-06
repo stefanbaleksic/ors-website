@@ -1,0 +1,280 @@
+{
+ "stranica": "donacije (drugi iznos, uplatnica) i Kako se troši novac, 6. 12. 2026",
+ "segmenti": [
+  {
+   "sr": "Izaberite ili upišite iznos. Primeri pokazuju na šta idu donacije, a ne tačnu cenu jedne usluge. Svaki iznos pomaže, i manji od ponuđenih. Kako udruženje troši novac i odakle ga dobija pročitajte na stranici <a href=\"⟦0⟧\">Kako se troši novac</a>.",
+   "en": "Choose or enter an amount. The examples show what donations go towards, not the exact cost of a single service. Every amount helps, including smaller ones. To learn how the association spends its money and where it comes from, see <a href=\"⟦0⟧\">How the money is spent</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "<input type=\"⟦0⟧\" name=\"⟦1⟧\" value=\"⟦2⟧\"><span class=\"⟦3⟧\">Drugi iznos</span><span class=\"⟦4⟧\">Upišite koliko želite da date. Svaki iznos pomaže.</span>",
+   "en": "<input type=\"⟦0⟧\" name=\"⟦1⟧\" value=\"⟦2⟧\"><span class=\"⟦3⟧\">Another amount</span><span class=\"⟦4⟧\">Enter how much you would like to give. Every amount helps.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Iznos u dinarima",
+   "en": "Amount in dinars",
+   "proveren": false
+  },
+  {
+   "sr": "Od ⟦0⟧ do ⟦1⟧ dinara. QR kod i uplatnica se menjaju dok kucate.",
+   "en": "From ⟦0⟧ to ⟦1⟧ dinars. The QR code and payment slip update as you type.",
+   "proveren": false
+  },
+  {
+   "sr": "Upišite iznos u dinarima, na primer ⟦0⟧ ili ⟦1⟧.",
+   "en": "Enter an amount in dinars, for example ⟦0⟧ or ⟦1⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje obolelih od reumatskih bolesti Srbije<br><span class=\"⟦0⟧\">Resavska ⟦1⟧, Beograd</span>",
+   "en": "Udruženje obolelih od reumatskih bolesti Srbije<br><span class=\"⟦0⟧\">Resavska ⟦1⟧, Beograd</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span data-notr data-uplata-iznos>⟦0⟧</span> RSD",
+   "en": "<span data-notr data-uplata-iznos>⟦0⟧</span> RSD",
+   "proveren": false
+  },
+  {
+   "sr": "Popunjena uplatnica za štampu",
+   "en": "Pre-filled payment slip to print",
+   "proveren": false
+  },
+  {
+   "sr": "Uplatnicu odštampajte ili sačuvajte kao PDF i ponesite u banku ili poštu. Ako tamo ne primaju odštampanu uplatnicu, prepišite podatke na njihov obrazac. Polje „uplatilac“ popunite sami.",
+   "en": "Print the payment slip or save it as a PDF and take it to a bank or post office. If they do not accept a printed slip, copy the details onto their form. Fill in the “payer” field yourself.",
+   "proveren": false
+  },
+  {
+   "sr": "Nalog za uplatu",
+   "en": "Payment order (nalog za uplatu)",
+   "proveren": false
+  },
+  {
+   "sr": "Odštampajte uplatnicu",
+   "en": "Print the payment slip",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Kako se troši novac</span><span class=\"⟦1⟧\">Odakle udruženje dobija novac i na šta ga troši.</span>",
+   "en": "<span class=\"⟦0⟧\">How the money is spent</span><span class=\"⟦1⟧\">Where the association’s money comes from and what it is spent on.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Izveštaji o radu</span><span class=\"⟦1⟧\">Šta je udruženje uradilo prethodnih godina.</span>",
+   "en": "<span class=\"⟦0⟧\">Activity reports</span><span class=\"⟦1⟧\">What the association has done in previous years.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "RSD",
+   "en": "RSD",
+   "proveren": false
+  },
+  {
+   "sr": "Sačuvajte QR kod",
+   "en": "Save the QR code",
+   "proveren": false
+  },
+  {
+   "sr": "uplatilac",
+   "en": "payer",
+   "proveren": false
+  },
+  {
+   "sr": "svrha uplate",
+   "en": "purpose of payment",
+   "proveren": false
+  },
+  {
+   "sr": "primalac",
+   "en": "recipient",
+   "proveren": false
+  },
+  {
+   "sr": "Resavska ⟦0⟧, Beograd",
+   "en": "Resavska ⟦0⟧, Beograd",
+   "proveren": false
+  },
+  {
+   "sr": "šifra plaćanja",
+   "en": "payment code",
+   "proveren": false
+  },
+  {
+   "sr": "valuta",
+   "en": "currency",
+   "proveren": false
+  },
+  {
+   "sr": "iznos",
+   "en": "amount",
+   "proveren": false
+  },
+  {
+   "sr": "račun primaoca",
+   "en": "recipient’s account",
+   "proveren": false
+  },
+  {
+   "sr": "broj modela",
+   "en": "model",
+   "proveren": false
+  },
+  {
+   "sr": "poziv na broj (odobrenje)",
+   "en": "reference number",
+   "proveren": false
+  },
+  {
+   "sr": "pečat i potpis uplatioca",
+   "en": "payer’s stamp and signature",
+   "proveren": false
+  },
+  {
+   "sr": "mesto i datum prijema",
+   "en": "place and date of receipt",
+   "proveren": false
+  },
+  {
+   "sr": "datum valute",
+   "en": "value date",
+   "proveren": false
+  },
+  {
+   "sr": "npr. ⟦0⟧",
+   "en": "e.g. ⟦0⟧",
+   "proveren": false
+  },
+  {
+   "sr": "Kako se troši novac",
+   "en": "How the money is spent",
+   "proveren": false
+  },
+  {
+   "sr": "ORS je neprofitno udruženje koje radi zahvaljujući članarinama, donacijama i volonterima. Ovde pokazujemo odakle novac dolazi i na šta odlazi.",
+   "en": "ORS is a non-profit association that relies on membership fees, donations and volunteers. Here we show where the money comes from and where it goes.",
+   "proveren": false
+  },
+  {
+   "sr": "Odakle dolazi novac",
+   "en": "Where the money comes from",
+   "proveren": false
+  },
+  {
+   "sr": "Godišnja članarina je ⟦0⟧ dinara.",
+   "en": "The annual membership fee is ⟦0⟧ dinars.",
+   "proveren": false
+  },
+  {
+   "sr": "Uplate preko IPS QR koda, uplatnice ili na događajima.",
+   "en": "Payments by IPS QR code, payment slip or at events.",
+   "proveren": false
+  },
+  {
+   "sr": "Uz punu nezavisnost udruženja u izboru tema i sadržaja.",
+   "en": "With the association keeping full independence over topics and content.",
+   "proveren": false
+  },
+  {
+   "sr": "Novac namenjen određenom projektu, koji se troši samo za tu namenu.",
+   "en": "Money earmarked for a specific project and spent only for that purpose.",
+   "proveren": false
+  },
+  {
+   "sr": "Brojke se pripremaju",
+   "en": "Figures are being prepared",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje će ovde objaviti udeo svakog izvora čim usvoji finansijski izveštaj za prethodnu godinu.",
+   "en": "The association will publish the share of each source here as soon as it adopts the financial report for the previous year.",
+   "proveren": false
+  },
+  {
+   "sr": "Na šta se troši",
+   "en": "What it is spent on",
+   "proveren": false
+  },
+  {
+   "sr": "Da pacijenti u više gradova imaju kome da se obrate telefonom i na dežurstvima.",
+   "en": "So that patients in several cities have someone to turn to by phone and during drop-in hours.",
+   "proveren": false
+  },
+  {
+   "sr": "Telefon, knjigovodstvo, bankarske provizije i drugi troškovi bez kojih udruženje ne može da radi.",
+   "en": "Phone, bookkeeping, bank fees and other costs the association cannot run without.",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje će ovde objaviti koliki deo novca je otišao na svaku namenu čim usvoji finansijski izveštaj za prethodnu godinu.",
+   "en": "The association will publish here how much of the money went to each purpose as soon as it adopts the financial report for the previous year.",
+   "proveren": false
+  },
+  {
+   "sr": "Kako to možete da proverite",
+   "en": "How you can check",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje svake godine predaje finansijski izveštaj <a href=\"⟦0⟧\" rel=\"⟦1⟧\">Agenciji za privredne registre (APR)</a>, gde je javno dostupan. Šta smo uradili tokom godine pročitajte u <a href=\"⟦2⟧\">izveštajima o radu</a>.",
+   "en": "Every year the association submits a financial report to the <a href=\"⟦0⟧\" rel=\"⟦1⟧\">Serbian Business Registers Agency (APR)</a>, where it is publicly available. To see what we did during the year, read our <a href=\"⟦2⟧\">activity reports</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "Za pitanja o finansijama, donacije kompanija i potvrdu o donaciji pišite nam na <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "en": "For questions about finances, company donations or a donation receipt, write to us at <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Podržite ORS</span><span class=\"⟦1⟧\">Donacija IPS QR kodom ili uplatnicom, volontiranje i partnerstvo.</span>",
+   "en": "<span class=\"⟦0⟧\">Support ORS</span><span class=\"⟦1⟧\">Donate by IPS QR code or payment slip, volunteer or partner with us.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Članstvo</span><span class=\"⟦1⟧\">Pogodnosti za članove i prijava.</span>",
+   "en": "<span class=\"⟦0⟧\">Membership</span><span class=\"⟦1⟧\">Member benefits and how to join.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Podržite nas",
+   "en": "Support us",
+   "proveren": false
+  },
+  {
+   "sr": "Izaberite ili upišite iznos i platite IPS QR kodom ili uplatnicom.",
+   "en": "Choose or enter an amount and pay by IPS QR code or payment slip.",
+   "proveren": false
+  },
+  {
+   "sr": "Članarine",
+   "en": "Membership fees",
+   "proveren": false
+  },
+  {
+   "sr": "Donacije građana",
+   "en": "Donations from individuals",
+   "proveren": false
+  },
+  {
+   "sr": "Donacije kompanija i fondacija",
+   "en": "Donations from companies and foundations",
+   "proveren": false
+  },
+  {
+   "sr": "Rad udruženja",
+   "en": "Running the association",
+   "proveren": false
+  },
+  {
+   "sr": "Donirajte",
+   "en": "Donate",
+   "proveren": false
+  },
+  {
+   "sr": "Odakle Udruženje obolelih od reumatskih bolesti Srbije dobija novac i na šta ga troši: članarine, donacije, helperi, brošure, radionice i glas pacijenata.",
+   "en": "Where the Association of People with Rheumatic Diseases of Serbia gets its money and what it spends it on: membership fees, donations, helpers, brochures, workshops and the patient voice.",
+   "proveren": false
+  }
+ ]
+}
