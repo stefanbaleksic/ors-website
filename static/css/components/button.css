@@ -59,7 +59,7 @@ html[data-tema="tamna"] .dugme-belo{ background: var(--fg-color-white); color: v
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 1a2 2 0 0 0-2 2v1h1.5V3a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 .5.5v1H13V3a2 2 0 0 0-2-2H5ZM1.75 5A1.75 1.75 0 0 0 0 6.75v4.5C0 12.216.784 13 1.75 13H3v1.25c0 .414.336.75.75.75h8.5a.75.75 0 0 0 .75-.75V13h1.25A1.75 1.75 0 0 0 16 11.25v-4.5A1.75 1.75 0 0 0 14.25 5H1.75ZM4.5 10.5h7v3h-7v-3Z'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 1a2 2 0 0 0-2 2v1h1.5V3a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 .5.5v1H13V3a2 2 0 0 0-2-2H5ZM1.75 5A1.75 1.75 0 0 0 0 6.75v4.5C0 12.216.784 13 1.75 13H3v1.25c0 .414.336.75.75.75h8.5a.75.75 0 0 0 .75-.75V13h1.25A1.75 1.75 0 0 0 16 11.25v-4.5A1.75 1.75 0 0 0 14.25 5H1.75ZM4.5 10.5h7v3h-7v-3Z'/%3E%3C/svg%3E") center / contain no-repeat; }
 
-.stampa-dugme{ margin-top: var(--space-4); margin-left: 8px; }
+.stampa-dugme, [data-sacuvaj-offline]{ margin-top: var(--space-4); margin-left: 8px; }
 
 /* ---------- 4. Dugmad (Primer Button) ---------- */
 .dugme, button.dugme, a.dugme{

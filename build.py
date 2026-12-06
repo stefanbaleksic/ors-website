@@ -36,6 +36,10 @@ STATIC = os.path.join(KOREN, "static")
 
 # Adresa na kojoj će sajt biti objavljen (za kanonske linkove i sitemap).
 SAJT_URL = "https://www.ors.rs"
+# Indeksiranje u pretraživačima (Google, Bing…). Dok sajt nije na adresi SAJT_URL (sada je na probnoj adresi
+# workers.dev), mora ostati False: svaka stranica dobija <meta name="robots" content="noindex"> i zaglavlje
+# X-Robots-Tag, pa Google ne pamti probnu adresu. Kad sajt pređe na ors.rs, promenite na True (vidi SEO.md).
+INDEKSIRANJE = False
 # Javna adresa novog sajta: linkovi i slike u biltenu (mejl članovima) moraju biti pune adrese.
 # Kad sajt pređe na ors.rs, promenite na "https://www.ors.rs/".
 BILTEN_ADRESA = "https://ors-sajt.stefan-b-aleksi.workers.dev/"
@@ -443,6 +447,8 @@ def citaj_dugme(ime_fajla, pismo, root):
     return CITAJ_DUGME + stampa_dugme(ime_fajla)
 
 
+# Stranice koje postoje za posetioce, ali ne treba da budu u Google-u (prazna stranica pretrage, rezultati se prave u pregledaču)
+BEZ_INDEKSA = ("pretraga.html",)
 LD_STRANE = {}   # ime stranice -> dodatni schema.org objekti (popunjavaju ih graditelji stranica)
 
 
@@ -458,9 +464,23 @@ def dogadjaji_ld(dogadjaji):
         c = d.get("ics")
         if not c or not c.get("dani") or not c.get("od"):
             continue
+        # Google traži startDate i kod događaja koji se ponavljaju: sledeći termin od dana pravljenja sajta (sajt se pravi svake noći)
+        from zoneinfo import ZoneInfo
+        from datetime import datetime
+        danas = date.today()
+        brojevi = [list(dani).index(x) for x in c["dani"].split(",") if x in dani]
+        sledeci = min(date.fromordinal(danas.toordinal() + (b - danas.weekday()) % 7) for b in brojevi)
+        tz = ZoneInfo("Europe/Belgrade")
+        pocetak = datetime(sledeci.year, sledeci.month, sledeci.day, int(c["od"][:2]), int(c["od"][2:]), tzinfo=tz)
+        do = c.get("do") or c["od"]
+        kraj = datetime(sledeci.year, sledeci.month, sledeci.day, int(do[:2]), int(do[2:]), tzinfo=tz)
         out.append({"@type": "Event", "name": c["naslov"], "description": _bez_html(d.get("opis", "")),
+                    "startDate": pocetak.isoformat(), "endDate": kraj.isoformat(), "url": SAJT_URL + "/dogadjaji.html",
+                    "image": SAJT_URL + "/static/img/og-lat.jpg",
                     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
-                    "location": {"@type": "Place", "name": c.get("mesto", ""), "address": c.get("mesto", "")},
+                    "location": {"@type": "Place", "name": c.get("mesto", "").split(",")[0], "address": {"@type": "PostalAddress",
+                                 "streetAddress": "Resavska 69", "postalCode": "11000", "addressLocality": "Beograd", "addressCountry": "RS"}
+                                 if "Resavska 69" in c.get("mesto", "") else c.get("mesto", "")},
                     "organizer": {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/"},
                     "eventSchedule": {"@type": "Schedule", "repeatFrequency": "P1W", "scheduleTimezone": "Europe/Belgrade",
                                       "byDay": ["https://schema.org/" + dani[x] for x in c["dani"].split(",") if x in dani],
@@ -468,22 +488,52 @@ def dogadjaji_ld(dogadjaji):
     return out
 
 
-def strukturirani_podaci(meta, ime, pismo):
+# Vrsta stranice za schema.org (WebPage podtip) tamo gde je jasna
+LD_VRSTA = {"o-nama.html": "AboutPage", "kontakt.html": "ContactPage", "galerija.html": "CollectionPage", "arhiva.html": "CollectionPage",
+            "vesti.html": "CollectionPage", "materijali.html": "CollectionPage", "pretraga.html": "SearchResultsPage"}
+# Medicinske stranice (brošure, bolesti, lekovi, dijagnoza): MedicalWebPage za korisnike-pacijente
+MED_LD_STRANE = ("bolest-", "lek-", "vodic-", "dijagnoza-")
+
+
+def faq_iz_tela(telo):
+    """Pitanja i odgovori iz harmonika (<details><summary>Pitanje?</summary>odgovor</details>) za FAQPage."""
+    out = []
+    for q, a in re.findall(r'<details\b(?![^>]*class="(?:jezik|arhiva-godina)[^"]*")[^>]*>\s*<summary[^>]*>((?:(?!</summary>).)*?\?)\s*</summary>(.*?)</details>', telo, re.S):
+        q, a = _bez_html(q), _bez_html(a)
+        if q and len(a) >= 20:
+            out.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a[:1500]}})
+    return out
+
+
+def strukturirani_podaci(meta, ime, pismo, telo=""):
     """JSON-LD za Google. Na srpskoj latinici (glavna verzija): stranica, putanja i, gde postoji, bolest, lek, pitanja ili događaji."""
-    if pismo != "lat" or meta.get("noindex") or meta.get("greska") or ime == "404.html":
+    if pismo != "lat" or meta.get("noindex") or meta.get("greska") or ime == "404.html" or ime in BEZ_INDEKSA:
         return ""
-    izdavac = {"@type": "NGO", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/"}
+    izdavac = {"@type": "NGO", "@id": SAJT_URL + "/#ors", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/"}
     url = "%s/%s" % (SAJT_URL, "" if ime == "index.html" else ime)
     objekti = []
-    if meta.get("mrvice") is not None and ime != "index.html":
-        stavke = [("Početna", SAJT_URL + "/")] + [(n, "%s/%s" % (SAJT_URL, h)) for n, h in meta.get("mrvice", [])] + [(_bez_html(meta["naslov"]), url)]
+    if ime != "index.html" and meta.get("tip") != "pocetna":
+        stavke = [("Početna", SAJT_URL + "/")] + [(_bez_html(n), "%s/%s" % (SAJT_URL, h)) for n, h in meta.get("mrvice") or []] + [(_bez_html(meta["naslov"]), url)]
         objekti.append({"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(stavke)]})
-    for o in LD_STRANE.get(ime, []):
-        o = dict(o)
-        if o["@type"] == "MedicalWebPage":
-            o.update({"url": url, "name": _bez_html(meta.get("seo_naslov") or meta["naslov"]), "description": _bez_html(meta.get("opis", "")),
-                      "inLanguage": "sr-Latn", "publisher": izdavac})
+    dodatni = [dict(o) for o in LD_STRANE.get(ime, [])]
+    if ime.startswith(MED_LD_STRANE) and not any(o["@type"] == "MedicalWebPage" for o in dodatni):
+        dodatni.append({"@type": "MedicalWebPage", "audience": {"@type": "Patient"}})
+    if not any(o["@type"] in ("MedicalWebPage", "NewsArticle", "FAQPage") for o in dodatni) and ime != "index.html":
+        dodatni.append({"@type": LD_VRSTA.get(ime, "WebPage")})
+    if not any(o["@type"] == "FAQPage" for o in dodatni):
+        pitanja = faq_iz_tela(telo)
+        if len(pitanja) >= 2:
+            dodatni.append({"@type": "FAQPage", "mainEntity": pitanja})
+    for o in dodatni:
+        if o["@type"] in ("MedicalWebPage", "WebPage", "FAQPage") or o["@type"] in LD_VRSTA.values():
+            o.update({"url": url, "name": _bez_html(meta.get("seo_naslov") or meta["naslov"]), "inLanguage": "sr-Latn", "publisher": izdavac})
+            if _bez_html(meta.get("opis", "")):
+                o["description"] = _bez_html(meta.get("opis", ""))
+            if meta.get("datum"):
+                o.setdefault("dateModified", meta["datum"])
+            if o["@type"] in ("AboutPage", "ContactPage"):
+                o["about"] = {"@id": SAJT_URL + "/#ors"}
         objekti.append(o)
     if not objekti:
         return ""
@@ -667,7 +717,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{('<base href="/' + PREFIKS[pismo] + '">' + chr(10) + '<meta name="robots" content="noindex">' + chr(10)) if ime_fajla == "404.html" or meta.get("greska") else ""}{('<meta name="robots" content="noindex">' + chr(10)) if meta.get("noindex") else ""}<title>{pun_naslov}</title>
+{('<base href="/' + PREFIKS[pismo] + '">' + chr(10) + '<meta name="robots" content="noindex">' + chr(10)) if ime_fajla == "404.html" or meta.get("greska") else ""}{('<meta name="robots" content="noindex">' + chr(10)) if (meta.get("noindex") or not INDEKSIRANJE or ime_fajla in BEZ_INDEKSA) and not (ime_fajla == "404.html" or meta.get("greska")) else ""}<title>{pun_naslov}</title>
 <meta name="description" content="{html.escape(opis)}">
 <meta property="og:title" content="{naslov if ime_fajla != "index.html" else html.escape(pun_naslov)}">
 <meta property="og:description" content="{html.escape(opis)}">
@@ -694,7 +744,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <link rel="alternate" type="application/rss+xml" title="ORS vesti" href="rss.xml">
 <style>html{{visibility:hidden;background:#fff;animation:ors-prikazi 0s 3s forwards}}html[data-tema=tamna]{{background:#0d1117}}@keyframes ors-prikazi{{to{{visibility:visible}}}}</style>
 <link rel="stylesheet" href="{root}static/css/style.css?v={VERZIJA['css']}">
-{json_ld() if meta.get("tip") == "pocetna" else ""}{strukturirani_podaci(meta, ime_fajla, pismo)}</head>
+{json_ld() if meta.get("tip") == "pocetna" or ime_fajla in ("o-nama.html", "kontakt.html") else ""}{strukturirani_podaci(meta, ime_fajla, pismo, telo)}</head>
 <body>
 <svg class="vid-filteri" aria-hidden="true" focusable="false" width="0" height="0"><filter id="vid-crveno-zelena"><feColorMatrix type="matrix" values="1 0 0 0 0 0.1628 0.725 0.1122 0 0 0.4547 -0.6454 1.1907 0 0 0 0 0 1 0"/></filter><filter id="vid-plavo-zuta"><feColorMatrix type="matrix" values="0.7412 -0.4072 0.666 0 0 0.0751 0.5852 0.3397 0 0 0 0 1 0 0 0 0 0 1 0"/></filter></svg>
 <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
@@ -897,6 +947,15 @@ def raster_za(put):
     return put
 
 
+def _dovoljno_velika(pun, w_min=600, h_min=315):
+    try:
+        from PIL import Image
+        with Image.open(pun) as im:
+            return im.width >= w_min and im.height >= h_min
+    except Exception:
+        return False
+
+
 def og_slika_za(id_vesti, put):
     """Adresa naslovne fotografije za deljenje (1200×630) ako je izvorna slika dovoljno velika; inače None (ostaje opšta slika)."""
     put = raster_za(_cms_put(put))
@@ -905,9 +964,176 @@ def og_slika_za(id_vesti, put):
     for p in (_bez_sudara(os.path.splitext(put)[0] + ".webp"), _bez_sudara(put)):
         pun = os.path.join(STATIC, "ors-slike", unquote(p))
         if os.path.exists(pun):
+            if not _dovoljno_velika(pun):   # premala slika: ostaje opšta slika (inače bi og:image vodio na nepostojeći fajl)
+                return None
             OG_SLIKE["vest-%s.jpg" % id_vesti] = pun
             return "static/og/vest-%s.jpg" % id_vesti
     return None
+
+
+def og_iz_tela(ime, telo):
+    """Slika za deljenje (1200×630) za stranice bez naslovne fotografije: prva veća slika iz teksta.
+    Položena slika se seče na 1200×630, a uspravna (npr. naslovna strana brošure) stavlja se na svetloroze podlogu."""
+    if ime.startswith("tema-") or ime in ("arhiva.html", "vesti.html", "materijali.html", "dogadjaji.html", "listici.html"):
+        return None   # liste vesti i materijala: prva slika pripada nekoj vesti, ne stranici
+    uspravna_ok = ime.startswith(("vodic-", "aplikacija-", "mobilna-aplikacija"))
+    try:
+        from PIL import Image
+    except ImportError:
+        return None
+    for put in re.findall(r'<img\b[^>]*?\ssrc="(?:\{\{ROOT\}\})?(static/(?:img|ors-slike)/[^"?]+\.(?:jpe?g|png|webp))', telo):
+        if re.search(r"/(zastave|ikone|ips|partneri|logo|ilustracije)/|avatar|-640\.|-720\.", put) or ("/brosure/" in put and not uspravna_ok):
+            continue
+        pun = os.path.join(KOREN, unquote(put))
+        if not os.path.exists(pun):
+            continue
+        try:
+            with Image.open(pun) as im:
+                w, h = im.size
+        except Exception:
+            continue
+        if w >= 900 and w / h >= 1.3:
+            OG_SLIKE["str-%s.jpg" % ime[:-5]] = pun
+        elif uspravna_ok and h >= 400 and w / h < 1:
+            OG_SLIKE["str-%s.jpg" % ime[:-5]] = (pun, "omot")
+        else:
+            continue
+        return "static/og/str-%s.jpg" % ime[:-5]
+    return None
+
+
+# ---------------------------------------------------------------- SEO dorada (posle prevoda i preslovljavanja)
+OPIS_MAKS = 160     # Google u rezultatima prikazuje oko 155–160 znakova opisa
+NASLOV_MAKS = 70    # duži naslov gubi dodatak „ | ORS“, da se u rezultatu vidi ceo naslov teksta
+
+
+def _skrati(t, n=OPIS_MAKS):
+    t = re.sub(r"\s+", " ", t).strip()
+    if len(t) <= n:
+        return t
+    t = t[:n - 1]
+    t = t[:t.rfind(" ")] if " " in t[n // 2:] else t
+    return t.rstrip(" ,;:–—-") + "…"
+
+
+# Kratki opisi tema i galerija (npr. „Fotografije: Kongres EULAR 2024.“) dobijaju rečenicu o tome šta je na stranici
+DOPUNA_OPISA = {
+    "tema-": {"lat": "Vesti, izveštaji i tekstovi Udruženja obolelih od reumatskih bolesti Srbije na ovu temu.",
+              "en": "News, reports and articles on this topic from the Association of People with Rheumatic Diseases of Serbia."},
+    "galerija-": {"lat": "Galerija Udruženja obolelih od reumatskih bolesti Srbije (ORS): ljudi, skupovi i susreti.",
+                  "en": "Gallery of the Association of People with Rheumatic Diseases of Serbia (ORS): people, meetings and gatherings."},
+}
+
+
+def seo_dorada(s, ime="", pismo="lat"):
+    """Opis (description, og:description) između ~70 i 160 znakova; predug naslov bez „ | ORS“."""
+    dopuna = next((v for k, v in DOPUNA_OPISA.items() if ime.startswith(k)), None)
+    def opis(m):
+        t = re.sub(r"\s+", " ", html.unescape(m.group(2))).strip()
+        if dopuna and len(t) < 90:
+            d = dopuna["en" if pismo == "en" else "lat"]
+            t = (t if t[-1:] in ".!?…" else t + ".") + " " + (u_cirilicu(d) if pismo == "cir" else d)
+        return m.group(1) + html.escape(_skrati(t), quote=True) + '"'
+    s = re.sub(r'(<meta (?:name="description"|property="og:description") content=")([^"]*)"', opis, s)
+    def naslov(m):
+        t = html.unescape(m.group(1))
+        for kraj in (" | ORS", " | ОРС"):
+            if t.endswith(kraj) and len(t) > NASLOV_MAKS:
+                return "<title>%s</title>" % html.escape(t[:-len(kraj)], quote=False)
+        return m.group(0)
+    return re.sub(r"<title>(.*?)</title>", naslov, s, count=1)
+
+
+DODATAK_TEMA = {"lat": "tekstovi", "cir": "текстови", "en": "articles"}
+
+
+def razlikuj_naslove(naslovi_jezik):
+    """Dve stranice sa istim naslovom (npr. stranica „Psihološki kutak“ i tema „Psihološki kutak“, ili brošura i stara
+    vest o njoj) dobijaju razliku u <title>: tema dodaje „tekstovi“, stara vest godinu objave."""
+    godine = {"vest-%d.html" % a["id"]: a["datum"][:4] for a in ARHIVA}
+    n = 0
+    for pismo, mapa in naslovi_jezik.items():
+        for naslov, imena in mapa.items():
+            if len(imena) < 2:
+                continue
+            for ime in imena:
+                if ime.startswith("tema-"):
+                    dodatak = ": " + DODATAK_TEMA[pismo]
+                elif ime in godine:
+                    dodatak = " (%s)" % godine[ime]
+                else:
+                    continue
+                put = os.path.join(DIST, PREFIKS[pismo], ime)
+                with open(put, encoding="utf-8") as f:
+                    s = f.read()
+                kraj = next((k for k in (" | ORS", " | ОРС") if naslov.endswith(k)), "")
+                osnova = naslov[:-len(kraj)] if kraj else naslov
+                s = s.replace("<title>%s</title>" % naslov, "<title>%s%s%s</title>" % (osnova, dodatak, kraj), 1)
+                s = re.sub(r'(<meta property="og:title" content=")([^"]*)"', lambda m: m.group(1) + m.group(2) + html.escape(dodatak) + '"', s, count=1)
+                with open(put, "w", encoding="utf-8") as f:
+                    f.write(s)
+                n += 1
+    return n
+
+
+def razlikuj_opise(opisi_jezik):
+    """Isti opis na više stranica (npr. ista pozivnica objavljena više godina): opis počinje naslovom stranice."""
+    for pismo, mapa in opisi_jezik.items():
+        for opis, imena in mapa.items():
+            if len(imena) < 2 or not opis:
+                continue
+            for ime in imena:
+                put = os.path.join(DIST, PREFIKS[pismo], ime)
+                with open(put, encoding="utf-8") as f:
+                    s = f.read()
+                naslov = re.sub(r" \| (ORS|ОРС)$", "", html.unescape(re.search(r"<title>(.*?)</title>", s).group(1)))
+                if naslov[:40] in html.unescape(opis):
+                    continue
+                nov = html.escape(_skrati(naslov.rstrip(".") + ". " + html.unescape(opis)), quote=True)
+                s = s.replace('<meta name="description" content="%s"' % opis, '<meta name="description" content="%s"' % nov, 1)
+                s = s.replace('<meta property="og:description" content="%s"' % opis, '<meta property="og:description" content="%s"' % nov, 1)
+                with open(put, "w", encoding="utf-8") as f:
+                    f.write(s)
+
+
+def git_izmene():
+    """Datum poslednje izmene svakog izvornog fajla iz istorije repozitorijuma (za <lastmod> u sitemap-u)."""
+    import subprocess
+    try:
+        izlaz = subprocess.run(["git", "log", "--format=@@%cs", "--name-only", "--", "src"], cwd=KOREN,
+                               capture_output=True, text=True, timeout=120).stdout
+    except Exception:
+        return {}
+    izmene, datum = {}, None
+    for red in izlaz.splitlines():
+        if red.startswith("@@"):
+            datum = red[2:]
+        elif red.strip() and datum:
+            izmene.setdefault(red.strip(), datum)
+    return izmene
+
+
+def poslednja_izmena(ime, meta, izmene):
+    """Stvarni datum poslednje izmene stranice: datum vesti ili poslednja izmena njenog izvora. Bez pouzdanog
+    podatka vraća None (bolje bez <lastmod> nego današnji datum na svakoj stranici posle svake objave)."""
+    if ime.startswith("vest-"):
+        return (meta.get("datum") or "")[:10] or None
+    kor = ime[:-5]
+    izvori = ["src/stranice/" + ime, "src/podaci/stranice/%s.json" % kor]
+    if ime.startswith("bolest-"):
+        izvori.append("src/podaci/bolesti.json")
+    elif ime.startswith("lek-") or ime == "lekovi.html":
+        izvori.append("src/podaci/lekovi.json")
+    elif ime.startswith("galerija"):
+        izvori.append("src/podaci/galerija.json")
+    elif ime in ("dogadjaji.html",):
+        izvori.append("src/podaci/dogadjaji.json")
+    elif ime in ("recnik.html",):
+        izvori.append("src/podaci/recnik.json")
+    datumi = [izmene[x] for x in izvori if x in izmene]
+    if meta.get("datum"):
+        datumi.append(meta["datum"][:10])
+    return max(datumi) if datumi else None
 
 
 def napravi_og_slike():
@@ -919,10 +1145,17 @@ def napravi_og_slike():
     os.makedirs(os.path.join(DIST, "static", "og"), exist_ok=True)
     for ime, izvor in OG_SLIKE.items():
         try:
-            im = ImageOps.exif_transpose(Image.open(izvor)).convert("RGB")
-            if im.width < 600 or im.height < 315:
+            omot = isinstance(izvor, tuple)
+            im = ImageOps.exif_transpose(Image.open(izvor[0] if omot else izvor)).convert("RGB")
+            if omot:   # uspravna naslovna strana brošure na svetloroze podlozi (boja --color-pink-0)
+                im.thumbnail((1200, 560), Image.LANCZOS)
+                podloga = Image.new("RGB", (1200, 630), "#FBEAF4")
+                podloga.paste(im, ((1200 - im.width) // 2, (630 - im.height) // 2))
+                im = podloga
+            elif im.width < 600 or im.height < 315:
                 continue
-            im = ImageOps.fit(im, (1200, 630), Image.LANCZOS, centering=(0.5, 0.35))
+            else:
+                im = ImageOps.fit(im, (1200, 630), Image.LANCZOS, centering=(0.5, 0.35))
             im.save(os.path.join(DIST, "static", "og", ime), "JPEG", quality=80, optimize=True, progressive=True)
             n += 1
         except Exception:
@@ -2993,11 +3226,13 @@ def bezbednost_headers():
     kes = ("\n/static/css/*\n" + godina + "/static/js/*\n" + godina + "/static/fonts/*\n" + godina +
            "/sw.js\n  Cache-Control: no-cache\n/static/img/*\n" + nedelja + "/static/ors-slike/*\n" + mesec +
            "/static/kalendar/*\n  Cache-Control: public, max-age=86400\n  Content-Type: text/calendar; charset=utf-8\n")
+    if not INDEKSIRANJE:   # probna adresa: pretraživači ne pamte nijedan fajl (i PDF-ove), vidi INDEKSIRANJE
+        z = z + [("X-Robots-Tag", "noindex")]
     return "/*\n" + "".join("  %s: %s\n" % kv for kv in z) + kes
 
 
 def bezbednost_htaccess():
-    z = ZAGLAVLJA + [("Content-Security-Policy", csp())]
+    z = ZAGLAVLJA + [("Content-Security-Policy", csp())] + ([] if INDEKSIRANJE else [("X-Robots-Tag", "noindex")])
     return "\n<IfModule mod_headers.c>\n" + "".join('  Header always set %s "%s"\n' % (k, v.replace('"', '\\"')) for k, v in z) + "</IfModule>\n"
 
 def preusmerenja():
@@ -3559,8 +3794,14 @@ def napravi():
     en_potpune = set()
     indeks_pretrage = {"lat": [], "cir": [], "en": []}
     tekst_pretrage = {"lat": {}, "cir": {}, "en": {}}
+    naslovi_jezik = {"lat": {}, "cir": {}, "en": {}}   # naslov -> stranice (za razlikovanje istih naslova)
+    opisi_jezik = {"lat": {}, "cir": {}, "en": {}}     # opis -> stranice (isto za opise)
     for ime, meta, telo in strane:
         fali = False
+        if not meta.get("og_slika") and not meta.get("noindex") and not meta.get("greska") and ime != "index.html":
+            og = og_iz_tela(ime, telo)
+            if og:
+                meta["og_slika"] = og
         for pismo in (("lat",) if meta.get("noindex") else ("en", "lat", "cir")):
             root = "" if pismo == "lat" else "../"
             s = stranica_html(meta, telo, ime, pismo).replace("{{ROOT}}", root)
@@ -3571,7 +3812,8 @@ def napravi():
                 s, fali = en.stranica(s, ime)
                 if fali:
                     nepotpune += 1
-                    s = s.replace('<meta name="viewport"', '<meta name="robots" content="noindex">\n<meta name="viewport"', 1)
+                    if 'name="robots"' not in s:
+                        s = s.replace('<meta name="viewport"', '<meta name="robots" content="noindex">\n<meta name="viewport"', 1)
                     s = s.replace('<main id="sadrzaj">', '<main id="sadrzaj">\n<div class="prevod-napomena" data-notr><div class="wrap">This page is not fully translated yet. Untranslated parts are shown in Serbian.</div></div>', 1)
             if pismo == "en" and not fali:
                 en_potpune.add(ime)
@@ -3582,6 +3824,13 @@ def napravi():
             s = lokalni_storage(s, root, pismo)
             if meta.get("noindex"):  # samo latinica: izbor pisma/jezika vodi na početnu tog pisma
                 s = s.replace('href="cir/%s"' % ime, 'href="cir/"').replace('href="en/%s"' % ime, 'href="en/"')
+                s = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', "", s)   # nema drugih verzija
+            s = seo_dorada(s, ime, pismo)
+            if ime != "404.html" and not meta.get("noindex") and not meta.get("greska") and not (pismo == "en" and fali):
+                m_ = re.search(r"<title>(.*?)</title>", s)
+                naslovi_jezik[pismo].setdefault(m_.group(1), []).append(ime)
+                m_ = re.search(r'<meta name="description" content="([^"]*)"', s)
+                opisi_jezik[pismo].setdefault(m_.group(1) if m_ else "", []).append(ime)
             if ime not in ("404.html", "pretraga.html") and not meta.get("noindex") and not meta.get("greska") and not (pismo == "en" and fali):
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
@@ -3590,19 +3839,23 @@ def napravi():
             cilj = os.path.join(DIST, PREFIKS[pismo], ime)
             with open(cilj, "w", encoding="utf-8") as f:
                 f.write(s)
+    razlikuj_naslove(naslovi_jezik)
+    razlikuj_opise(opisi_jezik)
     # sitemap i robots
     danas = date.today().isoformat()
+    izmene = git_izmene()
     def adresa(p, i):
         return "%s/%s%s" % (SAJT_URL, p, "" if i == "index.html" else i)
     urls = ""
     for i, m, _ in strane:
-        if i == "404.html" or m.get("noindex") or m.get("greska"):
+        if i == "404.html" or i in BEZ_INDEKSA or m.get("noindex") or m.get("greska"):
             continue
         verzije = [("sr-Latn", ""), ("sr-Cyrl", "cir/")] + ([("en", "en/")] if i in en_potpune else [])
         alt = "".join('<xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (h, adresa(p, i)) for h, p in verzije)
         alt += '<xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % adresa("", i)
+        izmena = poslednja_izmena(i, m, izmene)
         for _, p in verzije:
-            urls += "<url><loc>%s</loc><lastmod>%s</lastmod>%s</url>" % (adresa(p, i), m.get("datum") or danas, alt)
+            urls += "<url><loc>%s</loc>%s%s</url>" % (adresa(p, i), ("<lastmod>%s</lastmod>" % izmena) if izmena else "", alt)
     with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
                 'xmlns:xhtml="http://www.w3.org/1999/xhtml">%s</urlset>' % urls)
@@ -3646,6 +3899,7 @@ def napravi():
         # Botovi koji kopiraju sadržaj za trening AI modela su isključeni; pretraga i običan pristup su dozvoljeni.
         ai = ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Bytespider", "PerplexityBot", "Applebot-Extended", "Meta-ExternalAgent", "cohere-ai", "Omgilibot", "Diffbot"]
         f.write("".join("User-agent: %s\nDisallow: /\n\n" % b for b in ai))
+        # Dok je INDEKSIRANJE isključeno, botovi smeju da čitaju stranice (da bi videli noindex), ali ih ne pamte.
         f.write("User-agent: *\nAllow: /\nDisallow: /bilten/\nSitemap: %s/sitemap.xml\n" % SAJT_URL)
     os.makedirs(os.path.join(DIST, ".well-known"), exist_ok=True)
     istek = (date.today() + timedelta(days=365)).strftime("%Y-%m-%dT00:00:00.000Z")
