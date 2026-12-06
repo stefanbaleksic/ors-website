@@ -33,7 +33,8 @@
   /** HTML iz CMS-a: bez skripti i događaja (on…), {{ROOT}} i /static/ kao na sajtu, linkovi u novom prozoru. */
   function ocisti(h) {
     var t = document.createElement('template')
-    t.innerHTML = String(h || '').replace(/\{\{ROOT\}\}/g, '')
+    // mesta za upis iz šablona („[upišite …]“) su istaknuta, da se ne previde
+    t.innerHTML = String(h || '').replace(/\{\{ROOT\}\}/g, '').replace(/\[upišite[^\]<]*\]/gi, '<mark class="cms-pregled-upisi">$&</mark>')
     t.content.querySelectorAll('script, iframe:not([src*="youtube"]), object, embed, form').forEach(function (el) { el.remove() })
     t.content.querySelectorAll('*').forEach(function (el) {
       Array.prototype.slice.call(el.attributes).forEach(function (a) {

@@ -9,4 +9,7 @@
 .cms-pregled-slika-ceka{ min-height: 120px; background: var(--bg-color-muted); border: 1px dashed var(--border-color-default); }
 
 /* traka o kolačićima ne smeta pregledu (stranica se otvara samo u CMS-u) */
-.cms-pregled .kolacici{ display: none !important; }
+.cms-pregled .kolacici, .cms-pregled .poziv-helper{ display: none !important; }
+
+/* mesto za upis iz šablona koje urednik još nije popunio */
+.cms-pregled-upisi{ background: var(--bg-color-attention-muted); color: inherit; border-radius: 4px; padding: 0 3px; box-decoration-break: clone; }
