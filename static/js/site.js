@@ -1437,3 +1437,53 @@ var ORS_SACUVANO = 'sacuvano-ors';
   if (window.MutationObserver) new MutationObserver(stanje).observe(html, { attributes: true, attributeFilter: ['class'] });
   stanje();
 })();
+
+/* --- Zavesa u boji na naslovima (components/text-reveal.css). Naslov sa klasom text-reveal:
+   tekst se umotava u span, a kad naslov uđe u ekran (jednom) za svaki red teksta dobija traku i klasu is-revealed.
+   Uz „Smanji pokrete“ nema traka ni animacije, naslov se samo prikaže. --- */
+(function () {
+  var html = document.documentElement;
+  var naslovi = document.querySelectorAll('.text-reveal');
+  if (!naslovi.length) return;
+  naslovi.forEach(function (h) {
+    if (!h.querySelector('.text-reveal-content')) {
+      var s = document.createElement('span');
+      s.className = 'text-reveal-content';
+      while (h.firstChild) s.appendChild(h.firstChild);
+      h.appendChild(s);
+    }
+    h.classList.add('text-reveal-ready');
+  });
+  /* redovi teksta: delovi iz Range.getClientRects() spojeni po visini */
+  function redovi(el) {
+    var r = document.createRange(); r.selectNodeContents(el);
+    var out = [];
+    Array.prototype.forEach.call(r.getClientRects(), function (b) {
+      if (b.width < 1 || b.height < 1) return;
+      var red = out.filter(function (x) { return b.top < x.bottom - 2 && b.bottom > x.top + 2; })[0];
+      if (red) { red.left = Math.min(red.left, b.left); red.right = Math.max(red.right, b.right); red.top = Math.min(red.top, b.top); red.bottom = Math.max(red.bottom, b.bottom); }
+      else out.push({ left: b.left, right: b.right, top: b.top, bottom: b.bottom });
+    });
+    return out;
+  }
+  function otkrij(h) {
+    if (!html.classList.contains('mirno')) {
+      var o = h.getBoundingClientRect(), sadrzaj = h.querySelector('.text-reveal-content');
+      redovi(sadrzaj).forEach(function (b) {
+        var t = document.createElement('span');
+        t.className = 'text-reveal-curtain'; t.setAttribute('aria-hidden', 'true');
+        t.style.left = (b.left - o.left - h.clientLeft) + 'px'; t.style.top = (b.top - o.top - h.clientTop) + 'px';
+        t.style.width = (b.right - b.left) + 'px'; t.style.height = (b.bottom - b.top) + 'px';
+        t.addEventListener('animationend', function () { t.remove(); });
+        h.appendChild(t);
+      });
+      setTimeout(function () { h.querySelectorAll('.text-reveal-curtain').forEach(function (t) { t.remove(); }); }, 3000);
+    }
+    h.classList.add('is-revealed');
+  }
+  if (!window.IntersectionObserver) { naslovi.forEach(otkrij); return; }
+  var io = new IntersectionObserver(function (stavke) {
+    stavke.forEach(function (s) { if (s.isIntersecting) { otkrij(s.target); io.unobserve(s.target); } });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  naslovi.forEach(function (h) { io.observe(h); });
+})();
