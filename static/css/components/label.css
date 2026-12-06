@@ -38,6 +38,6 @@ html[data-tema="tamna"] .teme a[aria-current="page"]{ background: var(--brand-co
 
 /* ---------- 8. Oznake i čipovi (Primer Label) ---------- */
 .oznaka, a.oznaka, .tema, .cipovi a, .teme a{
-  border-radius: var(--border-radius-full); border: 1px solid var(--border-color-default); background: var(--bg-color-default);
+  border-radius: var(--border-radius-full); corner-shape: round; border: 1px solid var(--border-color-default); background: var(--bg-color-default);
   font: var(--font-body-small); font-weight: var(--font-weight-medium); padding: 2px 8px;
 }

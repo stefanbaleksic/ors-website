@@ -8,7 +8,7 @@
 
 .yt-fasada:hover, .yt-fasada:focus-visible{ color: var(--fg-color-white); background: radial-gradient(circle at 30% 30%, var(--video-cover-bg-color-start-hover), var(--video-cover-bg-color-end-hover) 70%); }
 
-.yt-dugme{ width: 68px; height: 48px; border-radius: 14px; background: var(--brand-color-primary-emphasis); position: relative; transition: transform .15s ease; }
+.yt-dugme{ width: 68px; height: 48px; border-radius: var(--border-radius-large); background: var(--brand-color-primary-emphasis); position: relative; transition: transform .15s ease; }
 
 .yt-dugme::after{ content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-35%, -50%); border-style: solid; border-width: 11px 0 11px 18px; border-color: transparent transparent transparent var(--fg-color-white); }
 

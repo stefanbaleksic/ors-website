@@ -57,7 +57,7 @@
 
 .slajder-tacka{ display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; padding: 0; border: 0; background: transparent; cursor: pointer; border-radius: var(--border-radius-small); }
 
-.slajder-tacka::before{ content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--border-color-emphasis); transition: transform .2s ease, background-color .2s ease; }
+.slajder-tacka::before{ content: ""; width: 10px; height: 10px; border-radius: 50%; corner-shape: round; background: var(--border-color-emphasis); transition: transform .2s ease, background-color .2s ease; }
 
 .slajder-tacka:hover::before{ transform: scale(1.25); }
 

@@ -1,6 +1,6 @@
 /* Učitavanje (Primer Spinner): krug koji se okreće dok sadržaj stiže. Uvek uz skriven tekst „Učitava se…“
    ili aria-busy na oblasti koja se puni. Sa smanjenim pokretima okreće se sporo umesto da nestane. */
-.ucitavanje{ display: inline-block; flex: none; width: var(--ucitavanje-velicina, 2rem); height: var(--ucitavanje-velicina, 2rem); border: max(2px, calc(var(--ucitavanje-velicina, 2rem) / 10)) solid var(--border-color-default); border-top-color: var(--brand-color-primary-strong); border-radius: var(--border-radius-full); vertical-align: middle; animation: ucitavanje-krug .8s linear infinite; }
+.ucitavanje{ display: inline-block; flex: none; width: var(--ucitavanje-velicina, 2rem); height: var(--ucitavanje-velicina, 2rem); border: max(2px, calc(var(--ucitavanje-velicina, 2rem) / 10)) solid var(--border-color-default); border-top-color: var(--brand-color-primary-strong); border-radius: var(--border-radius-full); corner-shape: round; vertical-align: middle; animation: ucitavanje-krug .8s linear infinite; }
 .ucitavanje-malo{ --ucitavanje-velicina: 1rem; }
 .ucitavanje-veliko{ --ucitavanje-velicina: 4rem; }
 @keyframes ucitavanje-krug{ to{ transform: rotate(360deg); } }

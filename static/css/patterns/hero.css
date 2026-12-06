@@ -15,9 +15,9 @@
 
 .hero-slika img{ border-radius: var(--border-radius-large); aspect-ratio: 4/3; object-fit: cover; width: 100%; }
 
-.hero-slika::before{ content: ""; position: absolute; width: 46%; aspect-ratio: 1; border-radius: 50%; background: var(--brand-color-secondary); left: -8%; bottom: -10%; z-index: 0; }
+.hero-slika::before{ content: ""; position: absolute; width: 46%; aspect-ratio: 1; border-radius: 50%; corner-shape: round; background: var(--brand-color-secondary); left: -8%; bottom: -10%; z-index: 0; }
 
-.hero-slika::after{ content: ""; position: absolute; width: 30%; aspect-ratio: 1; border-radius: 50%; background: var(--brand-color-primary); right: -6%; top: -8%; z-index: 0; }
+.hero-slika::after{ content: ""; position: absolute; width: 30%; aspect-ratio: 1; border-radius: 50%; corner-shape: round; background: var(--brand-color-primary); right: -6%; top: -8%; z-index: 0; }
 
 .hero-slika img, .hero-slika figcaption{ position: relative; z-index: 1; }
 
@@ -27,9 +27,6 @@
   .hero .wrap{ grid-template-columns: 1.1fr .9fr; padding-top: 64px; padding-bottom: 72px; gap: 56px; }
 }
 
-@supports (corner-shape: squircle) {
-  .hero-slika::before, .hero-slika::after{ corner-shape: round; }
-}
 
 @media (prefers-reduced-motion: no-preference) {
   .hero h1:not(.text-reveal), .hero .uvod, .hero .dugmad, .hero-slika{ animation: uvod .7s cubic-bezier(.2,.7,.2,1) both; }

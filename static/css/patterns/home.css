@@ -12,7 +12,7 @@
 
 .ulaz:hover{ border-color: var(--brand-color-primary); color: var(--fg-color-default); transform: translateY(-2px); }
 
-.ulaz .ikona{ width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 8px; }
+.ulaz .ikona{ width: 56px; height: 56px; border-radius: 50%; corner-shape: round; display: grid; place-items: center; margin-bottom: 8px; }
 
 .ulaz .ikona svg{ width: 28px; height: 28px; }
 
@@ -28,9 +28,6 @@
 
 .ulaz .strelica{ margin-top: auto; padding-top: 10px; font-weight: 700; color: var(--brand-color-primary-strong); }
 
-@supports (corner-shape: squircle) {
-  .ulaz .ikona{ corner-shape: round; }
-}
 
 /* ---------- Početna na telefonu ---------- */
 @media (max-width: 767.98px) {
@@ -172,7 +169,7 @@
 
 .preporuka-motiv{ display: flex; align-items: center; justify-content: center; height: 100%; min-height: 160px; background: var(--brand-color-secondary-muted); }
 
-.preporuka-motiv span{ width: 56px; height: 56px; border-radius: 50%; background: var(--brand-color-secondary); margin: 0 -8px; }
+.preporuka-motiv span{ width: 56px; height: 56px; border-radius: 50%; corner-shape: round; background: var(--brand-color-secondary); margin: 0 -8px; }
 
 .preporuka-motiv span + span{ background: var(--brand-color-primary); opacity: .85; }
 

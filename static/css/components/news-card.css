@@ -8,7 +8,7 @@
 
 .vk-bez-slike{ position: relative; display: block; width: 100%; height: 100%; background: linear-gradient(135deg, var(--brand-color-secondary-muted), var(--brand-color-primary-muted)); }
 
-.vk-bez-slike span{ position: absolute; width: 34%; aspect-ratio: 1; border-radius: 50%; top: 50%; transform: translateY(-50%); opacity: .8; }
+.vk-bez-slike span{ position: absolute; width: 34%; aspect-ratio: 1; border-radius: 50%; corner-shape: round; top: 50%; transform: translateY(-50%); opacity: .8; }
 
 .vk-bez-slike span:first-child{ left: 22%; background: var(--brand-color-secondary); }
 
@@ -74,7 +74,7 @@
 
 .vk-naslovna{ --a: var(--category-default-bg-color); --b: var(--category-default-fg-color); --k1: var(--category-default-accent-color); --k2: var(--category-default-accent-2-color); display: flex !important; flex-direction: column; justify-content: flex-end; gap: 6px; padding: 16px 18px; box-sizing: border-box; background: var(--a) !important; color: var(--b); overflow: hidden; min-height: 100%; }
 
-.vk-naslovna > span:nth-child(1), .vk-naslovna > span:nth-child(2){ position: absolute; width: 58%; aspect-ratio: 1; border-radius: 50%; top: auto; transform: none; opacity: .22; mix-blend-mode: normal; }
+.vk-naslovna > span:nth-child(1), .vk-naslovna > span:nth-child(2){ position: absolute; width: 58%; aspect-ratio: 1; border-radius: 50%; corner-shape: round; top: auto; transform: none; opacity: .22; mix-blend-mode: normal; }
 
 .vk-naslovna > span:nth-child(1){ background: var(--k1); right: -14%; top: -30%; left: auto; }
 

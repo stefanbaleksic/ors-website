@@ -5,7 +5,7 @@
 
 .cta-traka p{ margin: 0; opacity: .95; }
 
-.cta-traka::after{ content: ""; position: absolute; width: 220px; aspect-ratio: 1; border-radius: 50%; background: var(--brand-color-secondary); right: -70px; bottom: -90px; opacity: .9; }
+.cta-traka::after{ content: ""; position: absolute; width: 220px; aspect-ratio: 1; border-radius: 50%; corner-shape: round; background: var(--brand-color-secondary); right: -70px; bottom: -90px; opacity: .9; }
 
 .cta-traka > *{ position: relative; z-index: 1; }
 
@@ -16,9 +16,6 @@
   .cta-traka .dugmad{ justify-content: flex-end; }
 }
 
-@supports (corner-shape: squircle) {
-  .cta-traka::after{ corner-shape: round; }
-}
 
 html[data-tema="tamna"] .cta-traka{ background: var(--brand-color-primary-emphasis-strong); }
 

@@ -55,7 +55,7 @@
 
 .listic-red > div{ flex: 1 1 18em; }
 
-.listic img{ width: 140px; height: 140px; background: var(--fg-color-white); padding: 6px; border-radius: 6px; }
+.listic img{ width: 140px; height: 140px; background: var(--fg-color-white); padding: 6px; border-radius: var(--border-radius-medium); }
 
 .listic h2{ margin-top: 0; }
 
