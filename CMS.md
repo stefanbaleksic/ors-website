@@ -201,3 +201,19 @@ Actions; ključ se pravi kako piše na vrhu `alati/prevedi.py`). Prevodi se odma
 - Blok **Obrazac** (na bilo kojoj stranici): polja se biraju u CMS-u (kratak/duži tekst, e-pošta, telefon, broj, izbor, kućice, izbor događaja). Prijave stižu u ORS CMS › Prijave sa sajta i mejlom udruženju; bez veze sa CMS-om obrazac priprema mejl. Koristi se na stranicama `volontiranje`, `za-partnere` i `prijava-na-dogadjaj`.
 - Blok **Paketi saradnje**: dugme „Pitajte za ovaj paket“ bira isti po redu paket u prvom padajućem spisku obrasca.
 - **Događaji i dežurstva**: „Prima prijave preko sajta“, broj mesta i rok. Dugme „Prijavite se“ se pojavi ispod događaja; CMS odbija prijave posle roka ili kad se mesta popune i šalje potvrdu mejlom.
+
+## Priče članova
+
+Stranica `price-clanova.html` (meni Podrška) prikazuje priče članova, a dok ih nema, prazno stanje sa pozivom da član
+pošalje svoju. Ispod je obrazac za slanje priče.
+
+1. Priča stiže u CMS: **Prijave sa sajta**, vrsta „Priča za sajt“ (i mejlom, kao ostale prijave). CMS je prima samo
+   ako je osoba potvrdila saglasnost za objavu; uz priču se čuva i tačan tekst saglasnosti koji je videla.
+2. Ako tekst skraćujete ili uređujete, pošaljite autoru konačnu verziju pre objave (tako piše u saglasnosti).
+3. Objava: **Podrška › Priče članova (priče)**, nova stavka. Potpis upišite onako kako je autor izabrao (puno ime,
+   samo ime, inicijali ili prazno za „Član ORS-a“). Polje **Saglasnost dobijena** = datum prijave; bez njega build
+   priču preskače. Svaka priča dobija svoju stranicu `prica-<naslov>.html`.
+4. Prijavu sa pričom **ne brišite dok je priča objavljena**: ona je dokaz saglasnosti („Obriši starije od 12 meseci“
+   je ne dira).
+5. Ako autor povuče saglasnost: uključite **Autor je povukao saglasnost** (priča se sklanja sa sajta pri sledećoj
+   objavi), a zatim obrišite i stavku i prijavu.

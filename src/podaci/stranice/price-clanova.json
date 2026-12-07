@@ -1,0 +1,75 @@
+{
+ "naslov": "Priče članova",
+ "meni": "podrska",
+ "mrvice": [
+  {
+   "tekst": "Podrška",
+   "link": "podrska.html"
+  }
+ ],
+ "opis": "Iskustva članova Udruženja obolelih od reumatskih bolesti Srbije: život sa reumatskom bolešću, lečenje, posao i porodica. Pošaljite i svoju priču.",
+ "uvod": "Kako izgleda život sa reumatskom bolešću, ispričano rečima onih koji je imaju. Svaka priča je objavljena uz izričitu saglasnost autora.",
+ "bocno": [
+  {
+   "_block": "sadrzaj",
+   "naslov": "Na ovoj stranici"
+  },
+  {
+   "_block": "okvir",
+   "boja": "rezeda",
+   "naslov": "Radije biste razgovarali?",
+   "telefon": "060 33 44 692",
+   "mejl": "helper.bg@ors.rs",
+   "tekst": "<p>Helperi su i sami pacijenti. Pozovite radnim danima od 8 do 12 h.</p>"
+  }
+ ],
+ "blokovi": [
+  {
+   "_block": "tekst",
+   "sadrzaj": "<p>Kada dobijete dijagnozu, najviše pomaže da čujete nekoga ko je to već prošao. Ovde članovi ORS-a pričaju kako su saznali za bolest, šta im je pomoglo u lečenju, na poslu i u porodici i šta bi poručili nekome ko je tek na početku.</p>"
+  },
+  {
+   "_block": "naslov",
+   "tekst": "Priče",
+   "nivo": "2",
+   "id": "price",
+   "u_sadrzaju": "Priče"
+  },
+  {
+   "_block": "html",
+   "kod": "{{PRICE_CLANOVA}}"
+  },
+  {
+   "_block": "napomena",
+   "tekst": "Priče su lična iskustva, ne medicinski saveti. Lečenje uvek dogovarajte sa svojim reumatologom."
+  },
+  {
+   "_block": "naslov",
+   "tekst": "Ispričajte svoju priču",
+   "nivo": "2",
+   "id": "posaljite",
+   "u_sadrzaju": "Pošaljite svoju priču"
+  },
+  {
+   "_block": "koraci",
+   "stavke": [
+    {
+     "naslov": "Napišete priču",
+     "tekst": "<p>Kratko ili opširno, kako vam je prirodno. Možete pisati o dijagnozi, lečenju, poslu, porodici ili o tome šta vam je pomoglo.</p>"
+    },
+    {
+     "naslov": "Mi je pročitamo",
+     "tekst": "<p>Ako nešto skratimo ili jezički uredimo, poslaćemo vam konačnu verziju pre objave.</p>"
+    },
+    {
+     "naslov": "Objavljujemo je kako ste izabrali",
+     "tekst": "<p>Sa imenom, samo imenom, inicijalima ili bez imena. Priču uklanjamo čim nam to zatražite.</p>"
+    }
+   ]
+  },
+  {
+   "_block": "html",
+   "kod": "{{PRICE_CLANOVA:OBRAZAC}}"
+  }
+ ]
+}

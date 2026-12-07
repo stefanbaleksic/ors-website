@@ -229,7 +229,7 @@ MENI = [("bolesti", "Bolesti", "bolesti.html", [
         ("podrska", "Podrška", "podrska.html", [
             ("Razgovarajte sa helperom", "podrska.html#helperi"), ("Grupe po bolestima", "podrska.html#grupe"),
             ("Psihološki kutak", "podrska.html#psiholoski-kutak"), ("Kurs samopomoći", "podrska.html#kurs-samopomoci"),
-            ("Vežbe za članove", "podrska.html#vezbe"), ("Prava pacijenata", "prava-pacijenata.html"), ("Najčešća pitanja", "cesta-pitanja.html"), ("Svakodnevni život", "svakodnevni-zivot.html"), ("Za porodicu i prijatelje", "porodica.html"), ("Lako za čitanje", "lako-za-citanje.html")]),
+            ("Vežbe za članove", "podrska.html#vezbe"), ("Priče članova", "price-clanova.html"), ("Prava pacijenata", "prava-pacijenata.html"), ("Najčešća pitanja", "cesta-pitanja.html"), ("Svakodnevni život", "svakodnevni-zivot.html"), ("Za porodicu i prijatelje", "porodica.html"), ("Lako za čitanje", "lako-za-citanje.html")]),
         ("dogadjaji", "Vesti", "dogadjaji.html", [
             ("Kalendar događaja", "dogadjaji.html"), ("Najnovije vesti", "vesti.html"), ("Mesečni bilten", "bilten.html"), ("Novo na sajtu", "novo-na-sajtu.html"), ("Arhiva od 2015.", "arhiva.html"),
             ("Galerija", "galerija.html"), ("Svetski dan artritisa", "svetski-dan-artritisa.html"), ("Kongres UReS/ORS", "tema-kongres.html"), ("EULAR i Evropa", "tema-eular.html")]),
@@ -805,7 +805,8 @@ def stranica_html(meta, telo, ime_fajla, pismo):
       <li><a href="podrska.html#grupe">Grupe po bolestima</a></li>
       <li><a href="podrska.html#psiholoski-kutak">Psihološki kutak</a></li>
       <li><a href="podrska.html#kurs-samopomoci">Kurs samopomoći</a></li>
-      <li><a href="podrska.html#vezbe">Vežbe za članove</a></li></ul></div>
+      <li><a href="podrska.html#vezbe">Vežbe za članove</a></li>
+      <li><a href="price-clanova.html">Priče članova</a></li></ul></div>
     <div><h2>Udruženje</h2><ul>
       <li><a href="o-nama.html">O nama</a></li>
       <li><a href="clanstvo.html">Članstvo</a></li>
@@ -3604,6 +3605,10 @@ def zameni_oznake(s, ctx):
     s = s.replace("{{ORS-ZNAK}}", ZNAK)
     if "{{ISTAKNUTO}}" in s:
         s = s.replace("{{ISTAKNUTO}}", istaknuto_html())
+    if "{{PRICE_CLANOVA}}" in s:
+        s = s.replace("{{PRICE_CLANOVA}}", price_lista_html(ctx["price"]))
+    if "{{PRICE_CLANOVA:OBRAZAC}}" in s:
+        s = s.replace("{{PRICE_CLANOVA:OBRAZAC}}", price_obrazac())
     if "{{GALERIJA}}" in s:
         s = s.replace("{{GALERIJA}}", galerija_html())
     s = s.replace("{{LEKOVI:PREGLED}}", pregled_lekova(ctx["lekovi"]))
@@ -3927,6 +3932,162 @@ def stranica_novo(arhiva, broj_meseci=12):
     return meta, '<div class="wrap sadrzaj-raspored"><div class="tekst bilten">%s</div>%s</div>' % (telo, bocno)
 
 
+# ---------------------------------------------------------------- priče članova
+# Priče stižu preko obrasca na price-clanova.html u CMS (Prijave sa sajta, vrsta „Priča za sajt“, samo uz izričitu
+# saglasnost). Urednik objavljuje priču u src/podaci/price-clanova.json (CMS: Podrška › Priče članova).
+# Priča bez datuma saglasnosti ili označena kao povučena NE izlazi na sajt.
+PRICE_POTPIS = ("Imenom i prezimenom", "Samo imenom", "Inicijalima", "Bez imena")
+_PRICE_POTPIS_EN = ("With my full name", "First name only", "Initials only", "Without a name")
+
+
+def _prica_adresa(p):
+    s = (p.get("adresa") or p["naslov"]).lower()
+    for a, b in (("č", "c"), ("ć", "c"), ("š", "s"), ("ž", "z"), ("đ", "dj")):
+        s = s.replace(a, b)
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:60].strip("-")
+    return "prica-%s.html" % (s or "clana")
+
+
+def ucitaj_price():
+    put = os.path.join(SRC, "podaci", "price-clanova.json")
+    if not os.path.exists(put):
+        return []
+    price, adrese = [], set()
+    for p in json.load(open(put, encoding="utf-8")):
+        if not p.get("naslov") or not p.get("tekst"):
+            continue
+        if not p.get("saglasnost") or p.get("povucena"):
+            print("Priča „%s“ nije objavljena: %s." % (p["naslov"], "saglasnost je povučena" if p.get("povucena") else "nema datuma saglasnosti"))
+            continue
+        p = dict(p, stranica=_prica_adresa(p))
+        if p["stranica"] in adrese:
+            raise SystemExit("Dve priče imaju istu adresu (%s): upišite polje „Adresa“ u jednoj od njih." % p["stranica"])
+        adrese.add(p["stranica"])
+        p.setdefault("datum", p["saglasnost"])
+        price.append(p)
+    return sorted(price, key=lambda p: p.get("datum", ""), reverse=True)
+
+
+def _prica_potpis(p):
+    delovi = [x for x in (p.get("potpis") or "", p.get("grad") or "") if x.strip()]
+    return ", ".join(delovi) if delovi else "Član ORS-a"
+
+
+def _prica_par(p):
+    _par(p["naslov"], p.get("naslov_en", ""))
+    _par(p.get("izvod", ""), p.get("izvod_en", ""))
+    if p.get("bolest") and p.get("bolest_en"):
+        _par(p["bolest"], p["bolest_en"])
+
+
+def price_lista_html(price):
+    """Kartice priča ili, dok priča nema, prazno stanje sa pozivom da član pošalje svoju."""
+    if not price:
+        for t in (("Prve priče stižu uskoro", "The first stories are coming soon"),
+                  ("Članovi udruženja nam upravo šalju svoja iskustva. Vaša priča može da bude među prvima.",
+                   "Members of the association are sending us their experiences right now. Your story could be among the first."),
+                  ("Pošaljite svoju priču", "Send your story")):
+            _par(*t)
+        return ('<div class="prazno prazno-okvir price-prazno"><span class="ikonica">%s</span><p class="prazno-naslov">Prve priče stižu uskoro</p>'
+                '<p>Članovi udruženja nam upravo šalju svoja iskustva. Vaša priča može da bude među prvima.</p>'
+                '<p class="prazno-akcija"><a class="dugme dugme-roze" href="#posaljite">Pošaljite svoju priču</a></p></div>') % OCTICONS["razgovor"]
+    out = []
+    for p in price:
+        _prica_par(p)
+        meta = " · ".join(html.escape(x, quote=False) for x in (_prica_potpis(p), p.get("bolest") or "") if x)
+        out.append('<li><a class="kartica-veza price-kartica" href="%s"><span class="kartica-veza-naslov">%s</span>'
+                   '<span class="kartica-veza-opis">%s</span><span class="price-potpis">%s</span></a></li>'
+                   % (p["stranica"], html.escape(p["naslov"], quote=False), html.escape(p.get("izvod", ""), quote=False), meta))
+    return '<ul class="kartice-veza price-lista">%s</ul>' % "".join(out)
+
+
+def price_obrazac():
+    """Obrazac za slanje priče. site.js ga šalje u CMS (Prijave sa sajta, vrsta „prica“) uz tekst saglasnosti kako ga je
+    osoba videla; bez JavaScript-a ili ako slanje ne uspe, priprema mejl udruženju."""
+    opcije = "".join("<option>%s</option>" % o for o in PRICE_POTPIS)
+    for sr, en_ in zip(PRICE_POTPIS, _PRICE_POTPIS_EN):
+        _par(sr, en_)
+    return """<form class="obrazac price-obrazac" id="prica-forma" action="mailto:udruzenje@ors.rs?subject=Pri%C4%8Da%20za%20sajt" method="post" enctype="text/plain" novalidate data-prica>
+  <div class="greske-sazetak" id="pc-greske" tabindex="-1" hidden>
+    <h3>Priča još nije spremna za slanje</h3>
+    <p>Ispravite sledeća polja:</p>
+    <ul></ul>
+  </div>
+  <fieldset class="price-grupa"><legend>Vaša priča</legend>
+  <div class="polje-red"><label for="pc-naslov">Naslov (nije obavezno)</label>
+    <input class="polje" id="pc-naslov" maxlength="120" aria-describedby="pc-o-naslov">
+    <p class="pomoc" id="pc-o-naslov">Ako ga ne upišete, predložićemo ga mi.</p></div>
+  <div class="polje-red"><label for="pc-tekst">Priča <span aria-hidden="true">*</span></label>
+    <textarea class="polje" id="pc-tekst" rows="12" maxlength="8000" required aria-describedby="pc-o-tekst pc-g-tekst"></textarea>
+    <p class="pomoc" id="pc-o-tekst">Pišite kako vam je prirodno. Ne upisujte imena lekara, drugih pacijenata ni članova porodice bez njihove dozvole. Najviše oko 1.200 reči.</p>
+    <p class="greska" id="pc-g-tekst" hidden>Napišite svoju priču.</p></div>
+  <div class="polje-red"><label for="pc-bolest">Bolest (nije obavezno)</label>
+    <input class="polje" id="pc-bolest" aria-describedby="pc-o-bolest">
+    <p class="pomoc" id="pc-o-bolest">Objavljuje se uz priču, da je lakše nađu ljudi sa istom dijagnozom.</p></div>
+  </fieldset>
+  <fieldset class="price-grupa"><legend>Kako da potpišemo priču</legend>
+  <div class="polje-red"><label for="pc-potpis">Potpis uz priču</label>
+    <select class="polje" id="pc-potpis">{OPCIJE}</select></div>
+  <div class="polje-red"><label for="pc-grad">Grad (nije obavezno)</label>
+    <input class="polje" id="pc-grad" autocomplete="address-level2" aria-describedby="pc-o-grad">
+    <p class="pomoc" id="pc-o-grad">Objavljuje se uz potpis, ako ga upišete.</p></div>
+  </fieldset>
+  <fieldset class="price-grupa"><legend>Kako da vas kontaktiramo</legend>
+  <p class="pomoc" id="pc-o-kontakt">Ovo ne objavljujemo. Treba nam da vam pošaljemo priču na proveru pre objave.</p>
+  <div class="polje-red"><label for="pc-ime">Ime i prezime <span aria-hidden="true">*</span></label>
+    <input class="polje" id="pc-ime" autocomplete="name" required aria-describedby="pc-o-kontakt pc-g-ime">
+    <p class="greska" id="pc-g-ime" hidden>Upišite ime i prezime.</p></div>
+  <div class="polje-dva">
+    <div class="polje-red"><label for="pc-mejl">E-pošta</label>
+      <input class="polje" id="pc-mejl" type="email" autocomplete="email" aria-describedby="pc-g-kontakt pc-g-mejl">
+      <p class="greska" id="pc-g-mejl" hidden>Adresa e-pošte nije ispravna.</p></div>
+    <div class="polje-red"><label for="pc-tel">Telefon</label>
+      <input class="polje" id="pc-tel" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="pc-g-kontakt"></div>
+  </div>
+  <p class="greska" id="pc-g-kontakt" hidden>Upišite e-poštu ili telefon, da bismo mogli da vam pošaljemo priču na proveru.</p>
+  </fieldset>
+  <div class="polje-red polje-potvrda"><input type="checkbox" id="pc-saglasnost" required aria-describedby="pc-g-saglasnost">
+    <label for="pc-saglasnost">Saglasan sam, odnosno saglasna sam, da ORS objavi ovu priču na svom sajtu, latinicom, ćirilicom i u prevodu na engleski, potpisanu kako sam izabrao ili izabrala, zajedno sa podacima o mom zdravlju koje sam u njoj naveo ili navela. Ako priču skrati ili uredi, ORS će mi pre objave poslati konačnu verziju. Saglasnost mogu da povučem u svakom trenutku porukom na udruzenje@ors.rs, i tada se priča uklanja sa sajta. Imam najmanje 15 godina, ili priču šaljem kao roditelj ili staratelj. Pročitao sam, odnosno pročitala sam <a href="privatnost.html#price">obaveštenje o privatnosti</a>. <span aria-hidden="true">*</span></label>
+    <p class="greska" id="pc-g-saglasnost" hidden>Bez vaše saglasnosti ne možemo da objavimo priču.</p></div>
+  <div class="polje-red polje-potvrda"><input type="checkbox" id="pc-deljenje">
+    <label for="pc-deljenje">Priča može da se podeli i u mesečnom biltenu i na društvenim mrežama ORS-a (nije obavezno).</label></div>
+  <div class="bilten-zamka" aria-hidden="true"><label for="pc-web">Ne popunjavajte</label><input id="pc-web" name="_web" tabindex="-1" autocomplete="off"></div>
+  <div class="turnstile-mesto" data-turnstile-mesto></div>
+  <p><button type="submit" class="dugme dugme-roze">Pošaljite priču</button></p>
+  <div class="obrazac-status" role="status" tabindex="-1" hidden></div>
+  <p hidden data-prica-poruka="poslato"><strong>Hvala vam što ste podelili svoju priču.</strong> Pročitaćemo je i javiti vam se pre objave. Ako se predomislite, pišite nam na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>.</p>
+  <p hidden data-prica-poruka="mejl"><strong>Poruka je pripremljena.</strong> Trebalo bi da se otvori program za e-poštu sa vašom pričom. Ako se ne otvori, kopirajte tekst priče i pošaljite ga na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>.</p>
+</form>""".replace("{OPCIJE}", opcije)
+
+
+def stranica_price(p, sve):
+    """Posebna stranica za svaku priču, sa linkovima ka drugim pričama i pozivom da i čitalac pošalje svoju."""
+    _prica_par(p)
+    potpis = html.escape(_prica_potpis(p), quote=False)
+    meta_red = '<p class="price-meta"><span class="price-potpis">%s</span>%s<time datetime="%s">%s</time></p>' % (
+        potpis, (' <span class="oznaka">%s</span> ' % html.escape(p["bolest"], quote=False)) if p.get("bolest") else " ", p["datum"], lep_datum(p["datum"]))
+    druge = [x for x in sve if x is not p][:4]
+    for t in (("Još priča", "More stories"), ("Sve priče članova", "All members' stories"), ("Imate svoju priču?", "Have a story of your own?"),
+              ("Vaše iskustvo može da pomogne nekome ko je tek dobio dijagnozu.", "Your experience could help someone who has just been diagnosed."),
+              ("Pošaljite svoju priču", "Send your story"), ("Član ORS-a", "ORS member")):
+        _par(*t)
+    lista = ""
+    if druge:
+        lista = '<h2 class="mt">Još priča</h2><ul class="kartice-veza price-lista">%s</ul>' % "".join(
+            '<li><a class="kartica-veza price-kartica" href="%s"><span class="kartica-veza-naslov">%s</span><span class="kartica-veza-opis">%s</span></a></li>'
+            % (x["stranica"], html.escape(x["naslov"], quote=False), html.escape(x.get("izvod", ""), quote=False)) for x in druge)
+    telo = ('<div class="wrap sadrzaj-raspored"><article class="tekst prica-clana">%s%s%s</article>'
+            '<aside class="bocno"><div class="okvir okvir-roze"><h2>Imate svoju priču?</h2><p>Vaše iskustvo može da pomogne nekome ko je tek dobio dijagnozu.</p>'
+            '<a class="dugme dugme-roze dugme-mali" href="price-clanova.html#posaljite">Pošaljite svoju priču</a></div>'
+            '<div class="okvir"><h2>Sve priče članova</h2><p><a href="price-clanova.html">Sve priče članova</a></p></div></aside></div>') % (
+        meta_red, p["tekst"].strip(), lista)
+    meta = {"naslov": p["naslov"], "meni": "podrska", "mrvice": [("Podrška", "podrska.html"), ("Priče članova", "price-clanova.html")],
+            "opis": (p.get("izvod") or "Priča člana Udruženja obolelih od reumatskih bolesti Srbije.")[:160], "uvod": html.escape(p.get("izvod", ""), quote=False)}
+    if p.get("izvod_en"):
+        _par(meta["opis"], p["izvod_en"][:160])
+    return meta, telo
+
+
 def napravi_rss(arhiva, pismo="lat", broj=30, en=None):
     """RSS 2.0 izvor sa poslednjih 30 vesti: latinica, ćirilica i engleski (samo prevedene vesti, prevodilac `en`)."""
     from email.utils import format_datetime
@@ -4243,7 +4404,8 @@ def napravi():
     os.makedirs(os.path.join(DIST, "cir"))
     shutil.copytree(STATIC, os.path.join(DIST, "static"), ignore=shutil.ignore_patterns("ocr-zamene"))
     ctx = {"vesti": ucitaj("vesti.json"), "dogadjaji": ucitaj("dogadjaji.json"), "bolesti": ucitaj("bolesti.json"),
-           "arhiva": ucitaj_clanke(), "fajlovi": ucitaj("fajlovi.json"), "lekovi": ucitaj("lekovi.json")}
+           "arhiva": ucitaj_clanke(), "fajlovi": ucitaj("fajlovi.json"), "lekovi": ucitaj("lekovi.json"),
+           "price": ucitaj_price()}
     pripremi_statiku()
     arhiva = ctx["arhiva"]
     arhiva.sort(key=lambda a: (a["datum"], a["id"]), reverse=True)
@@ -4307,6 +4469,9 @@ def napravi():
     strane.append(("bilten.html", meta, telo))
     meta, telo = stranica_novo(arhiva)
     strane.append(("novo-na-sajtu.html", meta, telo))
+    for p in ctx["price"]:
+        meta, telo = stranica_price(p, ctx["price"])
+        strane.append((p["stranica"], meta, telo))
     if KOMPAKTNO:
         for g in sorted({a["datum"][:4] for a in arhiva}, reverse=True):
             meta, telo = stranica_godine(g, [a for a in arhiva if a["datum"][:4] == g])
