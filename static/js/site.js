@@ -235,16 +235,28 @@ function orsTurnstileIznova(forma) {
         var prvi = prozorP.querySelector('.pr-segment [aria-pressed="true"]'); if (prvi) prvi.focus();
       });
     });
-    prozorP.addEventListener('close', function () { dugmeP.setAttribute('aria-expanded', 'false'); if (statusP) statusP.textContent = ''; dugmeP.focus(); });
+    prozorP.addEventListener('close', function () { prozorP.classList.remove('is-closing'); dugmeP.setAttribute('aria-expanded', 'false'); if (statusP) statusP.textContent = ''; dugmeP.focus(); });
+    /* Zatvaranje sa animacijom: panel prvo isklizi udesno (is-closing u display-panel.css), pa se dialog zatvori.
+       Uz „Smanji pokrete“ zatvara se odmah; rezervni tajmer zatvara i ako animationend ne stigne. */
+    var zatvoriP = function () {
+      if (!prozorP.open || prozorP.classList.contains('is-closing')) return;
+      if (html.classList.contains('mirno')) { prozorP.close(); return; }
+      prozorP.classList.add('is-closing');
+      var gotovo = false, kraj = function () { if (gotovo) return; gotovo = true; prozorP.removeEventListener('animationend', naKraj); prozorP.close(); };
+      var naKraj = function (e) { if (e.target === prozorP) kraj(); };
+      prozorP.addEventListener('animationend', naKraj);
+      setTimeout(kraj, 500);
+    };
+    prozorP.addEventListener('cancel', function (e) { if (!html.classList.contains('mirno')) { e.preventDefault(); zatvoriP(); } });
     prozorP.addEventListener('click', function (e) {
-      if (e.target === prozorP) { prozorP.close(); return; }
+      if (e.target === prozorP) { zatvoriP(); return; }
       var b = e.target.closest('button'); if (!b) return;
       if (b.hasAttribute('data-profil')) {
         var da = b.getAttribute('aria-pressed') !== 'true'; postaviProfil(b.getAttribute('data-profil'), da);
         var pp = prozorP.querySelector('.pr-poruka-profil');
         javi(da ? b.getAttribute('data-label') : (pp ? pp.textContent : ''));
       }
-      else if (b.hasAttribute('data-zatvori')) prozorP.close();
+      else if (b.hasAttribute('data-zatvori')) zatvoriP();
       else if (b.hasAttribute('data-velicina')) postaviVelicinu(+b.getAttribute('data-velicina'), true);
       else if (b.hasAttribute('data-vid')) postaviVid(b.getAttribute('data-vid'), true);
       else if (b.getAttribute('data-opcija') === 'tema') { var t = html.getAttribute('data-tema') !== 'tamna'; postaviTemu(t); sacuvaj('ors-tema', t ? 'tamna' : 'svetla'); }

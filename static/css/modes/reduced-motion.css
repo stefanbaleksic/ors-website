@@ -37,10 +37,6 @@ html.mirno details > summary::after{ transition: none; }
   html:not(.pokreti) details > summary::after{transition:none}
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  html:not(.mirno) .prikaz-prozor[open]{ animation: pr-uvod .2s cubic-bezier(.2,.7,.2,1); }
-}
-
 /* Smanji pokrete (kao sistemsko „reduce motion“) */
 html.mirno{ scroll-behavior: auto !important; }
 
