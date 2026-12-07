@@ -56,7 +56,8 @@ async function snimi(browser, adresa, stranica, ekran, tema) {
     });
     await pg.waitForTimeout(300);
     const visina = await pg.evaluate(() => document.documentElement.scrollHeight);
-    const opcije = { fullPage: visina <= MAKS_VISINA, clip: visina > MAKS_VISINA ? { x: 0, y: 0, width: ekran.width, height: MAKS_VISINA } : undefined, animations: 'disabled', caret: 'hide' };
+    // fullPage uvek: clip bez fullPage seče samo vidljivi ekran (stranica duža od MAKS_VISINA bi dala 844 px)
+    const opcije = { fullPage: true, clip: visina > MAKS_VISINA ? { x: 0, y: 0, width: ekran.width, height: MAKS_VISINA } : undefined, animations: 'disabled', caret: 'hide' };
     // snima dok dva uzastopna snimka ne budu ista (slika koja se tek iscrtava ne sme da uđe u poređenje)
     let pre = await pg.screenshot(opcije);
     for (let k = 0; k < 5; k++) {

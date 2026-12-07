@@ -53,10 +53,13 @@
 
 .listic-red{ display: flex; gap: var(--space-6); align-items: flex-start; flex-wrap: wrap; }
 
-.listic-red > div{ flex: 1 1 18em; }
+.listic-red > div{ flex: 1 1 18em; min-width: 0; }
 
 .listic img{ width: 140px; height: 140px; background: var(--fg-color-white); padding: 6px; border-radius: var(--border-radius-medium); }
 
 .listic h2{ margin-top: 0; }
 
 .listic [data-notr]{ white-space: nowrap; }
+
+/* adresa ispod QR koda sme da se prelomi na uskom telefonu */
+.listic p[data-notr]{ white-space: normal; overflow-wrap: anywhere; }
