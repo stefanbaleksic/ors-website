@@ -1,36 +1,29 @@
 {
   "naslov": "Izjava o pristupačnosti",
   "meni": "",
-  "opis": "Kako je sajt ORS-a prilagođen osobama sa invaliditetom, šta još nije pristupačno i kako da nam prijavite problem.",
+  "opis": "Izjava o pristupačnosti sajta ORS po modelu Evropske unije: stepen usklađenosti sa WCAG 2.2 AA, šta još nije pristupačno, kako je sajt proveren i kako da prijavite problem.",
   "uvod": "Želimo da sajt mogu da koriste svi, i osobe koje koriste čitač ekrana, samo tastaturu, uvećanje ili imaju poteškoće sa čitanjem.",
   "mrvice": [],
   "bocno_sidebar": true,
   "blokovi": [
     {
       "_block": "html",
-      "kod": "<p class=\"napomena-datum\">Izjava je pripremljena 26. 11. 2026, a poslednji put dopunjena 4. 12. 2026. Proverava se posle svake veće izmene sajta, a najmanje jednom godišnje.</p>"
+      "kod": "<p class=\"napomena-datum\">Izjava je pripremljena 26. 11. 2026, a poslednji put pregledana i dopunjena 5. 12. 2026. Proverava se posle svake veće izmene sajta, a najmanje jednom godišnje.</p>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Udruženje obolelih od reumatskih bolesti Srbije (ORS) želi da njegov sajt mogu da koriste svi. Ova izjava se odnosi na sve stranice ovog sajta, na latinici, ćirilici i engleskom jeziku.</p><p>Izjava je napisana po modelu Evropske unije za izjave o pristupačnosti (Direktiva (EU) 2016/2102 i Sprovedbena odluka Komisije (EU) 2018/1523). Udruženje ovaj model koristi dobrovoljno, da bi bilo jasno šta na sajtu radi, a šta još ne.</p>"
     },
     {
       "_block": "naslov",
-      "tekst": "Standard",
+      "tekst": "Stepen usklađenosti",
       "nivo": "2",
       "id": "standard",
-      "u_sadrzaju": "Standard"
+      "u_sadrzaju": "Stepen usklađenosti"
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Cilj je da sajt ispunjava evropski standard <strong>EN 301 549</strong> (verzija 3.2.1), poglavlje 9 za veb stranice i poglavlje 10 za dokumente, kao i smernice za pristupačnost veb sadržaja <strong>WCAG 2.2 na nivou AA</strong>. EN 301 549 za veb traži WCAG 2.1 AA, pa ispunjavanjem WCAG 2.2 AA sajt ispunjava i taj deo standarda.</p><p>Sajt je <strong>delimično usklađen</strong>: nove stranice ispunjavaju standard, a izuzeci su navedeni niže u delu „Šta još nije pristupačno“.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Šta je urađeno",
-      "nivo": "2",
-      "id": "sta-je-uradjeno",
-      "u_sadrzaju": "Šta je urađeno"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<ul>\n      <li>Sajtom se može kretati samo tastaturom. Prvi taster Tab vodi na link „Preskoči na sadržaj“, a fokus je uvek jasno vidljiv.</li>\n      <li>Stranice imaju jasnu strukturu naslova, oznake delova i opise slika, pa se dobro čitaju čitačem ekrana.</li>\n      <li>Dugme „Prikaz“ (ikonica pristupačnosti u gornjoj traci) otvara panel u kome birate veličinu teksta u tri koraka, font za disleksiju, veći razmak, poravnanje levo, tamni režim, visok kontrast, istaknute linkove, režime vida, smanjene pokrete, veći kursor i jači fokus, režim čitanja, lenjir za čitanje i skrivanje slika. Brzi izbor „Slabiji vid“, „Disleksija“ ili „Migrena i vrtoglavica“ uključuje više opcija jednim klikom, a „Vrati podrazumevano“ sve isključuje odjednom. Sajt pamti izbor u vašem pregledaču.</li>\n      <li>Dugme „Čitaj naglas“ na dužim tekstovima čita stranicu glasom vašeg uređaja i ističe deo koji se upravo čita. Čitanje možete pauzirati i izabrati sporije ili brže čitanje.</li>\n      <li>Greške u obrascima prikazuju se tekstom, ne samo bojom, a fokus ide na prvo pogrešno polje.</li>\n      <li>Sajt postoji na latinici, ćirilici i, delimično, na engleskom jeziku. Jezik stranice je označen, pa čitač ekrana bira pravi izgovor.</li>\n      <li>Video se ne pokreće sam, a plejer traži titlove na jeziku stranice.</li>\n      <li>Najvažnije brošure i obrasci postoje i kao obične stranice, na primer <a href=\"vodic-t2t.html\">vodič T2T</a> i <a href=\"priprema-za-pregled.html\">lista za pregled</a>.</li>\n      <li>Stručni pojmovi u tekstovima o bolestima i lekovima imaju oblačić sa kratkim objašnjenjem. Pojavljuje se i kad na pojam dođete tasterom Tab, ostaje dok ga čitate i sklanja se tasterom Esc.</li>\n      <li>Pretraga razume ćirilicu i latinicu zajedno, skraćenice i nazive lekova (na primer RA, SLE, Humira) i ispravlja manje greške u kucanju.</li>\n      <li>Brošure i stranice o bolestima možete sačuvati za čitanje bez interneta, a sajt možete dodati na početni ekran telefona.</li>\n      <li>Problem sa pristupačnošću možete prijaviti kratkim obrascem sa svake stranice, bez slanja ličnih podataka.</li>\n    </ul>"
+      "sadrzaj": "<p>Merilo je evropski standard <span data-notr><strong>EN 301 549</strong></span> (verzija 3.2.1), poglavlje 9 za veb stranice i poglavlje 10 za dokumente, odnosno smernice <strong>WCAG 2.2 na nivou AA</strong>. EN 301 549 za veb traži WCAG 2.1 AA, pa ispunjavanjem WCAG 2.2 AA sajt ispunjava i taj deo standarda.</p><p>Sajt je <strong>delimično usklađen</strong> sa ovim standardom, zbog izuzetaka navedenih u sledećem delu.</p>"
     },
     {
       "_block": "naslov",
@@ -41,7 +34,18 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<ul>\n      <li><strong>Stare vesti</strong> (više od 400 tekstova od 2015. godine) prenete su sa ranijeg sajta. Fotografije u njima su dobile opise, a naslovi su ispravljeni. Fotografije koje se učitavaju sa drugih sajtova (14 u dve vesti) još nemaju opis.</li>\n      <li><strong>PDF brošure i dokumenti</strong> uglavnom nisu prilagođeni čitačima ekrana, a neki su samo skenirane slike. Postepeno ih pretvaramo u obične stranice.</li>\n      <li><strong>Video snimci</strong> na YouTube kanalu ORS-a uglavnom imaju samo automatske titlove, koji nisu provereni.</li>\n      <li><strong>Engleska verzija</strong> je mašinski prevod, a starije vesti nisu prevedene.</li>\n      <li><strong>Zaštita obrazaca od robota</strong> (Cloudflare Turnstile) većini posetilaca nije vidljiva, ali u retkim slučajevima traži potvrdu klikom. Ako ne možete da je prođete, prijavu pošaljite mejlom ili telefonom helperu.</li>\n      <li><strong>Mapa podružnica</strong> je slika; isti podaci (gradovi, telefoni i adrese) su i u spisku ispod mape.</li>\n      <li><strong>Sadržaj sa drugih sajtova</strong> (YouTube plejer, prozor za kolačiće Google-a ako ga uključimo) ne kontrolišemo mi, pa ne možemo da garantujemo njegovu pristupačnost.</li>\n    </ul>"
+      "sadrzaj": "<h3>Neusklađenost sa standardom</h3><ul><li><strong>PDF brošure i dokumenti.</strong> Mnogi stariji PDF dokumenti nemaju strukturu naslova i opise slika, a neki su bili samo skenirane slike (WCAG 1.1.1, 1.3.1 i 2.4.2; <span data-notr>EN 301 549</span>, poglavlje 10). Pet brošura je dobilo prepoznat tekst, pa se mogu pretraživati i čitati čitačem ekrana, a 17 brošura postoji i kao obične stranice. Ostale dokumente postepeno pretvaramo u stranice.</li><li><strong>Video snimci.</strong> Snimci sa <span data-notr>YouTube</span> kanala ORS-a uglavnom imaju samo automatske titlove, koji nisu provereni, i nemaju opis slike za slepe (WCAG 1.2.2, 1.2.3 i 1.2.5). Proverene titlove dodaćemo uz nove snimke i postepeno uz najgledanije stare.</li><li><strong>Slike u starim vestima.</strong> Vesti od 2015. godine prenete su sa ranijeg sajta. Fotografije u njima su dobile opise, a naslovi su ispravljeni, ali 14 fotografija koje se učitavaju sa drugih sajtova, u dve vesti, još nema opis (WCAG 1.1.1).</li></ul><h3>Ostala ograničenja</h3><ul><li><strong>Engleska verzija</strong> je mašinski prevod celog sajta, uključujući brošure i stare vesti. Prevod još nije pregledao čovek, pa neki stručni izrazi mogu biti nejasni.</li><li><strong>Tekstovi o bolestima i brošure kao stranice</strong> su nacrti dok ih ne pregleda lekar. To ne utiče na pristupačnost, ali se sadržaj može menjati.</li></ul><h3>Sadržaj koji ne kontrolišemo</h3><ul><li><strong>Sadržaj sa drugih sajtova</strong>: <span data-notr>YouTube</span> plejer i, ako ga uključimo, prozor za kolačiće usluge <span data-notr>Google</span>. Njihovu pristupačnost ne možemo da garantujemo.</li><li><strong>Zaštita obrazaca od robota</strong> (<span data-notr>Cloudflare Turnstile</span>) većini posetilaca nije vidljiva, ali u retkim slučajevima traži potvrdu klikom. Ako ne možete da je prođete, javite se telefonom helperu.</li></ul><h3>Sadržaj sa zamenom</h3><ul><li><strong>Mapa podružnica</strong> je slika. Isti podaci (gradovi, telefoni i adrese) nalaze se u spisku ispod mape.</li></ul><p>Udruženje se ni za jedan deo sajta ne poziva na nesrazmerno opterećenje. Ako vam neki od ovih sadržaja treba u drugom obliku, na primer kao običan tekst, javite nam se (vidi „Prijavite problem“).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta je urađeno",
+      "nivo": "2",
+      "id": "sta-je-uradjeno",
+      "u_sadrzaju": "Šta je urađeno"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n      <li>Sajtom se može kretati samo tastaturom. Prvi taster Tab vodi na link „Preskoči na sadržaj“, a fokus je uvek jasno vidljiv.</li>\n      <li>Stranice imaju jasnu strukturu naslova, oznake delova i opise slika, pa se dobro čitaju čitačem ekrana.</li>\n      <li>Dugme „Prikaz“ (ikonica pristupačnosti u gornjoj traci) otvara panel u kome birate veličinu teksta u tri koraka, font za disleksiju, veći razmak, poravnanje levo, tamni režim, visok kontrast, istaknute linkove, režime vida, smanjene pokrete, veći kursor i jači fokus, režim čitanja, lenjir za čitanje i skrivanje slika. Brzi izbor „Slabiji vid“, „Disleksija“ ili „Migrena i vrtoglavica“ uključuje više opcija jednim klikom, a „Vrati podrazumevano“ sve isključuje odjednom. Sajt pamti izbor u vašem pregledaču.</li>\n      <li>Dugme „Čitaj naglas“ na dužim tekstovima čita stranicu glasom vašeg uređaja i ističe deo koji se upravo čita. Čitanje možete pauzirati i izabrati sporije ili brže čitanje.</li>\n      <li>Greške u obrascima prikazuju se tekstom, ne samo bojom, a fokus ide na prvo pogrešno polje.</li>\n      <li>Sajt postoji na latinici, ćirilici i engleskom jeziku. Jezik stranice je označen, pa čitač ekrana bira pravi izgovor.</li>\n      <li>Video se ne pokreće sam, a plejer traži titlove na jeziku stranice.</li>\n      <li>Sedamnaest brošura postoji i kao obične stranice, koje se lakše čitaju na telefonu i čitačem ekrana, na primer <a href=\"vodic-t2t.html\">vodič T2T</a> i <a href=\"priprema-za-pregled.html\">lista za pregled</a>. Stranice o bolestima i brošure imaju dugme za štampu i čuvanje kao PDF.</li>\n      <li>Najvažniji sadržaj postoji i jednostavnijim rečima, na stranici <a href=\"lako-za-citanje.html\">Lako za čitanje</a>.</li>\n      <li>Stručni pojmovi u tekstovima o bolestima i lekovima imaju oblačić sa kratkim objašnjenjem. Pojavljuje se i kad na pojam dođete tasterom Tab, ostaje dok ga čitate i sklanja se tasterom Esc.</li>\n      <li>Pretraga razume ćirilicu i latinicu zajedno, skraćenice i nazive lekova (na primer RA, SLE, Humira) i ispravlja manje greške u kucanju.</li>\n      <li>Brošure i stranice o bolestima možete sačuvati za čitanje bez interneta, a sajt možete dodati na početni ekran telefona.</li>\n      <li>Problem sa pristupačnošću možete prijaviti kratkim obrascem sa svake stranice, bez slanja ličnih podataka.</li>\n    </ul>"
     },
     {
       "_block": "naslov",
@@ -52,7 +56,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Ocena je samoprocena udruženja. Sajt je proveren:</p><ul><li>automatskim alatom axe (WCAG 2.0, 2.1 i 2.2 AA) na svih oko 1.700 stranica, u svetloj i tamnoj temi i u visokom kontrastu, a nova provera se pokreće svake nedelje;</li><li>ručno: samo tastaturom, uvećanjem do 200% i širinom ekrana od 320 piksela;</li><li>simulacijom čitača ekrana na 15 najvažnijih stranica (početna, bolesti, lekovi, prvi koraci posle dijagnoze, podrška, članstvo, kontakt, pretraga, rečnik, brošura): oznake delova stranice, redosled naslova, redosled fokusa i nazivi dugmadi i linkova, na latinici, ćirilici i engleskom.</li></ul><p>Provera sa ljudima koji svakodnevno koriste čitač ekrana i sa starijim članovima udruženja je u planu pre zvaničnog pokretanja sajta.</p>"
+      "sadrzaj": "<p>Ocena je <strong>samoprocena</strong> udruženja. Spoljna stručna provera još nije rađena. Sajt je proveren:</p><ul><li>automatskim alatom <span data-notr>axe</span> (pravila za WCAG 2.0, 2.1 i 2.2, nivoi <span data-notr>A</span> i AA) na svih 1.673 stranice sajta, 4. 12. 2026, bez ijedne greške. Ista provera se pokreće posle svake izmene na glavnim stranicama i jednom nedeljno na svim stranicama, u svetloj i tamnoj temi, na latinici, ćirilici i engleskom;</li><li>ručno: samo tastaturom, uvećanjem do 200% i širinom ekrana od 320 piksela;</li><li>simulacijom čitača ekrana na 15 najvažnijih stranica: oznake delova stranice, redosled naslova, redosled fokusa i nazivi dugmadi i linkova.</li></ul><p>Automatski alati pronalaze samo deo mogućih problema. <strong>Još nije urađeno:</strong> provera sa ljudima koji svakodnevno koriste čitač ekrana (<span data-notr>NVDA</span> i <span data-notr>VoiceOver</span>) i sa starijim članovima udruženja. Ona je u planu pre zvaničnog pokretanja sajta, a izjavu ćemo posle nje dopuniti.</p>"
     },
     {
       "_block": "naslov",
@@ -63,7 +67,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Ako nešto na sajtu ne možete da koristite, izaberite <strong>„Nešto ne mogu da pročitam“</strong> na dnu bilo koje stranice, javite nam na <a href=\"mailto:udruzenje@ors.rs?subject=Pristupa%C4%8Dnost%20sajta\">udruzenje@ors.rs</a> ili pozovite helpera na <a href=\"tel:+381603344692\" data-notr>060 33 44 692</a>. Napišite koju stranicu ste otvorili, šta ste pokušali da uradite i, ako želite, koji uređaj i pomoćnu tehnologiju koristite. Odgovorićemo u roku od 15 dana, a sadržaj koji vam treba poslaćemo i u drugom obliku, na primer kao tekst u poruci.</p>"
+      "sadrzaj": "<p>Ako nešto na sajtu ne možete da pročitate ili koristite, izaberite <strong>„Nešto ne mogu da pročitam“</strong> na dnu bilo koje stranice ili u panelu „Prikaz i pristupačnost“. Otvoriće se kratak obrazac: opišite šta ne radi, a adresa stranice se šalje sama. E-poštu upisujete samo ako želite odgovor.</p><p>Možete pisati i na <a href=\"mailto:udruzenje@ors.rs?subject=Pristupa%C4%8Dnost%20sajta\">udruzenje@ors.rs</a> ili pozvati helpera na <a href=\"tel:+381603344692\" data-notr>060 33 44 692</a>. Korisno je da napišete koju stranicu ste otvorili, šta ste pokušali da uradite i, ako želite, koji uređaj i pomoćnu tehnologiju koristite. Odgovorićemo u roku od 15 dana, a sadržaj koji vam treba poslaćemo i u drugom obliku, na primer kao tekst u poruci.</p>"
     },
     {
       "_block": "naslov",
@@ -74,7 +78,18 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Ako ne odgovorimo u roku ili niste zadovoljni odgovorom, možete se obratiti <a href=\"https://ravnopravnost.gov.rs/\">Povereniku za zaštitu ravnopravnosti</a>, koji postupa po pritužbama zbog diskriminacije osoba sa invaliditetom.</p>"
+      "sadrzaj": "<p>Ako ne odgovorimo u roku ili niste zadovoljni odgovorom, možete se obratiti <a href=\"https://ravnopravnost.gov.rs/\">Povereniku za zaštitu ravnopravnosti</a>. Poverenik je nezavisan državni organ koji postupa po pritužbama zbog diskriminacije, uključujući diskriminaciju osoba sa invaliditetom.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Tehnički podaci",
+      "nivo": "2",
+      "id": "tehnicki-podaci",
+      "u_sadrzaju": "Tehnički podaci"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pristupačnost sajta zavisi od ovih tehnologija: <span data-notr>HTML</span>, <span data-notr>CSS</span>, <span data-notr>WAI-ARIA</span> i <span data-notr>JavaScript</span>.</p>"
     }
   ],
   "bocno": [

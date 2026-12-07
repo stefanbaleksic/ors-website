@@ -17,6 +17,14 @@
   },
   {
     "datum": "2026-12-05",
+    "naslov": "Izjava o pristupačnosti po evropskom modelu",
+    "opis": "Izjava sada prati model Evropske unije: koliko je sajt usklađen sa WCAG 2.2 AA, šta još nije pristupačno i zašto, kako je sajt proveren i kome se možete obratiti ako problem ne rešimo.",
+    "link": "pristupacnost.html",
+    "naslov_en": "Accessibility statement following the European model",
+    "opis_en": "The statement now follows the European Union model: how far the website complies with WCAG 2.2 AA, what is not yet accessible and why, how the website was checked and whom you can contact if we do not solve a problem."
+  },
+  {
+    "datum": "2026-12-05",
     "naslov": "Ceo izveštaj sa konferencije AGORA 2026",
     "opis": "Vest o prvom mestu ORS virtuelnog asistenta na konferenciji AGORA 2026 u Sofiji sada donosi ceo izveštaj Ljiljane Stupar: radionice o veštačkoj inteligenciji, vakcinaciji, poverenju u lečenje, ishrani, mentalnom zdravlju i remisiji, sa fotografijama i pobedničkim posterom.",
     "link": "vest-832.html",
