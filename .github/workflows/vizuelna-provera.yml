@@ -1,0 +1,116 @@
+# Vizuelna provera pri svakom pull request-u: pravi sajt PRE izmene (main) i POSLE izmene (PR),
+# snima 19 glavnih stranica na računaru i telefonu, u svetloj i tamnoj temi (76 snimaka), i poredi ih piksel po piksel.
+# Ako se izgled promenio, provera pada, a na PR-u se pojavi komentar sa spiskom stranica i vezom ka slikama
+# „pre | posle | razlika“. Namerna promena izgleda se odobrava oznakom „izgled-odobren“ na PR-u (provera se sama ponovi).
+# Obe verzije se snimaju na istoj mašini u istom trenutku, pa fontovi i datumi ne prave lažne razlike.
+name: Vizuelna provera
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+    paths-ignore:
+      - "**.md"
+  workflow_dispatch:
+
+concurrency:
+  group: vizuelna-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: write   # komentar sa rezultatom na PR-u
+  issues: write          # oznaka izgled-odobren (oznake PR-a su oznake Issue-a)
+
+jobs:
+  snimci:
+    # oznake koje nisu izgled-odobren ne pokreću proveru ponovo
+    if: ${{ (github.event.action != 'labeled' && github.event.action != 'unlabeled') || github.event.label.name == 'izgled-odobren' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # build.py čita datume izmena iz istorije
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Biblioteke
+        run: |
+          pip install "pillow>=11.3" "numpy>=2"
+          cd alati && npm install --no-save --no-audit --no-fund playwright@1.49.1 pixelmatch@5.3.0 pngjs@7.0.0
+          npx playwright install --with-deps chromium
+
+      - name: AVIF keš
+        uses: actions/cache@v4
+        with:
+          path: |
+            avif-kes
+            static/img/_sirine
+          key: avif-${{ github.run_id }}
+          restore-keys: avif-
+
+      # Prvo verzija pre izmene (u posebnoj fascikli), pa verzija sa izmenom; AVIF keš je zajednički.
+      - name: Sajt pre izmene
+        run: |
+          BAZA=${{ github.event.pull_request.base.sha || 'origin/main' }}
+          git worktree add /tmp/baza "$BAZA"
+          ln -s "$PWD/avif-kes" /tmp/baza/avif-kes
+          (cd /tmp/baza && python3 build.py > /dev/null)
+
+      - name: Sajt posle izmene
+        run: python3 build.py > /dev/null
+
+      - name: Poređenje snimaka
+        id: poredjenje
+        continue-on-error: true
+        run: |
+          (node alati/server-brotli.js /tmp/baza/dist 8771 > /dev/null 2>&1 &)
+          (node alati/server-brotli.js dist 8772 > /dev/null 2>&1 &)
+          sleep 2
+          cd alati && node vizuelna-provera.js http://127.0.0.1:8771/ http://127.0.0.1:8772/ ../vizuelno
+
+      - name: Slike razlika
+        id: prilog
+        if: ${{ steps.poredjenje.outcome == 'failure' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: vizuelne-razlike
+          path: vizuelno/
+          retention-days: 14
+
+      - name: Izveštaj i komentar na PR-u
+        if: ${{ always() && github.event_name == 'pull_request' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISHOD: ${{ steps.poredjenje.outcome }}
+          PRILOG: ${{ steps.prilog.outputs.artifact-url }}
+          ODOBRENO: ${{ contains(github.event.pull_request.labels.*.name, 'izgled-odobren') }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          gh label create izgled-odobren --color 1B735D --description "Promena izgleda je namerna (vizuelna provera prolazi)" 2>/dev/null || true
+          {
+            echo "<!-- vizuelna-provera -->"
+            [ -f vizuelno/izvestaj.md ] && cat vizuelno/izvestaj.md || echo "Vizuelna provera nije završena, vidi zapis."
+            if [ -n "$PRILOG" ]; then echo; echo "**[Preuzmi slike pre / posle / razlika]($PRILOG)**"; fi
+            if [ "$ISHOD" = "failure" ] && [ "$ODOBRENO" = "true" ]; then echo; echo "Oznaka \`izgled-odobren\` je postavljena: promena je prihvaćena kao namerna. ✅"; fi
+            echo; echo "<sub>Zapis: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}</sub>"
+          } > komentar.md
+          cat komentar.md >> "$GITHUB_STEP_SUMMARY"
+          ID=$(gh api "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments?per_page=100" --jq '[.[] | select(.body | startswith("<!-- vizuelna-provera -->"))][0].id // empty')
+          if [ -n "$ID" ]; then
+            gh api -X PATCH "repos/${GITHUB_REPOSITORY}/issues/comments/${ID}" -F body=@komentar.md > /dev/null
+          else
+            gh api -X POST "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments" -F body=@komentar.md > /dev/null
+          fi
+
+      - name: Rezultat
+        if: ${{ steps.poredjenje.outcome == 'failure' && !contains(github.event.pull_request.labels.*.name, 'izgled-odobren') }}
+        run: |
+          echo "::error::Izgled se promenio. Pogledajte slike razlika; ako je promena namerna, dodajte PR-u oznaku izgled-odobren."
+          exit 1
