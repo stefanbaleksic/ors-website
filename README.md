@@ -49,6 +49,12 @@ Skripta vraća grešku ako nešto nije u redu, pa se ništa ne objavljuje dok sv
 - Svaka stranica se lepo štampa (bez menija; spoljni linkovi dobijaju adresu u zagradi). Listići za štampu su na `listici.html`.
 - Duži tekstovi imaju dugme „Čitaj naglas“ (glas uređaja, bez spoljnih servisa).
 
+## Deljenje na društvenim mrežama
+
+- **Dugmad „Podelite“** ispod svake vesti (`vest-*`) i brošure (`vodic-*`): Facebook, WhatsApp, Viber, e-pošta, „Kopirajte link“ i na telefonu „Podelite…“ (sistemski meni). To su obični linkovi, bez skripti i piksela mreža: niko ne saznaje za posetu dok posetilac sam ne klikne. Kod: `deli_html` / `deli_popuni` u `build.py`, `static/css/components/share-buttons.css`, kraj `static/js/site.js`.
+- **Gotove slike za mreže**: za svaku vest od `MREZE_OD_GODINE` (podrazumevano pre dve godine) build pravi objavu za Instagram (1080×1350), priču (1080×1920) i Facebook objavu (1200×630) u `dist/static/mreze/`. Šabloni su u `slike_za_mreze.py`, fontovi u `alati/fontovi/` (napravljeni skriptom `alati/fontovi-za-slike.py` od fontova sajta). Slike se čuvaju u `avif-kes/mreze/`, pa se prave samo za nove ili izmenjene vesti.
+- Stranica **`za-mreze.html`** (noindex, nije u meniju) ima sve slike za preuzimanje i gotov tekst za objavu sa dugmetom „Kopirajte tekst“.
+
 ## Slike
 
 - Sve slike sa ors.rs su preuzete i pretvorene u WebP (`static/ors-slike/`, 286 naslovnih slika vesti). Ponovno preuzimanje: `python3 alati/preuzmi.py` (koristi `cwebp` ako postoji, inače Pillow: `pip install pillow`).

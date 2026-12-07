@@ -439,6 +439,68 @@ def stampa_dugme(ime_fajla):
             % (SAJT_URL.replace("https://", ""), ime_fajla))
 
 
+# ---------------------------------------------------------------- Dugmad za deljenje (vesti i brošure)
+# Obični linkovi, bez skripti i piksela društvenih mreža: ništa ne odlazi Facebook-u ni drugima dok posetilac ne klikne.
+# Adresa i naslov se upisuju na kraju, za svako pismo posebno (oznake @@DELI-URL@@ i @@DELI-TEKST@@, deli_popuni).
+DELI_STRANICE = ("vest-", "vodic-")
+DELI_IKONE = {
+    "facebook": '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 21v-7.2h2.4l.4-2.9H14V9.1c0-.8.3-1.4 1.4-1.4h1.5V5.2c-.3 0-1.1-.1-2.2-.1-2.1 0-3.6 1.3-3.6 3.7v2.1H8.8v2.9h2.4V21" fill="currentColor"/></svg>',
+    "whatsapp": '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.3 19.7l1.1-3.9A8.3 8.3 0 1 1 8.6 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.2 8.1c.2-.4.5-.4.8-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c-.1.1-.2.3 0 .5.6 1 1.4 1.8 2.5 2.3.2.1.4.1.5-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .9-.7 1.7-1.6 1.8-.8.1-1.9-.1-3.6-1.1a9 9 0 0 1-3-3.2c-.7-1.3-.5-2.7.2-3.5z" fill="currentColor"/></svg>',
+    "viber": '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3c4.7 0 8 1.4 8 7.5S16.7 18 12 18c-.7 0-1.4 0-2-.1L7 21v-3.6C4.9 16.4 4 14.3 4 10.5 4 4.4 7.3 3 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.4 7.6c.2-.2.5-.2.7 0l1 1.2c.2.2.2.5 0 .7l-.5.5c.4.9 1.1 1.6 2 2l.5-.5c.2-.2.5-.2.7 0l1.2 1c.2.2.2.5 0 .7l-.6.7c-.3.3-.8.4-1.2.3-2.2-.7-3.8-2.3-4.5-4.5-.1-.4 0-.9.3-1.2z" fill="currentColor"/></svg>',
+    "mejl": OCTICONS["mejl"],
+    "link": '<svg aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 16 16"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"/></svg>',
+    "deli": '<svg aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 16 16"><path d="M3.75 6.5a.25.25 0 0 0-.25.25v6.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-6.5a.25.25 0 0 0-.25-.25h-1a.75.75 0 0 1 0-1.5h1c.966 0 1.75.784 1.75 1.75v6.5A1.75 1.75 0 0 1 12.25 15h-8.5A1.75 1.75 0 0 1 2 13.25v-6.5C2 5.784 2.784 5 3.75 5h1a.75.75 0 0 1 0 1.5ZM7.47.22a.749.749 0 0 1 1.06 0l2.5 2.5a.749.749 0 0 1-1.042 1.08L8.75 2.56v7.69a.75.75 0 0 1-1.5 0V2.56L6.012 3.8a.749.749 0 0 1-1.042-1.08Z"/></svg>',
+}
+
+
+def deli_html(ime_fajla):
+    """Odeljak „Podelite“ ispod vesti i brošure: Facebook, WhatsApp, Viber, e-pošta, kopiranje linka i deljenje iz telefona."""
+    if not ime_fajla.startswith(DELI_STRANICE):
+        return ""
+    vest = ime_fajla.startswith("vest-")
+    naslov = _par("Podelite ovaj tekst" if vest else "Podelite ovu brošuru", "Share this article" if vest else "Share this guide")
+    stavke = [
+        ("deli", '<button type="button" class="deli-dugme" data-deli-telefon hidden>%s<span>%s</span></button>', "Podelite…", "Share…"),
+        ("facebook", '<a class="deli-dugme" href="https://www.facebook.com/sharer/sharer.php?u=@@DELI-URL@@" rel="noopener noreferrer">%s<span data-notr>%s</span></a>', "Facebook", "Facebook"),
+        ("whatsapp", '<a class="deli-dugme" href="https://wa.me/?text=@@DELI-TEKST@@" rel="noopener noreferrer">%s<span data-notr>%s</span></a>', "WhatsApp", "WhatsApp"),
+        ("viber", '<a class="deli-dugme" href="viber://forward?text=@@DELI-TEKST@@">%s<span data-notr>%s</span></a>', "Viber", "Viber"),
+        ("mejl", '<a class="deli-dugme" href="mailto:?subject=@@DELI-NASLOV@@&amp;body=@@DELI-TEKST@@">%s<span>%s</span></a>', "E-pošta", "Email"),
+        ("link", '<button type="button" class="deli-dugme" data-deli-kopiraj hidden>%s<span>%s</span></button>', "Kopirajte link", "Copy link"),
+    ]
+    li = []
+    for ikona, sablon, sr, en_ in stavke:
+        x = sablon % (DELI_IKONE[ikona], sr)
+        _par(x, sablon % (DELI_IKONE[ikona], en_))
+        _par("%s<span>%s</span>" % (DELI_IKONE[ikona], sr), "%s<span>%s</span>" % (DELI_IKONE[ikona], en_))   # segment je unutrašnjost dugmeta
+        li.append("<li>%s</li>" % x)
+    napomena = _par("Ovo su obični linkovi: Facebook i ostali ne saznaju da ste otvorili stranicu dok sami ne kliknete.",
+                    "These are plain links: Facebook and the others do not know you opened this page unless you click.")
+    return ('<section class="deli ne-stampaj" aria-labelledby="deli-naslov"><h2 id="deli-naslov" class="deli-naslov">%s</h2>'
+            '<ul class="deli-lista">%s</ul><p class="deli-napomena">%s</p>'
+            '<p class="deli-status" role="status" data-deli-status></p><p hidden data-deli-poruka>%s</p></section>'
+            % (naslov, "".join(li), napomena, _par("Link je kopiran.", "Link copied.")))
+
+
+def deli_ispod(telo, ime_fajla, meta):
+    """Brošure (vodic-) dobijaju odeljak za deljenje ispod teksta; vesti ga imaju u samom članku (stranica_clanka)."""
+    if meta.get("noindex") or not ime_fajla.startswith("vodic-"):
+        return ""
+    return '<div class="wrap">%s</div>' % deli_html(ime_fajla)
+
+
+def deli_popuni(s, ime, pismo):
+    """Upisuje adresu stranice i naslov (na pismu/jeziku stranice) u linkove za deljenje."""
+    if "@@DELI-" not in s:
+        return s
+    from urllib.parse import quote
+    url = "%s/%s%s" % (SAJT_URL, PREFIKS[pismo], ime)
+    m = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
+    naslov = _bez_html(m.group(1)) if m else ""
+    return (s.replace("@@DELI-URL@@", quote(url, safe=""))
+             .replace("@@DELI-NASLOV@@", quote(naslov, safe=""))
+             .replace("@@DELI-TEKST@@", quote(("%s %s" % (naslov, url)).strip(), safe="")))
+
+
 def citaj_dugme(ime_fajla, pismo, root):
     """Ako postoji snimak srpskim neuralnim glasom (alati/glas.py), dugme pušta njega umesto glasa sa uređaja."""
     mp3 = os.path.join(STATIC, "audio", ime_fajla[:-5] + ".mp3")
@@ -780,7 +842,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <main id="sadrzaj">
 {zaglavlje_str}
 {telo}
-{medicinska_napomena(ime_fajla)}{pomogla_html(ime_fajla, meta)}</main>
+{deli_ispod(telo, ime_fajla, meta)}{medicinska_napomena(ime_fajla)}{pomogla_html(ime_fajla, meta)}</main>
 <footer class="podnozje"><div class="wrap">
   {BILTEN_PODNOZJE}
   <div class="kolone">
@@ -957,19 +1019,25 @@ def _dovoljno_velika(pun, w_min=600, h_min=315):
         return False
 
 
-def og_slika_za(id_vesti, put):
-    """Adresa naslovne fotografije za deljenje (1200×630) ako je izvorna slika dovoljno velika; inače None (ostaje opšta slika)."""
+def lokalna_slika(put):
+    """Putanja do fajla naslovne slike vesti na disku (WebP ako postoji, za SVG znak njegov PNG); None ako je nema."""
     put = raster_za(_cms_put(put))
     if not put or put.startswith("http") or not LOKALNE_SLIKE:
         return None
     for p in (_bez_sudara(os.path.splitext(put)[0] + ".webp"), _bez_sudara(put)):
         pun = os.path.join(STATIC, "ors-slike", unquote(p))
         if os.path.exists(pun):
-            if not _dovoljno_velika(pun):   # premala slika: ostaje opšta slika (inače bi og:image vodio na nepostojeći fajl)
-                return None
-            OG_SLIKE["vest-%s.jpg" % id_vesti] = pun
-            return "static/og/vest-%s.jpg" % id_vesti
+            return pun
     return None
+
+
+def og_slika_za(id_vesti, put):
+    """Adresa naslovne fotografije za deljenje (1200×630) ako je izvorna slika dovoljno velika; inače None (ostaje opšta slika)."""
+    pun = lokalna_slika(put)
+    if not pun or not _dovoljno_velika(pun):   # premala slika: ostaje opšta slika (inače bi og:image vodio na nepostojeći fajl)
+        return None
+    OG_SLIKE["vest-%s.jpg" % id_vesti] = pun
+    return "static/og/vest-%s.jpg" % id_vesti
 
 
 def og_iz_tela(ime, telo):
@@ -1615,6 +1683,8 @@ def napravi_avif():
     # stare kopije (zamenjene ili obrisane fotografije) se brišu iz keša
     koriste = {os.path.normpath(os.path.join(AVIF_KES, unquote(i))) for i in list(AVIF_POTREBNE.values()) + list(_AVIF_LOSE)}
     for koren, _, fajlovi in os.walk(AVIF_KES):
+        if os.path.relpath(koren, AVIF_KES).split(os.sep)[0] == "mreze":   # slike za mreže čisti napravi_slike_za_mreze
+            continue
         for f in fajlovi:
             p = os.path.normpath(os.path.join(koren, f))
             if p not in koriste and os.path.normpath(p[:-5]) not in koriste:
@@ -3162,7 +3232,7 @@ def stranica_clanka(a, arhiva, i):
         _par(*uk)
         stari += '<section class="ukratko" aria-labelledby="ukratko-naslov"><h2 id="ukratko-naslov">Ukratko</h2><p>%s</p></section>' % uk[0]
     telo = ('<div class="wrap sadrzaj-raspored"><article class="tekst clanak">%s<p class="clanak-meta dateline"><time datetime="%s">%s</time>%s</p>%s%s%s</article>%s</div>'
-            % (blok_autora(a), a["datum"], lep_datum(a["datum"]), oznake_tema(a["teme"]), stari, telo_clanka(a), navig, bocno))
+            % (blok_autora(a), a["datum"], lep_datum(a["datum"]), oznake_tema(a["teme"]), stari, telo_clanka(a) + (deli_html("vest-%d.html" % a["id"]) if a["id"] else ""), navig, bocno))
     # Opis za pretraživače: izvod, a ako je prekratak ili prazan (npr. „Kliknite ovde za download“), naslov teksta
     opis = a["izvod"] if len(_bez_html(a.get("izvod") or "")) >= 50 else a["naslov"]
     meta = {"naslov": html.escape(a["naslov"], quote=False), "opis": opis, "meni": "dogadjaji", "datum": a["datum"],
@@ -3251,6 +3321,98 @@ def stranica_godine(g, clanci):
             "mrvice": [("Događaji i vesti", "dogadjaji.html"), ("Arhiva vesti", "arhiva.html")],
             "uvod": "%d tekstova, od najnovijeg ka najstarijem." % len(clanci)}
     return meta, '<div class="wrap" style="padding-top:28px;padding-bottom:64px">%s<ul class="arhiva-lista arhiva-siroka">%s</ul></div>' % (pretraga(len(clanci), clanci), "".join(delovi))
+
+
+# ---------------------------------------------------------------- Slike za Instagram i Facebook
+# Za svaku vest od MREZE_OD_GODINE: objava 4:5, priča 9:16 i Facebook 1200×630 u ORS stilu (slike_za_mreze.py),
+# u dist/static/mreze/. Stranica za-mreze.html (noindex, nije u meniju) ih prikazuje sa gotovim tekstom za objavu.
+# Slike se čuvaju u avif-kes/mreze/ (GitHub Actions ga pamti), pa se prave samo za nove ili izmenjene vesti.
+MREZE_OD_GODINE = DANAS_GODINA - 2
+MREZE_STRANICA = "za-mreze.html"
+MREZE_VRSTE = [("instagram", "Instagram objava", "1080 × 1350"), ("prica", "Priča (Instagram, Facebook)", "1080 × 1920"),
+               ("facebook", "Facebook objava", "1200 × 630")]
+
+
+def _vesti_za_mreze(arhiva):
+    return [a for a in arhiva if a.get("id") and int(a["datum"][:4]) >= MREZE_OD_GODINE]
+
+
+def _podaci_za_mreze(a):
+    foto = lokalna_slika(a["slika"]) if a.get("slika") else None
+    return {"id": a["id"], "naslov": _bez_html(a["naslov"]), "datum": lep_datum(a["datum"]),
+            "tema": TEME.get(a["teme"][0], ("Vesti",))[0] if a.get("teme") else "Vesti",
+            "adresa": SAJT_URL.split("//", 1)[-1].replace("www.", ""), "foto": foto,
+            "znak": bool(foto) and je_znak(a["slika"])}
+
+
+def napravi_slike_za_mreze(arhiva):
+    try:
+        import slike_za_mreze
+    except ImportError:   # nema Pillow-a
+        return 0
+    import hashlib
+    izlaz = os.path.join(DIST, "static", "mreze")
+    kes = os.path.join(AVIF_KES, "mreze")
+    os.makedirs(izlaz, exist_ok=True)
+    h_koda = hashlib.sha1()
+    for p in [slike_za_mreze.__file__, slike_za_mreze.LOGO] + sorted(glob.glob(os.path.join(slike_za_mreze.FONTOVI, "*.ttf"))):
+        with open(p, "rb") as f:
+            h_koda.update(f.read())
+    novih, koriste = 0, set()
+    for a in _vesti_za_mreze(arhiva):
+        v = _podaci_za_mreze(a)
+        h = hashlib.sha1(h_koda.digest() + json.dumps(v, sort_keys=True).encode())
+        if v["foto"]:
+            st = os.stat(v["foto"])
+            h.update(("%d-%d" % (st.st_size, int(st.st_mtime))).encode())
+        mapa = os.path.join(kes, h.hexdigest()[:16])
+        koriste.add(os.path.basename(mapa))
+        imena = ["vest-%s-%s.jpg" % (a["id"], x) for x, _, _ in MREZE_VRSTE]
+        if not all(os.path.exists(os.path.join(mapa, i)) for i in imena):
+            try:
+                slike_za_mreze.napravi(v, mapa)
+                novih += 1
+            except Exception as e:
+                print("Slike za mreže: vest %s nije uspela (%s)" % (a["id"], e))
+                continue
+        for i in imena:
+            shutil.copyfile(os.path.join(mapa, i), os.path.join(izlaz, i))
+    for d in os.listdir(kes):   # izmenjene i stare vesti: kopije se brišu iz keša
+        if d not in koriste:
+            shutil.rmtree(os.path.join(kes, d), ignore_errors=True)
+    return novih
+
+
+def stranica_za_mreze(arhiva):
+    """Spisak vesti sa gotovim slikama i tekstom za objavu (za onoga ko vodi društvene mreže udruženja)."""
+    kartice = []
+    for a in _vesti_za_mreze(arhiva):
+        nas = _bez_html(a["naslov"])
+        izv = _bez_html(a.get("izvod") or "")
+        if izv.lower().startswith(nas.lower()[:40]) or len(izv) < 50:
+            izv = ""
+        link = "%s/vest-%d.html" % (SAJT_URL, a["id"])
+        tekst = nas + ("\n\n" + izv if izv else "") + "\n\nPročitajte više: " + link
+        slike = "".join(
+            '<li><a href="{{ROOT}}static/mreze/vest-%d-%s.jpg" download>%s</a> <span class="tekst-prigusen">%s</span></li>' % (a["id"], x, opis, dim)
+            for x, opis, dim in MREZE_VRSTE)
+        kartice.append(
+            '<li class="mreze-vest" data-notr><img src="{{ROOT}}static/mreze/vest-%d-instagram.jpg" width="216" height="270" loading="lazy" alt="">'
+            '<div><h2 class="naslov-mali"><a href="vest-%d.html">%s</a></h2><p class="tekst-prigusen">%s</p>'
+            '<ul class="mreze-preuzmi">%s</ul>'
+            '<label for="mreze-tekst-%d">Tekst za objavu</label>'
+            '<textarea id="mreze-tekst-%d" rows="5" readonly>%s</textarea>'
+            '<button type="button" class="kopiraj" data-kopiraj="%s" data-gotovo="Kopirano">Kopirajte tekst</button></div></li>'
+            % (a["id"], a["id"], html.escape(nas, quote=False), lep_datum(a["datum"]), slike, a["id"], a["id"],
+               html.escape(tekst, quote=False), html.escape(tekst, quote=True)))
+    telo = ('<div class="wrap mreze-strana"><div class="tekst"><p>Za svaku vest od %d. godine sajt sam pravi tri slike u ORS stilu: '
+            'objavu za Instagram, priču i objavu za Facebook. Preuzmite sliku, kopirajte tekst i objavite. '
+            'Slike se prave iznova pri svakoj objavi sajta, pa nova vest ovde stigne čim se objavi.</p>'
+            '<p>Instagram ne pravi linkove u opisu objave, zato tamo napišite „link je u opisu profila“ ili podelite priču sa nalepnicom za link.</p></div>'
+            '<ul class="mreze-spisak">%s</ul></div>' % (MREZE_OD_GODINE, "".join(kartice)))
+    meta = {"naslov": "Slike za društvene mreže", "noindex": True, "opis": "Gotove slike i tekst za objavu vesti na Instagramu i Facebook-u.",
+            "mrvice": [("Događaji i vesti", "dogadjaji.html")]}
+    return MREZE_STRANICA, meta, telo
 
 
 def stranica_teme(t, arhiva):
@@ -4152,6 +4314,7 @@ def napravi():
             strane.append(("vest-%d.html" % a["id"], meta, telo))
     if not KOMPAKTNO:
         strane.extend(stranice_cms_pregleda(arhiva, ctx))
+        strane.append(stranica_za_mreze(arhiva))
     for t in TEME:
         if any(t in a["teme"] for a in arhiva):
             meta, telo = stranica_teme(t, arhiva)
@@ -4160,7 +4323,7 @@ def napravi():
     os.makedirs(os.path.join(DIST, "en"))
     en = PrevodilacEn(os.path.join(SRC, "prevodi", "en.json"), os.path.join(SRC, "prevodi", "en-nedostaje.json"))
     _par(MED_NAPOMENA, MED_NAPOMENA_EN)
-    meni_html(""), mreze_html()  # registruju engleske parove pre učitavanja rečnika
+    meni_html(""), mreze_html(), deli_html("vest-0.html"), deli_html("vodic-0.html")  # registruju engleske parove pre učitavanja rečnika
     _par(IKONA_PRISTUPACNOST + "<span>Prikaz i pristupačnost</span>", IKONA_PRISTUPACNOST + "<span>Display and accessibility</span>")
     for p_ in PREFIKS:
         jezik_meni(p_, {q: PREFIKS[q] for q in PREFIKS})
@@ -4201,6 +4364,7 @@ def napravi():
             if ime not in en_potpune:  # Google ne treba da dobije link ka neprevedenoj (noindex) engleskoj verziji
                 s = re.sub(r'<link rel="alternate" hreflang="en" href="[^"]*">\n', "", s)
             s = s.replace("<!--HERO-JEZICI-->", HERO_JEZICI[pismo])
+            s = deli_popuni(s, ime, pismo)
             s = poveži_recnik(s, pismo, ime)
             s = lokalni_storage(s, root, pismo)
             if meta.get("noindex") and not meta.get("sva_pisma"):  # samo latinica: izbor pisma/jezika vodi na početnu tog pisma
@@ -4288,7 +4452,9 @@ def napravi():
     with open(os.path.join(DIST, ".well-known", "security.txt"), "w") as f:
         f.write("Contact: mailto:%s\nExpires: %s\nPreferred-Languages: sr, en\nCanonical: %s/.well-known/security.txt\n" % (BEZBEDNOST_KONTAKT, istek, SAJT_URL))
     napravi_og_slike()
+    mreze_novih = napravi_slike_za_mreze(ARHIVA)
     en.sacuvaj_nedostaje()
+    print("Slike za mreže: %d vesti od %d. (%d novih)" % (len(_vesti_za_mreze(ARHIVA)), MREZE_OD_GODINE, mreze_novih))
     if avif_ukupno:
         print("AVIF: %d fotografija (%d novih)" % (avif_ukupno, avif_novih))
     print("Napravljeno %d stranica (latinica, ćirilica, engleski) u %s. Slike: %s" % (len(strane), DIST, "lokalne" if LOKALNE_SLIKE else "sa ors.rs"))

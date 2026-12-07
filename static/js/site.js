@@ -1994,3 +1994,34 @@ var ORS_SACUVANO = 'sacuvano-ors';
 
   ukljuci();
 })();
+
+/* --- Deljenje vesti i brošura: sistemski meni telefona (Web Share) i kopiranje linka. Bez skripti društvenih mreža. --- */
+(function () {
+  var odeljak = document.querySelector('.deli');
+  if (!odeljak) return;
+  var status = odeljak.querySelector('[data-deli-status]'), poruka = odeljak.querySelector('[data-deli-poruka]');
+  var adresa = location.href.split('#')[0], naslov = (document.querySelector('h1') || {}).textContent || document.title;
+  /* Linkovi nose zvaničnu adresu (ors.rs); na probnoj adresi se zamenjuje adresom ove stranice, da link radi i pre prelaska. */
+  var kanon = document.querySelector('link[rel="canonical"]');
+  if (kanon && kanon.href !== adresa) {
+    var stara = encodeURIComponent(kanon.href), nova = encodeURIComponent(adresa);
+    odeljak.querySelectorAll('a.deli-dugme').forEach(function (a) { a.href = a.getAttribute('href').split(stara).join(nova); });
+  }
+  var tel = odeljak.querySelector('[data-deli-telefon]');
+  if (tel && navigator.share) {
+    tel.hidden = false;
+    tel.addEventListener('click', function () { navigator.share({ title: naslov.trim(), url: adresa }).catch(function () {}); });
+  }
+  var kop = odeljak.querySelector('[data-deli-kopiraj]');
+  if (kop && navigator.clipboard) {
+    kop.hidden = false;
+    kop.addEventListener('click', function () {
+      navigator.clipboard.writeText(adresa).then(function () {
+        if (!status) return;
+        status.textContent = '';
+        setTimeout(function () { status.textContent = poruka ? poruka.textContent : '✓'; }, 50);
+        setTimeout(function () { status.textContent = ''; }, 4000);
+      }, function () {});
+    });
+  }
+})();
