@@ -1,0 +1,126 @@
+{
+  "naslov": "Svetski dan borbe protiv artritisa",
+  "meni": "dogadjaji",
+  "mrvice": [
+    {
+      "tekst": "Kalendar događaja",
+      "link": "dogadjaji.html"
+    }
+  ],
+  "opis": "Svetski dan borbe protiv artritisa, 12. oktobar: program ORS-a za ovu godinu, kako da se uključite i kako smo dan obeležavali ranijih godina.",
+  "uvod": "Svakog 12. oktobra pacijenti, lekari i udruženja širom sveta podsećaju koliko su važni rana dijagnoza, savremeno lečenje i podrška. ORS ovaj dan svake godine obeležava u Beogradu i podružnicama.",
+  "raspored": "prica",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "{{SVETSKI-DAN:OVE-GODINE}}"
+    },
+    {
+      "_block": "prica",
+      "korak": "O danu",
+      "naslov": "Zašto 12. oktobar",
+      "id": "zasto",
+      "tekst": "<p>Svetski dan borbe protiv artritisa ustanovila je 1996. godine međunarodna organizacija <span data-notr>Arthritis and Rheumatism International</span>. Danas ga EULAR i udruženja pacijenata iz cele Evrope obeležavaju zajedničkom temom.</p><p>U Srbiji od reumatoidnog artritisa boluje oko 35.000 odraslih, a oko 2.000 dece ima juvenilni idiopatski artritis. Što se bolest ranije prepozna, to je lečenje uspešnije.</p>",
+      "link": "bolest-reumatoidni-artritis.html",
+      "link_tekst": "Saznajte više o artritisu",
+      "slika": "/static/ors-slike/svetski-dan/sala-2022.webp",
+      "srcset": "{{ROOT}}static/ors-slike/svetski-dan/sala-2022-640.webp 640w, {{ROOT}}static/ors-slike/svetski-dan/sala-2022.webp 1200w",
+      "alt": "Puna sala na obeležavanju Svetskog dana borbe protiv artritisa 2022. godine",
+      "sirina": 1200,
+      "visina": 800
+    },
+    {
+      "_block": "prica",
+      "korak": "Širom Srbije",
+      "naslov": "U Beogradu i podružnicama",
+      "id": "podruznice",
+      "tekst": "<p>Predavanja lekara, štandovi sa brošurama, okupljanja na otvorenom i druženja. Podružnice u Nišu, Novom Sadu, Kragujevcu i Užicu dan obeležavaju svaka na svoj način.</p>",
+      "link": "kontakt.html#podruznice",
+      "link_tekst": "Podružnice i kontakti",
+      "slika": "/static/ors-slike/svetski-dan/niska-banja-2020.webp",
+      "srcset": "{{ROOT}}static/ors-slike/svetski-dan/niska-banja-2020-640.webp 640w, {{ROOT}}static/ors-slike/svetski-dan/niska-banja-2020.webp 1200w",
+      "alt": "Članovi podružnice Niš na skupu na otvorenom u Niškoj Banji 2020. godine",
+      "sirina": 1200,
+      "visina": 800
+    },
+    {
+      "_block": "prica",
+      "korak": "Za novinare",
+      "naslov": "Konferencija za medije",
+      "id": "mediji",
+      "tekst": "<p>Svake godine oko 12. oktobra ORS, uz podršku Udruženja reumatologa Srbije, drži konferenciju za medije. Pacijenti, lekari i predstavnici institucija govore o tome šta obolelima od artritisa najviše treba. Kampanje 2021. i 2024. godine imale su po skoro 40 objava u medijima.</p>",
+      "link": "za-medije.html",
+      "link_tekst": "Za medije: kontakt, logotipi, fotografije",
+      "slika": "/static/ors-slike/svetski-dan/konferencija-2021.webp",
+      "srcset": "{{ROOT}}static/ors-slike/svetski-dan/konferencija-2021-640.webp 640w, {{ROOT}}static/ors-slike/svetski-dan/konferencija-2021.webp 1200w",
+      "alt": "Govornici za stolom na konferenciji za medije povodom Svetskog dana borbe protiv artritisa 2021. godine u press centru",
+      "sirina": 1200,
+      "visina": 800
+    },
+    {
+      "_block": "veze",
+      "naslov": "Kako da se uključite",
+      "id": "ukljucite-se",
+      "stavke": [
+        {
+          "naslov": "Dođite na obeležavanje",
+          "opis": "Predavanja za pacijente u Beogradu i podružnicama.",
+          "link": "#ove-godine"
+        },
+        {
+          "naslov": "Podelite poruku",
+          "opis": "Oznaka #WorldArthritisDay i naše objave na mrežama.",
+          "link": "#podelite",
+          "rezeda": true
+        },
+        {
+          "naslov": "Postanite član",
+          "opis": "Članarina je 1000 dinara godišnje.",
+          "link": "clanstvo.html"
+        },
+        {
+          "naslov": "Podržite ORS",
+          "opis": "Donacija u bilo kom iznosu.",
+          "link": "donacije.html",
+          "rezeda": true
+        },
+        {
+          "naslov": "Razgovarajte sa helperom",
+          "opis": "Ako ste tek dobili dijagnozu.",
+          "link": "podrska-helperi.html"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Podelite poruku",
+      "nivo": "2",
+      "id": "podelite"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Oko 12. oktobra podelite našu objavu ili napišite kako vi živite sa artritisom, uz oznaku <span data-notr>#WorldArthritisDay</span>. Tako se vaša priča vidi zajedno sa pričama pacijenata iz cele Evrope. Pratite ORS na mrežama:</p>{{MREZE}}"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako smo obeležavali ranijih godina",
+      "nivo": "2",
+      "id": "ranije"
+    },
+    {
+      "_block": "html",
+      "kod": "{{SVETSKI-DAN:GODINE}}"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Ne propustite sledeći 12. oktobar",
+      "tekst": "<p>Program objavljujemo u biltenu i u kalendaru događaja. Prijavite se i javićemo vam na vreme.</p>",
+      "dugme_boja": "roze",
+      "dugme_link": "bilten.html",
+      "dugme_tekst": "Prijavite se na bilten"
+    }
+  ]
+}

@@ -5,6 +5,8 @@
   --motion-duration-short: .2s;     /* hover, chevron */
   --motion-duration-medium: .5s;    /* ulazak sadržaja i fotografija */
   --motion-duration-long: 1.2s;     /* brojači */
+  --motion-duration-page: .25s;     /* prelaz između stranica: nova stranica se pojavljuje */
+  --motion-duration-page-out: .15s; /* prelaz između stranica: stara nestaje */
   --motion-easing-out: cubic-bezier(.22, .61, .36, 1);
   --motion-easing-standard: cubic-bezier(.4, 0, .2, 1);
   --motion-reveal-distance: 14px;   /* koliko sadržaj „izranja“ odozdo */
