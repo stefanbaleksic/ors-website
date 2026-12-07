@@ -41,13 +41,31 @@ jobs:
           npm install -g --no-audit --no-fund @lhci/cli@0.15.1
 
       - name: AVIF keš
+
         uses: actions/cache@v4
+
         with:
-          path: |
-            avif-kes
-            static/img/_sirine
+
+          path: avif-kes
+
           key: avif-${{ github.run_id }}
+
           restore-keys: avif-
+
+
+      # Umanjene širine fotografija za srcset (build.py, odgovorne_svuda); poseban keš, da AVIF keš ostane isti.
+
+      - name: Keš širina slika
+
+        uses: actions/cache@v4
+
+        with:
+
+          path: static/img/_sirine
+
+          key: sirine-${{ github.run_id }}
+
+          restore-keys: sirine-
 
       - name: Pravljenje sajta
         run: python3 build.py > /dev/null

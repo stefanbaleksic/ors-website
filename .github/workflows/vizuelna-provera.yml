@@ -47,13 +47,31 @@ jobs:
           npx playwright install --with-deps chromium
 
       - name: AVIF keš
+
         uses: actions/cache@v4
+
         with:
-          path: |
-            avif-kes
-            static/img/_sirine
+
+          path: avif-kes
+
           key: avif-${{ github.run_id }}
+
           restore-keys: avif-
+
+
+      # Umanjene širine fotografija za srcset (build.py, odgovorne_svuda); poseban keš, da AVIF keš ostane isti.
+
+      - name: Keš širina slika
+
+        uses: actions/cache@v4
+
+        with:
+
+          path: static/img/_sirine
+
+          key: sirine-${{ github.run_id }}
+
+          restore-keys: sirine-
 
       # Prvo verzija pre izmene (u posebnoj fascikli), pa verzija sa izmenom; AVIF keš je zajednički.
       - name: Sajt pre izmene
