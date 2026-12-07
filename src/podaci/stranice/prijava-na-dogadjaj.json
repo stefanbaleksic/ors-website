@@ -1,0 +1,75 @@
+{
+  "naslov": "Prijava na događaj",
+  "meni": "dogadjaji",
+  "mrvice": [
+    {
+      "tekst": "Kalendar događaja",
+      "link": "dogadjaji.html"
+    }
+  ],
+  "opis": "Prijavite se na događaj, predavanje ili vežbe Udruženja obolelih od reumatskih bolesti Srbije (ORS).",
+  "uvod": "Izaberite događaj i ostavite kontakt. Ako ste upisali e-poštu, stiže vam potvrda, a ako se nešto promeni, javljamo vam se.",
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Radije telefonom?",
+      "telefon": "060 33 44 692",
+      "tekst": "<p>Helper vas može prijaviti i telefonom, radnim danima od 8 do 12 h.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Svi događaji",
+      "dugme_boja": "obrub",
+      "dugme_link": "dogadjaji.html",
+      "dugme_tekst": "Kalendar događaja",
+      "tekst": "<p>Redovne vežbe, predavanja i dani svesti koje obeležavamo.</p>"
+    }
+  ],
+  "blokovi": [
+    {
+      "_block": "obrazac",
+      "id": "prijava",
+      "vrsta": "dogadjaj",
+      "naslov": "Vaša prijava",
+      "mejl": "udruzenje@ors.rs",
+      "eposta_ili_telefon": true,
+      "polja": [
+        {
+          "oznaka": "Događaj",
+          "tip": "dogadjaj",
+          "obavezno": true
+        },
+        {
+          "oznaka": "Ime i prezime",
+          "tip": "tekst",
+          "obavezno": true,
+          "autocomplete": "name"
+        },
+        {
+          "oznaka": "E-pošta",
+          "tip": "eposta",
+          "pomoc": "Na ovu adresu šaljemo potvrdu prijave."
+        },
+        {
+          "oznaka": "Telefon",
+          "tip": "telefon"
+        },
+        {
+          "oznaka": "Broj osoba",
+          "tip": "broj",
+          "pomoc": "Ako dolazite sa pratiocem, upišite 2."
+        },
+        {
+          "oznaka": "Napomena",
+          "tip": "tekst-dugi",
+          "pomoc": "Na primer: treba vam ulaz bez stepenica ili pomoć pri kretanju. Ne upisujte dijagnozu."
+        }
+      ],
+      "saglasnost": "Saglasan sam, odnosno saglasna sam, da ORS koristi ove podatke radi organizacije događaja i obaveštenja o njemu. Pročitao sam, odnosno pročitala sam <a href=\"privatnost.html#dogadjaji\">obaveštenje o privatnosti</a>.",
+      "dugme": "Prijavite se",
+      "uspeh": "<p><strong>Prijava je poslata.</strong> Ako ste upisali e-poštu, stiže vam potvrda. Vidimo se!</p>"
+    }
+  ]
+}

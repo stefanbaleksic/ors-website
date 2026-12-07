@@ -367,6 +367,70 @@ components:
           - { name: vrednost, label: 'Vrednost (npr. 35 ili 1.250.000); prazno dok se ne zna', type: string }
           - { name: opis, label: Kratak opis, type: string }
 
+  b-paketi:
+    label: 'Paketi saradnje (kartice sa dugmetom „Pitajte za ovaj paket“)'
+    fields:
+      - { name: dugme_tekst, label: 'Tekst dugmeta (npr. Pitajte za ovaj paket)', type: string }
+      - { name: link, label: 'Kuda vodi dugme (id obrasca, npr. #upit). Paket se sam izabere u prvom padajućem spisku obrasca, pa paketi i mogućnosti moraju biti istim redom', type: string }
+      - name: stavke
+        label: Paketi
+        type: object
+        list: true
+        fields:
+          - { name: naziv, label: Naziv paketa, type: string, required: true }
+          - { name: za_koga, label: 'Kome je namenjen (kratko, ispod naziva)', type: string }
+          - { name: tekst, component: bogat-tekst }
+          - { name: dobijate, label: 'Šta partner dobija (svaka stavka u novom redu)', type: text }
+          - { name: istaknut, label: Istaknut paket (roze ivica i dugme), type: boolean }
+
+  # Obrazac: prijave stižu u CMS (Prijave sa sajta) i mejlom udruženju. Vrsta određuje naslov u CMS-u.
+  b-obrazac:
+    label: 'Obrazac (prijava za volontere, upit kompanije, prijava na događaj…)'
+    fields:
+      - name: vrsta
+        label: 'Vrsta prijave (kako se vidi u CMS-u, Prijave sa sajta)'
+        type: select
+        default: kontakt
+        options:
+          values:
+            - { value: volonter, label: Prijava za volontera }
+            - { value: partner, label: Upit kompanije za saradnju }
+            - { value: dogadjaj, label: 'Prijava na događaj (dodajte polje vrste „Izbor događaja“)' }
+            - { value: kontakt, label: Poruka sa sajta }
+      - { name: id, label: 'Id obrasca, mala slova bez razmaka (npr. prijava ili upit; link #prijava vodi na obrazac)', type: string, required: true }
+      - { name: naslov, label: Naslov iznad obrasca, type: string }
+      - { name: uvod, component: bogat-tekst }
+      - name: polja
+        label: Polja
+        type: object
+        list: true
+        fields:
+          - { name: oznaka, label: 'Naziv polja (vidi ga posetilac i stoji u prijavi)', type: string, required: true }
+          - name: tip
+            label: Vrsta polja
+            type: select
+            default: tekst
+            options:
+              values:
+                - { value: tekst, label: Kratak tekst }
+                - { value: tekst-dugi, label: Duži tekst (poruka) }
+                - { value: eposta, label: E-pošta }
+                - { value: telefon, label: Telefon }
+                - { value: broj, label: 'Broj (1 do 20, npr. broj osoba)' }
+                - { value: izbor, label: Izbor jedne mogućnosti (padajući spisak) }
+                - { value: vise, label: Izbor više mogućnosti (kućice) }
+                - { value: dogadjaj, label: 'Izbor događaja (događaji koji primaju prijave)' }
+          - { name: obavezno, label: Obavezno polje, type: boolean }
+          - { name: opcije, label: 'Mogućnosti za izbor (svaka u novom redu)', type: text }
+          - { name: pomoc, label: 'Pomoć ispod naziva (nije obavezno)', type: string }
+          - { name: greska, label: 'Poruka kad polje nije popunjeno (nije obavezno; inače „Popunite polje …“)', type: string }
+          - { name: autocomplete, label: 'Automatsko popunjavanje (napredno: name, organization, address-level2…)', type: string }
+      - { name: eposta_ili_telefon, label: 'Traži e-poštu ili telefon (bar jedno od dva)', type: boolean }
+      - { name: saglasnost, label: 'Tekst saglasnosti (obavezna kućica; prazno = bez kućice). Može link na privatnost.', type: text }
+      - { name: dugme, label: 'Tekst dugmeta (npr. Pošaljite prijavu)', type: string }
+      - { name: uspeh, label: 'Poruka posle slanja (HTML, npr. <p><strong>Prijava je poslata.</strong> …</p>)', type: text }
+      - { name: mejl, label: 'Adresa na koju se priprema mejl ako slanje preko sajta ne uspe', type: string, default: udruzenje@ors.rs }
+
   b-html:
     label: HTML (napredno)
     fields:
@@ -411,6 +475,8 @@ content:
           - { name: prica, component: b-prica }
           - { name: veze, component: b-veze }
           - { name: raspodela, component: b-raspodela }
+          - { name: paketi, component: b-paketi }
+          - { name: obrazac, component: b-obrazac }
           - { name: html, component: b-html }
       - name: bocno
         label: Bočna kolona
@@ -830,6 +896,18 @@ content:
           - name: opis
             label: Opis (vreme, mesto, kontakt)
             type: text
+          - name: prijava
+            label: 'Prima prijave preko sajta (dugme „Prijavite se“ ispod događaja; prijave stižu u Prijave sa sajta)'
+            type: boolean
+          - name: mesta
+            label: 'Broj mesta (prazno = bez ograničenja; kad se popuni, sajt i CMS ne primaju nove prijave)'
+            type: number
+          - name: prijava_do
+            label: 'Prijave do (datum; posle njega dugme nestaje)'
+            type: date
+          - name: id
+            label: 'Oznaka za prijave (napredno; prazno = ime .ics fajla ili naslov). Ne menjajte posle prvih prijava.'
+            type: string
           - name: ics
             label: 'Dodaj u kalendar: vreme i mesto. Za nedeljne događaje obavezno (dani, od, do); za događaj sa tačnim datumom upišite od/do ako ima satnicu, inače traje ceo dan. Godišnji dani dobijaju kalendar sami.'
             type: object
@@ -1141,6 +1219,27 @@ content:
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice
+      - name: stranica-za-partnere
+        label: Za kompanije i partnere
+        type: file
+        path: src/podaci/stranice/za-partnere.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-volontiranje
+        label: Postanite volonter
+        type: file
+        path: src/podaci/stranice/volontiranje.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-kako-se-trosi-novac
+        label: Kako se troši novac
+        type: file
+        path: src/podaci/stranice/kako-se-trosi-novac.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
       - name: stranica-za-medije
         label: Za medije
         type: file
@@ -1153,6 +1252,13 @@ content:
     label: Ostale stranice
     type: group
     items:
+      - name: stranica-prijava-na-dogadjaj
+        label: Prijava na događaj (obrazac)
+        type: file
+        path: src/podaci/stranice/prijava-na-dogadjaj.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
       - name: stranica-pristupacnost
         label: "Izjava o pristupačnosti"
         type: file

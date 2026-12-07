@@ -76,6 +76,8 @@
 @import "components/payment-slip.css";
 @import "components/allocation-list.css";
 @import "components/newsletter-form.css";
+@import "components/form-group.css";
+@import "components/package-card.css";
 @import "components/cms-preview.css";
 
 /* 5. Patterns: veći delovi stranice sastavljeni od komponenti */

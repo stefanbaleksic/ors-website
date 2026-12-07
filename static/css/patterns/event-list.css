@@ -78,3 +78,6 @@ div.dodaj-kal .dugme-mali{ min-height: 36px; padding: 0 12px; font-size: .88rem;
 .dogadjaj{
   border: 1px solid var(--border-color-default) !important; border-radius: var(--border-radius-large) !important; box-shadow: none !important; background-color: var(--bg-color-default);
 }
+
+/* Dugme „Prijavite se“ uz događaj koji prima prijave sa sajta (polje prijava u CMS-u) */
+.dogadjaj-prijava{ display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin: var(--space-3) 0 0 !important; }

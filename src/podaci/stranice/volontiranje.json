@@ -1,0 +1,162 @@
+{
+  "naslov": "Postanite volonter",
+  "meni": "o-nama",
+  "mrvice": [
+    {
+      "tekst": "Podržite ORS",
+      "link": "donacije.html"
+    }
+  ],
+  "opis": "Volontirajte u Udruženju obolelih od reumatskih bolesti Srbije (ORS): događaji, podružnice, društvene mreže, prevod, dizajn i sajt. Prijava preko obrasca.",
+  "uvod": "Volonteri drže udruženje u pokretu. Pomozite koliko možete i u onome što znate. Ne morate imati reumatsku bolest.",
+  "bocno_sidebar": true,
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici",
+      "dodatno": [
+        {
+          "tekst": "Prijavite se",
+          "link": "#prijava"
+        }
+      ]
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "mejl": "udruzenje@ors.rs",
+      "tekst": "<p>Pišite nam pre prijave ako niste sigurni šta biste mogli da radite.</p>"
+    }
+  ],
+  "blokovi": [
+    {
+      "_block": "ukratko",
+      "tekst": "Volonteri pomažu na događajima, u podružnicama, oko društvenih mreža, prevoda, dizajna i sajta. Vreme birate sami: od jedne akcije godišnje do nekoliko sati nedeljno. Prijavite se obrascem ispod i javićemo vam se da se upoznamo."
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako možete da pomognete",
+      "nivo": "2",
+      "id": "kako",
+      "u_sadrzaju": "Kako možete da pomognete"
+    },
+    {
+      "_block": "kartice",
+      "stavke": [
+        {
+          "naslov": "Događaji i akcije",
+          "tekst": "<p>Svetski dan borbe protiv artritisa, Kongres UReS/ORS, predavanja i štandovi u gradu: doček gostiju, podela materijala, organizacija.</p>"
+        },
+        {
+          "naslov": "Podružnice",
+          "tekst": "<p>Pomoć u Beogradu, Novom Sadu, Nišu, Kragujevcu i Užicu: susreti članova, vežbe, prenos materijala.</p>"
+        },
+        {
+          "naslov": "Društvene mreže, fotografija i video",
+          "tekst": "<p>Fotografije sa događaja, kratki video snimci i objave za Facebook, Instagram i YouTube.</p>"
+        },
+        {
+          "naslov": "Prevod i lektura",
+          "tekst": "<p>Prevod brošura i vesti sa engleskog i na engleski, lektura tekstova za sajt i bilten.</p>"
+        },
+        {
+          "naslov": "Dizajn i štampa",
+          "tekst": "<p>Plakati, leci, pozivnice i priprema brošura za štampu.</p>"
+        },
+        {
+          "naslov": "Sajt i tehnika",
+          "tekst": "<p>Unos vesti, provera linkova, pomoć oko mobilne aplikacije i pristupačnosti sajta.</p>"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Helper: volonter koji i sam ima reumatsku bolest",
+      "nivo": "2",
+      "id": "helper",
+      "u_sadrzaju": "Helper"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ako i sami živite sa reumatskom bolešću, možete postati <a href=\"podrska-helperi.html\">helper</a>. Helper razgovara sa novoobolelima, sasluša ih i uputi na prava mesta. Pre početka prolazite obuku udruženja. U obrascu označite „Helper, posle obuke“.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako izgleda volontiranje",
+      "nivo": "2",
+      "id": "koraci",
+      "u_sadrzaju": "Kako izgleda volontiranje"
+    },
+    {
+      "_block": "koraci",
+      "stavke": [
+        {
+          "naslov": "Prijavite se",
+          "tekst": "<p>Popunite obrazac ispod. Dovoljni su ime, grad i kontakt.</p>"
+        },
+        {
+          "naslov": "Upoznajemo se",
+          "tekst": "<p>Javljamo vam se telefonom ili e-poštom i dogovaramo šta biste voleli da radite.</p>"
+        },
+        {
+          "naslov": "Prvi zadatak",
+          "tekst": "<p>Počinjete uz nekoga iz udruženja. Vreme i obim birate sami i možete da prestanete kad god želite.</p>"
+        }
+      ]
+    },
+    {
+      "_block": "napomena",
+      "tekst": "Maloletni volonteri volontiraju uz pisanu saglasnost roditelja. Za dugoročno volontiranje udruženje sa vama zaključuje pisani ugovor, kako propisuje Zakon o volontiranju."
+    },
+    {
+      "_block": "obrazac",
+      "id": "prijava",
+      "vrsta": "volonter",
+      "naslov": "Prijavite se kao volonter",
+      "mejl": "udruzenje@ors.rs",
+      "eposta_ili_telefon": true,
+      "polja": [
+        {
+          "oznaka": "Ime i prezime",
+          "tip": "tekst",
+          "obavezno": true,
+          "autocomplete": "name"
+        },
+        {
+          "oznaka": "Grad",
+          "tip": "tekst",
+          "obavezno": true,
+          "autocomplete": "address-level2"
+        },
+        {
+          "oznaka": "E-pošta",
+          "tip": "eposta"
+        },
+        {
+          "oznaka": "Telefon",
+          "tip": "telefon"
+        },
+        {
+          "oznaka": "Kako biste želeli da pomognete",
+          "tip": "vise",
+          "obavezno": true,
+          "opcije": "Događaji i akcije\nPodružnica u mom gradu\nDruštvene mreže, fotografija i video\nPrevod i lektura\nDizajn i štampa\nSajt i tehnika\nHelper, posle obuke\nNešto drugo (napišite u poruci)"
+        },
+        {
+          "oznaka": "Koliko vremena imate",
+          "tip": "izbor",
+          "opcije": "Povremeno, za pojedinačne akcije\nNekoliko sati mesečno\nNekoliko sati nedeljno"
+        },
+        {
+          "oznaka": "Poruka",
+          "tip": "tekst-dugi",
+          "pomoc": "Šta znate i volite da radite, jezici, iskustvo. Ne morate da pišete o svom zdravlju."
+        }
+      ],
+      "saglasnost": "Saglasan sam, odnosno saglasna sam, da ORS koristi ove podatke da bi me kontaktirao u vezi sa volontiranjem. Pročitao sam, odnosno pročitala sam <a href=\"privatnost.html#volonteri\">obaveštenje o privatnosti</a>.",
+      "dugme": "Pošaljite prijavu",
+      "uspeh": "<p><strong>Prijava je poslata.</strong> Hvala što želite da pomognete! Javićemo vam se da se upoznamo.</p>"
+    }
+  ]
+}

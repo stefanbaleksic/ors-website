@@ -19,7 +19,7 @@
       "dugme_boja": "obrub",
       "dugme_link": "donacije.html",
       "dugme_tekst": "Podrži nas",
-      "tekst": "<p>Udruženje možete podržati i donacijom ili kao volonter.</p>"
+      "tekst": "<p>Udruženje možete podržati i donacijom ili kao <a href=\"volontiranje.html\">volonter</a>.</p>"
     }
   ],
   "raspored": "prica",

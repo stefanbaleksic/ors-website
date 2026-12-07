@@ -1,0 +1,175 @@
+{
+  "naslov": "Za kompanije i partnere",
+  "meni": "o-nama",
+  "mrvice": [
+    {
+      "tekst": "O nama",
+      "link": "o-nama.html"
+    }
+  ],
+  "opis": "Kako kompanije i ustanove mogu da podrže Udruženje obolelih od reumatskih bolesti Srbije (ORS): paketi saradnje, pravila nezavisnosti i upit za saradnju.",
+  "uvod": "Podržite ljude sa reumatskim bolestima kroz program, događaj, brošuru ili popust za članove. Saradnju prilagođavamo vama, a o sadržaju uvek samostalno odlučuje udruženje.",
+  "bocno_sidebar": true,
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici",
+      "dodatno": [
+        {
+          "tekst": "Pošaljite upit",
+          "link": "#upit"
+        }
+      ]
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Radije biste razgovarali?",
+      "mejl": "udruzenje@ors.rs",
+      "tekst": "<p>Pišite nam i dogovorićemo sastanak, uživo ili onlajn.</p>"
+    }
+  ],
+  "blokovi": [
+    {
+      "_block": "ukratko",
+      "tekst": "ORS od 2007. godine pomaže ljudima sa reumatskim bolestima u Srbiji: helperi, grupe po bolestima, vežbe, brošure i zastupanje prava pacijenata. Kompanije i ustanove mogu da podrže jedan program, događaj, brošuru ili članove kroz popuste. Svakog partnera javno navodimo, a partneri ne utiču na naše tekstove."
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zašto saradnja sa ORS-om",
+      "nivo": "2",
+      "id": "zasto",
+      "u_sadrzaju": "Zašto ORS"
+    },
+    {
+      "_block": "kartice",
+      "stavke": [
+        {
+          "naslov": "Direktno do pacijenata",
+          "tekst": "<p>Helperi, grupe po bolestima i podružnice u Beogradu, Novom Sadu, Nišu, Kragujevcu i Užicu svakodnevno su u kontaktu sa obolelima i njihovim porodicama.</p>"
+        },
+        {
+          "naslov": "Zajedno sa lekarima",
+          "tekst": "<p>Sa Udruženjem reumatologa Srbije organizujemo Kongres UReS/ORS, a na Institutu za reumatologiju dežuraju naši helperi i održavaju se vežbe za članove.</p>"
+        },
+        {
+          "naslov": "Evropska mreža",
+          "tekst": "<p>Sarađujemo sa organizacijama pacijenata u Evropi kroz EULAR i savez AGORA, a 2027. smo domaćin konferencije AGORA u Beogradu.</p>"
+        },
+        {
+          "naslov": "Vidljiv rezultat",
+          "tekst": "<p>Posle saradnje dobijate kratak izveštaj: šta je urađeno, koliko ljudi je učestvovalo i fotografije, uz saglasnost učesnika.</p>"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Paketi saradnje",
+      "nivo": "2",
+      "id": "paketi",
+      "u_sadrzaju": "Paketi saradnje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Paketi su polazna tačka. Iznos i trajanje dogovaramo zajedno, prema obimu projekta. Možete izabrati više paketa ili predložiti nešto svoje.</p>"
+    },
+    {
+      "_block": "paketi",
+      "dugme_tekst": "Pitajte za ovaj paket",
+      "link": "#upit",
+      "stavke": [
+        {
+          "naziv": "Partner programa",
+          "za_koga": "Za kompanije koje žele dugoročnu podršku",
+          "istaknut": true,
+          "tekst": "<p>Podržite jedan stalni program na godinu dana: helpere, vežbe za članove, radionice samopomoći ili psihološki kutak.</p>",
+          "dobijate": "Ime ili logo na stranici programa i u godišnjem izveštaju\nIzveštaj na pola godine i na kraju: šta je urađeno i koliko ljudi je učestvovalo\nZahvalnica udruženja"
+        },
+        {
+          "naziv": "Partner događaja",
+          "za_koga": "Za podršku jednom skupu",
+          "tekst": "<p>Svetski dan borbe protiv artritisa (12. oktobar), Kongres UReS/ORS, konferencija AGORA 2027. u Beogradu ili predavanje u podružnici.</p>",
+          "dobijate": "Logo na pozivu, programu i stranici događaja\nPomen u vesti i na društvenim mrežama posle događaja\nMesto za informativni sto, gde to pravila skupa dozvoljavaju"
+        },
+        {
+          "naziv": "Edukativni materijali",
+          "za_koga": "Za štampu i prevod brošura",
+          "tekst": "<p>Pokrijte štampu ili prevod brošure za pacijente. Tekst pišu i proveravaju udruženje i lekari, bez uticaja partnera.</p>",
+          "dobijate": "Napomena „Štampu je podržao…“ na poleđini brošure\nBroj odštampanih i podeljenih primeraka"
+        },
+        {
+          "naziv": "Popusti za članove",
+          "za_koga": "Za laboratorije, optike, banje, apoteke i druge usluge",
+          "tekst": "<p>Ponudite popust uz overenu člansku kartu ORS-a. Udruženju ne plaćate ništa.</p>",
+          "dobijate": "Navođenje na stranici Pogodnosti za članove\nObaveštenje članovima u mesečnom biltenu"
+        },
+        {
+          "naziv": "Pro bono i volontiranje zaposlenih",
+          "za_koga": "Za timove koji žele da pomognu znanjem",
+          "tekst": "<p>Dizajn, prevod, IT, pravni ili računovodstveni saveti, prevoz i prostor za događaje, ili dan kada vaš tim volontira na akciji udruženja.</p>",
+          "dobijate": "Zahvalnica i pomen u godišnjem izveštaju\nPriča o zajedničkoj akciji na sajtu, uz vašu saglasnost"
+        },
+        {
+          "naziv": "Donacija bez posebne namene",
+          "za_koga": "Kada udruženje samo odlučuje gde je najpotrebnije",
+          "tekst": "<p>Novac ide tamo gde je u tom trenutku najveća potreba. Na stranici <a href=\"kako-se-trosi-novac.html\">Kako se troši novac</a> pokazujemo odakle novac dolazi i na šta odlazi.</p>",
+          "dobijate": "Potvrda o donaciji za vaše knjigovodstvo\nZahvalnica i pomen u godišnjem izveštaju, ako to želite"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pravila saradnje",
+      "nivo": "2",
+      "id": "pravila",
+      "u_sadrzaju": "Pravila saradnje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong>Nezavisnost.</strong> Udruženje samo bira teme, tekstove i predavače. Partneri ne pregledaju i ne menjaju sadržaj pre objave.</li>\n<li><strong>Bez reklame za lekove.</strong> Ne preporučujemo lekove, proizvode ni brendove. Lekovi na recept ne smeju da se reklamiraju javnosti, pa logo partnera nikada ne stoji uz naziv leka.</li>\n<li><strong>Javnost.</strong> Svakog partnera i namenu podrške navodimo na sajtu i u godišnjem izveštaju o radu.</li>\n<li><strong>Više izvora.</strong> Trudimo se da se udruženje ne oslanja na jednog partnera, da bi glas pacijenata ostao nezavisan.</li>\n<li><strong>Podaci pacijenata.</strong> Podatke o članovima i učesnicima događaja nikada ne dajemo partnerima.</li>\n</ul>\n<p>Svaku saradnju ugovaramo pisanim ugovorom o donaciji ili sponzorstvu. Spisak dosadašnjih partnera i donatora je na stranici <a href=\"o-nama.html#partneri\">O nama</a>, a zajednički projekti na stranici <a href=\"projekti.html\">Projekti</a>.</p>"
+    },
+    {
+      "_block": "obrazac",
+      "id": "upit",
+      "vrsta": "partner",
+      "naslov": "Pošaljite upit",
+      "mejl": "udruzenje@ors.rs",
+      "uvod": "<p>Napišite nam ukratko šta vas zanima i javićemo vam se e-poštom. Podatke iz upita koristimo samo da bismo vam odgovorili (<a href=\"privatnost.html#saradnja\">obaveštenje o privatnosti</a>).</p>",
+      "polja": [
+        {
+          "oznaka": "Kompanija ili ustanova",
+          "tip": "tekst",
+          "obavezno": true,
+          "autocomplete": "organization"
+        },
+        {
+          "oznaka": "Ime i prezime",
+          "tip": "tekst",
+          "obavezno": true,
+          "autocomplete": "name"
+        },
+        {
+          "oznaka": "E-pošta",
+          "tip": "eposta",
+          "obavezno": true
+        },
+        {
+          "oznaka": "Telefon",
+          "tip": "telefon"
+        },
+        {
+          "oznaka": "Paket koji vas zanima",
+          "tip": "izbor",
+          "opcije": "Partner programa\nPartner događaja\nEdukativni materijali\nPopusti za članove\nPro bono i volontiranje zaposlenih\nDonacija bez posebne namene\nJoš ne znam"
+        },
+        {
+          "oznaka": "Poruka",
+          "tip": "tekst-dugi",
+          "pomoc": "Na primer: koji program ili događaj biste podržali i u kom periodu."
+        }
+      ],
+      "dugme": "Pošaljite upit",
+      "uspeh": "<p><strong>Upit je poslat.</strong> Hvala na interesovanju. Javićemo vam se e-poštom.</p>"
+    }
+  ]
+}

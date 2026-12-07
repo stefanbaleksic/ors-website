@@ -235,8 +235,8 @@ MENI = [("bolesti", "Bolesti", "bolesti.html", [
             ("Galerija", "galerija.html"), ("Kongres UReS/ORS", "tema-kongres.html"), ("EULAR i Evropa", "tema-eular.html")]),
         ("projekti", "Projekti", "projekti.html", []),
         ("o-nama", "O nama", "o-nama.html", [
-            ("Ko smo mi", "o-nama.html#ko-smo-mi"), ("Misija, vizija i ciljevi", "o-nama.html#misija"), ("Naš tim", "o-nama.html#ljudi"), ("Partneri i donatori", "o-nama.html#partneri"),
-            ("Izveštaji o radu", "o-nama.html#izvestaji"), ("Članstvo", "clanstvo.html"), ("Kontakt i podružnice", "kontakt.html"), ("Za medije", "za-medije.html")])]
+            ("Ko smo mi", "o-nama.html#ko-smo-mi"), ("Misija, vizija i ciljevi", "o-nama.html#misija"), ("Naš tim", "o-nama.html#ljudi"), ("Partneri i donatori", "o-nama.html#partneri"), ("Za kompanije i partnere", "za-partnere.html"),
+            ("Izveštaji o radu", "o-nama.html#izvestaji"), ("Članstvo", "clanstvo.html"), ("Postanite volonter", "volontiranje.html"), ("Kontakt i podružnice", "kontakt.html"), ("Za medije", "za-medije.html")])]
 
 # Profili ORS-a na društvenim mrežama. Dodajte red kad udruženje otvori novi profil (npr. X, Threads, TikTok).
 MREZE = [
@@ -810,6 +810,8 @@ def stranica_html(meta, telo, ime_fajla, pismo):
       <li><a href="o-nama.html">O nama</a></li>
       <li><a href="clanstvo.html">Članstvo</a></li>
       <li><a href="donacije.html">Podrži nas</a></li>
+      <li><a href="volontiranje.html">Volontiranje</a></li>
+      <li><a href="za-partnere.html">Za kompanije i partnere</a></li>
       <li><a href="projekti.html">Projekti</a></li>
       <li><a href="o-nama.html#izvestaji">Izveštaji o radu</a></li>
       <li><a href="kontakt.html#podruznice">Podružnice</a></li>
@@ -1813,14 +1815,69 @@ def _dodaj_u_kalendar(d):
             ) % (html.escape(google_kal_link(t), quote=True), t["ime"])
 
 
+def id_dogadjaja(d):
+    """Stalna oznaka događaja za prijave (CMS broji prijave po njoj): polje id, ime .ics fajla ili naslov kao slug."""
+    t = d.get("id") or (d.get("ics") or {}).get("ime") or re.sub(r"<[^>]+>", "", d.get("naslov", ""))
+    t = t.lower().translate(str.maketrans("čćšđž", "ccsdz"))
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:60]
+
+
+def prijava_otvorena(d, danas=None):
+    """Događaj prima prijave sa sajta (polje prijava u CMS-u), a rok (prijava_do) još nije prošao."""
+    if not d.get("prijava"):
+        return False
+    rok = (d.get("prijava_do") or "")[:10]
+    return not rok or rok >= (danas or date.today()).isoformat()
+
+
+def _rok_lepo(rok):
+    g, m, dn = (int(x) for x in rok[:10].split("-"))
+    return "%d. %d. %d." % (dn, m, g)
+
+
+def _prijava_dogadjaja(d):
+    """Dugme „Prijavite se“ ispod događaja koji prima prijave (vodi na obrazac sa već izabranim događajem)."""
+    if not d.get("prijava"):
+        return ""
+    _par("Prijavite se", "Register")
+    _par("Prijave su zatvorene.", "Registration is closed.")
+    rok = (d.get("prijava_do") or "")[:10]
+    if not prijava_otvorena(d):
+        return '<p class="dogadjaj-prijava"><span class="tekst-prigusen">Prijave su zatvorene.</span></p>'
+    rok_html = ""
+    if rok:
+        rok_html = ' <span class="tekst-mali tekst-prigusen">Prijave do <time datetime="%s">%s</time></span>' % (rok, _rok_lepo(rok))
+        _par("Prijave do <time datetime=\"%s\">%s</time>" % (rok, _rok_lepo(rok)), "Register by <time datetime=\"%s\">%s</time>" % (rok, _rok_lepo(rok).rstrip(".").replace(". ", ".")))
+    return ('<p class="dogadjaj-prijava"><a class="dugme dugme-roze dugme-mali" href="prijava-na-dogadjaj.html?d=%s">Prijavite se'
+            '<span class="vidljivo-samo-citacu">: %s</span></a>%s</p>' % (id_dogadjaja(d), re.sub(r"<[^>]+>", "", d["naslov"]), rok_html))
+
+
+def izbor_dogadjaja(dog):
+    """<option> za obrazac „Prijava na događaj“: samo događaji kojima su prijave otvorene.
+    data-mesta i data-rok čita site.js (broj slobodnih mesta pita CMS); CMS iste vrednosti proverava pri prijavi."""
+    out = []
+    for d in sorted(dog, key=_red_dogadjaja):
+        if not prijava_otvorena(d):
+            continue
+        naslov = re.sub(r"<[^>]+>", "", d["naslov"])
+        kada = re.sub(r"<[^>]+>", "", d.get("kada") or "")
+        if not kada and d.get("datum"):
+            dn, mes, god = datum_dogadjaja(d)
+            kada = "%s. %s %s." % (dn, MESECI_GEN_SR[MESECI_KRATKO.index(mes)], god)
+        out.append('<option value="%s"%s%s>%s</option>' % (id_dogadjaja(d), (' data-mesta="%d"' % int(d["mesta"])) if str(d.get("mesta") or "").strip().isdigit() and int(d["mesta"]) > 0 else "",
+                   (' data-rok="%s"' % d["prijava_do"][:10]) if d.get("prijava_do") else "", naslov + (" (%s)" % kada if kada else "")))
+    return "".join(out)
+
+
 def _stavka_dogadjaja(d, i):
     dn, mes, god = datum_dogadjaja(d)
     nedeljno = (' data-dani="%s"' % d["dani"]) if d.get("dani") else ""
     kocka = ('<div class="kal"%s aria-hidden="true"><span class="d">%s</span><span class="m">%s</span><span class="g">%s</span></div>'
              % (nedeljno, dn if dn else "–", mes if mes else "uskoro", god))
     kada = ('<p class="kada">%s</p>' % d["kada"]) if d.get("kada") else ""
-    return ('<li class="dogadjaj%s">%s<div><h3>%s</h3>%s<p>%s</p>%s</div></li>'
-            % (" rezeda" if i % 2 else "", kocka, d["naslov"], kada, d.get("opis", ""), _dodaj_u_kalendar(d)))
+    return ('<li class="dogadjaj%s"%s>%s<div><h3>%s</h3>%s<p>%s</p>%s%s</div></li>'
+            % (" rezeda" if i % 2 else "", (' id="d-%s"' % id_dogadjaja(d)) if d.get("prijava") else "", kocka, d["naslov"], kada,
+               d.get("opis", ""), _prijava_dogadjaja(d), _dodaj_u_kalendar(d)))
 
 
 def lista_dogadjaja(dog):
@@ -3424,6 +3481,8 @@ def zameni_oznake(s, ctx):
     s = s.replace("{{VESTI:3}}", kartice_vesti(ctx["vesti"][:3]))
     s = s.replace("{{VESTI:SVE}}", kartice_vesti(ctx["vesti"]))
     s = s.replace("{{DOGADJAJI:3}}", lista_dogadjaja(ctx["dogadjaji"][:3]))
+    if "{{DOGADJAJI:IZBOR}}" in s:
+        s = s.replace("{{DOGADJAJI:IZBOR}}", izbor_dogadjaja(ctx["dogadjaji"]))
     s = s.replace("{{DOGADJAJI:SVE}}", kalendar_dogadjaja(ctx["dogadjaji"]) + pretplata_kalendar())
     s = s.replace("{{BOLESTI}}", lista_bolesti(ctx["bolesti"]))
     if "{{BOLESTI:PRICA}}" in s:
