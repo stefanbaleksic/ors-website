@@ -9,6 +9,9 @@
   --motion-duration-page-out: .15s; /* prelaz između stranica: stara nestaje */
   --motion-easing-out: cubic-bezier(.22, .61, .36, 1);
   --motion-easing-standard: cubic-bezier(.4, 0, .2, 1);
+  --motion-easing-drawer: cubic-bezier(.32, .72, 0, 1); /* bočni panel: brz polazak, dugo i meko smirivanje */
+  --motion-duration-drawer: .42s;     /* bočni panel se otvara */
+  --motion-duration-drawer-out: .28s; /* bočni panel se zatvara (brže od otvaranja) */
   --motion-reveal-distance: 14px;   /* koliko sadržaj „izranja“ odozdo */
   --motion-stagger: 60ms;           /* razmak između elemenata koji ulaze zajedno */
   --motion-hover-lift: -2px;        /* kartica se blago podigne na hover (bez senke) */

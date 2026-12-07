@@ -95,7 +95,3 @@ code{ font: var(--font-code-inline); background: var(--bg-color-neutral-muted); 
 .linija{ flex: 1 1 12em; min-width: 8em; display: inline-block; border-bottom: 1px solid var(--border-color-emphasis); height: 1.4em; }
 
 .linija.kratka{ flex: 0 0 4em; min-width: 4em; }
-
-@media (prefers-reduced-motion: no-preference) {
-  @keyframes pr-uvod { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
-}

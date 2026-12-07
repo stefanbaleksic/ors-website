@@ -56,6 +56,24 @@
 
 .prikaz-prozor::backdrop{ background: var(--backdrop-color-light); }
 
+/* Panel klizi sa desne ivice (slide out), zatamnjenje se pojavljuje istom krivom; zatvaranje je brže (klasa is-closing iz site.js).
+   Uz „Smanji pokrete“ (html.mirno, prati i sistemsko podešavanje) panel se samo pojavi i nestane. */
+html:not(.mirno) .prikaz-prozor[open]{ animation: pr-ulaz var(--motion-duration-drawer) var(--motion-easing-drawer) both; }
+
+html:not(.mirno) .prikaz-prozor[open]::backdrop{ animation: pr-scrim-ulaz var(--motion-duration-drawer) var(--motion-easing-drawer) both; }
+
+html:not(.mirno) .prikaz-prozor.is-closing{ animation: pr-izlaz var(--motion-duration-drawer-out) var(--motion-easing-drawer) both; }
+
+html:not(.mirno) .prikaz-prozor.is-closing::backdrop{ animation: pr-scrim-izlaz var(--motion-duration-drawer-out) var(--motion-easing-drawer) both; }
+
+@keyframes pr-ulaz { from { transform: translateX(100%); } to { transform: none; } }
+
+@keyframes pr-izlaz { from { transform: none; } to { transform: translateX(100%); } }
+
+@keyframes pr-scrim-ulaz { from { opacity: 0; } to { opacity: 1; } }
+
+@keyframes pr-scrim-izlaz { from { opacity: 1; } to { opacity: 0; } }
+
 .pr-okvir{ display: flex; flex-direction: column; height: 100%; }
 
 .pr-zaglavlje{ display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 12px 12px 20px; border-bottom: 1px solid var(--border-color-default); }
