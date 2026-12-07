@@ -73,7 +73,7 @@ DIGRAFI = [("Lj", "Љ"), ("LJ", "Љ"), ("lj", "љ"), ("Nj", "Њ"), ("NJ", "Њ"),
 SLOVA = dict(zip("abcčćdđefghijklmnoprsštuvzž", "абцчћдђефгхијклмнопрсштувзж"))
 SLOVA.update({k.upper(): v.upper() for k, v in SLOVA.items()})
 # Reči koje ostaju latinicom (strani nazivi i skraćenice)
-ZADRZI = set("""TNF NAPSer IL JAK ALIMS EULAR PARE AGORA ENFA EPIS Time2Research Google Analytics GA4 Sandoz MSD WCAG AA DXA MTX T2T
+ZADRZI = set("""TNF Apple Outlook WorldArthritisDay Arthritis Rheumatism International NAPSer IL JAK ALIMS EULAR PARE AGORA ENFA EPIS Time2Research Google Analytics GA4 Sandoz MSD WCAG AA DXA MTX T2T
 Tai Chi Europe Colnatur Aqualab Sani optik doo Beo Lab Konzilijum PDF PPT DOC PPTX JPG Making access happen
 Facebook Instagram YouTube Threads Stine Enbrel Humira Remicade Simponi Cimzia RoActemra Orencia MabThera Cosentyx Taltz Stelara Benlysta Xeljanz Olumiant Rinvoq Arava Plaquenil Salazopyrin EN Methotrexat Ebewe Metoject Benepali Erelzi Nepexto Amgevita Hyrimoz Imraldi Hulio Idacio Yuflyma Inflectra Remsima Flixabi Zessly Truxima Rixathon Wezenla Pyzchiva Uzpruvo PEG CD20 BLyS BAFF HOBP COPD PML MMR CRP IL-6 IL-17A Stine's PNG Voyager Nunito Lab AbbVie Hemofarm Medicalinea Pharm AstraZeneca EL Pharma Amicus Janssen Novartis""".split())
 # Izuzeci gde lj/nj/dž ne čine jedno slovo
@@ -232,7 +232,7 @@ MENI = [("bolesti", "Bolesti", "bolesti.html", [
             ("Vežbe za članove", "podrska.html#vezbe"), ("Prava pacijenata", "prava-pacijenata.html"), ("Najčešća pitanja", "cesta-pitanja.html"), ("Svakodnevni život", "svakodnevni-zivot.html"), ("Za porodicu i prijatelje", "porodica.html"), ("Lako za čitanje", "lako-za-citanje.html")]),
         ("dogadjaji", "Vesti", "dogadjaji.html", [
             ("Kalendar događaja", "dogadjaji.html"), ("Najnovije vesti", "vesti.html"), ("Mesečni bilten", "bilten.html"), ("Novo na sajtu", "novo-na-sajtu.html"), ("Arhiva od 2015.", "arhiva.html"),
-            ("Galerija", "galerija.html"), ("Kongres UReS/ORS", "tema-kongres.html"), ("EULAR i Evropa", "tema-eular.html")]),
+            ("Galerija", "galerija.html"), ("Svetski dan artritisa", "svetski-dan-artritisa.html"), ("Kongres UReS/ORS", "tema-kongres.html"), ("EULAR i Evropa", "tema-eular.html")]),
         ("projekti", "Projekti", "projekti.html", []),
         ("o-nama", "O nama", "o-nama.html", [
             ("Ko smo mi", "o-nama.html#ko-smo-mi"), ("Misija, vizija i ciljevi", "o-nama.html#misija"), ("Naš tim", "o-nama.html#ljudi"), ("Partneri i donatori", "o-nama.html#partneri"),
@@ -1819,8 +1819,9 @@ def _stavka_dogadjaja(d, i):
     kocka = ('<div class="kal"%s aria-hidden="true"><span class="d">%s</span><span class="m">%s</span><span class="g">%s</span></div>'
              % (nedeljno, dn if dn else "–", mes if mes else "uskoro", god))
     kada = ('<p class="kada">%s</p>' % d["kada"]) if d.get("kada") else ""
+    naslov = ('<a href="%s">%s</a>' % (d["link"], d["naslov"])) if d.get("link") else d["naslov"]
     return ('<li class="dogadjaj%s">%s<div><h3>%s</h3>%s<p>%s</p>%s</div></li>'
-            % (" rezeda" if i % 2 else "", kocka, d["naslov"], kada, d.get("opis", ""), _dodaj_u_kalendar(d)))
+            % (" rezeda" if i % 2 else "", kocka, naslov, kada, d.get("opis", ""), _dodaj_u_kalendar(d)))
 
 
 def lista_dogadjaja(dog):
@@ -1866,6 +1867,84 @@ def pretplata_kalendar():
             '<p class="dodaj-kal"><a href="{{ROOT}}static/kalendar/ors.ics" data-webcal>{{IKONA:kalendar}}Pretplatite se na kalendar</a></p>'
             '<p class="kal-adresa"><span>Adresa kalendara:</span> <code data-kal-adresa data-notr>%s/static/kalendar/ors.ics</code></p>'
             '<p class="kal-adresa">Google kalendar: Ostali kalendari › + › Sa URL-a, pa nalepite adresu</p></div>') % SAJT_URL
+
+
+# Kampanja za Svetski dan borbe protiv artritisa (svetski-dan-artritisa.html). Godine su u
+# src/podaci/svetski-dan-artritisa.json (CMS: Događaji i vesti › Svetski dan artritisa › Godine), najnovija prva.
+# Kad prođe 12. oktobar te godine, stranica sama najavljuje sledeću godinu, a prošla prelazi u „ranije godine“.
+DANI_NEDELJE = ["ponedeljak", "utorak", "sreda", "četvrtak", "petak", "subota", "nedelja"]
+DANI_NEDELJE_EN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+
+def _svetski_dan():
+    """(aktuelna godina ili None, godina sledećeg 12. oktobra, ranije godine)."""
+    godine = sorted(ucitaj("svetski-dan-artritisa.json").get("godine", []), key=lambda g: -int(g["godina"]))
+    danas = date.fromisoformat(danas_beograd())
+    if godine and date(int(godine[0]["godina"]), 10, 12) >= danas:
+        return godine[0], int(godine[0]["godina"]), godine[1:]
+    return None, danas.year + (0 if (danas.month, danas.day) <= (10, 12) else 1), godine
+
+
+def _veze_kampanje(g):
+    out = []
+    for l in g.get("linkovi") or []:
+        href = VEST_LINK.get(int(l["vest"])) if l.get("vest") else l.get("link")
+        if href:
+            out.append('<li><a href="%s">%s</a></li>' % (href, l["naziv"]))
+    return '<ul class="kampanja-veze">%s</ul>' % "".join(out) if out else ""
+
+
+def _slogan(g):
+    return "„%s“" % g["slogan"] if g.get("slogan") else ""
+
+
+def svetski_dan_ove_godine(ctx):
+    g, god, _ = _svetski_dan()
+    d12 = date(god, 10, 12)
+    dan = "%s, 12. oktobar %d." % (DANI_NEDELJE[d12.weekday()].capitalize(), god)
+    _par(dan, "%s, 12 October %d" % (DANI_NEDELJE_EN[d12.weekday()], god))
+    naslov = "Svetski dan %d." % god
+    _par(naslov, "World Arthritis Day %d" % god)
+    _par("Ove godine", "This year")
+    _par("Program", "Programme")
+    delovi = ['<p class="kampanja-oznaka">%s</p>' % dan, '<h2 id="ove-godine-naslov">%s</h2>' % naslov]
+    if g and g.get("slogan"):
+        _par("Slogan:", "Slogan:")
+        delovi.append('<p class="kampanja-slogan"><span class="vidljivo-samo-citacu">Slogan:</span> %s</p>' % _slogan(g))
+    if g and g.get("opis"):
+        delovi.append(g["opis"].strip())
+    program = (g or {}).get("program") or []
+    if program:
+        stavke = ""
+        for p in program:
+            stavke += ('<li><p class="kampanja-kada">%s</p><h4>%s</h4>%s%s</li>'
+                       % (p.get("kada", ""), p["naslov"], '<p class="kampanja-gde">%s</p>' % p["gde"] if p.get("gde") else "",
+                          "<p>%s</p>" % p["opis"] if p.get("opis") else ""))
+        delovi.append('<h3>Program</h3><ol class="kampanja-program">%s</ol>' % stavke)
+    else:
+        t = ("Program za %d. godinu objavljujemo krajem septembra, na ovoj stranici, u kalendaru događaja i u biltenu. "
+             "Datum već sada možete da dodate u svoj kalendar." % god)
+        _par(t, "We publish the %d programme at the end of September, on this page, in the events calendar and in the newsletter. "
+                "You can already add the date to your calendar." % god)
+        delovi.append('<p class="kampanja-najava">%s</p>' % t)
+    if g:
+        delovi.append(_veze_kampanje(g))
+    dog = next((d for d in ctx["dogadjaji"] if d.get("svake_godine") and str(d.get("datum", ""))[5:10] == "10-12"), None)
+    if dog:
+        delovi.append(_dodaj_u_kalendar(dog))
+    return ('<section class="kampanja-godina" id="ove-godine" aria-labelledby="ove-godine-naslov">'
+            '<div class="kal" aria-hidden="true"><span class="d">12</span><span class="m">Okt</span><span class="g">%d</span></div>'
+            '<div class="kampanja-telo">%s</div></section>' % (god, "".join(delovi)))
+
+
+def svetski_dan_godine():
+    _, _, ranije = _svetski_dan()
+    out = ""
+    for g in ranije:
+        slogan = ' <span class="kampanja-godine-slogan">%s</span>' % _slogan(g) if g.get("slogan") else ""
+        out += ('<li><h3><span class="kampanja-godine-godina">%s</span>%s</h3>%s%s</li>'
+                % (g["godina"], slogan, (g.get("opis") or "").strip(), _veze_kampanje(g)))
+    return '<ol class="kampanja-godine">%s</ol>' % out if out else ""
 
 
 def lista_bolesti(bolesti):
@@ -3428,6 +3507,10 @@ def zameni_oznake(s, ctx):
     s = s.replace("{{BOLESTI}}", lista_bolesti(ctx["bolesti"]))
     if "{{BOLESTI:PRICA}}" in s:
         s = s.replace("{{BOLESTI:PRICA}}", prica_bolesti(ctx["bolesti"]))
+    if "{{SVETSKI-DAN:OVE-GODINE}}" in s:
+        s = s.replace("{{SVETSKI-DAN:OVE-GODINE}}", svetski_dan_ove_godine(ctx))
+    if "{{SVETSKI-DAN:GODINE}}" in s:
+        s = s.replace("{{SVETSKI-DAN:GODINE}}", svetski_dan_godine())
     cipovi = ""
     for b in ctx["bolesti"]:
         ilu = re.sub(r'\s(role|aria-label)="[^"]*"', "", ILUSTRACIJE[b["slug"]]() if b["slug"] in ILUSTRACIJE else "").replace("<svg ", '<svg aria-hidden="true" focusable="false" ', 1)

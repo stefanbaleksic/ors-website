@@ -1,0 +1,131 @@
+{
+  "godine": [
+    {
+      "godina": 2026,
+      "slogan": "Ostvari svoje snove",
+      "opis": "<p>Drugu godinu zaredom ORS je dan obeležio pod sloganom „Ostvari svoje snove“, koji prati EULAR-ovu kampanju. Aktivisti ORS-a predstavili su knjigu sa 23 životne priče obolelih iz cele Srbije, najviše iz niškog okruga.</p>",
+      "program": [
+        {
+          "kada": "12. oktobar, 11 h",
+          "gde": "Evropska kuća, Beograd",
+          "naslov": "Konferencija za medije",
+          "opis": ""
+        },
+        {
+          "kada": "12. oktobar, 17.30 h",
+          "gde": "Institut za reumatologiju, Resavska 69, VI sprat, Beograd",
+          "naslov": "Promocija knjige „Ostvari svoje snove“ i predavanje za pacijente",
+          "opis": "Pet životnih priča iz knjige i predavanje dr sci med. Maje Zlatanović, reumatologa, o EULAR-ovim preporukama za ranu dijagnozu i savremeno lečenje hroničnih artritisa."
+        }
+      ],
+      "linkovi": [
+        { "naziv": "Pozivnica i program", "vest": 823 },
+        { "naziv": "Izveštaj sa obeležavanja", "vest": 827 },
+        { "naziv": "O knjizi „Ostvari svoje snove“", "vest": 829 },
+        { "naziv": "Knjiga „Ostvari svoje snove“ (PDF)", "link": "{{ORS-FAJL:SDB/OSTVARI%20SVOJE%20SNOVE%20final%20(WEB%20150).pdf}}" }
+      ]
+    },
+    {
+      "godina": 2025,
+      "slogan": "Ostvari svoje snove",
+      "opis": "<p>Konferencija za novinare u press centru UNS-a 9. oktobra i predavanja za obolele od reumatoidnog artritisa u Institutu za reumatologiju. Podršku su pružili Udruženje reumatologa Srbije, Udruženje roditelja dece obolele od reumatskih bolesti i Udruženje medicinskih sestara, tehničara i fizioterapeuta u reumatologiji.</p>",
+      "program": [],
+      "linkovi": [
+        { "naziv": "Pozivnica", "vest": 786 },
+        { "naziv": "Konferencija za medije", "vest": 789 }
+      ]
+    },
+    {
+      "godina": 2024,
+      "slogan": "Informisani izbori – bolji ishodi",
+      "opis": "<p>Edukacija za obolele u Institutu za reumatologiju 9. oktobra, konferencija za medije u press centru UNS-a i obeležavanje u podružnicama u Niškoj Banji, Novom Sadu, Kragujevcu i Užicu. Medijski izveštaj beleži 39 objava.</p>",
+      "program": [],
+      "linkovi": [
+        { "naziv": "Najava", "vest": 750 },
+        { "naziv": "Snimak edukacije", "vest": 753 },
+        { "naziv": "Konferencija za medije", "vest": 752 },
+        { "naziv": "Medijski izveštaj", "vest": 755 }
+      ]
+    },
+    {
+      "godina": 2023,
+      "slogan": "",
+      "opis": "<p>Obeležavanje u Beogradu i podružnicama, uz konferenciju za medije.</p>",
+      "program": [],
+      "linkovi": [
+        { "naziv": "Objava", "vest": 712 },
+        { "naziv": "Medijski izveštaj", "vest": 713 }
+      ]
+    },
+    {
+      "godina": 2022,
+      "slogan": "",
+      "opis": "<p>Svaka podružnica ORS-a obeležila je dan na svoj način, sa ciljem da se podigne svest o artritisu.</p>",
+      "program": [],
+      "linkovi": [
+        { "naziv": "Najava", "vest": 681 },
+        { "naziv": "Izveštaj sa obeležavanja", "vest": 683 }
+      ]
+    },
+    {
+      "godina": 2021,
+      "slogan": "Vreme je za posao",
+      "opis": "<p>Konferencija u press centru UNS-a o zapošljavanju osoba sa reumatskim bolestima, sa predstavnicima Ministarstva za rad, Nacionalne službe za zapošljavanje, Unije poslodavaca i Udruženja reumatologa Srbije. Medijski izveštaj beleži 38 objava.</p>",
+      "program": [],
+      "linkovi": [
+        { "naziv": "Najava", "vest": 640 },
+        { "naziv": "Konferencija za medije", "vest": 642 },
+        { "naziv": "Medijski izveštaj", "vest": 645 },
+        { "naziv": "Podružnica Niš", "vest": 646 }
+      ]
+    },
+    {
+      "godina": 2020,
+      "slogan": "Sve je u vašim rukama",
+      "opis": "<p>Zbog pandemije: konferencija za novinare u Beogradu, onlajn predavanja stručnjaka i skup na otvorenom u Niškoj Banji.</p>",
+      "program": [],
+      "linkovi": [
+        { "naziv": "Onlajn program", "vest": 582 },
+        { "naziv": "Izveštaj", "vest": 585 }
+      ]
+    },
+    {
+      "godina": 2018,
+      "slogan": "",
+      "opis": "<p>Sastanak u Institutu za reumatologiju sa predavanjem o prednostima rane dijagnoze i blagovremenog lečenja hroničnih zapaljenskih artritisa.</p>",
+      "program": [],
+      "linkovi": [
+        { "naziv": "Poziv", "vest": 332 }
+      ]
+    },
+    {
+      "godina": 2017,
+      "slogan": "Idemo dalje",
+      "opis": "<p>Svečanost uz pomoć reditelja, koreografa i glumaca koji su nesebično učestvovali.</p>",
+      "program": [],
+      "linkovi": [
+        { "naziv": "Zahvalnica", "vest": 296 }
+      ]
+    },
+    {
+      "godina": 2016,
+      "slogan": "Pronađi oslonac",
+      "opis": "<p>Obeležavanje u Beogradskom zoološkom vrtu, sa naglaskom na spondiloartritis. Performans sa velikim lutkama slonova pokazao je koliki teret bolest stavlja na kičmu.</p>",
+      "program": [],
+      "linkovi": [
+        { "naziv": "Poziv i program", "vest": 230 }
+      ]
+    },
+    {
+      "godina": 2015,
+      "slogan": "Preduzmi akciju – Sve je u tvojim rukama",
+      "opis": "<p>Štand u tržnom centru u Beogradu, okupljanje podružnice Niš u centru grada i predavanje u Specijalnoj bolnici za reumatske bolesti u Novom Sadu.</p>",
+      "program": [],
+      "linkovi": [
+        { "naziv": "Beograd", "vest": 99 },
+        { "naziv": "Niš", "vest": 132 },
+        { "naziv": "Novi Sad", "vest": 139 }
+      ]
+    }
+  ]
+}
