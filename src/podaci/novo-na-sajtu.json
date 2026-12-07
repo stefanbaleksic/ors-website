@@ -1,6 +1,14 @@
 [
   {
     "datum": "2026-12-07",
+    "naslov": "Priče članova",
+    "opis": "Nova stranica na kojoj članovi udruženja pričaju o životu sa reumatskom bolešću. Svoju priču možete poslati preko obrasca, a objavljujemo je samo uz vašu saglasnost i potpisanu kako vi izaberete.",
+    "link": "price-clanova.html",
+    "naslov_en": "Members' stories",
+    "opis_en": "A new page where members of the association talk about living with a rheumatic disease. You can send your own story through the form; we publish it only with your consent and signed the way you choose."
+  },
+  {
+    "datum": "2026-12-07",
     "naslov": "Stranica Svetskog dana borbe protiv artritisa",
     "opis": "Sve o 12. oktobru na jednom mestu: program za ovu godinu, dodavanje datuma u kalendar, kako da se uključite i kako smo dan obeležavali od 2015. godine.",
     "link": "svetski-dan-artritisa.html",

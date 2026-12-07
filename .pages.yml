@@ -738,6 +738,40 @@ content:
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice
+      - name: stranica-price-clanova
+        label: 'Podrška › Priče članova (stranica)'
+        type: file
+        path: src/podaci/stranice/price-clanova.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      # Priče članova: stižu preko obrasca na price-clanova.html u „Prijave sa sajta“ (vrsta „Priča za sajt“).
+      # Priča bez datuma saglasnosti ili označena kao povučena ne izlazi na sajt (build.py, ucitaj_price).
+      - name: price-clanova
+        label: 'Podrška › Priče članova (priče)'
+        type: file
+        path: src/podaci/price-clanova.json
+        format: json
+        list: { collapsible: { collapsed: true } }
+        fields:
+          - { name: naslov, label: Naslov priče, type: string, required: true }
+          - { name: potpis, label: 'Potpis, kako je autor izabrao (npr. Marija Petrović, Marija ili M. P.; prazno = „Član ORS-a“)', type: string }
+          - { name: grad, label: Grad (samo ako ga je autor upisao), type: string }
+          - { name: bolest, label: Bolest (samo ako ju je autor upisao), type: string }
+          - { name: izvod, label: Kratak opis za karticu (jedna do dve rečenice), type: text }
+          - name: tekst
+            label: Tekst priče (konačna verzija koju je autor video)
+            type: rich-text
+            required: true
+            options: { format: html, media: slike }
+          - { name: saglasnost, label: 'Saglasnost dobijena (datum prijave iz „Prijave sa sajta“; bez njega priča ne izlazi na sajt)', type: date, required: true, options: { format: yyyy-MM-dd } }
+          - { name: povucena, label: 'Autor je povukao saglasnost (priča se odmah sklanja sa sajta; posle toga obrišite i stavku i prijavu)', type: boolean }
+          - { name: deljenje, label: Autor dozvolio deljenje u biltenu i na mrežama, type: boolean }
+          - { name: datum, label: 'Datum objave (prazno = datum saglasnosti)', type: date, options: { format: yyyy-MM-dd } }
+          - { name: adresa, label: 'Adresa stranice (nije obavezno; npr. marija-lupus daje prica-marija-lupus.html)', type: string }
+          - { name: naslov_en, label: Naslov na engleskom (ako je prazno, prevodi se mašinski), type: string }
+          - { name: izvod_en, label: Kratak opis na engleskom (ako je prazno, prevodi se mašinski), type: text }
+          - { name: bolest_en, label: Bolest na engleskom, type: string }
       - name: stranica-lako-za-citanje
         label: ORS lako za čitanje
         type: file
