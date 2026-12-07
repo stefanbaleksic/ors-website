@@ -1,0 +1,32 @@
+/* Prelaz između stranica (View Transitions API, između dva dokumenta; Chrome/Edge 126+, Safari 18.2+).
+   Stara stranica se kratko utopi u novu. Zaglavlje (logo i meni) i plutajuće dugme „Pozovi helpera“ i traka o kolačićima
+   se ne utapaju, pa se menja samo sadržaj. Bez klizanja, skaliranja i senki: ako je stara stranica bila
+   odskrolovana, zaglavlje odmah stane na svoje mesto ispod gornje trake (ne klizi do njega).
+   Pregledač koji ne zna za prelaz otvara stranicu kao i ranije.
+   Uz „Smanji pokrete“ (html.mirno, prati i sistemsko podešavanje) prelaza nema: TEMA_SKRIPTA u build.py
+   ga preskače (pagereveal), a pravila ispod gase animaciju i ako skripta ne stigne. */
+@view-transition{ navigation: auto; }
+
+.zaglavlje{ view-transition-name: zaglavlje; }
+.poziv-helper{ view-transition-name: poziv-helper; }
+.kolacici{ view-transition-name: kolacici; }
+
+::view-transition-group(*){
+  animation-duration: var(--motion-duration-page);
+  animation-timing-function: var(--motion-easing-standard);
+}
+::view-transition-group(zaglavlje),
+::view-transition-group(poziv-helper),
+::view-transition-group(kolacici){ animation: none; }
+/* stara odlazi brže nego što nova dolazi, da se dva teksta ne čitaju jedan preko drugog */
+::view-transition-old(root){ animation-duration: var(--motion-duration-page-out); }
+::view-transition-new(root){ animation-duration: var(--motion-duration-page); }
+
+html.mirno::view-transition-group(*),
+html.mirno::view-transition-old(*),
+html.mirno::view-transition-new(*){ animation: none; }
+@media (prefers-reduced-motion: reduce){
+  html:not(.pokreti)::view-transition-group(*),
+  html:not(.pokreti)::view-transition-old(*),
+  html:not(.pokreti)::view-transition-new(*){ animation: none; }
+}
