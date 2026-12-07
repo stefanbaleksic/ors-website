@@ -73,7 +73,7 @@ DIGRAFI = [("Lj", "Љ"), ("LJ", "Љ"), ("lj", "љ"), ("Nj", "Њ"), ("NJ", "Њ"),
 SLOVA = dict(zip("abcčćdđefghijklmnoprsštuvzž", "абцчћдђефгхијклмнопрсштувзж"))
 SLOVA.update({k.upper(): v.upper() for k, v in SLOVA.items()})
 # Reči koje ostaju latinicom (strani nazivi i skraćenice)
-ZADRZI = set("""TNF NAPSer IL JAK ALIMS EULAR PARE AGORA ENFA EPIS Time2Research Google Analytics GA4 Sandoz MSD WCAG DXA MTX T2T
+ZADRZI = set("""TNF NAPSer IL JAK ALIMS EULAR PARE AGORA ENFA EPIS Time2Research Google Analytics GA4 Sandoz MSD WCAG AA DXA MTX T2T
 Tai Chi Europe Colnatur Aqualab Sani optik doo Beo Lab Konzilijum PDF PPT DOC PPTX JPG Making access happen
 Facebook Instagram YouTube Threads Stine Enbrel Humira Remicade Simponi Cimzia RoActemra Orencia MabThera Cosentyx Taltz Stelara Benlysta Xeljanz Olumiant Rinvoq Arava Plaquenil Salazopyrin EN Methotrexat Ebewe Metoject Benepali Erelzi Nepexto Amgevita Hyrimoz Imraldi Hulio Idacio Yuflyma Inflectra Remsima Flixabi Zessly Truxima Rixathon Wezenla Pyzchiva Uzpruvo PEG CD20 BLyS BAFF HOBP COPD PML MMR CRP IL-6 IL-17A Stine's PNG Voyager Nunito Lab AbbVie Hemofarm Medicalinea Pharm AstraZeneca EL Pharma Amicus Janssen Novartis""".split())
 # Izuzeci gde lj/nj/dž ne čine jedno slovo
@@ -782,6 +782,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 {telo}
 {medicinska_napomena(ime_fajla)}{pomogla_html(ime_fajla, meta)}</main>
 <footer class="podnozje"><div class="wrap">
+  {BILTEN_PODNOZJE}
   <div class="kolone">
     <div>
       {logo(root)}
@@ -1388,6 +1389,163 @@ def verzija_slika(s):
         h = _HES_SLIKA[put]
         return m.group(0) + ("?v=" + h if h else "")
     return re.sub(r'(?<![\w/])(?:\.\./)*(static/(?:ors-slike|img)/[^"\'\s?#)<>]+\.(?:webp|jpe?g|png|gif|svg|avif))(?![?\w])', z, s)
+
+# --- AVIF: svaka lokalna fotografija (WebP/JPG/PNG) dobija i AVIF kopiju, a <img> se umotava u
+# <picture><source type="image/avif" ...><img ...></picture>. Pregledač koji ne zna AVIF uzima isti <img> kao do sada.
+# <picture> ima display: contents (base.css), pa raspored, animacije i CSS selektori za img ostaju isti.
+# AVIF kopije se čuvaju u avif-kes/ (nije u gitu; GitHub Actions ga pamti između objava), ime sadrži heš izvora,
+# pa zamenjena fotografija automatski dobija novu kopiju. Bez Pillow-a sa AVIF podrškom sajt ostaje samo sa WebP.
+AVIF_KVALITET = 58        # Pillow 0–100; 58 ≈ WebP 74 po izgledu, a ~30 % manje
+AVIF_NAJMANJE = 6000      # manje slike (zastavice, ikonice) ne vrede posebnu kopiju
+AVIF_KES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "avif-kes")
+AVIF_POTREBNE = {}        # "ors-slike/x/y.webp" -> "ors-slike/x/y.<heš>.avif"
+_AVIF_IME = {}
+_AVIF_LOSE = set()        # izvori za koje AVIF nije manji (ili ne može da se napravi): ostaju samo WebP
+
+
+def _avif_moguc():
+    if "_m" not in _avif_moguc.__dict__:
+        if os.environ.get("ORS_BEZ_AVIF"):   # npr. bilten i provera linkova: AVIF im ne treba
+            _avif_moguc._m = False
+            return False
+        try:
+            from PIL import features
+            _avif_moguc._m = bool(features.check("avif"))
+        except Exception:
+            _avif_moguc._m = False
+    return _avif_moguc._m
+
+
+def _avif_ime(rel):
+    """rel: putanja ispod static/ (bez ?v=). Vraća putanju AVIF kopije ispod static/ ili None."""
+    if rel in _AVIF_IME:
+        return _AVIF_IME[rel]
+    ime = None
+    lok = os.path.join(STATIC, unquote(rel))
+    if re.search(r"\.(webp|jpe?g|png)$", rel, re.I) and os.path.isfile(lok) and os.path.getsize(lok) >= AVIF_NAJMANJE:
+        import hashlib
+        with open(lok, "rb") as fh:
+            h = hashlib.md5(fh.read()).hexdigest()[:8]
+        ime = "avif/" + os.path.splitext(rel)[0] + "." + h + ".avif"
+        if os.path.exists(os.path.join(AVIF_KES, unquote(ime)) + ".lose"):
+            _AVIF_LOSE.add(ime)
+            ime = None
+    _AVIF_IME[rel] = ime
+    return ime
+
+
+_AVIF_IMG = re.compile(r"<img\b[^>]*>")
+_AVIF_URL = re.compile(r"^((?:\.\./)*)static/((?:ors-slike|img)/[^\s?#]+)$")
+
+
+def uz_avif(s):
+    """Umotava <img> sa lokalnim fotografijama u <picture> sa AVIF izvorom (vidi gore)."""
+    if not _avif_moguc() or "<img" not in s:
+        return s
+
+    def avif_url(u):
+        m = _AVIF_URL.match(u)
+        if not m:
+            return None
+        ime = _avif_ime(m.group(2))
+        if not ime:
+            return None
+        AVIF_POTREBNE[m.group(2)] = ime
+        return m.group(1) + "static/" + ime
+
+    def zameni(m):
+        tag = m.group(0)
+        if "data-bez-avif" in tag:
+            return tag
+        pre = s[max(0, m.start() - 400):m.start()]
+        if pre.rfind("<picture") > pre.rfind("</picture>"):
+            return tag
+        src = re.search(r'\ssrc="([^"]+)"', tag)
+        if not src:
+            return tag
+        srcset = re.search(r'\ssrcset="([^"]+)"', tag)
+        if srcset:
+            delovi = []
+            for d in srcset.group(1).split(","):
+                d = d.strip().split()
+                a = avif_url(d[0]) if d else None
+                if not a:
+                    return tag
+                delovi.append(" ".join([a] + d[1:]))
+            novi = ", ".join(delovi)
+        else:
+            novi = avif_url(src.group(1))
+            if not novi:
+                return tag
+        sizes = re.search(r'\ssizes="([^"]+)"', tag)
+        return '<picture><source type="image/avif" srcset="%s"%s>%s</picture>' % (
+            novi, (' sizes="%s"' % sizes.group(1)) if sizes else "", tag)
+    return _AVIF_IMG.sub(zameni, s)
+
+
+def _avif_napravi(zadatak):
+    izvor, cilj = zadatak
+    try:
+        from PIL import Image, ImageOps
+        im = ImageOps.exif_transpose(Image.open(izvor))
+        providna = im.mode in ("RGBA", "LA") or (im.mode == "P" and "transparency" in im.info)
+        im = im.convert("RGBA" if providna else "RGB")
+        os.makedirs(os.path.dirname(cilj), exist_ok=True)
+        privremeni = cilj + ".tmp"
+        im.save(privremeni, "AVIF", quality=AVIF_KVALITET, speed=6)
+        if os.path.getsize(privremeni) > 0.85 * os.path.getsize(izvor):   # ne isplati se: ostaje samo WebP
+            os.remove(privremeni)
+            open(cilj + ".lose", "w").close()
+            return False
+        os.replace(privremeni, cilj)
+        return True
+    except Exception:
+        return False
+
+
+def napravi_avif():
+    """Pravi AVIF kopije koje stranice traže (paralelno, samo nove), kopira ih u dist/ i, za retke slike gde AVIF
+    nije manji, vraća stranice na običan <img>. Vraća (novih, ukupno)."""
+    if not AVIF_POTREBNE:
+        return 0, 0
+    zadaci = [(os.path.join(STATIC, unquote(rel)), os.path.join(AVIF_KES, unquote(ime)))
+              for rel, ime in AVIF_POTREBNE.items() if not os.path.exists(os.path.join(AVIF_KES, unquote(ime)))]
+    if zadaci:
+        from concurrent.futures import ProcessPoolExecutor
+        with ProcessPoolExecutor() as ex:
+            list(ex.map(_avif_napravi, zadaci, chunksize=4))
+    lose = set()
+    for rel, ime in AVIF_POTREBNE.items():
+        izvor = os.path.join(AVIF_KES, unquote(ime))
+        if os.path.exists(izvor):
+            cilj = os.path.join(DIST, "static", unquote(ime))
+            os.makedirs(os.path.dirname(cilj), exist_ok=True)
+            shutil.copyfile(izvor, cilj)
+        else:
+            lose.add("static/" + ime)
+    if lose:   # stranice koje pokazuju na AVIF kog nema vraćaju se na običan <img>
+        obrazac = re.compile(r'<picture><source type="image/avif" srcset="([^"]*)"[^>]*>(<img\b[^>]*>)</picture>')
+        for koren, _, fajlovi in os.walk(DIST):
+            for f in fajlovi:
+                if not f.endswith(".html"):
+                    continue
+                put = os.path.join(koren, f)
+                with open(put, encoding="utf-8") as fh:
+                    t = fh.read()
+                if "image/avif" not in t:
+                    continue
+                n = obrazac.sub(lambda m: m.group(2) if any(l in m.group(1) for l in lose) else m.group(0), t)
+                if n != t:
+                    with open(put, "w", encoding="utf-8") as fh:
+                        fh.write(n)
+    # stare kopije (zamenjene ili obrisane fotografije) se brišu iz keša
+    koriste = {os.path.normpath(os.path.join(AVIF_KES, unquote(i))) for i in list(AVIF_POTREBNE.values()) + list(_AVIF_LOSE)}
+    for koren, _, fajlovi in os.walk(AVIF_KES):
+        for f in fajlovi:
+            p = os.path.normpath(os.path.join(koren, f))
+            if p not in koriste and os.path.normpath(p[:-5]) not in koriste:
+                os.remove(p)
+    return len(zadaci), len(AVIF_POTREBNE) - len(lose)
 
 
 NEDOSTUPNO = {"lat": "(dokument više nije dostupan)", "cir": "(документ више није доступан)", "en": "(document no longer available)"}
@@ -2920,6 +3078,52 @@ def stranica_clanka(a, arhiva, i):
     return meta, telo
 
 
+# ---------------------------------------------------------------- Pregled pre čuvanja (CMS)
+# Dve stranice samo za CMS (noindex, samo latinica): isti raspored kao prava vest i lista događaja,
+# a static/js/cms-pregled.js u njih upisuje ono što urednik upravo kuca, pre čuvanja (poruka iz CMS-a).
+# CMS ih otvara sa probne adrese (grana nacrt), jedine koja sme da se prikaže u okviru u CMS-u (objava.yml).
+CMS_PREGLED_CLANKA = "cms-pregled-clanka.html"
+CMS_PREGLED_DOGADJAJA = "cms-pregled-dogadjaja.html"
+CMS_PREGLED_OZNAKA = "ORSPREGLED"
+
+
+def _cms_pregled_podaci():
+    """Teme, autori i opisi slika za skriptu pregleda (JSON u <script type="application/json">, ne izvršava se)."""
+    autor_iz_liste("")   # učitava AUTORI
+    podaci = {
+        "teme": {k: [v[0], v[2] == "udruzenje"] for k, v in TEME.items()},
+        "autori": {k: {x: a.get(x, "") for x in ("ime", "uloga", "slika", "link")} for k, a in AUTORI.items()},
+        "alt": SLIKE_ALT,
+        "meseci": MESECI_GEN,
+        "meseci_kratko": MESECI_KRATKO,
+    }
+    return ('<script type="application/json" id="cms-pregled-podaci">%s</script>'
+            % json.dumps(podaci, ensure_ascii=False).replace("</", "<\\/"))
+
+
+def stranice_cms_pregleda(arhiva, ctx):
+    o = CMS_PREGLED_OZNAKA
+    lazni = {"id": 0, "naslov": o + "NASLOV", "datum": date.today().isoformat(), "teme": ["vesti"],
+             "html": "<p>%sTELO</p>" % o, "izvod": "", "ukratko": o + "UKRATKO"}
+    sacuvano = dict(LD_STRANE)
+    meta, telo = stranica_clanka(lazni, [lazni] + arhiva, 0)
+    LD_STRANE.clear()
+    LD_STRANE.update(sacuvano)
+    import hashlib
+    with open(os.path.join(STATIC, "js", "cms-pregled.js"), "rb") as f:
+        v = hashlib.sha1(f.read()).hexdigest()[:10]   # /static/js/* se kešira godinu dana
+    skripta = '<script src="{{ROOT}}static/js/cms-pregled.js?v=%s" defer></script>' % v
+    traka = ('<div class="cms-pregled-traka" role="note"><div class="wrap">Pregled iz CMS-a: ovako će izgledati posle čuvanja. '
+             'Stranica još nije na sajtu.</div></div>')
+    meta = dict(meta, noindex=True, seo_naslov=None, og_slika=None, mrvice=[("Događaji i vesti", "dogadjaji.html"), ("Arhiva vesti", "arhiva.html")])
+    out = [(CMS_PREGLED_CLANKA, meta, traka + telo + _cms_pregled_podaci() + skripta)]
+    telo_d = ('<div class="wrap sadrzaj-raspored"><div><h2>Kalendar</h2><div data-cms-dogadjaji>{{DOGADJAJI:SVE}}</div></div></div>')
+    meta_d = {"naslov": "Događaji i vesti", "meni": "dogadjaji", "noindex": True, "opis": "Pregled događaja iz CMS-a.",
+              "uvod": "Redovne aktivnosti, najavljeni skupovi i dani svesti koje obeležavamo svake godine."}
+    out.append((CMS_PREGLED_DOGADJAJA, meta_d, traka + zameni_oznake(telo_d, ctx) + _cms_pregled_podaci() + skripta))
+    return out
+
+
 def stranica_godine(g, clanci):
     """Kompaktni način (za prototip): svi tekstovi godine kao kartice, ceo tekst se otvara u kartici."""
     delovi = []
@@ -3153,7 +3357,7 @@ STARE_STRANICE = {"O-nama": "o-nama.html", "Clanstvo": "clanstvo.html", "Predsed
 
 
 
-TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.add('js');var g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno')}catch(e){}})()"
+TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.add('js');var g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);if(c.contains('disleksija')){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='anonymous';f.href=(/\\/(cir|en)\\//.test(location.pathname)?'../':'')+'static/fonts/opendyslexic-latin-400-normal.woff2';document.head.appendChild(f)}var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno')}catch(e){}})()"
 
 # Prijava problema sa pristupačnošću (link u podnožju i u panelu Prikaz). Bez JavaScript-a link otvara mejl.
 PRIJAVA_PROBLEMA = """<dialog class="prijava-prozor" id="prijava-prozor" aria-labelledby="pp-prijava-naslov">
@@ -3175,6 +3379,31 @@ PRIJAVA_PROBLEMA = """<dialog class="prijava-prozor" id="prijava-prozor" aria-la
 
 
 # Bezbednosna zaglavlja (Cloudflare Pages/Workers čitaju _headers; za Apache vidi bezbednost_htaccess)
+def bilten_forma(pref, naslov_nivo=None):
+    """Prijava na mesečni bilten (e-pošta + dugme). Šalje je site.js u CMS (ors-bilten, dvostruka potvrda mejlom);
+    bez JavaScript-a ili bez OBRASCI_URL obrazac priprema mejl udruženju. pref razlikuje više obrazaca na istoj stranici."""
+    return ('<form class="bilten-prijava" data-bilten action="mailto:udruzenje@ors.rs?subject=Prijava%20na%20bilten" method="post" enctype="text/plain" novalidate>'
+            '<label class="bilten-oznaka" for="{p}-eposta">Vaša e-pošta</label>'
+            '<div class="bilten-red"><input class="polje" id="{p}-eposta" name="eposta" type="email" autocomplete="email" inputmode="email" spellcheck="false" required aria-describedby="{p}-opis {p}-greska">'
+            '<button type="submit" class="dugme dugme-roze">Prijavite se</button></div>'
+            '<p class="greska" id="{p}-greska" hidden>Upišite ispravnu adresu e-pošte, na primer ime@primer.rs.</p>'
+            '<p class="bilten-opis" id="{p}-opis">Jednom mesečno, bez reklama. Poslaćemo vam mejl za potvrdu, a odjava je jednim klikom u svakom biltenu. <a href="privatnost.html#bilten">Kako čuvamo adresu</a></p>'
+            '<div class="bilten-zamka" aria-hidden="true"><label for="{p}-web">Ne popunjavajte</label><input id="{p}-web" name="_web" tabindex="-1" autocomplete="off"></div>'
+            '<div class="turnstile-mesto" data-turnstile-mesto></div>'
+            '<div class="bilten-status" role="status" tabindex="-1" hidden></div>'
+            '<p hidden data-bilten-poruka="poslato"><strong>Proverite e-poštu.</strong> Poslali smo vam link za potvrdu. Bilten počinje da stiže tek kada kliknete na njega. Ako mejl ne stigne za nekoliko minuta, pogledajte i folder za neželjenu poštu.</p>'
+            '<p hidden data-bilten-poruka="greska"><strong>Prijava nije uspela.</strong> Pokušajte ponovo za nekoliko minuta ili nam pišite na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>.</p>'
+            '<p hidden data-bilten-poruka="mejl">Trebalo bi da se otvori program za e-poštu sa porukom za prijavu. Ako se ne otvori, pišite na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>.</p>'
+            '</form>').replace("{p}", pref)
+
+
+BILTEN_PODNOZJE = """<section class="podnozje-bilten" aria-labelledby="bilten-podnozje-naslov">
+    <div class="podnozje-bilten-tekst"><h2 id="bilten-podnozje-naslov">Mesečni bilten ORS-a</h2>
+      <p>Vesti, događaji i novi materijali sa sajta, jednom mesečno na vašu e-poštu.</p></div>
+    %s
+  </section>""" % bilten_forma("bp")
+
+
 def csp():
     """Content-Security-Policy: svaki spoljni izvor je naveden po imenu (bez džokera *.workers.dev ili celog https:).
     Spoljne skripte (Cloudflare analitika, Google Analytics posle pristanka, Turnstile) menjaju se bez najave na istoj
@@ -3225,6 +3454,7 @@ def bezbednost_headers():
     mesec = "  Cache-Control: public, max-age=2592000, stale-while-revalidate=604800\n"   # slike imaju ?v=heš u adresi
     kes = ("\n/static/css/*\n" + godina + "/static/js/*\n" + godina + "/static/fonts/*\n" + godina +
            "/sw.js\n  Cache-Control: no-cache\n/static/img/*\n" + nedelja + "/static/ors-slike/*\n" + mesec +
+           "/static/avif/*\n" + godina +   # ime AVIF kopije sadrži heš izvora
            "/static/kalendar/*\n  Cache-Control: public, max-age=86400\n  Content-Type: text/calendar; charset=utf-8\n")
     if not INDEKSIRANJE:   # probna adresa: pretraživači ne pamte nijedan fajl (i PDF-ove), vidi INDEKSIRANJE
         z = z + [("X-Robots-Tag", "noindex")]
@@ -3332,6 +3562,8 @@ def stranica_biltena(arhiva, broj_meseci=12):
             meseci.append((k, []))
         meseci[-1][1].append(a)
     _par("Pratite preko RSS-a", "Follow via RSS")
+    _par("Bilten na e-poštu", "Newsletter by email")
+    _par("Svakog prvog u mesecu šaljemo pregled svih vesti iz prethodnog meseca.", "On the first of every month we send a summary of all the news from the previous month (in Serbian).")
     _par("Svi meseci", "All months")
     _par("Mesečni bilten", "Monthly bulletin")
     sadrzaj, telo = [], ""
@@ -3350,7 +3582,8 @@ def stranica_biltena(arhiva, broj_meseci=12):
             telo += ('<li data-vest="%d"><a href="%s">%s</a><time datetime="%s">%s</time><p>%s</p></li>'
                      % (a["id"], VEST_LINK[a["id"]], html.escape(a["naslov"], quote=False), a["datum"], lep_datum(a["datum"]), izvod))
         telo += "</ul></section>"
-    bocno = ('<aside class="bocno sidebar"><div class="okvir"><h2>Na ovoj stranici</h2><ul class="sadrzaj-stranice">%s</ul></div>'
+    bocno = ('<aside class="bocno sidebar"><div class="okvir okvir-bilten"><h2>Bilten na e-poštu</h2><p>Svakog prvog u mesecu šaljemo pregled svih vesti iz prethodnog meseca.</p>' + bilten_forma("bs").replace("%", "%%") + '</div>'
+             '<div class="okvir"><h2>Na ovoj stranici</h2><ul class="sadrzaj-stranice">%s</ul></div>'
              '<div class="okvir"><h2>Pratite preko RSS-a</h2><p>Novi tekstovi stižu sami u vaš čitač vesti (npr. Feedly, Inoreader ili aplikaciju za podkaste i vesti na telefonu).</p>'
              '<a class="dugme dugme-obrub dugme-mali" href="rss.xml">RSS izvor</a></div>'
              '<div class="okvir"><h2>Sve vesti</h2><p><a href="arhiva.html">Arhiva vesti po godinama i temama</a></p></div></aside>') % "".join(sadrzaj)
@@ -3362,9 +3595,9 @@ def stranica_biltena(arhiva, broj_meseci=12):
     _par("Arhiva vesti po godinama i temama", "News archive by year and topic")
     meta = {"naslov": "Mesečni bilten", "meni": "dogadjaji", "mrvice": [("Događaji i vesti", "dogadjaji.html")],
             "opis": "Pregled vesti Udruženja obolelih od reumatskih bolesti Srbije po mesecima, za poslednjih godinu dana. Pratite i preko RSS-a.",
-            "uvod": "Sve što je udruženje objavilo, mesec po mesec. Ako ne stignete da pratite sajt, ovde za par minuta vidite šta je novo."}
+            "uvod": "Sve što je udruženje objavilo, mesec po mesec. Ako ne stignete da pratite sajt, ovde za par minuta vidite šta je novo, a možete i da se prijavite da vam bilten stiže na e-poštu."}
     _par(meta["opis"], "News from the Association of People with Rheumatic Diseases of Serbia, month by month, for the past year. Also available via RSS.")
-    _par(meta["uvod"], "Everything the association has published, month by month. If you can't follow the site regularly, see what's new here in a couple of minutes.")
+    _par(meta["uvod"], "Everything the association has published, month by month. If you can't follow the site regularly, see what's new here in a couple of minutes, or subscribe to receive the newsletter by email.")
     return meta, '<div class="wrap sadrzaj-raspored"><div class="tekst bilten">%s</div>%s</div>' % (telo, bocno)
 
 
@@ -3772,6 +4005,8 @@ def napravi():
         for i, a in enumerate(arhiva):
             meta, telo = stranica_clanka(a, arhiva, i)
             strane.append(("vest-%d.html" % a["id"], meta, telo))
+    if not KOMPAKTNO:
+        strane.extend(stranice_cms_pregleda(arhiva, ctx))
     for t in TEME:
         if any(t in a["teme"] for a in arhiva):
             meta, telo = stranica_teme(t, arhiva)
@@ -3802,7 +4037,8 @@ def napravi():
             og = og_iz_tela(ime, telo)
             if og:
                 meta["og_slika"] = og
-        for pismo in (("lat",) if meta.get("noindex") else ("en", "lat", "cir")):
+        # noindex stranice postoje samo latinicom, osim ako imaju "sva_pisma" (npr. potvrda i odjava biltena: link iz mejla vodi na pismo prijave)
+        for pismo in (("lat",) if meta.get("noindex") and not meta.get("sva_pisma") else ("en", "lat", "cir")):
             root = "" if pismo == "lat" else "../"
             s = stranica_html(meta, telo, ime, pismo).replace("{{ROOT}}", root)
             if pismo == "cir":
@@ -3822,7 +4058,7 @@ def napravi():
             s = s.replace("<!--HERO-JEZICI-->", HERO_JEZICI[pismo])
             s = poveži_recnik(s, pismo, ime)
             s = lokalni_storage(s, root, pismo)
-            if meta.get("noindex"):  # samo latinica: izbor pisma/jezika vodi na početnu tog pisma
+            if meta.get("noindex") and not meta.get("sva_pisma"):  # samo latinica: izbor pisma/jezika vodi na početnu tog pisma
                 s = s.replace('href="cir/%s"' % ime, 'href="cir/"').replace('href="en/%s"' % ime, 'href="en/"')
                 s = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', "", s)   # nema drugih verzija
             s = seo_dorada(s, ime, pismo)
@@ -3835,12 +4071,13 @@ def napravi():
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
                     tekst_pretrage[pismo][ime] = reci_za_pretragu(s)
-            s = dodaj_image_reveal(verzija_slika(bez_mrtvih_linkova(s)))
+            s = dodaj_image_reveal(verzija_slika(uz_avif(bez_mrtvih_linkova(s))))
             cilj = os.path.join(DIST, PREFIKS[pismo], ime)
             with open(cilj, "w", encoding="utf-8") as f:
                 f.write(s)
     razlikuj_naslove(naslovi_jezik)
     razlikuj_opise(opisi_jezik)
+    avif_novih, avif_ukupno = napravi_avif()
     # sitemap i robots
     danas = date.today().isoformat()
     izmene = git_izmene()
@@ -3907,6 +4144,8 @@ def napravi():
         f.write("Contact: mailto:%s\nExpires: %s\nPreferred-Languages: sr, en\nCanonical: %s/.well-known/security.txt\n" % (BEZBEDNOST_KONTAKT, istek, SAJT_URL))
     napravi_og_slike()
     en.sacuvaj_nedostaje()
+    if avif_ukupno:
+        print("AVIF: %d fotografija (%d novih)" % (avif_ukupno, avif_novih))
     print("Napravljeno %d stranica (latinica, ćirilica, engleski) u %s. Slike: %s" % (len(strane), DIST, "lokalne" if LOKALNE_SLIKE else "sa ors.rs"))
     print("Engleski: %d stranica nije potpuno prevedeno, %d segmenata čeka prevod (src/prevodi/en-nedostaje.json)" % (nepotpune, len(en.nedostaje)))
 

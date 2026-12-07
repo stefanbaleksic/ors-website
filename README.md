@@ -53,6 +53,7 @@ Skripta vraća grešku ako nešto nije u redu, pa se ništa ne objavljuje dok sv
 
 - Sve slike sa ors.rs su preuzete i pretvorene u WebP (`static/ors-slike/`, 286 naslovnih slika vesti). Ponovno preuzimanje: `python3 alati/preuzmi.py` (koristi `cwebp` ako postoji, inače Pillow: `pip install pillow`).
 - Za kartice vesti `build.py` sam pravi umanjene kopije širine 800 px u `static/ors-slike/_male/` (potreban Pillow). Ako promenite sliku, obrišite njenu umanjenu kopiju.
+- **AVIF**: pri svakom build-u fotografije sa stranica dobijaju i AVIF kopiju (~30 % manju), a `<img>` se umotava u `<picture>`; pregledač koji ne zna AVIF uzima WebP/JPG kao i ranije. Kopije su u `avif-kes/` (nije u gitu, GitHub Actions ga pamti), ime sadrži heš fotografije, pa se zamenjena fotografija sama obnovi. Prvi build na novom računaru traje ~5 minuta duže. Bez AVIF-a: `ORS_BEZ_AVIF=1 python3 build.py`. Slika koja ne sme u `<picture>` dobija atribut `data-bez-avif`.
 - `src/podaci/slike-opis.json`: spisak naslovnih slika koje su samo ORS logo (na kartici se umesto njih prikazuju dva kruga iz logotipa) i spisak grafika/plakata (prikazuju se od vrha, a mali logoi celi).
 
 ## Tekstovi o bolestima
@@ -107,6 +108,9 @@ python3 alati/prevedi.py               # prevede sve, čuva posle svake grupe
 python3 build.py
 ```
 Ključ se ne upisuje u fajlove. Prevod se može ručno ispraviti direktno u `en.json`.
+
+Brojevi u oznakama ⟦n⟧ na engleskom dobijaju engleski zapis sami (1.500 → 1,500, 2,5 → 2.5). Za redni broj („14. put“) u prevodu se piše `⟦n⟧{ord}`, što daje „14th“. Pazite na jedninu i množinu uz broj („2 weeks“, „1 hour“), jer oznaka ne zna koji je broj.
+Engleski pojmovi (pregled 5. 12. 2026): Association of People with Rheumatic Diseases of Serbia, Republic Health Insurance Fund (RFZO), Serbian Association of Rheumatologists (UReS), Edgar Stene Prize, self-management course, GP (izabrani lekar), conventional synthetic medicines (hemijski lekovi), britanski pravopis (colour, centre, programme).
 
 ## Za proveru pre objave
 

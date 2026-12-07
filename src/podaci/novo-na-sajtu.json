@@ -1,5 +1,29 @@
 [
   {
+    "datum": "2026-12-06",
+    "naslov": "Donacija u bilo kom iznosu i stranica „Kako se troši novac“",
+    "opis": "Na stranici Podržite ORS sada možete da upišete bilo koji iznos: IPS QR kod i popunjena uplatnica za štampu prave se odmah. Nova stranica pokazuje odakle udruženje dobija novac i na šta ga troši.",
+    "link": "donacije.html#znacaj",
+    "naslov_en": "Donate any amount, and a new page on how the money is spent",
+    "opis_en": "On the Support ORS page you can now enter any amount, and an IPS QR code and a pre-filled payment slip to print are created instantly. A new page shows where the association’s money comes from and what it is spent on."
+  },
+  {
+    "datum": "2026-12-06",
+    "naslov": "Prijava na mesečni bilten",
+    "opis": "U podnožju svake stranice i na stranici Mesečni bilten možete da upišete e-poštu i da vam pregled vesti stiže jednom mesečno. Prijavu potvrđujete klikom na link iz mejla, a odjava je jednim klikom u svakom biltenu.",
+    "link": "bilten.html",
+    "naslov_en": "Sign up for the monthly newsletter",
+    "opis_en": "At the bottom of every page and on the Monthly bulletin page you can enter your email address to receive a summary of the news once a month. You confirm the subscription by clicking the link in the email, and every newsletter has a one-click unsubscribe link."
+  },
+  {
+    "datum": "2026-12-05",
+    "naslov": "Izjava o pristupačnosti po evropskom modelu",
+    "opis": "Izjava sada prati model Evropske unije: koliko je sajt usklađen sa WCAG 2.2 AA, šta još nije pristupačno i zašto, kako je sajt proveren i kome se možete obratiti ako problem ne rešimo.",
+    "link": "pristupacnost.html",
+    "naslov_en": "Accessibility statement following the European model",
+    "opis_en": "The statement now follows the European Union model: how far the website complies with WCAG 2.2 AA, what is not yet accessible and why, how the website was checked and whom you can contact if we do not solve a problem."
+  },
+  {
     "datum": "2026-12-05",
     "naslov": "Ceo izveštaj sa konferencije AGORA 2026",
     "opis": "Vest o prvom mestu ORS virtuelnog asistenta na konferenciji AGORA 2026 u Sofiji sada donosi ceo izveštaj Ljiljane Stupar: radionice o veštačkoj inteligenciji, vakcinaciji, poverenju u lečenje, ishrani, mentalnom zdravlju i remisiji, sa fotografijama i pobedničkim posterom.",
@@ -21,7 +45,7 @@
     "opis": "Stranice Reumatske bolesti, Podrška, Članstvo i Podržite ORS sada su niz kratkih sekcija sa fotografijom, a dugme „Saznajte više“ vodi na stranicu sa detaljima. Nove su stranice o helperima, grupama po bolestima, psihološkom kutku, vežbama, kursu samopomoći i pogodnostima za članove.",
     "link": "podrska.html",
     "naslov_en": "Diseases, support, membership and donations as a story",
-    "opis_en": "The Rheumatic diseases, Support, Membership and Support ORS pages are now a series of short sections with a photo, and the “Learn more” button leads to a page with the details. There are new pages about helpers, disease groups, the psychology corner, exercise, the self-help course and member benefits."
+    "opis_en": "The Rheumatic diseases, Support, Membership and Support ORS pages are now a series of short sections with a photo, and the “Learn more” button leads to a page with the details. There are new pages about helpers, disease groups, the psychology corner, exercise, the self-management course and member benefits."
   },
   {
     "datum": "2026-12-05",

@@ -1,0 +1,35 @@
+/* Prijava na mesečni bilten (build.py bilten_forma): adresa i dugme u jednom redu, ispod kratko objašnjenje.
+   Isti obrazac je u podnožju (tamna pozadina, patterns/footer.css) i u bočnoj koloni stranice bilten.html. */
+.bilten-prijava{ display: grid; gap: var(--space-2); margin: 0; }
+
+.bilten-oznaka{ font: var(--font-body-medium); font-weight: var(--font-weight-semibold); }
+
+.bilten-red{ display: flex; flex-wrap: wrap; gap: var(--space-2); }
+
+.bilten-red .polje{ flex: 1 1 14rem; min-width: 0; width: auto; }
+
+.bilten-red .dugme{ flex: 0 0 auto; }
+
+.bilten-prijava .bilten-opis{ margin: 0; font: var(--font-body-small); color: var(--fg-color-muted); }
+
+.bilten-prijava .greska{ display: flex; gap: 6px; align-items: center; margin: 0; color: var(--fg-color-danger); font: var(--font-body-medium); font-weight: var(--font-weight-semibold); }
+
+/* zamka za robote: polje koje ljudi ne vide i ne mogu da dosegnu tastaturom */
+.bilten-zamka{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.bilten-status{ background: var(--bg-color-success-muted); border: 1px solid var(--border-color-success-muted); border-radius: var(--border-radius-medium); color: var(--fg-color-default); padding: var(--space-3) var(--space-4); font: var(--font-body-medium); }
+
+.bilten-status p{ margin: 0; }
+
+.bilten-status:focus-visible{ outline: 2px solid var(--focus-outline-color); outline-offset: 2px; }
+
+.bilten-status a{ color: inherit; }
+
+/* Stranice bilten-potvrda.html i bilten-odjava.html */
+.bilten-akcija{ max-width: 40rem; display: grid; gap: var(--space-4); padding-block: var(--space-2) var(--space-10); }
+
+.bilten-akcija p{ margin: 0 0 var(--space-3); }
+
+.bilten-akcija .bilten-status p{ margin: 0; }
+
+.okvir-bilten .bilten-prijava{ margin-top: var(--space-3); }

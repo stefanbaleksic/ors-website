@@ -124,18 +124,79 @@ def donatori(b):
     return '<ul class="donatori donatori-logotipi">%s</ul>' % "".join(out)
 
 
+def _iznos_lepo(iznos):
+    """„1000“ -> „1.000,00“ (kako piše na uplatnici)."""
+    try:
+        return "{:,.2f}".format(float(str(iznos).replace(".", "").replace(",", "."))).replace(",", " ").replace(".", ",").replace(" ", ".")
+    except ValueError:
+        return iznos or ""
+
+
+def ips_podaci(b, iznos="{IZNOS}"):
+    """Tekst IPS QR koda (standard NBS) kao u alati/ips_qr.py; {IZNOS} zamenjuje site.js kada posetilac izabere iznos."""
+    racun = re.sub(r"\D", "", b.get("racun") or "")
+    primalac = (b.get("primalac") or "") + ("\r\n" + b["adresa"] if b.get("adresa") else "")
+    return "|".join(["K:PR", "V:01", "C:1", "R:" + racun, "N:" + primalac[:70], "I:RSD" + iznos,
+                     "SF:" + (b.get("sifra") or "289"), "S:" + (b.get("svrha") or "")[:35]])
+
+
+def nalog(b, iznos, qr_slika=""):
+    """Popunjena uplatnica (nalog za uplatu, obrazac 1) za štampu; uplatilac je prazan, upisuje se rukom."""
+    def polje(oznaka, vrednost="", klasa="", atr=""):
+        return ('<div class="nalog-polje %s"><span class="nalog-oznaka">%s</span><span class="nalog-vrednost"%s>%s</span></div>'
+                % (klasa, oznaka, atr, vrednost))
+    primalac = esc(b.get("primalac")) + ("<br>" + esc(b["adresa"]) if b.get("adresa") else "")
+    levo = (polje("uplatilac", "", "nalog-visoko") + polje("svrha uplate", esc(b.get("svrha")), "nalog-srednje")
+            + polje("primalac", primalac, "nalog-srednje"))
+    red1 = (polje("šifra plaćanja", '<span data-notr>%s</span>' % esc(b.get("sifra")), "nalog-usko")
+            + polje("valuta", '<span data-notr>RSD</span>', "nalog-usko")
+            + polje("iznos", '=<span data-notr data-uplata-iznos>%s</span>' % iznos))
+    desno = ('<div class="nalog-red">%s</div>' % red1
+             + polje("račun primaoca", '<span data-notr>%s</span>' % esc(b.get("racun")))
+             + '<div class="nalog-red">%s%s</div>' % (polje("broj modela", "", "nalog-usko"), polje("poziv na broj (odobrenje)")))
+    dno = "".join('<div class="nalog-potpis"><span></span>%s</div>' % t
+                  for t in ("pečat i potpis uplatioca", "mesto i datum prijema", "datum valute"))
+    return ('<div class="nalog" data-nalog><p class="nalog-naslov">Nalog za uplatu</p>'
+            '<div class="nalog-telo"><div class="nalog-levo">%s</div><div class="nalog-desno">%s</div>'
+            '<div class="nalog-qr" data-nalog-qr>%s</div></div>'
+            '<div class="nalog-dno">%s</div></div>' % (levo, desno, qr_slika, dno))
+
+
 def uplata(b):
-    redovi = [("Primalac", b.get("primalac")),
+    """Podaci za uplatu, IPS QR kod i (za donacije) popunjena uplatnica za izabrani iznos.
+    „qr_po_iznosu“: izbor iznosa ([data-iznosi]) menja QR kod; za „drugi iznos“ site.js pravi kod u pregledaču."""
+    po_iznosu = b.get("qr_po_iznosu")
+    pocetni = next((q.get("iznos") for q in b.get("qr", []) if not q.get("skriven")), None) or b.get("iznos") or ""
+    iznos = '<span data-notr data-uplata-iznos>%s</span> RSD' % _iznos_lepo(pocetni) if po_iznosu else b.get("iznos")
+    redovi = [("Primalac", esc(b.get("primalac")) + ("<br><span class=\"uplata-adresa\">%s</span>" % esc(b["adresa"]) if b.get("adresa") else "")),
               ("Račun", '<span data-notr>%s</span> <button type="button" class="kopiraj" data-kopiraj="%s" data-gotovo="Kopirano">Kopiraj</button>'
                % (b["racun"], b["racun"]) if b.get("racun") else ""),
-              ("Iznos", b.get("iznos")), ("Šifra plaćanja", b.get("sifra")), ("Svrha uplate", b.get("svrha"))]
+              ("Iznos", iznos), ("Šifra plaćanja", b.get("sifra")), ("Svrha uplate", b.get("svrha"))]
     dl = "".join("<dt>%s</dt><dd>%s</dd>" % (k, v) for k, v in redovi if v)
     slike = "".join('<img src="%s" width="200" height="200" alt="%s" loading="lazy"%s%s>'
                     % (q["slika"], esc(q.get("alt")), _atr("data-iznos", q.get("iznos")), " hidden" if q.get("skriven") else "")
                     for q in b.get("qr", []))
-    qr = ('<figure class="ips-qr"%s>%s<figcaption>%s</figcaption></figure>'
-          % (" data-qr-donacija" if b.get("qr_po_iznosu") else "", slike, b.get("qr_opis") or "")) if slike else ""
-    return '<div class="%s"><dl>%s</dl>%s</div>' % (_klase("uplatnica", "uplata-sa-qr" if qr else ""), dl, qr)
+    sacuvaj = ""
+    if po_iznosu and pocetni:
+        prva = next(q["slika"] for q in b["qr"] if q.get("iznos") == pocetni)
+        sacuvaj = ('<a class="dugme dugme-mali dugme-obrub ips-sacuvaj" data-qr-sacuvaj href="%s" download="ors-donacija-%s.svg">Sačuvajte QR kod</a>'
+                   % (prva, pocetni))
+    qr = ('<figure class="ips-qr"%s>%s<div class="ips-qr-dinamicki" data-qr-dinamicki hidden></div><figcaption>%s</figcaption>%s</figure>'
+          % (' data-qr-donacija data-ips="%s"' % esc(ips_podaci(b)).replace("\r\n", "&#10;") if po_iznosu else "",
+             slike, b.get("qr_opis") or "", sacuvaj)) if slike else ""
+    out = '<div class="%s"%s><dl>%s</dl>%s</div>' % (_klase("uplatnica", "uplata-sa-qr" if qr else ""),
+                                                   " data-uplata" if po_iznosu else "", dl, qr)
+    if po_iznosu:
+        out += '<p class="vidljivo-samo-citacu" role="status" aria-live="polite" data-uplata-najava></p>'
+    if b.get("nalog"):
+        q0 = next((q for q in b.get("qr", []) if not q.get("skriven")), None)
+        qr_nalog = '<img src="%s" width="120" height="120" alt="%s">' % (q0["slika"], esc(q0.get("alt"))) if q0 else ""
+        out += ('<details class="pitanje nalog-omot"><summary>Popunjena uplatnica za štampu</summary>'
+                '<p class="tekst-prigusen">Uplatnicu odštampajte ili sačuvajte kao PDF i ponesite u banku ili poštu. '
+                'Ako tamo ne primaju odštampanu uplatnicu, prepišite podatke na njihov obrazac. Polje „uplatilac“ popunite sami.</p>%s'
+                '<p><button type="button" class="dugme dugme-mali dugme-rezeda" data-stampaj-nalog>Odštampajte uplatnicu</button></p></details>'
+                % nalog(b, _iznos_lepo(pocetni if po_iznosu else b.get("iznos")), qr_nalog))
+    return out
 
 
 def tekstovi_teme(b):
@@ -222,6 +283,49 @@ def veze(b):
     return '<section class="prica-veze"%s>%s<ul class="kartice-veza">%s</ul></section>' % (_atr("aria-labelledby", sid if naslov else ""), naslov, stavke)
 
 
+def _broj(v):
+    """„1.250.000“, „42,5“, „40 %“ -> broj; prazno ili tekst -> None."""
+    t = re.sub(r"[^\d,.-]", "", str(v or "")).replace(".", "").replace(",", ".")
+    try:
+        return float(t) if t else None
+    except ValueError:
+        return None
+
+
+def raspodela(b):
+    """Odakle dolazi novac / na šta se troši (stranica „Kako se troši novac“).
+    Iznose upisuje udruženje u CMS-u; dok su prazni, stavke stoje bez brojeva uz napomenu da se podaci pripremaju.
+    Trake su samo ukras (aria-hidden): broj i naziv su u tekstu, pa ih čitač ekrana pročita."""
+    stavke = b.get("stavke", [])
+    brojevi = [_broj(s.get("vrednost")) for s in stavke]
+    ima = any(x for x in brojevi)
+    ukupno = sum(x for x in brojevi if x) or 1
+    jedinica = b.get("jedinica") or "%"
+    redovi = []
+    for s, x in zip(stavke, brojevi):
+        if x:
+            udeo = x if jedinica == "%" else 100 * x / ukupno
+            vrednost = '<span class="raspodela-vrednost" data-notr>%s</span>' % esc(s["vrednost"] + ("" if jedinica == "%" and "%" in s["vrednost"] else " " + jedinica)).strip()
+            traka = '<span class="raspodela-traka" aria-hidden="true"><span style="width:%.1f%%"></span></span>' % max(1, min(100, udeo))
+        else:
+            vrednost = '<span class="raspodela-vrednost raspodela-uskoro">%s</span>' % ("uskoro" if not ima else "—")
+            traka = ""
+        opis = '<p class="raspodela-opis">%s</p>' % s["opis"] if s.get("opis") else ""
+        redovi.append('<li class="raspodela-stavka"><div class="raspodela-red"><span class="raspodela-naziv">%s</span>%s</div>%s%s</li>'
+                      % (s["naziv"], vrednost, traka, opis))
+    vrh = ""
+    if b.get("godina") or b.get("izvor"):
+        vrh = '<p class="raspodela-izvor tekst-mali tekst-prigusen">%s</p>' % " · ".join(
+            x for x in ((("Podaci za %s. godinu" % esc(b["godina"])) if b.get("godina") else ""), b.get("izvor") or "") if x)
+    prazno = ""
+    if not ima:
+        prazno = ('<div class="prazno prazno-okvir raspodela-prazno"><p class="prazno-naslov">%s</p><p>%s</p></div>'
+                  % (b.get("prazno_naslov") or "Brojke se pripremaju",
+                     b.get("prazno_tekst") or "Udruženje će ovde objaviti iznose čim usvoji finansijski izveštaj."))
+    return '<div class="%s">%s<ul class="raspodela-lista">%s</ul>%s</div>' % (
+        _klase("raspodela", "raspodela-bez-brojeva" if not ima else ""), vrh, "".join(redovi), prazno)
+
+
 def html_blok(b):
     return (b.get("kod") or "").strip()
 
@@ -230,7 +334,7 @@ BLOKOVI = {"naslov": naslov, "tekst": tekst, "ukratko": ukratko, "napomena": nap
            "koraci": koraci, "kartice": kartice, "kartice_sa_slikom": kartice_sa_slikom, "brojke": brojke,
            "ljudi": ljudi, "fajlovi": fajlovi, "portret": portret, "partneri": partneri, "donatori": donatori,
            "uplata": uplata, "tekstovi_teme": tekstovi_teme, "osobe": osobe, "kontakti": kontakti, "html": html_blok,
-           "prica": prica, "veze": veze}
+           "prica": prica, "veze": veze, "raspodela": raspodela}
 
 
 def sadrzaj_stranice(b, blokovi):

@@ -43,8 +43,38 @@ def kljuc(seg):
     return s, vrednosti
 
 
+def en_broj(v):
+    """Srpski zapis broja u engleski: 1.500 -> 1,500 (hiljade), 2,5 -> 2.5 (decimale)."""
+    if re.fullmatch(r"[1-9]\d{0,2}(\.\d{3})+(,\d+)?", v):
+        return v.replace(".", "\x00").replace(",", ".").replace("\x00", ",")
+    if re.fullmatch(r"\d+,\d+", v):
+        return v.replace(",", ".")
+    return v
+
+
+def redni(v):
+    """Engleski redni broj: 1 -> 1st, 2 -> 2nd, 3 -> 3rd, 11 -> 11th, 21 -> 21st."""
+    if not v.isdigit():
+        return v
+    n = int(v)
+    s = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+    return v + s
+
+
 def vrati(prevod, vrednosti):
-    return re.sub(r"⟦(\d+)⟧", lambda m: vrednosti[int(m.group(1))] if int(m.group(1)) < len(vrednosti) else "", prevod)
+    """Vrati vrednosti na mesto oznaka. Brojevi u tekstu dobijaju engleski zapis (1,500 i 2.5);
+    oznaka ⟦n⟧{ord} daje redni broj (14th), za srpsko „14. put“."""
+    def zameni(m):
+        i = int(m.group(1))
+        if i >= len(vrednosti):
+            return ""
+        v = vrednosti[i]
+        if prevod[max(0, m.start() - 2):m.start()] == '="':  # vrednost atributa ostaje kakva jeste
+            return v
+        if not re.search(r"\b(?:pages?|str\.)\s*$", prevod[max(0, m.start() - 8):m.start()]):  # „strane 26,27“
+            v = en_broj(v)
+        return redni(v) if m.group(2) else v
+    return re.sub(r"⟦(\d+)⟧(\{ord\})?", zameni, prevod)
 
 
 class PrevodilacEn:

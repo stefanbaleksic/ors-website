@@ -1,5 +1,6 @@
 # Mesečni bilten: prvog dana u mesecu sastavi mejl od svih vesti iz prethodnog meseca i pošalje ga.
-# Dok promenljiva BILTEN_ADRESE nije podešena, bilten ide samo na OBAVESTI_ADRESE, kao pregled.
+# Primaoci: potvrđeni pretplatnici sa sajta (CMS, tajna BILTEN_KLJUC) i, po želji, promenljiva BILTEN_ADRESE.
+# Dok nema nijednog primaoca, bilten ide samo na OBAVESTI_ADRESE, kao pregled.
 # Ručno pokretanje (Actions › Mesečni bilten › Run workflow) uvek šalje samo pregled, osim ako se izabere „pravo slanje“.
 # Uputstvo i podešavanja: vrh fajla alati/bilten-mesec.py.
 name: Mesečni bilten
@@ -13,7 +14,7 @@ on:
         description: "Mesec (GGGG-MM); prazno = prethodni mesec"
         required: false
       pravo_slanje:
-        description: "Pošalji svim primaocima (BILTEN_ADRESE), ne samo pregled"
+        description: "Pošalji svim pretplatnicima, ne samo pregled"
         type: boolean
         default: false
 
@@ -31,10 +32,13 @@ jobs:
           python-version: "3.12"
       - run: pip install "pillow>=11" "numpy>=2"
       - name: Pravljenje sajta (zbog biltena)
+        env:
+          ORS_BEZ_AVIF: "1"
         run: python3 build.py
       - name: Slanje
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          BILTEN_KLJUC: ${{ secrets.BILTEN_KLJUC }}
           BILTEN_ADRESE: ${{ vars.BILTEN_ADRESE }}
           OBAVESTI_ADRESE: ${{ vars.OBAVESTI_ADRESE }}
           BILTEN_OD: ${{ vars.BILTEN_OD }}

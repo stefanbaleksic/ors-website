@@ -1,0 +1,165 @@
+{
+ "stranica": "pristupacnost.html, izjava o pristupačnosti po EU modelu, 5. 12. 2026",
+ "segmenti": [
+  {
+   "sr": "Izjava je pripremljena ⟦0⟧. ⟦1⟧. ⟦2⟧, a poslednji put pregledana i dopunjena ⟦3⟧. ⟦4⟧. ⟦5⟧. Proverava se posle svake veće izmene sajta, a najmanje jednom godišnje.",
+   "en": "This statement was prepared on ⟦0⟧. ⟦1⟧. ⟦2⟧ and last reviewed and updated on ⟦3⟧. ⟦4⟧. ⟦5⟧. It is reviewed after every major change to the website, and at least once a year.",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje obolelih od reumatskih bolesti Srbije (ORS) želi da njegov sajt mogu da koriste svi. Ova izjava se odnosi na sve stranice ovog sajta, na latinici, ćirilici i engleskom jeziku.",
+   "en": "The Association of People with Rheumatic Diseases of Serbia (ORS) wants its website to be usable by everyone. This statement applies to all pages of this website, in Serbian Latin, Serbian Cyrillic and English.",
+   "proveren": false
+  },
+  {
+   "sr": "Izjava je napisana po modelu Evropske unije za izjave o pristupačnosti (Direktiva (EU) ⟦0⟧/⟦1⟧ i Sprovedbena odluka Komisije (EU) ⟦2⟧/⟦3⟧). Udruženje ovaj model koristi dobrovoljno, da bi bilo jasno šta na sajtu radi, a šta još ne.",
+   "en": "This statement follows the European Union model accessibility statement (Directive (EU) ⟦0⟧/⟦1⟧ and Commission Implementing Decision (EU) ⟦2⟧/⟦3⟧). The association uses this model voluntarily, to make clear what works on the website and what does not yet.",
+   "proveren": false
+  },
+  {
+   "sr": "Stepen usklađenosti",
+   "en": "Compliance status",
+   "proveren": false
+  },
+  {
+   "sr": "Merilo je evropski standard <span data-notr><strong>EN ⟦0⟧ ⟦1⟧</strong></span> (verzija ⟦2⟧), poglavlje ⟦3⟧ za veb stranice i poglavlje ⟦4⟧ za dokumente, odnosno smernice <strong>WCAG ⟦5⟧ na nivou AA</strong>. EN ⟦6⟧ ⟦7⟧ za veb traži WCAG ⟦8⟧ AA, pa ispunjavanjem WCAG ⟦9⟧ AA sajt ispunjava i taj deo standarda.",
+   "en": "The benchmark is the European standard <span data-notr><strong>EN ⟦0⟧ ⟦1⟧</strong></span> (version ⟦2⟧), chapter ⟦3⟧ for web pages and chapter ⟦4⟧ for documents, that is, the <strong>WCAG ⟦5⟧ guidelines at level AA</strong>. For the web, EN ⟦6⟧ ⟦7⟧ requires WCAG ⟦8⟧ AA, so by meeting WCAG ⟦9⟧ AA the website also meets that part of the standard.",
+   "proveren": false
+  },
+  {
+   "sr": "Sajt je <strong>delimično usklađen</strong> sa ovim standardom, zbog izuzetaka navedenih u sledećem delu.",
+   "en": "The website is <strong>partially compliant</strong> with this standard, due to the exceptions listed in the next section.",
+   "proveren": false
+  },
+  {
+   "sr": "Neusklađenost sa standardom",
+   "en": "Non-compliance with the standard",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>PDF brošure i dokumenti.</strong> Mnogi stariji PDF dokumenti nemaju strukturu naslova i opise slika, a neki su bili samo skenirane slike (WCAG ⟦0⟧, ⟦1⟧ i ⟦2⟧; <span data-notr>EN ⟦3⟧ ⟦4⟧</span>, poglavlje ⟦5⟧). Pet brošura je dobilo prepoznat tekst, pa se mogu pretraživati i čitati čitačem ekrana, a ⟦6⟧ brošura postoji i kao obične stranice. Ostale dokumente postepeno pretvaramo u stranice.",
+   "en": "<strong>PDF brochures and documents.</strong> Many older PDF documents have no heading structure or image descriptions, and some were only scanned images (WCAG ⟦0⟧, ⟦1⟧ and ⟦2⟧; <span data-notr>EN ⟦3⟧ ⟦4⟧</span>, chapter ⟦5⟧). Five brochures now have recognised text, so they can be searched and read with a screen reader, and ⟦6⟧ brochures are also available as ordinary web pages. We are gradually turning the other documents into web pages.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Video snimci.</strong> Snimci sa <span data-notr>YouTube</span> kanala ORS-a uglavnom imaju samo automatske titlove, koji nisu provereni, i nemaju opis slike za slepe (WCAG ⟦0⟧, ⟦1⟧ i ⟦2⟧). Proverene titlove dodaćemo uz nove snimke i postepeno uz najgledanije stare.",
+   "en": "<strong>Videos.</strong> Videos on the ORS <span data-notr>YouTube</span> channel mostly have only automatic captions, which have not been checked, and no audio description for blind people (WCAG ⟦0⟧, ⟦1⟧ and ⟦2⟧). We will add checked captions to new videos and gradually to the most watched older ones.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Slike u starim vestima.</strong> Vesti od ⟦0⟧. godine prenete su sa ranijeg sajta. Fotografije u njima su dobile opise, a naslovi su ispravljeni, ali ⟦1⟧ fotografija koje se učitavaju sa drugih sajtova, u dve vesti, još nema opis (WCAG ⟦2⟧).",
+   "en": "<strong>Images in older news.</strong> News articles since ⟦0⟧ were moved from the previous website. Their photos now have descriptions and their headings have been corrected, but ⟦1⟧ photos loaded from other websites, in two articles, still have no description (WCAG ⟦2⟧).",
+   "proveren": false
+  },
+  {
+   "sr": "Ostala ograničenja",
+   "en": "Other limitations",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Engleska verzija</strong> je mašinski prevod celog sajta, uključujući brošure i stare vesti. Prevod još nije pregledao čovek, pa neki stručni izrazi mogu biti nejasni.",
+   "en": "<strong>The English version</strong> is a machine translation of the whole website, including the brochures and older news. The translation has not yet been reviewed by a person, so some technical terms may be unclear.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Tekstovi o bolestima i brošure kao stranice</strong> su nacrti dok ih ne pregleda lekar. To ne utiče na pristupačnost, ali se sadržaj može menjati.",
+   "en": "<strong>The disease texts and the brochures as web pages</strong> are drafts until a doctor reviews them. This does not affect accessibility, but the content may change.",
+   "proveren": false
+  },
+  {
+   "sr": "Sadržaj koji ne kontrolišemo",
+   "en": "Content we do not control",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Sadržaj sa drugih sajtova</strong>: <span data-notr>YouTube</span> plejer i, ako ga uključimo, prozor za kolačiće usluge <span data-notr>Google</span>. Njihovu pristupačnost ne možemo da garantujemo.",
+   "en": "<strong>Content from other websites</strong>: the <span data-notr>YouTube</span> player and, if we enable it, the cookie window of the <span data-notr>Google</span> service. We cannot guarantee their accessibility.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Zaštita obrazaca od robota</strong> (<span data-notr>Cloudflare Turnstile</span>) većini posetilaca nije vidljiva, ali u retkim slučajevima traži potvrdu klikom. Ako ne možete da je prođete, javite se telefonom helperu.",
+   "en": "<strong>Form protection against bots</strong> (<span data-notr>Cloudflare Turnstile</span>) is invisible to most visitors, but in rare cases asks for a confirmation click. If you cannot get past it, call a helper by phone.",
+   "proveren": false
+  },
+  {
+   "sr": "Sadržaj sa zamenom",
+   "en": "Content with an alternative",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Mapa podružnica</strong> je slika. Isti podaci (gradovi, telefoni i adrese) nalaze se u spisku ispod mape.",
+   "en": "<strong>The branch map</strong> is an image. The same information (towns, phone numbers and addresses) is in the list below the map.",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje se ni za jedan deo sajta ne poziva na nesrazmerno opterećenje. Ako vam neki od ovih sadržaja treba u drugom obliku, na primer kao običan tekst, javite nam se (vidi „Prijavite problem“).",
+   "en": "The association does not claim disproportionate burden for any part of the website. If you need any of this content in another format, for example as plain text, please contact us (see “Report a problem”).",
+   "proveren": false
+  },
+  {
+   "sr": "Sajt postoji na latinici, ćirilici i engleskom jeziku. Jezik stranice je označen, pa čitač ekrana bira pravi izgovor.",
+   "en": "The website is available in Serbian Latin, Serbian Cyrillic and English. The page language is marked, so screen readers use the right pronunciation.",
+   "proveren": false
+  },
+  {
+   "sr": "Sedamnaest brošura postoji i kao obične stranice, koje se lakše čitaju na telefonu i čitačem ekrana, na primer <a href=\"⟦0⟧\">vodič T⟦2⟧T</a> i <a href=\"⟦1⟧\">lista za pregled</a>. Stranice o bolestima i brošure imaju dugme za štampu i čuvanje kao PDF.",
+   "en": "Seventeen brochures are also available as ordinary web pages, which are easier to read on a phone and with a screen reader, for example the <a href=\"⟦0⟧\">T⟦2⟧T guide</a> and the <a href=\"⟦1⟧\">checklist for your appointment</a>. Disease pages and brochures have a button for printing and saving as PDF.",
+   "proveren": false
+  },
+  {
+   "sr": "Najvažniji sadržaj postoji i jednostavnijim rečima, na stranici <a href=\"⟦0⟧\">Lako za čitanje</a>.",
+   "en": "The most important content is also available in simpler words, on the <a href=\"⟦0⟧\">Easy read</a> page.",
+   "proveren": false
+  },
+  {
+   "sr": "Ocena je <strong>samoprocena</strong> udruženja. Spoljna stručna provera još nije rađena. Sajt je proveren:",
+   "en": "This assessment is a <strong>self-assessment</strong> by the association. No external expert audit has been done yet. The website was checked:",
+   "proveren": false
+  },
+  {
+   "sr": "automatskim alatom <span data-notr>axe</span> (pravila za WCAG ⟦0⟧, ⟦1⟧ i ⟦2⟧, nivoi <span data-notr>A</span> i AA) na svih ⟦3⟧ stranice sajta, ⟦4⟧. ⟦5⟧. ⟦6⟧, bez ijedne greške. Ista provera se pokreće posle svake izmene na glavnim stranicama i jednom nedeljno na svim stranicama, u svetloj i tamnoj temi, na latinici, ćirilici i engleskom;",
+   "en": "with the automated tool <span data-notr>axe</span> (rules for WCAG ⟦0⟧, ⟦1⟧ and ⟦2⟧, levels <span data-notr>A</span> and AA) on all ⟦3⟧ pages of the website on ⟦4⟧. ⟦5⟧. ⟦6⟧, with no errors. The same check runs after every change on the main pages and once a week on all pages, in the light and dark theme, in Latin, Cyrillic and English;",
+   "proveren": false
+  },
+  {
+   "sr": "simulacijom čitača ekrana na ⟦0⟧ najvažnijih stranica: oznake delova stranice, redosled naslova, redosled fokusa i nazivi dugmadi i linkova.",
+   "en": "by simulating a screen reader on the ⟦0⟧ most important pages: page landmarks, heading order, focus order and the names of buttons and links.",
+   "proveren": false
+  },
+  {
+   "sr": "Automatski alati pronalaze samo deo mogućih problema. <strong>Još nije urađeno:</strong> provera sa ljudima koji svakodnevno koriste čitač ekrana (<span data-notr>NVDA</span> i <span data-notr>VoiceOver</span>) i sa starijim članovima udruženja. Ona je u planu pre zvaničnog pokretanja sajta, a izjavu ćemo posle nje dopuniti.",
+   "en": "Automated tools find only some of the possible problems. <strong>Not done yet:</strong> testing with people who use a screen reader every day (<span data-notr>NVDA</span> and <span data-notr>VoiceOver</span>) and with older members of the association. It is planned before the official launch of the website, and we will update this statement afterwards.",
+   "proveren": false
+  },
+  {
+   "sr": "Ako nešto na sajtu ne možete da pročitate ili koristite, izaberite <strong>„Nešto ne mogu da pročitam“</strong> na dnu bilo koje stranice ili u panelu „Prikaz i pristupačnost“. Otvoriće se kratak obrazac: opišite šta ne radi, a adresa stranice se šalje sama. E-poštu upisujete samo ako želite odgovor.",
+   "en": "If there is something on the website you cannot read or use, choose <strong>“Something I can't read”</strong> at the bottom of any page or in the “Display and accessibility” panel. A short form will open: describe what does not work, and the page address is sent automatically. Enter your email only if you would like a reply.",
+   "proveren": false
+  },
+  {
+   "sr": "Možete pisati i na <a href=\"⟦0⟧\">udruzenje@ors.rs</a> ili pozvati helpera na <a href=\"⟦1⟧\" data-notr>⟦2⟧ ⟦3⟧ ⟦4⟧ ⟦5⟧</a>. Korisno je da napišete koju stranicu ste otvorili, šta ste pokušali da uradite i, ako želite, koji uređaj i pomoćnu tehnologiju koristite. Odgovorićemo u roku od ⟦6⟧ dana, a sadržaj koji vam treba poslaćemo i u drugom obliku, na primer kao tekst u poruci.",
+   "en": "You can also write to <a href=\"⟦0⟧\">udruzenje@ors.rs</a> or call a helper on <a href=\"⟦1⟧\" data-notr>⟦2⟧ ⟦3⟧ ⟦4⟧ ⟦5⟧</a>. It helps if you tell us which page you opened, what you tried to do and, if you wish, which device and assistive technology you use. We will reply within ⟦6⟧ days and can also send you the content you need in another format, for example as text in a message.",
+   "proveren": false
+  },
+  {
+   "sr": "Ako ne odgovorimo u roku ili niste zadovoljni odgovorom, možete se obratiti <a href=\"⟦0⟧\">Povereniku za zaštitu ravnopravnosti</a>. Poverenik je nezavisan državni organ koji postupa po pritužbama zbog diskriminacije, uključujući diskriminaciju osoba sa invaliditetom.",
+   "en": "If we do not reply in time or you are not satisfied with our reply, you can contact the <a href=\"⟦0⟧\">Commissioner for the Protection of Equality</a>. The Commissioner is an independent state body that handles complaints about discrimination, including discrimination against persons with disabilities.",
+   "proveren": false
+  },
+  {
+   "sr": "Tehnički podaci",
+   "en": "Technical information",
+   "proveren": false
+  },
+  {
+   "sr": "Pristupačnost sajta zavisi od ovih tehnologija: <span data-notr>HTML</span>, <span data-notr>CSS</span>, <span data-notr>WAI-ARIA</span> i <span data-notr>JavaScript</span>.",
+   "en": "The accessibility of the website relies on these technologies: <span data-notr>HTML</span>, <span data-notr>CSS</span>, <span data-notr>WAI-ARIA</span> and <span data-notr>JavaScript</span>.",
+   "proveren": false
+  },
+  {
+   "sr": "Izjava o pristupačnosti sajta ORS po modelu Evropske unije: stepen usklađenosti sa WCAG ⟦0⟧ AA, šta još nije pristupačno, kako je sajt proveren i kako da prijavite problem.",
+   "en": "Accessibility statement of the ORS website following the EU model: compliance with WCAG ⟦0⟧ AA, what is not yet accessible, how the website was checked and how to report a problem.",
+   "proveren": false
+  }
+ ]
+}

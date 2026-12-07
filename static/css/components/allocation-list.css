@@ -1,0 +1,30 @@
+/* Raspodela (blok „raspodela“): odakle dolazi novac i na šta se troši, stranica „Kako se troši novac“.
+   Naziv i broj su tekst; traka je samo ukras (aria-hidden). Bez brojeva: stavke sa opisom + prazno stanje. */
+.raspodela{ margin: var(--space-4) 0 var(--space-8); }
+
+.raspodela-izvor{ margin: 0 0 var(--space-3); }
+
+.raspodela-lista{ list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); }
+
+.raspodela-stavka{ display: grid; gap: var(--space-2); padding-bottom: var(--space-4); border-bottom: 1px solid var(--border-color-muted); }
+
+.raspodela-red{ display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-4); }
+
+.raspodela-naziv{ font-weight: var(--font-weight-semibold); font-size: var(--font-size-body-large); }
+
+.raspodela-vrednost{ font-family: var(--font-family-display); font-weight: var(--font-weight-bold); font-size: var(--font-size-title-small); color: var(--brand-color-primary-strong); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.raspodela-uskoro{ font-family: inherit; font-size: var(--font-size-body-small); font-weight: var(--font-weight-normal); color: var(--fg-color-muted); }
+
+.raspodela-traka{ display: block; height: 10px; border-radius: var(--border-radius-full); background: var(--bg-color-muted); overflow: hidden; }
+
+.raspodela-traka > span{ display: block; height: 100%; border-radius: inherit; background: var(--brand-color-primary); }
+
+.raspodela-opis{ margin: 0; color: var(--fg-color-muted); }
+
+.raspodela-prazno{ margin-top: var(--space-6); margin-bottom: 0; }
+
+@media print {
+  .raspodela-traka{ border: 1px solid var(--print-color); }
+  .raspodela-traka > span{ background: var(--print-color) !important; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
