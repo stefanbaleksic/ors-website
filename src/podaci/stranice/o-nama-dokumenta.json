@@ -1,0 +1,94 @@
+{
+  "naslov": "Izveštaji i dokumenta",
+  "meni": "o-nama",
+  "mrvice": [
+    {
+      "tekst": "O nama",
+      "link": "o-nama.html"
+    }
+  ],
+  "opis": "Statut, godišnji izveštaji, zapisnik sa Osnivačke skupštine i osnivači ORS-a.",
+  "uvod": "Statut udruženja, godišnji izveštaji i zapisnik sa Osnivačke skupštine dostupni su svima.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Izveštaji i dokumenta",
+      "nivo": "2",
+      "id": "izvestaji"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Statut udruženja",
+          "link": "https://www.ors.rs/stranica/O-nama",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "10 godina ORS-a",
+          "link": "https://www.ors.rs/storage/files/10-god-ORSa.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Godišnji izveštaji 2015–2017",
+          "link": "https://www.ors.rs/stranica/O-nama",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "napomena",
+      "tekst": "Noviji godišnji izveštaji biće objavljeni ovde."
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Osnivači",
+      "nivo": "2",
+      "id": "osnivaci"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Udruženje su 9. oktobra 2007. godine osnovali: Radmila Petrović, Mirjana Lapčević, Bogdan Kojović, Ruža Berberski, Slobodanka Jović, Danijel Marčetić, Dragana Palić-Obradović, Dušica Inić, Veljko Papić, Nemanja Damjanov i Vasa Šuštran.</p>"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Zapisnik sa Osnivačke skupštine, 9. 10. 2007.",
+          "link": "{{ORS-FAJL:files//OSNIVA%C4%8CKA-SKUP%C5%A0TINA.pdf}}",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "veze",
+      "naslov": "Više o udruženju",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Misija, vizija i ciljevi",
+          "opis": "Zašto postojimo i čemu težimo.",
+          "link": "o-nama-misija.html"
+        },
+        {
+          "naslov": "Naš tim",
+          "opis": "Predsednica, upravni i nadzorni odbor.",
+          "link": "o-nama-tim.html"
+        },
+        {
+          "naslov": "Partneri i donatori",
+          "opis": "Ustanove, udruženja i kompanije koje nas podržavaju.",
+          "link": "o-nama-partneri.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Želite da sarađujete?",
+      "tekst": "<p>Pišite nam na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.</p>"
+    }
+  ]
+}

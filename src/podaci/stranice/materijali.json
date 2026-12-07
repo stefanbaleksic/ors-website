@@ -9,277 +9,105 @@
       "link": "bolesti.html"
     }
   ],
+  "raspored": "prica",
   "blokovi": [
     {
-      "_block": "naslov",
-      "tekst": "Bolesti",
-      "nivo": "2"
+      "_block": "prica",
+      "korak": "Razumite bolest",
+      "naslov": "Bolesti",
+      "id": "bolesti",
+      "tekst": "<p>Vodiči za pacijente o lupusu, hroničnim artritisima, osteoartrozi, osteoporozi i fibromijalgiji. Svaki možete da čitate na sajtu ili preuzmete kao PDF.</p>",
+      "link": "materijali-bolesti.html",
+      "slika": "/static/img/prica/materijali-bolesti.webp",
+      "alt": "Naslovne strane tri brošure: vodič za obolele od lupusa, brošura o hroničnim artritisima i vodič o osteoartrozi",
+      "sirina": 1200,
+      "visina": 900
     },
     {
-      "_block": "fajlovi",
+      "_block": "prica",
+      "korak": "Terapija",
+      "naslov": "Lečenje i lekovi",
+      "id": "lekovi",
+      "tekst": "<p>Brošure o metotreksatu, biološkim lekovima, biosimilarima i glukokortikoidima, o pristupu „lečenje do cilja“ i o razgovoru sa lekarom.</p>",
+      "link": "materijali-lekovi.html",
+      "slika": "/static/img/prica/materijali-lekovi.webp",
+      "alt": "Naslovne strane tri brošure: metotreksat, biološki lekovi i biosimilari",
+      "sirina": 1200,
+      "visina": 900
+    },
+    {
+      "_block": "prica",
+      "korak": "Svaki dan",
+      "naslov": "Ishrana i vežbe",
+      "id": "ishrana-vezbe",
+      "tekst": "<p>Priručnik ORS-a o ishrani, brošure o ishrani i artritisu, vežbe za reumatoidni artritis, vitamin D i kalcijum u hrani.</p>",
+      "link": "materijali-ishrana-vezbe.html",
+      "slika": "/static/img/prica/materijali-ishrana.webp",
+      "alt": "Naslovne strane tri brošure: ishrana i artritis, priručnik ORS-a o ishrani i reumatoidni artritis i vežbe",
+      "sirina": 1200,
+      "visina": 900
+    },
+    {
+      "_block": "prica",
+      "korak": "Posao",
+      "naslov": "Rad i zapošljavanje",
+      "id": "posao",
+      "tekst": "<p>Priručnici za one koji rade kada im je otkrivena bolest, za povratak na posao posle rehabilitacije i za mlade koji prvi put traže posao.</p>",
+      "link": "materijali-posao.html",
+      "slika": "/static/img/posao/posao-kolege.jpg",
+      "srcset": "{{ROOT}}static/img/posao/posao-kolege-640.jpg 640w, {{ROOT}}static/img/posao/posao-kolege.jpg 1200w",
+      "alt": "Mladi kolege rade zajedno sa laptopovima i papirima za zajedničkim stolom u šarenoj kancelariji",
+      "sirina": 1200,
+      "visina": 800,
+      "izvor": "Foto: <a href=\"https://unsplash.com/@silverkblack?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Vitaly Gariev</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "_block": "prica",
+      "korak": "Za pregled",
+      "naslov": "Za štampu",
+      "id": "za-stampu",
+      "tekst": "<p>Lista za pripremu pred pregled kod reumatologa, dnevnik simptoma za jednu nedelju i listići za čekaonice sa QR kodom.</p>",
+      "link": "materijali-za-stampu.html",
+      "slika": "/static/img/bolesti/ra-analize.jpg",
+      "srcset": "{{ROOT}}static/img/bolesti/ra-analize-640.jpg 640w, {{ROOT}}static/img/bolesti/ra-analize.jpg 1200w",
+      "alt": "Redovi epruveta za uzimanje krvi sa čepovima u boji, u laboratorijskom stalku",
+      "sirina": 1200,
+      "visina": 800,
+      "izvor": "Foto: <a href=\"https://unsplash.com/@testalizeme?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Testalize.me</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+    },
+    {
+      "_block": "prica",
+      "korak": "Glas pacijenata",
+      "naslov": "Zagovaranje",
+      "id": "zagovaranje",
+      "tekst": "<p>Beogradska i Briselska deklaracija: šta pacijenti traže od zdravstvenog sistema.</p>",
+      "link": "materijali-zagovaranje.html",
+      "slika": "/static/img/galerija/beogradska-deklaracija.webp",
+      "alt": "Govornici za stolom na promociji Beogradske deklaracije",
+      "sirina": 960,
+      "visina": 640
+    },
+    {
+      "_block": "veze",
+      "naslov": "I još",
+      "id": "svi-dokumenti",
       "stavke": [
         {
-          "naslov": "Vodič o osteoporozi</a> · <a href=\"vodic-osteoporoza.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Brosura-o-osteoporozi.pdf",
-          "tip": "PDF"
+          "naslov": "Svi dokumenti",
+          "opis": "Kompletna biblioteka sa starog sajta: brošure, izveštaji, prezentacije i obrasci.",
+          "link": "materijali-svi-dokumenti.html"
         },
         {
-          "naslov": "Lupus: brošura za pacijente</a> · <a href=\"vodic-lupus.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Lupus%20brosura%20za%20web.pdf",
-          "tip": "PDF"
+          "naslov": "Lekovi i terapije",
+          "opis": "Pregled lekova sa nazivima sa recepta.",
+          "link": "lekovi.html"
         },
         {
-          "naslov": "Osteoartroza</a> · <a href=\"vodic-osteoartroza.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Osteoartroza.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Praćenje bolesnika sa zapaljenskim reumatskim bolestima</a> · <a href=\"vodic-pracenje.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Pra%C4%87enje-reumatskih-bolesnika-sa-zapaljenskim-reumatskim-bolestima.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Test rizika za osteoporozu za jedan minut</a> · <a href=\"vodic-test-rizika-osteoporoza.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/1.minute.risk_.test-SRP.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Hronični artritisi: brošura za pacijente (2024)</a> · <a href=\"vodic-artritis.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:brosure/Artritis%20brosura%20final.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Reumatoidni artritis: vodič za bolesnike</a> · <a href=\"vodic-reumatoidni-artritis.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:files/Reumatoidni-artritis-vodic.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Vodič za bolesnike sa ankilozirajućim spondilitisom</a> · <a href=\"vodic-ankilozirajuci-spondilitis.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:files/VODI%C4%8C-ZA-BOLESNIKE-SA-ANKILOZIRAJU%C4%86IM-SPONDILITISOM.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Sistemska skleroza: priručnik za bolesnike</a> · <a href=\"vodic-sistemska-skleroza.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:brosure/Skleroza%20brosura%20final.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "10 koraka za dobar život sa artritisom</a> · <a href=\"vodic-10-koraka.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:files/10_koraka.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Torba sa alatom protiv bola</a> · <a href=\"vodic-torba-protiv-bola.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:files/Torba-sa-alatom-protiv-bola.pptx.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Sistemska skleroza: da li ste znali?</a> · <a href=\"vodic-sistemska-skleroza-cinjenice.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Sistemska%20skleroza.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Fibromijalgija: letak grupe za podršku</a> · <a href=\"vodic-fibromijalgija-letak.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/fibro-letak.pdf",
-          "tip": "PDF"
+          "naslov": "Rečnik pojmova",
+          "opis": "Reči iz nalaza i razgovora sa lekarom.",
+          "link": "recnik.html"
         }
       ]
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Lečenje i lekovi",
-      "nivo": "2"
-    },
-    {
-      "_block": "fajlovi",
-      "stavke": [
-        {
-          "naslov": "Razumevanje pristupa „lečenje do cilja“ (T2T)</a> · <a href=\"vodic-t2t.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Brosura-Razumevanje-T2T-final-boldirano.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Metotreksat: brošura</a> · <a href=\"vodic-metotreksat.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Brosura%20MTX%20Sandoz.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Metotreksat: primena injekcijom</a> · <a href=\"vodic-mtx-injekcije.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/MTX-parenteralna-primena.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Biološki lekovi</a> · <a href=\"vodic-bioloski-lekovi.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Bioloski_lekovi.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Biosimilari</a> · <a href=\"vodic-biosimilari.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/BIOSIMILARI.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Glukokortikoidi u reumatoidnom artritisu</a> · <a href=\"vodic-glukokortikoidi.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:files/Glukokortikoidi.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Hemijski lekovi koji menjaju tok reumatoidnog artritisa</a> · <a href=\"vodic-hemijski-lekovi.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:files/Hemijski_lekovi.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Reproduktivno zdravlje i reumatske bolesti</a> · <a href=\"vodic-reproduktivno-zdravlje.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:brosure/Brosura%20A5%20-%20REPRODUKTIVNO%20ZDRAVLJE%20I%20REUMATSKE%20BOLESTI%20-%20WEB.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Imunizacija imunokompromitovanih pacijenata</a> · <a href=\"vodic-imunizacija.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:brosure/Iunizacija%20imunokompromitovanih%20pacijenata%20final.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Prevencija malignih bolesti kod obolelih od RA</a> · <a href=\"vodic-prevencija.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:files/Vodic_za_prevenciju.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Kako unaprediti komunikaciju lekar – bolesnik</a> · <a href=\"vodic-komunikacija.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:files/Kako-unaprediti-komunikaciju-lekar-bolesnik.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Metotreksat: saveti i trikovi od pacijenata</a> · <a href=\"vodic-metotreksat-saveti.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/METOTREKSAT.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Procena težine zapaljenskih reumatskih bolesti</a> · <a href=\"vodic-procena-tezine.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Procena-te%C5%BEine-zapaljenskih-reumatskih-bolesti.pdf",
-          "tip": "PDF"
-        }
-      ]
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Ishrana i vežbe",
-      "nivo": "2"
-    },
-    {
-      "_block": "fajlovi",
-      "stavke": [
-        {
-          "naslov": "Priručnik ORS: ishrana</a> · <a href=\"vodic-ishrana.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Priru%C4%8Dnik%20ORS%20-%20ishrana.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Ishrana i artritis</a> · <a href=\"vodic-ishrana-artritis.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Jagoda%20Jorga%20-%20Ishrana%20i%20artritis.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Artritis traži vežbanje (letak)</a> · <a href=\"vezbe-za-zglobove.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Letak_Artritis_trazi_vezbanje.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Reumatoidni artritis i vežbe</a> · <a href=\"vodic-ra-vezbe.html\">čitajte na sajtu",
-          "link": "{{ORS-FAJL:files/Reumatoidni-artritis-i-vezbe-1.pdf}}",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Vitamin D i osteoporoza</a> · <a href=\"vodic-vitamin-d.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Vitamin-D-Brosura-za-pacijente-mart-2014.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Kalcijum u hrani</a> · <a href=\"vodic-kalcijum.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Kalcijum.pdf",
-          "tip": "PDF"
-        }
-      ]
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Rad i zapošljavanje",
-      "nivo": "2",
-      "id": "posao"
-    },
-    {
-      "_block": "fajlovi",
-      "stavke": [
-        {
-          "naslov": "Za one koji rade kada im je otkrivena bolest</a> · <a href=\"posao-prirucnik.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Prirucnik-za-ljude-sa-reum.-bolestima-koji-rade-kada-im-je-otkrivena-bolest.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Za povratak na posao posle rehabilitacije</a> · <a href=\"posao-povratak.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Prirucnik-za-ljude-sa-reum.bolestima-koji-se-ponovo-zaposljavju-posle-rehabilitacije.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Za mlade koji prvi put traže posao</a> · <a href=\"posao-mladi.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Prirucnik-za-mlade-ljude-koji-prvi-put-traze-posao.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Radna sposobnost obolelih od hroničnih zapaljenskih reumatskih bolesti</a> · <a href=\"vodic-radna-sposobnost.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Radna-sposobnost-obolelih-od-hroni%C4%8Dnih-zapaljenskih-reumatskih-bolesti.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Produžena rehabilitacija: indikacije i postupak</a> · <a href=\"vodic-produzena-rehabilitacija.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Produzena-rehabilitacija.pdf",
-          "tip": "PDF"
-        }
-      ]
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Za štampu",
-      "nivo": "2",
-      "id": "za-stampu"
-    },
-    {
-      "_block": "html",
-      "kod": "<ul class=\"fajlovi\">\n      <li><a href=\"priprema-za-pregled.html\">Pripremite se za pregled: lista za popunjavanje pre pregleda kod reumatologa</a></li>\n      <li><a href=\"dnevnik-simptoma.html\">Dnevnik simptoma: tabela za jednu nedelju, za praćenje između dva pregleda</a></li>\n      <li><a href=\"mobilna-aplikacija.html\">Mobilna aplikacija Dnevnik simptoma (u pripremi)</a></li>\n      <li><a href=\"listici.html\">Listići za čekaonice: jedna strana po bolesti, sa QR kodom</a></li>\n    </ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Zagovaranje",
-      "nivo": "2"
-    },
-    {
-      "_block": "fajlovi",
-      "stavke": [
-        {
-          "naslov": "Beogradska deklaracija</a> · <a href=\"vodic-beogradska-deklaracija.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Beogradska%20deklaracija.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Briselska deklaracija</a> · <a href=\"vodic-briselska-deklaracija.html\">čitajte na sajtu",
-          "link": "https://www.ors.rs/storage/files/Briselska-deklaracija-finalno.pdf",
-          "tip": "PDF"
-        }
-      ]
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Svi dokumenti",
-      "nivo": "2",
-      "razmak": true,
-      "id": "svi-dokumenti"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Kompletna biblioteka sa starog sajta: brošure, priručnici, izveštaji, prezentacije i obrasci.</p>"
-    },
-    {
-      "_block": "html",
-      "kod": "{{FAJLOVI}}"
     }
   ],
   "bocno": [

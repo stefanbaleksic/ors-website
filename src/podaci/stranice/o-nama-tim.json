@@ -1,0 +1,126 @@
+{
+  "naslov": "Naš tim",
+  "meni": "o-nama",
+  "mrvice": [
+    {
+      "tekst": "O nama",
+      "link": "o-nama.html"
+    }
+  ],
+  "opis": "Ljudi koji vode ORS: predsednica prim. dr Mirjana Lapčević, upravni odbor i nadzorni odbor.",
+  "uvod": "Udruženje vode volonteri: lekari, pacijenti i stručnjaci koji svoje vreme poklanjaju obolelima od reumatskih bolesti.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Predsednica",
+      "nivo": "2",
+      "id": "predsednica"
+    },
+    {
+      "_block": "portret",
+      "slika": "/static/ors-slike/ljudi/mirjana-lapcevic.webp",
+      "alt": "Prim. dr Mirjana Lapčević",
+      "sirina": 458,
+      "visina": 458
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Prim. dr Mirjana Lapčević</strong>, doktor opšte medicine u Domu zdravlja Voždovac. Najveći podsticaj za njen rad u udruženju je želja da ljudi shvate koliko zdrav način života utiče na tok bolesti i da pacijent postane ravnopravan partner lekaru. <a href=\"{{ORS-FAJL:files/Dr-Mirjana-Lapcevic-CV.pdf}}\">Biografija (PDF)</a></p>"
+    },
+    {
+      "_block": "citat",
+      "tekst": "„Edukacija bolesnika o bolesti, lečenju, rehabilitaciji, resocijalizaciji, obuka za samopomoć, funkcionalno vežbanje, obuka bolesnika da bude ravnopravan partner lekaru su neke od aktivnosti na kojima radimo i koje ćemo stalno unapređivati za dobrobit bolesnika, ali je potrebno mnogo više volontera koji bi nam u svemu navedenom pomagali.“"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Upravni odbor",
+      "nivo": "2",
+      "id": "upravni-odbor"
+    },
+    {
+      "_block": "ljudi",
+      "stavke": [
+        {
+          "ime": "Prim. dr Mirjana Lapčević",
+          "opis": "predsednica",
+          "foto": "/static/ors-slike/ljudi/mirjana-lapcevic-avatar.webp"
+        },
+        {
+          "ime": "Dipl. ing. Živan Pavlović",
+          "opis": "generalni sekretar"
+        },
+        {
+          "ime": "Sunčica Đorđević",
+          "opis": "član"
+        },
+        {
+          "ime": "Dr Ivica Jeremić",
+          "opis": "član",
+          "foto": "/static/ors-slike/ljudi/ivica-jeremic.webp"
+        },
+        {
+          "ime": "Aleksandar Smiljković",
+          "opis": "član"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Nadzorni odbor",
+      "nivo": "2",
+      "id": "nadzorni-odbor"
+    },
+    {
+      "_block": "ljudi",
+      "stavke": [
+        {
+          "ime": "Prof. ETF Veljko Papić",
+          "opis": "predsednik · <a href=\"{{ORS-FAJL:files/biografija_veljkopapic_ORS.pdf}}\">biografija</a>",
+          "foto": "/static/ors-slike/ljudi/veljko-papic.webp"
+        },
+        {
+          "ime": "Dr Vaso Šuštran",
+          "opis": "član"
+        },
+        {
+          "ime": "Dr sci. med. Predrag Ostojić",
+          "opis": "član"
+        },
+        {
+          "ime": "Dr Gordana Janjić",
+          "opis": "zapisničar"
+        }
+      ]
+    },
+    {
+      "_block": "veze",
+      "naslov": "Više o udruženju",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Misija, vizija i ciljevi",
+          "opis": "Zašto postojimo i čemu težimo.",
+          "link": "o-nama-misija.html"
+        },
+        {
+          "naslov": "Izveštaji i dokumenta",
+          "opis": "Statut, godišnji izveštaji i osnivači.",
+          "link": "o-nama-dokumenta.html"
+        },
+        {
+          "naslov": "Partneri i donatori",
+          "opis": "Ustanove, udruženja i kompanije koje nas podržavaju.",
+          "link": "o-nama-partneri.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Želite da sarađujete?",
+      "tekst": "<p>Pišite nam na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.</p>"
+    }
+  ]
+}
