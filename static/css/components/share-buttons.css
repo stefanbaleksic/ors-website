@@ -1,0 +1,29 @@
+/* Deljenje vesti i brošura (build.py deli_html): obični linkovi ka Facebook-u, WhatsApp-u, Viber-u i e-pošti,
+   plus „Podelite…“ (meni telefona) i „Kopirajte link“, koje site.js prikazuje samo kada pregledač to ume. */
+.deli{ margin-block: var(--space-6) var(--space-4); padding-block-start: var(--space-5); border-top: 1px solid var(--border-color-default); }
+.deli-naslov{ margin: 0 0 var(--space-3); font-size: var(--font-size-title-medium); }
+.deli-lista{ list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.deli-lista li{ margin: 0; padding: 0; }
+.deli-lista li::before{ display: none; }
+.deli-dugme{ display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--control-min-target-coarse); padding: 0 var(--space-3); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-default); color: var(--fg-color-default); font: inherit; font-weight: var(--font-weight-semibold); text-decoration: none; cursor: pointer; }
+.deli-dugme:hover{ border-color: var(--brand-color-primary); color: var(--brand-color-primary-strong); }
+.deli-dugme svg{ width: 20px; height: 20px; flex-shrink: 0; color: var(--brand-color-primary); }
+.deli-dugme[hidden], .deli-lista li:has(> [hidden]){ display: none; }
+.deli .deli-dugme, .deli .deli-dugme:hover{ text-decoration: none; background-image: none; }
+.deli-napomena{ margin: var(--space-3) 0 0; color: var(--fg-color-muted); font-size: var(--font-size-body-medium); }
+.deli-status{ margin: var(--space-2) 0 0; min-height: 1.5em; color: var(--brand-color-secondary-strong); font-weight: var(--font-weight-semibold); }
+.deli-status:empty{ margin: 0; min-height: 0; }
+
+/* Stranica za-mreze.html (noindex): slike za Instagram i Facebook sa tekstom za objavu */
+.mreze-spisak{ list-style: none; padding: 0; margin: var(--space-6) 0 0; display: grid; gap: var(--space-6); }
+.mreze-spisak > li::before{ display: none; }
+.mreze-vest{ display: grid; gap: var(--space-4); padding-block-end: var(--space-6); border-bottom: 1px solid var(--border-color-default); }
+.mreze-vest img{ width: 216px; height: auto; border-radius: var(--border-radius-medium); border: 1px solid var(--border-color-default); }
+.mreze-vest h2{ margin: 0 0 var(--space-1); }
+.mreze-vest p{ margin: 0 0 var(--space-2); }
+.mreze-preuzmi{ margin: 0 0 var(--space-3); }
+.mreze-vest label{ display: block; font-weight: var(--font-weight-semibold); margin-block-end: var(--space-1); }
+.mreze-vest textarea{ display: block; width: 100%; max-width: 40rem; font: inherit; padding: var(--space-2); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); background: var(--bg-color-muted); color: var(--fg-color-default); margin-block-end: var(--space-2); }
+.mreze-vest .kopiraj{ margin-left: 0; }
+@media (min-width: 768px){ .mreze-vest{ grid-template-columns: 216px 1fr; } }
+.mreze-strana{ padding-block: var(--space-6); }
