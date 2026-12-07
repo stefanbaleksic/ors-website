@@ -1,0 +1,3 @@
+Golos Text (Paratype) i Manrope (Mikhail Sharanda) objavljeni su pod licencom
+SIL Open Font License 1.1: https://openfontlicense.org
+Fontovi se hostuju lokalno, bez učitavanja sa Google Fonts.

@@ -49,6 +49,12 @@ Skripta vraća grešku ako nešto nije u redu, pa se ništa ne objavljuje dok sv
 - Svaka stranica se lepo štampa (bez menija; spoljni linkovi dobijaju adresu u zagradi). Listići za štampu su na `listici.html`.
 - Duži tekstovi imaju dugme „Čitaj naglas“ (glas uređaja, bez spoljnih servisa).
 
+## Deljenje na društvenim mrežama
+
+- **Dugmad „Podelite“** ispod svake vesti (`vest-*`) i brošure (`vodic-*`): Facebook, WhatsApp, Viber, e-pošta, „Kopirajte link“ i na telefonu „Podelite…“ (sistemski meni). To su obični linkovi, bez skripti i piksela mreža: niko ne saznaje za posetu dok posetilac sam ne klikne. Kod: `deli_html` / `deli_popuni` u `build.py`, `static/css/components/share-buttons.css`, kraj `static/js/site.js`.
+- **Gotove slike za mreže**: za svaku vest od `MREZE_OD_GODINE` (podrazumevano pre dve godine) build pravi objavu za Instagram (1080×1350), priču (1080×1920) i Facebook objavu (1200×630) u `dist/static/mreze/`. Šabloni su u `slike_za_mreze.py`, fontovi u `alati/fontovi/` (napravljeni skriptom `alati/fontovi-za-slike.py` od fontova sajta). Slike se čuvaju u `avif-kes/mreze/`, pa se prave samo za nove ili izmenjene vesti.
+- Stranica **`za-mreze.html`** (noindex, nije u meniju) ima sve slike za preuzimanje i gotov tekst za objavu sa dugmetom „Kopirajte tekst“.
+
 ## Slike
 
 - Sve slike sa ors.rs su preuzete i pretvorene u WebP (`static/ors-slike/`, 286 naslovnih slika vesti). Ponovno preuzimanje: `python3 alati/preuzmi.py` (koristi `cwebp` ako postoji, inače Pillow: `pip install pillow`).
@@ -96,6 +102,11 @@ Dugme „Prikaz“ (ikonica pristupačnosti) u gornjoj traci otvara panel sa des
 Svaka opcija je klasa na `<html>` (stilovi na dnu `static/css/primer/ors-primer.css`), a izbor se pamti u localStorage (`ors-velicina`, `ors-disleksija`, `ors-razmak`, `ors-levo`, `ors-tema`, `ors-kontrast`, `ors-linkovi`, `ors-mirno`, `ors-kursor`, `ors-lenjir`, `ors-slike`). `TEMA_SKRIPTA` u `<head>` postavlja klase pre crtanja stranice, pa nema treptanja.
 - Tamni režim i „smanji pokrete“ prate podešavanje uređaja dok posetilac sam ne izabere. Boje su tokeni u `static/css/style.css` (blok `html[data-tema="tamna"]`).
 - Font za disleksiju je OpenDyslexic (SIL OFL licenca, `static/fonts/LICENCA-OpenDyslexic.txt`). Fajlovi se učitavaju samo kad je opcija uključena.
+
+## Provera izgleda i brzine na svakom pull request-u
+- **Vizuelna provera** (`.github/workflows/vizuelna-provera.yml`, `alati/vizuelna-provera.js`): sajt se pravi pre izmene (main) i posle izmene (PR), pa se 19 glavnih stranica snima na računaru i telefonu, u svetloj i tamnoj temi (76 snimaka), i poredi piksel po piksel. Animacije su ugašene, slike se čekaju dok se ne iscrtaju. Ako se izgled promenio, provera pada, a na PR-u se pojavi komentar sa spiskom i vezom ka slikama „pre | posle | razlika“. **Namerna promena**: dodajte PR-u oznaku `izgled-odobren` i provera se sama ponovi i prođe. Spisak stranica je u `STRANICE` na vrhu skripte.
+- **Lighthouse budžet** (`.github/workflows/lighthouse.yml`, granice u `lighthouserc.json`): 10 glavnih stranica, telefon, 3 merenja po stranici. Provera pada ako ocena brzine padne ispod 92, LCP > 2,7 s, FCP > 1,8 s, TBT > 200 ms, CLS > 0,05, Speed Index > 2,5 s, stranica teža od 600 KB ili ima više od 30 zahteva (7. 12. 2026: ocena 98–100, LCP do 2,2 s, najteža stranica 411 KB, najviše 22 zahteva). Sajt se služi kompresovan brotlijem kao na Cloudflare-u (`alati/server-brotli.js`). Rezultati su u komentaru na PR-u.
+- Lokalno: `node alati/server-brotli.js dist 8770`, pa `npx @lhci/cli@0.15.1 autorun`; za snimke dva servera (8771 stara, 8772 nova verzija) i `cd alati && node vizuelna-provera.js http://127.0.0.1:8771/ http://127.0.0.1:8772/ ../vizuelno`.
 
 ## Engleska verzija (/en/)
 Engleske stranice su mašinski prevod sa srpskog. Rečnik prevoda je `src/prevodi/en.json` (srpski segment → engleski).
