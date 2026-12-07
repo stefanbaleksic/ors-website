@@ -3,6 +3,7 @@
     "naslov": "19. NAPSer kongres, Zlatibor",
     "opis": "Predsednica ORS-a Prim. dr Mirjana Lapčević govori studentima farmacije o tome ko i kako doprinosi ranoj dijagnozi i uspešnom lečenju reumatoidnog artritisa.",
     "datum": "decembar 2026.",
+    "vrsta": "kongres",
     "vest": 833,
     "slike": [
       "/static/ors-slike/posts/December2026/napser-2026.webp"
@@ -20,6 +21,7 @@
     "naslov": "Konferencija EULAR PARE 2026",
     "opis": "ORS virtuelni asistent osvojio je prvo mesto u izboru primera dobre prakse na konferenciji EULAR PARE. Predstavnici ORS-a su ga predstavili udruženjima pacijenata iz cele Evrope.",
     "datum": "oktobar 2026.",
+    "vrsta": "kongres",
     "slike": [
       "/static/ors-slike/posts/November2026/bSfYqUf0P1LfN1mkxRE0.webp",
       "/static/ors-slike/posts/November2026/DISPLEJ.webp"
@@ -37,6 +39,7 @@
     "naslov": "Konferencija AGORA 2026, Sofija",
     "opis": "ORS virtuelni asistent osvojio je prvo mesto u izboru primera dobre prakse, a Beograd će biti domaćin konferencije AGORA 2027.",
     "datum": "septembar 2026.",
+    "vrsta": "kongres",
     "vest": 832,
     "slike": [
       "/static/ors-slike/posts/November2026/agora-2026-prvo-mesto.webp",
@@ -65,6 +68,7 @@
     "naslov": "Globalni forum „Making access happen“, Minhen",
     "opis": "ORS među učesnicima foruma o dostupnosti lečenja.",
     "datum": "jun 2026.",
+    "vrsta": "kongres",
     "vest": 816,
     "slike": [
       "/static/ors-slike/posts/July2026/kyAPppPEJEwkxz5YiebF.webp"
@@ -85,6 +89,7 @@
   {
     "naslov": "Promocija Beogradske deklaracije",
     "datum": "februar 2026.",
+    "vrsta": "skup",
     "vest": 804,
     "slike": [
       "/static/ors-slike/posts/February2026/HZILpqKnzCQrpMD3b9VN.webp"
@@ -104,6 +109,7 @@
   {
     "naslov": "60 godina Instituta za reumatologiju",
     "datum": "decembar 2025.",
+    "vrsta": "skup",
     "vest": 801,
     "slike": [
       "/static/ors-slike/posts/December2025/3887eLdzBdpBi5f3vGqy.webp"
@@ -123,6 +129,7 @@
   {
     "naslov": "Međunarodni dan retkih bolesti",
     "datum": "februar 2025.",
+    "vrsta": "dan",
     "vest": 766,
     "slike": [
       "/static/ors-slike/posts/March2025/LNXsaJisCPrD0mge5CdB.webp"
@@ -143,6 +150,7 @@
   {
     "naslov": "Konferencija EULAR PARE 2024",
     "datum": "novembar 2024.",
+    "vrsta": "kongres",
     "vest": 760,
     "slike": [
       "/static/ors-slike/posts/January2025/IMG_20241203_180609.webp",
@@ -164,6 +172,7 @@
   {
     "naslov": "Kongres UReS/ORS 2024, Zlatibor",
     "datum": "septembar 2024.",
+    "vrsta": "kongres",
     "vest": 746,
     "slike": [
       "/static/ors-slike/posts/September2024/zwcY9G7haKHCbQuWeaui.webp",
@@ -191,6 +200,7 @@
   {
     "naslov": "Kongres EULAR 2024",
     "datum": "jun 2024.",
+    "vrsta": "kongres",
     "vest": 741,
     "slike": [
       "/static/ors-slike/posts/July2024/PIf4AvX5Bg4OhRwUD33q.webp",
@@ -212,6 +222,7 @@
   {
     "naslov": "Svetski dan borbe protiv lupusa",
     "datum": "maj 2024.",
+    "vrsta": "dan",
     "vest": 734,
     "slike": [
       "/static/ors-slike/posts/May2024/1000014575.webp",
@@ -236,6 +247,7 @@
   {
     "naslov": "Svečani skup u Institutu za reumatologiju",
     "datum": "april 2024.",
+    "vrsta": "skup",
     "vest": 732,
     "slike": [
       "/static/ors-slike/posts/April2024/011.webp",

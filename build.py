@@ -1239,36 +1239,109 @@ GAL_PROZOR = """<dialog class="galerija-prozor" id="galerija-prozor" aria-label=
 </dialog>"""
 
 
+# Vrste događaja u Galeriji (polje „vrsta“ u galerija.json; filter na stranici Galerija)
+VRSTE_GALERIJE = [("kongres", "Kongresi i konferencije", "Congresses and conferences"),
+                  ("dan", "Svetski dani", "World days"),
+                  ("skup", "Skupovi i proslave", "Gatherings and celebrations")]
+GAL_TRAKA_BROJ = 6   # najnoviji događaji u horizontalnom nizu na vrhu Galerije
+
+
+def _broj_fotografija(n):
+    return "%d %s" % (n, "fotografija" if n % 10 == 1 and n % 100 != 11 else ("fotografije" if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else "fotografija"))
+
+
+def _gal_godina(d):
+    m = re.search(r"(19|20)\d\d", d.get("datum", ""))
+    return m.group(0) if m else ""
+
+
+def _gal_vrsta(d):
+    return d.get("vrsta") if d.get("vrsta") in [v[0] for v in VRSTE_GALERIJE] else "skup"
+
+
+def _gal_kartica(d, sirina=800):
+    """Kartica događaja (naslovna 3:2, datum, broj fotografija, naslov) za niz i za arhivu."""
+    put = d.get("naslovna") or d.get("istaknuta") or d["slike"][0]
+    m, w, h, alt = _gal_slika(put, sirina, _bez_html(d["naslov"]))
+    if os.path.exists(os.path.join(STATIC, "img", "galerija", d["slug"] + ".webp")):   # obrađena naslovna 3:2 (alati/naslovne-galerije.py)
+        m, w, h = "{{ROOT}}static/img/galerija/%s.webp" % d["slug"], 960, 640
+    return ('<a class="gal-kartica" href="galerija-%s.html"><span class="gal-slika"><img src="%s" alt="%s" loading="lazy" decoding="async" width="%d" height="%d"></span>'
+            '<span class="gal-datum">%s · %s</span><strong class="gal-naslov">%s</strong></a>'
+            % (d["slug"], m, alt, w, h, d["datum"], _broj_fotografija(len(d["slike"])), d["naslov"]))
+
+
 def galerija_html():
-    """Stranica Galerija: po jedna naslovna fotografija za svaki događaj, u horizontalnom nizu (src/podaci/galerija.json)."""
-    kartice = ""
+    """Stranica Galerija: najnoviji događaji u horizontalnom nizu (po jedna naslovna fotografija), a ispod
+    arhiva svih događaja po godinama, sa filterima po godini i vrsti (site.js „Galerija: filteri“).
+    Bez JavaScript-a filteri su skriveni, a arhiva prikazuje sve. Adresa galerija.html?godina=2024&vrsta=dan
+    otvara arhivu već filtriranu (link sa stranice događaja)."""
     G = [d for d in ucitaj("galerija.json") if not d.get("bez_galerije")]
+    for t in (("Najnoviji događaji", "Latest events"), ("Svi događaji po godinama", "All events by year"),
+              ("Godina", "Year"), ("Vrsta događaja", "Type of event"), ("Sve godine", "All years"), ("Sve vrste", "All types"),
+              ("Nijedan događaj ne odgovara izabranim filterima.", "No event matches the selected filters."),
+              ("Poništi filtere", "Clear filters"), ("Pogledajte sve događaje po godinama", "See all events by year")):
+        _par(*t)
+    for v in VRSTE_GALERIJE:
+        _par(v[1], v[2])
+    kartice = "".join("<li>%s</li>" % _gal_kartica(d) for d in G[:GAL_TRAKA_BROJ])
+    traka = ('<section class="gal-traka" aria-labelledby="gal-dogadjaji"><div class="gal-zaglavlje"><h2 id="gal-dogadjaji">Najnoviji događaji</h2>'
+             '<div class="gal-strelice"><button type="button" class="dugme dugme-obrub dugme-mali" data-gal="-1" aria-controls="gal-niz"><span aria-hidden="true">←</span> Prethodni</button>'
+             '<button type="button" class="dugme dugme-obrub dugme-mali" data-gal="1" aria-controls="gal-niz">Sledeći <span aria-hidden="true">→</span></button></div></div>'
+             '<div class="gal-niz-okvir" id="gal-niz" role="region" aria-label="Događaji u galeriji, pomerajte strelicama levo i desno" tabindex="0"><ul class="gal-niz">%s</ul></div>'
+             '<p class="gal-sve"><a href="#arhiva-dogadjaja">Pogledajte sve događaje po godinama</a></p></section>') % kartice
+    godine = []
     for d in G:
-        put = d.get("naslovna") or d.get("istaknuta") or d["slike"][0]
-        m, w, h, alt = _gal_slika(put, 800, _bez_html(d["naslov"]))
-        if os.path.exists(os.path.join(STATIC, "img", "galerija", d["slug"] + ".webp")):   # obrađena naslovna 3:2 (alati/naslovne-galerije.py)
-            m, w, h = "{{ROOT}}static/img/galerija/%s.webp" % d["slug"], 960, 640
-        n = len(d["slike"])
-        kartice += ('<li><a class="gal-kartica" href="galerija-%s.html"><span class="gal-slika"><img src="%s" alt="%s" loading="lazy" decoding="async" width="%d" height="%d"></span>'
-                    '<span class="gal-datum">%s · %d %s</span><strong class="gal-naslov">%s</strong></a></li>'
-                    % (d["slug"], m, alt, w, h, d["datum"], n, "fotografija" if n % 10 == 1 and n % 100 != 11 else ("fotografije" if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else "fotografija"), d["naslov"]))
-    return ('<section class="gal-traka" aria-labelledby="gal-dogadjaji"><div class="gal-zaglavlje"><h2 id="gal-dogadjaji">Događaji</h2>'
-            '<div class="gal-strelice"><button type="button" class="dugme dugme-obrub dugme-mali" data-gal="-1" aria-controls="gal-niz"><span aria-hidden="true">←</span> Prethodni</button>'
-            '<button type="button" class="dugme dugme-obrub dugme-mali" data-gal="1" aria-controls="gal-niz">Sledeći <span aria-hidden="true">→</span></button></div></div>'
-            '<div class="gal-niz-okvir" id="gal-niz" role="region" aria-label="Događaji u galeriji, pomerajte strelicama levo i desno" tabindex="0"><ul class="gal-niz">%s</ul></div></section>') % kartice
+        g = _gal_godina(d)
+        if g and g not in godine:
+            godine.append(g)
+    godine.sort(reverse=True)
+    vrste = [v for v in VRSTE_GALERIJE if any(_gal_vrsta(d) == v[0] for d in G)]
+    dugme = '<button type="button" class="filter-cip" data-%s="%s" aria-pressed="%s">%s</button>'
+    f_god = dugme % ("gf-godina", "", "true", "Sve godine") + "".join(dugme % ("gf-godina", g, "false", g) for g in godine)
+    f_vrs = dugme % ("gf-vrsta", "", "true", "Sve vrste") + "".join(dugme % ("gf-vrsta", v[0], "false", v[1]) for v in vrste)
+    filteri = ('<div class="gal-filteri" data-gal-filteri hidden>'
+               '<div class="gal-filter" role="group" aria-labelledby="gf-godina-naslov"><span class="gal-filter-naslov" id="gf-godina-naslov">Godina</span><div class="filter-cipovi">%s</div></div>'
+               '<div class="gal-filter" role="group" aria-labelledby="gf-vrsta-naslov"><span class="gal-filter-naslov" id="gf-vrsta-naslov">Vrsta događaja</span><div class="filter-cipovi">%s</div></div>'
+               '<p class="gal-filter-stanje" role="status" aria-live="polite" data-gf-stanje></p></div>') % (f_god, f_vrs)
+    arhiva = ""
+    for g in godine:
+        ovde = [d for d in G if _gal_godina(d) == g]
+        stavke = "".join('<li data-godina="%s" data-vrsta="%s">%s</li>' % (g, _gal_vrsta(d), _gal_kartica(d, 600)) for d in ovde)
+        arhiva += ('<section class="gal-godina" id="godina-%s" data-godina="%s" aria-labelledby="gal-godina-%s"><h3 id="gal-godina-%s">%s <span class="gal-godina-broj">%s</span></h3>'
+                   '<ul class="gal-mreza">%s</ul></section>') % (g, g, g, g, g, _broj_dogadjaja(len(ovde)), stavke)
+    prazno = ('<div class="prazno gal-prazno" data-gf-prazno hidden><p>Nijedan događaj ne odgovara izabranim filterima.</p>'
+              '<button type="button" class="dugme dugme-obrub dugme-mali" data-gf-ponisti>Poništi filtere</button></div>')
+    return traka + ('<section class="gal-arhiva" id="arhiva-dogadjaja" aria-labelledby="gal-arhiva-naslov"><h2 id="gal-arhiva-naslov">Svi događaji po godinama</h2>'
+                     '%s%s%s</section>') % (filteri, arhiva, prazno)
+
+
+def _broj_dogadjaja(n):
+    if n % 10 == 1 and n % 100 != 11:
+        return "%d događaj" % n
+    return "%d događaja" % n
 
 
 def stranice_galerije():
-    """Posebna stranica za svaki događaj iz galerija.json (osim onih sa „bez_galerije“: samo na početnoj)."""
+    """Posebna stranica za svaki događaj iz galerija.json (osim onih sa „bez_galerije“: samo na početnoj):
+    sve fotografije (prva velika, ostale u mozaiku, sve se otvaraju u punoj veličini), vrsta i godina vode
+    na filtriranu arhivu u Galeriji."""
     G = [d for d in ucitaj("galerija.json") if not d.get("bez_galerije")]
+    vrste = {v[0]: v[1] for v in VRSTE_GALERIJE}
+    for t in (("Pročitajte vest", "Read the news"), ("Svi događaji", "All events"), ("Fotografije", "Photos")):
+        _par(*t)
     out = []
     for i, d in enumerate(G):
         prva, ostale = d["slike"][0], d["slike"][1:]
         ime = _bez_html(d["naslov"])
+        god, vr = _gal_godina(d), _gal_vrsta(d)
         m, w, h, alt = _gal_slika(prva, 1600, ime + ", fotografija 1")
         telo = '<div class="wrap gal-dogadjaj">'
-        vest = ' · <a href="%s">Pročitajte vest</a>' % VEST_LINK.get(d["vest"], "arhiva.html") if d.get("vest") else ""
-        telo += '<p class="gal-meta">%s%s · <a href="galerija.html">Svi događaji</a></p>' % (d["datum"], vest)
+        vest = '<li><a href="%s">Pročitajte vest</a></li>' % VEST_LINK.get(d["vest"], "arhiva.html") if d.get("vest") else ""
+        broj = ("<li>%s</li>" % _broj_fotografija(len(d["slike"]))) if len(d["slike"]) > 1 else ""
+        telo += ('<ul class="gal-meta"><li>%s</li>%s<li><a href="galerija.html?vrsta=%s#arhiva-dogadjaja">%s</a></li>%s'
+                 '<li><a href="galerija.html?godina=%s#arhiva-dogadjaja">Svi događaji iz %s.</a></li></ul>') % (
+            d["datum"], broj, vr, vrste[vr], vest, god, god)
+        _par("Svi događaji iz %s." % god, "All events from %s" % god)
         telo += '<figure class="gal-velika"><a href="%s" data-galerija="g"><img src="%s" alt="%s" width="%d" height="%d" decoding="async"></a></figure>' % (velika_slika(prva), m, alt, w, h)
         if ostale:
             telo += '<ul class="gal-mozaik">'
@@ -1286,6 +1359,7 @@ def stranice_galerije():
         meta = {"naslov": d["naslov"], "meni": "dogadjaji", "mrvice": [("Galerija", "galerija.html")],
                 "opis": "Fotografije: %s (%s)." % (_bez_html(d["naslov"]), d["datum"].rstrip(".")),
                 "uvod": d.get("opis") or "Fotografije sa događaja. Kliknite na fotografiju da je vidite u punoj veličini."}
+        LD_VRSTA["galerija-%s.html" % d["slug"]] = "ImageGallery"   # schema.org: stranica sa fotografijama
         out.append(("galerija-%s.html" % d["slug"], meta, telo))
     return out
 
@@ -1719,25 +1793,63 @@ def datum_dogadjaja(d, danas=None):
     return None, None, d.get("godina", "")
 
 
+def _red_dogadjaja(d):   # nedeljni prvi, pa po datumu, a događaji bez tačnog datuma na kraju svoje godine
+    dn, mes, god = datum_dogadjaja(d)
+    return (0 if d.get("dani") else 1, int(god or 9999), MESECI_KRATKO.index(mes) if mes else 12, dn or 32)
+
+
+def _dodaj_u_kalendar(d):
+    """Dva dugmeta ispod događaja: Google kalendar (gotov unos u novoj kartici) i .ics za Apple, Outlook i druge
+    (sa podsetnikom). Samo za događaje sa tačnim terminom (nedeljni, godišnji, sa datumom)."""
+    t = kal_termin(d)
+    if not t:
+        return ""
+    for x in (("Dodaj u kalendar:", "Add to calendar:"), ("Google kalendar", "Google Calendar"),
+              ("Apple, Outlook i drugi", "Apple, Outlook and others"), ("(otvara se u novoj kartici)", "(opens in a new tab)")):
+        _par(*x)
+    return ('<div class="dodaj-kal"><span class="dodaj-kal-naslov">{{IKONA:kalendar}}Dodaj u kalendar:</span>'
+            '<a class="dugme dugme-obrub dugme-mali" href="%s" target="_blank" rel="noopener">Google kalendar<span class="vidljivo-samo-citacu"> (otvara se u novoj kartici)</span></a>'
+            '<a class="dugme dugme-obrub dugme-mali" href="{{ROOT}}static/kalendar/%s.ics">Apple, Outlook i drugi</a></div>'
+            ) % (html.escape(google_kal_link(t), quote=True), t["ime"])
+
+
+def _stavka_dogadjaja(d, i):
+    dn, mes, god = datum_dogadjaja(d)
+    nedeljno = (' data-dani="%s"' % d["dani"]) if d.get("dani") else ""
+    kocka = ('<div class="kal"%s aria-hidden="true"><span class="d">%s</span><span class="m">%s</span><span class="g">%s</span></div>'
+             % (nedeljno, dn if dn else "–", mes if mes else "uskoro", god))
+    kada = ('<p class="kada">%s</p>' % d["kada"]) if d.get("kada") else ""
+    return ('<li class="dogadjaj%s">%s<div><h3>%s</h3>%s<p>%s</p>%s</div></li>'
+            % (" rezeda" if i % 2 else "", kocka, d["naslov"], kada, d.get("opis", ""), _dodaj_u_kalendar(d)))
+
+
 def lista_dogadjaja(dog):
     _par("uskoro", "TBA")
     for sr, en_ in zip(MESECI_KRATKO, ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]):
         _par(sr, en_)
-    def red(d):   # nedeljni prvi, pa po datumu, a događaji bez tačnog datuma na kraju svoje godine
-        dn, mes, god = datum_dogadjaja(d)
-        return (0 if d.get("dani") else 1, int(god or 9999), MESECI_KRATKO.index(mes) if mes else 12, dn or 32)
-    dog = sorted(dog, key=red)
-    out = []
-    for i, d in enumerate(dog):
-        kal = ('<p class="dodaj-kal"><a href="{{ROOT}}static/kalendar/%s.ics" download>{{IKONA:kalendar}}Dodaj u kalendar</a></p>' % d["ics"]["ime"]) if (d.get("ics") or {}).get("ime") else ""
-        dn, mes, god = datum_dogadjaja(d)
-        nedeljno = (' data-dani="%s"' % d["dani"]) if d.get("dani") else ""
-        kocka = ('<div class="kal"%s aria-hidden="true"><span class="d">%s</span><span class="m">%s</span><span class="g">%s</span></div>'
-                 % (nedeljno, dn if dn else "–", mes if mes else "uskoro", god))
-        kada = ('<p class="kada">%s</p>' % d["kada"]) if d.get("kada") else ""
-        out.append('<li class="dogadjaj%s">%s<div><h3>%s</h3>%s<p>%s</p>%s</div></li>'
-                   % (" rezeda" if i % 2 else "", kocka, d["naslov"], kada, d.get("opis", ""), kal))
-    return '<ul class="dogadjaji">%s</ul>' % "".join(out)
+    dog = sorted(dog, key=_red_dogadjaja)
+    return '<ul class="dogadjaji">%s</ul>' % "".join(_stavka_dogadjaja(d, i) for i, d in enumerate(dog))
+
+
+def kalendar_dogadjaja(dog):
+    """Stranica Događaji: kalendar u tri grupe (svake nedelje, sledeći datumi, najavljeno bez datuma),
+    uz dodavanje svakog događaja u Google ili Apple kalendar i pretplatu na ceo kalendar."""
+    lista_dogadjaja([])   # parovi za mesece
+    grupe = [("svake-nedelje", "Svake nedelje", "Every week", [d for d in dog if d.get("dani")]),
+             ("sledeci", "Sledeći datumi", "Upcoming dates", [d for d in dog if not d.get("dani") and d.get("datum")]),
+             ("najavljeno", "Najavljeno, datum uskoro", "Announced, date to follow", [d for d in dog if not d.get("dani") and not d.get("datum")])]
+    _par("Podsetnik: fajl za Apple i Outlook sam vas podseti, sat vremena pre vežbi i dan ranije u 9 h za svetske dane. U Google kalendaru važi vaš uobičajeni podsetnik.",
+         "Reminder: the file for Apple and Outlook reminds you on its own, one hour before exercise classes and at 9 am the day before world days. In Google Calendar your usual reminder applies.")
+    out = ('<p class="kal-napomena">{{IKONA:kalendar}}<span>Podsetnik: fajl za Apple i Outlook sam vas podseti, sat vremena pre vežbi i dan ranije u 9 h za svetske dane. '
+           'U Google kalendaru važi vaš uobičajeni podsetnik.</span></p>')
+    for kljuc, sr, en_, stavke in grupe:
+        if not stavke:
+            continue
+        _par(sr, en_)
+        stavke = sorted(stavke, key=_red_dogadjaja)
+        out += ('<section class="kal-grupa" aria-labelledby="kal-%s"><h3 class="kal-grupa-naslov" id="kal-%s">%s</h3><ul class="dogadjaji">%s</ul></section>'
+                % (kljuc, kljuc, sr, "".join(_stavka_dogadjaja(d, i) for i, d in enumerate(stavke))))
+    return out
 
 
 def pretplata_kalendar():
@@ -3312,7 +3424,7 @@ def zameni_oznake(s, ctx):
     s = s.replace("{{VESTI:3}}", kartice_vesti(ctx["vesti"][:3]))
     s = s.replace("{{VESTI:SVE}}", kartice_vesti(ctx["vesti"]))
     s = s.replace("{{DOGADJAJI:3}}", lista_dogadjaja(ctx["dogadjaji"][:3]))
-    s = s.replace("{{DOGADJAJI:SVE}}", lista_dogadjaja(ctx["dogadjaji"]) + pretplata_kalendar())
+    s = s.replace("{{DOGADJAJI:SVE}}", kalendar_dogadjaja(ctx["dogadjaji"]) + pretplata_kalendar())
     s = s.replace("{{BOLESTI}}", lista_bolesti(ctx["bolesti"]))
     if "{{BOLESTI:PRICA}}" in s:
         s = s.replace("{{BOLESTI:PRICA}}", prica_bolesti(ctx["bolesti"]))
@@ -3694,15 +3806,16 @@ MESECI_KRATKO = ["Jan", "Feb", "Mar", "Apr", "Maj", "Jun", "Jul", "Avg", "Sep", 
 
 
 def dopuni_godisnje_ics(dogadjaji):
-    """Događaji sa stalnim datumom (npr. 12. oktobar) dobijaju .ics koji se ponavlja svake godine (ceo dan)."""
+    """Svaki događaj sa tačnim terminom dobija ime .ics fajla (static/kalendar/<ime>.ics): nedeljni ga imaju
+    u CMS-u, a godišnji dani (npr. 12. oktobar) i događaji sa datumom dobijaju ga ovde, iz naslova."""
     for d in dogadjaji:
-        if d.get("ics") or not (d.get("datum") and d.get("svake_godine")):
+        if (d.get("ics") or {}).get("ime") or not d.get("datum"):
             continue
-        dn, mes, _ = datum_dogadjaja(d)
         naslov = re.sub(r"<[^>]+>", "", d["naslov"])
         ime = re.sub(r"[^a-z0-9]+", "-", prevedi_ascii(naslov.lower())).strip("-")
-        d["ics"] = {"ime": ime, "godisnje": "%02d%02d" % (MESECI_KRATKO.index(mes) + 1, dn),
-                    "naslov": naslov, "mesto": "", "opis": re.sub(r"<[^>]+>", "", d.get("opis", ""))}
+        if not d.get("svake_godine"):
+            ime += "-" + d["datum"][:4]
+        d["ics"] = dict(d.get("ics") or {}, ime=ime)
 
 
 def prevedi_ascii(t):
@@ -3724,94 +3837,126 @@ def _ics_red(r):
     return "\r\n ".join(out)
 
 
-def napravi_kalendar_sve(dogadjaji):
-    """static/kalendar/ors.ics: svi događaji u jednom kalendaru za pretplatu (nedeljni, godišnji i oni sa tačnim datumom)."""
-    esc = lambda t: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;").strip()
-    danas = date.today()
-    stamp = "DTSTAMP:%sT000000Z" % danas.strftime("%Y%m%d")
-    r = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ORS//Kalendar//SR", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
-         "X-WR-CALNAME:ORS: događaji udruženja", "X-WR-TIMEZONE:Europe/Belgrade",
-         "X-WR-CALDESC:Događaji Udruženja obolelih od reumatskih bolesti Srbije", "REFRESH-INTERVAL;VALUE=DURATION:P1D",
-         "X-PUBLISHED-TTL:P1D",
-         "BEGIN:VTIMEZONE", "TZID:Europe/Belgrade",
-         "BEGIN:DAYLIGHT", "TZOFFSETFROM:+0100", "TZOFFSETTO:+0200", "TZNAME:CEST", "DTSTART:19700329T020000",
-         "RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU", "END:DAYLIGHT",
-         "BEGIN:STANDARD", "TZOFFSETFROM:+0200", "TZOFFSETTO:+0100", "TZNAME:CET", "DTSTART:19701025T030000",
-         "RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU", "END:STANDARD", "END:VTIMEZONE"]
-    n = 0
-    for d in dogadjaji:
-        k = d.get("ics") or {}
-        naslov = esc(k.get("naslov") or d["naslov"])
-        opis = esc(" ".join(x if x.rstrip()[-1:] in ".!?" else x.rstrip() + "." for x in (d.get("kada", ""), k.get("opis") or d.get("opis", "")) if x.strip()))
-        ime = k.get("ime") or re.sub(r"[^a-z0-9]+", "-", prevedi_ascii(re.sub(r"<[^>]+>", "", d["naslov"]).lower())).strip("-")
-        if k.get("godisnje"):
-            god = danas.year - 1   # i prošlogodišnji, da kalendar ne bude prazan posle datuma
-            dan = date(god, int(k["godisnje"][:2]), int(k["godisnje"][2:]))
-            vreme = ["DTSTART;VALUE=DATE:%s" % dan.strftime("%Y%m%d"), "DTEND;VALUE=DATE:%s" % date.fromordinal(dan.toordinal() + 1).strftime("%Y%m%d"),
-                     "RRULE:FREQ=YEARLY"]
-        elif k.get("dani") and k.get("od"):
-            prvi = min(DANI_ICS.index(x) for x in k["dani"].split(","))
-            dan = date.fromordinal(danas.toordinal() - 7 * 4 + ((prvi - danas.weekday()) % 7)).strftime("%Y%m%d")
-            vreme = ["DTSTART;TZID=Europe/Belgrade:%sT%s00" % (dan, k["od"]), "DTEND;TZID=Europe/Belgrade:%sT%s00" % (dan, k["do"]),
-                     "RRULE:FREQ=WEEKLY;BYDAY=%s" % k["dani"]]
-        elif d.get("datum") and not d.get("svake_godine"):
-            dan = date.fromisoformat(d["datum"][:10])
-            vreme = ["DTSTART;VALUE=DATE:%s" % dan.strftime("%Y%m%d"), "DTEND;VALUE=DATE:%s" % date.fromordinal(dan.toordinal() + 1).strftime("%Y%m%d")]
+ICS_ZAGLAVLJE = ["VERSION:2.0", "PRODID:-//ORS//Kalendar//SR", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"]
+ICS_VREMENSKA_ZONA = ["BEGIN:VTIMEZONE", "TZID:Europe/Belgrade",
+                      "BEGIN:DAYLIGHT", "TZOFFSETFROM:+0100", "TZOFFSETTO:+0200", "TZNAME:CEST", "DTSTART:19700329T020000",
+                      "RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU", "END:DAYLIGHT",
+                      "BEGIN:STANDARD", "TZOFFSETFROM:+0200", "TZOFFSETTO:+0100", "TZNAME:CET", "DTSTART:19701025T030000",
+                      "RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU", "END:STANDARD", "END:VTIMEZONE"]
+
+
+def _ics_tekst(t):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", t or ""))).replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;").strip()
+
+
+def kal_termin(d, od=None):
+    """Termin događaja za kalendar, ili None ako nema tačan termin (samo godina, dežurstvo bez satnice, prošao).
+    Vraća: ime, naslov, mesto, opis, pocetak/kraj (date ili (date, "HHMM")), rrule, podsetnik (ISO trajanje pre početka).
+    od = od kog dana tražiti prvi termin (podrazumevano danas)."""
+    k = d.get("ics") or {}
+    if not k.get("ime"):
+        return None
+    od = od or date.today()
+    naslov = re.sub(r"<[^>]+>", "", k.get("naslov") or d["naslov"]).strip()
+    opis = " ".join(x if x.rstrip()[-1:] in ".!?" else x.rstrip() + "." for x in (d.get("kada", ""), k.get("opis") or d.get("opis", "")) if x and x.strip())
+    t = {"ime": k["ime"], "naslov": naslov, "mesto": k.get("mesto", ""), "opis": _bez_html(opis)}
+    if k.get("dani") and k.get("od"):
+        dani = [DANI_ICS.index(x.strip()) for x in k["dani"].split(",") if x.strip() in DANI_ICS]
+        dan = min(date.fromordinal(od.toordinal() + (x - od.weekday()) % 7) for x in dani)
+        t.update(pocetak=(dan, k["od"]), kraj=(dan, k.get("do") or k["od"]), rrule="FREQ=WEEKLY;BYDAY=%s" % k["dani"], podsetnik="-PT1H")
+    elif d.get("datum") and d.get("svake_godine"):
+        _, m, dn = (int(x) for x in d["datum"][:10].split("-"))
+        god = od.year + (1 if (m, dn) < (od.month, od.day) else 0)
+        dan = date(god, m, dn)
+        t.update(pocetak=dan, kraj=date.fromordinal(dan.toordinal() + 1), rrule="FREQ=YEARLY", podsetnik="-PT15H")
+    elif d.get("datum"):
+        dan = date.fromisoformat(d["datum"][:10])
+        if dan < date.today():
+            return None
+        if k.get("od"):
+            t.update(pocetak=(dan, k["od"]), kraj=(dan, k.get("do") or k["od"]), podsetnik="-P1D")
         else:
-            continue   # bez tačnog termina (npr. samo godina ili dežurstvo bez satnice)
-        r += ["BEGIN:VEVENT", "UID:%s@ors.rs" % ime, stamp] + vreme + ["SUMMARY:%s" % naslov]
-        if k.get("mesto"):
-            r.append("LOCATION:%s" % esc(k["mesto"]))
-        if opis:
-            r.append("DESCRIPTION:%s" % opis)
-        r += ["URL:%s/dogadjaji.html" % SAJT_URL, "END:VEVENT"]
-        n += 1
-    r.append("END:VCALENDAR")
+            t.update(pocetak=dan, kraj=date.fromordinal(dan.toordinal() + 1), podsetnik="-PT15H")
+    else:
+        return None
+    return t
+
+
+def _ics_vreme(t):
+    """DTSTART/DTEND (i RRULE) za termin: ceo dan ili sa satnicom u vremenskoj zoni Beograda."""
+    out = []
+    for oznaka, v in (("DTSTART", t["pocetak"]), ("DTEND", t["kraj"])):
+        if isinstance(v, tuple):
+            out.append("%s;TZID=Europe/Belgrade:%sT%s00" % (oznaka, v[0].strftime("%Y%m%d"), v[1]))
+        else:
+            out.append("%s;VALUE=DATE:%s" % (oznaka, v.strftime("%Y%m%d")))
+    if t.get("rrule"):
+        out.append("RRULE:" + t["rrule"])
+    return out
+
+
+def _ics_dogadjaj(t, stamp, podsetnik=True):
+    r = ["BEGIN:VEVENT", "UID:%s@ors.rs" % t["ime"], stamp] + _ics_vreme(t) + ["SUMMARY:%s" % _ics_tekst(t["naslov"])]
+    if t["mesto"]:
+        r.append("LOCATION:%s" % _ics_tekst(t["mesto"]))
+    if t["opis"]:
+        r.append("DESCRIPTION:%s" % _ics_tekst(t["opis"]))
+    r.append("URL:%s/dogadjaji.html" % SAJT_URL)
+    if podsetnik and t.get("podsetnik"):
+        r += ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:%s" % _ics_tekst(t["naslov"]), "TRIGGER:%s" % t["podsetnik"], "END:VALARM"]
+    return r + ["END:VEVENT"]
+
+
+def _ics_pisi(ime, redovi):
     fasc = os.path.join(DIST, "static", "kalendar")
     os.makedirs(fasc, exist_ok=True)
-    with open(os.path.join(fasc, "ors.ics"), "w", encoding="utf-8", newline="") as f:
-        f.write("\r\n".join(_ics_red(x) for x in r) + "\r\n")
+    with open(os.path.join(fasc, ime), "w", encoding="utf-8", newline="") as f:
+        f.write("\r\n".join(_ics_red(x) for x in redovi) + "\r\n")
+
+
+def google_kal_link(t):
+    """Gotov unos za Google kalendar (korisnik samo klikne Sačuvaj)."""
+    from urllib.parse import urlencode
+    def f(v):
+        return "%sT%s00" % (v[0].strftime("%Y%m%d"), v[1]) if isinstance(v, tuple) else v.strftime("%Y%m%d")
+    p = [("action", "TEMPLATE"), ("text", t["naslov"]), ("dates", "%s/%s" % (f(t["pocetak"]), f(t["kraj"])))]
+    if isinstance(t["pocetak"], tuple):
+        p.append(("ctz", "Europe/Belgrade"))
+    p.append(("details", (t["opis"] + "\n\n" if t["opis"] else "") + SAJT_URL + "/dogadjaji.html"))
+    if t["mesto"]:
+        p.append(("location", t["mesto"]))
+    if t.get("rrule"):
+        p.append(("recur", "RRULE:" + t["rrule"]))
+    return "https://calendar.google.com/calendar/render?" + urlencode(p)
+
+
+def napravi_kalendar_sve(dogadjaji):
+    """static/kalendar/ors.ics: svi događaji u jednom kalendaru za pretplatu (nedeljni, godišnji i oni sa tačnim datumom).
+    Bez podsetnika: pretplatnik ne želi obaveštenje pred svaki čas joge; podsetnik ima fajl pojedinačnog događaja."""
+    danas = date.today()
+    stamp = "DTSTAMP:%sT000000Z" % danas.strftime("%Y%m%d")
+    r = ["BEGIN:VCALENDAR"] + ICS_ZAGLAVLJE + ["X-WR-CALNAME:ORS: događaji udruženja", "X-WR-TIMEZONE:Europe/Belgrade",
+         "X-WR-CALDESC:Događaji Udruženja obolelih od reumatskih bolesti Srbije", "REFRESH-INTERVAL;VALUE=DURATION:P1D",
+         "X-PUBLISHED-TTL:P1D"] + ICS_VREMENSKA_ZONA
+    n = 0
+    for d in dogadjaji:
+        # nedeljni od pre 4 nedelje, godišnji od prošle godine, da kalendar ne bude prazan posle datuma
+        t = kal_termin(d, date.fromordinal(danas.toordinal() - (28 if d.get("dani") else 366)))
+        if t:
+            r += _ics_dogadjaj(t, stamp, podsetnik=False)
+            n += 1
+    _ics_pisi("ors.ics", r + ["END:VCALENDAR"])
     return n
 
 
 def napravi_kalendar(dogadjaji):
-    """Fajlovi .ics za redovne aktivnosti (ponavljaju se svake nedelje)."""
-    fasc = os.path.join(DIST, "static", "kalendar")
-    os.makedirs(fasc, exist_ok=True)
-    pocetak = date.today()
+    """static/kalendar/<ime>.ics za svaki događaj sa tačnim terminom, sa podsetnikom (VALARM)."""
+    stamp = "DTSTAMP:%sT000000Z" % date.today().strftime("%Y%m%d")
     for d in dogadjaji:
-        k = d.get("ics")
-        if k and k.get("godisnje"):
-            esc = lambda t: t.replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;")
-            god = date.today().year
-            if (date.today().month, date.today().day) > (int(k["godisnje"][:2]), int(k["godisnje"][2:])):
-                god += 1
-            dan = "%d%s" % (god, k["godisnje"])
-            sledeci = (date(god, int(k["godisnje"][:2]), int(k["godisnje"][2:])).toordinal() + 1)
-            ics = "\r\n".join([
-                "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ORS//Kalendar//SR", "CALSCALE:GREGORIAN",
-                "BEGIN:VEVENT", "UID:%s@ors.rs" % k["ime"], "DTSTAMP:%sT000000Z" % date.today().strftime("%Y%m%d"),
-                "DTSTART;VALUE=DATE:%s" % dan, "DTEND;VALUE=DATE:%s" % date.fromordinal(sledeci).strftime("%Y%m%d"),
-                "RRULE:FREQ=YEARLY", "SUMMARY:%s" % esc(k["naslov"]), "DESCRIPTION:%s" % esc(k["opis"]),
-                "URL:%s/dogadjaji.html" % SAJT_URL, "END:VEVENT", "END:VCALENDAR", ""])
-            with open(os.path.join(fasc, k["ime"] + ".ics"), "w", encoding="utf-8", newline="") as f:
-                f.write(ics)
-            continue
-        if not k or not k.get("ime") or not k.get("dani"):
-            continue
-        dani = {"MO": 0, "TU": 1, "WE": 2, "TH": 3, "FR": 4, "SA": 5, "SU": 6}
-        prvi = min(dani[x] for x in k["dani"].split(","))
-        dan = pocetak.toordinal() + ((prvi - pocetak.weekday()) % 7)
-        dan = date.fromordinal(dan).strftime("%Y%m%d")
-        esc = lambda t: t.replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;")
-        ics = "\r\n".join([
-            "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ORS//Kalendar//SR", "CALSCALE:GREGORIAN",
-            "BEGIN:VEVENT", "UID:%s@ors.rs" % k["ime"], "DTSTAMP:%sT000000Z" % date.today().strftime("%Y%m%d"),
-            "DTSTART;TZID=Europe/Belgrade:%sT%s00" % (dan, k["od"]), "DTEND;TZID=Europe/Belgrade:%sT%s00" % (dan, k["do"]),
-            "RRULE:FREQ=WEEKLY;BYDAY=%s" % k["dani"], "SUMMARY:%s" % esc(k["naslov"]), "LOCATION:%s" % esc(k["mesto"]),
-            "DESCRIPTION:%s" % esc(k["opis"]), "URL:%s/dogadjaji.html" % SAJT_URL, "END:VEVENT", "END:VCALENDAR", ""])
-        with open(os.path.join(fasc, k["ime"] + ".ics"), "w", encoding="utf-8", newline="") as f:
-            f.write(ics)
+        t = kal_termin(d)
+        if t:
+            zona = ICS_VREMENSKA_ZONA if isinstance(t["pocetak"], tuple) else []
+            _ics_pisi(t["ime"] + ".ics", ["BEGIN:VCALENDAR"] + ICS_ZAGLAVLJE + zona + _ics_dogadjaj(t, stamp) + ["END:VCALENDAR"])
 
 
 def _min_css(c):

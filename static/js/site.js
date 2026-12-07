@@ -1194,6 +1194,59 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
   window.addEventListener('resize', stanje); stanje();
 })();
 
+/* Galerija: filteri arhive po godini i vrsti događaja. Bez JavaScript-a filteri su skriveni, a vidi se sve.
+   Adresa galerija.html?godina=2024&vrsta=dan otvara već filtrirano (linkovi sa stranice događaja). */
+(function () {
+  var okvir = document.querySelector('[data-gal-filteri]'); if (!okvir) return;
+  var arhiva = okvir.closest('.gal-arhiva');
+  var godine = Array.prototype.slice.call(arhiva.querySelectorAll('.gal-godina'));
+  var stavke = Array.prototype.slice.call(arhiva.querySelectorAll('.gal-mreza > li'));
+  var stanjeEl = okvir.querySelector('[data-gf-stanje]');
+  var prazno = arhiva.querySelector('[data-gf-prazno]');
+  var jezik = document.documentElement.lang;
+  var izbor = { godina: '', vrsta: '' };
+  var url = new URLSearchParams(location.search);
+  ['godina', 'vrsta'].forEach(function (k) {
+    var v = url.get(k) || '';
+    if (v && okvir.querySelector('[data-gf-' + k + '="' + v.replace(/[^a-z0-9-]/gi, '') + '"]')) izbor[k] = v;
+  });
+  function primeni(najavi) {
+    var n = 0;
+    stavke.forEach(function (li) {
+      var ok = (!izbor.godina || li.getAttribute('data-godina') === izbor.godina) && (!izbor.vrsta || li.getAttribute('data-vrsta') === izbor.vrsta);
+      li.hidden = !ok; if (ok) n++;
+    });
+    godine.forEach(function (g) {
+      var k = g.querySelectorAll('.gal-mreza > li:not([hidden])').length, b = g.querySelector('.gal-godina-broj');
+      g.hidden = !k;
+      if (b) b.textContent = k + ' ' + (jezik === 'en' ? (k === 1 ? 'event' : 'events') : ((k % 10 === 1 && k % 100 !== 11) ? (jezik === 'sr-Cyrl' ? 'догађај' : 'događaj') : (jezik === 'sr-Cyrl' ? 'догађаја' : 'događaja')));
+    });
+    ['godina', 'vrsta'].forEach(function (k) {
+      okvir.querySelectorAll('[data-gf-' + k + ']').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-gf-' + k) === izbor[k] ? 'true' : 'false'); });
+    });
+    if (prazno) prazno.hidden = n > 0;
+    if (stanjeEl && najavi) stanjeEl.textContent = (jezik === 'en' ? 'Events shown: ' : (jezik === 'sr-Cyrl' ? 'Приказано догађаја: ' : 'Prikazano događaja: ')) + n;
+    if (history.replaceState) {
+      var q = new URLSearchParams(location.search);
+      ['godina', 'vrsta'].forEach(function (k) { if (izbor[k]) q.set(k, izbor[k]); else q.delete(k); });
+      var s = q.toString();
+      history.replaceState(history.state, '', location.pathname + (s ? '?' + s : '') + location.hash);
+    }
+  }
+  okvir.addEventListener('click', function (e) {
+    var b = e.target.closest('.filter-cip'); if (!b) return;
+    var k = b.hasAttribute('data-gf-godina') ? 'godina' : 'vrsta';
+    izbor[k] = b.getAttribute('data-gf-' + k);
+    primeni(true);
+  });
+  if (prazno) prazno.querySelector('[data-gf-ponisti]').addEventListener('click', function () {
+    izbor.godina = ''; izbor.vrsta = ''; primeni(true);
+    var prvi = okvir.querySelector('.filter-cip'); if (prvi) prvi.focus();
+  });
+  okvir.hidden = false;
+  primeni(false);
+})();
+
 /* Događaji koji se ponavljaju svake nedelje: kockica uvek pokazuje sledeći termin (sajt se ne pravi svaki dan) */
 (function () {
   var kocke = document.querySelectorAll('.kal[data-dani]');

@@ -831,7 +831,7 @@ content:
             label: Opis (vreme, mesto, kontakt)
             type: text
           - name: ics
-            label: Dodaj u kalendar (samo za događaje koji se ponavljaju svake nedelje)
+            label: 'Dodaj u kalendar: vreme i mesto. Za nedeljne događaje obavezno (dani, od, do); za događaj sa tačnim datumom upišite od/do ako ima satnicu, inače traje ceo dan. Godišnji dani dobijaju kalendar sami.'
             type: object
             fields:
               - name: ime
@@ -1013,7 +1013,15 @@ content:
             type: string
             required: true
             pattern: { regex: '^[a-z0-9]+(-[a-z0-9]+)*$', message: 'Samo mala slova bez kvačica, brojevi i crtice (npr. dan-artritisa-2026).' }
-          - { name: datum, label: 'Datum kako se prikazuje (npr. novembar 2026.)', type: string, required: true }
+          - { name: datum, label: 'Datum kako se prikazuje (npr. novembar 2026.). Godina iz datuma određuje mesto u arhivi po godinama.', type: string, required: true }
+          - name: vrsta
+            label: Vrsta događaja (filter u Galeriji)
+            type: select
+            options:
+              values:
+                - { value: kongres, label: Kongres ili konferencija }
+                - { value: dan, label: Svetski dan (obeležavanje) }
+                - { value: skup, label: Skup, promocija ili proslava }
           - { name: opis, label: Kratak opis (jedna do dve rečenice), type: text }
           - { name: vest, label: 'Broj vesti o događaju (npr. 832 za vest-832.html); prazno ako vesti nema', type: number }
           - name: slike
