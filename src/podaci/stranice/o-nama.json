@@ -3,13 +3,19 @@
   "meni": "o-nama",
   "opis": "Udruženje obolelih od reumatskih bolesti Srbije (ORS): misija, istorija, upravni odbor, podružnice, izveštaji i partneri.",
   "uvod": "ORS je nestranačko, nevladino i neprofitno udruženje, osnovano 9. oktobra 2007. godine. Okupljamo ljude sa reumatskim bolestima, njihove porodice i sve koji žele da pomognu.",
+  "raspored": "prica",
   "blokovi": [
     {
-      "_block": "naslov",
-      "tekst": "Ko smo mi",
-      "nivo": "2",
+      "_block": "prica",
+      "korak": "Od 2007. godine",
+      "naslov": "Ko smo mi",
       "id": "ko-smo-mi",
-      "u_sadrzaju": "Ko smo mi"
+      "tekst": "<p>Da bismo bili bliže pacijentima, osnovali smo podružnice u Novom Sadu, Nišu, Užicu i Kragujevcu. Predstavnici ORS-a učestvovali su na skupovima u Parizu, Kopenhagenu, Frankfurtu, Rimu, Berlinu, Talinu, Rigi, Varšavi, Atini i na Malti, gde je osnovana AGORA.</p>",
+      "link": "kontakt.html#podruznice",
+      "slika": "/static/ors-slike/pocetna/novi-sad-720.webp",
+      "alt": "Članovi ORS-a na obeležavanju Svetskog dana borbe protiv artritisa u Novom Sadu",
+      "sirina": 720,
+      "visina": 540
     },
     {
       "_block": "brojke",
@@ -33,299 +39,88 @@
       ]
     },
     {
-      "_block": "tekst",
-      "sadrzaj": "<p class=\"mt\">Da bismo bili bliže pacijentima, osnovali smo podružnice u Novom Sadu, Nišu, Užicu i Kragujevcu. Predstavnici ORS-a učestvovali su na skupovima u Parizu, Kopenhagenu, Frankfurtu, Rimu, Berlinu, Talinu, Rigi, Varšavi, Atini i na Malti, gde je osnovana AGORA.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Misija, vizija i ciljevi",
-      "nivo": "2",
+      "_block": "prica",
+      "korak": "Čemu težimo",
+      "naslov": "Misija, vizija i ciljevi",
       "id": "misija",
-      "u_sadrzaju": "Misija, vizija i ciljevi"
+      "tekst": "<p>Naša vizija: ljudi sa reumatskim bolestima u Srbiji žive kvalitetno, uz pravovremenu dijagnozu, dostupno lečenje i podršku zajednice.</p>",
+      "link": "o-nama-misija.html",
+      "slika": "/static/ors-slike/pocetna/zajednica-izlet.webp",
+      "alt": "Članovi ORS-a za stolom na izletu",
+      "sirina": 720,
+      "visina": 480
     },
     {
-      "_block": "tekst",
-      "sadrzaj": "<p><strong>Vizija:</strong> ljudi sa reumatskim bolestima u Srbiji žive kvalitetno, uz pravovremenu dijagnozu, dostupno lečenje i podršku zajednice.</p>\n<p><strong>Misija i ciljevi:</strong></p>\n<ul>\n      <li>pomažemo članovima i svima zainteresovanima u prevenciji, rehabilitaciji i povratku u svakodnevni život</li>\n      <li>edukujemo obolele, njihove porodice i javnost, kako bi ljudi sa reumatskim bolestima živeli kvalitetnije</li>\n      <li>zalažemo se za bolji položaj pacijenata i bolje sistemsko lečenje reumatskih bolesti u Srbiji</li>\n    </ul>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Naš tim",
-      "nivo": "2",
+      "_block": "prica",
+      "korak": "Ljudi",
+      "naslov": "Naš tim",
       "id": "ljudi",
-      "u_sadrzaju": "Naš tim"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Predsednica",
-      "nivo": "3"
-    },
-    {
-      "_block": "portret",
+      "tekst": "<p><strong>Prim. dr Mirjana Lapčević</strong>, doktor opšte medicine u Domu zdravlja Voždovac. Najveći podsticaj za njen rad u udruženju je želja da ljudi shvate koliko zdrav način života utiče na tok bolesti i da pacijent postane ravnopravan partner lekaru.</p>",
+      "link": "o-nama-tim.html",
       "slika": "/static/ors-slike/ljudi/mirjana-lapcevic.webp",
       "alt": "Prim. dr Mirjana Lapčević",
       "sirina": 458,
-      "visina": 458
+      "visina": 458,
+      "slika_cela": true
     },
     {
-      "_block": "tekst",
-      "sadrzaj": "<p><strong>Prim. dr Mirjana Lapčević</strong>, doktor opšte medicine u Domu zdravlja Voždovac. Najveći podsticaj za njen rad u udruženju je želja da ljudi shvate koliko zdrav način života utiče na tok bolesti i da pacijent postane ravnopravan partner lekaru. <a href=\"{{ORS-FAJL:files/Dr-Mirjana-Lapcevic-CV.pdf}}\">Biografija (PDF)</a></p>"
-    },
-    {
-      "_block": "citat",
-      "tekst": "„Edukacija bolesnika o bolesti, lečenju, rehabilitaciji, resocijalizaciji, obuka za samopomoć, funkcionalno vežbanje, obuka bolesnika da bude ravnopravan partner lekaru su neke od aktivnosti na kojima radimo i koje ćemo stalno unapređivati za dobrobit bolesnika, ali je potrebno mnogo više volontera koji bi nam u svemu navedenom pomagali.“"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Upravni odbor",
-      "nivo": "3"
-    },
-    {
-      "_block": "ljudi",
-      "stavke": [
-        {
-          "ime": "Prim. dr Mirjana Lapčević",
-          "opis": "predsednica",
-          "foto": "/static/ors-slike/ljudi/mirjana-lapcevic-avatar.webp"
-        },
-        {
-          "ime": "Dipl. ing. Živan Pavlović",
-          "opis": "generalni sekretar"
-        },
-        {
-          "ime": "Sunčica Đorđević",
-          "opis": "član"
-        },
-        {
-          "ime": "Dr Ivica Jeremić",
-          "opis": "član",
-          "foto": "/static/ors-slike/ljudi/ivica-jeremic.webp"
-        },
-        {
-          "ime": "Aleksandar Smiljković",
-          "opis": "član"
-        }
-      ]
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Nadzorni odbor",
-      "nivo": "3"
-    },
-    {
-      "_block": "ljudi",
-      "stavke": [
-        {
-          "ime": "Prof. ETF Veljko Papić",
-          "opis": "predsednik · <a href=\"{{ORS-FAJL:files/biografija_veljkopapic_ORS.pdf}}\">biografija</a>",
-          "foto": "/static/ors-slike/ljudi/veljko-papic.webp"
-        },
-        {
-          "ime": "Dr Vaso Šuštran",
-          "opis": "član"
-        },
-        {
-          "ime": "Dr sci. med. Predrag Ostojić",
-          "opis": "član"
-        },
-        {
-          "ime": "Dr Gordana Janjić",
-          "opis": "zapisničar"
-        }
-      ]
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Osnivači",
-      "nivo": "2",
-      "id": "osnivaci",
-      "u_sadrzaju": "Osnivači"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Udruženje su 9. oktobra 2007. godine osnovali: Radmila Petrović, Mirjana Lapčević, Bogdan Kojović, Ruža Berberski, Slobodanka Jović, Danijel Marčetić, Dragana Palić-Obradović, Dušica Inić, Veljko Papić, Nemanja Damjanov i Vasa Šuštran.</p>"
-    },
-    {
-      "_block": "fajlovi",
-      "stavke": [
-        {
-          "naslov": "Zapisnik sa Osnivačke skupštine, 9. 10. 2007.",
-          "link": "{{ORS-FAJL:files//OSNIVA%C4%8CKA-SKUP%C5%A0TINA.pdf}}",
-          "tip": "PDF"
-        }
-      ]
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Izveštaji i dokumenta",
-      "nivo": "2",
+      "_block": "prica",
+      "korak": "Javno i dostupno",
+      "naslov": "Izveštaji i dokumenta",
       "id": "izvestaji",
-      "u_sadrzaju": "Izveštaji i dokumenta"
+      "tekst": "<p>Statut udruženja, godišnji izveštaji i zapisnik sa Osnivačke skupštine dostupni su svima.</p>",
+      "link": "o-nama-dokumenta.html",
+      "slika": "/static/img/prica/izvestaji.webp",
+      "alt": "Naslovne strane tri izveštaja ORS-a: godišnji izveštaj za 2015, 10 godina rada i godišnji izveštaj za 2016. godinu",
+      "sirina": 1200,
+      "visina": 900
     },
     {
-      "_block": "fajlovi",
-      "stavke": [
-        {
-          "naslov": "Statut udruženja",
-          "link": "https://www.ors.rs/stranica/O-nama",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "10 godina ORS-a",
-          "link": "https://www.ors.rs/storage/files/10-god-ORSa.pdf",
-          "tip": "PDF"
-        },
-        {
-          "naslov": "Godišnji izveštaji 2015–2017",
-          "link": "https://www.ors.rs/stranica/O-nama",
-          "tip": "PDF"
-        }
-      ]
-    },
-    {
-      "_block": "napomena",
-      "tekst": "Noviji godišnji izveštaji biće objavljeni ovde."
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Partneri i saradnja",
-      "nivo": "2",
+      "_block": "prica",
+      "korak": "Zajedno",
+      "naslov": "Partneri i saradnja",
       "id": "partneri",
-      "u_sadrzaju": "Partneri"
+      "tekst": "<p>Sarađujemo sa Institutom za reumatologiju u Beogradu, Specijalnom bolnicom za reumatske bolesti u Novom Sadu, <a href=\"https://www.ures.org.rs/\">Udruženjem reumatologa Srbije (UReS)</a> i evropskim mrežama pacijenata. Pogledajte <a href=\"projekti.html#medjunarodna-saradnja\">međunarodnu saradnju</a>.</p>",
+      "link": "o-nama-partneri.html",
+      "slika": "/static/img/galerija/kongres-2024.webp",
+      "alt": "Predavači za stolom na Kongresu UReS/ORS 2024 na Zlatiboru",
+      "sirina": 960,
+      "visina": 640
     },
     {
-      "_block": "tekst",
-      "sadrzaj": "<p>Sarađujemo sa Institutom za reumatologiju u Beogradu, Specijalnom bolnicom za reumatske bolesti u Novom Sadu, <a href=\"https://www.ures.org.rs/\">Udruženjem reumatologa Srbije (UReS)</a> i evropskim mrežama pacijenata. Pogledajte <a href=\"projekti.html#medjunarodna-saradnja\">međunarodnu saradnju</a>.</p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Partneri",
-      "nivo": "3"
-    },
-    {
-      "_block": "partneri",
+      "_block": "veze",
+      "naslov": "I još",
+      "id": "jos",
       "stavke": [
         {
-          "naziv": "Udruženje reumatologa Srbije (UReS)",
-          "opis": "stručni partner, zajednički godišnji kongres",
-          "slika": "/static/ors-slike/partneri/ures.webp",
-          "alt": "Logo Udruženja reumatologa Srbije",
-          "sirina": 800,
-          "visina": 450,
-          "link": "https://www.ures.org.rs/",
-          "logo": true,
-          "izvor": "Logo: <a href=\"https://www.ures.org.rs/\">ures.org.rs</a>"
+          "naslov": "Za medije",
+          "opis": "Izjave, gostovanja i podaci o reumatskim bolestima.",
+          "link": "za-medije.html"
         },
         {
-          "naziv": "Institut za reumatologiju, Beograd",
-          "opis": "helper ORS-a radi u Institutu, Resavska 69",
-          "slika": "/static/ors-slike/partneri/institut-za-reumatologiju.webp",
-          "alt": "Zgrada Instituta za reumatologiju u Resavskoj ulici",
-          "sirina": 800,
-          "visina": 450,
-          "link": "https://www.reumatologija.org.rs/",
-          "izvor": "Foto: <a href=\"https://www.reumatologija.org.rs/\">reumatologija.org.rs</a>"
-        },
-        {
-          "naziv": "Specijalna bolnica za reumatske bolesti Novi Sad",
-          "opis": "kancelarija podružnice u Jodnoj banji",
-          "slika": "/static/ors-slike/partneri/specijalna-bolnica-novi-sad.webp",
-          "alt": "Zgrada Specijalne bolnice za reumatske bolesti u Jodnoj banji, Novi Sad",
-          "sirina": 800,
-          "visina": 450,
-          "link": "http://www.sbnovisad.co.rs/",
-          "izvor": "Foto: <span data-notr>Tekiii</span>, <a href=\"https://commons.wikimedia.org/wiki/File:Jodna_banja_Novi_Sad_01.jpg\">CC BY-SA 4.0</a>"
-        },
-        {
-          "naziv": "Klinika za reumatologiju VMA",
-          "opis": "saradnja sa podružnicom VMA",
-          "slika": "/static/ors-slike/partneri/vma.webp",
-          "alt": "Zgrada Vojnomedicinske akademije u Beogradu",
-          "sirina": 800,
-          "visina": 450,
-          "link": "https://www.vma.mod.gov.rs/",
-          "izvor": "Foto: <a href=\"https://commons.wikimedia.org/wiki/File:Zgrada_VMA_(1).jpg\">Wikimedia Commons, CC BY-SA 3.0</a>"
-        },
-        {
-          "naziv": "Medicinska škola Beograd",
-          "opis": "saradnja na edukaciji",
-          "slika": "/static/ors-slike/partneri/medicinska-skola-beograd.webp",
-          "alt": "Zgrada Medicinske škole Beograd",
-          "sirina": 800,
-          "visina": 450,
-          "izvor": "Foto: arhiva ORS-a"
-        }
-      ]
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Donatori",
-      "nivo": "3"
-    },
-    {
-      "_block": "donatori",
-      "stavke": [
-        {
-          "logo": "{{ROOT}}static/img/donatori/abbvie.svg",
-          "odnos": "922/173"
-        },
-        {
-          "logo": "{{ROOT}}static/img/donatori/hemofarm.svg",
-          "odnos": "605/129"
-        },
-        {
-          "logo": "{{ROOT}}static/img/donatori/medicalinea.svg",
-          "odnos": "306/233"
-        },
-        {
-          "logo": "{{ROOT}}static/img/donatori/astrazeneca.svg",
-          "odnos": "888/218"
-        },
-        {
-          "logo": "{{ROOT}}static/img/donatori/el-pharma.svg",
-          "odnos": "327/237"
-        },
-        {
-          "logo": "{{ROOT}}static/img/donatori/amicus.svg",
-          "odnos": "850/217"
-        },
-        {
-          "logo": "{{ROOT}}static/img/donatori/msd.svg",
-          "odnos": "613/229"
-        },
-        {
-          "logo": "{{ROOT}}static/img/donatori/janssen.svg",
-          "odnos": "539/231"
-        },
-        {
-          "logo": "{{ROOT}}static/img/donatori/novartis.svg",
-          "odnos": "1416/207"
-        }
-      ]
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Rad udruženja su podržali i: <span data-notr>AbbVie</span>, <span data-notr>Hemofarm</span>, <span data-notr>Medicalinea Pharm</span>, <span data-notr>AstraZeneca</span>, <span data-notr>EL Pharma</span>, <span data-notr>Amicus</span>, <span data-notr>MSD</span>, <span data-notr>Janssen</span>, <span data-notr>Novartis</span>. Hvala svima koji podržavaju ORS članarinom i donacijama. <a href=\"donacije.html\">Kako da podržite ORS</a></p>"
-    },
-    {
-      "_block": "naslov",
-      "tekst": "Za medije",
-      "nivo": "2",
-      "id": "mediji",
-      "u_sadrzaju": "Za medije"
-    },
-    {
-      "_block": "tekst",
-      "sadrzaj": "<p>Za izjave, gostovanja i podatke o reumatskim bolestima obratite se na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.</p>"
-    }
-  ],
-  "bocno": [
-    {
-      "_block": "sadrzaj",
-      "naslov": "Na ovoj stranici",
-      "dodatno": [
-        {
-          "tekst": "Kontakt i podružnice",
+          "naslov": "Kontakt i podružnice",
+          "opis": "Centrala u Beogradu i helperi po gradovima.",
           "link": "kontakt.html"
+        },
+        {
+          "naslov": "Projekti",
+          "opis": "Kampanje, istraživanja i međunarodna saradnja.",
+          "link": "projekti.html"
+        },
+        {
+          "naslov": "Galerija",
+          "opis": "Fotografije sa događaja.",
+          "link": "galerija.html"
+        },
+        {
+          "naslov": "Članstvo",
+          "opis": "Kako da postanete član.",
+          "link": "clanstvo.html"
+        },
+        {
+          "naslov": "Podržite ORS",
+          "opis": "Donacija, volontiranje ili partnerstvo.",
+          "link": "donacije.html"
         }
       ]
     }

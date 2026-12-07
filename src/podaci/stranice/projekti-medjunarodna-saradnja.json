@@ -1,0 +1,103 @@
+{
+  "naslov": "Međunarodna saradnja",
+  "meni": "projekti",
+  "mrvice": [
+    {
+      "tekst": "Projekti",
+      "link": "projekti.html"
+    }
+  ],
+  "opis": "Međunarodna saradnja ORS-a: EULAR, EULAR PARE, AGORA, ENFA i EPIS.",
+  "uvod": "Kao član evropskih mreža donosimo iskustva iz Evrope u Srbiju.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Mreže u kojima smo",
+      "nivo": "2",
+      "id": "mreze"
+    },
+    {
+      "_block": "ljudi",
+      "stavke": [
+        {
+          "ime": "EULAR",
+          "opis": "Evropska alijansa udruženja za reumatologiju. ORS je član od juna 2009.",
+          "link": "https://www.eular.org/",
+          "bez_prevoda": true
+        },
+        {
+          "ime": "EULAR PARE",
+          "opis": "Mreža udruženja pacijenata u okviru EULAR-a. Konferencije i obuke za aktiviste.",
+          "link": "https://www.eular.org/the-eular-pare-community",
+          "bez_prevoda": true
+        },
+        {
+          "ime": "AGORA",
+          "opis": "Savez udruženja reumatskih pacijenata južne Evrope. ORS je jedan od osnivača (2011). Konferencija 2027. je u Beogradu.",
+          "link": "http://www.agora-platform.eu/",
+          "bez_prevoda": true
+        },
+        {
+          "ime": "ENFA",
+          "opis": "Evropska mreža udruženja za fibromijalgiju."
+        },
+        {
+          "ime": "EPIS",
+          "opis": "Evropska saradnja pacijenata, uključujući Evropski samit pacijenata u Beogradu 2018."
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vesti iz EULAR-a",
+      "nivo": "2",
+      "id": "eular"
+    },
+    {
+      "_block": "tekstovi_teme",
+      "tema": "eular",
+      "broj": 4
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vesti iz AGORA-e",
+      "nivo": "2",
+      "id": "agora"
+    },
+    {
+      "_block": "tekstovi_teme",
+      "tema": "agora",
+      "broj": 4
+    },
+    {
+      "_block": "veze",
+      "naslov": "Ostali projekti",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Istraživanja",
+          "opis": "Stručni rad ORS-a i novije ankete.",
+          "link": "projekti-istrazivanja.html"
+        },
+        {
+          "naslov": "Stinova nagrada",
+          "opis": "Konkurs za najbolji esej pacijenata.",
+          "link": "tema-stinova-nagrada.html"
+        },
+        {
+          "naslov": "Svi tekstovi o projektima",
+          "opis": "Vesti i izveštaji sa projekata.",
+          "link": "tema-projekti.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Želite da sarađujete?",
+      "tekst": "<p>Pišite nam na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.</p>"
+    }
+  ]
+}

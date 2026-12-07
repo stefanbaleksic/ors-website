@@ -1,0 +1,79 @@
+{
+  "naslov": "Istraživanja",
+  "meni": "projekti",
+  "mrvice": [
+    {
+      "tekst": "Projekti",
+      "link": "projekti.html"
+    }
+  ],
+  "opis": "Istraživanja ORS-a: uticaj društveno-ekonomskih faktora na zamor, anksioznost i depresiju kod obolelih od reumatoidnog artritisa i novije ankete.",
+  "uvod": "ORS sprovodi istraživanja među pacijentima i zalaže se da pacijenti budu uključeni u istraživanja reumatskih bolesti.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Istraživanje iz 2014. godine",
+      "nivo": "2",
+      "id": "rad-2014"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Od aprila do avgusta 2014. ORS je sproveo istraživanje „Uticaj društveno-ekonomskih faktora na samoprijavljeni zamor, anksioznost i depresiju kod obolelih od reumatoidnog artritisa“. Rezultati su objavljeni u časopisu <em>Revista Brasileira de Reumatologia</em>.</p>"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Stručni rad na srpskom",
+          "link": "{{ORS-FAJL:files/Lapcevic-M-et-al.-Rev-Bras-Reumatol_In_Press_Srb.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Objava u brazilskom časopisu (engleski)",
+          "link": "{{ORS-FAJL:files/Lapcevic-M-et-al.-Rev-Bras-Reumatol_In-Press_2017.pdf}}",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Novija istraživanja",
+      "nivo": "2",
+      "id": "novija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Novija istraživanja i ankete ORS-a, kao i kampanja „Vreme je za istraživanja“, nalaze se u temama <a href=\"tema-time2research.html\">Time2Research</a> i <a href=\"tema-izvestaji.html\">Izveštaji</a>.</p>"
+    },
+    {
+      "_block": "veze",
+      "naslov": "Ostali projekti",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Međunarodna saradnja",
+          "opis": "EULAR, EULAR PARE, AGORA, ENFA i EPIS.",
+          "link": "projekti-medjunarodna-saradnja.html"
+        },
+        {
+          "naslov": "Stinova nagrada",
+          "opis": "Konkurs za najbolji esej pacijenata.",
+          "link": "tema-stinova-nagrada.html"
+        },
+        {
+          "naslov": "Svi tekstovi o projektima",
+          "opis": "Vesti i izveštaji sa projekata.",
+          "link": "tema-projekti.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Želite da sarađujete?",
+      "tekst": "<p>Pišite nam na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.</p>"
+    }
+  ]
+}

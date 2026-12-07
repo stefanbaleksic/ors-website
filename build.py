@@ -1874,27 +1874,50 @@ def lista_bolesti(bolesti):
         '<li><a href="bolest-%s.html">%s<div>%s<span>%s</span></div></a></li>' % (b["slug"], ILUSTRACIJE[b["slug"]]() if b["slug"] in ILUSTRACIJE else "", b["naziv"], b["ukratko"]) for b in bolesti)
 
 
-FOTO_PRICE_BOLESTI = {"reumatoidni-artritis": "ra-jutro", "lupus": "lup-sunce", "sistemska-skleroza": "ss-krema",
-                      "aksijalni-spondiloartritis": "spa-ledja", "psorijazni-artritis": "psa-koza", "fibromijalgija": "fm-umor",
-                      "osteoporoza": "op-kost", "osteoartroza": "oa-koleno", "juvenilni-artritis": "jia-dete"}
+# Ilustracije za priču „Reumatske bolesti“ (alati/ilustracije-price.py pravi static/img/prica/il-*.svg), umesto stock fotografija.
+ILUSTRACIJE_PRICE_BOLESTI = {
+    "reumatoidni-artritis": ("il-ra-jutro",
+        "Ilustracija: dve šake obuhvataju toplu šolju, zglobovi prstiju su označeni roze bojom, a kroz prozor izlazi sunce",
+        "Illustration: two hands wrapped around a warm mug, with the finger joints marked in pink and the sun rising outside the window"),
+    "lupus": ("il-lupus-sunce",
+        "Ilustracija: žena sa šeširom stoji u hladu suncobrana dok jako sunce sija, a pored nje leti leptir",
+        "Illustration: a woman in a sun hat stands in the shade of a parasol under a bright sun, with a butterfly beside her"),
+    "sistemska-skleroza": ("il-ss-krema",
+        "Ilustracija: jedna ruka nanosi kremu na nadlanicu druge, a pored su tople rukavice i pahulje",
+        "Illustration: one hand applies cream to the back of the other, next to warm mittens and snowflakes"),
+    "aksijalni-spondiloartritis": ("il-spa-ledja",
+        "Ilustracija: osoba se isteže na prostirci sa rukama iznad glave, a kičma je označena isprekidanom zelenom linijom",
+        "Illustration: a person stretches on a mat with arms above the head, with the spine shown as a dashed green line"),
+    "psorijazni-artritis": ("il-psa-koza",
+        "Ilustracija: podlaktica sa roze promenama na koži i šaka sa otečenim prstom i tačkicama na noktu, a pored je krema",
+        "Illustration: a forearm with pink skin patches and a hand with a swollen finger and pitted nail, next to a jar of cream"),
+    "fibromijalgija": ("il-fm-umor",
+        "Ilustracija: žena se uveče odmara na kauču pod ćebetom, a roze tačke pokazuju bolna mesta po telu",
+        "Illustration: a woman rests on a sofa under a blanket in the evening, with pink spots showing painful places on the body"),
+    "osteoporoza": ("il-op-kost",
+        "Ilustracija: kost sa poroznom unutrašnjošću, a pored su čaša mleka, sunce i teg",
+        "Illustration: a bone with a porous interior, next to a glass of milk, the sun and a dumbbell"),
+    "osteoartroza": ("il-oa-koleno",
+        "Ilustracija: stariji čovek šeta, a uvećan prikaz kolena pokazuje istanjenu hrskavicu između kostiju",
+        "Illustration: an older man out for a walk, with a close-up of the knee showing thinned cartilage between the bones"),
+    "juvenilni-artritis": ("il-jia-dete",
+        "Ilustracija: dete šutira loptu dok roditelj stoji pored, a koleno deteta je označeno roze bojom",
+        "Illustration: a child kicks a ball while a parent stands nearby, with the child's knee marked in pink"),
+}
 
 
 def prica_bolesti(bolesti):
-    """Stranica Reumatske bolesti kao priča: jedna bolest po sekciji, fotografija, kratak opis i „Saznajte više →“."""
-    izvori = _izvori_slika_bolesti()
-    utm = "?utm_source=ors_rs&utm_medium=referral"
+    """Stranica Reumatske bolesti kao priča: jedna bolest po sekciji, ilustracija, kratak opis i „Saznajte više →“."""
+    _par("Ilustracija: ORS", "Illustration: ORS")
     out, n = [], 0
     for b in bolesti:
-        x = izvori.get(FOTO_PRICE_BOLESTI.get(b["slug"], ""))
         blok = {"id": b["slug"], "naslov": b["naziv"], "link": "bolest-%s.html" % b["slug"],
                 "tekst": '<p class="prica-lid">%s</p><p>%s</p>' % (b["ukratko"], b["uvod"])}
-        if x:
-            _par(x["alt_sr"], x["alt_en"])
-            ime = x["ime"]
-            blok.update(slika="/static/img/bolesti/%s.jpg" % ime, alt=x["alt_sr"], sirina=1200, visina=800,
-                        srcset="{{ROOT}}static/img/bolesti/%s-640.jpg 640w, {{ROOT}}static/img/bolesti/%s.jpg 1200w" % (ime, ime),
-                        izvor='Foto: <a href="%s%s" rel="noopener"><span data-notr>%s</span></a>, <a href="https://unsplash.com/%s" rel="noopener">Unsplash</a>'
-                        % (html.escape(x["autor_url"]), utm, html.escape(x["autor"]), utm))
+        il = ILUSTRACIJE_PRICE_BOLESTI.get(b["slug"])
+        if il:
+            ime, alt, alt_en = il
+            _par(alt, alt_en)
+            blok.update(slika="/static/img/prica/%s.svg" % ime, alt=alt, sirina=1200, visina=900, izvor="Ilustracija: ORS")
         out.append(blok_prica(blok, n % 2 == 1))
         n += 1
     return "\n".join(out)

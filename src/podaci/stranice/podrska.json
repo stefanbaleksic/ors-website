@@ -40,12 +40,11 @@
       "id": "psiholoski-kutak",
       "tekst": "<p>Hronična bolest utiče i na raspoloženje, odnose i posao. U Psihološkom kutku objavljujemo tekstove o suočavanju sa bolom, stresom i promenama, a članovi mogu da učestvuju u radionicama psihosocijalne podrške.</p>",
       "link": "podrska-psiholoski-kutak.html",
-      "slika": "/static/img/bolesti/fm-razgovor.jpg",
-      "srcset": "{{ROOT}}static/img/bolesti/fm-razgovor-640.jpg 640w, {{ROOT}}static/img/bolesti/fm-razgovor.jpg 1200w",
-      "alt": "Terapeutkinja sa beležnicom sluša ženu tokom savetovanja",
+      "slika": "/static/img/prica/il-podrska-razgovor.svg",
+      "alt": "Ilustracija: dve osobe sede u foteljama i mirno razgovaraju, jedna drži beležnicu",
       "sirina": 1200,
-      "visina": 800,
-      "izvor": "Foto: <a href=\"https://unsplash.com/@silverkblack?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Vitaly Gariev</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+      "visina": 900,
+      "izvor": "Ilustracija: ORS"
     },
     {
       "_block": "prica",
@@ -54,12 +53,11 @@
       "id": "vezbe",
       "tekst": "<p>Tai-Chi i joga na Institutu za reumatologiju i onlajn časovi zdravstvenog pilatesa, za članove sa overenom članskom kartom. Prijavljujete se kod helpera.</p>",
       "link": "podrska-vezbe.html",
-      "slika": "/static/img/bolesti/fm-joga.jpg",
-      "srcset": "{{ROOT}}static/img/bolesti/fm-joga-640.jpg 640w, {{ROOT}}static/img/bolesti/fm-joga.jpg 1200w",
-      "alt": "Grupa odraslih vežba tai či na trgu u parku",
+      "slika": "/static/img/prica/il-podrska-vezbe.svg",
+      "alt": "Ilustracija: tri osobe zajedno vežbaju tai-či u parku",
       "sirina": 1200,
-      "visina": 800,
-      "izvor": "Foto: <a href=\"https://unsplash.com/@shisong?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Cheng Shi Song</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+      "visina": 900,
+      "izvor": "Ilustracija: ORS"
     },
     {
       "_block": "prica",
@@ -68,12 +66,11 @@
       "id": "kurs-samopomoci",
       "tekst": "<p>Želite sebi da pomognete, a ne znate kako? Na radionicama kursa učite kako da upravljate bolom, umorom i svakodnevnim obavezama.</p>",
       "link": "podrska-kurs-samopomoci.html",
-      "slika": "/static/img/bolesti/ss-ruke.jpg",
-      "srcset": "{{ROOT}}static/img/bolesti/ss-ruke-640.jpg 640w, {{ROOT}}static/img/bolesti/ss-ruke.jpg 1200w",
-      "alt": "Dve šake obuhvataju toplu belu šolju na drvenom stolu",
+      "slika": "/static/img/prica/il-podrska-kurs.svg",
+      "alt": "Ilustracija: tri osobe sede za stolom ispred table sa šest polja, od kojih su četiri štiklirana",
       "sirina": 1200,
-      "visina": 800,
-      "izvor": "Foto: <a href=\"https://unsplash.com/@dtopkin1?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Dayne Topkin</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+      "visina": 900,
+      "izvor": "Ilustracija: ORS"
     },
     {
       "_block": "veze",
