@@ -3,7 +3,7 @@
  "segmenti": [
   {
    "sr": "⟦0⟧. sastanak posvećen personalizovanoj zdravstvenoj zaštiti održan je ⟦1⟧. ⟦2⟧. godine. Imali smo sjajan tim predavača i veoma konstruktivnu diskusiju.",
-   "en": "The ⟦0⟧ meeting dedicated to personalised healthcare was held on ⟦1⟧ ⟦2⟧. We had a great team of speakers and a very constructive discussion.",
+   "en": "The ⟦0⟧{ord} meeting dedicated to personalised healthcare was held on ⟦1⟧ ⟦2⟧. We had a great team of speakers and a very constructive discussion.",
    "proveren": false
   }
  ]

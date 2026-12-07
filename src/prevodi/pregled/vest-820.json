@@ -188,12 +188,12 @@
   },
   {
    "sr": "imejl adresu i broj telefona autora, za slučaj da EULAR treba da stupi u kontakt sa njim;",
-   "en": "the e-mail address and telephone number of the author, in case EULAR needs to contact them;",
+   "en": "the email address and telephone number of the author, in case EULAR needs to contact them;",
    "proveren": false
   },
   {
    "sr": "imejl adresu i broj telefona kontakt osobe nacionalne organizacije koja dostavlja rad;",
-   "en": "the e-mail address and telephone number of the contact person of the national organisation submitting the work;",
+   "en": "the email address and telephone number of the contact person of the national organisation submitting the work;",
    "proveren": false
   },
   {

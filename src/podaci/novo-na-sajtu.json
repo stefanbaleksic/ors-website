@@ -25,6 +25,14 @@
   },
   {
     "datum": "2026-12-05",
+    "naslov": "Izjava o pristupačnosti po evropskom modelu",
+    "opis": "Izjava sada prati model Evropske unije: koliko je sajt usklađen sa WCAG 2.2 AA, šta još nije pristupačno i zašto, kako je sajt proveren i kome se možete obratiti ako problem ne rešimo.",
+    "link": "pristupacnost.html",
+    "naslov_en": "Accessibility statement following the European model",
+    "opis_en": "The statement now follows the European Union model: how far the website complies with WCAG 2.2 AA, what is not yet accessible and why, how the website was checked and whom you can contact if we do not solve a problem."
+  },
+  {
+    "datum": "2026-12-05",
     "naslov": "Ceo izveštaj sa konferencije AGORA 2026",
     "opis": "Vest o prvom mestu ORS virtuelnog asistenta na konferenciji AGORA 2026 u Sofiji sada donosi ceo izveštaj Ljiljane Stupar: radionice o veštačkoj inteligenciji, vakcinaciji, poverenju u lečenje, ishrani, mentalnom zdravlju i remisiji, sa fotografijama i pobedničkim posterom.",
     "link": "vest-832.html",
@@ -45,7 +53,7 @@
     "opis": "Stranice Reumatske bolesti, Podrška, Članstvo i Podržite ORS sada su niz kratkih sekcija sa fotografijom, a dugme „Saznajte više“ vodi na stranicu sa detaljima. Nove su stranice o helperima, grupama po bolestima, psihološkom kutku, vežbama, kursu samopomoći i pogodnostima za članove.",
     "link": "podrska.html",
     "naslov_en": "Diseases, support, membership and donations as a story",
-    "opis_en": "The Rheumatic diseases, Support, Membership and Support ORS pages are now a series of short sections with a photo, and the “Learn more” button leads to a page with the details. There are new pages about helpers, disease groups, the psychology corner, exercise, the self-help course and member benefits."
+    "opis_en": "The Rheumatic diseases, Support, Membership and Support ORS pages are now a series of short sections with a photo, and the “Learn more” button leads to a page with the details. There are new pages about helpers, disease groups, the psychology corner, exercise, the self-management course and member benefits."
   },
   {
     "datum": "2026-12-05",

@@ -109,6 +109,9 @@ python3 build.py
 ```
 Ključ se ne upisuje u fajlove. Prevod se može ručno ispraviti direktno u `en.json`.
 
+Brojevi u oznakama ⟦n⟧ na engleskom dobijaju engleski zapis sami (1.500 → 1,500, 2,5 → 2.5). Za redni broj („14. put“) u prevodu se piše `⟦n⟧{ord}`, što daje „14th“. Pazite na jedninu i množinu uz broj („2 weeks“, „1 hour“), jer oznaka ne zna koji je broj.
+Engleski pojmovi (pregled 5. 12. 2026): Association of People with Rheumatic Diseases of Serbia, Republic Health Insurance Fund (RFZO), Serbian Association of Rheumatologists (UReS), Edgar Stene Prize, self-management course, GP (izabrani lekar), conventional synthetic medicines (hemijski lekovi), britanski pravopis (colour, centre, programme).
+
 ## Za proveru pre objave
 
 - Helper u Jodnoj banji: stari sajt navodi dva imena za isti broj (Julijana Belić i Ljiljana Stupar). Zato je na novom sajtu samo broj.

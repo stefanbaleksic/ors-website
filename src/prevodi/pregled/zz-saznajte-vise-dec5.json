@@ -103,12 +103,12 @@
   },
   {
    "sr": "Saznajte više<span class=\"⟦0⟧\">: Vežbe za članove</span> <span aria-hidden=\"⟦1⟧\">→</span>",
-   "en": "Learn more<span class=\"⟦0⟧\">: Exercise for members</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Exercises for members</span> <span aria-hidden=\"⟦1⟧\">→</span>",
    "proveren": false
   },
   {
    "sr": "Saznajte više<span class=\"⟦0⟧\">: Kurs samopomoći</span> <span aria-hidden=\"⟦1⟧\">→</span>",
-   "en": "Learn more<span class=\"⟦0⟧\">: Self-help course</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Self-management course</span> <span aria-hidden=\"⟦1⟧\">→</span>",
    "proveren": false
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "sr": "<span class=\"⟦0⟧\">Vežbe za članove</span><span class=\"⟦1⟧\">Tai-Chi, joga i onlajn pilates.</span>",
-   "en": "<span class=\"⟦0⟧\">Exercise for members</span><span class=\"⟦1⟧\">Tai chi, yoga and online Pilates.</span>",
+   "en": "<span class=\"⟦0⟧\">Exercises for members</span><span class=\"⟦1⟧\">Tai chi, yoga and online Pilates.</span>",
    "proveren": false
   },
   {
@@ -168,7 +168,7 @@
   },
   {
    "sr": "<span class=\"⟦0⟧\">Kurs samopomoći</span><span class=\"⟦1⟧\">Šest nedelja radionica o bolu, umoru i obavezama.</span>",
-   "en": "<span class=\"⟦0⟧\">Self-help course</span><span class=\"⟦1⟧\">Six weeks of workshops on pain, fatigue and daily tasks.</span>",
+   "en": "<span class=\"⟦0⟧\">Self-management course</span><span class=\"⟦1⟧\">Six weeks of workshops on pain, fatigue and daily tasks.</span>",
    "proveren": false
   },
   {
@@ -398,7 +398,7 @@
   },
   {
    "sr": "Šestonedeljni kurs samopomoći ORS-a: program po nedeljama i prijava.",
-   "en": "The six-week ORS self-help course: week-by-week programme and registration.",
+   "en": "The six-week ORS self-management course: week-by-week programme and registration.",
    "proveren": false
   },
   {
@@ -418,7 +418,7 @@
   },
   {
    "sr": "Članovi mogu da učestvuju u radionicama psihosocijalne podrške i na <a href=\"⟦0⟧\">kursu samopomoći</a>. Prijavljujete se kod helpera.",
-   "en": "Members can take part in psychosocial support workshops and in the <a href=\"⟦0⟧\">self-help course</a>. You sign up with a helper.",
+   "en": "Members can take part in psychosocial support workshops and in the <a href=\"⟦0⟧\">self-management course</a>. You sign up with a helper.",
    "proveren": false
   },
   {
