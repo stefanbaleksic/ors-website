@@ -23,7 +23,7 @@ const STRANICE = [
 const EKRANI = { racunar: { width: 1280, height: 900 }, telefon: { width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 1 } };
 const TEME = { svetla: 'light', tamna: 'dark' };
 const PRAG = 0.001;            // promenjeno ako se razlikuje više od 0,1% piksela (ili 200 piksela na maloj stranici)
-const MAKS_VISINA = 12000;     // veoma duge stranice se seku (oba snimka isto); clip uz fullPage: true, inače Playwright snimi samo prvi ekran
+const MAKS_VISINA = 12000;     // veoma duge stranice se seku (oba snimka isto)
 
 // Sve što se pomera ili zavisi od vremena se gasi: animacije, prelazi, treptući kursor, glatki skrol.
 const MIRNO_CSS = `*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important;scroll-behavior:auto!important}
@@ -56,6 +56,7 @@ async function snimi(browser, adresa, stranica, ekran, tema) {
     });
     await pg.waitForTimeout(300);
     const visina = await pg.evaluate(() => document.documentElement.scrollHeight);
+    // fullPage uvek: clip bez fullPage seče samo vidljivi ekran (stranica duža od MAKS_VISINA bi dala 844 px)
     const opcije = { fullPage: true, clip: visina > MAKS_VISINA ? { x: 0, y: 0, width: ekran.width, height: MAKS_VISINA } : undefined, animations: 'disabled', caret: 'hide' };
     // snima dok dva uzastopna snimka ne budu ista (slika koja se tek iscrtava ne sme da uđe u poređenje)
     let pre = await pg.screenshot(opcije);

@@ -92,7 +92,7 @@ html[data-tema="tamna"] .podnozje .dno .prikaz-dugme:hover, html[data-tema="tamn
 
 .podnozje .jezik .samo-mob{ display: none; }
 
-.podnozje .prijava-problema{ display: inline-flex; align-items: center; min-height: 40px; padding: 4px 4px; font-size: .9rem; font-weight: 600; }
+.podnozje .prijava-problema{ display: inline-flex; align-items: center; min-height: 40px; padding: 4px 0; font-size: .9rem; font-weight: 600; }
 
 .podnozje{ background: var(--bg-color-emphasis); color: var(--fg-color-on-emphasis); }
 
