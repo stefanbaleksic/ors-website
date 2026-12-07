@@ -1,0 +1,107 @@
+{
+  "naslov": "Brošure o ishrani i vežbama",
+  "meni": "bolesti",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "opis": "Besplatne brošure ORS-a o ishrani, vežbanju, vitaminu D i kalcijumu.",
+  "uvod": "Priručnik ORS-a o ishrani, brošure o ishrani i artritisu, vežbe, vitamin D i kalcijum u hrani.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Brošure",
+      "nivo": "2",
+      "id": "brosure"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Priručnik ORS: ishrana</a> · <a href=\"vodic-ishrana.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Priru%C4%8Dnik%20ORS%20-%20ishrana.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Ishrana i artritis</a> · <a href=\"vodic-ishrana-artritis.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Jagoda%20Jorga%20-%20Ishrana%20i%20artritis.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Artritis traži vežbanje (letak)</a> · <a href=\"vezbe-za-zglobove.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Letak_Artritis_trazi_vezbanje.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Reumatoidni artritis i vežbe</a> · <a href=\"vodic-ra-vezbe.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/Reumatoidni-artritis-i-vezbe-1.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Vitamin D i osteoporoza</a> · <a href=\"vodic-vitamin-d.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Vitamin-D-Brosura-za-pacijente-mart-2014.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Kalcijum u hrani</a> · <a href=\"vodic-kalcijum.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Kalcijum.pdf",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "veze",
+      "naslov": "Ostali materijali",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Bolesti",
+          "opis": "Vodiči o lupusu, artritisu, osteoporozi i drugim bolestima.",
+          "link": "materijali-bolesti.html"
+        },
+        {
+          "naslov": "Lečenje i lekovi",
+          "opis": "Metotreksat, biološki lekovi, biosimilari i drugo.",
+          "link": "materijali-lekovi.html"
+        },
+        {
+          "naslov": "Rad i zapošljavanje",
+          "opis": "Priručnici za posao i radnu sposobnost.",
+          "link": "materijali-posao.html"
+        },
+        {
+          "naslov": "Za štampu",
+          "opis": "Priprema za pregled, dnevnik simptoma i listići.",
+          "link": "materijali-za-stampu.html"
+        },
+        {
+          "naslov": "Zagovaranje",
+          "opis": "Beogradska i Briselska deklaracija.",
+          "link": "materijali-zagovaranje.html"
+        },
+        {
+          "naslov": "Svi dokumenti",
+          "opis": "Kompletna biblioteka sa starog sajta.",
+          "link": "materijali-svi-dokumenti.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Treba vam štampana brošura?",
+      "dugme_boja": "rezeda",
+      "dugme_link": "kontakt.html",
+      "dugme_tekst": "Kontakti",
+      "tekst": "<p>Štampane brošure možete dobiti kod helpera na Institutu za reumatologiju i u podružnicama.</p>"
+    }
+  ]
+}

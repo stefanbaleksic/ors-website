@@ -1,0 +1,160 @@
+{
+  "naslov": "Partneri i donatori",
+  "meni": "o-nama",
+  "mrvice": [
+    {
+      "tekst": "O nama",
+      "link": "o-nama.html"
+    }
+  ],
+  "opis": "Partneri i donatori ORS-a: zdravstvene ustanove, stručna udruženja, evropske mreže pacijenata i kompanije koje podržavaju rad udruženja.",
+  "uvod": "Sarađujemo sa zdravstvenim ustanovama, stručnim udruženjima i evropskim mrežama pacijenata.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Partneri",
+      "nivo": "2",
+      "id": "partneri"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Sarađujemo sa Institutom za reumatologiju u Beogradu, Specijalnom bolnicom za reumatske bolesti u Novom Sadu, <a href=\"https://www.ures.org.rs/\">Udruženjem reumatologa Srbije (UReS)</a> i evropskim mrežama pacijenata. Pogledajte <a href=\"projekti.html#medjunarodna-saradnja\">međunarodnu saradnju</a>.</p>"
+    },
+    {
+      "_block": "partneri",
+      "stavke": [
+        {
+          "naziv": "Udruženje reumatologa Srbije (UReS)",
+          "opis": "stručni partner, zajednički godišnji kongres",
+          "slika": "/static/ors-slike/partneri/ures.webp",
+          "alt": "Logo Udruženja reumatologa Srbije",
+          "sirina": 800,
+          "visina": 450,
+          "link": "https://www.ures.org.rs/",
+          "logo": true,
+          "izvor": "Logo: <a href=\"https://www.ures.org.rs/\">ures.org.rs</a>"
+        },
+        {
+          "naziv": "Institut za reumatologiju, Beograd",
+          "opis": "helper ORS-a radi u Institutu, Resavska 69",
+          "slika": "/static/ors-slike/partneri/institut-za-reumatologiju.webp",
+          "alt": "Zgrada Instituta za reumatologiju u Resavskoj ulici",
+          "sirina": 800,
+          "visina": 450,
+          "link": "https://www.reumatologija.org.rs/",
+          "izvor": "Foto: <a href=\"https://www.reumatologija.org.rs/\">reumatologija.org.rs</a>"
+        },
+        {
+          "naziv": "Specijalna bolnica za reumatske bolesti Novi Sad",
+          "opis": "kancelarija podružnice u Jodnoj banji",
+          "slika": "/static/ors-slike/partneri/specijalna-bolnica-novi-sad.webp",
+          "alt": "Zgrada Specijalne bolnice za reumatske bolesti u Jodnoj banji, Novi Sad",
+          "sirina": 800,
+          "visina": 450,
+          "link": "http://www.sbnovisad.co.rs/",
+          "izvor": "Foto: <span data-notr>Tekiii</span>, <a href=\"https://commons.wikimedia.org/wiki/File:Jodna_banja_Novi_Sad_01.jpg\">CC BY-SA 4.0</a>"
+        },
+        {
+          "naziv": "Klinika za reumatologiju VMA",
+          "opis": "saradnja sa podružnicom VMA",
+          "slika": "/static/ors-slike/partneri/vma.webp",
+          "alt": "Zgrada Vojnomedicinske akademije u Beogradu",
+          "sirina": 800,
+          "visina": 450,
+          "link": "https://www.vma.mod.gov.rs/",
+          "izvor": "Foto: <a href=\"https://commons.wikimedia.org/wiki/File:Zgrada_VMA_(1).jpg\">Wikimedia Commons, CC BY-SA 3.0</a>"
+        },
+        {
+          "naziv": "Medicinska škola Beograd",
+          "opis": "saradnja na edukaciji",
+          "slika": "/static/ors-slike/partneri/medicinska-skola-beograd.webp",
+          "alt": "Zgrada Medicinske škole Beograd",
+          "sirina": 800,
+          "visina": 450,
+          "izvor": "Foto: arhiva ORS-a"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Donatori",
+      "nivo": "2",
+      "id": "donatori"
+    },
+    {
+      "_block": "donatori",
+      "stavke": [
+        {
+          "logo": "{{ROOT}}static/img/donatori/abbvie.svg",
+          "odnos": "922/173"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/hemofarm.svg",
+          "odnos": "605/129"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/medicalinea.svg",
+          "odnos": "306/233"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/astrazeneca.svg",
+          "odnos": "888/218"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/el-pharma.svg",
+          "odnos": "327/237"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/amicus.svg",
+          "odnos": "850/217"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/msd.svg",
+          "odnos": "613/229"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/janssen.svg",
+          "odnos": "539/231"
+        },
+        {
+          "logo": "{{ROOT}}static/img/donatori/novartis.svg",
+          "odnos": "1416/207"
+        }
+      ]
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Rad udruženja su podržali i: <span data-notr>AbbVie</span>, <span data-notr>Hemofarm</span>, <span data-notr>Medicalinea Pharm</span>, <span data-notr>AstraZeneca</span>, <span data-notr>EL Pharma</span>, <span data-notr>Amicus</span>, <span data-notr>MSD</span>, <span data-notr>Janssen</span>, <span data-notr>Novartis</span>. Hvala svima koji podržavaju ORS članarinom i donacijama. <a href=\"donacije.html\">Kako da podržite ORS</a></p>"
+    },
+    {
+      "_block": "veze",
+      "naslov": "Više o udruženju",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Misija, vizija i ciljevi",
+          "opis": "Zašto postojimo i čemu težimo.",
+          "link": "o-nama-misija.html"
+        },
+        {
+          "naslov": "Naš tim",
+          "opis": "Predsednica, upravni i nadzorni odbor.",
+          "link": "o-nama-tim.html"
+        },
+        {
+          "naslov": "Izveštaji i dokumenta",
+          "opis": "Statut, godišnji izveštaji i osnivači.",
+          "link": "o-nama-dokumenta.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Želite da sarađujete?",
+      "tekst": "<p>Pišite nam na <a href=\"mailto:udruzenje@ors.rs\">udruzenje@ors.rs</a>.</p>"
+    }
+  ]
+}

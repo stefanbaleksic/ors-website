@@ -332,6 +332,7 @@ components:
       - { name: alt, label: Opis slike, type: string }
       - { name: sirina, label: Širina slike (px), type: number }
       - { name: visina, label: Visina slike (px), type: number }
+      - { name: slika_cela, label: 'Prikaži celu sliku, bez sečenja (logo, grafika sa tekstom, portret)', type: boolean }
       - { name: srcset, type: string, hidden: true }
       - { name: izvor, label: 'Izvor fotografije (npr. Foto: …, Unsplash)', type: string }
       - { name: slika_kod, label: 'Umesto slike: HTML (napredno)', type: code, options: { format: html } }
@@ -588,6 +589,55 @@ content:
           label: "Brošure i materijali"
           type: file
           path: src/podaci/stranice/materijali.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-bolesti
+          label: 'Materijali › O bolestima'
+          type: file
+          path: src/podaci/stranice/materijali-bolesti.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-lekovi
+          label: 'Materijali › Lečenje i lekovi'
+          type: file
+          path: src/podaci/stranice/materijali-lekovi.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-ishrana-vezbe
+          label: 'Materijali › Ishrana i vežbe'
+          type: file
+          path: src/podaci/stranice/materijali-ishrana-vezbe.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-posao
+          label: 'Materijali › Rad i zapošljavanje'
+          type: file
+          path: src/podaci/stranice/materijali-posao.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-za-stampu
+          label: 'Materijali › Za štampu'
+          type: file
+          path: src/podaci/stranice/materijali-za-stampu.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-zagovaranje
+          label: 'Materijali › Zagovaranje'
+          type: file
+          path: src/podaci/stranice/materijali-zagovaranje.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-svi-dokumenti
+          label: 'Materijali › Svi dokumenti'
+          type: file
+          path: src/podaci/stranice/materijali-svi-dokumenti.json
           format: json
           operations: { create: false, delete: false }
           fields: *polja-stranice
@@ -1101,6 +1151,20 @@ content:
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice
+      - name: stranica-projekti-istrazivanja
+        label: 'Projekti › Istraživanja'
+        type: file
+        path: src/podaci/stranice/projekti-istrazivanja.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-projekti-medjunarodna-saradnja
+        label: 'Projekti › Međunarodna saradnja'
+        type: file
+        path: src/podaci/stranice/projekti-medjunarodna-saradnja.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
 
   - name: meni-o-nama
     label: O nama
@@ -1110,6 +1174,34 @@ content:
         label: O nama
         type: file
         path: src/podaci/stranice/o-nama.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-o-nama-misija
+        label: 'O nama › Misija'
+        type: file
+        path: src/podaci/stranice/o-nama-misija.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-o-nama-tim
+        label: 'O nama › Naš tim'
+        type: file
+        path: src/podaci/stranice/o-nama-tim.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-o-nama-dokumenta
+        label: 'O nama › Izveštaji i dokumenta'
+        type: file
+        path: src/podaci/stranice/o-nama-dokumenta.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-o-nama-partneri
+        label: 'O nama › Partneri i saradnja'
+        type: file
+        path: src/podaci/stranice/o-nama-partneri.json
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice
