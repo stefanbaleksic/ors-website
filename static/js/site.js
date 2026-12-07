@@ -2025,3 +2025,82 @@ var ORS_SACUVANO = 'sacuvano-ors';
     });
   }
 })();
+
+/* --- Priče članova: obrazac na price-clanova.html. Ide u CMS (Prijave sa sajta, vrsta „prica“) samo uz izričitu
+   saglasnost, zajedno sa tekstom saglasnosti kako ga je osoba videla (dokaz saglasnosti). Ključevi polja su uvek
+   na srpskom, nezavisno od jezika stranice. Bez CMS-a ili ako slanje ne uspe, priprema mejl udruženju. --- */
+(function () {
+  var f = document.querySelector('form[data-prica]');
+  if (!f) return;
+  var skr = document.querySelector('script[data-obrasci]');
+  var OBRASCI = skr ? skr.getAttribute('data-obrasci') : '';
+  var ucitano = Date.now();
+  var lang = document.documentElement.lang;
+  f.addEventListener('focusin', function () { orsTurnstile(f); });
+  function $(id) { return document.getElementById(id); }
+  function oznaci(polje, greska, los) {
+    if (polje) { if (los) polje.setAttribute('aria-invalid', 'true'); else polje.removeAttribute('aria-invalid'); }
+    $(greska).hidden = !los;
+  }
+  var POLJA = [['pc-ime', 'Ime i prezime'], ['pc-mejl', 'E-pošta'], ['pc-tel', 'Telefon'], ['pc-naslov', 'Naslov priče'],
+    ['pc-tekst', 'Priča'], ['pc-bolest', 'Bolest'], ['pc-grad', 'Grad'], ['pc-potpis', 'Potpis uz priču']];
+  var POTPIS = ['Imenom i prezimenom', 'Samo imenom', 'Inicijalima', 'Bez imena'];
+  var st = f.querySelector('.obrazac-status');
+  function poruka(kljuc) {
+    var izvor = f.querySelector('[data-prica-poruka="' + kljuc + '"]');
+    st.innerHTML = izvor ? izvor.innerHTML : ''; st.hidden = false; st.focus();
+  }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var tekst = $('pc-tekst'), ime = $('pc-ime'), mejl = $('pc-mejl'), tel = $('pc-tel'), sag = $('pc-saglasnost');
+    var greske = [];
+    oznaci(tekst, 'pc-g-tekst', !tekst.value.trim()); if (!tekst.value.trim()) greske.push(tekst);
+    oznaci(ime, 'pc-g-ime', !ime.value.trim()); if (!ime.value.trim()) greske.push(ime);
+    var losMejl = mejl.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mejl.value.trim());
+    oznaci(mejl, 'pc-g-mejl', losMejl); if (losMejl) greske.push(mejl);
+    var bezKontakta = !tel.value.trim() && !mejl.value.trim();
+    oznaci(tel, 'pc-g-kontakt', bezKontakta); if (bezKontakta) { mejl.setAttribute('aria-invalid', 'true'); greske.push(mejl); }
+    oznaci(sag, 'pc-g-saglasnost', !sag.checked); if (!sag.checked) greske.push(sag);
+    var saz = $('pc-greske');
+    if (greske.length) {
+      var ul = saz.querySelector('ul'); ul.innerHTML = '';
+      f.querySelectorAll('.greska:not([hidden])').forEach(function (g) {
+        var polje = f.querySelector('[aria-describedby~="' + g.id + '"]');
+        var li = document.createElement('li'), a = document.createElement('a');
+        a.href = '#' + (polje ? polje.id : ''); a.textContent = g.textContent;
+        a.addEventListener('click', function (ev) { ev.preventDefault(); if (polje) polje.focus(); });
+        li.appendChild(a); ul.appendChild(li);
+      });
+      saz.hidden = false; saz.focus(); return;
+    }
+    saz.hidden = true;
+    var podaci = [];
+    POLJA.forEach(function (p) {
+      var el = $(p[0]); if (!el) return;
+      var v = p[0] === 'pc-potpis' ? (POTPIS[el.selectedIndex] || el.value) : el.value.trim();
+      if (v) podaci.push([p[1], v]);
+    });
+    var tekstSaglasnosti = sag.parentNode.querySelector('label').textContent.replace(/\*/g, '').replace(/\s+/g, ' ').trim();
+    podaci.push(['Saglasnost za objavu', 'Da'], ['Tekst saglasnosti', tekstSaglasnosti],
+      ['Bilten i društvene mreže', $('pc-deljenje').checked ? 'Da' : 'Ne'], ['Jezik stranice', lang]);
+    var posaljiMejlom = function () {
+      var t = podaci.map(function (p) { return p[0] + ': ' + p[1]; }).join('\n\n');
+      location.href = 'mailto:udruzenje@ors.rs?subject=' + encodeURIComponent('Priča za sajt') + '&body=' + encodeURIComponent(t);
+      poruka('mejl');
+    };
+    if (!OBRASCI || !window.fetch) { posaljiMejlom(); return; }
+    var telo = new URLSearchParams();
+    telo.append('_vrsta', 'prica'); telo.append('_pocetak', String(ucitano)); telo.append('_web', $('pc-web').value);
+    telo.append('_stranica', location.pathname);
+    podaci.forEach(function (p) { telo.append(p[0], p[1]); });
+    var z = orsTurnstileZeton(f); if (z) telo.append('_turnstile', z);
+    var b = f.querySelector('button[type="submit"]'); b.disabled = true;
+    fetch(OBRASCI, { method: 'POST', body: telo }).then(function (o) { return o.ok ? o.json() : { ok: false }; }).then(function (o) {
+      if (!o.ok) throw new Error();
+      var gotovo = document.createElement('div');
+      gotovo.className = 'obrazac-status'; gotovo.setAttribute('role', 'status'); gotovo.tabIndex = -1;
+      gotovo.innerHTML = f.querySelector('[data-prica-poruka="poslato"]').innerHTML;
+      f.replaceWith(gotovo); gotovo.focus();
+    }).catch(function () { b.disabled = false; orsTurnstileIznova(f); posaljiMejlom(); });
+  });
+})();

@@ -40,3 +40,6 @@
 .prica-izbor{ margin: 0 0 var(--space-16); }
 .prica-izbor-naslov{ margin: 0 0 var(--space-3); font-size: var(--font-size-title-small); }
 .prica-tekst .prica-lid{ font-size: var(--font-size-title-medium); font-weight: var(--font-weight-semibold); line-height: 1.4; }
+
+/* Cela slika bez sečenja na 4:3 (logo, grafika sa tekstom, portret): zadržava svoj odnos i ne rasteže se preko 26rem visine */
+.prica-slika-cela > img{ aspect-ratio: auto; object-fit: contain; max-height: 26rem; width: auto; max-width: 100%; margin: 0 auto; }
