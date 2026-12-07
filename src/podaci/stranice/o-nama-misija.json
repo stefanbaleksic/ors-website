@@ -1,0 +1,57 @@
+{
+  "naslov": "Misija, vizija i ciljevi",
+  "meni": "o-nama",
+  "mrvice": [
+    {
+      "tekst": "O nama",
+      "link": "o-nama.html"
+    }
+  ],
+  "opis": "Vizija, misija i ciljevi Udruženja obolelih od reumatskih bolesti Srbije (ORS).",
+  "uvod": "Zalažemo se da ljudi sa reumatskim bolestima u Srbiji žive kvalitetno, uz pravovremenu dijagnozu, dostupno lečenje i podršku zajednice.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Vizija, misija i ciljevi",
+      "nivo": "2",
+      "id": "misija"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p><strong>Vizija:</strong> ljudi sa reumatskim bolestima u Srbiji žive kvalitetno, uz pravovremenu dijagnozu, dostupno lečenje i podršku zajednice.</p>\n<p><strong>Misija i ciljevi:</strong></p>\n<ul>\n      <li>pomažemo članovima i svima zainteresovanima u prevenciji, rehabilitaciji i povratku u svakodnevni život</li>\n      <li>edukujemo obolele, njihove porodice i javnost, kako bi ljudi sa reumatskim bolestima živeli kvalitetnije</li>\n      <li>zalažemo se za bolji položaj pacijenata i bolje sistemsko lečenje reumatskih bolesti u Srbiji</li>\n    </ul>"
+    },
+    {
+      "_block": "veze",
+      "naslov": "Više o udruženju",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Naš tim",
+          "opis": "Predsednica, upravni i nadzorni odbor.",
+          "link": "o-nama-tim.html"
+        },
+        {
+          "naslov": "Izveštaji i dokumenta",
+          "opis": "Statut, godišnji izveštaji i osnivači.",
+          "link": "o-nama-dokumenta.html"
+        },
+        {
+          "naslov": "Partneri i donatori",
+          "opis": "Ustanove, udruženja i kompanije koje nas podržavaju.",
+          "link": "o-nama-partneri.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "roze",
+      "naslov": "Postanite član",
+      "dugme_boja": "roze",
+      "dugme_link": "clanstvo.html",
+      "dugme_tekst": "Učlani se",
+      "tekst": "<p>Članarina od 1000 dinara godišnje je najjednostavniji način da podržite udruženje.</p>"
+    }
+  ]
+}

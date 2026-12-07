@@ -332,6 +332,7 @@ components:
       - { name: alt, label: Opis slike, type: string }
       - { name: sirina, label: Širina slike (px), type: number }
       - { name: visina, label: Visina slike (px), type: number }
+      - { name: slika_cela, label: 'Prikaži celu sliku, bez sečenja (logo, grafika sa tekstom, portret)', type: boolean }
       - { name: srcset, type: string, hidden: true }
       - { name: izvor, label: 'Izvor fotografije (npr. Foto: …, Unsplash)', type: string }
       - { name: slika_kod, label: 'Umesto slike: HTML (napredno)', type: code, options: { format: html } }
@@ -349,6 +350,7 @@ components:
           - { name: naslov, label: Naslov, type: string, required: true }
           - { name: opis, label: Kratak opis, type: string }
           - { name: link, label: Link, type: string, required: true }
+          - { name: rezeda, label: 'Rezeda (zelena) boja umesto roze', type: boolean }
 
   b-raspodela:
     label: 'Raspodela novca (odakle dolazi, na šta se troši)'
@@ -657,6 +659,55 @@ content:
           format: json
           operations: { create: false, delete: false }
           fields: *polja-stranice
+        - name: stranica-materijali-bolesti
+          label: 'Materijali › O bolestima'
+          type: file
+          path: src/podaci/stranice/materijali-bolesti.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-lekovi
+          label: 'Materijali › Lečenje i lekovi'
+          type: file
+          path: src/podaci/stranice/materijali-lekovi.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-ishrana-vezbe
+          label: 'Materijali › Ishrana i vežbe'
+          type: file
+          path: src/podaci/stranice/materijali-ishrana-vezbe.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-posao
+          label: 'Materijali › Rad i zapošljavanje'
+          type: file
+          path: src/podaci/stranice/materijali-posao.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-za-stampu
+          label: 'Materijali › Za štampu'
+          type: file
+          path: src/podaci/stranice/materijali-za-stampu.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-zagovaranje
+          label: 'Materijali › Zagovaranje'
+          type: file
+          path: src/podaci/stranice/materijali-zagovaranje.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-materijali-svi-dokumenti
+          label: 'Materijali › Svi dokumenti'
+          type: file
+          path: src/podaci/stranice/materijali-svi-dokumenti.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
         - name: stranica-bioloska-prva-godina
           label: "Prvih godinu dana sa biološkom terapijom"
           type: file
@@ -908,6 +959,9 @@ content:
           - name: id
             label: 'Oznaka za prijave (napredno; prazno = ime .ics fajla ili naslov). Ne menjajte posle prvih prijava.'
             type: string
+          - name: link
+            label: 'Stranica na koju vodi naslov (npr. svetski-dan-artritisa.html), ako postoji'
+            type: string
           - name: ics
             label: 'Dodaj u kalendar: vreme i mesto. Za nedeljne događaje obavezno (dani, od, do); za događaj sa tačnim datumom upišite od/do ako ima satnicu, inače traje ceo dan. Godišnji dani dobijaju kalendar sami.'
             type: object
@@ -933,6 +987,48 @@ content:
               - name: opis
                 label: Opis u kalendaru
                 type: string
+
+      # Svetski dan borbe protiv artritisa (12. oktobar): stranica i godine kampanje.
+      # Svake godine: na vrh liste „Godine“ dodajte novu godinu (slogan, opis, program, linkovi ka vestima).
+      # Posle 12. oktobra stranica sama najavljuje sledeću godinu, a prošla prelazi u „ranije godine“.
+      - name: svetski-dan-godine
+        label: 'Svetski dan artritisa › Godine (nova godina ide na vrh)'
+        type: file
+        path: src/podaci/svetski-dan-artritisa.json
+        format: json
+        fields:
+          - name: godine
+            label: Godine, najnovija prva
+            type: object
+            list: { collapsible: { collapsed: true } }
+            fields:
+              - { name: godina, label: 'Godina (npr. 2027)', type: number, required: true }
+              - { name: slogan, label: 'Slogan te godine, bez navodnika (npr. Ostvari svoje snove); prazno ako ga nema', type: string }
+              - { name: opis, label: 'Kratak opis (2–3 rečenice): šta radimo ili šta smo uradili', component: bogat-tekst }
+              - name: program
+                label: 'Program (vreme, mesto, naziv); prazno dok program nije poznat'
+                type: object
+                list: true
+                fields:
+                  - { name: kada, label: 'Kada (npr. 12. oktobar, 11 h)', type: string }
+                  - { name: gde, label: 'Gde (ustanova, adresa, grad)', type: string }
+                  - { name: naslov, label: Naziv, type: string, required: true }
+                  - { name: opis, label: 'Opis (ko govori, o čemu)', type: text }
+              - name: linkovi
+                label: 'Linkovi: vesti, pozivnica, izveštaj, PDF'
+                type: object
+                list: true
+                fields:
+                  - { name: naziv, label: 'Tekst linka (npr. Izveštaj sa obeležavanja)', type: string, required: true }
+                  - { name: vest, label: 'Broj vesti (npr. 827 za vest-827.html)', type: number }
+                  - { name: link, label: 'Ili adresa (PDF, drugi sajt), ako nije vest', type: string }
+      - name: stranica-svetski-dan
+        label: 'Svetski dan artritisa › Tekst stranice'
+        type: file
+        path: src/podaci/stranice/svetski-dan-artritisa.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
 
       # Autori vesti: spisak iz koga se bira pri pisanju vesti (prikazuje se ispod naslova: avatar, ime, uloga).
       - name: autori
@@ -1179,6 +1275,20 @@ content:
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice
+      - name: stranica-projekti-istrazivanja
+        label: 'Projekti › Istraživanja'
+        type: file
+        path: src/podaci/stranice/projekti-istrazivanja.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-projekti-medjunarodna-saradnja
+        label: 'Projekti › Međunarodna saradnja'
+        type: file
+        path: src/podaci/stranice/projekti-medjunarodna-saradnja.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
 
   - name: meni-o-nama
     label: O nama
@@ -1188,6 +1298,34 @@ content:
         label: O nama
         type: file
         path: src/podaci/stranice/o-nama.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-o-nama-misija
+        label: 'O nama › Misija'
+        type: file
+        path: src/podaci/stranice/o-nama-misija.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-o-nama-tim
+        label: 'O nama › Naš tim'
+        type: file
+        path: src/podaci/stranice/o-nama-tim.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-o-nama-dokumenta
+        label: 'O nama › Izveštaji i dokumenta'
+        type: file
+        path: src/podaci/stranice/o-nama-dokumenta.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
+      - name: stranica-o-nama-partneri
+        label: 'O nama › Partneri i saradnja'
+        type: file
+        path: src/podaci/stranice/o-nama-partneri.json
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice

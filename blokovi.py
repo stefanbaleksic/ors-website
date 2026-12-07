@@ -268,9 +268,9 @@ def prica(b, obrnuto=False):
     if b.get("link"):
         vise = ('<p class="prica-vise"><a class="dugme dugme-providno" href="%s">%s<span class="vidljivo-samo-citacu">: %s</span> <span aria-hidden="true">→</span></a></p>'
                 % (b["link"], b.get("link_tekst") or "Saznajte više", re.sub(r"<[^>]+>", "", b["naslov"])))
-    return ('<section class="%s"%s>\n  <div class="prica-slika">%s%s</div>\n  <div class="prica-tekst tekst">%s<h2%s>%s</h2>%s%s</div>\n</section>'
+    return ('<section class="%s"%s>\n  <div class="%s">%s%s</div>\n  <div class="prica-tekst tekst">%s<h2%s>%s</h2>%s%s</div>\n</section>'
             % (_klase("prica-red", "prica-red-obrnuto" if obrnuto else "", "prica-red-bez-slike" if not slika else ""),
-               _atr("aria-labelledby", sid), slika, izvor, korak, _atr("id", sid), b["naslov"], (b.get("tekst") or "").strip(), vise))
+               _atr("aria-labelledby", sid), _klase("prica-slika", "prica-slika-cela" if b.get("slika_cela") else ""), slika, izvor, korak, _atr("id", sid), b["naslov"], (b.get("tekst") or "").strip(), vise))
 
 
 def veze(b):
