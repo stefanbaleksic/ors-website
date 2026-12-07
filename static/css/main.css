@@ -73,6 +73,7 @@
 @import "components/scroll-reveal.css";
 @import "components/count-up.css";
 @import "components/smooth-scroll.css";
+@import "components/page-transition.css";
 @import "components/payment-slip.css";
 @import "components/allocation-list.css";
 @import "components/newsletter-form.css";
