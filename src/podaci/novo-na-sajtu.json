@@ -1,5 +1,13 @@
 [
   {
+    "datum": "2026-12-07",
+    "naslov": "Priče članova",
+    "opis": "Nova stranica na kojoj članovi udruženja pričaju o životu sa reumatskom bolešću. Svoju priču možete poslati preko obrasca, a objavljujemo je samo uz vašu saglasnost i potpisanu kako vi izaberete.",
+    "link": "price-clanova.html",
+    "naslov_en": "Members' stories",
+    "opis_en": "A new page where members of the association talk about living with a rheumatic disease. You can send your own story through the form; we publish it only with your consent and signed the way you choose."
+  },
+  {
     "datum": "2026-12-06",
     "naslov": "Galerija po godinama i dodavanje događaja u kalendar",
     "opis": "Galerija sada ima arhivu svih događaja po godinama, sa filterima po godini i vrsti (kongresi i konferencije, svetski dani, skupovi). Svaki događaj u kalendaru možete jednim klikom dodati u Google kalendar ili u Apple i Outlook kalendar, uz podsetnik.",
