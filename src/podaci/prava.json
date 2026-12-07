@@ -85,7 +85,7 @@
     {
      "vrsta": "li",
      "sr": "Klasične lekove, na primer metotreksat ili sulfasalazin, uvodi reumatolog, a dalje ih na recept propisuje izabrani lekar.",
-     "en": "Classic medicines such as methotrexate or sulfasalazine are started by a rheumatologist and then prescribed by your chosen doctor."
+     "en": "Classic medicines such as methotrexate or sulfasalazine are started by a rheumatologist and then prescribed by your GP."
     },
     {
      "vrsta": "li",
@@ -95,7 +95,7 @@
     {
      "vrsta": "li",
      "sr": "Za neke usluge i lekove plaća se participacija. Koje grupe osiguranika su oslobođene participacije, proverite na sajtu RFZO-a ili kod izabranog lekara.",
-     "en": "For some services and medicines there is a co-payment. Check on the RFZO website or with your chosen doctor which groups of insured people are exempt."
+     "en": "For some services and medicines there is a co-payment. Check on the RFZO website or with your GP which groups of insured people are exempt."
     },
     {
      "vrsta": "p",
@@ -114,7 +114,7 @@
     {
      "vrsta": "p",
      "sr": "Privremenu sprečenost za rad (bolovanje) utvrđuje izabrani lekar. Kada bolovanje traje duže od roka propisanog Zakonom o zdravstvenom osiguranju, o produženju odlučuje lekarska komisija RFZO-a. Rok se poslednjih godina menjao, a za neke bolesti i stanja važi duži rok, pa ga proverite kod lekara ili u filijali RFZO-a.",
-     "en": "Temporary inability to work (sick leave) is decided by your chosen doctor. When sick leave lasts longer than the period set by the Law on Health Insurance, an RFZO medical committee decides on an extension. The period has changed in recent years and a longer period applies to some diseases and conditions, so check it with your doctor or at an RFZO branch."
+     "en": "Temporary inability to work (sick leave) is decided by your GP. When sick leave lasts longer than the period set by the Law on Health Insurance, an RFZO medical committee decides on an extension. The period has changed in recent years and a longer period applies to some diseases and conditions, so check it with your doctor or at an RFZO branch."
     },
     {
      "vrsta": "p",
@@ -281,7 +281,7 @@
     {
      "vrsta": "ol",
      "sr": "Zahtev se podnosi filijali <a href=\"https://www.pio.rs/\" rel=\"noopener\">PIO fonda</a>. Kod gubitka radne sposobnosti postupak često pokreće izabrani lekar, pa pitajte njega kako se kod vas podnosi.",
-     "en": "The application goes to your branch of the <a href=\"https://www.pio.rs/\" rel=\"noopener\">PIO Fund</a>. For loss of work capacity the process is often started by your chosen doctor, so ask how it works in your case."
+     "en": "The application goes to your branch of the <a href=\"https://www.pio.rs/\" rel=\"noopener\">PIO Fund</a>. For loss of work capacity the process is often started by your GP, so ask how it works in your case."
     },
     {
      "vrsta": "ol",
@@ -311,7 +311,7 @@
     {
      "vrsta": "ol",
      "sr": "Ako vam je zbog bolesti potrebna tuđa pomoć u svakodnevnim poslovima, pitajte izabranog lekara za mišljenje i dokumentaciju.",
-     "en": "If your illness means you need help from another person with everyday tasks, ask your chosen doctor for an opinion and records."
+     "en": "If your illness means you need help from another person with everyday tasks, ask your GP for an opinion and records."
     },
     {
      "vrsta": "ol",

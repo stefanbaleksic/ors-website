@@ -68,7 +68,7 @@
   },
   {
    "sr": "Veća slova, font za disleksiju, tamni režim, visok kontrast, filteri boja za daltonizam i lenjir za čitanje.",
-   "en": "Larger text, a dyslexia font, dark mode, high contrast, colour filters for colour blindness and a reading ruler.",
+   "en": "Larger text, a dyslexia font, dark mode, high contrast, colour filters for colour blindness and a reading guide.",
    "proveren": false
   },
   {
@@ -198,7 +198,7 @@
   },
   {
    "sr": "lenjir za čitanje: svetla traka ističe red koji čitate",
-   "en": "reading ruler: a light band highlights the line you are reading",
+   "en": "reading guide: a light band highlights the line you are reading",
    "proveren": false
   },
   {
@@ -243,7 +243,7 @@
   },
   {
    "sr": "Možete. U meniju Više › Prikaz i pristupačnost birate veličinu slova, font za disleksiju, tamni režim, visok kontrast, filtere boja za daltonizam i lenjir za čitanje. Aplikacija radi i sa čitačem ekrana VoiceOver.",
-   "en": "Yes. In the More › Display and accessibility menu you choose the text size, a dyslexia font, dark mode, high contrast, colour filters for colour blindness and a reading ruler. The app also works with the VoiceOver screen reader.",
+   "en": "Yes. In the More › Display and accessibility menu you choose the text size, a dyslexia font, dark mode, high contrast, colour filters for colour blindness and a reading guide. The app also works with the VoiceOver screen reader.",
    "proveren": false
   },
   {
