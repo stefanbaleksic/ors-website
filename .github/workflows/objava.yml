@@ -45,11 +45,13 @@ jobs:
       - name: Python biblioteke
         run: pip install "pillow>=11.3" "numpy>=2"
 
-      # AVIF kopije fotografija (build.py, uz_avif) se čuvaju između objava; prvi put se prave ~5 minuta.
+      # AVIF kopije i umanjene širine fotografija (build.py, uz_avif, odgovorne_svuda) se čuvaju između objava; prvi put se prave ~5 minuta.
       - name: AVIF keš
         uses: actions/cache@v4
         with:
-          path: avif-kes
+          path: |
+            avif-kes
+            static/img/_sirine
           key: avif-${{ github.run_id }}
           restore-keys: avif-
 
