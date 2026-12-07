@@ -2172,12 +2172,121 @@ ILUSTRACIJE_BOLESTI = {
 }
 
 
+# Reumatoidni artritis i lupus (alati/ilustracije-ra-lupus.py)
+ILUSTRACIJE_BOLESTI.update({
+    "ra-tok": {"vrsta": "paneli", "paneli": [
+        ("ra-faza-0", 200, 320, "Zdravo koleno spreda: glatka hrskavica na krajevima kostiju i tanka sinovijalna opna", "A healthy knee from the front: smooth cartilage on the ends of the bones and a thin synovial membrane",
+         "Zdrav zglob", "Healthy joint",
+         "Glatka hrskavica, tanka sinovijalna opna i bez zapaljenja.", "Smooth cartilage, a thin synovial membrane and no inflammation."),
+        ("ra-faza-1", 200, 320, "Koleno sa upaljenom sinovijalnom opnom označenom roze bojom; hrskavica je još cela", "A knee with an inflamed synovial membrane shown in pink; the cartilage is still whole",
+         "1. Rana faza", "1. Early stage",
+         "Bol, otok i ukočenost. Sinovijalna opna je upaljena, ali zglob još nema trajnih promena.", "Pain, swelling and stiffness. The synovial membrane is inflamed, but the joint has no permanent changes yet."),
+        ("ra-faza-2", 200, 320, "Koleno sa zadebljanom upaljenom opnom i prvim oštećenjima hrskavice i kosti", "A knee with a thickened, inflamed membrane and the first damage to cartilage and bone",
+         "2. Aktivna bolest", "2. Active disease",
+         "Zapaljenje traje, opna se zadebljava i počinje da razgrađuje hrskavicu i kost.", "The inflammation continues, the membrane thickens and starts to break down cartilage and bone."),
+        ("ra-faza-3", 200, 320, "Koleno bez hrskavice, sa suženim zglobnim prostorom, vezivnim tkivom i oštećenjima kosti", "A knee without cartilage, with a narrowed joint space, fibrous tissue and bone damage",
+         "3. Oštećenje zgloba", "3. Joint damage",
+         "Hrskavica je razgrađena, zglobni prostor se sužava, stvara se vezivno tkivo, a na kostima se vide oštećenja (erozije).", "The cartilage has broken down, the joint space narrows, fibrous tissue forms and the bones show damage (erosions)."),
+        ("ra-faza-4", 200, 320, "Koleno u kome su butna kost i golenjača srasle u jednu kost", "A knee in which the thigh bone and shin bone have fused into one bone",
+         "4. Srastanje", "4. Fusion",
+         "Posle dugotrajnog zapaljenja bez lečenja kosti mogu da srastu, pa zglob gubi pokretljivost.", "After long-lasting untreated inflammation the bones can fuse, so the joint loses its movement."),
+    ], "opis": ("Kako RA može da napreduje bez lečenja, prikazano na kolenu spreda. Uz rano i redovno lečenje većina obolelih ne dolazi do kasnih faza. Ilustracija: ORS.",
+                "How RA can progress without treatment, shown on a knee from the front. With early and regular treatment most people never reach the late stages. Illustration: ORS.")},
+    "ra-zglob": {"vrsta": "legenda", "slika": ("ra-poredjenje", 470, 320,
+        "Dva kolena spreda: levo zdrav zglob, desno zglob sa upaljenom, zadebljanom sinovijalnom opnom, oštećenom hrskavicom i imunskim ćelijama oko zgloba",
+        "Two knees from the front: a healthy joint on the left, and on the right a joint with an inflamed, thickened synovial membrane, damaged cartilage and immune cells around it"),
+        "stavke": [("Hrskavica: glatki sloj na krajevima kostiju", "Cartilage: the smooth layer on the ends of the bones"),
+                   ("Sinovijalna opna: tanak sloj koji oblaže zglob iznutra", "Synovial membrane: a thin layer lining the inside of the joint"),
+                   ("Zglobna tečnost", "Joint fluid"),
+                   ("Kod RA opna je upaljena i zadebljana i stvara višak tečnosti", "In RA the membrane is inflamed and thickened and makes too much fluid"),
+                   ("Hrskavica i kost se vremenom razgrađuju (erozije)", "Cartilage and bone break down over time (erosions)"),
+                   ("Imunski sistem greškom napada sopstveni zglob", "The immune system attacks the joint by mistake")],
+        "boje": ["rezeda", "rezeda", "rezeda", "roze", "roze", "roze"],
+        "opis": ("Levo zdrav zglob, desno zglob sa reumatoidnim artritisom. Ilustracija: ORS.",
+                 "A healthy joint on the left and a joint with rheumatoid arthritis on the right. Illustration: ORS.")},
+    "ra-artroza": {"vrsta": "paneli", "paneli": [
+        ("ra-artroza", 200, 320, "Koleno sa artrozom: stanjena hrskavica, sužen zglobni prostor i koštani izraštaji na ivicama", "A knee with osteoarthritis: thinned cartilage, a narrowed joint space and bony spurs at the edges",
+         "Artroza", "Osteoarthritis",
+         "Hrskavica se troši i stanjuje, a na ivicama kostiju rastu koštani izraštaji. Najčešće zahvata kolena i kukove.", "The cartilage wears and thins, and bony spurs grow at the edges of the bones. It most often affects the knees and hips."),
+        ("ra-faza-2", 200, 320, "Koleno sa reumatoidnim artritisom: upaljena, zadebljana opna i oštećenja hrskavice i kosti", "A knee with rheumatoid arthritis: an inflamed, thickened membrane and damage to cartilage and bone",
+         "Reumatoidni artritis", "Rheumatoid arthritis",
+         "Zapaljenska autoimuna bolest: upaljena sinovijalna opna razgrađuje hrskavicu i kost. Najčešće zahvata male zglobove šaka i stopala.", "An inflammatory autoimmune disease: the inflamed synovial membrane breaks down cartilage and bone. It most often affects the small joints of the hands and feet."),
+    ], "opis": ("Artroza i RA nisu ista bolest i leče se drugim lekovima. Ilustracija: ORS.",
+                "Osteoarthritis and RA are not the same disease and are treated with different medicines. Illustration: ORS.")},
+    "ra-simptomi": {"vrsta": "ikone", "stavke": [
+        ("ra-ik-otok", "Bol, otok i toplota u više zglobova", "Pain, swelling and warmth in several joints"),
+        ("ra-ik-jutro", "Jutarnja ukočenost duža od pola sata", "Morning stiffness lasting more than half an hour"),
+        ("ra-ik-stopalo", "Bol pri hodu, kao po kamenčićima", "Pain when walking, as if on pebbles"),
+        ("ra-ik-umor", "Umor i malaksalost", "Tiredness and weakness")],
+        "opis": ("Najčešći prvi znaci reumatoidnog artritisa. Ilustracija: ORS.", "The most common early signs of rheumatoid arthritis. Illustration: ORS.")},
+    "ra-dijagnoza": {"vrsta": "ikone", "stavke": [
+        ("ra-ik-krv", "Analize krvi: SE i CRP", "Blood tests: ESR and CRP"),
+        ("ra-ik-antitela", "Antitela: RF i anti-CCP", "Antibodies: RF and anti-CCP"),
+        ("ra-ik-ultrazvuk", "Ultrazvuk zglobova", "Joint ultrasound"),
+        ("ra-ik-rendgen", "Rendgen šaka i stopala", "X-ray of the hands and feet")],
+        "opis": ("Reumatolog postavlja dijagnozu na osnovu pregleda, tegoba i analiza. Ilustracija: ORS.",
+                 "A rheumatologist makes the diagnosis based on the examination, symptoms and test results. Illustration: ORS.")},
+    "ra-lecenje": {"vrsta": "ikone", "stavke": [
+        ("ra-ik-tablete", "Lekovi koji menjaju tok bolesti, kao metotreksat", "Disease-modifying medicines such as methotrexate"),
+        ("ra-ik-injekcija", "Biološki i ciljani lekovi", "Biologic and targeted medicines"),
+        ("ra-ik-vezbe", "Fizikalna terapija i vežbe", "Physiotherapy and exercise"),
+        ("ra-ik-pomagala", "Pomagala za zaštitu zglobova", "Aids that protect the joints")],
+        "opis": ("Lečenje vodi reumatolog, a cilj je remisija ili niska aktivnost bolesti. Ilustracija: ORS.",
+                 "Treatment is led by a rheumatologist, and the goal is remission or low disease activity. Illustration: ORS.")},
+    "lup-koza": {"vrsta": "paneli", "paneli": [
+        ("lup-akutni", 240, 240, "Lice bez crta sa crvenilom u obliku leptira preko obraza i nosa i suncem u uglu", "A featureless face with butterfly-shaped redness over the cheeks and nose and the sun in the corner",
+         "Akutni kožni lupus", "Acute cutaneous lupus",
+         "Crvenilo lica u obliku leptira preko obraza i nosa, često posle izlaganja suncu.", "Butterfly-shaped redness over the cheeks and nose, often after sun exposure."),
+        ("lup-subakutni", 240, 240, "Ramena i gornji deo leđa sa prstenastim crvenim promenama i suncem u uglu", "Shoulders and upper back with ring-shaped red patches and the sun in the corner",
+         "Subakutni kožni lupus", "Subacute cutaneous lupus",
+         "Prstenaste ili ljuspaste crvene promene na ramenima, leđima i rukama, na delovima izloženim suncu. Obično ne ostavljaju ožiljke.", "Ring-shaped or scaly red patches on the shoulders, back and arms, on skin exposed to the sun. They usually do not leave scars."),
+        ("lup-diskoidni", 240, 240, "Glava otpozadi sa okruglim mestom bez kose i okruglim promenama na vratu i uhu", "The back of a head with a round bald patch and round patches on the neck and ear",
+         "Diskoidni lupus", "Discoid lupus",
+         "Okrugle ljuspaste promene koje mogu da ostave ožiljke. Na koži glave na tom mestu kosa može trajno da opadne.", "Round, scaly patches that can leave scars. On the scalp the hair in that spot can be lost for good."),
+    ], "opis": ("Oblici kožnog lupusa. Mogu da se jave sami ili uz sistemski lupus. Ilustracija: ORS.",
+                "Forms of cutaneous lupus. They can occur on their own or together with systemic lupus. Illustration: ORS.")},
+    "lup-telo": {"vrsta": "legenda", "slika": ("lup-telo", 300, 440, "Silueta tela sa 8 označenih mesta na kojima se javljaju simptomi lupusa", "Body outline with 8 marked places where lupus symptoms appear"),
+        "stavke": [("Izražen umor i povremeno povišena temperatura", "Severe tiredness and an occasional raised temperature"),
+                   ("Bolovi i otok zglobova, najčešće šaka, ručja i kolena", "Joint pain and swelling, most often in the hands, wrists and knees"),
+                   ("Crvenilo lica u obliku leptira preko obraza i nosa", "Butterfly-shaped redness over the cheeks and nose"),
+                   ("Ranice u ustima i nosu, pojačano opadanje kose", "Sores in the mouth and nose, increased hair loss"),
+                   ("Bleđenje i plavljenje prstiju na hladnoći (Rejnoov fenomen)", "Fingers turning pale and blue in the cold (Raynaud's phenomenon)"),
+                   ("Bol u grudima pri dubokom udahu", "Chest pain when breathing in deeply"),
+                   ("Otoci nogu i penušav urin kao znak zahvatanja bubrega", "Swollen legs and foamy urine as a sign of kidney involvement"),
+                   ("Promene u krvnoj slici", "Changes in the blood count")],
+        "opis": ("Najčešći simptomi lupusa. Retko se javljaju svi odjednom, a kod svake osobe bolest izgleda drugačije. Ilustracija: ORS.",
+                 "The most common symptoms of lupus. They rarely all appear at once, and the disease looks different in each person. Illustration: ORS.")},
+    "lup-uzroci": {"vrsta": "ikone", "stavke": [
+        ("lup-ik-nasledje", "Nasleđe", "Heredity"),
+        ("lup-ik-hormoni", "Ženski hormoni", "Female hormones"),
+        ("lup-ik-uv", "Ultraljubičasto zračenje sunca", "Ultraviolet radiation from the sun"),
+        ("lup-ik-virus", "Virusne infekcije i stres", "Viral infections and stress"),
+        ("lup-ik-pusenje", "Pušenje", "Smoking")],
+        "opis": ("Šta doprinosi nastanku lupusa i pogoršanjima. Lupus nije zarazan. Ilustracija: ORS.",
+                 "What contributes to lupus and its flares. Lupus is not contagious. Illustration: ORS.")},
+    "lup-sunce": {"vrsta": "ikone", "stavke": [
+        ("lup-ik-krema", "Krema sa faktorom 50", "Sunscreen with SPF 50"),
+        ("lup-ik-sesir", "Šešir", "A hat"),
+        ("lup-ik-odeca", "Odeća dugih rukava", "Long-sleeved clothing"),
+        ("lup-ik-sat", "Izbegavanje sunca između 11 i 16 časova", "Avoiding the sun between 11 and 16 h")],
+        "opis": ("Zaštita od sunca tokom cele godine. Ilustracija: ORS.", "Sun protection all year round. Illustration: ORS.")},
+})
+
+
 def figura_ilustracije(ime):
     f = ILUSTRACIJE_BOLESTI.get(ime)
     if not f:
         return ""
     _par(*f["opis"])
     slika = lambda n, w, h, alt: '<img src="%s%s.svg" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">' % (IL, n, html.escape(alt), w, h)
+    if f["vrsta"] == "ikone":
+        stavke = ""
+        for n, sr, en_ in f["stavke"]:
+            img = '<img src="%s%s.svg" alt="" width="160" height="160" loading="lazy" decoding="async">' % (IL, n)
+            _par(sr, en_)
+            EN_PAROVI.append((img + "<span>%s</span>" % sr, img + "<span>%s</span>" % en_))
+            stavke += '<li>%s<span>%s</span></li>' % (img, sr)
+        return '<figure class="ilustracija il-ikone"><ul class="il-ikone-lista il-n%d">%s</ul><figcaption>%s</figcaption></figure>' % (len(f["stavke"]), stavke, f["opis"][0])
     if f["vrsta"] == "paneli":
         paneli = ""
         for n, w, h, alt, alt_en, nas, nas_en, op, op_en in f["paneli"]:

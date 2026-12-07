@@ -18,6 +18,7 @@ pregled: zivot | Život sa RA | Living with RA | Umor, posao, porodica i trudno�
 slika: ra-sake
 p: Reumatoidni artritis (RA) je hronična autoimuna bolest. Imunski sistem, koji inače štiti organizam od infekcija, greškom napada sopstvene zglobove i izaziva zapaljenje sinovijalne opne, tankog sloja koji oblaže zglob iznutra.
 = Rheumatoid arthritis (RA) is a chronic autoimmune disease. The immune system, which normally protects the body from infections, mistakenly attacks the joints and causes inflammation of the synovial membrane, the thin layer that lines the inside of a joint.
+ilustracija: ra-zglob
 p: Upaljena opna se zadebljava, stvara višak tečnosti i luči materije koje vremenom razgrađuju hrskavicu i kost. Bez lečenja to dovodi do deformacija zglobova i gubitka funkcije, najčešće na šakama i stopalima.
 = The inflamed membrane thickens, produces extra fluid and releases substances that gradually break down cartilage and bone. Without treatment this leads to joint deformities and loss of function, most often in the hands and feet.
 p: RA nije samo bolest zglobova. Zapaljenje može da zahvati i druge delove tela: pluća, oči, krvne sudove, kožu (reumatoidni čvorići) i srce. Zato se RA svrstava u sistemske bolesti.
@@ -26,6 +27,7 @@ p: Od RA boluje oko 0,5 do 1 odsto odraslih. Bolest se može javiti u bilo kom u
 = RA affects about 0.5 to 1 percent of adults. It can start at any age, most often between 30 and 60. Women are affected about 3 times more often than men.
 
 ## tok-bolesti | Kako bolest napreduje | How the disease progresses | dodatak
+ilustracija: ra-tok
 p: Tok reumatoidnog artritisa razlikuje se od osobe do osobe. Kod nekih bolest ima blag tok sa retkim pogoršanjima, dok je kod drugih aktivnija i zahteva jače lekove. Bez lečenja zapaljenje u prvim godinama najbrže oštećuje zglobove, zato je rano lečenje toliko važno.
 = The course of rheumatoid arthritis varies from person to person. In some it is mild with occasional flares, while in others it is more active and needs stronger medicines. Without treatment, inflammation damages the joints fastest in the first years, which is why early treatment matters so much.
 li: rana faza: bol, otok i ukočenost bez trajnih promena na zglobovima; lečenje tada daje najbolje rezultate
@@ -57,6 +59,7 @@ li: izloženost silicijumskoj prašini na radnom mestu
 slika: ra-jutro
 p: RA najčešće počinje postepeno, tokom nekoliko nedelja ili meseci. Ređe se javlja naglo, sa jakim bolovima i otokom više zglobova odjednom.
 = RA usually begins gradually, over several weeks or months. Less often it starts suddenly, with severe pain and swelling in several joints at once.
+ilustracija: ra-simptomi
 li: bol, otok i toplota u više zglobova, često u istim zglobovima na obe strane tela
 = pain, swelling and warmth in several joints, often the same joints on both sides of the body
 li: jutarnja ukočenost koja traje duže od pola sata, ponekad i satima
@@ -94,6 +97,7 @@ p: Ako primetite novi kašalj, kratak dah, crveno oko ili trnjenje, recite to re
 slika: ra-analize
 p: Ne postoji jedan test koji sam za sebe potvrđuje RA. Reumatolog dijagnozu postavlja na osnovu pregleda zglobova, tegoba koje opišete i rezultata analiza.
 = There is no single test that confirms RA on its own. A rheumatologist makes the diagnosis based on a joint examination, the symptoms you describe and test results.
+ilustracija: ra-dijagnoza
 li: analize krvi na zapaljenje: sedimentacija (SE) i C-reaktivni protein (CRP)
 = blood tests for inflammation: erythrocyte sedimentation rate (ESR) and C-reactive protein (CRP)
 li: antitela: reumatoidni faktor (RF) i anti-CCP antitela; anti-CCP je vrlo specifičan za RA, ali ni negativan nalaz ne isključuje bolest
@@ -125,6 +129,7 @@ p: Pre kontrole zapišite koji su zglobovi bili otečeni, koliko je trajala juta
 slika: ra-lekovi
 p: Cilj lečenja je remisija, odnosno stanje bez aktivne bolesti, ili bar niska aktivnost bolesti. Danas je to ostvarivo kod većine obolelih. Lečenje vodi reumatolog i obično uključuje više vrsta lekova i mera.
 = The goal of treatment is remission, meaning no active disease, or at least low disease activity. Today this is achievable for most people. Treatment is led by a rheumatologist and usually combines several kinds of medicines and measures.
+ilustracija: ra-lecenje
 li: lekovi koji menjaju tok bolesti (konvencionalni DMARD): metotreksat je osnovni lek, a koriste se i leflunomid, sulfasalazin i hidroksihlorohin
 = disease-modifying drugs (conventional DMARDs): methotrexate is the cornerstone, and leflunomide, sulfasalazine and hydroxychloroquine are also used
 li: biološki lekovi, kao što su blokatori TNF-a, tocilizumab, abatacept i rituksimab, kada osnovna terapija nije dovoljna
@@ -293,6 +298,7 @@ q: Da li je RA isto što i artroza?
 = Is RA the same as osteoarthritis?
 a: Nije. Artroza nastaje trošenjem hrskavice i najčešće zahvata kolena i kukove, dok je RA zapaljenska autoimuna bolest koja se leči drugim lekovima.
 = No. Osteoarthritis comes from wear of the cartilage and most often affects the knees and hips, while RA is an inflammatory autoimmune disease treated with different medicines.
+ilustracija: ra-artroza
 q: Da li smem da se vakcinišem?
 = Can I be vaccinated?
 a: Da, vakcine protiv gripa, pneumokoka i kovida se preporučuju. Žive vakcine se izbegavaju dok uzimate biološke lekove, pa se o svakoj vakcini dogovorite sa reumatologom.
@@ -329,6 +335,7 @@ p: Pored sistemskog lupusa postoje i oblici koji zahvataju samo kožu (kožni lu
 ## uzroci | Uzroci i faktori rizika | Causes and risk factors
 p: Uzrok lupusa nije poznat. Bolest nastaje kombinacijom nasledne sklonosti, hormona i okidača iz okoline. Lupus nije zarazan.
 = The cause of lupus is not known. It develops from a combination of inherited tendency, hormones and environmental triggers. Lupus is not contagious.
+ilustracija: lup-uzroci
 li: nasleđe: lupus je češći u porodicama u kojima već postoji neka autoimuna bolest
 = heredity: lupus is more common in families where an autoimmune disease already exists
 li: ženski hormoni, što objašnjava zašto bolest najčešće počinje u reproduktivnom dobu
@@ -344,6 +351,7 @@ li: pušenje, koje pogoršava kožne promene i smanjuje dejstvo hidroksihlorohin
 slika: lup-umor
 p: Simptomi se javljaju postepeno i mogu da se menjaju tokom vremena, zbog čega se dijagnoza često postavlja kasno.
 = Symptoms appear gradually and may change over time, which is why diagnosis is often delayed.
+ilustracija: lup-telo
 li: izražen umor koji ne prolazi odmorom i povremeno povišena temperatura
 = marked fatigue that does not improve with rest and intermittent fever
 li: bolovi i otok zglobova, najčešće šaka, ručja i kolena, obično bez trajnih oštećenja
@@ -364,6 +372,7 @@ p: Zahvatanje bubrega (lupusni nefritis) u početku često nema nikakve tegobe, 
 = Kidney involvement (lupus nephritis) often causes no symptoms at first, so regular urine tests are very important.
 
 ## organi | Kako lupus zahvata organe | How lupus affects the organs | dodatak
+ilustracija: lup-koza
 p: Lupus može da zahvati skoro svaki organ, ali retko sve odjednom. Kod većine obolelih bolest se ispoljava na koži, zglobovima i krvi, dok kod dela zahvata i bubrege, srce, pluća ili nervni sistem. Zato se lečenje uvek prilagođava osobi.
 = Lupus can affect almost any organ, but rarely all at once. In most people it shows up in the skin, joints and blood, while in some it also affects the kidneys, heart, lungs or nervous system. That is why treatment is always tailored to the person.
 li: koža: osip u obliku leptira, okrugle ljuspaste promene (diskoidni lupus) i osetljivost na sunce
@@ -451,6 +460,7 @@ p: Pre svakog novog leka, uključujući biljne preparate, posavetujte se sa reum
 
 ## zivot | Život sa bolešću | Living with the disease
 slika: lup-sunce
+ilustracija: lup-sunce
 li: zaštita od sunca tokom cele godine: krema sa faktorom 50, šešir i odeća dugih rukava, izbegavanje sunca između 11 i 16 časova
 = sun protection all year round: SPF 50 sunscreen, a hat and long sleeves, avoiding the sun between 11 and 16 hours
 li: dovoljno sna i planiranje dana tako da se smenjuju aktivnost i odmor
