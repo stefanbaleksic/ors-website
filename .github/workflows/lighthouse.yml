@@ -1,0 +1,90 @@
+# Lighthouse budžet pri svakom pull request-u: meri 10 glavnih stranica na (simuliranom) telefonu,
+# svaku 3 puta, i obara proveru ako sajt uspori. Granice su u lighthouserc.json; sajt ih danas prolazi
+# sa rezervom (ocena brzine 98–100), pa pad ispod njih znači da je izmena nešto usporila.
+# Sajt se služi kompresovan brotlijem (alati/server-brotli.js), kao na Cloudflare-u.
+name: Lighthouse budžet
+
+on:
+  pull_request:
+    paths-ignore:
+      - "**.md"
+  workflow_dispatch:
+
+concurrency:
+  group: lighthouse-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: write   # komentar sa rezultatom na PR-u
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Biblioteke
+        run: |
+          pip install "pillow>=11.3" "numpy>=2"
+          npm install -g --no-audit --no-fund @lhci/cli@0.15.1
+
+      - name: AVIF keš
+        uses: actions/cache@v4
+        with:
+          path: avif-kes
+          key: avif-${{ github.run_id }}
+          restore-keys: avif-
+
+      - name: Pravljenje sajta
+        run: python3 build.py > /dev/null
+
+      - name: Lighthouse
+        id: merenje
+        continue-on-error: true
+        run: lhci autorun
+
+      - name: Izveštaji
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-izvestaji
+          path: lighthouse-izvestaj/
+          retention-days: 14
+
+      - name: Izveštaj i komentar na PR-u
+        if: ${{ always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          {
+            echo "<!-- lighthouse-budzet -->"
+            node alati/lighthouse-sazetak.js lighthouse-izvestaj .lighthouseci/assertion-results.json
+            echo; echo "<sub>Ceo izveštaj za svaku stranicu (otvara se u pregledaču) je u prilogu **lighthouse-izvestaji**: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}</sub>"
+          } > komentar.md
+          cat komentar.md >> "$GITHUB_STEP_SUMMARY"
+          [ -z "$PR" ] && exit 0
+          ID=$(gh api "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments?per_page=100" --jq '[.[] | select(.body | startswith("<!-- lighthouse-budzet -->"))][0].id // empty')
+          if [ -n "$ID" ]; then
+            gh api -X PATCH "repos/${GITHUB_REPOSITORY}/issues/comments/${ID}" -F body=@komentar.md > /dev/null
+          else
+            gh api -X POST "repos/${GITHUB_REPOSITORY}/issues/${PR}/comments" -F body=@komentar.md > /dev/null
+          fi
+
+      - name: Rezultat
+        if: ${{ steps.merenje.outcome == 'failure' }}
+        run: |
+          echo "::error::Sajt je sporiji od dozvoljenog (Lighthouse budžet). Spisak prekoračenja je u komentaru na PR-u."
+          exit 1

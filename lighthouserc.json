@@ -1,0 +1,92 @@
+{
+  "ci": {
+    "collect": {
+      "startServerCommand": "node alati/server-brotli.js dist 8770",
+      "startServerReadyPattern": "Server:",
+      "numberOfRuns": 3,
+      "url": [
+        "http://127.0.0.1:8770/index.html",
+        "http://127.0.0.1:8770/bolesti.html",
+        "http://127.0.0.1:8770/bolest-reumatoidni-artritis.html",
+        "http://127.0.0.1:8770/vest-832.html",
+        "http://127.0.0.1:8770/dogadjaji.html",
+        "http://127.0.0.1:8770/galerija.html",
+        "http://127.0.0.1:8770/donacije.html",
+        "http://127.0.0.1:8770/vodic-10-koraka.html",
+        "http://127.0.0.1:8770/cir/index.html",
+        "http://127.0.0.1:8770/en/index.html"
+      ],
+      "settings": {
+        "onlyCategories": [
+          "performance",
+          "accessibility",
+          "best-practices"
+        ],
+        "chromeFlags": "--no-sandbox --headless=new"
+      }
+    },
+    "assert": {
+      "aggregationMethod": "median-run",
+      "assertions": {
+        "categories:performance": [
+          "error",
+          {
+            "minScore": 0.92
+          }
+        ],
+        "categories:accessibility": [
+          "error",
+          {
+            "minScore": 0.95
+          }
+        ],
+        "first-contentful-paint": [
+          "error",
+          {
+            "maxNumericValue": 1800
+          }
+        ],
+        "largest-contentful-paint": [
+          "error",
+          {
+            "maxNumericValue": 2700
+          }
+        ],
+        "total-blocking-time": [
+          "error",
+          {
+            "maxNumericValue": 200
+          }
+        ],
+        "cumulative-layout-shift": [
+          "error",
+          {
+            "maxNumericValue": 0.05
+          }
+        ],
+        "speed-index": [
+          "error",
+          {
+            "maxNumericValue": 2500
+          }
+        ],
+        "total-byte-weight": [
+          "error",
+          {
+            "maxNumericValue": 600000
+          }
+        ],
+        "network-requests": [
+          "error",
+          {
+            "maxLength": 30
+          }
+        ]
+      }
+    },
+    "upload": {
+      "target": "filesystem",
+      "outputDir": "lighthouse-izvestaj"
+    }
+  }
+}
