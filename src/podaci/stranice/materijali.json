@@ -54,12 +54,11 @@
       "id": "posao",
       "tekst": "<p>Priručnici za one koji rade kada im je otkrivena bolest, za povratak na posao posle rehabilitacije i za mlade koji prvi put traže posao.</p>",
       "link": "materijali-posao.html",
-      "slika": "/static/img/posao/posao-kolege.jpg",
-      "srcset": "{{ROOT}}static/img/posao/posao-kolege-640.jpg 640w, {{ROOT}}static/img/posao/posao-kolege.jpg 1200w",
-      "alt": "Mladi kolege rade zajedno sa laptopovima i papirima za zajedničkim stolom u šarenoj kancelariji",
+      "slika": "/static/img/prica/il-posao.svg",
+      "alt": "Ilustracija: žena radi za stolom na laptopu, pored su šolja, biljka i sat na zidu",
       "sirina": 1200,
-      "visina": 800,
-      "izvor": "Foto: <a href=\"https://unsplash.com/@silverkblack?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Vitaly Gariev</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+      "visina": 900,
+      "izvor": "Ilustracija: ORS"
     },
     {
       "_block": "prica",
@@ -68,12 +67,11 @@
       "id": "za-stampu",
       "tekst": "<p>Lista za pripremu pred pregled kod reumatologa, dnevnik simptoma za jednu nedelju i listići za čekaonice sa QR kodom.</p>",
       "link": "materijali-za-stampu.html",
-      "slika": "/static/img/bolesti/ra-analize.jpg",
-      "srcset": "{{ROOT}}static/img/bolesti/ra-analize-640.jpg 640w, {{ROOT}}static/img/bolesti/ra-analize.jpg 1200w",
-      "alt": "Redovi epruveta za uzimanje krvi sa čepovima u boji, u laboratorijskom stalku",
+      "slika": "/static/img/prica/il-za-stampu.svg",
+      "alt": "Ilustracija: lista za pregled na podlozi sa štipaljkom, dnevnik simptoma za jednu nedelju, listić sa QR kodom i olovka",
       "sirina": 1200,
-      "visina": 800,
-      "izvor": "Foto: <a href=\"https://unsplash.com/@testalizeme?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Testalize.me</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+      "visina": 900,
+      "izvor": "Ilustracija: ORS"
     },
     {
       "_block": "prica",
