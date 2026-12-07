@@ -60,6 +60,7 @@ jobs:
         run: |
           BAZA=${{ github.event.pull_request.base.sha || 'origin/main' }}
           git worktree add /tmp/baza "$BAZA"
+          mkdir -p avif-kes   # bez keša (prvo pokretanje) veza bi vodila u prazno
           ln -s "$PWD/avif-kes" /tmp/baza/avif-kes
           (cd /tmp/baza && python3 build.py > /dev/null)
 

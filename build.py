@@ -3566,7 +3566,7 @@ def napravi_slike_za_mreze(arhiva):
                 continue
         for i in imena:
             shutil.copyfile(os.path.join(mapa, i), os.path.join(izlaz, i))
-    for d in os.listdir(kes):   # izmenjene i stare vesti: kopije se brišu iz keša
+    for d in (os.listdir(kes) if os.path.isdir(kes) else []):   # izmenjene i stare vesti: kopije se brišu iz keša
         if d not in koriste:
             shutil.rmtree(os.path.join(kes, d), ignore_errors=True)
     return novih
