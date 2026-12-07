@@ -1,0 +1,87 @@
+{
+  "naslov": "Deklaracije i zagovaranje",
+  "meni": "bolesti",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "opis": "Beogradska i Briselska deklaracija: šta pacijenti sa reumatskim bolestima traže od zdravstvenog sistema.",
+  "uvod": "Beogradska i Briselska deklaracija: šta pacijenti traže od zdravstvenog sistema.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Deklaracije",
+      "nivo": "2",
+      "id": "deklaracije"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Beogradska deklaracija</a> · <a href=\"vodic-beogradska-deklaracija.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Beogradska%20deklaracija.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Briselska deklaracija</a> · <a href=\"vodic-briselska-deklaracija.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Briselska-deklaracija-finalno.pdf",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "veze",
+      "naslov": "Ostali materijali",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Bolesti",
+          "opis": "Vodiči o lupusu, artritisu, osteoporozi i drugim bolestima.",
+          "link": "materijali-bolesti.html"
+        },
+        {
+          "naslov": "Lečenje i lekovi",
+          "opis": "Metotreksat, biološki lekovi, biosimilari i drugo.",
+          "link": "materijali-lekovi.html"
+        },
+        {
+          "naslov": "Ishrana i vežbe",
+          "opis": "Priručnik o ishrani, vežbe, vitamin D i kalcijum.",
+          "link": "materijali-ishrana-vezbe.html"
+        },
+        {
+          "naslov": "Rad i zapošljavanje",
+          "opis": "Priručnici za posao i radnu sposobnost.",
+          "link": "materijali-posao.html"
+        },
+        {
+          "naslov": "Za štampu",
+          "opis": "Priprema za pregled, dnevnik simptoma i listići.",
+          "link": "materijali-za-stampu.html"
+        },
+        {
+          "naslov": "Svi dokumenti",
+          "opis": "Kompletna biblioteka sa starog sajta.",
+          "link": "materijali-svi-dokumenti.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Treba vam štampana brošura?",
+      "dugme_boja": "rezeda",
+      "dugme_link": "kontakt.html",
+      "dugme_tekst": "Kontakti",
+      "tekst": "<p>Štampane brošure možete dobiti kod helpera na Institutu za reumatologiju i u podružnicama.</p>"
+    }
+  ]
+}

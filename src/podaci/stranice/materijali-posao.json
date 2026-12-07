@@ -1,0 +1,102 @@
+{
+  "naslov": "Priručnici za rad i zapošljavanje",
+  "meni": "bolesti",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "opis": "Besplatni priručnici ORS-a za ljude sa reumatskim bolestima koji rade, vraćaju se na posao ili prvi put traže zaposlenje.",
+  "uvod": "Priručnici za one koji rade kada im je otkrivena bolest, za povratak na posao posle rehabilitacije i za mlade koji prvi put traže posao.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Priručnici",
+      "nivo": "2",
+      "id": "brosure"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Za one koji rade kada im je otkrivena bolest</a> · <a href=\"posao-prirucnik.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Prirucnik-za-ljude-sa-reum.-bolestima-koji-rade-kada-im-je-otkrivena-bolest.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Za povratak na posao posle rehabilitacije</a> · <a href=\"posao-povratak.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Prirucnik-za-ljude-sa-reum.bolestima-koji-se-ponovo-zaposljavju-posle-rehabilitacije.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Za mlade koji prvi put traže posao</a> · <a href=\"posao-mladi.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Prirucnik-za-mlade-ljude-koji-prvi-put-traze-posao.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Radna sposobnost obolelih od hroničnih zapaljenskih reumatskih bolesti</a> · <a href=\"vodic-radna-sposobnost.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Radna-sposobnost-obolelih-od-hroni%C4%8Dnih-zapaljenskih-reumatskih-bolesti.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Produžena rehabilitacija: indikacije i postupak</a> · <a href=\"vodic-produzena-rehabilitacija.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Produzena-rehabilitacija.pdf",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "veze",
+      "naslov": "Ostali materijali",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Bolesti",
+          "opis": "Vodiči o lupusu, artritisu, osteoporozi i drugim bolestima.",
+          "link": "materijali-bolesti.html"
+        },
+        {
+          "naslov": "Lečenje i lekovi",
+          "opis": "Metotreksat, biološki lekovi, biosimilari i drugo.",
+          "link": "materijali-lekovi.html"
+        },
+        {
+          "naslov": "Ishrana i vežbe",
+          "opis": "Priručnik o ishrani, vežbe, vitamin D i kalcijum.",
+          "link": "materijali-ishrana-vezbe.html"
+        },
+        {
+          "naslov": "Za štampu",
+          "opis": "Priprema za pregled, dnevnik simptoma i listići.",
+          "link": "materijali-za-stampu.html"
+        },
+        {
+          "naslov": "Zagovaranje",
+          "opis": "Beogradska i Briselska deklaracija.",
+          "link": "materijali-zagovaranje.html"
+        },
+        {
+          "naslov": "Svi dokumenti",
+          "opis": "Kompletna biblioteka sa starog sajta.",
+          "link": "materijali-svi-dokumenti.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Treba vam štampana brošura?",
+      "dugme_boja": "rezeda",
+      "dugme_link": "kontakt.html",
+      "dugme_tekst": "Kontakti",
+      "tekst": "<p>Štampane brošure možete dobiti kod helpera na Institutu za reumatologiju i u podružnicama.</p>"
+    }
+  ]
+}

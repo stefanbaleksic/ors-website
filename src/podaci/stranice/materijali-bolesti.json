@@ -1,0 +1,142 @@
+{
+  "naslov": "Brošure o bolestima",
+  "meni": "bolesti",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "opis": "Besplatne brošure ORS-a o lupusu, hroničnim artritisima, osteoartrozi, osteoporozi i fibromijalgiji.",
+  "uvod": "Vodiči za pacijente o reumatskim bolestima. Svaki možete da čitate na sajtu ili preuzmete kao PDF.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Brošure",
+      "nivo": "2",
+      "id": "brosure"
+    },
+    {
+      "_block": "fajlovi",
+      "stavke": [
+        {
+          "naslov": "Vodič o osteoporozi</a> · <a href=\"vodic-osteoporoza.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Brosura-o-osteoporozi.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Lupus: brošura za pacijente</a> · <a href=\"vodic-lupus.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Lupus%20brosura%20za%20web.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Osteoartroza</a> · <a href=\"vodic-osteoartroza.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Osteoartroza.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Praćenje bolesnika sa zapaljenskim reumatskim bolestima</a> · <a href=\"vodic-pracenje.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Pra%C4%87enje-reumatskih-bolesnika-sa-zapaljenskim-reumatskim-bolestima.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Test rizika za osteoporozu za jedan minut</a> · <a href=\"vodic-test-rizika-osteoporoza.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/1.minute.risk_.test-SRP.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Hronični artritisi: brošura za pacijente (2024)</a> · <a href=\"vodic-artritis.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:brosure/Artritis%20brosura%20final.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Reumatoidni artritis: vodič za bolesnike</a> · <a href=\"vodic-reumatoidni-artritis.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/Reumatoidni-artritis-vodic.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Vodič za bolesnike sa ankilozirajućim spondilitisom</a> · <a href=\"vodic-ankilozirajuci-spondilitis.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/VODI%C4%8C-ZA-BOLESNIKE-SA-ANKILOZIRAJU%C4%86IM-SPONDILITISOM.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Sistemska skleroza: priručnik za bolesnike</a> · <a href=\"vodic-sistemska-skleroza.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:brosure/Skleroza%20brosura%20final.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "10 koraka za dobar život sa artritisom</a> · <a href=\"vodic-10-koraka.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/10_koraka.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Torba sa alatom protiv bola</a> · <a href=\"vodic-torba-protiv-bola.html\">čitajte na sajtu",
+          "link": "{{ORS-FAJL:files/Torba-sa-alatom-protiv-bola.pptx.pdf}}",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Sistemska skleroza: da li ste znali?</a> · <a href=\"vodic-sistemska-skleroza-cinjenice.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/Sistemska%20skleroza.pdf",
+          "tip": "PDF"
+        },
+        {
+          "naslov": "Fibromijalgija: letak grupe za podršku</a> · <a href=\"vodic-fibromijalgija-letak.html\">čitajte na sajtu",
+          "link": "https://www.ors.rs/storage/files/fibro-letak.pdf",
+          "tip": "PDF"
+        }
+      ]
+    },
+    {
+      "_block": "veze",
+      "naslov": "Ostali materijali",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Lečenje i lekovi",
+          "opis": "Metotreksat, biološki lekovi, biosimilari i drugo.",
+          "link": "materijali-lekovi.html"
+        },
+        {
+          "naslov": "Ishrana i vežbe",
+          "opis": "Priručnik o ishrani, vežbe, vitamin D i kalcijum.",
+          "link": "materijali-ishrana-vezbe.html"
+        },
+        {
+          "naslov": "Rad i zapošljavanje",
+          "opis": "Priručnici za posao i radnu sposobnost.",
+          "link": "materijali-posao.html"
+        },
+        {
+          "naslov": "Za štampu",
+          "opis": "Priprema za pregled, dnevnik simptoma i listići.",
+          "link": "materijali-za-stampu.html"
+        },
+        {
+          "naslov": "Zagovaranje",
+          "opis": "Beogradska i Briselska deklaracija.",
+          "link": "materijali-zagovaranje.html"
+        },
+        {
+          "naslov": "Svi dokumenti",
+          "opis": "Kompletna biblioteka sa starog sajta.",
+          "link": "materijali-svi-dokumenti.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Treba vam štampana brošura?",
+      "dugme_boja": "rezeda",
+      "dugme_link": "kontakt.html",
+      "dugme_tekst": "Kontakti",
+      "tekst": "<p>Štampane brošure možete dobiti kod helpera na Institutu za reumatologiju i u podružnicama.</p>"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "naslov": "Svi dokumenti",
+  "meni": "bolesti",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Brošure i materijali",
+      "link": "materijali.html"
+    }
+  ],
+  "opis": "Kompletna biblioteka dokumenata ORS-a: brošure, priručnici, izveštaji, prezentacije i obrasci.",
+  "uvod": "Kompletna biblioteka sa starog sajta: brošure, priručnici, izveštaji, prezentacije i obrasci.",
+  "blokovi": [
+    {
+      "_block": "naslov",
+      "tekst": "Svi dokumenti",
+      "nivo": "2",
+      "id": "svi-dokumenti"
+    },
+    {
+      "_block": "html",
+      "kod": "{{FAJLOVI}}"
+    },
+    {
+      "_block": "veze",
+      "naslov": "Ostali materijali",
+      "id": "ostalo",
+      "stavke": [
+        {
+          "naslov": "Bolesti",
+          "opis": "Vodiči o lupusu, artritisu, osteoporozi i drugim bolestima.",
+          "link": "materijali-bolesti.html"
+        },
+        {
+          "naslov": "Lečenje i lekovi",
+          "opis": "Metotreksat, biološki lekovi, biosimilari i drugo.",
+          "link": "materijali-lekovi.html"
+        },
+        {
+          "naslov": "Ishrana i vežbe",
+          "opis": "Priručnik o ishrani, vežbe, vitamin D i kalcijum.",
+          "link": "materijali-ishrana-vezbe.html"
+        },
+        {
+          "naslov": "Rad i zapošljavanje",
+          "opis": "Priručnici za posao i radnu sposobnost.",
+          "link": "materijali-posao.html"
+        },
+        {
+          "naslov": "Za štampu",
+          "opis": "Priprema za pregled, dnevnik simptoma i listići.",
+          "link": "materijali-za-stampu.html"
+        },
+        {
+          "naslov": "Zagovaranje",
+          "opis": "Beogradska i Briselska deklaracija.",
+          "link": "materijali-zagovaranje.html"
+        }
+      ]
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Treba vam štampana brošura?",
+      "dugme_boja": "rezeda",
+      "dugme_link": "kontakt.html",
+      "dugme_tekst": "Kontakti",
+      "tekst": "<p>Štampane brošure možete dobiti kod helpera na Institutu za reumatologiju i u podružnicama.</p>"
+    }
+  ]
+}

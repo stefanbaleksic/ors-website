@@ -1,0 +1,545 @@
+{
+ "stranica": "Priče: O nama, Projekti, Materijali (7.12.2026)",
+ "segmenti": [
+  {
+   "sr": "Brošure o bolestima",
+   "en": "Brochures about diseases",
+   "proveren": false
+  },
+  {
+   "sr": "Vodiči za pacijente o reumatskim bolestima. Svaki možete da čitate na sajtu ili preuzmete kao PDF.",
+   "en": "Patient guides to rheumatic diseases. You can read each one on the website or download it as a PDF.",
+   "proveren": false
+  },
+  {
+   "sr": "Ostali materijali",
+   "en": "Other materials",
+   "proveren": false
+  },
+  {
+   "sr": "Besplatne brošure ORS-a o lupusu, hroničnim artritisima, osteoartrozi, osteoporozi i fibromijalgiji.",
+   "en": "Free ORS brochures on lupus, chronic arthritis, osteoarthritis, osteoporosis and fibromyalgia.",
+   "proveren": false
+  },
+  {
+   "sr": "Brošure o ishrani i vežbama",
+   "en": "Brochures about diet and exercise",
+   "proveren": false
+  },
+  {
+   "sr": "Priručnik ORS-a o ishrani, brošure o ishrani i artritisu, vežbe, vitamin D i kalcijum u hrani.",
+   "en": "The ORS nutrition handbook, brochures on diet and arthritis, exercises, vitamin D and calcium in food.",
+   "proveren": false
+  },
+  {
+   "sr": "Besplatne brošure ORS-a o ishrani, vežbanju, vitaminu D i kalcijumu.",
+   "en": "Free ORS brochures on diet, exercise, vitamin D and calcium.",
+   "proveren": false
+  },
+  {
+   "sr": "Brošure o lečenju i lekovima",
+   "en": "Brochures about treatment and medicines",
+   "proveren": false
+  },
+  {
+   "sr": "Brošure o lekovima i lečenju reumatskih bolesti. O terapiji uvek odlučuje vaš lekar.",
+   "en": "Brochures about medicines and the treatment of rheumatic diseases. Your doctor always decides on your therapy.",
+   "proveren": false
+  },
+  {
+   "sr": "Besplatne brošure ORS-a o metotreksatu, biološkim lekovima, biosimilarima, glukokortikoidima i pristupu „lečenje do cilja“.",
+   "en": "Free ORS brochures on methotrexate, biologics, biosimilars, glucocorticoids and the treat-to-target approach.",
+   "proveren": false
+  },
+  {
+   "sr": "Priručnici za rad i zapošljavanje",
+   "en": "Handbooks on work and employment",
+   "proveren": false
+  },
+  {
+   "sr": "Priručnici za one koji rade kada im je otkrivena bolest, za povratak na posao posle rehabilitacije i za mlade koji prvi put traže posao.",
+   "en": "Handbooks for people who are working when they are diagnosed, for returning to work after rehabilitation and for young people looking for their first job.",
+   "proveren": false
+  },
+  {
+   "sr": "Besplatni priručnici ORS-a za ljude sa reumatskim bolestima koji rade, vraćaju se na posao ili prvi put traže zaposlenje.",
+   "en": "Free ORS handbooks for people with rheumatic diseases who work, are returning to work or are looking for their first job.",
+   "proveren": false
+  },
+  {
+   "sr": "Kompletna biblioteka dokumenata ORS-a: brošure, priručnici, izveštaji, prezentacije i obrasci.",
+   "en": "The complete ORS document library: brochures, handbooks, reports, presentations and forms.",
+   "proveren": false
+  },
+  {
+   "sr": "Materijali za štampu",
+   "en": "Materials to print",
+   "proveren": false
+  },
+  {
+   "sr": "Odštampajte i ponesite lekaru: lista za pripremu pred pregled, dnevnik simptoma i listići za čekaonice.",
+   "en": "Print and take to your doctor: an appointment preparation checklist, a symptom diary and waiting-room leaflets.",
+   "proveren": false
+  },
+  {
+   "sr": "Lista za pripremu pred pregled, dnevnik simptoma i listići za čekaonice, spremni za štampu.",
+   "en": "An appointment preparation checklist, a symptom diary and waiting-room leaflets, ready to print.",
+   "proveren": false
+  },
+  {
+   "sr": "Deklaracije i zagovaranje",
+   "en": "Declarations and advocacy",
+   "proveren": false
+  },
+  {
+   "sr": "Beogradska i Briselska deklaracija: šta pacijenti traže od zdravstvenog sistema.",
+   "en": "The Belgrade and Brussels declarations: what patients ask of the health system.",
+   "proveren": false
+  },
+  {
+   "sr": "Deklaracije",
+   "en": "Declarations",
+   "proveren": false
+  },
+  {
+   "sr": "Beogradska i Briselska deklaracija: šta pacijenti sa reumatskim bolestima traže od zdravstvenog sistema.",
+   "en": "The Belgrade and Brussels declarations: what patients with rheumatic diseases ask of the health system.",
+   "proveren": false
+  },
+  {
+   "sr": "Razumite bolest",
+   "en": "Understand your disease",
+   "proveren": false
+  },
+  {
+   "sr": "Vodiči za pacijente o lupusu, hroničnim artritisima, osteoartrozi, osteoporozi i fibromijalgiji. Svaki možete da čitate na sajtu ili preuzmete kao PDF.",
+   "en": "Patient guides to lupus, chronic arthritis, osteoarthritis, osteoporosis and fibromyalgia. You can read each one on the website or download it as a PDF.",
+   "proveren": false
+  },
+  {
+   "sr": "Brošure o metotreksatu, biološkim lekovima, biosimilarima i glukokortikoidima, o pristupu „lečenje do cilja“ i o razgovoru sa lekarom.",
+   "en": "Brochures on methotrexate, biologics, biosimilars and glucocorticoids, on the treat-to-target approach and on talking to your doctor.",
+   "proveren": false
+  },
+  {
+   "sr": "Priručnik ORS-a o ishrani, brošure o ishrani i artritisu, vežbe za reumatoidni artritis, vitamin D i kalcijum u hrani.",
+   "en": "The ORS nutrition handbook, brochures on diet and arthritis, exercises for rheumatoid arthritis, vitamin D and calcium in food.",
+   "proveren": false
+  },
+  {
+   "sr": "Za pregled",
+   "en": "For your appointment",
+   "proveren": false
+  },
+  {
+   "sr": "Lista za pripremu pred pregled kod reumatologa, dnevnik simptoma za jednu nedelju i listići za čekaonice sa QR kodom.",
+   "en": "A checklist to prepare for a rheumatology appointment, a one-week symptom diary and waiting-room leaflets with a QR code.",
+   "proveren": false
+  },
+  {
+   "sr": "Naslovne strane tri brošure: vodič za obolele od lupusa, brošura o hroničnim artritisima i vodič o osteoartrozi",
+   "en": "Covers of three brochures: a guide for people with lupus, a brochure on chronic arthritis and a guide to osteoarthritis",
+   "proveren": false
+  },
+  {
+   "sr": "Naslovne strane tri brošure: metotreksat, biološki lekovi i biosimilari",
+   "en": "Covers of three brochures: methotrexate, biologics and biosimilars",
+   "proveren": false
+  },
+  {
+   "sr": "Naslovne strane tri brošure: ishrana i artritis, priručnik ORS-a o ishrani i reumatoidni artritis i vežbe",
+   "en": "Covers of three brochures: diet and arthritis, the ORS nutrition handbook, and rheumatoid arthritis and exercise",
+   "proveren": false
+  },
+  {
+   "sr": "Govornici za stolom na promociji Beogradske deklaracije",
+   "en": "Speakers at the table at the launch of the Belgrade Declaration",
+   "proveren": false
+  },
+  {
+   "sr": "Statut udruženja, godišnji izveštaji i zapisnik sa Osnivačke skupštine dostupni su svima.",
+   "en": "The association's statute, annual reports and the minutes of the Founding Assembly are available to everyone.",
+   "proveren": false
+  },
+  {
+   "sr": "Više o udruženju",
+   "en": "More about the association",
+   "proveren": false
+  },
+  {
+   "sr": "Statut, godišnji izveštaji, zapisnik sa Osnivačke skupštine i osnivači ORS-a.",
+   "en": "The statute, annual reports, minutes of the Founding Assembly and the founders of ORS.",
+   "proveren": false
+  },
+  {
+   "sr": "Zalažemo se da ljudi sa reumatskim bolestima u Srbiji žive kvalitetno, uz pravovremenu dijagnozu, dostupno lečenje i podršku zajednice.",
+   "en": "We work so that people with rheumatic diseases in Serbia live well, with a timely diagnosis, accessible treatment and the support of the community.",
+   "proveren": false
+  },
+  {
+   "sr": "Vizija, misija i ciljevi",
+   "en": "Vision, mission and goals",
+   "proveren": false
+  },
+  {
+   "sr": "Vizija, misija i ciljevi Udruženja obolelih od reumatskih bolesti Srbije (ORS).",
+   "en": "The vision, mission and goals of the Association of Rheumatic Patients of Serbia (ORS).",
+   "proveren": false
+  },
+  {
+   "sr": "Sarađujemo sa zdravstvenim ustanovama, stručnim udruženjima i evropskim mrežama pacijenata.",
+   "en": "We work with health institutions, professional associations and European patient networks.",
+   "proveren": false
+  },
+  {
+   "sr": "Partneri i donatori ORS-a: zdravstvene ustanove, stručna udruženja, evropske mreže pacijenata i kompanije koje podržavaju rad udruženja.",
+   "en": "ORS partners and donors: health institutions, professional associations, European patient networks and the companies that support the association's work.",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje vode volonteri: lekari, pacijenti i stručnjaci koji svoje vreme poklanjaju obolelima od reumatskih bolesti.",
+   "en": "The association is run by volunteers: doctors, patients and experts who give their time to people with rheumatic diseases.",
+   "proveren": false
+  },
+  {
+   "sr": "Ljudi koji vode ORS: predsednica prim. dr Mirjana Lapčević, upravni odbor i nadzorni odbor.",
+   "en": "The people who run ORS: president Prim. Dr Mirjana Lapčević, the management board and the supervisory board.",
+   "proveren": false
+  },
+  {
+   "sr": "Od ⟦0⟧. godine",
+   "en": "Since ⟦0⟧",
+   "proveren": false
+  },
+  {
+   "sr": "Čemu težimo",
+   "en": "What we strive for",
+   "proveren": false
+  },
+  {
+   "sr": "Naša vizija: ljudi sa reumatskim bolestima u Srbiji žive kvalitetno, uz pravovremenu dijagnozu, dostupno lečenje i podršku zajednice.",
+   "en": "Our vision: people with rheumatic diseases in Serbia live well, with a timely diagnosis, accessible treatment and the support of the community.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Prim. dr Mirjana Lapčević</strong>, doktor opšte medicine u Domu zdravlja Voždovac. Najveći podsticaj za njen rad u udruženju je želja da ljudi shvate koliko zdrav način života utiče na tok bolesti i da pacijent postane ravnopravan partner lekaru.",
+   "en": "<strong>Prim. Dr Mirjana Lapčević</strong>, a general practitioner at the Voždovac Health Centre. Her greatest motivation for working in the association is the wish for people to understand how much a healthy lifestyle affects the course of the disease, and for the patient to become an equal partner to the doctor.",
+   "proveren": false
+  },
+  {
+   "sr": "Javno i dostupno",
+   "en": "Public and accessible",
+   "proveren": false
+  },
+  {
+   "sr": "Naslovne strane tri izveštaja ORS-a: godišnji izveštaj za ⟦0⟧, ⟦1⟧ godina rada i godišnji izveštaj za ⟦2⟧. godinu",
+   "en": "Covers of three ORS reports: the ⟦0⟧ annual report, ⟦1⟧ years of work and the ⟦2⟧ annual report",
+   "proveren": false
+  },
+  {
+   "sr": "ORS sprovodi istraživanja među pacijentima i zalaže se da pacijenti budu uključeni u istraživanja reumatskih bolesti.",
+   "en": "ORS carries out research among patients and advocates for patients to be involved in research on rheumatic diseases.",
+   "proveren": false
+  },
+  {
+   "sr": "Istraživanje iz ⟦0⟧. godine",
+   "en": "The ⟦0⟧ study",
+   "proveren": false
+  },
+  {
+   "sr": "Novija istraživanja",
+   "en": "More recent research",
+   "proveren": false
+  },
+  {
+   "sr": "Ostali projekti",
+   "en": "Other projects",
+   "proveren": false
+  },
+  {
+   "sr": "Istraživanja ORS-a: uticaj društveno-ekonomskih faktora na zamor, anksioznost i depresiju kod obolelih od reumatoidnog artritisa i novije ankete.",
+   "en": "ORS research: the impact of socioeconomic factors on fatigue, anxiety and depression in people with rheumatoid arthritis, and more recent surveys.",
+   "proveren": false
+  },
+  {
+   "sr": "Kao član evropskih mreža donosimo iskustva iz Evrope u Srbiju.",
+   "en": "As a member of European networks, we bring experience from Europe to Serbia.",
+   "proveren": false
+  },
+  {
+   "sr": "Mreže u kojima smo",
+   "en": "Networks we belong to",
+   "proveren": false
+  },
+  {
+   "sr": "Vesti iz EULAR-a",
+   "en": "News from EULAR",
+   "proveren": false
+  },
+  {
+   "sr": "Vesti iz AGORA-e",
+   "en": "News from AGORA",
+   "proveren": false
+  },
+  {
+   "sr": "Međunarodna saradnja ORS-a: EULAR, EULAR PARE, AGORA, ENFA i EPIS.",
+   "en": "ORS international cooperation: EULAR, EULAR PARE, AGORA, ENFA and EPIS.",
+   "proveren": false
+  },
+  {
+   "sr": "Kampanja „Ne odlaži“",
+   "en": "The “Don’t Delay” campaign",
+   "proveren": false
+  },
+  {
+   "sr": "Svake godine",
+   "en": "Every year",
+   "proveren": false
+  },
+  {
+   "sr": "Nauka",
+   "en": "Science",
+   "proveren": false
+  },
+  {
+   "sr": "Evropa",
+   "en": "Europe",
+   "proveren": false
+  },
+  {
+   "sr": "ORS je član EULAR-a od juna ⟦0⟧. i jedan od osnivača AGORA-e, saveza udruženja reumatskih pacijenata južne Evrope. Konferencija AGORA ⟦1⟧. je u Beogradu.",
+   "en": "ORS has been a member of EULAR since June ⟦0⟧ and is one of the founders of AGORA, the federation of rheumatic patient associations of Southern Europe. The ⟦1⟧ AGORA conference is in Belgrade.",
+   "proveren": false
+  },
+  {
+   "sr": "Vizual projekta POZNAT: nevidljivi izazovi autoimunih bolesti, sistemska skleroza i Šegrenov sindrom u fokusu",
+   "en": "Visual of the POZNAT project: the invisible challenges of autoimmune diseases, with a focus on systemic sclerosis and Sjögren's syndrome",
+   "proveren": false
+  },
+  {
+   "sr": "Učesnici konferencije za medije kampanje „Vreme je za istraživanja“",
+   "en": "Participants at the press conference for the “Time for research” campaign",
+   "proveren": false
+  },
+  {
+   "sr": "Znak kampanje „Don’t Delay, Connect Today“",
+   "en": "Logo of the “Don’t Delay, Connect Today” campaign",
+   "proveren": false
+  },
+  {
+   "sr": "Prve strane stručnog rada ORS-a objavljenog u časopisu Revista Brasileira de Reumatologia, na engleskom i srpskom",
+   "en": "First pages of the ORS research paper published in the journal Revista Brasileira de Reumatologia, in English and Serbian",
+   "proveren": false
+  },
+  {
+   "sr": "Predstavnici ORS-a za govornicom na konferenciji EULAR PARE ⟦0⟧",
+   "en": "ORS representatives at the lectern at the EULAR PARE ⟦0⟧ conference",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Lečenje i lekovi</span><span class=\"⟦1⟧\">Metotreksat, biološki lekovi, biosimilari i drugo.</span>",
+   "en": "<span class=\"⟦0⟧\">Treatment and medicines</span><span class=\"⟦1⟧\">Methotrexate, biologics, biosimilars and more.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Ishrana i vežbe</span><span class=\"⟦1⟧\">Priručnik o ishrani, vežbe, vitamin D i kalcijum.</span>",
+   "en": "<span class=\"⟦0⟧\">Diet and exercise</span><span class=\"⟦1⟧\">Nutrition handbook, exercises, vitamin D and calcium.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Rad i zapošljavanje</span><span class=\"⟦1⟧\">Priručnici za posao i radnu sposobnost.</span>",
+   "en": "<span class=\"⟦0⟧\">Work and employment</span><span class=\"⟦1⟧\">Handbooks on work and work ability.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Za štampu</span><span class=\"⟦1⟧\">Priprema za pregled, dnevnik simptoma i listići.</span>",
+   "en": "<span class=\"⟦0⟧\">To print</span><span class=\"⟦1⟧\">Appointment preparation, symptom diary and leaflets.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Zagovaranje</span><span class=\"⟦1⟧\">Beogradska i Briselska deklaracija.</span>",
+   "en": "<span class=\"⟦0⟧\">Advocacy</span><span class=\"⟦1⟧\">The Belgrade and Brussels declarations.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Svi dokumenti</span><span class=\"⟦1⟧\">Kompletna biblioteka sa starog sajta.</span>",
+   "en": "<span class=\"⟦0⟧\">All documents</span><span class=\"⟦1⟧\">The complete library from the old website.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Bolesti</span><span class=\"⟦1⟧\">Vodiči o lupusu, artritisu, osteoporozi i drugim bolestima.</span>",
+   "en": "<span class=\"⟦0⟧\">Diseases</span><span class=\"⟦1⟧\">Guides on lupus, arthritis, osteoporosis and other diseases.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Svi dokumenti</span><span class=\"⟦1⟧\">Kompletna biblioteka sa starog sajta: brošure, izveštaji, prezentacije i obrasci.</span>",
+   "en": "<span class=\"⟦0⟧\">All documents</span><span class=\"⟦1⟧\">The complete library from the old website: brochures, reports, presentations and forms.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Lekovi i terapije</span><span class=\"⟦1⟧\">Pregled lekova sa nazivima sa recepta.</span>",
+   "en": "<span class=\"⟦0⟧\">Medicines and therapies</span><span class=\"⟦1⟧\">An overview of medicines with the names on your prescription.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Misija, vizija i ciljevi</span><span class=\"⟦1⟧\">Zašto postojimo i čemu težimo.</span>",
+   "en": "<span class=\"⟦0⟧\">Mission, vision and goals</span><span class=\"⟦1⟧\">Why we exist and what we strive for.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Naš tim</span><span class=\"⟦1⟧\">Predsednica, upravni i nadzorni odbor.</span>",
+   "en": "<span class=\"⟦0⟧\">Our team</span><span class=\"⟦1⟧\">The president, the management board and the supervisory board.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Partneri i donatori</span><span class=\"⟦1⟧\">Ustanove, udruženja i kompanije koje nas podržavaju.</span>",
+   "en": "<span class=\"⟦0⟧\">Partners and donors</span><span class=\"⟦1⟧\">Institutions, associations and companies that support us.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Izveštaji i dokumenta</span><span class=\"⟦1⟧\">Statut, godišnji izveštaji i osnivači.</span>",
+   "en": "<span class=\"⟦0⟧\">Reports and documents</span><span class=\"⟦1⟧\">The statute, annual reports and founders.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Za medije</span><span class=\"⟦1⟧\">Izjave, gostovanja i podaci o reumatskim bolestima.</span>",
+   "en": "<span class=\"⟦0⟧\">For the media</span><span class=\"⟦1⟧\">Statements, appearances and facts about rheumatic diseases.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Kontakt i podružnice</span><span class=\"⟦1⟧\">Centrala u Beogradu i helperi po gradovima.</span>",
+   "en": "<span class=\"⟦0⟧\">Contact and branches</span><span class=\"⟦1⟧\">The head office in Belgrade and helpers in other cities.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Projekti</span><span class=\"⟦1⟧\">Kampanje, istraživanja i međunarodna saradnja.</span>",
+   "en": "<span class=\"⟦0⟧\">Projects</span><span class=\"⟦1⟧\">Campaigns, research and international cooperation.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Galerija</span><span class=\"⟦1⟧\">Fotografije sa događaja.</span>",
+   "en": "<span class=\"⟦0⟧\">Gallery</span><span class=\"⟦1⟧\">Photos from our events.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Članstvo</span><span class=\"⟦1⟧\">Kako da postanete član.</span>",
+   "en": "<span class=\"⟦0⟧\">Membership</span><span class=\"⟦1⟧\">How to become a member.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Podržite ORS</span><span class=\"⟦1⟧\">Donacija, volontiranje ili partnerstvo.</span>",
+   "en": "<span class=\"⟦0⟧\">Support ORS</span><span class=\"⟦1⟧\">Donate, volunteer or become a partner.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Međunarodna saradnja</span><span class=\"⟦1⟧\">EULAR, EULAR PARE, AGORA, ENFA i EPIS.</span>",
+   "en": "<span class=\"⟦0⟧\">International cooperation</span><span class=\"⟦1⟧\">EULAR, EULAR PARE, AGORA, ENFA and EPIS.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Stinova nagrada</span><span class=\"⟦1⟧\">Konkurs za najbolji esej pacijenata.</span>",
+   "en": "<span class=\"⟦0⟧\">Stene Prize</span><span class=\"⟦1⟧\">A competition for the best patient essay.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Svi tekstovi o projektima</span><span class=\"⟦1⟧\">Vesti i izveštaji sa projekata.</span>",
+   "en": "<span class=\"⟦0⟧\">All articles about projects</span><span class=\"⟦1⟧\">News and reports from our projects.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\">Istraživanja</span><span class=\"⟦1⟧\">Stručni rad ORS-a i novije ankete.</span>",
+   "en": "<span class=\"⟦0⟧\">Research</span><span class=\"⟦1⟧\">ORS's research paper and more recent surveys.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Bolesti</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Diseases</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Lečenje i lekovi</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Treatment and medicines</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Ishrana i vežbe</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Diet and exercise</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Rad i zapošljavanje</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Work and employment</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Za štampu</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: To print</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Zagovaranje</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Advocacy</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Ko smo mi</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Who we are</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Misija, vizija i ciljevi</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Mission, vision and goals</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Naš tim</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Our team</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Izveštaji i dokumenta</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Reports and documents</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Partneri i saradnja</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Partners and cooperation</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: POZNAT</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: POZNAT</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Vreme je za istraživanja (Time⟦2⟧Research)</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Time for research (Time⟦2⟧Research)</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Uoči rano</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Spot it early</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Vreme je za rad</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Time to work</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Stinova nagrada</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Stene Prize</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Istraživanja</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Research</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Međunarodna saradnja</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: International cooperation</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  }
+ ]
+}
