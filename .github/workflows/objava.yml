@@ -34,7 +34,7 @@ jobs:
       PREVOD_KLJUC: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
       ORS_NACRT: ${{ github.ref_name == 'nacrt' && '1' || '' }}   # na probnoj adresi se vide i zakazane vesti
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
