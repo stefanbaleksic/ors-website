@@ -50,12 +50,11 @@
       "id": "vreme-je-za-rad",
       "tekst": "<p>Priručnici i podrška za ljude sa reumatskim bolestima koji rade, vraćaju se na posao ili prvi put traže zaposlenje.</p>",
       "link": "materijali.html#posao",
-      "slika": "/static/img/posao/posao-kolege.jpg",
-      "srcset": "{{ROOT}}static/img/posao/posao-kolege-640.jpg 640w, {{ROOT}}static/img/posao/posao-kolege.jpg 1200w",
-      "alt": "Mladi kolege rade zajedno sa laptopovima i papirima za zajedničkim stolom u šarenoj kancelariji",
+      "slika": "/static/img/prica/il-posao.svg",
+      "alt": "Ilustracija: žena radi za stolom na laptopu, pored su šolja, biljka i sat na zidu",
       "sirina": 1200,
-      "visina": 800,
-      "izvor": "Foto: <a href=\"https://unsplash.com/@silverkblack?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\"><span data-notr>Vitaly Gariev</span></a>, <a href=\"https://unsplash.com/?utm_source=ors_rs&utm_medium=referral\" rel=\"noopener\">Unsplash</a>"
+      "visina": 900,
+      "izvor": "Ilustracija: ORS"
     },
     {
       "_block": "prica",

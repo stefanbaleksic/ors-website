@@ -1,5 +1,5 @@
 {
- "stranica": "ilustracije umesto stock fotografija u pričama (bolesti, podrška), 7. 12. 2026",
+ "stranica": "ilustracije umesto stock fotografija u pričama (bolesti, podrška, projekti, materijali), 7. 12. 2026",
  "segmenti": [
   {
    "sr": "Ilustracija: dve osobe sede u foteljama i mirno razgovaraju, jedna drži beležnicu",
@@ -14,6 +14,16 @@
   {
    "sr": "Ilustracija: tri osobe sede za stolom ispred table sa šest polja, od kojih su četiri štiklirana",
    "en": "Illustration: three people sit at a table in front of a board with six boxes, four of them ticked",
+   "proveren": false
+  },
+  {
+   "sr": "Ilustracija: žena radi za stolom na laptopu, pored su šolja, biljka i sat na zidu",
+   "en": "Illustration: a woman works at a desk on a laptop, next to a mug, a plant and a clock on the wall",
+   "proveren": false
+  },
+  {
+   "sr": "Ilustracija: lista za pregled na podlozi sa štipaljkom, dnevnik simptoma za jednu nedelju, listić sa QR kodom i olovka",
+   "en": "Illustration: a checklist for the doctor's visit on a clipboard, a one-week symptom diary, a leaflet with a QR code and a pencil",
    "proveren": false
   },
   {

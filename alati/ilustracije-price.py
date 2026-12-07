@@ -605,11 +605,73 @@ def podrska_kurs():
     return svg(s)
 
 
+# ---------------------------------------------------------------- scene: Projekti, Materijali
+
+def posao():
+    """Rad i zapošljavanje: osoba radi za stolom sa laptopom, uz šolju i biljku; kolega donosi papire."""
+    s = mrlja(560, 460, 500, 360, REZ_0) + mrlja(960, 230, 200, 170, ROZE_0, 1)
+    s += pod(800, BEZ)
+    # sat na zidu
+    s += krug((960, 210), 70, BELA, BRAON, 6) + put("M960,210 V165 M960,210 L992,226", "none", TAMNA, 7)
+    # stolica
+    s += '<rect x="150" y="380" width="70" height="250" rx="30" fill="%s" stroke="%s" stroke-width="4"/>' % (ODECA["rezeda"][0], ODECA["rezeda"][1])
+    s += '<rect x="150" y="560" width="230" height="60" rx="26" fill="%s" stroke="%s" stroke-width="4"/>' % (ODECA["rezeda"][0], ODECA["rezeda"][1])
+    s += '<path d="M265,620 V770 M200,790 H330" stroke="%s" stroke-width="14" stroke-linecap="round"/>' % BRAON
+    a = sedi(270, 800, 1)
+    a.update(lakat_d=(400, 470), saka_d=(470, 455), lakat_l=(390, 480), saka_l=(460, 470))
+    s += figura(a, "roze", "teget", profil=True, kosa=("#7A5A4A", "punđa"))
+    s += stopala((a["stopalo_l"][0], a["stopalo_l"][1], 1), (a["stopalo_d"][0], a["stopalo_d"][1], 1))
+    # sto, laptop, šolja, biljka
+    s += '<rect x="400" y="480" width="700" height="34" rx="12" fill="%s" stroke="%s" stroke-width="4"/>' % (BEZ, BRAON)
+    s += '<path d="M450,512 V800 M1050,512 V800" stroke="%s" stroke-width="16" stroke-linecap="round"/>' % BRAON
+    s += put("M560,470 L640,300 L800,300 L720,470 Z", "#DCCFE8", "#8E7AAE", 4) + krug((720, 385), 16, BELA)
+    s += '<rect x="430" y="462" width="300" height="18" rx="8" fill="%s" stroke="%s" stroke-width="4"/>' % ("#C9B8DE", "#8E7AAE")
+    s += solja(830, 480, .55, ROZE) + biljka(990, 482, .75)
+    return svg(s)
+
+
+def za_stampu():
+    """Materijali za štampu: lista za pregled na podlozi, dnevnik simptoma za nedelju, listić sa QR kodom, olovka."""
+    s = mrlja(600, 450, 520, 370, ROZE_0) + mrlja(240, 240, 200, 170, REZ_0, 1)
+    # dnevnik simptoma: 7 kolona
+    s += '<g transform="rotate(-6 820 470)"><rect x="640" y="250" width="400" height="460" rx="16" fill="%s" stroke="%s" stroke-width="5"/>' % (BELA, BRAON)
+    s += '<rect x="670" y="280" width="200" height="16" rx="8" fill="%s"/>' % ROZE
+    boje = [REZ_2, REZ_2, ROZE_2, "#F3A9C9", ROZE_2, REZ_2, REZ_2]
+    for k in range(7):
+        x = 672 + k * 50
+        visina = [120, 90, 200, 260, 170, 100, 70][k]
+        s += '<rect x="%g" y="%g" width="36" height="%g" rx="8" fill="%s"/>' % (x, 650 - visina, visina, boje[k])
+        s += krug((x + 18, 676), 7, KOZA_O)
+    s += '</g>'
+    # podloga sa listom za pregled
+    s += '<g transform="rotate(5 420 470)"><rect x="230" y="190" width="380" height="520" rx="22" fill="%s" stroke="%s" stroke-width="5"/>' % ("#E3C9A2", BRAON)
+    s += '<rect x="262" y="236" width="316" height="450" rx="10" fill="%s" stroke="%s" stroke-width="3"/>' % (BELA, BRAON)
+    s += '<rect x="350" y="170" width="140" height="50" rx="14" fill="%s" stroke="%s" stroke-width="5"/>' % (SIVA, "#66789A")
+    for k in range(6):
+        y = 280 + k * 66
+        s += '<rect x="290" y="%g" width="36" height="36" rx="8" fill="%s" stroke="%s" stroke-width="3"/>' % (y, REZ_0, REZ_T)
+        if k < 4:
+            s += put("M298,%g l10,10 l18,-22" % (y + 18), "none", REZ_T, 6)
+        s += '<rect x="346" y="%g" width="%g" height="14" rx="7" fill="%s"/>' % (y + 11, [190, 150, 200, 130, 170, 120][k], KOZA)
+    s += '</g>'
+    # listić sa QR kodom
+    s += '<g transform="rotate(-12 260 700)"><rect x="140" y="560" width="220" height="280" rx="14" fill="%s" stroke="%s" stroke-width="4"/>' % (ROZE_0, ROZE)
+    s += '<rect x="185" y="600" width="130" height="130" rx="6" fill="%s"/>' % BELA
+    for (i, j) in ((0, 0), (0, 3), (3, 0), (1, 1), (2, 2), (3, 3), (1, 3), (2, 0), (3, 2), (0, 2)):
+        s += '<rect x="%g" y="%g" width="26" height="26" fill="%s"/>' % (196 + i * 28, 611 + j * 28, TAMNA)
+    s += '<rect x="185" y="750" width="130" height="14" rx="7" fill="%s"/>' % ROZE
+    s += '</g>'
+    # olovka
+    s += '<g transform="rotate(-38 980 760)"><rect x="860" y="740" width="230" height="36" rx="8" fill="%s" stroke="%s" stroke-width="4"/>' % (REZ, REZ_T)
+    s += put("M1090,740 l40,18 l-40,18 Z", BEZ, BRAON, 4) + '<rect x="840" y="740" width="30" height="36" rx="6" fill="%s" stroke="%s" stroke-width="4"/></g>' % (ROZE_2, ROZE)
+    return svg(s)
+
+
 def sve():
     return {"il-ra-jutro": ra_jutro(), "il-lupus-sunce": lupus_sunce(), "il-ss-krema": ss_krema(), "il-spa-ledja": spa_ledja(),
             "il-psa-koza": psa_koza(), "il-fm-umor": fm_umor(), "il-op-kost": op_kost(), "il-oa-koleno": oa_koleno(),
             "il-jia-dete": jia_dete(), "il-podrska-razgovor": podrska_razgovor(), "il-podrska-vezbe": podrska_vezbe(),
-            "il-podrska-kurs": podrska_kurs()}
+            "il-podrska-kurs": podrska_kurs(), "il-posao": posao(), "il-za-stampu": za_stampu()}
 
 
 if __name__ == "__main__":
