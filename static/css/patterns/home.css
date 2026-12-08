@@ -183,3 +183,14 @@
 .pocetna-pretraga{ padding-bottom: 32px; }
 
 .pocetna-pretraga .pomoc{ margin-bottom: 0; }
+
+/* Naslovna (Lighthouse 8.12.2026): sekcije ispod prvog ekrana pregledač ne raspoređuje i ne iscrtava dok mu se
+   ne približe (manje posla pri učitavanju na telefonu). content-visibility uvek seče sadržaj na okvir sekcije,
+   pa se preskaču sekcije sa padajućim menijima ili poljima (kalendar, brzi izbor, details). */
+main:has(> .hero) > .sekcija:nth-of-type(n+4):not(:has(.dodaj-kal, input, select, details, [role="listbox"])){
+  content-visibility: auto;
+  contain-intrinsic-size: auto 640px;
+}
+@media print {
+  main:has(> .hero) > .sekcija{ content-visibility: visible; }
+}

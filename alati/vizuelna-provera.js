@@ -27,7 +27,8 @@ const MAKS_VISINA = 12000;     // veoma duge stranice se seku (oba snimka isto)
 
 // Sve što se pomera ili zavisi od vremena se gasi: animacije, prelazi, treptući kursor, glatki skrol.
 const MIRNO_CSS = `*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent!important;scroll-behavior:auto!important}
-html{visibility:visible!important}`;
+html{visibility:visible!important}
+*{content-visibility:visible!important}`; // content-visibility:auto (naslovna) bi na snimku cele stranice ostavio prazne sekcije
 
 // Jedan snimak sme da traje najviše 2 minuta (zaglavljena stranica ne sme da zaustavi celu proveru).
 function snimi(...arg) {

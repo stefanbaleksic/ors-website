@@ -438,7 +438,16 @@ function orsTurnstileIznova(forma) {
     var sacuvajDugme = traka.querySelector('[data-kol="sacuvaj"]');
     var prethodni = null;
     function polje(n) { return forma ? forma.querySelector('input[name="' + n + '"]') : null; }
-    function visina() { document.documentElement.style.setProperty('--kolacici-h', (traka.offsetHeight + 24) + 'px'); }
+    /* visina trake ide u --kolacici-h (razmak ispod podnožja). Meri se u sledećem kadru, ne odmah: čitanje
+       offsetHeight odmah posle prikaza tera pregledač da usred skripte rasporedi celu stranicu (dug zadatak). */
+    var visinaCeka = false;
+    function visina() {
+      if (visinaCeka) return; visinaCeka = true;
+      requestAnimationFrame(function () {
+        visinaCeka = false;
+        if (!traka.hidden) document.documentElement.style.setProperty('--kolacici-h', (traka.offsetHeight + 24) + 'px');
+      });
+    }
     function prikazi(sapodesavanjima) {
       var iz = izbor() || { a: false, m: false };
       if (polje('analitika')) polje('analitika').checked = !!iz.a;
@@ -476,6 +485,7 @@ function orsTurnstileIznova(forma) {
       });
     });
     if (!sad) prikazi(false);
+    document.documentElement.classList.remove('kol-ceka'); /* od sada traku vodi samo atribut hidden */
     window.addEventListener('resize', function () { if (!traka.hidden) visina(); });
   }
 })();
@@ -1738,12 +1748,13 @@ var ORS_SACUVANO = 'sacuvano-ors';
     return false;
   }
   slike.forEach(function (img) {
-    if (isecena(img)) img.classList.add('image-reveal-clipped');
     img.classList.add('image-reveal-ready');
     img.addEventListener('animationend', function (e) { if (e.animationName === 'image-reveal') ocisti(img); });
   });
   function pokreni(img) {
     if (document.documentElement.classList.contains('mirno')) { ocisti(img); return; }
+    /* isečenost se proverava tek sada, za jednu sliku: getComputedStyle za sve slike pri učitavanju je bio dug zadatak */
+    if (isecena(img)) img.classList.add('image-reveal-clipped');
     img.classList.add('is-revealed');
     setTimeout(function () { ocisti(img); }, 2500); // ako animationend izostane
   }
