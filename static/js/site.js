@@ -235,16 +235,28 @@ function orsTurnstileIznova(forma) {
         var prvi = prozorP.querySelector('.pr-segment [aria-pressed="true"]'); if (prvi) prvi.focus();
       });
     });
-    prozorP.addEventListener('close', function () { dugmeP.setAttribute('aria-expanded', 'false'); if (statusP) statusP.textContent = ''; dugmeP.focus(); });
+    prozorP.addEventListener('close', function () { prozorP.classList.remove('is-closing'); dugmeP.setAttribute('aria-expanded', 'false'); if (statusP) statusP.textContent = ''; dugmeP.focus(); });
+    /* Zatvaranje sa animacijom: panel prvo isklizi udesno (is-closing u display-panel.css), pa se dialog zatvori.
+       Uz „Smanji pokrete“ zatvara se odmah; rezervni tajmer zatvara i ako animationend ne stigne. */
+    var zatvoriP = function () {
+      if (!prozorP.open || prozorP.classList.contains('is-closing')) return;
+      if (html.classList.contains('mirno')) { prozorP.close(); return; }
+      prozorP.classList.add('is-closing');
+      var gotovo = false, kraj = function () { if (gotovo) return; gotovo = true; prozorP.removeEventListener('animationend', naKraj); prozorP.close(); };
+      var naKraj = function (e) { if (e.target === prozorP) kraj(); };
+      prozorP.addEventListener('animationend', naKraj);
+      setTimeout(kraj, 500);
+    };
+    prozorP.addEventListener('cancel', function (e) { if (!html.classList.contains('mirno')) { e.preventDefault(); zatvoriP(); } });
     prozorP.addEventListener('click', function (e) {
-      if (e.target === prozorP) { prozorP.close(); return; }
+      if (e.target === prozorP) { zatvoriP(); return; }
       var b = e.target.closest('button'); if (!b) return;
       if (b.hasAttribute('data-profil')) {
         var da = b.getAttribute('aria-pressed') !== 'true'; postaviProfil(b.getAttribute('data-profil'), da);
         var pp = prozorP.querySelector('.pr-poruka-profil');
         javi(da ? b.getAttribute('data-label') : (pp ? pp.textContent : ''));
       }
-      else if (b.hasAttribute('data-zatvori')) prozorP.close();
+      else if (b.hasAttribute('data-zatvori')) zatvoriP();
       else if (b.hasAttribute('data-velicina')) postaviVelicinu(+b.getAttribute('data-velicina'), true);
       else if (b.hasAttribute('data-vid')) postaviVid(b.getAttribute('data-vid'), true);
       else if (b.getAttribute('data-opcija') === 'tema') { var t = html.getAttribute('data-tema') !== 'tamna'; postaviTemu(t); sacuvaj('ors-tema', t ? 'tamna' : 'svetla'); }
@@ -426,7 +438,16 @@ function orsTurnstileIznova(forma) {
     var sacuvajDugme = traka.querySelector('[data-kol="sacuvaj"]');
     var prethodni = null;
     function polje(n) { return forma ? forma.querySelector('input[name="' + n + '"]') : null; }
-    function visina() { document.documentElement.style.setProperty('--kolacici-h', (traka.offsetHeight + 24) + 'px'); }
+    /* visina trake ide u --kolacici-h (razmak ispod podnožja). Meri se u sledećem kadru, ne odmah: čitanje
+       offsetHeight odmah posle prikaza tera pregledač da usred skripte rasporedi celu stranicu (dug zadatak). */
+    var visinaCeka = false;
+    function visina() {
+      if (visinaCeka) return; visinaCeka = true;
+      requestAnimationFrame(function () {
+        visinaCeka = false;
+        if (!traka.hidden) document.documentElement.style.setProperty('--kolacici-h', (traka.offsetHeight + 24) + 'px');
+      });
+    }
     function prikazi(sapodesavanjima) {
       var iz = izbor() || { a: false, m: false };
       if (polje('analitika')) polje('analitika').checked = !!iz.a;
@@ -464,6 +485,7 @@ function orsTurnstileIznova(forma) {
       });
     });
     if (!sad) prikazi(false);
+    document.documentElement.classList.remove('kol-ceka'); /* od sada traku vodi samo atribut hidden */
     window.addEventListener('resize', function () { if (!traka.hidden) visina(); });
   }
 })();
@@ -1726,12 +1748,13 @@ var ORS_SACUVANO = 'sacuvano-ors';
     return false;
   }
   slike.forEach(function (img) {
-    if (isecena(img)) img.classList.add('image-reveal-clipped');
     img.classList.add('image-reveal-ready');
     img.addEventListener('animationend', function (e) { if (e.animationName === 'image-reveal') ocisti(img); });
   });
   function pokreni(img) {
     if (document.documentElement.classList.contains('mirno')) { ocisti(img); return; }
+    /* isečenost se proverava tek sada, za jednu sliku: getComputedStyle za sve slike pri učitavanju je bio dug zadatak */
+    if (isecena(img)) img.classList.add('image-reveal-clipped');
     img.classList.add('is-revealed');
     setTimeout(function () { ocisti(img); }, 2500); // ako animationend izostane
   }

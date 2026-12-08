@@ -66,7 +66,7 @@ a.autor-ime:hover{ text-decoration: underline; color: var(--brand-color-primary)
 
 .tekst blockquote.citat-kratak{ margin: 16px 0 24px; padding: 4px 0 4px 20px; border-left: 4px solid var(--brand-color-secondary); color: var(--fg-color-muted); font-style: italic; }
 
-.clanak{ overflow-wrap: break-word; }
+.clanak, .tekst{ overflow-wrap: break-word; }
 
 a.pojam{ text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px; color: inherit; }
 

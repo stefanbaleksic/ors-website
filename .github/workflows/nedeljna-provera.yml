@@ -1,5 +1,8 @@
-# Svake nedelje: proverava da li spoljni linkovi sa sajta još rade.
-# Ako neki ne radi, otvara se Issue (vlasnik repozitorijuma dobija mejl); sledeće nedelje se dopisuje u isti Issue.
+# Svake nedelje: (1) da li spoljni linkovi sa sajta još rade i (2) da li se svaka stranica otvara na živom sajtu
+# (hvata neuspelu ili delimičnu objavu). Unutrašnji linkovi se proveravaju već pri svakoj objavi (alati/provera.py).
+# Ako nešto ne radi, otvara se Issue (vlasnik repozitorijuma dobija mejl); sledeće nedelje se dopisuje u isti Issue,
+# a kad je sve u redu, otvoreni Issue se sam zatvara.
+# Adresa živog sajta: promenljiva ZIVI_SAJT (Settings › Variables), inače probna adresa iz build.py (BILTEN_ADRESA).
 name: Nedeljna provera linkova
 
 on:
@@ -20,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - run: pip install "pillow>=11" "numpy>=2"
+      - run: pip install "pillow>=11" "numpy>=2" "rjsmin>=1.2"
       - name: Pravljenje sajta (bez dokumenata, samo za proveru linkova)
         env:
           ORS_BEZ_AVIF: "1"
@@ -28,16 +31,29 @@ jobs:
       - name: Spoljni linkovi
         id: provera
         continue-on-error: true
-        run: python3 alati/spoljni-linkovi.py --izlaz izvestaj.md
-      - name: Issue kad neki link ne radi
-        if: ${{ steps.provera.outcome == 'failure' }}
+        run: python3 alati/spoljni-linkovi.py --izlaz spoljni.md
+      - name: Stranice na živom sajtu
+        id: zivi
+        if: ${{ vars.OBJAVA_UKLJUCENA == 'da' }}
+        continue-on-error: true
+        env:
+          ZIVI_SAJT: ${{ vars.ZIVI_SAJT }}
+        run: python3 alati/zivi-sajt.py --izlaz zivi.md
+      - name: Issue kad nešto ne radi, zatvaranje kad je sve u redu
         env:
           GH_TOKEN: ${{ github.token }}
+          KVAR: ${{ steps.provera.outcome == 'failure' || steps.zivi.outcome == 'failure' }}
         run: |
+          cat spoljni.md zivi.md 2>/dev/null > izvestaj.md
+          cat izvestaj.md >> "$GITHUB_STEP_SUMMARY"
           BROJ=$(gh issue list --state open --label linkovi --json number -q '.[0].number' 2>/dev/null || true)
-          if [ -n "$BROJ" ]; then
-            gh issue comment "$BROJ" --body-file izvestaj.md
-          else
-            gh label create linkovi --color FBCA04 --description "Spoljni linkovi koji ne rade" 2>/dev/null || true
-            gh issue create --title "Spoljni linkovi sa sajta koji ne rade" --label linkovi --body-file izvestaj.md
+          if [ "$KVAR" = "true" ]; then
+            if [ -n "$BROJ" ]; then
+              gh issue comment "$BROJ" --body-file izvestaj.md
+            else
+              gh label create linkovi --color FBCA04 --description "Linkovi ili stranice koji ne rade" 2>/dev/null || true
+              gh issue create --title "Linkovi ili stranice sa sajta koji ne rade" --label linkovi --body-file izvestaj.md
+            fi
+          elif [ -n "$BROJ" ]; then
+            gh issue close "$BROJ" --comment "Nedeljna provera: sve radi, zatvaram. $(head -3 spoljni.md | tail -1)"
           fi

@@ -28,6 +28,7 @@ from octicons import OCTICONS
 from prevod_en import PrevodilacEn, kljuc
 from blokovi import stranica_iz_blokova, prica as blok_prica
 from cms_podaci import iz_cms
+from css_po_stranici import CssPoStranici, PODELA, reci_iz_skripte, klase_iz_teksta
 
 KOREN = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(KOREN, "src")
@@ -743,6 +744,45 @@ def dodaj_image_reveal(s):
         tag = (tag[:m.start(1)] + "image-reveal " + tag[m.start(1):]) if m else tag[:4] + ' class="image-reveal"' + tag[4:]
         delovi += [s[prethodni:i], tag]
         prethodni = kraj
+    delovi.append(s[prethodni:])
+    return "".join(delovi)
+
+
+# Fotografije u prvom ekranu (Lighthouse 8.12.2026): prva fotografija u <main> često je LCP, a sa lazy i
+# image-reveal (opacity 0 dok se site.js ne izvrši) iscrtava se kasno. Fotografija ispred koje u <main> ima
+# malo teksta verovatno je u prvom ekranu: učitava se odmah (bez lazy i sizes="auto"), bez izranjanja i sa
+# fetchpriority="high". Mera: broj vidljivih znakova teksta ispred slike.
+PRVI_EKRAN_PRVA = 800           # najviše ovoliko znakova teksta ispred prve fotografije
+
+
+def _vidljivi_znakovi(x):
+    x = re.sub(r"<(script|style|svg|template)\b[\s\S]*?</\1>", "", x)
+    x = re.sub(r"<[^>]+>", " ", x)
+    return len(" ".join(html.unescape(x).split()))
+
+
+def prvi_ekran(s):
+    m = s.find("<main")
+    if m < 0:
+        return s
+    delovi, prethodni, prva = [], 0, True
+    for im in re.finditer(r'<img\b[^>]*\bclass="[^"]*\bimage-reveal\b[^"]*"[^>]*>', s[m:]):
+        i, kraj = m + im.start(), m + im.end()
+        n = _vidljivi_znakovi(s[m:i])
+        if not prva or n > PRVI_EKRAN_PRVA:   # samo prva: više slika odmah otima mrežu LCP slici na telefonu
+            break
+        tag = re.sub(r'\bimage-reveal\s*', "", im.group(0)).replace(' class=""', "")
+        tag = tag.replace(' loading="lazy"', "").replace('sizes="auto, ', 'sizes="')
+        if prva and "fetchpriority" not in tag:
+            tag = tag[:4] + ' fetchpriority="high"' + tag[4:]
+        # <source> u istom <picture> ima isti sizes="auto, …"
+        p0 = s.rfind("<picture", prethodni, i)
+        if p0 >= 0 and "</picture>" not in s[p0:i]:
+            delovi += [s[prethodni:p0], s[p0:i].replace('sizes="auto, ', 'sizes="')]
+        else:
+            delovi.append(s[prethodni:i])
+        delovi.append(tag)
+        prethodni, prva = kraj, False
     delovi.append(s[prethodni:])
     return "".join(delovi)
 
@@ -2258,12 +2298,121 @@ ILUSTRACIJE_BOLESTI = {
 }
 
 
+# Reumatoidni artritis i lupus (alati/ilustracije-ra-lupus.py)
+ILUSTRACIJE_BOLESTI.update({
+    "ra-tok": {"vrsta": "paneli", "paneli": [
+        ("ra-faza-0", 200, 320, "Zdravo koleno spreda: glatka hrskavica na krajevima kostiju i tanka sinovijalna opna", "A healthy knee from the front: smooth cartilage on the ends of the bones and a thin synovial membrane",
+         "Zdrav zglob", "Healthy joint",
+         "Glatka hrskavica, tanka sinovijalna opna i bez zapaljenja.", "Smooth cartilage, a thin synovial membrane and no inflammation."),
+        ("ra-faza-1", 200, 320, "Koleno sa upaljenom sinovijalnom opnom označenom roze bojom; hrskavica je još cela", "A knee with an inflamed synovial membrane shown in pink; the cartilage is still whole",
+         "1. Rana faza", "1. Early stage",
+         "Bol, otok i ukočenost. Sinovijalna opna je upaljena, ali zglob još nema trajnih promena.", "Pain, swelling and stiffness. The synovial membrane is inflamed, but the joint has no permanent changes yet."),
+        ("ra-faza-2", 200, 320, "Koleno sa zadebljanom upaljenom opnom i prvim oštećenjima hrskavice i kosti", "A knee with a thickened, inflamed membrane and the first damage to cartilage and bone",
+         "2. Aktivna bolest", "2. Active disease",
+         "Zapaljenje traje, opna se zadebljava i počinje da razgrađuje hrskavicu i kost.", "The inflammation continues, the membrane thickens and starts to break down cartilage and bone."),
+        ("ra-faza-3", 200, 320, "Koleno bez hrskavice, sa suženim zglobnim prostorom, vezivnim tkivom i oštećenjima kosti", "A knee without cartilage, with a narrowed joint space, fibrous tissue and bone damage",
+         "3. Oštećenje zgloba", "3. Joint damage",
+         "Hrskavica je razgrađena, zglobni prostor se sužava, stvara se vezivno tkivo, a na kostima se vide oštećenja (erozije).", "The cartilage has broken down, the joint space narrows, fibrous tissue forms and the bones show damage (erosions)."),
+        ("ra-faza-4", 200, 320, "Koleno u kome su butna kost i golenjača srasle u jednu kost", "A knee in which the thigh bone and shin bone have fused into one bone",
+         "4. Srastanje", "4. Fusion",
+         "Posle dugotrajnog zapaljenja bez lečenja kosti mogu da srastu, pa zglob gubi pokretljivost.", "After long-lasting untreated inflammation the bones can fuse, so the joint loses its movement."),
+    ], "opis": ("Kako RA može da napreduje bez lečenja, prikazano na kolenu spreda. Uz rano i redovno lečenje većina obolelih ne dolazi do kasnih faza. Ilustracija: ORS.",
+                "How RA can progress without treatment, shown on a knee from the front. With early and regular treatment most people never reach the late stages. Illustration: ORS.")},
+    "ra-zglob": {"vrsta": "legenda", "slika": ("ra-poredjenje", 470, 320,
+        "Dva kolena spreda: levo zdrav zglob, desno zglob sa upaljenom, zadebljanom sinovijalnom opnom, oštećenom hrskavicom i imunskim ćelijama oko zgloba",
+        "Two knees from the front: a healthy joint on the left, and on the right a joint with an inflamed, thickened synovial membrane, damaged cartilage and immune cells around it"),
+        "stavke": [("Hrskavica: glatki sloj na krajevima kostiju", "Cartilage: the smooth layer on the ends of the bones"),
+                   ("Sinovijalna opna: tanak sloj koji oblaže zglob iznutra", "Synovial membrane: a thin layer lining the inside of the joint"),
+                   ("Zglobna tečnost", "Joint fluid"),
+                   ("Kod RA opna je upaljena i zadebljana i stvara višak tečnosti", "In RA the membrane is inflamed and thickened and makes too much fluid"),
+                   ("Hrskavica i kost se vremenom razgrađuju (erozije)", "Cartilage and bone break down over time (erosions)"),
+                   ("Imunski sistem greškom napada sopstveni zglob", "The immune system attacks the joint by mistake")],
+        "boje": ["rezeda", "rezeda", "rezeda", "roze", "roze", "roze"],
+        "opis": ("Levo zdrav zglob, desno zglob sa reumatoidnim artritisom. Ilustracija: ORS.",
+                 "A healthy joint on the left and a joint with rheumatoid arthritis on the right. Illustration: ORS.")},
+    "ra-artroza": {"vrsta": "paneli", "paneli": [
+        ("ra-artroza", 200, 320, "Koleno sa artrozom: stanjena hrskavica, sužen zglobni prostor i koštani izraštaji na ivicama", "A knee with osteoarthritis: thinned cartilage, a narrowed joint space and bony spurs at the edges",
+         "Artroza", "Osteoarthritis",
+         "Hrskavica se troši i stanjuje, a na ivicama kostiju rastu koštani izraštaji. Najčešće zahvata kolena i kukove.", "The cartilage wears and thins, and bony spurs grow at the edges of the bones. It most often affects the knees and hips."),
+        ("ra-faza-2", 200, 320, "Koleno sa reumatoidnim artritisom: upaljena, zadebljana opna i oštećenja hrskavice i kosti", "A knee with rheumatoid arthritis: an inflamed, thickened membrane and damage to cartilage and bone",
+         "Reumatoidni artritis", "Rheumatoid arthritis",
+         "Zapaljenska autoimuna bolest: upaljena sinovijalna opna razgrađuje hrskavicu i kost. Najčešće zahvata male zglobove šaka i stopala.", "An inflammatory autoimmune disease: the inflamed synovial membrane breaks down cartilage and bone. It most often affects the small joints of the hands and feet."),
+    ], "opis": ("Artroza i RA nisu ista bolest i leče se drugim lekovima. Ilustracija: ORS.",
+                "Osteoarthritis and RA are not the same disease and are treated with different medicines. Illustration: ORS.")},
+    "ra-simptomi": {"vrsta": "ikone", "stavke": [
+        ("ra-ik-otok", "Bol, otok i toplota u više zglobova", "Pain, swelling and warmth in several joints"),
+        ("ra-ik-jutro", "Jutarnja ukočenost duža od pola sata", "Morning stiffness lasting more than half an hour"),
+        ("ra-ik-stopalo", "Bol pri hodu, kao po kamenčićima", "Pain when walking, as if on pebbles"),
+        ("ra-ik-umor", "Umor i malaksalost", "Tiredness and weakness")],
+        "opis": ("Najčešći prvi znaci reumatoidnog artritisa. Ilustracija: ORS.", "The most common early signs of rheumatoid arthritis. Illustration: ORS.")},
+    "ra-dijagnoza": {"vrsta": "ikone", "stavke": [
+        ("ra-ik-krv", "Analize krvi: SE i CRP", "Blood tests: ESR and CRP"),
+        ("ra-ik-antitela", "Antitela: RF i anti-CCP", "Antibodies: RF and anti-CCP"),
+        ("ra-ik-ultrazvuk", "Ultrazvuk zglobova", "Joint ultrasound"),
+        ("ra-ik-rendgen", "Rendgen šaka i stopala", "X-ray of the hands and feet")],
+        "opis": ("Reumatolog postavlja dijagnozu na osnovu pregleda, tegoba i analiza. Ilustracija: ORS.",
+                 "A rheumatologist makes the diagnosis based on the examination, symptoms and test results. Illustration: ORS.")},
+    "ra-lecenje": {"vrsta": "ikone", "stavke": [
+        ("ra-ik-tablete", "Lekovi koji menjaju tok bolesti, kao metotreksat", "Disease-modifying medicines such as methotrexate"),
+        ("ra-ik-injekcija", "Biološki i ciljani lekovi", "Biologic and targeted medicines"),
+        ("ra-ik-vezbe", "Fizikalna terapija i vežbe", "Physiotherapy and exercise"),
+        ("ra-ik-pomagala", "Pomagala za zaštitu zglobova", "Aids that protect the joints")],
+        "opis": ("Lečenje vodi reumatolog, a cilj je remisija ili niska aktivnost bolesti. Ilustracija: ORS.",
+                 "Treatment is led by a rheumatologist, and the goal is remission or low disease activity. Illustration: ORS.")},
+    "lup-koza": {"vrsta": "paneli", "paneli": [
+        ("lup-akutni", 240, 240, "Lice bez crta sa crvenilom u obliku leptira preko obraza i nosa i suncem u uglu", "A featureless face with butterfly-shaped redness over the cheeks and nose and the sun in the corner",
+         "Akutni kožni lupus", "Acute cutaneous lupus",
+         "Crvenilo lica u obliku leptira preko obraza i nosa, često posle izlaganja suncu.", "Butterfly-shaped redness over the cheeks and nose, often after sun exposure."),
+        ("lup-subakutni", 240, 240, "Ramena i gornji deo leđa sa prstenastim crvenim promenama i suncem u uglu", "Shoulders and upper back with ring-shaped red patches and the sun in the corner",
+         "Subakutni kožni lupus", "Subacute cutaneous lupus",
+         "Prstenaste ili ljuspaste crvene promene na ramenima, leđima i rukama, na delovima izloženim suncu. Obično ne ostavljaju ožiljke.", "Ring-shaped or scaly red patches on the shoulders, back and arms, on skin exposed to the sun. They usually do not leave scars."),
+        ("lup-diskoidni", 240, 240, "Glava otpozadi sa okruglim mestom bez kose i okruglim promenama na vratu i uhu", "The back of a head with a round bald patch and round patches on the neck and ear",
+         "Diskoidni lupus", "Discoid lupus",
+         "Okrugle ljuspaste promene koje mogu da ostave ožiljke. Na koži glave na tom mestu kosa može trajno da opadne.", "Round, scaly patches that can leave scars. On the scalp the hair in that spot can be lost for good."),
+    ], "opis": ("Oblici kožnog lupusa. Mogu da se jave sami ili uz sistemski lupus. Ilustracija: ORS.",
+                "Forms of cutaneous lupus. They can occur on their own or together with systemic lupus. Illustration: ORS.")},
+    "lup-telo": {"vrsta": "legenda", "slika": ("lup-telo", 300, 440, "Silueta tela sa 8 označenih mesta na kojima se javljaju simptomi lupusa", "Body outline with 8 marked places where lupus symptoms appear"),
+        "stavke": [("Izražen umor i povremeno povišena temperatura", "Severe tiredness and an occasional raised temperature"),
+                   ("Bolovi i otok zglobova, najčešće šaka, ručja i kolena", "Joint pain and swelling, most often in the hands, wrists and knees"),
+                   ("Crvenilo lica u obliku leptira preko obraza i nosa", "Butterfly-shaped redness over the cheeks and nose"),
+                   ("Ranice u ustima i nosu, pojačano opadanje kose", "Sores in the mouth and nose, increased hair loss"),
+                   ("Bleđenje i plavljenje prstiju na hladnoći (Rejnoov fenomen)", "Fingers turning pale and blue in the cold (Raynaud's phenomenon)"),
+                   ("Bol u grudima pri dubokom udahu", "Chest pain when breathing in deeply"),
+                   ("Otoci nogu i penušav urin kao znak zahvatanja bubrega", "Swollen legs and foamy urine as a sign of kidney involvement"),
+                   ("Promene u krvnoj slici", "Changes in the blood count")],
+        "opis": ("Najčešći simptomi lupusa. Retko se javljaju svi odjednom, a kod svake osobe bolest izgleda drugačije. Ilustracija: ORS.",
+                 "The most common symptoms of lupus. They rarely all appear at once, and the disease looks different in each person. Illustration: ORS.")},
+    "lup-uzroci": {"vrsta": "ikone", "stavke": [
+        ("lup-ik-nasledje", "Nasleđe", "Heredity"),
+        ("lup-ik-hormoni", "Ženski hormoni", "Female hormones"),
+        ("lup-ik-uv", "Ultraljubičasto zračenje sunca", "Ultraviolet radiation from the sun"),
+        ("lup-ik-virus", "Virusne infekcije i stres", "Viral infections and stress"),
+        ("lup-ik-pusenje", "Pušenje", "Smoking")],
+        "opis": ("Šta doprinosi nastanku lupusa i pogoršanjima. Lupus nije zarazan. Ilustracija: ORS.",
+                 "What contributes to lupus and its flares. Lupus is not contagious. Illustration: ORS.")},
+    "lup-sunce": {"vrsta": "ikone", "stavke": [
+        ("lup-ik-krema", "Krema sa faktorom 50", "Sunscreen with SPF 50"),
+        ("lup-ik-sesir", "Šešir", "A hat"),
+        ("lup-ik-odeca", "Odeća dugih rukava", "Long-sleeved clothing"),
+        ("lup-ik-sat", "Izbegavanje sunca između 11 i 16 časova", "Avoiding the sun between 11 and 16 h")],
+        "opis": ("Zaštita od sunca tokom cele godine. Ilustracija: ORS.", "Sun protection all year round. Illustration: ORS.")},
+})
+
+
 def figura_ilustracije(ime):
     f = ILUSTRACIJE_BOLESTI.get(ime)
     if not f:
         return ""
     _par(*f["opis"])
     slika = lambda n, w, h, alt: '<img src="%s%s.svg" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">' % (IL, n, html.escape(alt), w, h)
+    if f["vrsta"] == "ikone":
+        stavke = ""
+        for n, sr, en_ in f["stavke"]:
+            img = '<img src="%s%s.svg" alt="" width="160" height="160" loading="lazy" decoding="async">' % (IL, n)
+            _par(sr, en_)
+            EN_PAROVI.append((img + "<span>%s</span>" % sr, img + "<span>%s</span>" % en_))
+            stavke += '<li>%s<span>%s</span></li>' % (img, sr)
+        return '<figure class="ilustracija il-ikone"><ul class="il-ikone-lista il-n%d">%s</ul><figcaption>%s</figcaption></figure>' % (len(f["stavke"]), stavke, f["opis"][0])
     if f["vrsta"] == "paneli":
         paneli = ""
         for n, w, h, alt, alt_en, nas, nas_en, op, op_en in f["paneli"]:
@@ -3828,7 +3977,7 @@ STARE_STRANICE = {"O-nama": "o-nama.html", "Clanstvo": "clanstvo.html", "Predsed
 
 
 
-TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.add('js');var g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);if(c.contains('disleksija')){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='anonymous';f.href=(/\\/(cir|en)\\//.test(location.pathname)?'../':'')+'static/fonts/opendyslexic-latin-400-normal.woff2';document.head.appendChild(f)}var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno');addEventListener('pagereveal',function(e){if(e.viewTransition&&c.contains('mirno'))e.viewTransition.skipTransition()})}catch(e){}})()"
+TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.add('js');var g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);if(c.contains('disleksija')){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='anonymous';f.href=(/\\/(cir|en)\\//.test(location.pathname)?'../':'')+'static/fonts/opendyslexic-latin-400-normal.woff2';document.head.appendChild(f)}try{var s=JSON.parse(g('ors-saglasnost'));if(!s||s.v!==1||!s.d||Date.now()-s.d>31536e6)c.add('kol-ceka')}catch(e){c.add('kol-ceka')}var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno');addEventListener('pagereveal',function(e){if(e.viewTransition&&c.contains('mirno'))e.viewTransition.skipTransition()})}catch(e){}})()"
 
 # Prijava problema sa pristupačnošću (link u podnožju i u panelu Prikaz). Bez JavaScript-a link otvara mejl.
 PRIJAVA_PROBLEMA = """<dialog class="prijava-prozor" id="prijava-prozor" aria-labelledby="pp-prijava-naslov">
@@ -4483,6 +4632,12 @@ def _min_css(c):
 
 
 def _min_js(j):
+    """Umanjuje JS: rjsmin ako je instaliran (pip install rjsmin, kao u workflow-ima), inače samo skida prazne redove i // komentare."""
+    try:
+        import rjsmin
+        return rjsmin.jsmin(j)
+    except ImportError:
+        pass
     out = []
     for r in j.split("\n"):
         t = r.strip()
@@ -4497,8 +4652,12 @@ def napravi_sw(strane):
     import hashlib
     unapred = ["./", "offline.html", "static/css/style.css?v=" + VERZIJA["css"], "static/js/site.js?v=" + VERZIJA["js"],
                "static/img/favicon.svg", "static/img/icon-192.png"]
-    unapred += [i for i, m, _ in strane if i.startswith(("bolest-", "lek-", "dijagnoza-")) or i in (
+    stranice = [i for i, m, _ in strane if i.startswith(("bolest-", "lek-", "dijagnoza-")) or i in (
         "bolesti.html", "lekovi.html", "cesta-pitanja.html", "recnik.html", "nova-dijagnoza.html", "priprema-za-pregled.html", "dnevnik-simptoma.html", "kontakt.html")]
+    unapred += stranice
+    if CSS_STRANICE:   # stilovi stranica koje rade bez interneta (css_po_stranicama)
+        unapred.append("static/css/osnova.css?v=" + VERZIJA["osnova"])
+        unapred += sorted({"static/css/" + CSS_STRANICE[i] for i in ["index.html", "offline.html"] + stranice if i in CSS_STRANICE})
     verzija = hashlib.sha1(("|".join(unapred) + VERZIJA["css"] + VERZIJA["js"] + date.today().isoformat()).encode()).hexdigest()[:10]
     sw = """// Napravljeno automatski (build.py). Rad bez interneta za sajt ORS.
 const KES = 'ors-%(v)s';
@@ -4569,11 +4728,74 @@ def spoji_css(put):
     return re.sub(r'@import\s+"([^"]+)";', lambda m: spoji_css(os.path.join(os.path.dirname(put), m.group(1))), css)
 
 
+PODELA_CSS = PODELA          # iz css_po_stranici.py
+CSS_DELOVI = {}
+CSS_STRANICE = {}            # putanja stranice u dist (npr. "cir/index.html") -> "s-<heš>.css"
+
+
+def css_po_stranicama():
+    """Svaka stranica umesto style.css dobija osnova.css + s-<heš>.css sa pravilima koja na njoj mogu da pogode
+    (vidi css_po_stranici.py). ORS_CEO_CSS=1 isključuje (sve stranice ostaju na style.css)."""
+    if os.environ.get("ORS_CEO_CSS") == "1":
+        return
+    bezbedne = {"js"} | reci_iz_skripte(TEMA_SKRIPTA)
+    for put in (os.path.join(STATIC, "js", "site.js"), os.path.join(STATIC, "js", "cms-pregled.js")):
+        bezbedne |= reci_iz_skripte(open(put, encoding="utf-8").read())
+    for koren, dirs, fajlovi in os.walk(DIST):
+        if os.path.relpath(koren, DIST).split(os.sep)[0] == "static":
+            dirs[:] = []
+            continue
+        for ime in fajlovi:
+            if ime.endswith(".json"):   # skripte iz JSON-a (pretraga…) ubacuju HTML sa klasama
+                bezbedne |= klase_iz_teksta(open(os.path.join(koren, ime), encoding="utf-8", errors="ignore").read())
+    p = CssPoStranici(CSS_DELOVI["ostatak"], bezbedne)
+    stari = re.compile(r'<link rel="stylesheet" href="((?:\.\./)*)static/css/style\.css\?v=%s">' % VERZIJA["css"])
+    for koren, dirs, fajlovi in os.walk(DIST):
+        if os.path.relpath(koren, DIST).split(os.sep)[0] == "static":
+            dirs[:] = []
+            continue
+        for ime in fajlovi:
+            if not ime.endswith(".html"):
+                continue
+            put = os.path.join(koren, ime)
+            with open(put, encoding="utf-8") as f:
+                s = f.read()
+            m = stari.search(s)
+            if not m or "cms-pregled.js" in s:   # CMS pregled dobija sadržaj tek u pregledaču: ceo style.css
+                continue
+            fajl = p.za_stranicu(s)
+            rel = os.path.relpath(put, DIST).replace(os.sep, "/")
+            CSS_STRANICE[rel] = fajl
+            novo = ('<link rel="stylesheet" href="%sstatic/css/osnova.css?v=%s">\n<link rel="stylesheet" href="%sstatic/css/%s">'
+                    % (m.group(1), VERZIJA["osnova"], m.group(1), fajl))
+            with open(put, "w", encoding="utf-8") as f:
+                f.write(s[:m.start()] + novo + s[m.end():])
+    p.zapisi(os.path.join(DIST, "static", "css"))
+    ukupno = len(CSS_DELOVI["osnova"]) + len(CSS_DELOVI["ostatak"])
+    vel = sorted(len(c) for c in p.fajlovi.values())
+    print("CSS po stranici: %d stranica, %d različitih fajlova, ostatak %d–%d KB umesto %d KB (osnova %d KB)" % (
+        len(CSS_STRANICE), len(p.fajlovi), vel[0] // 1024, vel[-1] // 1024, len(CSS_DELOVI["ostatak"]) // 1024, len(CSS_DELOVI["osnova"]) // 1024)
+          if vel else "CSS po stranici: nijedna stranica (ceo style.css, %d KB)" % (ukupno // 1024))
+
+
 def pripremi_statiku():
     """Spaja sve CSS fajlove iz static/css/main.css u jedan umanjen style.css, umanjuje site.js i računa verzije za keš."""
     import hashlib
     css_d = os.path.join(DIST, "static", "css")
-    css = _min_css(_bez_nekoriscenih_tokena(spoji_css(os.path.join(STATIC, "css", "main.css"))))
+    # oznaka posle layout-a deli style.css na osnovu (ista za sve stranice) i ostatak koji se filtrira po stranici
+    # (css_po_stranici.py, poziva se iz css_po_stranicama() kad su sve stranice napisane)
+    glavni = os.path.join(STATIC, "css", "main.css")
+    izvor = open(glavni, encoding="utf-8").read()
+    posle = '@import "layout/layout.css";'
+    if izvor.count(posle) != 1:
+        raise SystemExit("main.css: ne nalazim tačno jedan red " + posle)
+    izvor = izvor.replace(posle, posle + "\n" + PODELA_CSS)
+    spojeno = re.sub(r'@import\s+"([^"]+)";', lambda m: spoji_css(os.path.join(os.path.dirname(glavni), m.group(1))), izvor)
+    css_p = _min_css(_bez_nekoriscenih_tokena(spojeno))
+    if css_p.count(PODELA_CSS) != 1:
+        raise SystemExit("CSS podela: oznaka %s se izgubila pri umanjivanju" % PODELA_CSS)
+    css = css_p.replace(PODELA_CSS, "")
+    CSS_DELOVI["osnova"], CSS_DELOVI["ostatak"] = css_p.split(PODELA_CSS)
     # izvorni delovi su spojeni u style.css, pa ne idu na server
     shutil.rmtree(css_d, ignore_errors=True)
     os.makedirs(css_d)
@@ -4584,6 +4806,9 @@ def pripremi_statiku():
     with open(js_p, "w", encoding="utf-8") as f:
         f.write(js)
     VERZIJA["css"] = hashlib.sha1(css.encode()).hexdigest()[:8]
+    VERZIJA["osnova"] = hashlib.sha1(CSS_DELOVI["osnova"].encode()).hexdigest()[:8]
+    with open(os.path.join(css_d, "osnova.css"), "w", encoding="utf-8") as f:
+        f.write(CSS_DELOVI["osnova"])
     VERZIJA["js"] = hashlib.sha1(js.encode()).hexdigest()[:8]
 
 
@@ -4737,7 +4962,7 @@ def napravi():
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
                     tekst_pretrage[pismo][ime] = reci_za_pretragu(s)
-            s = dodaj_image_reveal(verzija_slika(uz_avif(odgovorne_svuda(bez_mrtvih_linkova(s)))))
+            s = prvi_ekran(dodaj_image_reveal(verzija_slika(uz_avif(odgovorne_svuda(bez_mrtvih_linkova(s))))))
             cilj = os.path.join(DIST, PREFIKS[pismo], ime)
             with open(cilj, "w", encoding="utf-8") as f:
                 f.write(s)
@@ -4795,7 +5020,6 @@ def napravi():
                              {"src": "static/img/icon-512.png", "sizes": "512x512", "type": "image/png"},
                              {"src": "static/img/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]},
                   f, ensure_ascii=False)
-    napravi_sw(strane)
     napravi_biltene(arhiva)
     napravi_mesecne_biltene(arhiva)
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
@@ -4810,6 +5034,8 @@ def napravi():
         f.write("Contact: mailto:%s\nExpires: %s\nPreferred-Languages: sr, en\nCanonical: %s/.well-known/security.txt\n" % (BEZBEDNOST_KONTAKT, istek, SAJT_URL))
     napravi_og_slike()
     mreze_novih = napravi_slike_za_mreze(ARHIVA)
+    css_po_stranicama()   # posle svih HTML fajlova (i biltena), pre service worker-a koji ih unapred čuva
+    napravi_sw(strane)
     en.sacuvaj_nedostaje()
     print("Slike za mreže: %d vesti od %d. (%d novih)" % (len(_vesti_za_mreze(ARHIVA)), MREZE_OD_GODINE, mreze_novih))
     if avif_ukupno:
