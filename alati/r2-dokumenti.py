@@ -1,0 +1,67 @@
+"""Šalje dokumente iz static/ors-fajlovi/ u R2 bucket „ors-fajlovi“ (ključ ors-fajlovi/<putanja>).
+Šalje samo nove i promenjene fajlove (poređenje MD5/ETag), ništa ne briše.
+
+Potrebno: CLOUDFLARE_API_TOKEN (dozvola Workers R2 Storage: Edit) i CLOUDFLARE_ACCOUNT_ID.
+    python3 alati/r2-dokumenti.py            # šalje
+    python3 alati/r2-dokumenti.py --suvo     # samo kaže šta bi poslao
+Koristi ga objava.yml kad je promenljiva R2_DOKUMENTI=da; vidi cloudflare/SELIDBA.md."""
+import hashlib, json, mimetypes, os, sys, urllib.parse, urllib.request
+
+BUCKET = os.environ.get("R2_BUCKET", "ors-fajlovi")
+IZVOR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "static", "ors-fajlovi")
+API = "https://api.cloudflare.com/client/v4/accounts/%s/r2/buckets/%s/objects" % (
+    os.environ.get("CLOUDFLARE_ACCOUNT_ID", ""), BUCKET)
+TOKEN = os.environ.get("CLOUDFLARE_API_TOKEN", "")
+
+
+def zahtev(metod, url, telo=None, tip=None):
+    z = urllib.request.Request(url, data=telo, method=metod, headers={"Authorization": "Bearer " + TOKEN})
+    if tip:
+        z.add_header("Content-Type", tip)
+    with urllib.request.urlopen(z, timeout=300) as o:
+        return json.load(o)
+
+
+def postojeci():
+    """{ključ: etag} za sve objekte pod ors-fajlovi/."""
+    out, kursor = {}, ""
+    while True:
+        q = {"prefix": "ors-fajlovi/", "per_page": 1000}
+        if kursor:
+            q["cursor"] = kursor
+        r = zahtev("GET", API + "?" + urllib.parse.urlencode(q))
+        for o in r.get("result") or []:
+            out[o["key"]] = (o.get("etag") or "").strip('"')
+        kursor = (r.get("result_info") or {}).get("cursor")
+        if not kursor or not (r.get("result_info") or {}).get("is_truncated"):
+            return out
+
+
+def main():
+    suvo = "--suvo" in sys.argv
+    if not os.path.isdir(IZVOR):
+        sys.exit("Nema %s (prvo preuzmite dokumente iz izdanja „dokumenti“)." % IZVOR)
+    if not (TOKEN and os.environ.get("CLOUDFLARE_ACCOUNT_ID")):
+        sys.exit("Nedostaju CLOUDFLARE_API_TOKEN i/ili CLOUDFLARE_ACCOUNT_ID.")
+    ima = postojeci()
+    poslato = isti = 0
+    for koren, _, fajlovi in os.walk(IZVOR):
+        for ime in sorted(fajlovi):
+            if ime.startswith("._") or ime == ".DS_Store":
+                continue
+            put = os.path.join(koren, ime)
+            kljuc = "ors-fajlovi/" + os.path.relpath(put, IZVOR).replace(os.sep, "/")
+            podaci = open(put, "rb").read()
+            if ima.get(kljuc) == hashlib.md5(podaci).hexdigest():
+                isti += 1
+                continue
+            print(("bi poslao " if suvo else "šaljem ") + kljuc)
+            if not suvo:
+                tip = mimetypes.guess_type(ime)[0] or "application/octet-stream"
+                zahtev("PUT", API + "/" + urllib.parse.quote(kljuc, safe="/"), podaci, tip)
+            poslato += 1
+    print("R2 %s: %d %s, %d već isto." % (BUCKET, poslato, "za slanje" if suvo else "poslato", isti))
+
+
+if __name__ == "__main__":
+    main()
