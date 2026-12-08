@@ -86,6 +86,31 @@ def koleno():
             f'<path d="M46 63 l4 -3 l4 3 l4 -3 l4 3 l4 -3 l4 3 l4 -3 l4 3" fill="none" stroke="{R}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>')
 
 
+def oko_kap():
+    oko = (f'<path d="M24 50 Q62 18 100 50 Q62 82 24 50 Z" fill="{B}" stroke="{T}" stroke-width="3" stroke-linejoin="round"/>'
+           f'<circle cx="62" cy="50" r="13" fill="{Z}"/><circle cx="62" cy="50" r="5.5" fill="{T}"/><circle cx="66" cy="46" r="2.2" fill="{B}"/>')
+    kap = f'<path d="M62 70 C62 70 48 88 48 97 a14 14 0 0 0 28 0 C76 88 62 70 62 70 Z" fill="{RS}" stroke="{R}" stroke-width="3" stroke-linejoin="round"/>'
+    return oko + kap
+
+
+def stopalo():
+    noga = f'<path d="M36 18 L58 18 L60 66 Q64 76 78 80 L100 84 Q112 87 110 98 Q108 106 96 106 L44 106 Q32 106 32 94 Z" fill="{B}" stroke="{T}" stroke-width="3" stroke-linejoin="round"/>'
+    palac = f'<circle cx="100" cy="95" r="15" fill="{R}" opacity=".22"/><circle cx="100" cy="95" r="6.5" fill="{R}"/>'
+    return noga + palac
+
+
+def sudovi():
+    grane = [(62, 104, 62, 70), (62, 70, 40, 46), (62, 70, 86, 44), (40, 46, 30, 24), (40, 46, 50, 22), (86, 44, 78, 22), (86, 44, 100, 28)]
+    o, i = _linije(grane[:3], 8)
+    o2, i2 = _linije(grane[3:], 4)
+    upala = f'<circle cx="86" cy="44" r="13" fill="{R}" opacity=".22"/><circle cx="86" cy="44" r="5" fill="{R}"/>'
+    return o + i + o2 + i2 + upala
+
+
+def stepenice():
+    st = f'<path d="M18 108 H50 V90 H74 V72 H98 V54 H112" fill="none" stroke="{Z}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+    return st
+
 ILUSTRACIJE = {
     "reumatoidni-artritis": lambda: _svg(saka(), "Šaka sa upaljenim zglobovima"),
     "psorijazni-artritis": lambda: _svg(saka(Z, nokti=True), "Šaka sa promenama na noktima"),
@@ -96,4 +121,9 @@ ILUSTRACIJE = {
     "osteoporoza": lambda: _svg(kost(), "Kost sa smanjenom gustinom"),
     "osteoartroza": lambda: _svg(koleno(), "Zglob kolena"),
     "juvenilni-artritis": lambda: _svg(figura(dete=True, tacke=[(56, 90)], lopta=True), "Dete sa loptom"),
+    "sjogrenov-sindrom": lambda: _svg(oko_kap(), "Oko i kap, simbol suvoće"),
+    "giht": lambda: _svg(stopalo(), "Stopalo sa upaljenim nožnim palcem"),
+    "polimijalgija-reumatika": lambda: _svg(figura(tacke=[(46, 56), (78, 56), (56, 80), (68, 80)]), "Telo sa bolnim ramenima i kukovima"),
+    "vaskulitisi": lambda: _svg(sudovi(), "Krvni sud koji se grana"),
+    "dermatomiozitis-polimiozitis": lambda: _svg(stepenice() + figura(tacke=[(46, 58), (78, 58), (55, 88), (69, 88)]), "Osoba kojoj je teško da se penje uz stepenice"),
 }

@@ -520,5 +520,145 @@
   "foto_url": "https://unsplash.com/photos/yhTtJm0E_hk",
   "alt_en": "Black-and-white photo of an eye exam with a phoropter, doctor adjusting the device",
   "alt_sr": "Crno-bela fotografija pregleda vida foropterom, lekar podešava aparat"
+ },
+ {
+  "ime": "sj-oci",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: žena zabacuje glavu i ukapava veštačke suze, a pored su kapljice, bočica kapi i čaša vode",
+  "alt_en": "Illustration: a woman tilts her head back to put in artificial tears, with droplets, a bottle of drops and a glass of water"
+ },
+ {
+  "ime": "sj-usta",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: flaša vode, čaša sa slamkom, žvakaće gume bez šećera, četkica i pasta za zube",
+  "alt_en": "Illustration: a water bottle, a glass with a straw, sugar-free chewing gum, a toothbrush and toothpaste"
+ },
+ {
+  "ime": "sj-analize",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: epruvete sa krvlju, traka za Širmerov test i lupa koja prikazuje tkivo pljuvačne žlezde sa zapaljenskim ćelijama",
+  "alt_en": "Illustration: blood test tubes, a Schirmer test strip and a magnifying glass showing salivary gland tissue with inflammatory cells"
+ },
+ {
+  "ime": "sj-zivot",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: ovlaživač vazduha, biljka, naočare, kapi za oči i krema na stolu ispod prozora",
+  "alt_en": "Illustration: a humidifier, a plant, glasses, eye drops and cream on a table below a window"
+ },
+ {
+  "ime": "gh-stopalo",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: noga odmara na jastuku, zglob nožnog palca je označen roze sjajem, a pored su obloga sa ledom i čaša vode",
+  "alt_en": "Illustration: a leg rests on a cushion with the big toe joint marked by a pink glow, next to an ice pack and a glass of water"
+ },
+ {
+  "ime": "gh-kristali",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: mikroskop i lupa koja prikazuje kristale mokraćne kiseline u obliku iglica",
+  "alt_en": "Illustration: a microscope and a magnifying glass showing needle-shaped uric acid crystals"
+ },
+ {
+  "ime": "gh-lekovi",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: kutija za lekove po danima u nedelji i grafikon na kome mokraćna kiselina pada do ciljne vrednosti",
+  "alt_en": "Illustration: a weekly pill box and a chart showing uric acid falling to the target level"
+ },
+ {
+  "ime": "gh-voda",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: bokal i čaša vode, paradajz, krastavac, zelena salata i mleko",
+  "alt_en": "Illustration: a jug and glass of water, a tomato, a cucumber, lettuce and milk"
+ },
+ {
+  "ime": "pmr-jutro",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: stariji čovek ujutru sedi na ivici kreveta, a ramena i kukovi su označeni roze sjajem",
+  "alt_en": "Illustration: an older man sits on the edge of the bed in the morning, with his shoulders and hips marked by a pink glow"
+ },
+ {
+  "ime": "pmr-glava",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: profil glave sa upaljenom arterijom na slepoočnici, oko i znak upozorenja",
+  "alt_en": "Illustration: a head in profile with an inflamed artery at the temple, an eye and a warning sign"
+ },
+ {
+  "ime": "pmr-lekovi",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: grafikon doze koja se stepenasto smanjuje, šolja čaja i kutija sa tabletama",
+  "alt_en": "Illustration: a chart of a dose decreasing step by step, a cup of tea and a pill box"
+ },
+ {
+  "ime": "pmr-setnja",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: dvoje starijih ljudi šeta parkom po sunčanom danu",
+  "alt_en": "Illustration: two older people walking in a park on a sunny day"
+ },
+ {
+  "ime": "vas-sudovi",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: krvni sud koji se grana u sve manje sudove i lupa sa presekom zadebljalog, upaljenog zida krvnog suda",
+  "alt_en": "Illustration: a blood vessel branching into smaller vessels and a magnifying glass showing a cross-section of a thickened, inflamed vessel wall"
+ },
+ {
+  "ime": "vas-organi",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: figura sa označenim mestima koja vaskulitis može da zahvati i ikone nosa, pluća, oka, bubrega i kože",
+  "alt_en": "Illustration: a figure with marked places that vasculitis can affect, and icons of the nose, lungs, eye, kidney and skin"
+ },
+ {
+  "ime": "vas-analize",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: epruvete sa krvlju, čašica za uzorak urina i laboratorijski nalaz",
+  "alt_en": "Illustration: blood test tubes, a urine sample cup and a lab report"
+ },
+ {
+  "ime": "vas-zivot",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: kalendar sa označenim kontrolama, aparat za merenje pritiska, jabuka i flaster posle vakcine",
+  "alt_en": "Illustration: a calendar with check-ups marked, a blood pressure monitor, an apple and a plaster after a vaccine"
+ },
+ {
+  "ime": "mio-stepenice",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: žena se penje uz stepenice držeći se za rukohvat, a ramena i butine su označeni roze sjajem",
+  "alt_en": "Illustration: a woman climbs the stairs holding the handrail, with her shoulders and thighs marked by a pink glow"
+ },
+ {
+  "ime": "mio-koza",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: šaka sa ljubičastim promenama preko zglobova prstiju, sunce i krema za zaštitu od sunca",
+  "alt_en": "Illustration: a hand with purple patches over the knuckles, the sun and a tube of sunscreen"
+ },
+ {
+  "ime": "mio-analize",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: epruvete sa krvlju, lupa sa mišićnim vlaknima i zapaljenskim ćelijama i pluća",
+  "alt_en": "Illustration: blood test tubes, a magnifying glass showing muscle fibres with inflammatory cells, and lungs"
+ },
+ {
+  "ime": "mio-vezbe",
+  "ilustracija": true,
+  "autor": "ORS",
+  "alt_sr": "Ilustracija: žena sedi na stolici i vežba sa elastičnom trakom, a fizioterapeut je posmatra i bodri",
+  "alt_en": "Illustration: a woman sits on a chair exercising with a resistance band while a physiotherapist watches and encourages her"
  }
 ]

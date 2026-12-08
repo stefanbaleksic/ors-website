@@ -2285,6 +2285,21 @@ ILUSTRACIJE_PRICE_BOLESTI = {
     "juvenilni-artritis": ("il-jia-dete",
         "Ilustracija: dete šutira loptu dok roditelj stoji pored, a koleno deteta je označeno roze bojom",
         "Illustration: a child kicks a ball while a parent stands nearby, with the child's knee marked in pink"),
+    "sjogrenov-sindrom": ("il-sj-oci",
+        "Ilustracija: žena zabacuje glavu i ukapava veštačke suze, a pored su čaša vode i kapljice",
+        "Illustration: a woman tilts her head back to put in artificial tears, next to a glass of water and droplets"),
+    "giht": ("il-gh-stopalo",
+        "Ilustracija: stopalo odmara na jastuku, nožni palac je označen roze sjajem, a pored su obloga sa ledom i čaša vode",
+        "Illustration: a foot rests on a cushion with the big toe marked by a pink glow, next to an ice pack and a glass of water"),
+    "polimijalgija-reumatika": ("il-pmr-jutro",
+        "Ilustracija: stariji čovek sedi na ivici kreveta ujutru, a ramena i kukovi su označeni roze sjajem",
+        "Illustration: an older man sits on the edge of the bed in the morning, with his shoulders and hips marked by a pink glow"),
+    "vaskulitisi": ("il-vas-sudovi",
+        "Ilustracija: krvni sud koji se grana u sve manje sudove, sa uvećanim presekom upaljenog zida",
+        "Illustration: a blood vessel branching into smaller and smaller vessels, with an enlarged cross-section of an inflamed wall"),
+    "dermatomiozitis-polimiozitis": ("il-mio-stepenice",
+        "Ilustracija: žena se penje uz stepenice držeći se za rukohvat, a butine i ramena su označeni roze sjajem",
+        "Illustration: a woman climbs the stairs holding the handrail, with her thighs and shoulders marked by a pink glow"),
 }
 
 
@@ -2578,7 +2593,9 @@ def _izvori_slika_bolesti():
     p = os.path.join(SLIKE_BOLESTI, "izvori.json")
     if not os.path.exists(p):
         return {}
-    return {x["ime"]: x for x in json.load(open(p, encoding="utf-8")) if os.path.exists(os.path.join(SLIKE_BOLESTI, x["ime"] + ".jpg"))}
+    return {x["ime"]: x for x in json.load(open(p, encoding="utf-8"))
+            if os.path.exists(os.path.join(SLIKE_BOLESTI, "ilustracije", x["ime"] + ".svg") if x.get("ilustracija")
+                              else os.path.join(SLIKE_BOLESTI, x["ime"] + ".jpg"))}
 
 
 def figura_bolesti(ime, izvori):
@@ -2586,6 +2603,9 @@ def figura_bolesti(ime, izvori):
     if not s:
         return ""
     _par(s["alt_sr"], s["alt_en"])
+    if s.get("ilustracija"):   # sopstvena ilustracija ORS-a (alati/ilustracije-bolesti-nove.py), 3:2
+        return ('<figure class="hrana-slika hrana-slika-siroka"><img src="{{ROOT}}static/img/bolesti/ilustracije/%s.svg" alt="%s" width="1200" height="800" loading="lazy" decoding="async">'
+                '<figcaption>Ilustracija: ORS</figcaption></figure>' % (ime, html.escape(s["alt_sr"])))
     utm = "?utm_source=ors_rs&utm_medium=referral"
     p = "{{ROOT}}static/img/bolesti/"
     return ('<figure class="hrana-slika hrana-slika-siroka"><img src="%s%s.jpg" srcset="%s%s-640.jpg 640w, %s%s.jpg 1200w" sizes="(min-width: 1000px) 760px, 100vw" alt="%s" width="1200" height="800" loading="lazy" decoding="async">'
@@ -2614,7 +2634,8 @@ def sekcija_vodic(x, izvori):
 def pregled_bolesti(pregled, izvori):
     stavke = ""
     for pid, n, opis, ime in pregled:
-        img = ('<img src="{{ROOT}}static/img/bolesti/%s-640.jpg" alt="" width="640" height="427" loading="lazy" decoding="async">' % ime) if ime in izvori else ""
+        img = ('<img src="{{ROOT}}static/img/bolesti/%s" alt="" width="640" height="427" loading="lazy" decoding="async">'
+               % (("ilustracije/%s.svg" if izvori[ime].get("ilustracija") else "%s-640.jpg") % ime)) if ime in izvori else ""
         stavke += '<li><a href="#%s">%s<span class="pregled-naslov">%s</span><span class="pregled-opis">%s</span></a></li>' % (pid, img, n, opis)
     return ('<nav class="ishrana-pregled" aria-labelledby="pregled-naslov"><h2 id="pregled-naslov">Kratak pregled</h2>'
             '<p>Izaberite temu ili čitajte redom; duži delovi teksta otvaraju se na „Pročitajte ceo tekst“.</p><ul>%s</ul>'
@@ -3086,6 +3107,11 @@ TEME_BOLESTI = {
     "osteoporoza": ("Osteoporoza", "Osteoporosis", r"osteoporoz"),
     "osteoartroza": ("Osteoartroza", "Osteoarthritis", r"osteoartroz|\bartroz"),
     "juvenilni-artritis": ("Juvenilni artritis", "Juvenile arthritis", r"juvenil|dečij\w* reumat|dec\w* obolel"),
+    "sjogrenov-sindrom": ("Šegrenov sindrom", "Sjögren's syndrome", r"sj[oö]gren|šegren"),
+    "giht": ("Giht", "Gout", r"\bgiht"),
+    "polimijalgija-reumatika": ("Polimijalgija reumatika", "Polymyalgia rheumatica", r"polimijalg"),
+    "vaskulitisi": ("Vaskulitisi", "Vasculitis", r"vaskulit"),
+    "dermatomiozitis-polimiozitis": ("Miozitisi", "Myositis", r"miozit"),
 }
 for _t, (_n, _ne, _r) in TEME_BOLESTI.items():
     TEME[_t] = (_n, "Vesti, predavanja i tekstovi o temi: %s." % _n.lower().replace("lupus", "lupus"), "bolesti")
