@@ -20,7 +20,7 @@ export default {
     let kljuc;
     try { kljuc = "ors-fajlovi/" + decodeURIComponent(url.pathname.slice(PREFIKS.length)); }
     catch { return new Response("Neispravna adresa", { status: 400 }); }
-    if (kljuc.includes("..")) return new Response("Neispravna adresa", { status: 400 });
+    if (kljuc.split("/").includes("..")) return new Response("Neispravna adresa", { status: 400 });
 
     const objekat = await env.FAJLOVI.get(kljuc, { range: request.headers, onlyIf: request.headers });
     if (!objekat) return env.ASSETS.fetch(request);
