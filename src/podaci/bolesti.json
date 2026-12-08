@@ -346,5 +346,155 @@
     "en": "Juvenile idiopathic arthritis: signs in children, forms of the disease, treatment by a paediatric rheumatologist, eye checks, school and support for parents."
    }
   }
+ },
+ {
+  "slug": "sjogrenov-sindrom",
+  "naziv": "Šegrenov sindrom",
+  "naziv_mali": "Šegrenov sindrom",
+  "ukratko": "Autoimuna bolest koja izaziva suvoću očiju i usta, umor i bol u zglobovima.",
+  "uvod": "Šegrenov sindrom se često godinama ne prepoznaje, jer suvoću ljudi pripisuju godinama. Uz redovnu negu i kontrole većina obolelih živi normalnim životom.",
+  "sta_je": "",
+  "simptomi": "",
+  "lecenje": "",
+  "zivot": "",
+  "ors": "<ul><li>razgovor sa helperom koji i sam živi sa reumatskom bolešću</li><li>okrugli stolovi i predavanja o retkim autoimunim bolestima</li><li>poziv za učešće u istraživanjima o Šegrenovom sindromu, kada ih ima</li></ul>",
+  "kratko_ime": "Šegrenov sindrom",
+  "kratko_en": "Sjögren's syndrome",
+  "ukratko3": {
+   "sr": "Šegrenov sindrom je autoimuna bolest u kojoj imunski sistem napada žlezde za suze i pljuvačku, pa su oči i usta suvi. Česti su i umor i bol u zglobovima, a kod dela obolelih bolest zahvata i druge organe. Veštačke suze, nega zuba i redovne kontrole kod reumatologa najviše pomažu.",
+   "en": "Sjögren's syndrome is an autoimmune disease in which the immune system attacks the tear and saliva glands, so the eyes and mouth are dry. Fatigue and joint pain are also common, and in some people the disease affects other organs. Artificial tears, dental care and regular check-ups with a rheumatologist help most."
+  },
+  "ukratko3_provera": "nacrt 8.12.2026",
+  "seo": {
+   "naslov": {
+    "sr": "Šegrenov sindrom: suve oči i usta, simptomi i lečenje",
+    "en": "Sjögren's syndrome: dry eyes and mouth, symptoms and treatment"
+   },
+   "opis": {
+    "sr": "Šegrenov (Sjögrenov) sindrom: suve oči i usta, umor, bol u zglobovima. Kako se postavlja dijagnoza, kako se leči i šta pomaže svakog dana.",
+    "en": "Sjögren's syndrome: dry eyes and mouth, fatigue, joint pain. How it is diagnosed, how it is treated and what helps every day."
+   }
+  },
+  "materijali": []
+ },
+ {
+  "slug": "giht",
+  "naziv": "Giht (ulozi)",
+  "naziv_mali": "giht",
+  "ukratko": "Nagli, veoma bolni napadi zapaljenja zgloba zbog kristala mokraćne kiseline.",
+  "uvod": "Giht je najčešći zapaljenski artritis kod odraslih. Kada se mokraćna kiselina trajno spusti lekovima, napadi prestaju i zglobovi ostaju sačuvani.",
+  "sta_je": "",
+  "simptomi": "",
+  "lecenje": "",
+  "zivot": "",
+  "ors": "<ul><li>razgovor sa helperom koji i sam živi sa reumatskom bolešću</li><li>priručnik o ishrani kod reumatskih bolesti</li></ul>",
+  "kratko_ime": "Giht",
+  "kratko_en": "Gout",
+  "ukratko3": {
+   "sr": "Giht nastaje kada se višak mokraćne kiseline taloži u zglobovima u obliku kristala i izaziva nagle, veoma bolne napade, najčešće u nožnom palcu. Napad se smiruje lekovima koji se uzimaju što ranije. Nove napade sprečava lek za snižavanje mokraćne kiseline koji se pije svakog dana, uz vodu i manje alkohola i zaslađenih pića.",
+   "en": "Gout develops when excess uric acid settles in the joints as crystals and causes sudden, very painful attacks, most often in the big toe. An attack is calmed with medicines taken as early as possible. New attacks are prevented by a uric acid–lowering medicine taken every day, together with water and less alcohol and sugary drinks."
+  },
+  "ukratko3_provera": "nacrt 8.12.2026",
+  "seo": {
+   "naslov": {
+    "sr": "Giht (ulozi): napad, mokraćna kiselina i lečenje",
+    "en": "Gout: attacks, uric acid and treatment"
+   },
+   "opis": {
+    "sr": "Giht ili ulozi: zašto nastaje napad u nožnom palcu, kako se leči, zašto se alopurinol pije svakog dana i šta jesti i piti.",
+    "en": "Gout: why an attack in the big toe happens, how it is treated, why allopurinol is taken every day and what to eat and drink."
+   }
+  },
+  "materijali": []
+ },
+ {
+  "slug": "polimijalgija-reumatika",
+  "naziv": "Polimijalgija reumatika",
+  "naziv_mali": "polimijalgija reumatika",
+  "ukratko": "Bol i ukočenost ramena i kukova kod osoba starijih od 50 godina.",
+  "uvod": "Polimijalgija reumatika je najčešća zapaljenska reumatska bolest starijih osoba. Dobro se leči, a važno je znati znake arteritisa koji traže hitan pregled.",
+  "sta_je": "",
+  "simptomi": "",
+  "lecenje": "",
+  "zivot": "",
+  "ors": "<ul><li>razgovor sa helperom koji i sam živi sa reumatskom bolešću</li><li>saveti o lekovima i kortikosteroidima na stranici Lekovi i terapije</li></ul>",
+  "kratko_ime": "Polimijalgija",
+  "kratko_en": "Polymyalgia",
+  "ukratko3": {
+   "sr": "Polimijalgija reumatika je zapaljenska bolest koja posle 50. godine izaziva bol i jaku jutarnju ukočenost ramena, vrata i kukova. Leči se malim dozama kortikosteroida, koje se smanjuju polako, tokom više od godinu dana. Nova glavobolja, bol u vilici pri žvakanju ili promena vida znače da se odmah javite lekaru.",
+   "en": "Polymyalgia rheumatica is an inflammatory disease that, after the age of 50, causes pain and severe morning stiffness in the shoulders, neck and hips. It is treated with low doses of corticosteroids, which are reduced slowly over more than a year. A new headache, jaw pain when chewing or a change in vision mean you should see a doctor at once."
+  },
+  "ukratko3_provera": "nacrt 8.12.2026",
+  "seo": {
+   "naslov": {
+    "sr": "Polimijalgija reumatika: bol u ramenima i kukovima, lečenje",
+    "en": "Polymyalgia rheumatica: shoulder and hip pain, treatment"
+   },
+   "opis": {
+    "sr": "Polimijalgija reumatika: bol i ukočenost ramena i kukova posle 50. godine, lečenje kortikosteroidima i znaci arteritisa koji traže hitan pregled.",
+    "en": "Polymyalgia rheumatica: pain and stiffness in the shoulders and hips after 50, corticosteroid treatment and signs of arteritis that need urgent care."
+   }
+  },
+  "materijali": []
+ },
+ {
+  "slug": "vaskulitisi",
+  "naziv": "Vaskulitisi",
+  "naziv_mali": "vaskulitis",
+  "ukratko": "Grupa retkih bolesti sa zapaljenjem krvnih sudova; tegobe zavise od zahvaćenih organa.",
+  "uvod": "Vaskulitisi su retki i često se teško prepoznaju, jer liče na druge bolesti. Savremeno lečenje kod većine obolelih smiruje bolest.",
+  "sta_je": "",
+  "simptomi": "",
+  "lecenje": "",
+  "zivot": "",
+  "ors": "<ul><li>razgovor sa helperom koji i sam živi sa reumatskom bolešću</li><li>okrugli stolovi i predavanja o retkim autoimunim bolestima</li></ul>",
+  "kratko_ime": "Vaskulitisi",
+  "kratko_en": "Vasculitis",
+  "ukratko3": {
+   "sr": "Vaskulitisi su retke bolesti u kojima se zapale zidovi krvnih sudova, pa organi koje oni snabdevaju dobijaju manje krvi. Tegobe zavise od zahvaćenih organa: koža, nos i sinusi, pluća, bubrezi, nervi ili oči. Leče se kortikosteroidima i lekovima koji smiruju imunski sistem, uz redovne analize krvi i mokraće.",
+   "en": "Vasculitis is a group of rare diseases in which the walls of blood vessels become inflamed, so the organs they supply get less blood. Symptoms depend on the organs affected: the skin, nose and sinuses, lungs, kidneys, nerves or eyes. It is treated with corticosteroids and medicines that calm the immune system, with regular blood and urine tests."
+  },
+  "ukratko3_provera": "nacrt 8.12.2026",
+  "seo": {
+   "naslov": {
+    "sr": "Vaskulitisi: zapaljenje krvnih sudova, simptomi i lečenje",
+    "en": "Vasculitis: inflammation of blood vessels, symptoms and treatment"
+   },
+   "opis": {
+    "sr": "Vaskulitisi: vrste po veličini krvnih sudova, ANCA vaskulitisi, arteritis džinovskih ćelija, simptomi, dijagnoza, lečenje i zaštita od infekcija.",
+    "en": "Vasculitis: types by blood vessel size, ANCA vasculitis, giant cell arteritis, symptoms, diagnosis, treatment and protection from infections."
+   }
+  },
+  "materijali": []
+ },
+ {
+  "slug": "dermatomiozitis-polimiozitis",
+  "naziv": "Dermatomiozitis i polimiozitis",
+  "naziv_mali": "miozitis",
+  "ukratko": "Zapaljenske bolesti mišića sa slabošću ramena i kukova; kod dermatomiozitisa i promene na koži.",
+  "uvod": "Miozitisi su retke bolesti, ali se dobro leče kada se prepoznaju na vreme. Uz lekove, pravilno dozirane vežbe vraćaju snagu.",
+  "sta_je": "",
+  "simptomi": "",
+  "lecenje": "",
+  "zivot": "",
+  "ors": "<ul><li>razgovor sa helperom koji i sam živi sa reumatskom bolešću</li><li>Tai-Chi i joga za članove, kada lekar dozvoli vežbanje</li></ul>",
+  "kratko_ime": "Miozitisi",
+  "kratko_en": "Myositis",
+  "ukratko3": {
+   "sr": "Dermatomiozitis i polimiozitis su retke autoimune bolesti u kojima imunski sistem napada mišiće, pa slabe ramena, kukovi i butine. Kod dermatomiozitisa javlja se i osip na kapcima, zglobovima prstiju i koži izloženoj suncu. Leče se kortikosteroidima i drugim lekovima koji smiruju imunski sistem, uz vežbe koje postepeno vraćaju snagu.",
+   "en": "Dermatomyositis and polymyositis are rare autoimmune diseases in which the immune system attacks the muscles, so the shoulders, hips and thighs become weak. Dermatomyositis also causes a rash on the eyelids, knuckles and sun-exposed skin. They are treated with corticosteroids and other medicines that calm the immune system, with exercise that gradually restores strength."
+  },
+  "ukratko3_provera": "nacrt 8.12.2026",
+  "seo": {
+   "naslov": {
+    "sr": "Dermatomiozitis i polimiozitis: slabost mišića i lečenje",
+    "en": "Dermatomyositis and polymyositis: muscle weakness and treatment"
+   },
+   "opis": {
+    "sr": "Dermatomiozitis i polimiozitis (miozitisi): slabost mišića ramena i kukova, promene na koži, dijagnoza, lečenje i vežbe za vraćanje snage.",
+    "en": "Dermatomyositis and polymyositis (myositis): weakness of the shoulder and hip muscles, skin changes, diagnosis, treatment and exercise to regain strength."
+   }
+  },
+  "materijali": []
  }
 ]

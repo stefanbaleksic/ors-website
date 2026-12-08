@@ -1,0 +1,535 @@
+{
+ "stranica": "pet novih stranica bolesti (Šegren, giht, polimijalgija, vaskulitisi, miozitisi), 8. 12. 2026",
+ "segmenti": [
+  {
+   "sr": "Šegrenov sindrom (⟦0⟧)",
+   "en": "Sjögren's syndrome (⟦0⟧)",
+   "proveren": false
+  },
+  {
+   "sr": "Giht (⟦0⟧)",
+   "en": "Gout (⟦0⟧)",
+   "proveren": false
+  },
+  {
+   "sr": "Vaskulitisi (⟦0⟧)",
+   "en": "Vasculitis (⟦0⟧)",
+   "proveren": false
+  },
+  {
+   "sr": "Šegrenov sindrom <span>⟦0⟧</span>",
+   "en": "Sjögren's syndrome <span>⟦0⟧</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Giht <span>⟦0⟧</span>",
+   "en": "Gout <span>⟦0⟧</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Vaskulitisi <span>⟦0⟧</span>",
+   "en": "Vasculitis <span>⟦0⟧</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Autoimuna bolest koja izaziva suvoću očiju i usta, umor i bol u zglobovima.",
+   "en": "An autoimmune disease that causes dry eyes and mouth, fatigue and joint pain.",
+   "proveren": false
+  },
+  {
+   "sr": "Šegrenov sindrom se često godinama ne prepoznaje, jer suvoću ljudi pripisuju godinama. Uz redovnu negu i kontrole većina obolelih živi normalnim životom.",
+   "en": "Sjögren's syndrome often goes unrecognised for years, because people put the dryness down to age. With regular care and check-ups most people live normal lives.",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Šegrenov sindrom</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Sjögren's syndrome</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Giht (ulozi)",
+   "en": "Gout",
+   "proveren": false
+  },
+  {
+   "sr": "Nagli, veoma bolni napadi zapaljenja zgloba zbog kristala mokraćne kiseline.",
+   "en": "Sudden, very painful attacks of joint inflammation caused by uric acid crystals.",
+   "proveren": false
+  },
+  {
+   "sr": "Giht je najčešći zapaljenski artritis kod odraslih. Kada se mokraćna kiselina trajno spusti lekovima, napadi prestaju i zglobovi ostaju sačuvani.",
+   "en": "Gout is the most common inflammatory arthritis in adults. When uric acid is kept low with medicines, the attacks stop and the joints are protected.",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Giht (ulozi)</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Gout</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Bol i ukočenost ramena i kukova kod osoba starijih od ⟦0⟧ godina.",
+   "en": "Pain and stiffness in the shoulders and hips in people over ⟦0⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Polimijalgija reumatika je najčešća zapaljenska reumatska bolest starijih osoba. Dobro se leči, a važno je znati znake arteritisa koji traže hitan pregled.",
+   "en": "Polymyalgia rheumatica is the most common inflammatory rheumatic disease in older people. It responds well to treatment, and it is important to know the signs of arteritis that need urgent care.",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Polimijalgija reumatika</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Polymyalgia rheumatica</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Grupa retkih bolesti sa zapaljenjem krvnih sudova; tegobe zavise od zahvaćenih organa.",
+   "en": "A group of rare diseases with inflammation of the blood vessels; symptoms depend on the organs affected.",
+   "proveren": false
+  },
+  {
+   "sr": "Vaskulitisi su retki i često se teško prepoznaju, jer liče na druge bolesti. Savremeno lečenje kod većine obolelih smiruje bolest.",
+   "en": "Vasculitis is rare and often hard to recognise, because it looks like other diseases. Modern treatment calms the disease in most people.",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Vaskulitisi</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Vasculitis</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Dermatomiozitis i polimiozitis",
+   "en": "Dermatomyositis and polymyositis",
+   "proveren": false
+  },
+  {
+   "sr": "Zapaljenske bolesti mišića sa slabošću ramena i kukova; kod dermatomiozitisa i promene na koži.",
+   "en": "Inflammatory muscle diseases with weakness of the shoulders and hips; in dermatomyositis also skin changes.",
+   "proveren": false
+  },
+  {
+   "sr": "Miozitisi su retke bolesti, ali se dobro leče kada se prepoznaju na vreme. Uz lekove, pravilno dozirane vežbe vraćaju snagu.",
+   "en": "Myositis is rare, but responds well to treatment when recognised early. Alongside medicines, properly dosed exercise restores strength.",
+   "proveren": false
+  },
+  {
+   "sr": "Saznajte više<span class=\"⟦0⟧\">: Dermatomiozitis i polimiozitis</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "en": "Learn more<span class=\"⟦0⟧\">: Dermatomyositis and polymyositis</span> <span aria-hidden=\"⟦1⟧\">→</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Uskoro je Svetski dan vaskulitisa, ⟦1⟧. maj.</strong> <a href=\"⟦0⟧\">Saznajte više o vaskulitisima</a>",
+   "en": "<strong>World Vasculitis Day, ⟦1⟧ May, is coming up.</strong> <a href=\"⟦0⟧\">Learn more about vasculitis</a>",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Uskoro je Svetski dan Šegrenovog sindroma, ⟦1⟧. jul.</strong> <a href=\"⟦0⟧\">Saznajte više o Šegrenovom sindromu</a>",
+   "en": "<strong>World Sjögren's Day, ⟦1⟧ July, is coming up.</strong> <a href=\"⟦0⟧\">Learn more about Sjögren's syndrome</a>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"><span class=\"⟦2⟧\">⟦6⟧</span><span class=\"⟦3⟧\">maj</span></span><span class=\"⟦4⟧\"><strong>Svetski dan vaskulitisa</strong><span class=\"⟦5⟧\">⟦7⟧. maj</span></span>",
+   "en": "<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"><span class=\"⟦2⟧\">⟦6⟧</span><span class=\"⟦3⟧\">May</span></span><span class=\"⟦4⟧\"><strong>World Vasculitis Day</strong><span class=\"⟦5⟧\">⟦7⟧. maj</span></span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"><span class=\"⟦2⟧\">⟦6⟧</span><span class=\"⟦3⟧\">jul</span></span><span class=\"⟦4⟧\"><strong>Svetski dan Šegrenovog sindroma</strong><span class=\"⟦5⟧\">⟦7⟧. jul</span></span>",
+   "en": "<span class=\"⟦0⟧\" aria-hidden=\"⟦1⟧\"><span class=\"⟦2⟧\">⟦6⟧</span><span class=\"⟦3⟧\">Jul</span></span><span class=\"⟦4⟧\"><strong>World Sjögren's Day</strong><span class=\"⟦5⟧\">⟦7⟧. jul</span></span>",
+   "proveren": false
+  },
+  {
+   "sr": "Oči i usta su stalno suvi.",
+   "en": "Your eyes and mouth are always dry.",
+   "proveren": false
+  },
+  {
+   "sr": "Česti su umor i bol u zglobovima.",
+   "en": "Tiredness and joint pain are common.",
+   "proveren": false
+  },
+  {
+   "sr": "Pomažu kapi za oči, voda i dobra nega zuba.",
+   "en": "Eye drops, water and good care of your teeth help.",
+   "proveren": false
+  },
+  {
+   "sr": "Idite redovno na kontrole i kada se osećate dobro.",
+   "en": "Go to your check-ups regularly, even when you feel well.",
+   "proveren": false
+  },
+  {
+   "sr": "Zglob odjednom jako zaboli, otekne i pocrveni.",
+   "en": "A joint suddenly hurts a lot, swells and turns red.",
+   "proveren": false
+  },
+  {
+   "sr": "Najčešće je to nožni palac.",
+   "en": "Most often it is the big toe.",
+   "proveren": false
+  },
+  {
+   "sr": "Lek za napad uzmite što pre.",
+   "en": "Take the medicine for an attack as soon as you can.",
+   "proveren": false
+  },
+  {
+   "sr": "Lek za mokraćnu kiselinu pijte svaki dan, i kada ništa ne boli.",
+   "en": "Take the uric acid medicine every day, even when nothing hurts.",
+   "proveren": false
+  },
+  {
+   "sr": "Pijte vodu, a manje piva i zaslađenih sokova.",
+   "en": "Drink water, and less beer and sugary drinks.",
+   "proveren": false
+  },
+  {
+   "sr": "Bole i ukočeni su ramena i kukovi.",
+   "en": "Your shoulders and hips hurt and are stiff.",
+   "proveren": false
+  },
+  {
+   "sr": "Javlja se posle ⟦0⟧. godine.",
+   "en": "It starts after the age of ⟦0⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Ujutru je teško ustati i obući se.",
+   "en": "In the morning it is hard to get up and get dressed.",
+   "proveren": false
+  },
+  {
+   "sr": "Lek se smanjuje polako. Ne prekidajte ga sami.",
+   "en": "The medicine is reduced slowly. Do not stop it yourself.",
+   "proveren": false
+  },
+  {
+   "sr": "Ako vas zaboli glava ili lošije vidite, odmah idite kod lekara.",
+   "en": "If you get a headache or your eyesight gets worse, see a doctor at once.",
+   "proveren": false
+  },
+  {
+   "sr": "Zapale se krvni sudovi.",
+   "en": "The blood vessels become inflamed.",
+   "proveren": false
+  },
+  {
+   "sr": "Bolest može da napadne kožu, nos, pluća, bubrege ili nerve.",
+   "en": "The disease can attack the skin, nose, lungs, kidneys or nerves.",
+   "proveren": false
+  },
+  {
+   "sr": "Analize krvi i mokraće pokazuju da li je bolest mirna.",
+   "en": "Blood and urine tests show whether the disease is quiet.",
+   "proveren": false
+  },
+  {
+   "sr": "Ako imate temperaturu dok pijete lekove, javite se lekaru.",
+   "en": "If you have a fever while taking your medicines, contact a doctor.",
+   "proveren": false
+  },
+  {
+   "sr": "Mišići ramena i butina postaju slabi.",
+   "en": "The muscles of the shoulders and thighs become weak.",
+   "proveren": false
+  },
+  {
+   "sr": "Teško je ustati sa stolice i popeti se uz stepenice.",
+   "en": "It is hard to get up from a chair and climb stairs.",
+   "proveren": false
+  },
+  {
+   "sr": "Kod dermatomiozitisa ima i crvenila na koži.",
+   "en": "In dermatomyositis there is also redness on the skin.",
+   "proveren": false
+  },
+  {
+   "sr": "Lekovi i vežbe polako vraćaju snagu.",
+   "en": "Medicines and exercise slowly bring back strength.",
+   "proveren": false
+  },
+  {
+   "sr": "Ako teško gutate ili dišete, odmah idite kod lekara.",
+   "en": "If it is hard to swallow or breathe, see a doctor at once.",
+   "proveren": false
+  },
+  {
+   "sr": "www.ors.rs/bolest-sjogrenov-sindrom.html",
+   "en": "www.ors.rs/bolest-sjogrenov-sindrom.html",
+   "proveren": false
+  },
+  {
+   "sr": "www.ors.rs/bolest-giht.html",
+   "en": "www.ors.rs/bolest-giht.html",
+   "proveren": false
+  },
+  {
+   "sr": "www.ors.rs/bolest-polimijalgija-reumatika.html",
+   "en": "www.ors.rs/bolest-polimijalgija-reumatika.html",
+   "proveren": false
+  },
+  {
+   "sr": "www.ors.rs/bolest-vaskulitisi.html",
+   "en": "www.ors.rs/bolest-vaskulitisi.html",
+   "proveren": false
+  },
+  {
+   "sr": "www.ors.rs/bolest-dermatomiozitis-polimiozitis.html",
+   "en": "www.ors.rs/bolest-dermatomiozitis-polimiozitis.html",
+   "proveren": false
+  },
+  {
+   "sr": "QR kod: https://www.ors.rs/bolest-sjogrenov-sindrom.html",
+   "en": "QR code: https://www.ors.rs/bolest-sjogrenov-sindrom.html",
+   "proveren": false
+  },
+  {
+   "sr": "QR kod: https://www.ors.rs/bolest-giht.html",
+   "en": "QR code: https://www.ors.rs/bolest-giht.html",
+   "proveren": false
+  },
+  {
+   "sr": "QR kod: https://www.ors.rs/bolest-polimijalgija-reumatika.html",
+   "en": "QR code: https://www.ors.rs/bolest-polimijalgija-reumatika.html",
+   "proveren": false
+  },
+  {
+   "sr": "QR kod: https://www.ors.rs/bolest-vaskulitisi.html",
+   "en": "QR code: https://www.ors.rs/bolest-vaskulitisi.html",
+   "proveren": false
+  },
+  {
+   "sr": "QR kod: https://www.ors.rs/bolest-dermatomiozitis-polimiozitis.html",
+   "en": "QR code: https://www.ors.rs/bolest-dermatomiozitis-polimiozitis.html",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Šta je Šegrenov sindrom</span><span class=\"⟦6⟧\">Imunski sistem napada žlezde za suze i pljuvačku</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">What is Sjögren's</span><span class=\"⟦6⟧\">The immune system attacks the tear and saliva glands</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Simptomi</span><span class=\"⟦6⟧\">Suve oči i usta, umor i bol u zglobovima</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Symptoms</span><span class=\"⟦6⟧\">Dry eyes and mouth, fatigue and joint pain</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Dijagnoza i lečenje</span><span class=\"⟦6⟧\">Antitela, testovi suza i pljuvačke, lekovi</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Diagnosis and treatment</span><span class=\"⟦6⟧\">Antibodies, tear and saliva tests, medicines</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Svakodnevna nega</span><span class=\"⟦6⟧\">Oči, zubi, koža i vazduh u stanu</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Everyday care</span><span class=\"⟦6⟧\">Eyes, teeth, skin and the air at home</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Šta je Šegrenov sindrom?</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: What is Sjögren's syndrome?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Kada bolest zahvati i druge organe</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: When the disease affects other organs</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Trudnoća</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: Pregnancy</span>",
+   "proveren": false
+  },
+  {
+   "sr": "okrugli stolovi i predavanja o retkim autoimunim bolestima",
+   "en": "round tables and talks on rare autoimmune diseases",
+   "proveren": false
+  },
+  {
+   "sr": "poziv za učešće u istraživanjima o Šegrenovom sindromu, kada ih ima",
+   "en": "invitations to take part in research on Sjögren's syndrome, when available",
+   "proveren": false
+  },
+  {
+   "sr": "Svi tekstovi iz teme Šegrenov sindrom (⟦0⟧)",
+   "en": "All articles in Sjögren's syndrome (⟦0⟧)",
+   "proveren": false
+  },
+  {
+   "sr": "Oko i kap, simbol suvoće",
+   "en": "An eye and a drop, a symbol of dryness",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Šta je giht</span><span class=\"⟦6⟧\">Kristali mokraćne kiseline u zglobu</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">What is gout</span><span class=\"⟦6⟧\">Uric acid crystals in the joint</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Dijagnoza</span><span class=\"⟦6⟧\">Punkcija zgloba, mokraćna kiselina, ultrazvuk</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Diagnosis</span><span class=\"⟦6⟧\">Joint aspiration, uric acid, ultrasound</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Lečenje</span><span class=\"⟦6⟧\">Napad i lekovi za svaki dan</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Treatment</span><span class=\"⟦6⟧\">The attack and daily medicines</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Ishrana i navike</span><span class=\"⟦6⟧\">Voda, manje alkohola i zaslađenih pića</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Diet and habits</span><span class=\"⟦6⟧\">Water, less alcohol and sugary drinks</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Šta je giht?</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: What is gout?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Kako se giht razvija</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: How gout develops</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Ishrana i navike</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: Diet and habits</span>",
+   "proveren": false
+  },
+  {
+   "sr": "priručnik o ishrani kod reumatskih bolesti",
+   "en": "a handbook on diet in rheumatic diseases",
+   "proveren": false
+  },
+  {
+   "sr": "Svi tekstovi iz teme Giht (⟦0⟧)",
+   "en": "All articles in Gout (⟦0⟧)",
+   "proveren": false
+  },
+  {
+   "sr": "Stopalo sa upaljenim nožnim palcem",
+   "en": "A foot with an inflamed big toe",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Šta je polimijalgija</span><span class=\"⟦6⟧\">Bol i ukočenost ramena i kukova posle ⟦7⟧. godine</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">What is polymyalgia</span><span class=\"⟦6⟧\">Pain and stiffness in the shoulders and hips after ⟦7⟧</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Glavobolja i vid</span><span class=\"⟦6⟧\">Znaci arteritisa koji traže hitan pregled</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Headache and vision</span><span class=\"⟦6⟧\">Signs of arteritis that need urgent care</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Lečenje</span><span class=\"⟦6⟧\">Kortikosteroidi i polako smanjivanje doze</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Treatment</span><span class=\"⟦6⟧\">Corticosteroids and slowly lowering the dose</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Život sa bolešću</span><span class=\"⟦6⟧\">Kretanje, kosti i strpljenje</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Living with the disease</span><span class=\"⟦6⟧\">Movement, bones and patience</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Šta je polimijalgija reumatika?</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: What is polymyalgia rheumatica?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Arteritis džinovskih ćelija: glavobolja i vid</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: Giant cell arteritis: headache and vision</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Kako da se zaštitite dok pijete kortikosteroide</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: How to protect yourself while taking corticosteroids</span>",
+   "proveren": false
+  },
+  {
+   "sr": "saveti o lekovima i kortikosteroidima na stranici Lekovi i terapije",
+   "en": "advice on medicines and corticosteroids on the Medicines and treatments page",
+   "proveren": false
+  },
+  {
+   "sr": "Telo sa bolnim ramenima i kukovima",
+   "en": "A body with painful shoulders and hips",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Šta su vaskulitisi</span><span class=\"⟦6⟧\">Zapaljenje krvnih sudova različite veličine</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">What is vasculitis</span><span class=\"⟦6⟧\">Inflammation of blood vessels of different sizes</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Simptomi</span><span class=\"⟦6⟧\">Opšti znaci i znaci zahvaćenih organa</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Symptoms</span><span class=\"⟦6⟧\">General signs and signs of affected organs</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Dijagnoza</span><span class=\"⟦6⟧\">Analize krvi i urina, ANCA, biopsija</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Diagnosis</span><span class=\"⟦6⟧\">Blood and urine tests, ANCA, biopsy</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Lečenje i život</span><span class=\"⟦6⟧\">Smirivanje bolesti, održavanje i zaštita od infekcija</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Treatment and living</span><span class=\"⟦6⟧\">Calming the disease, maintenance and protection from infections</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Šta su vaskulitisi?</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: What is vasculitis?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Zaštita od infekcija</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: Protection from infections</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Svi tekstovi iz teme Vaskulitisi (⟦0⟧)",
+   "en": "All articles in Vasculitis (⟦0⟧)",
+   "proveren": false
+  },
+  {
+   "sr": "Krvni sud koji se grana",
+   "en": "A branching blood vessel",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Šta su miozitisi</span><span class=\"⟦6⟧\">Zapaljenje mišića koje dovodi do slabosti</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">What is myositis</span><span class=\"⟦6⟧\">Inflammation of the muscles that causes weakness</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Simptomi i koža</span><span class=\"⟦6⟧\">Slabost ramena i kukova, osip kod dermatomiozitisa</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Symptoms and skin</span><span class=\"⟦6⟧\">Weak shoulders and hips, a rash in dermatomyositis</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Dijagnoza</span><span class=\"⟦6⟧\">Mišićni enzimi, antitela, EMG i biopsija</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Diagnosis</span><span class=\"⟦6⟧\">Muscle enzymes, antibodies, EMG and biopsy</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Lečenje i vežbe</span><span class=\"⟦6⟧\">Lekovi i postepeno vraćanje snage</span>",
+   "en": "<img src=\"⟦0⟧\" alt=\"\" width=\"⟦1⟧\" height=\"⟦2⟧\" loading=\"⟦3⟧\" decoding=\"⟦4⟧\"><span class=\"⟦5⟧\">Treatment and exercise</span><span class=\"⟦6⟧\">Medicines and gradually regaining strength</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Šta su dermatomiozitis i polimiozitis?</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: What are dermatomyositis and polymyositis?</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pročitajte ceo tekst<span class=\"⟦0⟧\">: Vežbe i vraćanje snage</span>",
+   "en": "Read the full text<span class=\"⟦0⟧\">: Exercise and regaining strength</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Tai-Chi i joga za članove, kada lekar dozvoli vežbanje",
+   "en": "Tai Chi and yoga for members, once your doctor allows exercise",
+   "proveren": false
+  },
+  {
+   "sr": "Osoba kojoj je teško da se penje uz stepenice",
+   "en": "A person who finds it hard to climb stairs",
+   "proveren": false
+  }
+ ]
+}

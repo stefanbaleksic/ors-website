@@ -1,0 +1,925 @@
+# Pet bolesti sa spiska Instituta za reumatologiju koje ranije nisu imale stranicu (8.12.2026).
+# Format je isti kao u 1.txt. Ceo tekst je nacrt za stručnu proveru (za-strucnu-proveru.md).
+# Glavni izvori: preporuke EULAR/ACR, NHS, MedlinePlus, Versus Arthritis (linkovi su na dnu svake bolesti).
+
+== sjogrenov-sindrom
+pregled: sta-je | Šta je Šegrenov sindrom | What is Sjögren's | Imunski sistem napada žlezde za suze i pljuvačku | The immune system attacks the tear and saliva glands | sj-oci
+pregled: simptomi | Simptomi | Symptoms | Suve oči i usta, umor i bol u zglobovima | Dry eyes and mouth, fatigue and joint pain | sj-usta
+pregled: dijagnoza | Dijagnoza i lečenje | Diagnosis and treatment | Antitela, testovi suza i pljuvačke, lekovi | Antibodies, tear and saliva tests, medicines | sj-analize
+pregled: zivot | Svakodnevna nega | Everyday care | Oči, zubi, koža i vazduh u stanu | Eyes, teeth, skin and the air at home | sj-zivot
+## sta-je | Šta je Šegrenov sindrom? | What is Sjögren's syndrome?
+slika: sj-oci
+p: Šegrenov sindrom (Sjögrenov sindrom) je hronična autoimuna bolest. Imunski sistem napada sopstvene žlezde koje stvaraju suze i pljuvačku, pa one rade slabije, a oči i usta postaju suvi.
+= Sjögren's syndrome is a chronic autoimmune disease. The immune system attacks the body's own glands that make tears and saliva, so they work less well and the eyes and mouth become dry.
+p: Bolest ne zahvata samo žlezde. Kod mnogih obolelih javljaju se izražen umor, bol u zglobovima i mišićima, a kod dela obolelih i promene na koži, plućima, bubrezima ili nervima.
+= The disease does not affect only the glands. Many people have marked fatigue and pain in the joints and muscles, and some also have changes in the skin, lungs, kidneys or nerves.
+p: Kada se javi sam, zove se primarni Šegrenov sindrom. Kada se javi uz drugu autoimunu bolest, kao što su reumatoidni artritis, lupus ili sistemska skleroza, govori se o pridruženom (sekundarnom) obliku.
+= When it occurs on its own it is called primary Sjögren's syndrome. When it occurs alongside another autoimmune disease, such as rheumatoid arthritis, lupus or systemic sclerosis, it is called the associated (secondary) form.
+p: Žene obolevaju oko 9 puta češće od muškaraca, najčešće između 40. i 60. godine, ali bolest može da počne u bilo kom uzrastu.
+= Women are affected about 9 times more often than men, most often between 40 and 60, but the disease can start at any age.
+
+## uzroci | Uzroci i faktori rizika | Causes and risk factors
+p: Tačan uzrok nije poznat. Smatra se da kod osoba sa naslednom sklonošću bolest pokreće neki spoljašnji činilac, na primer virusna infekcija, uz uticaj hormona. Bolest nije zarazna i ne nastaje zbog nečega što ste uradili.
+= The exact cause is not known. It is thought that in people with an inherited tendency the disease is triggered by an outside factor, such as a viral infection, with hormones also playing a part. It is not contagious and is not caused by anything you did.
+li: ženski pol, posebno posle menopauze
+= female sex, especially after the menopause
+li: druga autoimuna bolest kod vas, na primer reumatoidni artritis ili lupus
+= another autoimmune disease of your own, such as rheumatoid arthritis or lupus
+li: autoimune bolesti kod bliskih srodnika
+= autoimmune diseases in close relatives
+
+## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+slika: sj-usta
+li: suve oči: peckanje, osećaj peska ili trna u oku, crvenilo, osetljivost na svetlo i vetar, zamućen vid koji se popravi treptanjem
+= dry eyes: burning, a gritty or sandy feeling, redness, sensitivity to light and wind, blurred vision that clears with blinking
+li: suva usta: teško gutanje suve hrane bez vode, lepljiva usta, promuklost, promenjen ukus, česta potreba da pijete vodu i noću
+= dry mouth: difficulty swallowing dry food without water, a sticky mouth, hoarseness, a changed sense of taste, a frequent need to drink water, also at night
+li: karijes koji se brzo širi, posebno uz desni, i gljivične infekcije usta
+= tooth decay that spreads quickly, especially along the gums, and fungal infections of the mouth
+li: otok pljuvačnih žlezda ispred uha ili ispod vilice, koji dolazi i prolazi
+= swelling of the salivary glands in front of the ear or under the jaw, which comes and goes
+li: izražen umor koji ne prolazi posle odmora
+= marked fatigue that does not go away with rest
+li: bol i ukočenost zglobova i mišića
+= pain and stiffness in the joints and muscles
+li: suva koža, suv nos i grlo, kod žena i suvoća vagine
+= dry skin, dry nose and throat, and in women vaginal dryness
+li: Rejnoov fenomen: prsti na hladnoći pobele, zatim poplave i pocrvene
+= Raynaud's phenomenon: fingers turn white, then blue and red in the cold
+p: Suvoća se razvija polako, pa mnogi godinama misle da su to samo godine, lekovi ili klima-uređaj. Ako suve oči i usta traju duže od 3 meseca, recite to izabranom lekaru.
+= Dryness develops slowly, so many people think for years that it is just age, medicines or air conditioning. If dry eyes and mouth last longer than 3 months, tell your family doctor.
+
+## organi | Kada bolest zahvati i druge organe | When the disease affects other organs | dodatak
+p: Kod većine obolelih bolest ostaje blaga i ograničena na žlezde, zglobove i umor. Kod manjeg broja zahvata i druge organe, zato se redovno ide na kontrole i kada se osećate dobro.
+= In most people the disease stays mild and limited to the glands, joints and fatigue. In a smaller number it also affects other organs, which is why regular check-ups matter even when you feel well.
+li: koža: sitne crvene ili ljubičaste tačkice na potkolenicama, kao znak zapaljenja malih krvnih sudova
+= skin: small red or purple spots on the lower legs, as a sign of inflammation of small blood vessels
+li: pluća: suv kašalj i kratak dah pri naporu
+= lungs: dry cough and shortness of breath on exertion
+li: bubrezi: promene u analizama krvi i urina, često bez ikakvih tegoba
+= kidneys: changes in blood and urine tests, often without any symptoms
+li: nervi: utrnulost, peckanje ili žarenje u stopalima i šakama
+= nerves: numbness, tingling or burning in the feet and hands
+li: limfni čvorovi: kod oko 5 od 100 obolelih tokom života razvije se limfom, vrsta raka limfnog tkiva, zbog čega se uvećane žlezde uvek proveravaju
+= lymph nodes: about 5 in 100 people with the disease develop lymphoma, a cancer of the lymph tissue, during their lifetime, which is why enlarged glands are always checked
+p: Ovo zvuči zastrašujuće, ali redovne kontrole služe upravo tome da se promene otkriju na vreme, kada se najbolje leče.
+= This sounds frightening, but regular check-ups exist precisely so that changes are found early, when they are easiest to treat.
+
+## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+slika: sj-analize
+li: analize krvi: ANA, anti-Ro (SSA) i anti-La (SSB) antitela, reumatoidni faktor, sedimentacija i imunoglobulini
+= blood tests: ANA, anti-Ro (SSA) and anti-La (SSB) antibodies, rheumatoid factor, ESR and immunoglobulins
+li: Širmerov test: traka filter-papira se stavi ispod donjeg kapka na 5 minuta i meri se koliko se nakvasi
+= Schirmer's test: a strip of filter paper is placed under the lower eyelid for 5 minutes to measure how wet it gets
+li: pregled kod oftalmologa sa bojenjem površine oka, koje pokazuje oštećenja zbog suvoće
+= an eye specialist's examination with staining of the eye surface, which shows damage caused by dryness
+li: merenje količine pljuvačke za određeno vreme
+= measuring how much saliva you make in a set time
+li: ultrazvuk pljuvačnih žlezda
+= ultrasound of the salivary glands
+li: biopsija male pljuvačne žlezde sa unutrašnje strane donje usne, kratak zahvat u lokalnoj anesteziji
+= a biopsy of a minor salivary gland from the inside of the lower lip, a short procedure under local anaesthetic
+p: Dijagnozu postavlja reumatolog, na osnovu tegoba i rezultata ovih pregleda. Nijedan test sam po sebi nije dovoljan.
+= The diagnosis is made by a rheumatologist, based on symptoms and the results of these tests. No single test is enough on its own.
+
+## lecenje | Kako se leči | How it is treated
+p: Lek koji vraća rad žlezda za sada ne postoji, ali se tegobe mogu znatno ublažiti, a zahvaćeni organi lečiti. Lečenje vodi reumatolog, zajedno sa oftalmologom i stomatologom.
+= There is not yet a medicine that restores the glands, but symptoms can be eased considerably and affected organs can be treated. Treatment is led by a rheumatologist, together with an eye specialist and a dentist.
+li: oči: veštačke suze bez konzervansa više puta dnevno, gel ili mast pred spavanje; kod teže suvoće kapi sa ciklosporinom ili čepići za suzne kanaliće
+= eyes: preservative-free artificial tears several times a day, gel or ointment at bedtime; for more severe dryness ciclosporin drops or plugs for the tear ducts
+li: usta: česti gutljaji vode, žvakaće gume i bombone bez šećera, zamene za pljuvačku; kod nekih pomaže lek pilokarpin, koji podstiče lučenje pljuvačke
+= mouth: frequent sips of water, sugar-free chewing gum and sweets, saliva substitutes; some people are helped by pilocarpine, a medicine that stimulates saliva
+li: zglobovi, koža i umor: <a href="lek-hidroksihlorohin.html">hidroksihlorohin</a> i lekovi protiv bolova
+= joints, skin and fatigue: <a href="lek-hidroksihlorohin.html">hydroxychloroquine</a> and painkillers
+li: zahvaćeni organi: kortikosteroidi i imunosupresivi kao što su <a href="lek-azatioprin.html">azatioprin</a> i <a href="lek-mikofenolat-mofetil.html">mikofenolat</a>; kod težih oblika biološki lek <a href="lek-rituksimab.html">rituksimab</a>
+= affected organs: corticosteroids and immunosuppressants such as <a href="lek-azatioprin.html">azathioprine</a> and <a href="lek-mikofenolat-mofetil.html">mycophenolate</a>; for more severe forms the biologic <a href="lek-rituksimab.html">rituximab</a>
+p: Kod pridruženog oblika leči se i osnovna bolest, na primer reumatoidni artritis ili lupus.
+= In the associated form the underlying disease, such as rheumatoid arthritis or lupus, is treated as well.
+
+## zivot | Život sa bolešću | Living with the disease
+slika: sj-zivot
+p: Većina ljudi sa Šegrenovim sindromom živi normalnim životom, radi i putuje. Najviše pomažu male navike koje se ponavljaju svakog dana.
+= Most people with Sjögren's syndrome live normal lives, work and travel. Small habits repeated every day help most.
+li: zubi: perite zube posle svakog obroka pastom sa fluorom, idite kod stomatologa na svakih 6 meseci i recite mu da imate Šegrenov sindrom
+= teeth: brush after every meal with fluoride toothpaste, see your dentist every 6 months and tell them you have Sjögren's syndrome
+li: vazduh: ovlaživač vazduha u spavaćoj sobi, izbegavajte dim, promaju i duvanje klime direktno u lice
+= air: a humidifier in the bedroom; avoid smoke, draughts and air conditioning blowing straight at your face
+li: oči: pravite pauze kod ekrana i namerno trepćite, nosite naočare sa bočnom zaštitom napolju
+= eyes: take breaks from screens and blink deliberately; wear glasses with side shields outdoors
+li: piće: izbegavajte alkohol i mnogo kafe, jer pojačavaju suvoću
+= drinks: avoid alcohol and a lot of coffee, as they make dryness worse
+li: lekovi: proverite sa lekarom da li neki od vaših lekova (za pritisak, alergije, raspoloženje) pojačava suvoću
+= medicines: check with your doctor whether any of your medicines (for blood pressure, allergies or mood) make dryness worse
+li: umor: rasporedite obaveze kroz dan i krećite se redovno, jer umerena fizička aktivnost smanjuje umor
+= fatigue: spread tasks through the day and move regularly, because moderate physical activity reduces fatigue
+
+## trudnoca | Trudnoća | Pregnancy | dodatak
+p: Šegrenov sindrom ne sprečava trudnoću, ali je treba planirati sa reumatologom. Kod žena koje imaju anti-Ro (SSA) antitela, ona mogu da pređu na bebu i retko izazovu poremećaj srčanog ritma kod ploda (urođeni srčani blok), kod oko 1 do 2 od 100 trudnoća.
+= Sjögren's syndrome does not prevent pregnancy, but it should be planned with a rheumatologist. In women who have anti-Ro (SSA) antibodies, these can pass to the baby and rarely cause a heart rhythm problem in the unborn baby (congenital heart block), in about 1 to 2 in 100 pregnancies.
+p: Zato se u trudnoći redovno radi ultrazvuk srca bebe, a lekar može da preporuči hidroksihlorohin, koji smanjuje taj rizik.
+= That is why the baby's heart is checked regularly by ultrasound during pregnancy, and the doctor may recommend hydroxychloroquine, which reduces this risk.
+
+## mitovi | Mitovi i činjenice | Myths and facts | dodatak
+mit: „Suva usta i oči su normalni u godinama.“ | Blaga suvoća jeste češća u starijem dobu, ali dugotrajna suvoća uz umor i bol u zglobovima zaslužuje pregled.
+= "Dry mouth and eyes are normal with age." | Mild dryness is more common in older age, but long-lasting dryness with fatigue and joint pain deserves a check-up.
+mit: „To je samo problem sa očima.“ | Šegrenov sindrom je bolest celog organizma i može da zahvati zglobove, kožu, pluća, bubrege i nerve.
+= "It is just an eye problem." | Sjögren's syndrome is a disease of the whole body and can affect the joints, skin, lungs, kidneys and nerves.
+mit: „Kad uzmem kapi, ne moram na kontrole.“ | Kapi ublažavaju suvoću, ali ne pokazuju šta se dešava sa ostalim organima. Kontrole kod reumatologa su potrebne i kada se osećate dobro.
+= "Once I use drops, I do not need check-ups." | Drops ease dryness, but they do not show what is happening in other organs. Check-ups with a rheumatologist are needed even when you feel well.
+
+## pitanja-lekaru | Pitanja koja možete postaviti lekaru | Questions you can ask your doctor | dodatak
+li: Da li imam samo Šegrenov sindrom ili i neku drugu autoimunu bolest?
+= Do I have Sjögren's syndrome alone or another autoimmune disease as well?
+li: Koje kapi i zamene za pljuvačku su za mene najbolje?
+= Which drops and saliva substitutes are best for me?
+li: Koliko često treba da idem na kontrole i koje analize se tada rade?
+= How often should I have check-ups and which tests are done then?
+li: Koji znaci treba da me navedu da se javim ranije?
+= Which signs should make me come back sooner?
+li: Da li neki od mojih lekova pojačava suvoću?
+= Do any of my medicines make dryness worse?
+
+## koraci | Deset koraka za svaki dan | Ten steps for every day | dodatak
+ol: Nosite flašicu vode i pijte male gutljaje tokom dana.
+= Carry a bottle of water and take small sips during the day.
+ol: Ukapavajte veštačke suze i pre nego što oči počnu da peku.
+= Use artificial tears even before your eyes start to burn.
+ol: Perite zube posle svakog obroka pastom sa fluorom.
+= Brush your teeth after every meal with fluoride toothpaste.
+ol: Izbegavajte slatkiše i zaslađene napitke između obroka.
+= Avoid sweets and sugary drinks between meals.
+ol: Žvaćite žvakaću gumu bez šećera.
+= Chew sugar-free gum.
+ol: Uključite ovlaživač vazduha u sobi u kojoj spavate.
+= Run a humidifier in the room where you sleep.
+ol: Pravite pauze kod ekrana i trepćite.
+= Take breaks from screens and blink.
+ol: Mažite kožu i usne kremom bez mirisa.
+= Moisturise your skin and lips with unscented cream.
+ol: Krećite se svakog dana, makar i kratko.
+= Move every day, even if only briefly.
+ol: Ne propuštajte kontrole kod reumatologa, oftalmologa i stomatologa.
+= Do not miss check-ups with your rheumatologist, eye specialist and dentist.
+
+## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
+li: otok pljuvačne žlezde ili limfnih čvorova koji ne prolazi duže od nekoliko nedelja
+= swelling of a salivary gland or lymph nodes that does not go away for more than a few weeks
+li: povišena temperatura, noćno znojenje i gubitak telesne težine bez jasnog razloga
+= fever, night sweats and weight loss without a clear reason
+li: jak bol u oku, crvenilo i nagla promena vida
+= severe eye pain, redness and a sudden change in vision
+li: nove ljubičaste tačkice na koži nogu, utrnulost ili slabost u rukama ili nogama
+= new purple spots on the skin of the legs, numbness or weakness in the arms or legs
+li: kratak dah ili kašalj koji se pogoršava
+= shortness of breath or a cough that is getting worse
+
+## pitanja | Česta pitanja | Frequently asked questions
+q: Da li je Šegrenov sindrom opasan?
+= Is Sjögren's syndrome dangerous?
+a: Kod većine obolelih bolest je blaga i ne skraćuje život, ali utiče na kvalitet života. Ozbiljne komplikacije su ređe i otkrivaju se na redovnim kontrolama.
+= In most people the disease is mild and does not shorten life, but it affects quality of life. Serious complications are less common and are found at regular check-ups.
+q: Da li mogu da nosim kontaktna sočiva?
+= Can I wear contact lenses?
+a: Kod suvih očiju sočiva često smetaju. Ako ih nosite, dogovorite sa oftalmologom vrstu sočiva i kapi koje se mogu koristiti uz njih.
+= With dry eyes, lenses are often uncomfortable. If you wear them, agree with your eye specialist on the type of lens and the drops that can be used with them.
+
+link: https://reumatologija.stefanbaleksic.com/reumatske-bolesti#sjogrenov-sindrom | Institut za reumatologiju: Šegrenov sindrom | Institute of Rheumatology: Sjögren's syndrome | Gde se leči i kako se zakazuje pregled | Where it is treated and how to book an appointment
+link: https://www.nhs.uk/conditions/sjogrens-syndrome/ | NHS: Šegrenov sindrom | NHS: Sjögren's syndrome | Simptomi, lečenje i saveti (na engleskom) | Symptoms, treatment and advice
+link: https://medlineplus.gov/sjogrenssyndrome.html | MedlinePlus: Šegrenov sindrom | MedlinePlus: Sjögren's syndrome | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
+link: https://www.sjogrenseurope.org/ | Sjögren Europe | Sjögren Europe | Evropska mreža udruženja obolelih od Šegrenovog sindroma (na engleskom) | European network of Sjögren's patient groups
+link: vest-812.html | Okrugli sto ORS-a o Šegrenovom sindromu | ORS round table on Sjögren's syndrome | Sistemska skleroza i Šegrenov sindrom u fokusu (jun 2026.) | Systemic sclerosis and Sjögren's syndrome in focus (June 2026)
+
+== giht
+pregled: sta-je | Šta je giht | What is gout | Kristali mokraćne kiseline u zglobu | Uric acid crystals in the joint | gh-stopalo
+pregled: dijagnoza | Dijagnoza | Diagnosis | Punkcija zgloba, mokraćna kiselina, ultrazvuk | Joint aspiration, uric acid, ultrasound | gh-kristali
+pregled: lecenje | Lečenje | Treatment | Napad i lekovi za svaki dan | The attack and daily medicines | gh-lekovi
+pregled: ishrana | Ishrana i navike | Diet and habits | Voda, manje alkohola i zaslađenih pića | Water, less alcohol and sugary drinks | gh-voda
+## sta-je | Šta je giht? | What is gout?
+slika: gh-stopalo
+p: Giht (ulozi) je zapaljenski artritis koji nastaje kada je u krvi dugo previše mokraćne kiseline. Višak se taloži u zglobovima u obliku sitnih kristala nalik iglicama, a imunski sistem ih napada i izaziva naglo i veoma bolno zapaljenje.
+= Gout is an inflammatory arthritis that develops when there is too much uric acid in the blood for a long time. The excess settles in the joints as tiny needle-like crystals, and the immune system attacks them, causing sudden and very painful inflammation.
+p: Giht je najčešći zapaljenski artritis kod odraslih. Češći je kod muškaraca, obično posle 40. godine, a kod žena posle menopauze.
+= Gout is the most common inflammatory arthritis in adults. It is more common in men, usually after 40, and in women after the menopause.
+p: Dobra vest je da se giht može potpuno kontrolisati: kada se mokraćna kiselina trajno spusti lekovima, kristali se postepeno rastvaraju i napadi prestaju.
+= The good news is that gout can be fully controlled: when uric acid is kept low with medicines, the crystals gradually dissolve and the attacks stop.
+
+## uzroci | Uzroci i faktori rizika | Causes and risk factors
+p: Mokraćna kiselina nastaje razgradnjom purina, materija koje se nalaze u svim ćelijama i u hrani. Najčešće se nakuplja zato što je bubrezi sporije izbacuju, a tu sklonost u velikoj meri nasleđujemo. Ishrana utiče, ali je retko jedini uzrok.
+= Uric acid is made when purines, substances found in all cells and in food, are broken down. It most often builds up because the kidneys remove it more slowly, a tendency that is largely inherited. Diet plays a part, but is rarely the only cause.
+li: giht u porodici
+= gout in the family
+li: bolest bubrega, povišen krvni pritisak, šećerna bolest i povišene masnoće
+= kidney disease, high blood pressure, diabetes and high blood fats
+li: prekomerna telesna težina
+= being overweight
+li: alkohol, posebno pivo i žestoka pića
+= alcohol, especially beer and spirits
+li: zaslađeni sokovi i napici sa fruktozom
+= sugary soft drinks and drinks with fructose
+li: obilni obroci crvenog mesa, iznutrica i morskih plodova
+= large meals of red meat, offal and seafood
+li: neki lekovi, na primer diuretici (lekovi za izbacivanje vode)
+= some medicines, for example diuretics (water tablets)
+
+## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+li: napad počinje naglo, često noću ili rano ujutru, i za nekoliko sati postaje veoma jak
+= an attack starts suddenly, often at night or early in the morning, and becomes very severe within a few hours
+li: zglob je otečen, crven ili ljubičast, topao i toliko osetljiv da smeta i dodir čaršava
+= the joint is swollen, red or purple, warm and so tender that even the touch of a bedsheet hurts
+li: najčešće je zahvaćen zglob nožnog palca, a zatim skočni zglob, koleno, šaka i lakat
+= the big toe joint is most often affected, followed by the ankle, knee, hand and elbow
+li: bez lečenja napad prolazi za 1 do 2 nedelje, ali se obično vraća
+= without treatment an attack passes within 1 to 2 weeks, but it usually comes back
+li: posle više godina mogu da se pojave tofi, bezbolna tvrda zadebljanja ispod kože oko zglobova, na prstima ili ušnoj školjci
+= after several years tophi may appear: painless, hard lumps under the skin around the joints, on the fingers or on the ear
+li: kamen u bubregu od mokraćne kiseline
+= kidney stones made of uric acid
+
+## tok | Kako se giht razvija | How gout develops | dodatak
+p: Bez lečenja giht obično prolazi kroz nekoliko faza. Između napada zglob izgleda zdravo, ali kristali ostaju u njemu i nastavljaju da se nakupljaju.
+= Without treatment gout usually goes through several stages. Between attacks the joint looks healthy, but the crystals stay in it and keep building up.
+li: povišena mokraćna kiselina bez tegoba, ponekad godinama
+= raised uric acid without symptoms, sometimes for years
+li: prvi napad, najčešće u nožnom palcu
+= the first attack, most often in the big toe
+li: napadi se vraćaju sve češće i zahvataju više zglobova
+= attacks come back more and more often and affect more joints
+li: hronični giht sa tofima, stalnim bolom i oštećenjem zglobova
+= chronic gout with tophi, constant pain and joint damage
+p: Giht je povezan i sa bolestima srca i bubrega, zato lečenje mokraćne kiseline čuva i zglobove i ostatak organizma.
+= Gout is also linked with heart and kidney disease, so treating uric acid protects both the joints and the rest of the body.
+
+## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+slika: gh-kristali
+li: punkcija zgloba: iglom se izvuče malo tečnosti iz otečenog zgloba i pod mikroskopom se traže kristali; to je najsigurniji način
+= joint aspiration: a little fluid is drawn from the swollen joint with a needle and examined under a microscope for crystals; this is the most reliable method
+li: mokraćna kiselina u krvi; tokom napada može da bude normalna, pa se ponavlja posle 2 do 4 nedelje
+= uric acid in the blood; it can be normal during an attack, so it is repeated after 2 to 4 weeks
+li: ultrazvuk zgloba, koji može da pokaže naslage kristala na hrskavici
+= ultrasound of the joint, which can show crystal deposits on the cartilage
+li: rendgen kod dugotrajne bolesti, a u nekim centrima i poseban CT (dual-energy) koji prikazuje kristale
+= X-ray in long-standing disease, and in some centres a special CT scan (dual-energy) that shows the crystals
+li: analize funkcije bubrega, šećera i masnoća u krvi
+= tests of kidney function, blood sugar and blood fats
+p: Otečen i topao zglob uz povišenu temperaturu može da bude i infekcija zgloba, koja se leči hitno. Zato je punkcija važna kada dijagnoza nije sigurna.
+= A swollen, warm joint with fever can also be a joint infection, which needs urgent treatment. That is why aspiration matters when the diagnosis is not certain.
+
+## lecenje | Kako se leči | How it is treated
+slika: gh-lekovi
+p: Lečenje ima 2 dela: smirivanje napada i dugotrajno snižavanje mokraćne kiseline, koje sprečava nove napade.
+= Treatment has 2 parts: calming the attack, and lowering uric acid in the long term, which prevents new attacks.
+li: napad: lek treba uzeti što ranije, najbolje u prvih 12 do 24 sata; koriste se kolhicin, nesteroidni antiinflamatorni lekovi ili kortikosteroidi, u tabletama ili injekcijom u zglob
+= the attack: take medicine as early as possible, ideally within the first 12 to 24 hours; colchicine, non-steroidal anti-inflammatory drugs or corticosteroids are used, as tablets or an injection into the joint
+li: tokom napada: odmorite i podignite zglob, a hladne obloge umotane u peškir ublažavaju bol
+= during an attack: rest and raise the joint, and cold packs wrapped in a towel ease the pain
+li: dugotrajno lečenje: alopurinol ili febuksostat svakog dana, bez prekida, i kada nema bolova
+= long-term treatment: allopurinol or febuxostat every day, without breaks, even when there is no pain
+li: doza se povećava postepeno, dok mokraćna kiselina ne padne ispod 360 µmol/L, a kod tofa ispod 300 µmol/L
+= the dose is increased gradually until uric acid falls below 360 µmol/L, or below 300 µmol/L if you have tophi
+li: u prvim mesecima lečenja napadi mogu da budu češći, jer se kristali rastvaraju; zato lekar obično prepisuje i malu dozu kolhicina za zaštitu, oko 6 meseci
+= in the first months of treatment attacks can be more frequent because the crystals are dissolving; that is why the doctor usually also prescribes a low dose of colchicine for protection, for about 6 months
+p: Lekove za snižavanje mokraćne kiseline ne prekidajte tokom napada, osim ako vam lekar ne kaže drugačije.
+= Do not stop uric acid–lowering medicines during an attack, unless your doctor tells you otherwise.
+p: Ako se posle uvođenja alopurinola pojavi osip po koži, povišena temperatura ili ranice u ustima, prestanite da ga pijete i odmah se javite lekaru.
+= If a skin rash, fever or mouth sores appear after starting allopurinol, stop taking it and contact a doctor straight away.
+
+## ishrana | Ishrana i navike | Diet and habits | dodatak
+slika: gh-voda
+p: Ishrana sama retko spušta mokraćnu kiselinu dovoljno, ali smanjuje broj napada i pomaže lekovima. Nije potrebna stroga dijeta, već umerenost.
+= Diet alone rarely lowers uric acid enough, but it reduces the number of attacks and helps the medicines work. A strict diet is not needed, but moderation is.
+li: pijte dovoljno vode, oko 2 litra dnevno, ako vam lekar zbog srca ili bubrega nije rekao drugačije
+= drink enough water, about 2 litres a day, unless your doctor has told you otherwise because of your heart or kidneys
+li: smanjite alkohol, posebno pivo i žestoka pića
+= cut down on alcohol, especially beer and spirits
+li: izbegavajte zaslađene sokove i napitke sa fruktozom
+= avoid sugary soft drinks and drinks with fructose
+li: jedite manje porcije crvenog mesa, iznutrica i morskih plodova
+= eat smaller portions of red meat, offal and seafood
+li: povrće, mahunarke, integralne žitarice i posni mlečni proizvodi su dobar izbor
+= vegetables, pulses, whole grains and low-fat dairy products are a good choice
+li: postepeno smanjite telesnu težinu ako je povećana, ali bez gladovanja, jer naglo mršavljenje može da izazove napad
+= lose weight gradually if you are overweight, but without fasting, because sudden weight loss can trigger an attack
+
+## mitovi | Mitovi i činjenice | Myths and facts | dodatak
+mit: „Giht je bolest bogatih koji se prejedaju.“ | Najvažniji uzrok je nasledna sklonost da bubrezi sporije izbacuju mokraćnu kiselinu. Ishrana utiče, ali giht imaju i ljudi koji se zdravo hrane.
+= "Gout is a disease of rich people who overeat." | The most important cause is an inherited tendency for the kidneys to remove uric acid more slowly. Diet plays a part, but people who eat healthily also get gout.
+mit: „Alopurinol se pije samo kada boli.“ | Alopurinol ne smiruje napad, već sprečava nove. Deluje samo ako se pije svakog dana, dugo, najčešće doživotno.
+= "Allopurinol is only taken when it hurts." | Allopurinol does not calm an attack; it prevents new ones. It only works if taken every day, for a long time, usually for life.
+mit: „Ako sam počeo sa lekom i dobio napad, lek ne valja.“ | Napadi u prvim mesecima su očekivani, jer se kristali rastvaraju. Lek se ne prekida.
+= "If I started the medicine and had an attack, the medicine is no good." | Attacks in the first months are expected because the crystals are dissolving. The medicine is not stopped.
+mit: „Kad prođe napad, prošao je i giht.“ | Kristali ostaju u zglobu i između napada. Bez snižavanja mokraćne kiseline napadi se vraćaju i oštećuju zglob.
+= "When the attack is over, the gout is gone." | The crystals stay in the joint between attacks too. Without lowering uric acid the attacks come back and damage the joint.
+
+## pitanja-lekaru | Pitanja koja možete postaviti lekaru | Questions you can ask your doctor | dodatak
+li: Koliko mi je sada mokraćna kiselina i koja je moja ciljna vrednost?
+= What is my uric acid level now and what is my target?
+li: Da li treba da počnem sa lekom za snižavanje mokraćne kiseline?
+= Should I start a medicine to lower uric acid?
+li: Šta da uzmem čim osetim početak napada?
+= What should I take as soon as I feel an attack starting?
+li: Da li neki od mojih lekova povećava mokraćnu kiselinu?
+= Do any of my medicines raise uric acid?
+li: Kako su mi bubrezi, pritisak i šećer?
+= How are my kidneys, blood pressure and blood sugar?
+
+## koraci | Deset koraka za svaki dan | Ten steps for every day | dodatak
+ol: Pijte lek za mokraćnu kiselinu svakog dana, i kada ništa ne boli.
+= Take your uric acid medicine every day, even when nothing hurts.
+ol: Imajte kod kuće lek za napad, prema dogovoru sa lekarom.
+= Keep a medicine for attacks at home, as agreed with your doctor.
+ol: Uzmite lek za napad čim osetite prve znake.
+= Take the attack medicine as soon as you notice the first signs.
+ol: Pijte vodu tokom celog dana.
+= Drink water throughout the day.
+ol: Ograničite pivo i žestoka pića.
+= Limit beer and spirits.
+ol: Zaslađene sokove zamenite vodom.
+= Replace sugary drinks with water.
+ol: Jedite manje porcije mesa i više povrća.
+= Eat smaller portions of meat and more vegetables.
+ol: Krećite se svakog dana i postepeno skidajte višak kilograma.
+= Move every day and gradually lose any extra weight.
+ol: Kontrolišite mokraćnu kiselinu prema dogovoru sa lekarom.
+= Have your uric acid checked as agreed with your doctor.
+ol: Redovno proveravajte pritisak, šećer i masnoće.
+= Have your blood pressure, blood sugar and blood fats checked regularly.
+
+## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
+li: otečen i topao zglob uz povišenu temperaturu ili drhtavicu, jer to može biti infekcija zgloba
+= a swollen, warm joint with fever or shivering, because it may be a joint infection
+li: osip po koži, povišena temperatura ili ranice u ustima posle uvođenja alopurinola
+= a skin rash, fever or mouth sores after starting allopurinol
+li: jak bol u leđima ili slabinama, krv u mokraći
+= severe pain in the back or side, blood in the urine
+li: napad koji ne popušta posle 2 do 3 dana lečenja
+= an attack that does not ease after 2 to 3 days of treatment
+
+## pitanja | Česta pitanja | Frequently asked questions
+q: Da li ću alopurinol piti doživotno?
+= Will I take allopurinol for life?
+a: Najčešće da. Kada se lek prekine, mokraćna kiselina se vrati na staru vrednost, a kristali počnu ponovo da se stvaraju. Lek se dobro podnosi kod većine ljudi.
+= Usually yes. When the medicine is stopped, uric acid returns to its old level and crystals start forming again. Most people tolerate it well.
+q: Da li smem da popijem kafu?
+= Can I drink coffee?
+a: Možete. Istraživanja pokazuju da kafa ne povećava rizik od gihta, a možda ga i malo smanjuje.
+= Yes. Research shows that coffee does not increase the risk of gout and may even lower it slightly.
+
+link: https://reumatologija.stefanbaleksic.com/reumatske-bolesti#giht | Institut za reumatologiju: Giht | Institute of Rheumatology: Gout | Gde se leči i kako se zakazuje pregled | Where it is treated and how to book an appointment
+link: https://www.nhs.uk/conditions/gout/ | NHS: Giht | NHS: Gout | Simptomi, lečenje i sprečavanje napada (na engleskom) | Symptoms, treatment and preventing attacks
+link: https://medlineplus.gov/gout.html | MedlinePlus: Giht | MedlinePlus: Gout | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
+link: https://www.versusarthritis.org/about-arthritis/conditions/gout/ | Versus Arthritis: Giht | Versus Arthritis: Gout | Saveti o ishrani i lekovima (na engleskom) | Advice on diet and medicines
+link: vest-724.html | Prof. dr Bojana Stamenković: Giht, novine u dijagnozi i terapiji | Prof. Bojana Stamenković: Gout, news in diagnosis and treatment | Predavanje sa sajta ORS-a (decembar 2023.) | A talk published by ORS (December 2023)
+link: vodic-ishrana.html | Ishrana kod reumatskih bolesti | Diet in rheumatic diseases | Priručnik ORS-a o ishrani | The ORS handbook on diet
+
+== polimijalgija-reumatika
+pregled: sta-je | Šta je polimijalgija | What is polymyalgia | Bol i ukočenost ramena i kukova posle 50. godine | Pain and stiffness in the shoulders and hips after 50 | pmr-jutro
+pregled: hitno-oci | Glavobolja i vid | Headache and vision | Znaci arteritisa koji traže hitan pregled | Signs of arteritis that need urgent care | pmr-glava
+pregled: lecenje | Lečenje | Treatment | Kortikosteroidi i polako smanjivanje doze | Corticosteroids and slowly lowering the dose | pmr-lekovi
+pregled: zivot | Život sa bolešću | Living with the disease | Kretanje, kosti i strpljenje | Movement, bones and patience | pmr-setnja
+## sta-je | Šta je polimijalgija reumatika? | What is polymyalgia rheumatica?
+slika: pmr-jutro
+p: Polimijalgija reumatika je zapaljenska reumatska bolest koja izaziva bol i ukočenost u ramenima, vratu i kukovima. Javlja se gotovo uvek posle 50. godine, najčešće oko 70. godine.
+= Polymyalgia rheumatica is an inflammatory rheumatic disease that causes pain and stiffness in the shoulders, neck and hips. It almost always occurs after the age of 50, most often around 70.
+p: To je najčešća zapaljenska reumatska bolest starijih osoba, a žene obolevaju 2 do 3 puta češće od muškaraca.
+= It is the most common inflammatory rheumatic disease in older people, and women are affected 2 to 3 times more often than men.
+p: Bolest se dobro leči. Kod većine ljudi tegobe se znatno smanje već nekoliko dana posle početka lečenja, a lečenje obično traje 1 do 2 godine.
+= The disease responds well to treatment. In most people symptoms improve a lot within a few days of starting treatment, and treatment usually lasts 1 to 2 years.
+
+## uzroci | Uzroci i faktori rizika | Causes and risk factors
+p: Uzrok nije poznat. Smatra se da ulogu imaju starenje imunskog sistema, nasledna sklonost i možda infekcije kao okidač. Bolest nije zarazna i nije posledica preopterećenja ili hladnoće.
+= The cause is not known. Ageing of the immune system, inherited tendency and possibly infections as a trigger are thought to play a part. It is not contagious and is not caused by overuse or cold.
+li: starost iznad 50 godina
+= age over 50
+li: ženski pol
+= female sex
+li: češća je kod ljudi severnoevropskog porekla
+= it is more common in people of northern European origin
+
+## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+li: bol i ukočenost oba ramena i nadlaktica, često i vrata, kukova i butina
+= pain and stiffness in both shoulders and upper arms, often also the neck, hips and thighs
+li: jutarnja ukočenost koja traje duže od 45 minuta; teško je ustati iz kreveta, obući se ili počešljati
+= morning stiffness lasting more than 45 minutes; it is hard to get out of bed, get dressed or comb your hair
+li: tegobe počinju za nekoliko dana ili nedelja, a ne postepeno godinama
+= symptoms start over a few days or weeks, not gradually over years
+li: umor, slabiji apetit, gubitak telesne težine, blago povišena temperatura
+= fatigue, loss of appetite, weight loss, a slight fever
+li: potištenost, jer bol i ukočenost naglo menjaju svakodnevni život
+= low mood, because pain and stiffness suddenly change daily life
+p: Mišići nisu slabi, nego bole i ukočeni su. Ako je snaga zaista smanjena, lekar će tražiti drugi uzrok.
+= The muscles are not weak; they are painful and stiff. If strength really is reduced, the doctor will look for another cause.
+
+## hitno-oci | Arteritis džinovskih ćelija: glavobolja i vid | Giant cell arteritis: headache and vision
+slika: pmr-glava
+p: Kod oko 15 do 20 od 100 ljudi sa polimijalgijom javi se i arteritis džinovskih ćelija (temporalni arteritis), zapaljenje velikih arterija glave i vrata. On može da ošteti vid, pa se leči hitno, istog dana.
+= About 15 to 20 in 100 people with polymyalgia also develop giant cell arteritis (temporal arteritis), an inflammation of the large arteries of the head and neck. It can damage eyesight, so it is treated urgently, on the same day.
+li: nova, neuobičajena glavobolja, posebno u slepoočnicama
+= a new, unusual headache, especially in the temples
+li: osetljivo teme ili slepoočnica, na primer pri češljanju
+= a tender scalp or temple, for example when combing your hair
+li: bol u vilici ili jeziku pri žvakanju
+= pain in the jaw or tongue when chewing
+li: duple slike, zamagljen vid ili nagli gubitak vida na jednom oku, makar i kratkotrajan
+= double vision, blurred vision or sudden loss of sight in one eye, even if brief
+p: Ako primetite bilo koji od ovih znakova, odmah se javite lekaru ili u hitnu službu i recite da imate polimijalgiju. Ne čekajte zakazanu kontrolu.
+= If you notice any of these signs, contact a doctor or the emergency service straight away and say that you have polymyalgia. Do not wait for your next appointment.
+
+## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+li: razgovor i pregled: koji delovi tela bole, koliko traje jutarnja ukočenost i da li ima znakova arteritisa
+= history and examination: which parts of the body hurt, how long morning stiffness lasts and whether there are signs of arteritis
+li: analize krvi: sedimentacija i CRP su obično povišeni, kao znak zapaljenja
+= blood tests: ESR and CRP are usually raised, as a sign of inflammation
+li: analize koje isključuju druge bolesti: krvna slika, funkcija štitne žlezde, mišićni enzimi (CK), reumatoidni faktor i anti-CCP
+= tests that rule out other diseases: blood count, thyroid function, muscle enzymes (CK), rheumatoid factor and anti-CCP
+li: ultrazvuk ramena i kukova, koji pokazuje zapaljenje burzi i tetivnih ovojnica
+= ultrasound of the shoulders and hips, which shows inflammation of the bursae and tendon sheaths
+li: kod sumnje na arteritis: ultrazvuk arterija slepoočnica, biopsija arterije ili PET-CT
+= if arteritis is suspected: ultrasound of the temple arteries, artery biopsy or PET-CT
+p: Slične tegobe mogu da daju reumatoidni artritis starijih, bolesti štitne žlezde, mišića ili neke infekcije i tumori, zato je važno da dijagnozu postavi reumatolog.
+= Similar symptoms can be caused by rheumatoid arthritis in older people, thyroid or muscle diseases, or some infections and tumours, which is why the diagnosis should be made by a rheumatologist.
+
+## lecenje | Kako se leči | How it is treated
+slika: pmr-lekovi
+p: Osnova lečenja su kortikosteroidi (prednizon ili metilprednizolon) u maloj do umerenoj dozi. Većina ljudi oseti veliko olakšanje za nekoliko dana.
+= The basis of treatment is corticosteroids (prednisone or methylprednisolone) in a low to moderate dose. Most people feel great relief within a few days.
+li: početna doza se postepeno smanjuje, tokom najmanje godinu dana, prema planu koji pravi lekar
+= the starting dose is lowered gradually, over at least a year, following a plan made by the doctor
+li: kortikosteroidi se nikada ne prekidaju naglo, jer telo mora ponovo da navikne da samo stvara kortizol
+= corticosteroids are never stopped suddenly, because the body has to get used to making cortisol on its own again
+li: pri smanjivanju doze tegobe mogu da se vrate; to je česta pojava i lekar tada malo poveća dozu
+= symptoms may come back as the dose is lowered; this is common, and the doctor then raises the dose a little
+li: ako se bolest često vraća ili kortikosteroidi stvaraju probleme, lekar može da uvede <a href="lek-metotreksat.html">metotreksat</a>, a u nekim slučajevima i biološki lek koji blokira interleukin 6, kao <a href="lek-tocilizumab.html">tocilizumab</a>
+= if the disease often comes back or corticosteroids cause problems, the doctor may add <a href="lek-metotreksat.html">methotrexate</a>, and in some cases a biologic that blocks interleukin 6, such as <a href="lek-tocilizumab.html">tocilizumab</a>
+p: Ako kortikosteroidi ne pomognu za 1 do 2 nedelje, lekar će ponovo proveriti dijagnozu.
+= If corticosteroids do not help within 1 to 2 weeks, the doctor will check the diagnosis again.
+
+## kortikosteroidi | Kako da se zaštitite dok pijete kortikosteroide | How to protect yourself while taking corticosteroids | dodatak
+p: Dugotrajna upotreba kortikosteroida može da oslabi kosti i poveća šećer, pritisak i očni pritisak. Ovi rizici se smanjuju kada se na vreme preduzmu mere.
+= Long-term use of corticosteroids can weaken bones and raise blood sugar, blood pressure and eye pressure. These risks are reduced when steps are taken in time.
+li: kalcijum i vitamin D, a često i lek koji štiti kosti od <a href="bolest-osteoporoza.html">osteoporoze</a>
+= calcium and vitamin D, and often a medicine that protects the bones from <a href="bolest-osteoporoza.html">osteoporosis</a>
+li: redovna kontrola šećera u krvi i krvnog pritiska
+= regular checks of blood sugar and blood pressure
+li: pregled kod oftalmologa zbog očnog pritiska i katarakte
+= an eye examination for eye pressure and cataracts
+li: vakcine protiv gripa, pneumokoka i herpes zostera, prema dogovoru sa lekarom
+= vaccines against flu, pneumococcus and shingles, as agreed with your doctor
+li: nosite karticu ili spisak lekova, da bi lekari u hitnoj službi znali da pijete kortikosteroide
+= carry a card or list of medicines, so that emergency doctors know you take corticosteroids
+
+## zivot | Život sa bolešću | Living with the disease
+slika: pmr-setnja
+p: Kada lečenje počne, većina ljudi se vrati uobičajenim aktivnostima. Bolest kod većine prođe za 1 do 3 godine i ne ostavlja oštećenje zglobova.
+= Once treatment starts, most people return to their usual activities. In most people the disease clears within 1 to 3 years and does not leave joint damage.
+li: kretanje: svakodnevna šetnja i lagane vežbe za ramena i kukove čuvaju pokretljivost i jačaju mišiće i kosti
+= movement: a daily walk and gentle exercises for the shoulders and hips keep you mobile and strengthen muscles and bones
+li: ishrana: dovoljno belančevina, mlečnih proizvoda i povrća, uz manje soli i šećera dok pijete kortikosteroide
+= diet: enough protein, dairy products and vegetables, with less salt and sugar while you take corticosteroids
+li: dom: uklonite tepihe i prepreke o koje se može zapeti, jer pad uz oslabljene kosti može da dovede do preloma
+= home: remove rugs and obstacles you could trip over, because a fall with weakened bones can lead to a fracture
+li: vodite beleške o dozi leka i tegobama, da biste lekaru na kontroli tačno rekli kako ste
+= keep notes of your medicine dose and symptoms, so that you can tell the doctor exactly how you are at the check-up
+
+## mitovi | Mitovi i činjenice | Myths and facts | dodatak
+mit: „Bol u ramenima u starijem dobu je samo artroza.“ | Nagli početak bola i ukočenosti u oba ramena i kukovima, uz dugu jutarnju ukočenost, može da bude polimijalgija, koja se dobro leči.
+= "Shoulder pain in older age is just arthritis." | A sudden start of pain and stiffness in both shoulders and hips, with long morning stiffness, may be polymyalgia, which responds well to treatment.
+mit: „Čim prestane bol, mogu da prestanem sa lekom.“ | Naglo prekidanje kortikosteroida je opasno i dovodi do povratka bolesti. Doza se smanjuje samo po planu lekara.
+= "As soon as the pain stops, I can stop the medicine." | Stopping corticosteroids suddenly is dangerous and brings the disease back. The dose is lowered only according to the doctor's plan.
+mit: „Veća doza brže leči.“ | Kod polimijalgije su dovoljne male doze. Veće doze nose više neželjenih dejstava, a koriste se samo kod arteritisa.
+= "A higher dose cures faster." | In polymyalgia low doses are enough. Higher doses carry more side effects and are used only for arteritis.
+
+## pitanja-lekaru | Pitanja koja možete postaviti lekaru | Questions you can ask your doctor | dodatak
+li: Kakav je plan smanjivanja doze i šta da radim ako se tegobe vrate?
+= What is the plan for lowering the dose, and what should I do if symptoms come back?
+li: Koje znakove arteritisa treba da pratim?
+= Which signs of arteritis should I watch for?
+li: Kako da zaštitim kosti dok pijem kortikosteroide?
+= How can I protect my bones while taking corticosteroids?
+li: Koliko često treba da kontrolišem šećer, pritisak i oči?
+= How often should I have my blood sugar, blood pressure and eyes checked?
+li: Koje vakcine treba da primim?
+= Which vaccines should I have?
+
+## koraci | Deset koraka za svaki dan | Ten steps for every day | dodatak
+ol: Pijte kortikosteroid ujutru, uz doručak, svakog dana u isto vreme.
+= Take your corticosteroid in the morning with breakfast, at the same time every day.
+ol: Nikada ne prekidajte lek naglo.
+= Never stop the medicine suddenly.
+ol: Zapisujte dozu i kako se osećate.
+= Write down your dose and how you feel.
+ol: Šetajte svakog dana, makar i kratko.
+= Walk every day, even if only briefly.
+ol: Radite lagane vežbe za ramena i kukove.
+= Do gentle exercises for your shoulders and hips.
+ol: Uzimajte kalcijum i vitamin D ako vam ih je lekar preporučio.
+= Take calcium and vitamin D if your doctor has recommended them.
+ol: Jedite manje soli i slatkiša.
+= Eat less salt and fewer sweets.
+ol: Uklonite iz stana stvari o koje se može zapeti.
+= Remove things you could trip over at home.
+ol: Proveravajte pritisak i šećer.
+= Check your blood pressure and blood sugar.
+ol: Odmah se javite lekaru ako vas zaboli glava ili vam se promeni vid.
+= See a doctor at once if you get a headache or your vision changes.
+
+## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
+li: nova glavobolja, bol u vilici pri žvakanju ili osetljivo teme
+= a new headache, jaw pain when chewing or a tender scalp
+li: duple slike, zamagljen vid ili gubitak vida, makar i kratkotrajan
+= double vision, blurred vision or loss of sight, even if brief
+li: povišena temperatura, jaka slabost ili povraćanje dok pijete kortikosteroide
+= fever, severe weakness or vomiting while taking corticosteroids
+li: jak bol u leđima posle manjeg pada ili podizanja tereta, zbog moguće frakture pršljena
+= severe back pain after a minor fall or lifting something, because of a possible vertebral fracture
+
+## pitanja | Česta pitanja | Frequently asked questions
+q: Da li će bolest proći?
+= Will the disease go away?
+a: Kod većine ljudi da. Lečenje obično traje 1 do 2 godine, ponekad duže, a posle toga mnogi više nemaju tegobe. Kod nekih se bolest kasnije vrati i ponovo se leči.
+= For most people, yes. Treatment usually lasts 1 to 2 years, sometimes longer, and afterwards many people have no symptoms. In some the disease comes back later and is treated again.
+q: Da li je polimijalgija isto što i reumatoidni artritis?
+= Is polymyalgia the same as rheumatoid arthritis?
+a: Nije. Polimijalgija zahvata pre svega ramena i kukove, ne oštećuje zglobove i leči se kortikosteroidima. Ponekad reumatoidni artritis kod starijih počne slično, pa lekar prati da li se pojavi otok malih zglobova.
+= No. Polymyalgia mainly affects the shoulders and hips, does not damage the joints and is treated with corticosteroids. Sometimes rheumatoid arthritis in older people starts in a similar way, so the doctor watches for swelling of the small joints.
+
+link: https://reumatologija.stefanbaleksic.com/reumatske-bolesti#polimijalgija | Institut za reumatologiju: Polimijalgija reumatika | Institute of Rheumatology: Polymyalgia rheumatica | Gde se leči i kako se zakazuje pregled | Where it is treated and how to book an appointment
+link: https://www.nhs.uk/conditions/polymyalgia-rheumatica/ | NHS: Polimijalgija reumatika | NHS: Polymyalgia rheumatica | Simptomi, lečenje i kada hitno potražiti pomoć (na engleskom) | Symptoms, treatment and when to get urgent help
+link: https://medlineplus.gov/polymyalgiarheumatica.html | MedlinePlus: Polimijalgija reumatika | MedlinePlus: Polymyalgia rheumatica | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
+link: https://www.versusarthritis.org/about-arthritis/conditions/polymyalgia-rheumatica-pmr/ | Versus Arthritis: Polimijalgija | Versus Arthritis: Polymyalgia | Saveti o lečenju i svakodnevnom životu (na engleskom) | Advice on treatment and daily life
+link: bolest-osteoporoza.html | Osteoporoza | Osteoporosis | Kako da sačuvate kosti dok pijete kortikosteroide | How to protect your bones while taking corticosteroids
+
+== vaskulitisi
+pregled: sta-je | Šta su vaskulitisi | What is vasculitis | Zapaljenje krvnih sudova različite veličine | Inflammation of blood vessels of different sizes | vas-sudovi
+pregled: simptomi | Simptomi | Symptoms | Opšti znaci i znaci zahvaćenih organa | General signs and signs of affected organs | vas-organi
+pregled: dijagnoza | Dijagnoza | Diagnosis | Analize krvi i urina, ANCA, biopsija | Blood and urine tests, ANCA, biopsy | vas-analize
+pregled: lecenje | Lečenje i život | Treatment and living | Smirivanje bolesti, održavanje i zaštita od infekcija | Calming the disease, maintenance and protection from infections | vas-zivot
+## sta-je | Šta su vaskulitisi? | What is vasculitis?
+slika: vas-sudovi
+p: Vaskulitisi su grupa retkih bolesti u kojima imunski sistem napada zidove krvnih sudova. Zid se zapali i zadebljava, pa krvni sud može da se suzi, zatvori ili oslabi, a organ koji on snabdeva dobija manje krvi.
+= Vasculitis is a group of rare diseases in which the immune system attacks the walls of blood vessels. The wall becomes inflamed and thickened, so the vessel can narrow, close or weaken, and the organ it supplies gets less blood.
+p: Postoji više od 15 vrsta vaskulitisa. Dele se prema veličini krvnih sudova koje zahvataju, a tegobe zavise od toga koji su organi pogođeni.
+= There are more than 15 types of vasculitis. They are grouped by the size of the blood vessels they affect, and the symptoms depend on which organs are involved.
+li: veliki krvni sudovi: arteritis džinovskih ćelija (posle 50. godine, zahvata arterije glave) i Takajasuov arteritis (kod mladih žena)
+= large vessels: giant cell arteritis (after 50, affects the arteries of the head) and Takayasu arteritis (in young women)
+li: srednji krvni sudovi: nodozni poliarteritis i, kod male dece, Kavasakijeva bolest
+= medium vessels: polyarteritis nodosa and, in young children, Kawasaki disease
+li: mali krvni sudovi: ANCA vaskulitisi (granulomatoza sa poliangiitisom, mikroskopski poliangiitis i eozinofilna granulomatoza sa poliangiitisom), IgA vaskulitis (Henoh-Šenlajnova purpura) i krioglobulinemijski vaskulitis
+= small vessels: ANCA vasculitis (granulomatosis with polyangiitis, microscopic polyangiitis and eosinophilic granulomatosis with polyangiitis), IgA vasculitis (Henoch–Schönlein purpura) and cryoglobulinaemic vasculitis
+li: krvni sudovi različite veličine: Behčetova bolest
+= vessels of varying size: Behçet's disease
+p: Vaskulitis može da se javi i uz druge reumatske bolesti, kao što su <a href="bolest-lupus.html">lupus</a>, <a href="bolest-reumatoidni-artritis.html">reumatoidni artritis</a> ili <a href="bolest-sjogrenov-sindrom.html">Šegrenov sindrom</a>, ili posle nekih infekcija i lekova.
+= Vasculitis can also occur alongside other rheumatic diseases, such as <a href="bolest-lupus.html">lupus</a>, <a href="bolest-reumatoidni-artritis.html">rheumatoid arthritis</a> or <a href="bolest-sjogrenov-sindrom.html">Sjögren's syndrome</a>, or after some infections and medicines.
+
+## uzroci | Uzroci i faktori rizika | Causes and risk factors
+p: Kod većine vaskulitisa uzrok nije poznat. Smatra se da kod osoba sa naslednom sklonošću bolest pokreće neki spoljašnji činilac, na primer infekcija. Vaskulitisi nisu zarazni.
+= For most types of vasculitis the cause is not known. It is thought that in people with an inherited tendency the disease is triggered by an outside factor, such as an infection. Vasculitis is not contagious.
+li: neke infekcije, na primer hepatitis B i C, povezane su sa određenim vrstama vaskulitisa
+= some infections, for example hepatitis B and C, are linked with certain types of vasculitis
+li: retko ga izazivaju lekovi, a tada se obično povlači kada se lek obustavi
+= it is rarely caused by medicines, and then usually clears when the medicine is stopped
+li: druge autoimune bolesti
+= other autoimmune diseases
+li: starost: arteritis džinovskih ćelija javlja se samo posle 50. godine, a IgA vaskulitis i Kavasakijeva bolest najčešće kod dece
+= age: giant cell arteritis occurs only after 50, while IgA vasculitis and Kawasaki disease occur mostly in children
+
+## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+slika: vas-organi
+p: Na početku su tegobe često opšte i liče na grip koji ne prolazi:
+= At the start, symptoms are often general and look like flu that will not go away:
+li: umor, povišena temperatura, noćno znojenje, gubitak apetita i telesne težine
+= fatigue, fever, night sweats, loss of appetite and weight loss
+li: bol u zglobovima i mišićima
+= pain in the joints and muscles
+p: Zatim se javljaju znaci organa koje bolest zahvata:
+= Then signs of the organs affected by the disease appear:
+li: koža: sitne crvene ili ljubičaste tačkice koje se ne gube na pritisak, najčešće na nogama, ili ranice
+= skin: small red or purple spots that do not fade when pressed, usually on the legs, or sores
+li: nos, sinusi i uši: dugotrajna kijavica, krastice i krvarenje iz nosa, zapaljenje sinusa, slabiji sluh
+= nose, sinuses and ears: a long-lasting blocked or runny nose, crusting and nosebleeds, sinus inflammation, reduced hearing
+li: pluća: kašalj, kratak dah, iskašljavanje krvi
+= lungs: cough, shortness of breath, coughing up blood
+li: bubrezi: krv i belančevine u mokraći, često bez ikakvih tegoba, otoci i povišen pritisak
+= kidneys: blood and protein in the urine, often without any symptoms, swelling and high blood pressure
+li: nervi: utrnulost, trnjenje ili slabost u šaci ili stopalu
+= nerves: numbness, tingling or weakness in a hand or foot
+li: oči: crvenilo, bol i poremećaji vida
+= eyes: redness, pain and vision problems
+li: glava: nova glavobolja i bol u vilici pri žvakanju kod arteritisa džinovskih ćelija
+= head: a new headache and jaw pain when chewing in giant cell arteritis
+p: Zahvatanje bubrega i pluća može da napreduje brzo i bez bola, zato su redovne analize mokraće važne i kada se osećate dobro.
+= Kidney and lung involvement can progress quickly and painlessly, which is why regular urine tests matter even when you feel well.
+
+## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+slika: vas-analize
+li: analize krvi: sedimentacija, CRP, krvna slika i funkcija bubrega i jetre
+= blood tests: ESR, CRP, blood count and kidney and liver function
+li: analiza mokraće, koja može da otkrije zahvatanje bubrega pre bilo kakvih tegoba
+= a urine test, which can detect kidney involvement before any symptoms
+li: antitela: ANCA (PR3 i MPO), a po potrebi i ANA, krioglobulini i testovi na hepatitis
+= antibodies: ANCA (PR3 and MPO), and when needed ANA, cryoglobulins and hepatitis tests
+li: biopsija zahvaćenog tkiva (koža, bubreg, nos, arterija slepoočnice), koja najčešće potvrđuje dijagnozu
+= a biopsy of the affected tissue (skin, kidney, nose, temple artery), which most often confirms the diagnosis
+li: snimanja: rendgen i CT pluća i sinusa, ultrazvuk, magnetna rezonanca, angiografija ili PET-CT za velike krvne sudove
+= imaging: X-ray and CT of the lungs and sinuses, ultrasound, MRI, angiography or PET-CT for the large vessels
+p: Dijagnozu postavlja reumatolog, često zajedno sa nefrologom, pulmologom, otorinolaringologom ili oftalmologom.
+= The diagnosis is made by a rheumatologist, often together with a kidney specialist, lung specialist, ENT specialist or eye specialist.
+
+## lecenje | Kako se leči | How it is treated
+p: Lečenje zavisi od vrste vaskulitisa i od toga koliko je bolest teška. Kod težih oblika leči se u 2 faze: prvo se bolest smiruje, a zatim se lekovima održava mirnom, često više godina.
+= Treatment depends on the type of vasculitis and how severe it is. In more severe forms it has 2 phases: first the disease is calmed, then it is kept quiet with medicines, often for several years.
+li: kortikosteroidi su osnova lečenja većine vaskulitisa, u početku u većoj dozi koja se postepeno smanjuje
+= corticosteroids are the basis of treatment for most types of vasculitis, at a higher dose at first that is gradually reduced
+li: ANCA vaskulitisi: <a href="lek-rituksimab.html">rituksimab</a> ili <a href="lek-ciklofosfamid.html">ciklofosfamid</a> za smirivanje bolesti, a za održavanje rituksimab ili <a href="lek-azatioprin.html">azatioprin</a>; noviji lek avakopan pomaže da se smanji doza kortikosteroida
+= ANCA vasculitis: <a href="lek-rituksimab.html">rituximab</a> or <a href="lek-ciklofosfamid.html">cyclophosphamide</a> to calm the disease, and rituximab or <a href="lek-azatioprin.html">azathioprine</a> to keep it quiet; the newer medicine avacopan helps reduce the corticosteroid dose
+li: arteritis džinovskih ćelija: kortikosteroidi odmah, a kod mnogih i biološki lek <a href="lek-tocilizumab.html">tocilizumab</a>
+= giant cell arteritis: corticosteroids straight away, and in many people also the biologic <a href="lek-tocilizumab.html">tocilizumab</a>
+li: <a href="lek-metotreksat.html">metotreksat</a> i <a href="lek-mikofenolat-mofetil.html">mikofenolat</a> kod blažih oblika i za održavanje
+= <a href="lek-metotreksat.html">methotrexate</a> and <a href="lek-mikofenolat-mofetil.html">mycophenolate</a> for milder forms and for maintenance
+li: kod vaskulitisa povezanog sa hepatitisom leči se i infekcija
+= in vasculitis linked with hepatitis, the infection is treated as well
+li: IgA vaskulitis kod dece često prolazi sam za nekoliko nedelja, uz kontrolu mokraće
+= IgA vasculitis in children often clears on its own within a few weeks, with urine checks
+p: Uz savremeno lečenje većina ljudi sa vaskulitisom postiže smirenje bolesti i nastavlja da radi i živi aktivno.
+= With modern treatment most people with vasculitis achieve remission and continue to work and live actively.
+
+## infekcije | Zaštita od infekcija | Protection from infections | dodatak
+p: Lekovi koji smiruju imunski sistem smanjuju i otpornost na infekcije. Ovo su mere koje se najčešće preporučuju:
+= Medicines that calm the immune system also lower resistance to infections. These are the measures most often recommended:
+li: vakcine protiv gripa, pneumokoka i kovida, a pre početka lečenja i druge, prema dogovoru sa lekarom
+= vaccines against flu, pneumococcus and COVID-19, and others before treatment starts, as agreed with your doctor
+li: uz rituksimab ili ciklofosfamid lekar obično prepisuje i antibiotik za sprečavanje upale pluća (kotrimoksazol)
+= with rituximab or cyclophosphamide the doctor usually also prescribes an antibiotic to prevent pneumonia (co-trimoxazole)
+li: često pranje ruku i izbegavanje kontakta sa bolesnim osobama
+= frequent hand washing and avoiding contact with sick people
+li: povišena temperatura tokom lečenja je razlog da se istog dana javite lekaru
+= a fever during treatment is a reason to contact a doctor the same day
+
+## zivot | Život sa bolešću | Living with the disease
+slika: vas-zivot
+p: Vaskulitis je dugotrajna bolest koja može da se vrati i posle dugog mirnog perioda. Redovne kontrole i saradnja sa lekarom pomažu da se povratak otkrije rano.
+= Vasculitis is a long-term disease that can come back even after a long quiet period. Regular check-ups and working with your doctor help to catch a relapse early.
+li: idite redovno na kontrole i analize krvi i mokraće, i kada se osećate dobro
+= go to regular check-ups and blood and urine tests, even when you feel well
+li: zapisujte nove tegobe i pokažite ih lekaru
+= write down new symptoms and show them to your doctor
+li: ne pušite, jer pušenje dodatno oštećuje krvne sudove
+= do not smoke, because smoking damages blood vessels further
+li: krećite se i jedite raznovrsno, da biste sačuvali snagu, kosti i srce dok pijete kortikosteroide
+= stay active and eat a varied diet to protect your strength, bones and heart while taking corticosteroids
+li: umor može da traje i kada je bolest mirna; razgovor sa helperom ili psihologom pomaže
+= fatigue can last even when the disease is quiet; talking to a helper or psychologist helps
+
+## mitovi | Mitovi i činjenice | Myths and facts | dodatak
+mit: „Vaskulitis je bolest srca.“ | Vaskulitis je zapaljenje krvnih sudova i može da zahvati bilo koji organ: kožu, bubrege, pluća, nerve ili oči.
+= "Vasculitis is a heart disease." | Vasculitis is an inflammation of blood vessels and can affect any organ: the skin, kidneys, lungs, nerves or eyes.
+mit: „Ako ne boli, bolest je mirna.“ | Zahvatanje bubrega često ne boli. Samo analize mokraće i krvi pokazuju da li je bolest zaista mirna.
+= "If it does not hurt, the disease is quiet." | Kidney involvement often does not hurt. Only urine and blood tests show whether the disease is really quiet.
+mit: „Vaskulitis se ne može lečiti.“ | Savremeni lekovi kod većine ljudi smiruju bolest, a mnogi dugo žive bez tegoba.
+= "Vasculitis cannot be treated." | Modern medicines calm the disease in most people, and many live without symptoms for a long time.
+
+## pitanja-lekaru | Pitanja koja možete postaviti lekaru | Questions you can ask your doctor | dodatak
+li: Koju vrstu vaskulitisa imam i koji organi su zahvaćeni?
+= Which type of vasculitis do I have and which organs are affected?
+li: Koliko dugo ću primati lekove i kako se smanjuju?
+= How long will I take the medicines and how are they reduced?
+li: Koje analize treba da radim i koliko često?
+= Which tests should I have and how often?
+li: Koje vakcine treba da primim pre i tokom lečenja?
+= Which vaccines should I have before and during treatment?
+li: Koji znaci govore da se bolest vraća?
+= Which signs show that the disease is coming back?
+
+## koraci | Deset koraka za svaki dan | Ten steps for every day | dodatak
+ol: Pijte lekove tačno onako kako je dogovoreno.
+= Take your medicines exactly as agreed.
+ol: Ne prekidajte kortikosteroide naglo.
+= Do not stop corticosteroids suddenly.
+ol: Idite redovno na analize krvi i mokraće.
+= Go for blood and urine tests regularly.
+ol: Merite krvni pritisak kod kuće.
+= Measure your blood pressure at home.
+ol: Zapisujte nove tegobe.
+= Write down new symptoms.
+ol: Perite ruke i izbegavajte bolesne osobe.
+= Wash your hands and avoid sick people.
+ol: Primite preporučene vakcine.
+= Get the recommended vaccines.
+ol: Ne pušite.
+= Do not smoke.
+ol: Krećite se svakog dana koliko možete.
+= Move every day as much as you can.
+ol: Potražite podršku kada vam je teško.
+= Seek support when things are hard.
+
+## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
+li: iskašljavanje krvi ili nagao kratak dah
+= coughing up blood or sudden shortness of breath
+li: tamna ili crvena mokraća, otoci ili mnogo manje mokraće nego obično
+= dark or red urine, swelling or much less urine than usual
+li: nagla promena vida, nova glavobolja ili bol u vilici pri žvakanju
+= a sudden change in vision, a new headache or jaw pain when chewing
+li: nagla slabost ili utrnulost šake ili stopala
+= sudden weakness or numbness of a hand or foot
+li: povišena temperatura tokom lečenja lekovima koji smiruju imunski sistem
+= fever during treatment with medicines that calm the immune system
+
+## pitanja | Česta pitanja | Frequently asked questions
+q: Da li je vaskulitis nasledan?
+= Is vasculitis hereditary?
+a: Ne prenosi se direktno sa roditelja na decu. Nasledna sklonost postoji, ali je rizik za članove porodice mali.
+= It is not passed directly from parents to children. There is an inherited tendency, but the risk to family members is small.
+q: Mogu li da radim?
+= Can I work?
+a: Kada se bolest smiri, većina ljudi se vraća poslu. Tokom smirivanja bolesti često je potrebno bolovanje, a kasnije ponekad i prilagođen posao.
+= Once the disease is calm, most people return to work. While the disease is being brought under control, sick leave is often needed, and later sometimes adjusted work.
+
+link: https://reumatologija.stefanbaleksic.com/reumatske-bolesti#vaskulitisi | Institut za reumatologiju: Vaskulitisi | Institute of Rheumatology: Vasculitis | Gde se leči i kako se zakazuje pregled | Where it is treated and how to book an appointment
+link: https://www.nhs.uk/conditions/vasculitis/ | NHS: Vaskulitis | NHS: Vasculitis | Vrste, simptomi i lečenje (na engleskom) | Types, symptoms and treatment
+link: https://medlineplus.gov/vasculitis.html | MedlinePlus: Vaskulitis | MedlinePlus: Vasculitis | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
+link: https://www.vasculitis.org.uk/ | Vasculitis UK | Vasculitis UK | Udruženje obolelih sa opisima svih vrsta vaskulitisa (na engleskom) | A patient charity with descriptions of every type of vasculitis
+link: lekovi.html | Lekovi i terapije | Medicines and treatments | Rituksimab, azatioprin, ciklofosfamid i drugi | Rituximab, azathioprine, cyclophosphamide and others
+
+== dermatomiozitis-polimiozitis
+pregled: sta-je | Šta su miozitisi | What is myositis | Zapaljenje mišića koje dovodi do slabosti | Inflammation of the muscles that causes weakness | mio-stepenice
+pregled: simptomi | Simptomi i koža | Symptoms and skin | Slabost ramena i kukova, osip kod dermatomiozitisa | Weak shoulders and hips, a rash in dermatomyositis | mio-koza
+pregled: dijagnoza | Dijagnoza | Diagnosis | Mišićni enzimi, antitela, EMG i biopsija | Muscle enzymes, antibodies, EMG and biopsy | mio-analize
+pregled: vezbe | Lečenje i vežbe | Treatment and exercise | Lekovi i postepeno vraćanje snage | Medicines and gradually regaining strength | mio-vezbe
+## sta-je | Šta su dermatomiozitis i polimiozitis? | What are dermatomyositis and polymyositis?
+slika: mio-stepenice
+p: Dermatomiozitis i polimiozitis su retke autoimune bolesti u kojima imunski sistem napada mišiće. Mišići se zapale i postepeno slabe, najviše oni oko ramena i kukova. Zajedničko ime za ovu grupu bolesti je zapaljenske miopatije ili miozitisi.
+= Dermatomyositis and polymyositis are rare autoimmune diseases in which the immune system attacks the muscles. The muscles become inflamed and gradually weaker, mostly those around the shoulders and hips. The shared name for this group of diseases is inflammatory myopathies, or myositis.
+p: Kod dermatomiozitisa, osim mišića, zahvaćena je i koža, sa karakterističnim osipom. Polimiozitis zahvata samo mišiće. U ovu grupu spadaju i antisintetazni sindrom, imunski posredovana nekrotizirajuća miopatija i miozitis sa inkluzionim telima, koji se drugačije leči.
+= In dermatomyositis the skin is affected as well as the muscles, with a typical rash. Polymyositis affects only the muscles. The group also includes antisynthetase syndrome, immune-mediated necrotising myopathy and inclusion body myositis, which is treated differently.
+p: Bolest se najčešće javlja između 40. i 60. godine, češće kod žena, a dermatomiozitis se javlja i kod dece (juvenilni dermatomiozitis).
+= The disease usually starts between 40 and 60, more often in women, and dermatomyositis also occurs in children (juvenile dermatomyositis).
+
+## uzroci | Uzroci i faktori rizika | Causes and risk factors
+p: Uzrok nije poznat. Kao i kod drugih autoimunih bolesti, smatra se da kod osoba sa naslednom sklonošću bolest pokreću spoljašnji činioci. Bolest nije zarazna.
+= The cause is not known. As with other autoimmune diseases, it is thought that in people with an inherited tendency the disease is triggered by outside factors. It is not contagious.
+li: kod odraslih sa dermatomiozitisom bolest je ponekad povezana sa tumorom, najčešće u prvih nekoliko godina, zato lekar preporučuje preglede
+= in adults with dermatomyositis the disease is sometimes linked to a tumour, most often in the first few years, which is why the doctor recommends screening
+li: lekovi za snižavanje holesterola (statini) retko izazivaju poseban oblik zapaljenja mišića
+= cholesterol-lowering medicines (statins) rarely cause a particular form of muscle inflammation
+li: jako sunce može da pogorša promene na koži kod dermatomiozitisa
+= strong sun can make skin changes in dermatomyositis worse
+
+## simptomi | Prvi znaci i simptomi | Early signs and symptoms
+slika: mio-koza
+li: slabost mišića ramena, nadlaktica, kukova i butina koja se razvija tokom nedelja ili meseci, obično na obe strane tela
+= weakness of the muscles of the shoulders, upper arms, hips and thighs that develops over weeks or months, usually on both sides of the body
+li: teško ustajanje sa stolice ili iz čučnja, penjanje uz stepenice, podizanje ruku iznad glave i češljanje
+= difficulty getting up from a chair or a squat, climbing stairs, raising the arms above the head and combing hair
+li: bol i osetljivost mišića, umor
+= muscle pain and tenderness, fatigue
+li: otežano gutanje, zagrcavanje, promuklost
+= difficulty swallowing, choking, hoarseness
+li: suv kašalj i kratak dah, kao znak zahvatanja pluća
+= a dry cough and shortness of breath, as signs of lung involvement
+li: bol u zglobovima i Rejnoov fenomen
+= joint pain and Raynaud's phenomenon
+p: Promene na koži kod dermatomiozitisa:
+= Skin changes in dermatomyositis:
+li: ljubičasta prebojenost i otok kapaka
+= purple discolouration and swelling of the eyelids
+li: crvene ili ljubičaste ljuspaste promene preko zglobova prstiju, laktova i kolena (Gotronove papule)
+= red or purple scaly patches over the knuckles, elbows and knees (Gottron's papules)
+li: crvenilo na licu, vratu, gornjem delu grudi i leđa, koje se pogoršava na suncu
+= redness on the face, neck, upper chest and back, which gets worse in the sun
+li: ispucala, gruba koža na jagodicama i stranama prstiju („ruke mehaničara“)
+= cracked, rough skin on the fingertips and sides of the fingers ("mechanic's hands")
+li: proširene kapilare uz nokte
+= enlarged capillaries along the nails
+
+## dijagnoza | Kako se postavlja dijagnoza | How it is diagnosed
+slika: mio-analize
+li: mišićni enzimi u krvi, pre svega kreatin-kinaza (CK), koji su povišeni kada se mišić oštećuje
+= muscle enzymes in the blood, above all creatine kinase (CK), which rise when muscle is being damaged
+li: antitela specifična za miozitis, na primer anti-Jo-1, anti-Mi-2, anti-MDA5 i anti-TIF1-gama, koja pomažu da se odredi oblik bolesti i rizici
+= myositis-specific antibodies, for example anti-Jo-1, anti-Mi-2, anti-MDA5 and anti-TIF1-gamma, which help to identify the form of the disease and its risks
+li: elektromiografija (EMG), koja meri električnu aktivnost mišića
+= electromyography (EMG), which measures the electrical activity of the muscles
+li: magnetna rezonanca mišića, koja pokazuje zapaljenje i mesto za biopsiju
+= MRI of the muscles, which shows inflammation and the best place for a biopsy
+li: biopsija mišića ili kože
+= a muscle or skin biopsy
+li: pregled pluća (spirometrija, CT) i srca (EKG, ultrazvuk), test gutanja
+= lung tests (spirometry, CT) and heart tests (ECG, ultrasound), a swallowing test
+li: kod odraslih i pregledi na tumore, prema preporuci lekara
+= in adults also screening for tumours, as recommended by the doctor
+p: Slabost mišića može da ima mnogo uzroka, na primer bolesti štitne žlezde, nerava ili neželjena dejstva lekova, zato je potrebna pažljiva obrada kod reumatologa, često zajedno sa neurologom.
+= Muscle weakness can have many causes, such as thyroid or nerve diseases or side effects of medicines, so careful assessment by a rheumatologist, often with a neurologist, is needed.
+
+## lecenje | Kako se leči | How it is treated
+p: Cilj lečenja je da se zaustavi zapaljenje, vrati snaga i zaštite koža i pluća. Lečenje traje dugo, najčešće više godina.
+= The aim of treatment is to stop the inflammation, restore strength and protect the skin and lungs. Treatment takes a long time, usually several years.
+li: kortikosteroidi u većoj dozi na početku, koja se postepeno smanjuje
+= corticosteroids at a higher dose at first, which is gradually reduced
+li: lekovi koji štede kortikosteroide: <a href="lek-metotreksat.html">metotreksat</a>, <a href="lek-azatioprin.html">azatioprin</a> ili <a href="lek-mikofenolat-mofetil.html">mikofenolat</a>
+= medicines that spare corticosteroids: <a href="lek-metotreksat.html">methotrexate</a>, <a href="lek-azatioprin.html">azathioprine</a> or <a href="lek-mikofenolat-mofetil.html">mycophenolate</a>
+li: kod težih oblika: intravenski imunoglobulini, <a href="lek-rituksimab.html">rituksimab</a>, a kod zahvatanja pluća i takrolimus ili <a href="lek-ciklofosfamid.html">ciklofosfamid</a>
+= for more severe forms: intravenous immunoglobulin, <a href="lek-rituksimab.html">rituximab</a>, and for lung involvement also tacrolimus or <a href="lek-ciklofosfamid.html">cyclophosphamide</a>
+li: koža: zaštita od sunca, kreme koje propisuje dermatolog i <a href="lek-hidroksihlorohin.html">hidroksihlorohin</a>
+= skin: sun protection, creams prescribed by a dermatologist and <a href="lek-hidroksihlorohin.html">hydroxychloroquine</a>
+li: fizikalna terapija i vežbe od početka, prilagođene fazi bolesti
+= physiotherapy and exercise from the start, adapted to the stage of the disease
+p: Snaga se vraća sporije nego što se smiruju analize, često tokom više meseci. Strpljenje i redovne vežbe su deo lečenja.
+= Strength returns more slowly than blood tests improve, often over several months. Patience and regular exercise are part of treatment.
+
+## vezbe | Vežbe i vraćanje snage | Exercise and regaining strength | dodatak
+slika: mio-vezbe
+p: Ranije se mislilo da vežbe štete upaljenim mišićima. Danas se zna da su pravilno dozirane vežbe bezbedne i da pomažu da se vrati snaga i smanji umor.
+= It used to be thought that exercise harmed inflamed muscles. Today we know that properly dosed exercise is safe and helps restore strength and reduce fatigue.
+li: u aktivnoj fazi: lagane vežbe obima pokreta i disanja, uz fizioterapeuta
+= in the active phase: gentle range-of-motion and breathing exercises, with a physiotherapist
+li: kada se bolest smiri: vežbe snage za ramena, kukove i butine, sa postepenim povećanjem
+= once the disease is calm: strength exercises for the shoulders, hips and thighs, increasing gradually
+li: hodanje, vožnja sobnog bicikla i vežbe u vodi za kondiciju
+= walking, an exercise bike and water exercises for fitness
+li: blaga upala mišića posle vežbanja je normalna, ali jak bol ili slabost sledećeg dana znači da je vežba bila prejaka
+= mild muscle soreness after exercise is normal, but severe pain or weakness the next day means the exercise was too hard
+li: pomagala kao povišena daska za WC šolju, stolica sa naslonima za ruke i rukohvati olakšavaju svakodnevni život
+= aids such as a raised toilet seat, a chair with armrests and grab rails make daily life easier
+
+## zivot | Život sa bolešću | Living with the disease
+p: Uz lečenje većina ljudi povrati veliki deo snage. Bolest može da se smiri na duže vreme, a kod nekih se povremeno vraća.
+= With treatment most people regain much of their strength. The disease can stay calm for a long time, though in some people it comes back from time to time.
+li: sunce: kod dermatomiozitisa koristite kremu sa visokim zaštitnim faktorom, šešir i odeću dugih rukava
+= sun: in dermatomyositis use high-factor sunscreen, a hat and long-sleeved clothing
+li: gutanje: jedite polako, u uspravnom položaju, mekšu hranu; recite lekaru ako se zagrcavate
+= swallowing: eat slowly, sitting upright, and choose softer food; tell your doctor if you choke
+li: kosti: kalcijum, vitamin D i kretanje dok pijete kortikosteroide
+= bones: calcium, vitamin D and movement while taking corticosteroids
+li: infekcije: preporučene vakcine i javljanje lekaru kod povišene temperature
+= infections: recommended vaccines, and contact your doctor if you have a fever
+li: planirajte dan sa pauzama i ne odustajte od vežbi u dobrim danima
+= plan your day with breaks and do not give up exercise on good days
+
+## mitovi | Mitovi i činjenice | Myths and facts | dodatak
+mit: „Kod upale mišića treba mirovati.“ | Dugo mirovanje dodatno slabi mišiće. Vežbe prilagođene fazi bolesti su bezbedne i deo su lečenja.
+= "With inflamed muscles you should rest." | Long rest weakens muscles further. Exercise adapted to the stage of the disease is safe and part of treatment.
+mit: „Slabost je samo od godina ili umora.“ | Slabost koja se razvija tokom nedelja ili meseci, posebno uz osip ili otežano gutanje, zaslužuje pregled.
+= "The weakness is just age or tiredness." | Weakness that develops over weeks or months, especially with a rash or difficulty swallowing, deserves a check-up.
+mit: „Kad su analize dobre, snaga se odmah vraća.“ | Mišićima treba više meseci da se oporave, i kada je zapaljenje već smireno.
+= "When the tests are good, strength comes back straight away." | Muscles need several months to recover, even when the inflammation has already settled.
+
+## pitanja-lekaru | Pitanja koja možete postaviti lekaru | Questions you can ask your doctor | dodatak
+li: Koji oblik miozitisa imam i koja antitela su pozitivna?
+= Which form of myositis do I have and which antibodies are positive?
+li: Da li su mi zahvaćena pluća, srce ili gutanje?
+= Are my lungs, heart or swallowing affected?
+li: Koje preglede na tumore treba da uradim i kada?
+= Which tumour screening tests should I have and when?
+li: Koje vežbe smem da radim sada i ko može da mi pomogne?
+= Which exercises can I do now and who can help me?
+li: Da li neki od mojih lekova, na primer statin, može da utiče na mišiće?
+= Could any of my medicines, such as a statin, affect my muscles?
+
+## koraci | Deset koraka za svaki dan | Ten steps for every day | dodatak
+ol: Pijte lekove kako je dogovoreno i ne prekidajte ih naglo.
+= Take your medicines as agreed and do not stop them suddenly.
+ol: Radite vežbe koje vam je pokazao fizioterapeut.
+= Do the exercises your physiotherapist showed you.
+ol: Povećavajte napor polako.
+= Increase effort slowly.
+ol: Zapisujte šta možete da uradite, na primer koliko stepenika pređete.
+= Write down what you can do, for example how many stairs you can climb.
+ol: Štitite kožu od sunca.
+= Protect your skin from the sun.
+ol: Jedite polako i sedite uspravno dok jedete.
+= Eat slowly and sit upright while eating.
+ol: Uzimajte kalcijum i vitamin D ako su vam preporučeni.
+= Take calcium and vitamin D if they have been recommended.
+ol: Perite ruke i izbegavajte bolesne osobe.
+= Wash your hands and avoid sick people.
+ol: Planirajte dan sa pauzama.
+= Plan your day with breaks.
+ol: Ne propuštajte kontrole i preglede pluća.
+= Do not miss check-ups and lung tests.
+
+## hitno | Kada se odmah javiti lekaru | When to see a doctor straight away
+li: teško gutanje, zagrcavanje ili hrana koja zastaje
+= difficulty swallowing, choking or food getting stuck
+li: kratak dah, posebno ako se brzo pogoršava
+= shortness of breath, especially if it is getting worse quickly
+li: slabost koja se naglo pogoršava, na primer ne možete da ustanete
+= weakness that worsens suddenly, for example you cannot get up
+li: bol u grudima ili lupanje srca
+= chest pain or palpitations
+li: povišena temperatura tokom lečenja lekovima koji smiruju imunski sistem
+= fever during treatment with medicines that calm the immune system
+
+## pitanja | Česta pitanja | Frequently asked questions
+q: Da li je miozitis isto što i mišićna distrofija?
+= Is myositis the same as muscular dystrophy?
+a: Nije. Mišićne distrofije su nasledne bolesti mišića, a miozitis je zapaljenje koje izaziva imunski sistem i leči se lekovima koji ga smiruju.
+= No. Muscular dystrophies are inherited muscle diseases, while myositis is inflammation caused by the immune system and is treated with medicines that calm it.
+q: Da li će mi se vratiti snaga?
+= Will my strength come back?
+a: Kod većine ljudi da, delimično ili potpuno, ali sporo, tokom više meseci. Što se lečenje i vežbe ranije počnu, to je oporavak bolji.
+= For most people yes, partly or fully, but slowly, over several months. The earlier treatment and exercise start, the better the recovery.
+
+link: https://reumatologija.stefanbaleksic.com/reumatske-bolesti#dermatomiozitis | Institut za reumatologiju: Dermatomiozitis i polimiozitis | Institute of Rheumatology: Dermatomyositis and polymyositis | Gde se leči i kako se zakazuje pregled | Where it is treated and how to book an appointment
+link: https://www.nhs.uk/conditions/polymyositis/ | NHS: Polimiozitis | NHS: Polymyositis | Simptomi i lečenje (na engleskom) | Symptoms and treatment
+link: https://medlineplus.gov/myositis.html | MedlinePlus: Miozitis | MedlinePlus: Myositis | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
+link: https://www.myositis.org/ | The Myositis Association | The Myositis Association | Udruženje obolelih sa savetima za vežbe i život (na engleskom) | A patient association with advice on exercise and daily life
+link: https://www.myositis.org.uk/ | Myositis UK | Myositis UK | Britansko udruženje obolelih (na engleskom) | UK patient association
