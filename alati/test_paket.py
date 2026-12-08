@@ -26,9 +26,9 @@ with open(os.path.join(T, "robots.txt"), "w") as f:
     f.write("User-agent: *\nDisallow: /\n")
 PROBNA = "https://stefanbaleksic.com/temp/ors"
 n = 0
-for f in glob.glob(T + "/*.html") + glob.glob(T + "/cir/*.html") + glob.glob(T + "/en/*.html"):
+for f in glob.glob(T + "/*.html") + glob.glob(T + "/lat/*.html") + glob.glob(T + "/en/*.html"):
     s = open(f, encoding="utf-8").read()
-    jez = "cir" if "/cir/" in f else "en" if "/en/" in f else "lat"
+    jez = "lat" if "/lat/" in f else "en" if "/en/" in f else "cir"
     if 'name="robots"' not in s:
         s = s.replace('<meta name="viewport"', '<meta name="robots" content="noindex, nofollow">\n<meta name="viewport"', 1)
     # slika za deljenje i og:url vode na probnu adresu, da pregled radi na Viberu/Fejsbuku

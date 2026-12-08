@@ -18,7 +18,7 @@ KOREN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(KOREN, "dist")
 AXE_STRANE = ["index.html", "bolest-reumatoidni-artritis.html", "lek-etanercept.html", "cesta-pitanja.html",
               "kontakt.html", "clanstvo.html", "arhiva.html", "privatnost.html", "pristupacnost.html",
-              "vodic-t2t.html", "cir/index.html", "en/index.html"]
+              "vodic-t2t.html", "lat/index.html", "en/index.html"]
 
 
 def linkovi():

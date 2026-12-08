@@ -1634,7 +1634,7 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
   var lang = document.documentElement.lang, en = lang === 'en', cir = lang === 'sr-Cyrl';
   var skr = document.querySelector('script[src*="static/js/site.js"]');
   var koren = skr ? skr.getAttribute('src').replace(/static\/js\/site\.js.*$/, '') : '';
-  var url = koren + (en ? 'en/' : cir ? 'cir/' : '') + 'recnik-kratko.json';
+  var url = koren + (en ? 'en/' : cir ? '' : 'lat/') + 'recnik-kratko.json';
   var podaci = null, cekam = null, aktivan = null, sakrij = null;
   var o = document.createElement('div');
   o.className = 'pojam-oblacic'; o.id = 'pojam-oblacic'; o.setAttribute('role', 'tooltip'); o.hidden = true;
