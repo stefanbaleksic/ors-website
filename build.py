@@ -1624,6 +1624,92 @@ _AVIF_IMG = re.compile(r"<img\b[^>]*>")
 _AVIF_URL = re.compile(r"^((?:\.\./)*)static/((?:ors-slike|img)/[^\s?#]+)$")
 
 
+# ---------------------------------------------------------------- odgovorne slike svuda (srcset)
+# Svaka lokalna fotografija šira od SIRINE_OD px, koja još nema srcset, dobija umanjene WebP kopije (SIRINE)
+# i srcset, pa telefon preuzima manju sliku, a veliki ekran veću. sizes="auto" (Chrome, Edge, Firefox, Samsung)
+# uzima stvarnu širinu lenjo učitane slike; Safari i slike koje se učitavaju odmah koriste rezervu 100vw,
+# što je isto ponašanje kao bez srcset-a, pa nijedna slika ne postaje mutnija.
+# Kopije su u static/img/_sirine/ (nije u gitu; GitHub Actions ga pamti zajedno sa avif-kes), ime sadrži heš izvora.
+SIRINE = (480, 800, 1200, 1600)
+SIRINE_OD = 600            # uže slike ostaju kakve jesu
+SIRINE_NAJMANJE = 30000    # fajl manji od ~30 KB se ne isplati deliti
+SIRINE_KVALITET = 76
+SIRINE_DIR = "img/_sirine"
+_SIRINE = {}               # rel -> [(url-rel, širina), ...] ili None
+_SIRINE_NOVIH = [0]
+
+
+def _sirine_za(rel):
+    """rel: putanja ispod static/. Vraća [(rel kopije, širina), …, (rel, prirodna širina)] ili None."""
+    if rel in _SIRINE:
+        return _SIRINE[rel]
+    rez = None
+    lok = os.path.join(STATIC, unquote(rel))
+    if (re.search(r"\.(webp|jpe?g|png)$", rel, re.I) and not rel.startswith(SIRINE_DIR + "/") and "/_male/" not in "/" + rel
+            and os.path.isfile(lok) and os.path.getsize(lok) >= SIRINE_NAJMANJE):
+        try:
+            from PIL import Image, ImageOps
+            with Image.open(lok) as im0:
+                w, h = im0.size
+            if w >= SIRINE_OD:
+                import hashlib
+                with open(lok, "rb") as fh:
+                    hs = hashlib.md5(fh.read()).hexdigest()[:8]
+                rez, im = [], None
+                for sw in SIRINE:
+                    if sw > w * .85:
+                        break
+                    ime = "%s/%s.%s-%d.webp" % (SIRINE_DIR, os.path.splitext(rel)[0], hs, sw)
+                    cilj = os.path.join(STATIC, unquote(ime))
+                    if not os.path.exists(cilj):
+                        if im is None:
+                            im = ImageOps.exif_transpose(Image.open(lok))
+                            im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "P") else "RGB")
+                        os.makedirs(os.path.dirname(cilj), exist_ok=True)
+                        im.resize((sw, max(1, round(h * sw / w))), Image.LANCZOS).save(cilj + ".tmp", "WEBP", quality=SIRINE_KVALITET, method=4)
+                        os.replace(cilj + ".tmp", cilj)
+                        _SIRINE_NOVIH[0] += 1
+                    if os.path.getsize(cilj) > .8 * os.path.getsize(lok):   # umanjena nije bitno lakša: ne nudi se
+                        continue
+                    d = os.path.join(DIST, "static", unquote(ime))
+                    if not os.path.exists(d):
+                        os.makedirs(os.path.dirname(d), exist_ok=True)
+                        shutil.copyfile(cilj, d)
+                    rez.append((ime, sw))
+                rez = rez + [(rel, w)] if rez else None
+        except Exception:
+            rez = None
+    _SIRINE[rel] = rez
+    return rez
+
+
+def odgovorne_svuda(s):
+    """Dodaje srcset/sizes lokalnim fotografijama bez srcset-a (vidi gore). Radi pre uz_avif, pa i AVIF dobija sve širine."""
+    if os.environ.get("ORS_BEZ_SIRINA") or "<img" not in s:
+        return s
+
+    def zameni(m):
+        tag = m.group(0)
+        if "srcset=" in tag or "data-bez-avif" in tag or "data-bez-sirina" in tag or re.search(r'class="[^"]*(znak|logo)', tag):
+            return tag
+        src = re.search(r'\ssrc="([^"]+)"', tag)
+        u = _AVIF_URL.match(src.group(1)) if src else None
+        if not u:
+            return tag
+        sir = _sirine_za(u.group(2))
+        if not sir:
+            return tag
+        srcset = ", ".join("%sstatic/%s %dw" % (u.group(1), r, w) for r, w in sir)
+        lenja = 'loading="lazy"' in tag
+        stari = re.search(r'\ssizes="([^"]*)"', tag)
+        if stari:   # postojeći sizes ostaje kao rezerva, ispred ide auto za lenje slike
+            if lenja and not stari.group(1).startswith("auto"):
+                tag = tag.replace(stari.group(0), ' sizes="auto, %s"' % stari.group(1))
+            return tag[:-1].rstrip("/").rstrip() + ' srcset="%s">' % srcset
+        return tag[:-1].rstrip("/").rstrip() + ' srcset="%s" sizes="%s">' % (srcset, "auto, 100vw" if lenja else "100vw")
+    return _AVIF_IMG.sub(zameni, s)
+
+
 def uz_avif(s):
     """Umotava <img> sa lokalnim fotografijama u <picture> sa AVIF izvorom (vidi gore)."""
     if not _avif_moguc() or "<img" not in s:
@@ -3687,7 +3773,7 @@ def napravi_slike_za_mreze(arhiva):
                 continue
         for i in imena:
             shutil.copyfile(os.path.join(mapa, i), os.path.join(izlaz, i))
-    for d in os.listdir(kes):   # izmenjene i stare vesti: kopije se brišu iz keša
+    for d in (os.listdir(kes) if os.path.isdir(kes) else []):   # izmenjene i stare vesti: kopije se brišu iz keša
         if d not in koriste:
             shutil.rmtree(os.path.join(kes, d), ignore_errors=True)
     return novih
@@ -4936,7 +5022,7 @@ def napravi():
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
                     tekst_pretrage[pismo][ime] = reci_za_pretragu(s)
-            s = prvi_ekran(dodaj_image_reveal(verzija_slika(uz_avif(bez_mrtvih_linkova(s)))))
+            s = prvi_ekran(dodaj_image_reveal(verzija_slika(uz_avif(odgovorne_svuda(bez_mrtvih_linkova(s))))))
             cilj = os.path.join(DIST, PREFIKS[pismo], ime)
             with open(cilj, "w", encoding="utf-8") as f:
                 f.write(s)

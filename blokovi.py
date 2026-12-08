@@ -258,7 +258,7 @@ def prica(b, obrnuto=False):
         slika = b["slika_kod"].strip()
     elif b.get("slika"):
         srcset = _atr("srcset", b.get("srcset"))
-        slika = '<img src="%s"%s sizes="(min-width: 1012px) 480px, 100vw" alt="%s" width="%s" height="%s" loading="lazy" decoding="async">' % (
+        slika = '<img src="%s"%s sizes="(min-width: 1280px) 600px, (min-width: 768px) 50vw, 100vw" alt="%s" width="%s" height="%s" loading="lazy" decoding="async">' % (
             slika_src(b["slika"]), srcset, esc(b.get("alt")), b.get("sirina") or 1200, b.get("visina") or 800)
     else:
         slika = ""
