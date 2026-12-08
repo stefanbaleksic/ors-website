@@ -37,7 +37,7 @@ jobs:
 
       - name: Biblioteke
         run: |
-          pip install "pillow>=11.3" "numpy>=2"
+          pip install "pillow>=11.3" "numpy>=2" "rjsmin>=1.2"
           npm install -g --no-audit --no-fund @lhci/cli@0.15.1
 
       - name: AVIF keš

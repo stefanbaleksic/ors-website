@@ -28,6 +28,7 @@ from octicons import OCTICONS
 from prevod_en import PrevodilacEn, kljuc
 from blokovi import stranica_iz_blokova, prica as blok_prica
 from cms_podaci import iz_cms
+from css_po_stranici import CssPoStranici, PODELA, reci_iz_skripte, klase_iz_teksta
 
 KOREN = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(KOREN, "src")
@@ -743,6 +744,45 @@ def dodaj_image_reveal(s):
         tag = (tag[:m.start(1)] + "image-reveal " + tag[m.start(1):]) if m else tag[:4] + ' class="image-reveal"' + tag[4:]
         delovi += [s[prethodni:i], tag]
         prethodni = kraj
+    delovi.append(s[prethodni:])
+    return "".join(delovi)
+
+
+# Fotografije u prvom ekranu (Lighthouse 8.12.2026): prva fotografija u <main> često je LCP, a sa lazy i
+# image-reveal (opacity 0 dok se site.js ne izvrši) iscrtava se kasno. Fotografija ispred koje u <main> ima
+# malo teksta verovatno je u prvom ekranu: učitava se odmah (bez lazy i sizes="auto"), bez izranjanja i sa
+# fetchpriority="high". Mera: broj vidljivih znakova teksta ispred slike.
+PRVI_EKRAN_PRVA = 800           # najviše ovoliko znakova teksta ispred prve fotografije
+
+
+def _vidljivi_znakovi(x):
+    x = re.sub(r"<(script|style|svg|template)\b[\s\S]*?</\1>", "", x)
+    x = re.sub(r"<[^>]+>", " ", x)
+    return len(" ".join(html.unescape(x).split()))
+
+
+def prvi_ekran(s):
+    m = s.find("<main")
+    if m < 0:
+        return s
+    delovi, prethodni, prva = [], 0, True
+    for im in re.finditer(r'<img\b[^>]*\bclass="[^"]*\bimage-reveal\b[^"]*"[^>]*>', s[m:]):
+        i, kraj = m + im.start(), m + im.end()
+        n = _vidljivi_znakovi(s[m:i])
+        if not prva or n > PRVI_EKRAN_PRVA:   # samo prva: više slika odmah otima mrežu LCP slici na telefonu
+            break
+        tag = re.sub(r'\bimage-reveal\s*', "", im.group(0)).replace(' class=""', "")
+        tag = tag.replace(' loading="lazy"', "").replace('sizes="auto, ', 'sizes="')
+        if prva and "fetchpriority" not in tag:
+            tag = tag[:4] + ' fetchpriority="high"' + tag[4:]
+        # <source> u istom <picture> ima isti sizes="auto, …"
+        p0 = s.rfind("<picture", prethodni, i)
+        if p0 >= 0 and "</picture>" not in s[p0:i]:
+            delovi += [s[prethodni:p0], s[p0:i].replace('sizes="auto, ', 'sizes="')]
+        else:
+            delovi.append(s[prethodni:i])
+        delovi.append(tag)
+        prethodni, prva = kraj, False
     delovi.append(s[prethodni:])
     return "".join(delovi)
 
@@ -3851,7 +3891,7 @@ STARE_STRANICE = {"O-nama": "o-nama.html", "Clanstvo": "clanstvo.html", "Predsed
 
 
 
-TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.add('js');var g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);if(c.contains('disleksija')){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='anonymous';f.href=(/\\/(cir|en)\\//.test(location.pathname)?'../':'')+'static/fonts/opendyslexic-latin-400-normal.woff2';document.head.appendChild(f)}var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno');addEventListener('pagereveal',function(e){if(e.viewTransition&&c.contains('mirno'))e.viewTransition.skipTransition()})}catch(e){}})()"
+TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.add('js');var g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);if(c.contains('disleksija')){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='anonymous';f.href=(/\\/(cir|en)\\//.test(location.pathname)?'../':'')+'static/fonts/opendyslexic-latin-400-normal.woff2';document.head.appendChild(f)}try{var s=JSON.parse(g('ors-saglasnost'));if(!s||s.v!==1||!s.d||Date.now()-s.d>31536e6)c.add('kol-ceka')}catch(e){c.add('kol-ceka')}var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno');addEventListener('pagereveal',function(e){if(e.viewTransition&&c.contains('mirno'))e.viewTransition.skipTransition()})}catch(e){}})()"
 
 # Prijava problema sa pristupačnošću (link u podnožju i u panelu Prikaz). Bez JavaScript-a link otvara mejl.
 PRIJAVA_PROBLEMA = """<dialog class="prijava-prozor" id="prijava-prozor" aria-labelledby="pp-prijava-naslov">
@@ -4506,6 +4546,12 @@ def _min_css(c):
 
 
 def _min_js(j):
+    """Umanjuje JS: rjsmin ako je instaliran (pip install rjsmin, kao u workflow-ima), inače samo skida prazne redove i // komentare."""
+    try:
+        import rjsmin
+        return rjsmin.jsmin(j)
+    except ImportError:
+        pass
     out = []
     for r in j.split("\n"):
         t = r.strip()
@@ -4520,8 +4566,12 @@ def napravi_sw(strane):
     import hashlib
     unapred = ["./", "offline.html", "static/css/style.css?v=" + VERZIJA["css"], "static/js/site.js?v=" + VERZIJA["js"],
                "static/img/favicon.svg", "static/img/icon-192.png"]
-    unapred += [i for i, m, _ in strane if i.startswith(("bolest-", "lek-", "dijagnoza-")) or i in (
+    stranice = [i for i, m, _ in strane if i.startswith(("bolest-", "lek-", "dijagnoza-")) or i in (
         "bolesti.html", "lekovi.html", "cesta-pitanja.html", "recnik.html", "nova-dijagnoza.html", "priprema-za-pregled.html", "dnevnik-simptoma.html", "kontakt.html")]
+    unapred += stranice
+    if CSS_STRANICE:   # stilovi stranica koje rade bez interneta (css_po_stranicama)
+        unapred.append("static/css/osnova.css?v=" + VERZIJA["osnova"])
+        unapred += sorted({"static/css/" + CSS_STRANICE[i] for i in ["index.html", "offline.html"] + stranice if i in CSS_STRANICE})
     verzija = hashlib.sha1(("|".join(unapred) + VERZIJA["css"] + VERZIJA["js"] + date.today().isoformat()).encode()).hexdigest()[:10]
     sw = """// Napravljeno automatski (build.py). Rad bez interneta za sajt ORS.
 const KES = 'ors-%(v)s';
@@ -4592,11 +4642,74 @@ def spoji_css(put):
     return re.sub(r'@import\s+"([^"]+)";', lambda m: spoji_css(os.path.join(os.path.dirname(put), m.group(1))), css)
 
 
+PODELA_CSS = PODELA          # iz css_po_stranici.py
+CSS_DELOVI = {}
+CSS_STRANICE = {}            # putanja stranice u dist (npr. "cir/index.html") -> "s-<heš>.css"
+
+
+def css_po_stranicama():
+    """Svaka stranica umesto style.css dobija osnova.css + s-<heš>.css sa pravilima koja na njoj mogu da pogode
+    (vidi css_po_stranici.py). ORS_CEO_CSS=1 isključuje (sve stranice ostaju na style.css)."""
+    if os.environ.get("ORS_CEO_CSS") == "1":
+        return
+    bezbedne = {"js"} | reci_iz_skripte(TEMA_SKRIPTA)
+    for put in (os.path.join(STATIC, "js", "site.js"), os.path.join(STATIC, "js", "cms-pregled.js")):
+        bezbedne |= reci_iz_skripte(open(put, encoding="utf-8").read())
+    for koren, dirs, fajlovi in os.walk(DIST):
+        if os.path.relpath(koren, DIST).split(os.sep)[0] == "static":
+            dirs[:] = []
+            continue
+        for ime in fajlovi:
+            if ime.endswith(".json"):   # skripte iz JSON-a (pretraga…) ubacuju HTML sa klasama
+                bezbedne |= klase_iz_teksta(open(os.path.join(koren, ime), encoding="utf-8", errors="ignore").read())
+    p = CssPoStranici(CSS_DELOVI["ostatak"], bezbedne)
+    stari = re.compile(r'<link rel="stylesheet" href="((?:\.\./)*)static/css/style\.css\?v=%s">' % VERZIJA["css"])
+    for koren, dirs, fajlovi in os.walk(DIST):
+        if os.path.relpath(koren, DIST).split(os.sep)[0] == "static":
+            dirs[:] = []
+            continue
+        for ime in fajlovi:
+            if not ime.endswith(".html"):
+                continue
+            put = os.path.join(koren, ime)
+            with open(put, encoding="utf-8") as f:
+                s = f.read()
+            m = stari.search(s)
+            if not m or "cms-pregled.js" in s:   # CMS pregled dobija sadržaj tek u pregledaču: ceo style.css
+                continue
+            fajl = p.za_stranicu(s)
+            rel = os.path.relpath(put, DIST).replace(os.sep, "/")
+            CSS_STRANICE[rel] = fajl
+            novo = ('<link rel="stylesheet" href="%sstatic/css/osnova.css?v=%s">\n<link rel="stylesheet" href="%sstatic/css/%s">'
+                    % (m.group(1), VERZIJA["osnova"], m.group(1), fajl))
+            with open(put, "w", encoding="utf-8") as f:
+                f.write(s[:m.start()] + novo + s[m.end():])
+    p.zapisi(os.path.join(DIST, "static", "css"))
+    ukupno = len(CSS_DELOVI["osnova"]) + len(CSS_DELOVI["ostatak"])
+    vel = sorted(len(c) for c in p.fajlovi.values())
+    print("CSS po stranici: %d stranica, %d različitih fajlova, ostatak %d–%d KB umesto %d KB (osnova %d KB)" % (
+        len(CSS_STRANICE), len(p.fajlovi), vel[0] // 1024, vel[-1] // 1024, len(CSS_DELOVI["ostatak"]) // 1024, len(CSS_DELOVI["osnova"]) // 1024)
+          if vel else "CSS po stranici: nijedna stranica (ceo style.css, %d KB)" % (ukupno // 1024))
+
+
 def pripremi_statiku():
     """Spaja sve CSS fajlove iz static/css/main.css u jedan umanjen style.css, umanjuje site.js i računa verzije za keš."""
     import hashlib
     css_d = os.path.join(DIST, "static", "css")
-    css = _min_css(_bez_nekoriscenih_tokena(spoji_css(os.path.join(STATIC, "css", "main.css"))))
+    # oznaka posle layout-a deli style.css na osnovu (ista za sve stranice) i ostatak koji se filtrira po stranici
+    # (css_po_stranici.py, poziva se iz css_po_stranicama() kad su sve stranice napisane)
+    glavni = os.path.join(STATIC, "css", "main.css")
+    izvor = open(glavni, encoding="utf-8").read()
+    posle = '@import "layout/layout.css";'
+    if izvor.count(posle) != 1:
+        raise SystemExit("main.css: ne nalazim tačno jedan red " + posle)
+    izvor = izvor.replace(posle, posle + "\n" + PODELA_CSS)
+    spojeno = re.sub(r'@import\s+"([^"]+)";', lambda m: spoji_css(os.path.join(os.path.dirname(glavni), m.group(1))), izvor)
+    css_p = _min_css(_bez_nekoriscenih_tokena(spojeno))
+    if css_p.count(PODELA_CSS) != 1:
+        raise SystemExit("CSS podela: oznaka %s se izgubila pri umanjivanju" % PODELA_CSS)
+    css = css_p.replace(PODELA_CSS, "")
+    CSS_DELOVI["osnova"], CSS_DELOVI["ostatak"] = css_p.split(PODELA_CSS)
     # izvorni delovi su spojeni u style.css, pa ne idu na server
     shutil.rmtree(css_d, ignore_errors=True)
     os.makedirs(css_d)
@@ -4607,6 +4720,9 @@ def pripremi_statiku():
     with open(js_p, "w", encoding="utf-8") as f:
         f.write(js)
     VERZIJA["css"] = hashlib.sha1(css.encode()).hexdigest()[:8]
+    VERZIJA["osnova"] = hashlib.sha1(CSS_DELOVI["osnova"].encode()).hexdigest()[:8]
+    with open(os.path.join(css_d, "osnova.css"), "w", encoding="utf-8") as f:
+        f.write(CSS_DELOVI["osnova"])
     VERZIJA["js"] = hashlib.sha1(js.encode()).hexdigest()[:8]
 
 
@@ -4760,7 +4876,7 @@ def napravi():
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
                     tekst_pretrage[pismo][ime] = reci_za_pretragu(s)
-            s = dodaj_image_reveal(verzija_slika(uz_avif(bez_mrtvih_linkova(s))))
+            s = prvi_ekran(dodaj_image_reveal(verzija_slika(uz_avif(bez_mrtvih_linkova(s)))))
             cilj = os.path.join(DIST, PREFIKS[pismo], ime)
             with open(cilj, "w", encoding="utf-8") as f:
                 f.write(s)
@@ -4818,7 +4934,6 @@ def napravi():
                              {"src": "static/img/icon-512.png", "sizes": "512x512", "type": "image/png"},
                              {"src": "static/img/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]},
                   f, ensure_ascii=False)
-    napravi_sw(strane)
     napravi_biltene(arhiva)
     napravi_mesecne_biltene(arhiva)
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
@@ -4833,6 +4948,8 @@ def napravi():
         f.write("Contact: mailto:%s\nExpires: %s\nPreferred-Languages: sr, en\nCanonical: %s/.well-known/security.txt\n" % (BEZBEDNOST_KONTAKT, istek, SAJT_URL))
     napravi_og_slike()
     mreze_novih = napravi_slike_za_mreze(ARHIVA)
+    css_po_stranicama()   # posle svih HTML fajlova (i biltena), pre service worker-a koji ih unapred čuva
+    napravi_sw(strane)
     en.sacuvaj_nedostaje()
     print("Slike za mreže: %d vesti od %d. (%d novih)" % (len(_vesti_za_mreze(ARHIVA)), MREZE_OD_GODINE, mreze_novih))
     if avif_ukupno:

@@ -31,7 +31,7 @@ jobs:
 
       - name: Biblioteke
         run: |
-          pip install "pillow>=11.3" "numpy>=2"
+          pip install "pillow>=11.3" "numpy>=2" "rjsmin>=1.2"
           cd alati && npm install --no-save --no-audit --no-fund axe-core@4.10.2 playwright@1.49.1
           npx playwright install --with-deps chromium
 

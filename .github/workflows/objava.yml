@@ -43,7 +43,7 @@ jobs:
           python-version: "3.12"
 
       - name: Python biblioteke
-        run: pip install "pillow>=11.3" "numpy>=2"
+        run: pip install "pillow>=11.3" "numpy>=2" "rjsmin>=1.2"
 
       # AVIF kopije fotografija (build.py, uz_avif) se čuvaju između objava; prvi put se prave ~5 minuta.
       - name: AVIF keš

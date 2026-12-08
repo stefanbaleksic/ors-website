@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - run: pip install "pillow>=11" "numpy>=2"
+      - run: pip install "pillow>=11" "numpy>=2" "rjsmin>=1.2"
       - name: Pravljenje sajta (bez dokumenata, samo za proveru linkova)
         env:
           ORS_BEZ_AVIF: "1"
