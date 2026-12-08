@@ -23,7 +23,7 @@ _build = open(os.path.join(KOREN, "build.py"), encoding="utf-8").read()
 SAJT = re.search(r'^BILTEN_ADRESA = "([^"]+)"', _build, re.M).group(1)          # npr. https://www.ors.rs/
 _obrasci = re.search(r'^OBRASCI_URL = "([^"]*)"', _build, re.M).group(1)
 CMS_BILTEN = _obrasci.replace("/ors-obrasci/prijava", "/ors-bilten/") if _obrasci else ""
-PUTANJA_JEZIKA = {"cir": "cir/", "en": "en/"}
+PUTANJA_JEZIKA = {"sr": "lat/", "en": "en/"}   # jezik iz CMS-a: sr = latinica, cir = ćirilica (koren sajta)
 MESECI = ["januar", "februar", "mart", "april", "maj", "jun", "jul", "avgust", "septembar", "oktobar", "novembar", "decembar"]
 ODJAVA = "mailto:udruzenje@ors.rs?subject=" + urllib.parse.quote("Odjava sa mesečnog biltena")
 

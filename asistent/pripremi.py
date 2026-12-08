@@ -6,11 +6,11 @@ Pokretanje (iz foldera ors-sajt/):
     python3 asistent/pripremi.py
 
 Šta radi (ne menja build.py ni izvorne fajlove sajta, samo izlaz u dist/):
-  1. Iz gotovih stranica u dist/ (latinica) pravi indeks znanja
+  1. Iz gotovih stranica u dist/lat/ (latinica) pravi indeks znanja
      asistent/worker/src/indeks.json. On se ugrađuje u server, pa posle
      izmena sadržaja treba ponovo objaviti server (npm run deploy).
   2. Kopira widget (asistent/widget/*) u dist/asistent/.
-  3. U svaku HTML stranicu (latinica, cir/, en/) ubacuje jedan <script> tag
+  3. U svaku HTML stranicu (ćirilica u korenu, lat/, en/) ubacuje jedan <script> tag
      sa adresom servera. Ako je tag već tu, samo ga osvežava.
 
 Opcije:
@@ -192,10 +192,12 @@ def odlomci(stranica, put, c):
 
 def napravi_indeks(dist):
     stavke = []
-    for ime in sorted(os.listdir(dist)):
+    # indeks se pravi iz latinice (dist/lat/; ćirilica je u korenu). Stariji izlaz bez lat/ ima latinicu u korenu.
+    izvor = os.path.join(dist, "lat") if os.path.isdir(os.path.join(dist, "lat")) else dist
+    for ime in sorted(os.listdir(izvor)):
         if not ime.endswith(".html") or PRESKOCI.match(ime):
             continue
-        with open(os.path.join(dist, ime), encoding="utf-8") as f:
+        with open(os.path.join(izvor, ime), encoding="utf-8") as f:
             c = Citac()
             c.feed(f.read())
         stavke.extend(odlomci(ime, ime, c))

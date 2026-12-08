@@ -10,11 +10,11 @@
   var SERVER = (skripta.getAttribute("data-server") || "").replace(/\/+$/, "");
   // data-server="demo": simulacija u pregledaču, bez servera i bez AI (vidi ors-asistent-demo.js)
   var DEMO = SERVER === "demo";
-  // Koren sajta = folder iznad asistent/ (radi i na /cir/ i /en/ stranicama).
+  // Koren sajta = folder iznad asistent/ (radi i na /lat/ i /en/ stranicama).
   var KOREN = new URL("..", skripta.src).href;
   var lang = (document.documentElement.lang || "sr-Latn").toLowerCase();
   var PISMO = lang.indexOf("cyrl") > -1 ? "cir" : lang.indexOf("en") === 0 ? "en" : "lat";
-  var PREFIKS = PISMO === "cir" ? "cir/" : PISMO === "en" ? "en/" : "";
+  var PREFIKS = PISMO === "lat" ? "lat/" : PISMO === "en" ? "en/" : "";   // ćirilica je u korenu sajta
   var KLJUC = "ors-asistent-razgovor";
 
   var T = {

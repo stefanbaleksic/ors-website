@@ -3,7 +3,7 @@
 ORS — generator statičkog sajta.
 
 Pokretanje:  python3 build.py
-Rezultat:    folder dist/  (latinica u korenu, ćirilica u dist/cir/)
+Rezultat:    folder dist/  (ćirilica u korenu, latinica u dist/lat/, engleski u dist/en/)
 
 Sadržaj se uređuje u:
   src/stranice/*.html      tekst stranica (latinicom; ćirilica se pravi automatski)
@@ -308,7 +308,15 @@ def logo(root):
             '<span class="pun">Udruženje obolelih od reumatskih bolesti Srbije</span><span class="vidljivo-samo-citacu">, početna strana</span></a>') % (root, ZNAK)
 
 
-PREFIKS = {"lat": "", "cir": "cir/", "en": "en/"}
+# Podrazumevano pismo (od 8.12.2026 ćirilica) stoji u korenu sajta; ostala pisma/jezici su u podfolderima.
+# Stare adrese /cir/... trajno vode na koren (preusmerenja_cloudflare, preusmerenja).
+GLAVNO = "cir"
+PREFIKS = {"cir": "", "lat": "lat/", "en": "en/"}
+
+
+def koren_za(pismo):
+    """Relativna putanja od stranice datog pisma do korena sajta (static/, manifest…)."""
+    return "" if PREFIKS[pismo] == "" else "../"
 OG_ALT = {"lat": "ORS: Niste sami sa reumatskom bolešću", "cir": "ОРС: Нисте сами са реуматском болешћу", "en": "ORS: You are not alone with a rheumatic disease"}
 VERZIJA = {"css": "1", "js": "1"}   # popunjava napravi() (heš sadržaja, da keš odmah vidi izmene)
 
@@ -571,8 +579,8 @@ def faq_iz_tela(telo):
 
 
 def strukturirani_podaci(meta, ime, pismo, telo=""):
-    """JSON-LD za Google. Na srpskoj latinici (glavna verzija): stranica, putanja i, gde postoji, bolest, lek, pitanja ili događaji."""
-    if pismo != "lat" or meta.get("noindex") or meta.get("greska") or ime == "404.html" or ime in BEZ_INDEKSA:
+    """JSON-LD za Google. Samo na glavnoj verziji (GLAVNO, u korenu): stranica, putanja i, gde postoji, bolest, lek, pitanja ili događaji."""
+    if pismo != GLAVNO or meta.get("noindex") or meta.get("greska") or ime == "404.html" or ime in BEZ_INDEKSA:
         return ""
     izdavac = {"@type": "NGO", "@id": SAJT_URL + "/#ors", "name": "Udruženje obolelih od reumatskih bolesti Srbije", "url": SAJT_URL + "/"}
     url = "%s/%s" % (SAJT_URL, "" if ime == "index.html" else ime)
@@ -604,6 +612,38 @@ def strukturirani_podaci(meta, ime, pismo, telo=""):
         return ""
     return '<script type="application/ld+json" data-notr>%s</script>\n' % json.dumps(
         {"@context": "https://schema.org", "@graph": objekti}, ensure_ascii=False).replace("</", "<\\/")
+
+
+LD_TEKST = {"name", "headline", "description", "text", "alternativeHeadline", "caption", "articleSection", "keywords"}
+
+
+def ld_na_cirilici(s):
+    """JSON-LD na ćiriličnoj stranici: tekst (naslovi, opisi, pitanja) ćirilicom i inLanguage sr-Cyrl. prevedi_html ne dira <script>.
+    Pravni naziv udruženja (NGO/Organization) ostaje kako je upisan; adrese i oznake se ne menjaju."""
+    def obradi(o, roditelj=None):
+        if isinstance(o, list):
+            return [obradi(x, roditelj) for x in o]
+        if not isinstance(o, dict):
+            return o
+        org = o.get("@type") in ("NGO", "Organization")
+        n = {}
+        for k, v in o.items():
+            if k == "inLanguage" and v == "sr-Latn":
+                v = "sr-Cyrl"
+            elif k in LD_TEKST and isinstance(v, str) and not org:
+                v = u_cirilicu(v)
+            else:
+                v = obradi(v, o)
+            n[k] = v
+        return n
+
+    def z(m):
+        try:
+            d = json.loads(m.group(2).replace("<\\/", "</"))
+        except ValueError:
+            return m.group(0)
+        return m.group(1) + json.dumps(obradi(d), ensure_ascii=False).replace("</", "<\\/") + m.group(3)
+    return re.sub(r'(<script type="application/ld\+json"[^>]*>)(.*?)(</script>)', z, s, flags=re.S)
 
 
 MED_NAPOMENA = ('<strong>ORS ne daje medicinske savete.</strong> Tekstovi na sajtu su opšte informacije i ne zamenjuju pregled kod lekara. '
@@ -647,8 +687,8 @@ def pomogla_html(ime, meta):
 # pretvorene u malu sliku jer su originalni SVG-ovi sa grbom preteški za zaglavlje.
 JEZICI = [
     # (pismo, lang, naziv, kratko, zastava)
-    ("lat", "sr-Latn", "Srpski (latinica)", "Lat", "rs.webp"),
     ("cir", "sr-Cyrl", "Српски (ћирилица)", "Ћир", "rs.webp"),
+    ("lat", "sr-Latn", "Srpski (latinica)", "Lat", "rs.webp"),
     ("en", "en", "English", "EN", "us.svg"),
     ("de", "de", "Deutsch", "DE", "de.svg"),
     ("es", "es", "Español", "ES", "es.webp"),
@@ -659,7 +699,7 @@ STRELICA_DOLE = '<svg class="jezik-strelica" viewBox="0 0 16 16" width="16" heig
 
 
 def jezik_meni(pismo, linkovi):
-    root = "" if pismo == "lat" else "../"
+    root = koren_za(pismo)
     zast = lambda z: '<img class="zastavica" src="%sstatic/img/zastave/%s" alt="" width="20" height="15">' % (root, z)
     aktivni = [j for j in JEZICI if j[0] in PREFIKS]
     tren = next(j for j in aktivni if j[0] == pismo)
@@ -792,7 +832,7 @@ def prvi_ekran(s):
 def stranica_html(meta, telo, ime_fajla, pismo):
     cir = pismo == "cir"
     en = pismo == "en"
-    root = "" if pismo == "lat" else "../"
+    root = koren_za(pismo)
     linkovi = {p: root + PREFIKS[p] + ime_fajla for p in PREFIKS}
     aktivan = meta.get("meni", "")
     stavke = meni_html(aktivan)
@@ -838,10 +878,10 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <meta name="theme-color" content="#B8188A">
 <script>{TEMA_SKRIPTA}</script>
 <link rel="canonical" href="{kanon}">
-<link rel="alternate" hreflang="sr-Latn" href="{SAJT_URL}/{put}">
-<link rel="alternate" hreflang="sr-Cyrl" href="{SAJT_URL}/cir/{put}">
-<link rel="alternate" hreflang="en" href="{SAJT_URL}/en/{put}">
-<link rel="alternate" hreflang="x-default" href="{SAJT_URL}/{put}">
+<link rel="alternate" hreflang="sr-Cyrl" href="{SAJT_URL}/{PREFIKS['cir']}{put}">
+<link rel="alternate" hreflang="sr-Latn" href="{SAJT_URL}/{PREFIKS['lat']}{put}">
+<link rel="alternate" hreflang="en" href="{SAJT_URL}/{PREFIKS['en']}{put}">
+<link rel="alternate" hreflang="x-default" href="{SAJT_URL}/{PREFIKS[GLAVNO]}{put}">
 <link rel="icon" href="{root}static/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{root}static/img/apple-touch-icon.png">
 <link rel="manifest" href="{root}manifest.webmanifest">
@@ -3259,7 +3299,9 @@ def mejl_tekst(h, adresa):
     h = re.sub(r"<(script|style|iframe|form)\b.*?</\1>", "", h, flags=re.S | re.I)
     h = re.sub(r'<div class="tabela-omot"[^>]*>(.*?)</div>', r"\1", h, flags=re.S)
     h = h.replace("{{ROOT}}", adresa)
-    h = re.sub(r'(href|src)="(?!https?:|mailto:|tel:|#|\{\{)([^"]+)"', lambda m: '%s="%s%s"' % (m.group(1), adresa, m.group(2)), h)
+    # bilten je latinicom: linkovi ka stranicama vode na latiničnu verziju (lat/), slike i fajlovi su u korenu (static/)
+    h = re.sub(r'(href|src)="(?!https?:|mailto:|tel:|#|\{\{)([^"]+)"', lambda m: '%s="%s%s%s"' % (
+        m.group(1), adresa, "" if m.group(1) == "src" or m.group(2).startswith("static/") else PREFIKS["lat"], m.group(2)), h)
     h = re.sub(r'<img\b[^>]*?src="([^"]+)"[^>]*?(?:alt="([^"]*)")?[^>]*>', lambda m: '<img src="%s" width="520" alt="%s" class="fluid" style="width:100%%;max-width:520px;height:auto;border-radius:12px;margin:6px 0 14px 0;">' % (mejl_slika(m.group(1), adresa), m.group(2) or ""), h)
     h = re.sub(r"<table\b[^>]*>", '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;margin:0 0 14px 0;">', h)
 
@@ -3285,7 +3327,7 @@ def napravi_biltene(arhiva, dana=400):
     for a in arhiva:
         if a["datum"] < granica:
             continue
-        link = a_ + "vest-%d.html" % a["id"]
+        link = a_ + PREFIKS["lat"] + "vest-%d.html" % a["id"]
         sl = ""
         if a.get("slika"):
             src = mejl_slika(slika(raster_za(a["slika"])), a_)
@@ -3330,10 +3372,10 @@ def napravi_mesecne_biltene(arhiva, broj_meseci=13):
         if prva:
             sl = ('<div style="height:22px;line-height:22px;font-size:22px;">&nbsp;</div><a href="%svest-%d.html" target="_blank"><img src="%s" width="520" alt="%s" class="fluid" '
                   'style="width:100%%;max-width:520px;height:auto;border-radius:14px;"></a>' % (
-                      a_, prva["id"], mejl_slika(slika(raster_za(prva["slika"])), a_), html.escape(prva.get("slika_opis") or SLIKE_ALT.get(prva["slika"], ""), quote=True)))
+                      a_ + PREFIKS["lat"], prva["id"], mejl_slika(slika(raster_za(prva["slika"])), a_), html.escape(prva.get("slika_opis") or SLIKE_ALT.get(prva["slika"], ""), quote=True)))
         tekst = ""
         for a in reversed(vesti):
-            link = a_ + "vest-%d.html" % a["id"]
+            link = a_ + PREFIKS["lat"] + "vest-%d.html" % a["id"]
             izvod = _bez_html(a.get("izvod", ""))
             izvod = izvod[:220].rsplit(" ", 1)[0] + "…" if len(izvod) > 220 else izvod
             tekst += ('<p class="tx2" style="margin:0 0 2px 0;%sfont-size:13px;line-height:18px;color:#5A5060;">%d. %s %d.</p>'
@@ -3346,7 +3388,7 @@ def napravi_mesecne_biltene(arhiva, broj_meseci=13):
             "{{ADRESA}}": a_, "{{ADRESA_TEKST}}": re.sub(r"^https?://|/$", "", a_), "{{TEMA}}": "Mesečni bilten",
             "{{DATUM}}": mesec, "{{NASLOV}}": "Šta je novo u udruženju: %s" % mesec,
             "{{IZVOD}}": "U %s %d. objavili smo %d %s. Ovde su ukratko, a ceo tekst je na sajtu." % (MESECI_LOK[m - 1], g, br, rec),
-            "{{SLIKA}}": sl, "{{LINK}}": a_ + "bilten.html#m" + k, "{{TEKST}}": tekst,
+            "{{SLIKA}}": sl, "{{LINK}}": a_ + PREFIKS["lat"] + "bilten.html#m" + k, "{{TEKST}}": tekst,
         }
         h = sablon
         for x, v in zamene.items():
@@ -4052,7 +4094,7 @@ STARE_STRANICE = {"O-nama": "o-nama.html", "Clanstvo": "clanstvo.html", "Predsed
 
 
 
-TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.add('js');var g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);if(c.contains('disleksija')){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='anonymous';f.href=(/\\/(cir|en)\\//.test(location.pathname)?'../':'')+'static/fonts/opendyslexic-latin-400-normal.woff2';document.head.appendChild(f)}try{var s=JSON.parse(g('ors-saglasnost'));if(!s||s.v!==1||!s.d||Date.now()-s.d>31536e6)c.add('kol-ceka')}catch(e){c.add('kol-ceka')}var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno');addEventListener('pagereveal',function(e){if(e.viewTransition&&c.contains('mirno'))e.viewTransition.skipTransition()})}catch(e){}})()"
+TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.add('js');var g=function(k){return localStorage.getItem(k)},t=g('ors-tema'),v=g('ors-velicina');if(t==='tamna'||(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))d.setAttribute('data-tema','tamna');if(v===null&&g('ors-veci-tekst')==='1')v='1';if(v==='1')c.add('veci-tekst');if(v==='2')c.add('najveci-tekst');var o={'ors-disleksija':'disleksija','ors-kontrast':'visok-kontrast','ors-razmak':'razmak','ors-levo':'levo','ors-linkovi':'istaknuti-linkovi','ors-mirno':'mirno','ors-kursor':'veliki-kursor','ors-lenjir':'lenjir-ukljucen','ors-slike':'bez-slika','ors-citanje':'rezim-citanja'};for(var k in o)if(g(k)==='1')c.add(o[k]);if(c.contains('disleksija')){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='anonymous';f.href=(/\\/(lat|en)\\//.test(location.pathname)?'../':'')+'static/fonts/opendyslexic-latin-400-normal.woff2';document.head.appendChild(f)}try{var s=JSON.parse(g('ors-saglasnost'));if(!s||s.v!==1||!s.d||Date.now()-s.d>31536e6)c.add('kol-ceka')}catch(e){c.add('kol-ceka')}var w=g('ors-vid');if(w&&/^[a-z-]+$/.test(w))c.add('vid-'+w);var m=g('ors-mirno');if(m==='0')c.add('pokreti');else if(m===null&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mirno');addEventListener('pagereveal',function(e){if(e.viewTransition&&c.contains('mirno'))e.viewTransition.skipTransition()})}catch(e){}})()"
 
 # Prijava problema sa pristupačnošću (link u podnožju i u panelu Prikaz). Bez JavaScript-a link otvara mejl.
 PRIJAVA_PROBLEMA = """<dialog class="prijava-prozor" id="prijava-prozor" aria-labelledby="pp-prijava-naslov">
@@ -4165,7 +4207,8 @@ def preusmerenja():
     r = ["# Preusmerenja sa starog sajta (napravljeno automatski, ne menjati ručno)", "RewriteEngine On",
          "RewriteRule ^vesti/?$ /arhiva.html [R=301,L]",
          "RewriteRule ^files/?$ /materijali.html [R=301,L]",
-         "RewriteRule ^lang/.*$ / [R=301,L]"]
+         "RewriteRule ^lang/.*$ / [R=301,L]",
+         "RewriteRule ^cir(/(.*))?$ /%s$2 [R=301,L]" % PREFIKS["cir"]]
     if not KOMPAKTNO:
         r.append("RewriteRule ^vesti/([0-9]+)(/.*)?$ /vest-$1.html [R=301,L]")
     for k, v in sorted(STARE_KATEGORIJE.items()):
@@ -4180,7 +4223,9 @@ def preusmerenja():
 def preusmerenja_cloudflare():
     """Cloudflare (_redirects): iste stare adrese kao u .htaccess, jer Cloudflare ne čita .htaccess."""
     r = ["# Preusmerenja sa starog sajta ors.rs (napravljeno automatski)", "/vesti /arhiva.html 301", "/vesti/ /arhiva.html 301",
-         "/files /materijali.html 301", "/files/ /materijali.html 301", "/lang/* / 301"]
+         "/files /materijali.html 301", "/files/ /materijali.html 301", "/lang/* / 301",
+         # ćirilica je do 8.12.2026 bila u /cir/ (QR kod na plakatu i letku za čekaonice, stari mejlovi biltena)
+         "/cir /%s 301" % PREFIKS["cir"], "/cir/ /%s 301" % PREFIKS["cir"], "/cir/* /%s:splat 301" % PREFIKS["cir"]]
     if not KOMPAKTNO:
         r += ["/vesti/:id/* /vest-:id.html 301", "/vesti/:id /vest-:id.html 301"]
     for k, v in sorted(STARE_KATEGORIJE.items()):
@@ -4191,10 +4236,15 @@ def preusmerenja_cloudflare():
     return "\n".join(r) + "\n"
 
 
+def _do(sa, na):
+    """Relativni link sa početne strane pisma `sa` na početnu stranu pisma `na`."""
+    return (koren_za(sa) + PREFIKS[na]) or "./"
+
+
 HERO_JEZICI = {
-    "lat": '<p class="hero-jezici">Sajt je dostupan i na <a href="cir/" lang="sr-Cyrl">ћирилици</a> i <a href="en/" lang="en">in English</a>.</p>',
-    "cir": '<p class="hero-jezici">Сајт је доступан и на <a href="../" lang="sr-Latn">latinici</a> и <a href="../en/" lang="en">in English</a>.</p>',
-    "en": '<p class="hero-jezici">This site is also available in Serbian, in <a href="../" lang="sr-Latn">Latin</a> and <a href="../cir/" lang="sr-Cyrl">Cyrillic</a> script.</p>',
+    "lat": '<p class="hero-jezici">Sajt je dostupan i na <a href="%s" lang="sr-Cyrl">ћирилици</a> i <a href="%s" lang="en">in English</a>.</p>' % (_do("lat", "cir"), _do("lat", "en")),
+    "cir": '<p class="hero-jezici">Сајт је доступан и на <a href="%s" lang="sr-Latn">latinici</a> и <a href="%s" lang="en">in English</a>.</p>' % (_do("cir", "lat"), _do("cir", "en")),
+    "en": '<p class="hero-jezici">This site is also available in Serbian, in <a href="%s" lang="sr-Cyrl">Cyrillic</a> and <a href="%s" lang="sr-Latn">Latin</a> script.</p>' % (_do("en", "cir"), _do("en", "lat")),
 }
 
 
@@ -4805,7 +4855,7 @@ def spoji_css(put):
 
 PODELA_CSS = PODELA          # iz css_po_stranici.py
 CSS_DELOVI = {}
-CSS_STRANICE = {}            # putanja stranice u dist (npr. "cir/index.html") -> "s-<heš>.css"
+CSS_STRANICE = {}            # putanja stranice u dist (npr. "lat/index.html") -> "s-<heš>.css"
 
 
 def css_po_stranicama():
@@ -4890,7 +4940,9 @@ def pripremi_statiku():
 def napravi():
     if os.path.isdir(DIST):
         shutil.rmtree(DIST)
-    os.makedirs(os.path.join(DIST, "cir"))
+    for pre in PREFIKS.values():
+        if pre:
+            os.makedirs(os.path.join(DIST, pre))
     shutil.copytree(STATIC, os.path.join(DIST, "static"), ignore=shutil.ignore_patterns("ocr-zamene"))
     ctx = {"vesti": ucitaj("vesti.json"), "dogadjaji": ucitaj("dogadjaji.json"), "bolesti": ucitaj("bolesti.json"),
            "arhiva": ucitaj_clanke(), "fajlovi": ucitaj("fajlovi.json"), "lekovi": ucitaj("lekovi.json"),
@@ -4977,7 +5029,6 @@ def napravi():
             meta, telo = stranica_teme(t, arhiva)
             strane.append(("tema-%s.html" % t, meta, telo))
     strane.extend(stranice_galerije())
-    os.makedirs(os.path.join(DIST, "en"))
     en = PrevodilacEn(os.path.join(SRC, "prevodi", "en.json"), os.path.join(SRC, "prevodi", "en-nedostaje.json"))
     _par(MED_NAPOMENA, MED_NAPOMENA_EN)
     meni_html(""), mreze_html(), deli_html("vest-0.html"), deli_html("vodic-0.html")  # registruju engleske parove pre učitavanja rečnika
@@ -5002,12 +5053,12 @@ def napravi():
             og = og_iz_tela(ime, telo)
             if og:
                 meta["og_slika"] = og
-        # noindex stranice postoje samo latinicom, osim ako imaju "sva_pisma" (npr. potvrda i odjava biltena: link iz mejla vodi na pismo prijave)
-        for pismo in (("lat",) if meta.get("noindex") and not meta.get("sva_pisma") else ("en", "lat", "cir")):
-            root = "" if pismo == "lat" else "../"
+        # noindex stranice postoje samo na glavnom pismu (u korenu), osim ako imaju "sva_pisma" (npr. potvrda i odjava biltena: link iz mejla vodi na pismo prijave)
+        for pismo in ((GLAVNO,) if meta.get("noindex") and not meta.get("sva_pisma") else ("en", "lat", "cir")):
+            root = koren_za(pismo)
             s = stranica_html(meta, telo, ime, pismo).replace("{{ROOT}}", root)
             if pismo == "cir":
-                s = prevedi_html(s)
+                s = ld_na_cirilici(prevedi_html(s))
             if pismo == "en":
                 s = en_bez_neprevedenih(s)
                 s, fali = en.stranica(s, ime)
@@ -5024,8 +5075,10 @@ def napravi():
             s = deli_popuni(s, ime, pismo)
             s = poveži_recnik(s, pismo, ime)
             s = lokalni_storage(s, root, pismo)
-            if meta.get("noindex") and not meta.get("sva_pisma"):  # samo latinica: izbor pisma/jezika vodi na početnu tog pisma
-                s = s.replace('href="cir/%s"' % ime, 'href="cir/"').replace('href="en/%s"' % ime, 'href="en/"')
+            if meta.get("noindex") and not meta.get("sva_pisma"):  # samo glavno pismo: izbor pisma/jezika vodi na početnu tog pisma
+                for p_ in PREFIKS:
+                    if PREFIKS[p_] and p_ != pismo:
+                        s = s.replace('href="%s%s"' % (PREFIKS[p_], ime), 'href="%s"' % PREFIKS[p_])
                 s = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', "", s)   # nema drugih verzija
             s = seo_dorada(s, ime, pismo)
             if ime != "404.html" and not meta.get("noindex") and not meta.get("greska") and not (pismo == "en" and fali):
@@ -5053,9 +5106,9 @@ def napravi():
     for i, m, _ in strane:
         if i == "404.html" or i in BEZ_INDEKSA or m.get("noindex") or m.get("greska"):
             continue
-        verzije = [("sr-Latn", ""), ("sr-Cyrl", "cir/")] + ([("en", "en/")] if i in en_potpune else [])
+        verzije = [("sr-Cyrl", PREFIKS["cir"]), ("sr-Latn", PREFIKS["lat"])] + ([("en", PREFIKS["en"])] if i in en_potpune else [])
         alt = "".join('<xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (h, adresa(p, i)) for h, p in verzije)
-        alt += '<xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % adresa("", i)
+        alt += '<xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % adresa(PREFIKS[GLAVNO], i)
         izmena = poslednja_izmena(i, m, izmene)
         for _, p in verzije:
             urls += "<url><loc>%s</loc>%s%s</url>" % (adresa(p, i), ("<lastmod>%s</lastmod>" % izmena) if izmena else "", alt)
@@ -5083,14 +5136,15 @@ def napravi():
     napravi_rss(ARHIVA, "cir")
     napravi_rss(ARHIVA, "en", en=en)
     with open(os.path.join(DIST, "manifest.webmanifest"), "w", encoding="utf-8") as f:
-        json.dump({"name": "ORS — Udruženje obolelih od reumatskih bolesti Srbije", "short_name": "ORS", "lang": "sr-Latn", "id": "/",
-                   "description": "Podrška, informacije o reumatskim bolestima i lekovima, helperi i brošure koje rade i bez interneta.",
+        g = u_cirilicu if GLAVNO == "cir" else (lambda t: t)   # aplikacija se otvara na glavnom pismu (koren sajta)
+        json.dump({"name": g("ORS — Udruženje obolelih od reumatskih bolesti Srbije"), "short_name": "ORS", "lang": LANG[GLAVNO], "id": "/",
+                   "description": g("Podrška, informacije o reumatskim bolestima i lekovima, helperi i brošure koje rade i bez interneta."),
                    "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#FFFFFF", "theme_color": "#B8188A",
                    "categories": ["health", "medical"],
-                   "shortcuts": [{"name": "Pozovite helpera", "url": "kontakt.html#podruznice"},
-                                 {"name": "Reumatske bolesti", "url": "bolesti.html"},
-                                 {"name": "Sačuvane brošure", "url": "offline.html"},
-                                 {"name": "Pretraga", "url": "pretraga.html"}],
+                   "shortcuts": [{"name": g("Pozovite helpera"), "url": "kontakt.html#podruznice"},
+                                 {"name": g("Reumatske bolesti"), "url": "bolesti.html"},
+                                 {"name": g("Sačuvane brošure"), "url": "offline.html"},
+                                 {"name": g("Pretraga"), "url": "pretraga.html"}],
                    "icons": [{"src": "static/img/icon-192.png", "sizes": "192x192", "type": "image/png"},
                              {"src": "static/img/icon-512.png", "sizes": "512x512", "type": "image/png"},
                              {"src": "static/img/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]},

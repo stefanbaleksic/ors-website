@@ -23,7 +23,7 @@ BLEED = 3   # mm
 
 TELEFON = "060 33 44 692"
 MEJL = "udruzenje@ors.rs"
-SAJT = {"lat": ("https://www.ors.rs/", "www.ors.rs"), "cir": ("https://www.ors.rs/cir/", "www.ors.rs/cir")}
+SAJT = {"lat": ("https://www.ors.rs/lat/", "www.ors.rs/lat"), "cir": ("https://www.ors.rs/", "www.ors.rs")}   # ćirilica je u korenu sajta
 PUN_NAZIV = "Udruženje obolelih od reumatskih bolesti Srbije"
 
 
@@ -285,7 +285,7 @@ def letak(pismo):
         "qr": qr_svg(url), "poziv": t("Skenirajte kod kamerom telefona ili otvorite"), "adresa": adresa,
         "helper": t("Pozovite helpera, osobu koja i sama živi sa reumatskom bolešću:"), "tel": TELEFON,
         "stavke": stavke(t, ["knjiga", "razgovor", "srce"])}
-    pre = "www.ors.rs/" if pismo == "lat" else "www.ors.rs/cir/"
+    pre = "www.ors.rs/lat/" if pismo == "lat" else "www.ors.rs/"
     zadnja = """<section class="strana letak poledjina">
 <div class="okvir">
 <h2>%(h2a)s <span>%(h2b)s</span></h2>

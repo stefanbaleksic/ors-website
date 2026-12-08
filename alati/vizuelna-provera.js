@@ -18,7 +18,7 @@ const STRANICE = process.env.ORS_STRANICE ? process.env.ORS_STRANICE.split(',') 
   'index.html', 'bolesti.html', 'bolest-reumatoidni-artritis.html', 'vodic-10-koraka.html', 'lekovi.html',
   'lek-metotreksat.html', 'vest-832.html', 'tema-vesti.html', 'dogadjaji.html', 'galerija.html', 'podrska.html',
   'clanstvo.html', 'donacije.html', 'kontakt.html', 'o-nama.html', 'mobilna-aplikacija.html', '404.html',
-  'cir/index.html', 'en/index.html',
+  'lat/index.html', 'en/index.html',
 ];
 const EKRANI = { racunar: { width: 1280, height: 900 }, telefon: { width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 1 } };
 const TEME = { svetla: 'light', tamna: 'dark' };

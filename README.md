@@ -1,6 +1,6 @@
 # Novi sajt ORS — statička verzija 1
 
-Sajt Udruženja obolelih od reumatskih bolesti Srbije. Latinica je u korenu sajta, ćirilica u folderu `cir/`. Ćirilica se pravi automatski iz latinice, pa se tekst piše samo jednom.
+Sajt Udruženja obolelih od reumatskih bolesti Srbije. Ćirilica je podrazumevano pismo i stoji u korenu sajta, latinica je u folderu `lat/`, engleski u `en/` (od 8. 12. 2026; stare adrese `/cir/...` trajno vode na koren). Tekst se i dalje piše latinicom, a ćirilica se pravi automatski, pa se piše samo jednom. Glavno pismo se menja na jednom mestu: `GLAVNO` i `PREFIKS` u build.py.
 
 ## Brzi početak
 
@@ -168,7 +168,7 @@ Engleski pojmovi (pregled 5. 12. 2026): Association of People with Rheumatic Dis
 ## Dodato 26. 11. 2026 (treći deo)
 
 - **Mesečni bilten:** `bilten.html` se pravi automatski (vesti iz poslednjih 12 meseci, po mesecima).
-- **RSS:** `rss.xml` (latinica) i `cir/rss.xml` (ćirilica), poslednjih 30 vesti; `en/rss.xml` je kopija latiničnog.
+- **RSS:** `rss.xml` (ćirilica) i `lat/rss.xml` (latinica), poslednjih 30 vesti; `en/rss.xml` je kopija latiničnog.
 - **Pretraga punog teksta:** `pretraga-tekst.json` (jedinstvene reči iz glavnog teksta svake stranice, bez kvačica).
   Arhiva i pretraga na početnoj ga učitavaju tek kad zatreba (oko 270 KB zipovano).
 - **Stare vesti:** vesti starije od 3 godine dobijaju žuti okvir sa upozorenjem (`stranica_clanka` u `build.py`).
