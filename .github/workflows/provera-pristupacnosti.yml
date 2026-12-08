@@ -10,6 +10,7 @@ on:
     paths-ignore:
       - "**.md"
   pull_request:
+    types: [opened, synchronize, reopened, labeled]
   workflow_dispatch:
 
 concurrency:
@@ -22,6 +23,8 @@ permissions:
 
 jobs:
   axe:
+    # Na PR-u samo uz oznaku „provera“ (štedi GitHub minute); posle spajanja u main radi uvek.
+    if: ${{ github.event_name != 'pull_request' || (contains(github.event.pull_request.labels.*.name, 'provera') && (github.event.action != 'labeled' || github.event.label.name == 'provera')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

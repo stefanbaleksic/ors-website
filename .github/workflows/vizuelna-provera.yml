@@ -1,4 +1,4 @@
-# Vizuelna provera pri svakom pull request-u: pravi sajt PRE izmene (main) i POSLE izmene (PR),
+# Vizuelna provera na pull request-u sa oznakom „provera“ (štedi GitHub minute): pravi sajt PRE izmene (main) i POSLE izmene (PR),
 # snima 19 glavnih stranica na računaru i telefonu, u svetloj i tamnoj temi (76 snimaka), i poredi ih piksel po piksel.
 # Ako se izgled promenio, provera pada, a na PR-u se pojavi komentar sa spiskom stranica i vezom ka slikama
 # „pre | posle | razlika“. Namerna promena izgleda se odobrava oznakom „izgled-odobren“ na PR-u (provera se sama ponovi).
@@ -24,7 +24,8 @@ permissions:
 jobs:
   snimci:
     # oznake koje nisu izgled-odobren ne pokreću proveru ponovo
-    if: ${{ (github.event.action != 'labeled' && github.event.action != 'unlabeled') || github.event.label.name == 'izgled-odobren' }}
+    # Štedi GitHub minute: na PR-u radi samo kad PR ima oznaku „provera“ (ili ručno, workflow_dispatch).
+    if: ${{ github.event_name != 'pull_request' || (contains(github.event.pull_request.labels.*.name, 'provera') && ((github.event.action != 'labeled' && github.event.action != 'unlabeled') || github.event.label.name == 'izgled-odobren' || github.event.label.name == 'provera')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
