@@ -44,7 +44,9 @@ INDEKSIRANJE = False
 # Kad sajt pređe na ors.rs, promenite na "https://www.ors.rs/".
 BILTEN_ADRESA = "https://ors-sajt.stefan-b-aleksi.workers.dev/"
 # Cloudflare Web Analytics (bez kolačića): token iz Cloudflare kontrolne table > Web Analytics. Prazno = bez merenja.
-CF_ANALITIKA_TOKEN = ""
+# Token za sajt ors-sajt.stefan-b-aleksi.workers.dev (napravljen 8.12.2026). Na novom nalogu ga daje
+# cloudflare/postavi.mjs; tada ga upisati ovde ili u promenljivu CF_ANALITIKA_TOKEN (vidi cloudflare/SELIDBA.md).
+CF_ANALITIKA_TOKEN = "" if os.environ.get("ORS_NACRT") else (os.environ.get("CF_ANALITIKA_TOKEN") or "ebd98936d34f4f02a662b7bdcf03b933")  # probna adresa nacrta se ne meri
 # Google Analytics 4 (npr. "G-XXXXXXXXXX"). Učitava se TEK posle pristanka posetioca (Consent Mode v2, podrazumevano "denied").
 GA_ID = ""
 # Prijava za članstvo stiže u CMS (Prijave sa sajta) umesto da se priprema mejl. Pre uključivanja ispraviti

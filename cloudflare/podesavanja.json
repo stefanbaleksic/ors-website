@@ -1,0 +1,69 @@
+{
+  "_opis": "Cloudflare podešavanja ORS-a kao kod. Primenjuje ih postavi.mjs; vidi SELIDBA.md. Polja sa _ su komentari.",
+  "zona": "ors.rs",
+  "sajt_worker": "ors-sajt",
+  "domeni_sajta": ["www.ors.rs", "ors.rs"],
+  "preusmeri_na_www": true,
+  "_preusmeri": "ors.rs ide pravilom preusmerenja na www.ors.rs; za to ors.rs mora imati proksovan DNS zapis (npr. AAAA 100:: sa narandžastim oblakom).",
+  "cms_worker": "ors-cms",
+  "domen_cms": "cms.ors.rs",
+
+  "r2_bucketi": [
+    { "ime": "ors-fajlovi", "_zasto": "PDF brošure i Word dokumenti sajta (objava.yml, R2_DOKUMENTI=da)" }
+  ],
+
+  "web_analytics_hostovi": ["www.ors.rs"],
+
+  "bot_fight_mode": true,
+
+  "zona_podesavanja": {
+    "ssl": "strict",
+    "always_use_https": "on",
+    "min_tls_version": "1.2",
+    "tls_1_3": "on",
+    "automatic_https_rewrites": "on",
+    "browser_check": "on",
+    "security_level": "medium"
+  },
+
+  "waf_pravila": [
+    {
+      "opis": "ORS: blokiraj tipične napade na WordPress/PHP (sajt nema PHP)",
+      "izraz": "(http.request.uri.path contains \"/wp-\" or http.request.uri.path contains \"xmlrpc.php\" or ends_with(http.request.uri.path, \".php\") or http.request.uri.path contains \"/.env\" or http.request.uri.path contains \"/.git/\")",
+      "akcija": "block"
+    },
+    {
+      "opis": "ORS: samo GET/HEAD/POST/OPTIONS",
+      "izraz": "(not http.request.method in {\"GET\" \"HEAD\" \"POST\" \"OPTIONS\"} and http.host ne \"cms.ors.rs\")",
+      "akcija": "block"
+    },
+    {
+      "opis": "ORS CMS: izazov za prijavu sa zemalja van Evrope (prijava ostaje moguća posle izazova)",
+      "izraz": "(http.host eq \"cms.ors.rs\" and starts_with(http.request.uri.path, \"/api/auth\") and ip.src.continent ne \"EU\")",
+      "akcija": "managed_challenge"
+    }
+  ],
+
+  "ogranicenje_brzine": {
+    "_zasto": "Besplatni plan: 1 pravilo, period 10 s, blokada 10 s, brojanje po IP-u.",
+    "opis": "ORS CMS: najviše 10 zahteva za prijavu u 10 s po IP adresi",
+    "izraz": "(starts_with(http.request.uri.path, \"/api/auth\"))",
+    "zahteva": 10,
+    "period": 10,
+    "blokada": 10
+  },
+
+  "email_routing": {
+    "_upozorenje": "Uključivanje menja MX zapise zone! Ne uključivati dok ors.rs ima pravo poštansko sanduče (npr. kod hostinga) koje koristi udruzenje@ors.rs.",
+    "ukljuci": false,
+    "odredista": ["UPISATI-adresu-uprave@primer.rs"],
+    "pravila": [
+      { "adresa": "info@ors.rs", "salje_na": "UPISATI-adresu-uprave@primer.rs" },
+      { "adresa": "udruzenje@ors.rs", "salje_na": "UPISATI-adresu-uprave@primer.rs" },
+      { "adresa": "bezbednost@ors.rs", "salje_na": "UPISATI-adresu-uprave@primer.rs" }
+    ],
+    "sve_ostalo": "drop"
+  },
+
+  "dnssec": true
+}

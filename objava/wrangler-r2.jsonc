@@ -1,0 +1,17 @@
+// Isti Worker „ors-sajt“ kao wrangler.jsonc, ali dokumenti (/static/ors-fajlovi/…) dolaze iz R2.
+// Koristi ga objava.yml kad je promenljiva R2_DOKUMENTI=da. Bucket pravi cloudflare/postavi.mjs.
+{
+  "name": "ors-sajt",
+  "main": "dokumenti-r2.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": ["/static/ors-fajlovi/*"]
+  },
+  "r2_buckets": [
+    { "binding": "FAJLOVI", "bucket_name": "ors-fajlovi" }
+  ]
+}
