@@ -137,8 +137,9 @@ jobs:
         run: |
           # Dokumenti idu u R2 (samo novi i promenjeni), a Worker ih odatle služi; objava je manja i brža.
           # Ako slanje u R2 ne uspe (npr. token bez dozvole Workers R2 Storage: Edit), objava ide po starom.
-          if [ "${{ vars.R2_DOKUMENTI }}" = "da" ] && python3 alati/r2-dokumenti.py; then
-            rm -rf dist/static/ors-fajlovi
+          if [ "${{ vars.R2_DOKUMENTI }}" = "da" ] && python3 alati/r2-dokumenti.py --spisak /tmp/u-r2.txt; then
+            # iz objave se izbacuju samo fajlovi koji su u R2; preskočeni ostaju statički
+            (cd dist/static/ors-fajlovi && tr '\n' '\0' < /tmp/u-r2.txt | xargs -0 -r rm -f --)
             npx --yes wrangler@4 deploy --config objava/wrangler-r2.jsonc
           else
             [ "${{ vars.R2_DOKUMENTI }}" = "da" ] && echo "::warning::Slanje dokumenata u R2 nije uspelo, objava ide bez R2 (vidi cloudflare/SELIDBA.md)."
