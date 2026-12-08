@@ -1,0 +1,19 @@
+/* Obrazac iz CMS-a (blok „Obrazac“): grupa kućica za izbor više mogućnosti, skriveno polje-zamka za robote
+   i poruka posle uspešnog slanja. Osnovna polja su u form-control.css i text-input.css. */
+.polje-grupa{ border: 0; margin: 0; padding: 0; min-width: 0; }
+.polje-grupa legend{ padding: 0; margin-bottom: var(--space-1); font: var(--font-body-medium); font-weight: var(--font-weight-semibold); }
+.polje-izbori{ list-style: none; margin: var(--space-1) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-2) var(--space-4); }
+:where(.tekst) .polje-izbori{ padding-left: 0; }
+.polje-izbori li{ display: flex; gap: var(--space-2); align-items: flex-start; margin: 0; }
+.polje-izbori li::before{ display: none; }
+.polje-izbori input{ width: 20px; height: 20px; margin: 2px 0 0; flex: none; accent-color: var(--brand-color-primary); }
+.polje-izbori label, .obrazac .polje-izbori label{ font: var(--font-body-medium); font-weight: var(--font-weight-normal); }
+.polje-grupa[aria-invalid="true"] .polje-izbori input{ outline: 1px solid var(--border-color-danger-emphasis); }
+.obrazac-zamka{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.obrazac-blok{ margin-top: var(--space-8); }
+.obrazac-blok > h2{ margin-top: 0; }
+.obrazac-uspeh{ margin-top: var(--space-3); padding: var(--space-5); }
+.obrazac-uspeh:focus{ outline: none; }
+.obrazac-uspeh:focus-visible{ outline: 2px solid var(--focus-outline-color); outline-offset: 2px; }
+.obrazac-mesta strong{ color: var(--fg-color-default); }
+.tekst > .obrazac-blok:first-child, .prica-sadrzaj > .obrazac-blok:first-child{ margin-top: 0; }

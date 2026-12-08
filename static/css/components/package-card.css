@@ -1,0 +1,15 @@
+/* Paketi saradnje (stranica Za kompanije i partnere): kartice u mreži, istaknut paket ima roze ivicu.
+   Dugme je uvek na dnu kartice, da bi kartice u redu bile poravnate. */
+.paketi{ list-style: none; margin: var(--space-4) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+:where(.tekst) .paketi{ padding-left: 0; }
+.paketi > li::before{ display: none; }
+.paket{ display: flex; flex-direction: column; gap: var(--space-2); margin: 0; padding: var(--space-5); background: var(--bg-color-default); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); }
+.paket-istaknut{ border: 2px solid var(--brand-color-primary-strong); }
+.paket h3{ margin: 0; font-size: var(--font-size-title-medium); }
+.paket p{ margin: 0; }
+.paket-za{ color: var(--fg-color-muted); font-size: var(--font-size-body-medium); }
+.paket-podnaslov{ font-weight: var(--font-weight-semibold); margin-top: var(--space-2) !important; }
+.paket-lista{ margin: 0; padding-left: 1.2em; }
+.paket-lista li{ margin: 0 0 var(--space-1); }
+.paket-dugme{ margin-top: auto !important; padding-top: var(--space-3); }
+@media (max-width: 767.98px){ .paketi{ grid-template-columns: minmax(0, 1fr); } }

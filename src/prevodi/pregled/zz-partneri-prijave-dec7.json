@@ -1,0 +1,845 @@
+{
+ "stranica": "Za kompanije i partnere, volontiranje, prijava na događaj, 7. 12. 2026",
+ "segmenti": [
+  {
+   "sr": "Za kompanije i partnere",
+   "en": "For companies and partners",
+   "proveren": false
+  },
+  {
+   "sr": "Volontiranje",
+   "en": "Volunteering",
+   "proveren": false
+  },
+  {
+   "sr": "Udruženje možete podržati i donacijom ili kao <a href=\"⟦0⟧\">volonter</a>.",
+   "en": "You can also support the association with a donation or as a <a href=\"⟦0⟧\">volunteer</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "Prijavite se<span class=\"⟦0⟧\">: Joga za članove</span>",
+   "en": "Register<span class=\"⟦0⟧\">: Yoga for members</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Prijavite se<span class=\"⟦0⟧\">: Tai-Chi (ćigong) za članove</span>",
+   "en": "Register<span class=\"⟦0⟧\">: Tai Chi (qigong) for members</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Potrebni su nam ljudi koji mogu da pomognu na događajima, u podružnicama, oko društvenih mreža, prevoda i dizajna materijala. Ne morate imati reumatsku bolest. <a href=\"⟦0⟧\">Prijavite se kao volonter</a>.",
+   "en": "We need people who can help at events, in our branches, with social media, translation and the design of materials. You do not need to have a rheumatic disease. <a href=\"⟦0⟧\">Sign up as a volunteer</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "Sarađujemo sa zdravstvenim ustanovama, stručnim udruženjima i kompanijama na edukativnim projektima, uz punu nezavisnost udruženja. Pakete saradnje i pravila nezavisnosti pogledajte na stranici <a href=\"⟦0⟧\">Za kompanije i partnere</a>.",
+   "en": "We work with healthcare institutions, professional associations and companies on educational projects, while the association stays fully independent. See partnership packages and our independence rules on the page <a href=\"⟦0⟧\">For companies and partners</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "Prijava na događaj",
+   "en": "Event registration",
+   "proveren": false
+  },
+  {
+   "sr": "Izaberite događaj i ostavite kontakt. Ako ste upisali e-poštu, stiže vam potvrda, a ako se nešto promeni, javljamo vam se.",
+   "en": "Choose an event and leave your contact details. If you enter your email, you will receive a confirmation, and if anything changes, we will let you know.",
+   "proveren": false
+  },
+  {
+   "sr": "Vaša prijava",
+   "en": "Your registration",
+   "proveren": false
+  },
+  {
+   "sr": "Obrazac još nije spreman",
+   "en": "The form is not ready yet",
+   "proveren": false
+  },
+  {
+   "sr": "Događaj <span aria-hidden=\"⟦0⟧\">*</span>",
+   "en": "Event <span aria-hidden=\"⟦0⟧\">*</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Izaberite događaj",
+   "en": "Choose an event",
+   "proveren": false
+  },
+  {
+   "sr": "Joga za članove (Ponedeljkom, sredom i petkom)",
+   "en": "Yoga for members (Mondays, Wednesdays and Fridays)",
+   "proveren": false
+  },
+  {
+   "sr": "Tai-Chi (ćigong) za članove (Utorkom i četvrtkom, od ⟦0⟧ do ⟦1⟧ h)",
+   "en": "Tai Chi (qigong) for members (Tuesdays and Thursdays, ⟦0⟧:00 to ⟦1⟧:00)",
+   "proveren": false
+  },
+  {
+   "sr": "Slobodnih mesta: <strong data-mesta-broj>⟦0⟧</strong>",
+   "en": "Places left: <strong data-mesta-broj>⟦0⟧</strong>",
+   "proveren": false
+  },
+  {
+   "sr": "Mesta za ovaj događaj su popunjena.",
+   "en": "This event is fully booked.",
+   "proveren": false
+  },
+  {
+   "sr": "Trenutno nijedan događaj ne prima prijave preko sajta. Pogledajte <a href=\"⟦0⟧\">kalendar događaja</a>.",
+   "en": "No event is currently taking registrations through the website. See the <a href=\"⟦0⟧\">events calendar</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "Izaberite događaj.",
+   "en": "Choose an event.",
+   "proveren": false
+  },
+  {
+   "sr": "Popunite polje „Ime i prezime“.",
+   "en": "Please fill in “Full name”.",
+   "proveren": false
+  },
+  {
+   "sr": "Na ovu adresu šaljemo potvrdu prijave.",
+   "en": "We will send the confirmation to this address.",
+   "proveren": false
+  },
+  {
+   "sr": "Broj osoba",
+   "en": "Number of people",
+   "proveren": false
+  },
+  {
+   "sr": "Ako dolazite sa pratiocem, upišite ⟦0⟧.",
+   "en": "If you are coming with a companion, enter ⟦0⟧.",
+   "proveren": false
+  },
+  {
+   "sr": "Na primer: treba vam ulaz bez stepenica ili pomoć pri kretanju. Ne upisujte dijagnozu.",
+   "en": "For example: you need step-free access or help getting around. Please do not enter your diagnosis.",
+   "proveren": false
+  },
+  {
+   "sr": "Upišite e-poštu ili telefon, da bismo mogli da vam se javimo.",
+   "en": "Please enter your email or phone number so that we can get back to you.",
+   "proveren": false
+  },
+  {
+   "sr": "Saglasan sam, odnosno saglasna sam, da ORS koristi ove podatke radi organizacije događaja i obaveštenja o njemu. Pročitao sam, odnosno pročitala sam <a href=\"⟦0⟧\">obaveštenje o privatnosti</a>. <span aria-hidden=\"⟦1⟧\">*</span>",
+   "en": "I agree that ORS may use this data to organise the event and to send me information about it. I have read the <a href=\"⟦0⟧\">privacy notice</a>. <span aria-hidden=\"⟦1⟧\">*</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Za slanje je potrebna vaša saglasnost.",
+   "en": "Your consent is required to send the form.",
+   "proveren": false
+  },
+  {
+   "sr": "Prijave za ovaj događaj su zatvorene.",
+   "en": "Registration for this event is closed.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Poruka je pripremljena.</strong> Ako se program za e-poštu nije otvorio, kopirajte tekst ispod i pošaljite ga na <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "en": "<strong>The message is ready.</strong> If your email program did not open, copy the text below and send it to <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Prijava je poslata.</strong> Ako ste upisali e-poštu, stiže vam potvrda. Vidimo se!",
+   "en": "<strong>Your registration has been sent.</strong> If you entered your email, a confirmation is on its way. See you there!",
+   "proveren": false
+  },
+  {
+   "sr": "Radije telefonom?",
+   "en": "Prefer the phone?",
+   "proveren": false
+  },
+  {
+   "sr": "Helper vas može prijaviti i telefonom, radnim danima od ⟦0⟧ do ⟦1⟧ h.",
+   "en": "A helper can also register you by phone, on weekdays from ⟦0⟧ am to ⟦1⟧ pm.",
+   "proveren": false
+  },
+  {
+   "sr": "Redovne vežbe, predavanja i dani svesti koje obeležavamo.",
+   "en": "Regular exercise classes, lectures and the awareness days we mark.",
+   "proveren": false
+  },
+  {
+   "sr": "Tekst poruke",
+   "en": "Message text",
+   "proveren": false
+  },
+  {
+   "sr": "Prijavite se na događaj, predavanje ili vežbe Udruženja obolelih od reumatskih bolesti Srbije (ORS).",
+   "en": "Register for an event, lecture or exercise class of the Association of People with Rheumatic Diseases of Serbia (ORS).",
+   "proveren": false
+  },
+  {
+   "sr": "Važi od ⟦0⟧. ⟦1⟧. ⟦2⟧. (izmenjeno ⟦3⟧. ⟦4⟧. ⟦5⟧: Google Analytics samo uz vaš pristanak, izbor kolačića; ⟦6⟧. ⟦7⟧. ⟦8⟧: mesečni bilten; ⟦9⟧. ⟦10⟧. ⟦11⟧: prijave volontera, prijave na događaje i upiti kompanija)",
+   "en": "Effective from ⟦0⟧.⟦1⟧.⟦2⟧ (changed on ⟦3⟧.⟦4⟧.⟦5⟧: Google Analytics only with your consent, cookie choices; ⟦6⟧.⟦7⟧.⟦8⟧: monthly newsletter; ⟦9⟧.⟦10⟧.⟦11⟧: volunteer applications, event registrations and company enquiries)",
+   "proveren": false
+  },
+  {
+   "sr": "Prijava za volontera",
+   "en": "Volunteer application",
+   "proveren": false
+  },
+  {
+   "sr": "Ime i prezime, grad, e-pošta ili telefon, oblasti u kojima želite da pomognete, raspoloživo vreme i poruka",
+   "en": "Full name, town, email or phone number, areas where you would like to help, available time and your message",
+   "proveren": false
+  },
+  {
+   "sr": "Dogovor o volontiranju i obaveštenja o akcijama za volontere",
+   "en": "Arranging volunteering and information about volunteer activities",
+   "proveren": false
+  },
+  {
+   "sr": "Vaš pristanak (čl. ⟦0⟧. st. ⟦1⟧. tač. ⟦2⟧) ZZPL, čl. ⟦3⟧(⟦4⟧)(a) GDPR); za dugoročno volontiranje ugovor o volontiranju",
+   "en": "Your consent (Art. ⟦0⟧(⟦1⟧)(⟦2⟧) ZZPL, Art. ⟦3⟧(⟦4⟧)(a) GDPR); for long-term volunteering, a volunteering agreement",
+   "proveren": false
+  },
+  {
+   "sr": "Prijava u sistemu sajta: dok se ne javimo i dogovorimo, najviše ⟦0⟧ meseci. Podaci o volonteru: dok volontirate i najviše ⟦1⟧ meseci posle toga",
+   "en": "Application in the website system: until we get in touch and agree, at most ⟦0⟧ months. Volunteer data: while you volunteer and at most ⟦1⟧ months afterwards",
+   "proveren": false
+  },
+  {
+   "sr": "Događaj, ime i prezime, e-pošta ili telefon, broj osoba i napomena (na primer potreba za ulazom bez stepenica)",
+   "en": "Event, full name, email or phone number, number of people and a note (for example the need for step-free access)",
+   "proveren": false
+  },
+  {
+   "sr": "Organizacija događaja, potvrda prijave mejlom i obaveštenja o promenama",
+   "en": "Organising the event, confirming the registration by email and notifying you of changes",
+   "proveren": false
+  },
+  {
+   "sr": "Vaš pristanak (čl. ⟦0⟧. st. ⟦1⟧. tač. ⟦2⟧) ZZPL, čl. ⟦3⟧(⟦4⟧)(a) GDPR)",
+   "en": "Your consent (Art. ⟦0⟧(⟦1⟧)(⟦2⟧) ZZPL, Art. ⟦3⟧(⟦4⟧)(a) GDPR)",
+   "proveren": false
+  },
+  {
+   "sr": "Do kraja događaja i najviše ⟦0⟧ meseci posle toga",
+   "en": "Until the end of the event and at most ⟦0⟧ months afterwards",
+   "proveren": false
+  },
+  {
+   "sr": "Upit kompanije ili ustanove za saradnju",
+   "en": "Partnership enquiry from a company or institution",
+   "proveren": false
+  },
+  {
+   "sr": "Naziv kompanije, ime i prezime, e-pošta, telefon i poruka",
+   "en": "Company name, full name, email, phone number and message",
+   "proveren": false
+  },
+  {
+   "sr": "Odgovor na upit i dogovor o saradnji",
+   "en": "Replying to the enquiry and arranging the partnership",
+   "proveren": false
+  },
+  {
+   "sr": "Legitimni interes, odnosno vaš zahtev (čl. ⟦0⟧. st. ⟦1⟧. tač. ⟦2⟧) ZZPL, čl. ⟦3⟧(⟦4⟧)(f) GDPR)",
+   "en": "Legitimate interest, or your request (Art. ⟦0⟧(⟦1⟧)(⟦2⟧) ZZPL, Art. ⟦3⟧(⟦4⟧)(f) GDPR)",
+   "proveren": false
+  },
+  {
+   "sr": "Dok traje prepiska i najviše ⟦0⟧ meseci posle toga; ugovori o saradnji koliko propisuju zakoni o računovodstvu",
+   "en": "While the correspondence lasts and at most ⟦0⟧ months afterwards; partnership agreements for as long as accounting laws require",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Prijave za volontere, prijave na događaje i upiti kompanija</strong> čuvaju se na isti način kao prijava za članstvo: u sistemu za uređivanje sajta, dostupne su samo ovlašćenim licima u udruženju i brišu se kad se obrade, a najkasnije posle ⟦0⟧ meseci. Ako na prijavi za događaj upišete e-poštu, šaljemo vam jedan mejl sa potvrdom; adresu ne koristimo za druge poruke. Podatke iz ovih prijava nikada ne dajemo partnerima ni sponzorima.",
+   "en": "<strong>Volunteer applications, event registrations and company enquiries</strong> are stored in the same way as membership applications: in the website editing system, accessible only to authorised people in the association, and deleted once they have been dealt with, at the latest after ⟦0⟧ months. If you enter your email when registering for an event, we send you one confirmation email; we do not use the address for any other messages. We never give data from these forms to partners or sponsors.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Resend</strong> (SAD): slanje mejlova sa sajta: potvrda prijave na bilten, mesečni bilten, potvrda prijave na događaj i obaveštenja udruženju o prijavama.",
+   "en": "<strong>Resend</strong> (USA): sending emails from the website: newsletter subscription confirmations, the monthly newsletter, event registration confirmations and notifications to the association about applications.",
+   "proveren": false
+  },
+  {
+   "sr": "Volonteri drže udruženje u pokretu. Pomozite koliko možete i u onome što znate. Ne morate imati reumatsku bolest.",
+   "en": "Volunteers keep the association going. Help as much as you can, with what you know. You do not need to have a rheumatic disease.",
+   "proveren": false
+  },
+  {
+   "sr": "Volonteri pomažu na događajima, u podružnicama, oko društvenih mreža, prevoda, dizajna i sajta. Vreme birate sami: od jedne akcije godišnje do nekoliko sati nedeljno. Prijavite se obrascem ispod i javićemo vam se da se upoznamo.",
+   "en": "Volunteers help at events, in our branches, with social media, translation, design and the website. You choose your time: from one activity a year to a few hours a week. Sign up using the form below and we will get in touch to meet you.",
+   "proveren": false
+  },
+  {
+   "sr": "Kako možete da pomognete",
+   "en": "How you can help",
+   "proveren": false
+  },
+  {
+   "sr": "Događaji i akcije",
+   "en": "Events and campaigns",
+   "proveren": false
+  },
+  {
+   "sr": "Svetski dan borbe protiv artritisa, Kongres UReS/ORS, predavanja i štandovi u gradu: doček gostiju, podela materijala, organizacija.",
+   "en": "World Arthritis Day, the UReS/ORS Congress, lectures and stands in town: welcoming guests, handing out materials, organisation.",
+   "proveren": false
+  },
+  {
+   "sr": "Pomoć u Beogradu, Novom Sadu, Nišu, Kragujevcu i Užicu: susreti članova, vežbe, prenos materijala.",
+   "en": "Help in Belgrade, Novi Sad, Niš, Kragujevac and Užice: member meetings, exercise classes, carrying materials.",
+   "proveren": false
+  },
+  {
+   "sr": "Društvene mreže, fotografija i video",
+   "en": "Social media, photography and video",
+   "proveren": false
+  },
+  {
+   "sr": "Fotografije sa događaja, kratki video snimci i objave za Facebook, Instagram i YouTube.",
+   "en": "Photos from events, short videos and posts for Facebook, Instagram and YouTube.",
+   "proveren": false
+  },
+  {
+   "sr": "Prevod i lektura",
+   "en": "Translation and proofreading",
+   "proveren": false
+  },
+  {
+   "sr": "Prevod brošura i vesti sa engleskog i na engleski, lektura tekstova za sajt i bilten.",
+   "en": "Translating brochures and news from and into English, proofreading texts for the website and newsletter.",
+   "proveren": false
+  },
+  {
+   "sr": "Dizajn i štampa",
+   "en": "Design and print",
+   "proveren": false
+  },
+  {
+   "sr": "Plakati, leci, pozivnice i priprema brošura za štampu.",
+   "en": "Posters, leaflets, invitations and preparing brochures for print.",
+   "proveren": false
+  },
+  {
+   "sr": "Sajt i tehnika",
+   "en": "Website and tech",
+   "proveren": false
+  },
+  {
+   "sr": "Unos vesti, provera linkova, pomoć oko mobilne aplikacije i pristupačnosti sajta.",
+   "en": "Adding news, checking links, helping with the mobile app and website accessibility.",
+   "proveren": false
+  },
+  {
+   "sr": "Helper: volonter koji i sam ima reumatsku bolest",
+   "en": "Helper: a volunteer who also has a rheumatic disease",
+   "proveren": false
+  },
+  {
+   "sr": "Ako i sami živite sa reumatskom bolešću, možete postati <a href=\"⟦0⟧\">helper</a>. Helper razgovara sa novoobolelima, sasluša ih i uputi na prava mesta. Pre početka prolazite obuku udruženja. U obrascu označite „Helper, posle obuke“.",
+   "en": "If you live with a rheumatic disease yourself, you can become a <a href=\"⟦0⟧\">helper</a>. A helper talks to newly diagnosed people, listens to them and points them to the right places. Before you start, you complete the association's training. In the form, tick “Helper, after training”.",
+   "proveren": false
+  },
+  {
+   "sr": "Kako izgleda volontiranje",
+   "en": "What volunteering looks like",
+   "proveren": false
+  },
+  {
+   "sr": "Popunite obrazac ispod. Dovoljni su ime, grad i kontakt.",
+   "en": "Fill in the form below. Your name, town and contact details are enough.",
+   "proveren": false
+  },
+  {
+   "sr": "Upoznajemo se",
+   "en": "We get to know each other",
+   "proveren": false
+  },
+  {
+   "sr": "Javljamo vam se telefonom ili e-poštom i dogovaramo šta biste voleli da radite.",
+   "en": "We contact you by phone or email and agree on what you would like to do.",
+   "proveren": false
+  },
+  {
+   "sr": "Prvi zadatak",
+   "en": "Your first task",
+   "proveren": false
+  },
+  {
+   "sr": "Počinjete uz nekoga iz udruženja. Vreme i obim birate sami i možete da prestanete kad god želite.",
+   "en": "You start alongside someone from the association. You choose the time and the scope, and you can stop whenever you like.",
+   "proveren": false
+  },
+  {
+   "sr": "Maloletni volonteri volontiraju uz pisanu saglasnost roditelja. Za dugoročno volontiranje udruženje sa vama zaključuje pisani ugovor, kako propisuje Zakon o volontiranju.",
+   "en": "Volunteers under 18 volunteer with written parental consent. For long-term volunteering, the association signs a written agreement with you, as required by the Serbian Law on Volunteering.",
+   "proveren": false
+  },
+  {
+   "sr": "Prijavite se kao volonter",
+   "en": "Sign up as a volunteer",
+   "proveren": false
+  },
+  {
+   "sr": "Grad <span aria-hidden=\"⟦0⟧\">*</span>",
+   "en": "Town <span aria-hidden=\"⟦0⟧\">*</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Popunite polje „Grad“.",
+   "en": "Please fill in “Town”.",
+   "proveren": false
+  },
+  {
+   "sr": "Podružnica u mom gradu",
+   "en": "The branch in my town",
+   "proveren": false
+  },
+  {
+   "sr": "Helper, posle obuke",
+   "en": "Helper, after training",
+   "proveren": false
+  },
+  {
+   "sr": "Nešto drugo (napišite u poruci)",
+   "en": "Something else (tell us in your message)",
+   "proveren": false
+  },
+  {
+   "sr": "Izaberite bar jednu mogućnost.",
+   "en": "Choose at least one option.",
+   "proveren": false
+  },
+  {
+   "sr": "Koliko vremena imate",
+   "en": "How much time you have",
+   "proveren": false
+  },
+  {
+   "sr": "Izaberite",
+   "en": "Choose",
+   "proveren": false
+  },
+  {
+   "sr": "Povremeno, za pojedinačne akcije",
+   "en": "Occasionally, for individual activities",
+   "proveren": false
+  },
+  {
+   "sr": "Nekoliko sati mesečno",
+   "en": "A few hours a month",
+   "proveren": false
+  },
+  {
+   "sr": "Nekoliko sati nedeljno",
+   "en": "A few hours a week",
+   "proveren": false
+  },
+  {
+   "sr": "Šta znate i volite da radite, jezici, iskustvo. Ne morate da pišete o svom zdravlju.",
+   "en": "What you know and enjoy doing, languages, experience. You do not need to write about your health.",
+   "proveren": false
+  },
+  {
+   "sr": "Saglasan sam, odnosno saglasna sam, da ORS koristi ove podatke da bi me kontaktirao u vezi sa volontiranjem. Pročitao sam, odnosno pročitala sam <a href=\"⟦0⟧\">obaveštenje o privatnosti</a>. <span aria-hidden=\"⟦1⟧\">*</span>",
+   "en": "I agree that ORS may use this data to contact me about volunteering. I have read the <a href=\"⟦0⟧\">privacy notice</a>. <span aria-hidden=\"⟦1⟧\">*</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Prijava je poslata.</strong> Hvala što želite da pomognete! Javićemo vam se da se upoznamo.",
+   "en": "<strong>Your application has been sent.</strong> Thank you for wanting to help! We will get in touch to meet you.",
+   "proveren": false
+  },
+  {
+   "sr": "Helper",
+   "en": "Helper",
+   "proveren": false
+  },
+  {
+   "sr": "Pišite nam pre prijave ako niste sigurni šta biste mogli da radite.",
+   "en": "Write to us before signing up if you are not sure what you could do.",
+   "proveren": false
+  },
+  {
+   "sr": "Kako biste želeli da pomognete",
+   "en": "How you would like to help",
+   "proveren": false
+  },
+  {
+   "sr": "Volontirajte u Udruženju obolelih od reumatskih bolesti Srbije (ORS): događaji, podružnice, društvene mreže, prevod, dizajn i sajt. Prijava preko obrasca.",
+   "en": "Volunteer with the Association of People with Rheumatic Diseases of Serbia (ORS): events, branches, social media, translation, design and the website. Sign up using the form.",
+   "proveren": false
+  },
+  {
+   "sr": "Podržite ljude sa reumatskim bolestima kroz program, događaj, brošuru ili popust za članove. Saradnju prilagođavamo vama, a o sadržaju uvek samostalno odlučuje udruženje.",
+   "en": "Support people with rheumatic diseases through a programme, an event, a brochure or a discount for members. We tailor the partnership to you, and the association always decides on content independently.",
+   "proveren": false
+  },
+  {
+   "sr": "ORS od ⟦0⟧. godine pomaže ljudima sa reumatskim bolestima u Srbiji: helperi, grupe po bolestima, vežbe, brošure i zastupanje prava pacijenata. Kompanije i ustanove mogu da podrže jedan program, događaj, brošuru ili članove kroz popuste. Svakog partnera javno navodimo, a partneri ne utiču na naše tekstove.",
+   "en": "Since ⟦0⟧, ORS has been helping people with rheumatic diseases in Serbia: helpers, disease groups, exercise classes, brochures and advocacy for patients' rights. Companies and institutions can support a programme, an event, a brochure or our members through discounts. We name every partner publicly, and partners have no influence on what we write.",
+   "proveren": false
+  },
+  {
+   "sr": "Zašto saradnja sa ORS-om",
+   "en": "Why partner with ORS",
+   "proveren": false
+  },
+  {
+   "sr": "Direktno do pacijenata",
+   "en": "Direct reach to patients",
+   "proveren": false
+  },
+  {
+   "sr": "Helperi, grupe po bolestima i podružnice u Beogradu, Novom Sadu, Nišu, Kragujevcu i Užicu svakodnevno su u kontaktu sa obolelima i njihovim porodicama.",
+   "en": "Helpers, disease groups and branches in Belgrade, Novi Sad, Niš, Kragujevac and Užice are in daily contact with patients and their families.",
+   "proveren": false
+  },
+  {
+   "sr": "Zajedno sa lekarima",
+   "en": "Working with doctors",
+   "proveren": false
+  },
+  {
+   "sr": "Sa Udruženjem reumatologa Srbije organizujemo Kongres UReS/ORS, a na Institutu za reumatologiju dežuraju naši helperi i održavaju se vežbe za članove.",
+   "en": "Together with the Serbian Association of Rheumatologists we organise the UReS/ORS Congress, and at the Institute of Rheumatology our helpers are on duty and exercise classes are held for members.",
+   "proveren": false
+  },
+  {
+   "sr": "Evropska mreža",
+   "en": "European network",
+   "proveren": false
+  },
+  {
+   "sr": "Sarađujemo sa organizacijama pacijenata u Evropi kroz EULAR i savez AGORA, a ⟦0⟧. smo domaćin konferencije AGORA u Beogradu.",
+   "en": "We work with patient organisations across Europe through EULAR and the AGORA alliance, and in ⟦0⟧ we are hosting the AGORA conference in Belgrade.",
+   "proveren": false
+  },
+  {
+   "sr": "Vidljiv rezultat",
+   "en": "Visible results",
+   "proveren": false
+  },
+  {
+   "sr": "Posle saradnje dobijate kratak izveštaj: šta je urađeno, koliko ljudi je učestvovalo i fotografije, uz saglasnost učesnika.",
+   "en": "After the partnership you receive a short report: what was done, how many people took part and photos, with the participants' consent.",
+   "proveren": false
+  },
+  {
+   "sr": "Paketi saradnje",
+   "en": "Partnership packages",
+   "proveren": false
+  },
+  {
+   "sr": "Paketi su polazna tačka. Iznos i trajanje dogovaramo zajedno, prema obimu projekta. Možete izabrati više paketa ili predložiti nešto svoje.",
+   "en": "The packages are a starting point. We agree on the amount and duration together, depending on the scope of the project. You can choose several packages or suggest something of your own.",
+   "proveren": false
+  },
+  {
+   "sr": "Partner programa",
+   "en": "Programme partner",
+   "proveren": false
+  },
+  {
+   "sr": "Za kompanije koje žele dugoročnu podršku",
+   "en": "For companies that want to give long-term support",
+   "proveren": false
+  },
+  {
+   "sr": "Podržite jedan stalni program na godinu dana: helpere, vežbe za članove, radionice samopomoći ili psihološki kutak.",
+   "en": "Support one ongoing programme for a year: helpers, exercise classes for members, self-help workshops or the psychology corner.",
+   "proveren": false
+  },
+  {
+   "sr": "Šta dobijate",
+   "en": "What you get",
+   "proveren": false
+  },
+  {
+   "sr": "Ime ili logo na stranici programa i u godišnjem izveštaju",
+   "en": "Your name or logo on the programme page and in the annual report",
+   "proveren": false
+  },
+  {
+   "sr": "Izveštaj na pola godine i na kraju: šta je urađeno i koliko ljudi je učestvovalo",
+   "en": "A report at six months and at the end: what was done and how many people took part",
+   "proveren": false
+  },
+  {
+   "sr": "Zahvalnica udruženja",
+   "en": "A certificate of thanks from the association",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte za ovaj paket<span class=\"⟦0⟧\">: Partner programa</span>",
+   "en": "Ask about this package<span class=\"⟦0⟧\">: Programme partner</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Partner događaja",
+   "en": "Event partner",
+   "proveren": false
+  },
+  {
+   "sr": "Za podršku jednom skupu",
+   "en": "To support a single event",
+   "proveren": false
+  },
+  {
+   "sr": "Svetski dan borbe protiv artritisa (⟦0⟧. oktobar), Kongres UReS/ORS, konferencija AGORA ⟦1⟧. u Beogradu ili predavanje u podružnici.",
+   "en": "World Arthritis Day (⟦0⟧ October), the UReS/ORS Congress, the AGORA ⟦1⟧ conference in Belgrade or a lecture in one of our branches.",
+   "proveren": false
+  },
+  {
+   "sr": "Logo na pozivu, programu i stranici događaja",
+   "en": "Logo on the invitation, programme and event page",
+   "proveren": false
+  },
+  {
+   "sr": "Pomen u vesti i na društvenim mrežama posle događaja",
+   "en": "A mention in the news story and on social media after the event",
+   "proveren": false
+  },
+  {
+   "sr": "Mesto za informativni sto, gde to pravila skupa dozvoljavaju",
+   "en": "Space for an information table, where the event rules allow it",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte za ovaj paket<span class=\"⟦0⟧\">: Partner događaja</span>",
+   "en": "Ask about this package<span class=\"⟦0⟧\">: Event partner</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Edukativni materijali",
+   "en": "Educational materials",
+   "proveren": false
+  },
+  {
+   "sr": "Za štampu i prevod brošura",
+   "en": "For printing and translating brochures",
+   "proveren": false
+  },
+  {
+   "sr": "Pokrijte štampu ili prevod brošure za pacijente. Tekst pišu i proveravaju udruženje i lekari, bez uticaja partnera.",
+   "en": "Cover the printing or translation of a patient brochure. The text is written and checked by the association and doctors, without any influence from the partner.",
+   "proveren": false
+  },
+  {
+   "sr": "Napomena „Štampu je podržao…“ na poleđini brošure",
+   "en": "The note “Printing supported by…” on the back of the brochure",
+   "proveren": false
+  },
+  {
+   "sr": "Broj odštampanih i podeljenih primeraka",
+   "en": "The number of copies printed and distributed",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte za ovaj paket<span class=\"⟦0⟧\">: Edukativni materijali</span>",
+   "en": "Ask about this package<span class=\"⟦0⟧\">: Educational materials</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Popusti za članove",
+   "en": "Discounts for members",
+   "proveren": false
+  },
+  {
+   "sr": "Za laboratorije, optike, banje, apoteke i druge usluge",
+   "en": "For laboratories, opticians, spas, pharmacies and other services",
+   "proveren": false
+  },
+  {
+   "sr": "Ponudite popust uz overenu člansku kartu ORS-a. Udruženju ne plaćate ništa.",
+   "en": "Offer a discount on presentation of a valid ORS membership card. You pay nothing to the association.",
+   "proveren": false
+  },
+  {
+   "sr": "Navođenje na stranici Pogodnosti za članove",
+   "en": "A listing on the Member benefits page",
+   "proveren": false
+  },
+  {
+   "sr": "Obaveštenje članovima u mesečnom biltenu",
+   "en": "A notice to members in the monthly newsletter",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte za ovaj paket<span class=\"⟦0⟧\">: Popusti za članove</span>",
+   "en": "Ask about this package<span class=\"⟦0⟧\">: Discounts for members</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pro bono i volontiranje zaposlenih",
+   "en": "Pro bono work and employee volunteering",
+   "proveren": false
+  },
+  {
+   "sr": "Za timove koji žele da pomognu znanjem",
+   "en": "For teams that want to help with their skills",
+   "proveren": false
+  },
+  {
+   "sr": "Dizajn, prevod, IT, pravni ili računovodstveni saveti, prevoz i prostor za događaje, ili dan kada vaš tim volontira na akciji udruženja.",
+   "en": "Design, translation, IT, legal or accounting advice, transport and venues for events, or a day when your team volunteers at one of our activities.",
+   "proveren": false
+  },
+  {
+   "sr": "Zahvalnica i pomen u godišnjem izveštaju",
+   "en": "A certificate of thanks and a mention in the annual report",
+   "proveren": false
+  },
+  {
+   "sr": "Priča o zajedničkoj akciji na sajtu, uz vašu saglasnost",
+   "en": "A story about the joint activity on the website, with your consent",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte za ovaj paket<span class=\"⟦0⟧\">: Pro bono i volontiranje zaposlenih</span>",
+   "en": "Ask about this package<span class=\"⟦0⟧\">: Pro bono work and employee volunteering</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Donacija bez posebne namene",
+   "en": "Unrestricted donation",
+   "proveren": false
+  },
+  {
+   "sr": "Kada udruženje samo odlučuje gde je najpotrebnije",
+   "en": "When the association decides where it is needed most",
+   "proveren": false
+  },
+  {
+   "sr": "Novac ide tamo gde je u tom trenutku najveća potreba. Na stranici <a href=\"⟦0⟧\">Kako se troši novac</a> pokazujemo odakle novac dolazi i na šta odlazi.",
+   "en": "The money goes where the need is greatest at the time. On the page <a href=\"⟦0⟧\">How the money is spent</a> we show where the money comes from and what it is spent on.",
+   "proveren": false
+  },
+  {
+   "sr": "Potvrda o donaciji za vaše knjigovodstvo",
+   "en": "A donation receipt for your accounts",
+   "proveren": false
+  },
+  {
+   "sr": "Zahvalnica i pomen u godišnjem izveštaju, ako to želite",
+   "en": "A certificate of thanks and a mention in the annual report, if you wish",
+   "proveren": false
+  },
+  {
+   "sr": "Pitajte za ovaj paket<span class=\"⟦0⟧\">: Donacija bez posebne namene</span>",
+   "en": "Ask about this package<span class=\"⟦0⟧\">: Unrestricted donation</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Pravila saradnje",
+   "en": "Partnership rules",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Nezavisnost.</strong> Udruženje samo bira teme, tekstove i predavače. Partneri ne pregledaju i ne menjaju sadržaj pre objave.",
+   "en": "<strong>Independence.</strong> The association alone chooses topics, texts and speakers. Partners do not review or change content before publication.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Bez reklame za lekove.</strong> Ne preporučujemo lekove, proizvode ni brendove. Lekovi na recept ne smeju da se reklamiraju javnosti, pa logo partnera nikada ne stoji uz naziv leka.",
+   "en": "<strong>No medicine advertising.</strong> We do not recommend medicines, products or brands. Prescription medicines may not be advertised to the public, so a partner's logo never appears next to the name of a medicine.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Javnost.</strong> Svakog partnera i namenu podrške navodimo na sajtu i u godišnjem izveštaju o radu.",
+   "en": "<strong>Transparency.</strong> We list every partner and the purpose of their support on the website and in the annual activity report.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Više izvora.</strong> Trudimo se da se udruženje ne oslanja na jednog partnera, da bi glas pacijenata ostao nezavisan.",
+   "en": "<strong>Several sources.</strong> We try not to depend on a single partner, so that the patients' voice stays independent.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Podaci pacijenata.</strong> Podatke o članovima i učesnicima događaja nikada ne dajemo partnerima.",
+   "en": "<strong>Patient data.</strong> We never give data about members or event participants to partners.",
+   "proveren": false
+  },
+  {
+   "sr": "Svaku saradnju ugovaramo pisanim ugovorom o donaciji ili sponzorstvu. Spisak dosadašnjih partnera i donatora je na stranici <a href=\"⟦0⟧\">O nama</a>, a zajednički projekti na stranici <a href=\"⟦1⟧\">Projekti</a>.",
+   "en": "Every partnership is set out in a written donation or sponsorship agreement. A list of our partners and donors so far is on the <a href=\"⟦0⟧\">About us</a> page, and joint projects are on the <a href=\"⟦1⟧\">Projects</a> page.",
+   "proveren": false
+  },
+  {
+   "sr": "Pošaljite upit",
+   "en": "Send an enquiry",
+   "proveren": false
+  },
+  {
+   "sr": "Napišite nam ukratko šta vas zanima i javićemo vam se e-poštom. Podatke iz upita koristimo samo da bismo vam odgovorili (<a href=\"⟦0⟧\">obaveštenje o privatnosti</a>).",
+   "en": "Tell us briefly what you are interested in and we will reply by email. We use the details in your enquiry only to reply to you (<a href=\"⟦0⟧\">privacy notice</a>).",
+   "proveren": false
+  },
+  {
+   "sr": "Kompanija ili ustanova <span aria-hidden=\"⟦0⟧\">*</span>",
+   "en": "Company or institution <span aria-hidden=\"⟦0⟧\">*</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Popunite polje „Kompanija ili ustanova“.",
+   "en": "Please fill in “Company or institution”.",
+   "proveren": false
+  },
+  {
+   "sr": "E-pošta <span aria-hidden=\"⟦0⟧\">*</span>",
+   "en": "Email <span aria-hidden=\"⟦0⟧\">*</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Popunite polje „E-pošta“.",
+   "en": "Please fill in “Email”.",
+   "proveren": false
+  },
+  {
+   "sr": "Paket koji vas zanima",
+   "en": "Package you are interested in",
+   "proveren": false
+  },
+  {
+   "sr": "Još ne znam",
+   "en": "Not sure yet",
+   "proveren": false
+  },
+  {
+   "sr": "Na primer: koji program ili događaj biste podržali i u kom periodu.",
+   "en": "For example: which programme or event you would support, and when.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Upit je poslat.</strong> Hvala na interesovanju. Javićemo vam se e-poštom.",
+   "en": "<strong>Your enquiry has been sent.</strong> Thank you for your interest. We will reply by email.",
+   "proveren": false
+  },
+  {
+   "sr": "Zašto ORS",
+   "en": "Why ORS",
+   "proveren": false
+  },
+  {
+   "sr": "Radije biste razgovarali?",
+   "en": "Would you rather talk?",
+   "proveren": false
+  },
+  {
+   "sr": "Pišite nam i dogovorićemo sastanak, uživo ili onlajn.",
+   "en": "Write to us and we will arrange a meeting, in person or online.",
+   "proveren": false
+  },
+  {
+   "sr": "Kako kompanije i ustanove mogu da podrže Udruženje obolelih od reumatskih bolesti Srbije (ORS): paketi saradnje, pravila nezavisnosti i upit za saradnju.",
+   "en": "How companies and institutions can support the Association of People with Rheumatic Diseases of Serbia (ORS): partnership packages, independence rules and a partnership enquiry form.",
+   "proveren": false
+  },
+  {
+   "sr": "Važi od ⟦0⟧. ⟦1⟧. ⟦2⟧. (izmenjeno ⟦3⟧. ⟦4⟧. ⟦5⟧: Google Analytics samo uz vaš pristanak, izbor kolačića; ⟦6⟧. ⟦7⟧. ⟦8⟧: mesečni bilten; ⟦9⟧. ⟦10⟧. ⟦11⟧: priče članova, prijave volontera, prijave na događaje i upiti kompanija)",
+   "en": "Effective from ⟦0⟧.⟦1⟧.⟦2⟧ (changed on ⟦3⟧.⟦4⟧.⟦5⟧: Google Analytics only with your consent, cookie choices; ⟦6⟧.⟦7⟧.⟦8⟧: monthly newsletter; ⟦9⟧.⟦10⟧.⟦11⟧: members' stories, volunteer applications, event registrations and company enquiries)",
+   "proveren": false
+  }
+ ]
+}

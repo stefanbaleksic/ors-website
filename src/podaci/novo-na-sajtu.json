@@ -1,6 +1,14 @@
 [
   {
     "datum": "2026-12-07",
+    "naslov": "Volontiranje, saradnja sa kompanijama i prijava na događaje",
+    "opis": "Nove stranice Postanite volonter i Za kompanije i partnere, sa obrascima za prijavu i upit. Na događaje koji primaju prijave sada možete da se prijavite preko sajta i dobijete potvrdu mejlom.",
+    "link": "volontiranje.html",
+    "naslov_en": "Volunteering, partnerships with companies and event registration",
+    "opis_en": "New pages Become a volunteer and For companies and partners, with forms to sign up and send an enquiry. You can now register on the website for events that accept registrations and get a confirmation by email."
+  },
+  {
+    "datum": "2026-12-07",
     "naslov": "Priče članova",
     "opis": "Nova stranica na kojoj članovi udruženja pričaju o životu sa reumatskom bolešću. Svoju priču možete poslati preko obrasca, a objavljujemo je samo uz vašu saglasnost i potpisanu kako vi izaberete.",
     "link": "price-clanova.html",

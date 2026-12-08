@@ -326,6 +326,108 @@ def raspodela(b):
         _klase("raspodela", "raspodela-bez-brojeva" if not ima else ""), vrh, "".join(redovi), prazno)
 
 
+def paketi(b):
+    """Paketi saradnje (stranica Za kompanije i partnere): kartice sa nazivom, kome je namenjen paket,
+    šta partner podržava i šta dobija. Dugme vodi na upit ispod i (uz JavaScript) bira paket u obrascu: N-ti paket je N-ta mogućnost
+    prvog padajućeg spiska u obrascu (redosled paketa i mogućnosti mora biti isti; tekst se prevodi, pa ne poredimo tekst)."""
+    out = []
+    for n, s in enumerate(b.get("stavke", []), 1):
+        dobija = [x.strip() for x in (s.get("dobijate") or "").split("\n") if x.strip()]
+        lista = ('<p class="paket-podnaslov">%s</p><ul class="paket-lista">%s</ul>' % (b.get("dobijate_naslov") or "Šta dobijate",
+                 "".join("<li>%s</li>" % x for x in dobija))) if dobija else ""
+        za = '<p class="paket-za">%s</p>' % s["za_koga"] if s.get("za_koga") else ""
+        dugme = ('<p class="paket-dugme"><a class="dugme dugme-%s dugme-mali" href="%s" data-izaberi="%d">%s<span class="vidljivo-samo-citacu">: %s</span></a></p>'
+                 % ("roze" if s.get("istaknut") else "obrub", b.get("link") or "#upit", n,
+                    b.get("dugme_tekst") or "Pitajte za ovaj paket", re.sub(r"<[^>]+>", "", s["naziv"])))
+        out.append('<li class="%s"><h3>%s</h3>%s%s%s%s</li>' % (_klase("paket", "paket-istaknut" if s.get("istaknut") else ""),
+                   s["naziv"], za, (s.get("tekst") or "").strip(), lista, dugme))
+    return '<ul class="paketi">%s</ul>' % "".join(out)
+
+
+# Obrazac iz CMS-a (prijava za volontere, upit kompanije, prijava na događaj…). Polja se biraju u CMS-u;
+# site.js proverava polja i šalje ih u CMS udruženja (ors-obrasci/prijava, „Prijave sa sajta“). Svi tekstovi
+# poruka su ovde u HTML-u (skriveni dok ne zatrebaju), pa ih build prevodi na ćirilicu i engleski.
+TIPOVI_POLJA = {"tekst": "text", "eposta": "email", "telefon": "tel", "broj": "number"}
+AUTOMATSKO = {"eposta": "email", "telefon": "tel"}
+
+
+def _opcije(t):
+    return [x.strip() for x in re.split(r"\n|;", t or "") if x.strip()]
+
+
+def obrazac(b):
+    p = re.sub(r"[^a-z0-9-]", "", (b.get("id") or "obrazac").lower()) or "obrazac"
+    vrsta = b.get("vrsta") or "kontakt"
+    mejl = b.get("mejl") or "udruzenje@ors.rs"
+    naslov_mejla = re.sub(r"<[^>]+>", "", b.get("naslov") or "Poruka sa sajta")
+    redovi, greske_kontakt = [], ""
+    for i, f in enumerate(b.get("polja", [])):
+        tip = f.get("tip") or "tekst"
+        fid = "%s-%d" % (p, i + 1)
+        oznaka = f["oznaka"]
+        obavezno = bool(f.get("obavezno"))
+        zvezda = ' <span aria-hidden="true">*</span>' if obavezno else ""
+        pomoc = '<p class="pomoc" id="%s-p">%s</p>' % (fid, f["pomoc"]) if f.get("pomoc") else ""
+        gr_tekst = f.get("greska") or ("Izaberite bar jednu mogućnost." if tip == "vise" else
+                                       "Izaberite događaj." if tip == "dogadjaj" else
+                                       "Adresa e-pošte nije ispravna." if tip == "eposta" and not obavezno else
+                                       "Popunite polje „%s“." % re.sub(r"<[^>]+>", "", oznaka))
+        ima_gresku = obavezno or tip == "eposta"   # neobavezno polje ne može biti pogrešno (osim adrese e-pošte)
+        greska = '<p class="greska" id="%s-g" hidden>%s</p>' % (fid, gr_tekst) if ima_gresku else ""
+        opis = " ".join(x for x in ((fid + "-p") if pomoc else "", (fid + "-g") if ima_gresku else "") if x)
+        if tip in ("eposta", "telefon") and b.get("eposta_ili_telefon"):
+            opis += " %s-kontakt-g" % p
+        zajedno = ' data-polje-ime="%s"%s' % (esc(re.sub(r"<[^>]+>", "", oznaka)), " data-obavezno" if obavezno else "")
+        if tip == "vise":
+            kucice = "".join('<li><input type="checkbox" id="%s-%d" name="%s" value="%s"><label for="%s-%d">%s</label></li>'
+                             % (fid, j, fid, esc(o), fid, j, o) for j, o in enumerate(_opcije(f.get("opcije")), 1))
+            redovi.append('<fieldset class="polje-red polje-grupa" data-polje="vise"%s%s><legend>%s%s</legend>%s<ul class="polje-izbori">%s</ul>%s</fieldset>'
+                          % (zajedno, _atr("aria-describedby", opis.strip()), oznaka, zvezda, pomoc, kucice, greska))
+            continue
+        atr = ' id="%s" name="%s"%s%s' % (fid, fid, _atr("aria-describedby", opis.strip()), " required" if obavezno else "")
+        if f.get("autocomplete") or tip in AUTOMATSKO:
+            atr += ' autocomplete="%s"' % (f.get("autocomplete") or AUTOMATSKO[tip])
+        if tip == "tekst-dugi":
+            polje = '<textarea class="polje"%s rows="4" maxlength="3000"></textarea>' % atr
+        elif tip == "izbor":
+            polje = '<select class="polje"%s><option value="">Izaberite</option>%s</select>' % (
+                atr, "".join('<option>%s</option>' % o for o in _opcije(f.get("opcije"))))
+        elif tip == "dogadjaj":
+            polje = '<select class="polje"%s data-dogadjaj-izbor><option value="">Izaberite događaj</option>{{DOGADJAJI:IZBOR}}</select>' % atr
+        else:
+            dodatno = ' inputmode="tel"' if tip == "telefon" else ' min="1" max="20" inputmode="numeric"' if tip == "broj" else ' maxlength="300"'
+            polje = '<input class="polje" type="%s"%s%s>' % (TIPOVI_POLJA.get(tip, "text"), atr, dodatno)
+        mesta = ('<p class="obrazac-mesta pomoc" data-mesta hidden>Slobodnih mesta: <strong data-mesta-broj>0</strong></p>'
+                 '<p class="greska" data-popunjeno hidden>Mesta za ovaj događaj su popunjena.</p>'
+                 '<p class="pomoc" data-nema-dogadjaja hidden>Trenutno nijedan događaj ne prima prijave preko sajta. Pogledajte <a href="dogadjaji.html">kalendar događaja</a>.</p>') if tip == "dogadjaj" else ""
+        redovi.append('<div class="polje-red" data-polje="%s"%s><label for="%s">%s%s</label>%s%s%s%s</div>'
+                      % (tip, zajedno, fid, oznaka, zvezda, pomoc, polje, mesta, greska))
+    if b.get("eposta_ili_telefon"):
+        greske_kontakt = '<p class="greska" id="%s-kontakt-g" data-kontakt-greska hidden>Upišite e-poštu ili telefon, da bismo mogli da vam se javimo.</p>' % p
+    saglasnost = ""
+    if b.get("saglasnost"):
+        saglasnost = ('<div class="polje-red polje-potvrda" data-polje="saglasnost" data-polje-ime="Saglasnost" data-obavezno><input type="checkbox" id="%s-saglasnost" required aria-describedby="%s-saglasnost-g">'
+                      '<label for="%s-saglasnost">%s <span aria-hidden="true">*</span></label>'
+                      '<p class="greska" id="%s-saglasnost-g" hidden>Za slanje je potrebna vaša saglasnost.</p></div>' % (p, p, p, b["saglasnost"].strip(), p))
+    naslov_html = '<h2 id="%s">%s</h2>' % (p, b["naslov"]) if b.get("naslov") else ""
+    uvod = (b.get("uvod") or "").strip()
+    uspeh = (b.get("uspeh") or "<p><strong>Poslato.</strong> Hvala! Javićemo vam se uskoro.</p>").strip()
+    return ('<div class="obrazac-blok" data-obrazac-blok>%s%s'
+            '<form class="obrazac" id="%s-forma" action="mailto:%s?subject=%s" method="post" enctype="text/plain" novalidate data-obrazac="%s" data-mejl="%s" data-naslov-mejla="%s"%s>'
+            '<div class="greske-sazetak" tabindex="-1" data-greske hidden><h3>Obrazac još nije spreman</h3><p>Ispravite sledeća polja:</p><ul></ul></div>'
+            '%s%s%s<div class="obrazac-zamka" aria-hidden="true"><label for="%s-web">Ne popunjavajte</label><input id="%s-web" name="_web" tabindex="-1" autocomplete="off"></div>'
+            '<div class="turnstile-mesto" data-turnstile-mesto></div>'
+            '<p class="greska" data-zatvoreno hidden>Prijave za ovaj događaj su zatvorene.</p>'
+            '<p><button type="submit" class="dugme dugme-roze">%s</button></p>'
+            '<div class="obrazac-status" role="status" data-mejl-status hidden><p><strong>Poruka je pripremljena.</strong> Ako se program za e-poštu nije otvorio, kopirajte tekst ispod i pošaljite ga na <a href="mailto:%s">%s</a>.</p>'
+            '<textarea class="polje" readonly aria-label="Tekst poruke" data-prijava-tekst rows="8"></textarea>'
+            '<p><button type="button" class="dugme dugme-obrub dugme-mali" data-prijava-kopiraj data-gotovo="Kopirano">Kopiraj tekst</button></p></div>'
+            '</form><div class="obrazac-status obrazac-uspeh" role="status" tabindex="-1" data-uspeh hidden>%s</div></div>'
+            % (naslov_html, uvod, p, mejl, esc(naslov_mejla).replace(" ", "%20"), esc(vrsta), esc(mejl), esc(naslov_mejla),
+               ' aria-labelledby="%s"' % p if naslov_html else "", "".join(redovi), greske_kontakt, saglasnost, p, p,
+               b.get("dugme") or "Pošaljite", mejl, mejl, uspeh))
+
+
 def html_blok(b):
     return (b.get("kod") or "").strip()
 
@@ -334,7 +436,8 @@ BLOKOVI = {"naslov": naslov, "tekst": tekst, "ukratko": ukratko, "napomena": nap
            "koraci": koraci, "kartice": kartice, "kartice_sa_slikom": kartice_sa_slikom, "brojke": brojke,
            "ljudi": ljudi, "fajlovi": fajlovi, "portret": portret, "partneri": partneri, "donatori": donatori,
            "uplata": uplata, "tekstovi_teme": tekstovi_teme, "osobe": osobe, "kontakti": kontakti, "html": html_blok,
-           "prica": prica, "veze": veze, "raspodela": raspodela}
+           "prica": prica, "veze": veze, "raspodela": raspodela,
+           "paketi": paketi, "obrazac": obrazac}
 
 
 def sadrzaj_stranice(b, blokovi):

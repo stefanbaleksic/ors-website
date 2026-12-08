@@ -78,6 +78,8 @@
 @import "components/payment-slip.css";
 @import "components/allocation-list.css";
 @import "components/newsletter-form.css";
+@import "components/form-group.css";
+@import "components/package-card.css";
 @import "components/member-story.css";
 @import "components/cms-preview.css";
 @import "components/campaign.css";

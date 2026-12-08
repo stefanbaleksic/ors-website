@@ -18,7 +18,8 @@
       "naslov": "Tai-Chi (ćigong) za članove ORS-a",
       "mesto": "Institut za reumatologiju, Resavska 69, Beograd",
       "opis": "Prijava kod helpera, uz overenu člansku kartu."
-    }
+    },
+    "prijava": true
   },
   {
     "dani": "MO,WE,FR",
@@ -33,7 +34,8 @@
       "naslov": "Joga za članove ORS-a",
       "mesto": "Institut za reumatologiju, Resavska 69, Beograd",
       "opis": "Petkom je joga od 17 do 18 h. Prijava kod helpera, uz overenu člansku kartu."
-    }
+    },
+    "prijava": true
   },
   {
     "godina": "2027",

@@ -1003,6 +1003,146 @@ var orsPretraga = (function () {
   });
 })();
 
+/* --- Obrasci iz CMS-a (blok „Obrazac“: volonteri, upit kompanije, prijava na događaj).
+   Proveri obavezna polja (spisak grešaka na vrhu, kao Primer), pošalji ih u CMS udruženja (Prijave sa sajta),
+   a ako slanje ne uspe ili CMS nije uključen, pripremi poruku u programu za e-poštu.
+   Prijava na događaj: ?d=oznaka u adresi bira događaj; CMS kaže koliko je mesta zauzeto (samo broj). --- */
+(function () {
+  var forme = document.querySelectorAll('form[data-obrazac]');
+  if (!forme.length) return;
+  var skr = document.querySelector('script[data-obrasci]');
+  var OBRASCI = skr ? skr.getAttribute('data-obrasci') : '';
+  var MEJL_OK = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  function ime(red) { return red.getAttribute('data-polje-ime') || ''; }
+  function vrednost(red) {
+    var tip = red.getAttribute('data-polje');
+    if (tip === 'vise') return Array.prototype.map.call(red.querySelectorAll('input:checked'), function (k) { return k.value; }).join(', ');
+    if (tip === 'saglasnost') return red.querySelector('input').checked ? 'Da' : '';
+    var p = red.querySelector('input, select, textarea');
+    if (tip === 'dogadjaj' && p.selectedIndex > 0) return p.options[p.selectedIndex].text;
+    return p ? p.value.trim() : '';
+  }
+  forme.forEach(function (f) {
+    var ucitano = Date.now(), blok = f.closest('[data-obrazac-blok]');
+    var redovi = f.querySelectorAll('[data-polje]');
+    var izbor = f.querySelector('[data-dogadjaj-izbor]');
+    var zauzeto = {};
+    /* Turnstile tek kad posetilac počne da popunjava (ne usporava učitavanje stranice) */
+    f.addEventListener('focusin', function () { orsTurnstile(f); }, { once: true });
+    function oznaci(red, los) {
+      var p = red.querySelector('input:not([type="checkbox"]), select, textarea') || red;
+      if (los) p.setAttribute('aria-invalid', 'true'); else p.removeAttribute('aria-invalid');
+      var g = red.querySelector('.greska[id]'); if (g) g.hidden = !los;
+    }
+    function stanjeDogadjaja() {
+      if (!izbor) return true;
+      var o = izbor.options[izbor.selectedIndex], mesta = o && +o.getAttribute('data-mesta');
+      var info = f.querySelector('[data-mesta]'), puno = f.querySelector('[data-popunjeno]');
+      info.hidden = true; puno.hidden = true;
+      if (!o || !o.value || !mesta) return true;
+      var slobodno = mesta - (zauzeto[o.value] || 0);
+      if (slobodno <= 0) { puno.hidden = false; return false; }
+      if (o.value in zauzeto) { info.querySelector('[data-mesta-broj]').textContent = String(slobodno); info.hidden = false; }
+      return true;
+    }
+    if (izbor) {
+      var trazeno = (location.search.match(/[?&]d=([a-z0-9-]+)/) || [])[1];
+      if (trazeno) for (var i = 0; i < izbor.options.length; i++) if (izbor.options[i].value === trazeno) izbor.selectedIndex = i;
+      izbor.addEventListener('change', stanjeDogadjaja);
+      var sa = Array.prototype.filter.call(izbor.options, function (o) { return o.getAttribute('data-mesta'); }).map(function (o) { return o.value; });
+      if (OBRASCI && sa.length && window.fetch) {
+        fetch(OBRASCI.replace(/\/prijava$/, '/zauzeto') + '?d=' + encodeURIComponent(sa.join(','))).then(function (o) { return o.ok ? o.json() : {}; })
+          .then(function (o) { zauzeto = o.zauzeto || {}; stanjeDogadjaja(); }).catch(function () {});
+      }
+      if (izbor.options.length < 2) { /* nijedan događaj trenutno ne prima prijave */
+        var nema = f.querySelector('[data-nema-dogadjaja]');
+        if (nema) nema.hidden = false;
+        f.querySelector('button[type="submit"]').disabled = true;
+      }
+    }
+    /* dugme „Pitajte za ovaj paket“: izabere paket u obrascu */
+    document.querySelectorAll('[data-izaberi]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        var s = f.querySelector('select:not([data-dogadjaj-izbor])'), n = +a.getAttribute('data-izaberi');
+        if (s && n > 0 && n < s.options.length) s.selectedIndex = n;
+      });
+    });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var greske = [];
+      redovi.forEach(function (red) {
+        var tip = red.getAttribute('data-polje'), v = vrednost(red);
+        var los = red.hasAttribute('data-obavezno') && !v;
+        if (!los && tip === 'eposta' && v && !MEJL_OK.test(v)) los = true;
+        oznaci(red, los); if (los) greske.push(red);
+      });
+      var kg = f.querySelector('[data-kontakt-greska]');
+      if (kg) {
+        var kontakt = Array.prototype.some.call(redovi, function (r) { var t = r.getAttribute('data-polje'); return (t === 'eposta' || t === 'telefon') && vrednost(r); });
+        kg.hidden = kontakt;
+        if (!kontakt) f.querySelectorAll('[data-polje="eposta"] input, [data-polje="telefon"] input').forEach(function (p) { p.setAttribute('aria-invalid', 'true'); });
+      }
+      var dogOk = stanjeDogadjaja();
+      var saz = f.querySelector('[data-greske]'), ul = saz.querySelector('ul');
+      if (greske.length || (kg && !kg.hidden) || !dogOk) {
+        ul.innerHTML = '';
+        f.querySelectorAll('.greska:not([hidden])').forEach(function (g) {
+          var red = g.closest('[data-polje]'), polje = red ? red.querySelector('input, select, textarea') : f.querySelector('[data-polje="eposta"] input, [data-polje="telefon"] input');
+          var li = document.createElement('li'), a = document.createElement('a');
+          a.href = '#' + (polje && polje.id ? polje.id : f.id); a.textContent = g.textContent;
+          a.addEventListener('click', function (ev) { ev.preventDefault(); if (polje) polje.focus(); });
+          li.appendChild(a); ul.appendChild(li);
+        });
+        saz.hidden = false; saz.focus(); return;
+      }
+      saz.hidden = true;
+      var tekst = [];
+      redovi.forEach(function (red) { var v = vrednost(red); if (v && red.getAttribute('data-polje') !== 'saglasnost') tekst.push(ime(red) + ': ' + v); });
+      tekst = tekst.join('\n');
+      var st = f.querySelector('[data-mejl-status]');
+      function mejlom() {
+        st.querySelector('[data-prijava-tekst]').value = tekst; st.hidden = false;
+        location.href = 'mailto:' + f.getAttribute('data-mejl') + '?subject=' + encodeURIComponent(f.getAttribute('data-naslov-mejla')) + '&body=' + encodeURIComponent(tekst);
+      }
+      if (!OBRASCI || !window.fetch) { mejlom(); return; }
+      var telo = new URLSearchParams();
+      telo.append('_vrsta', f.getAttribute('data-obrazac')); telo.append('_pocetak', String(ucitano));
+      telo.append('_web', (f.querySelector('[name="_web"]') || {}).value || ''); telo.append('_stranica', location.pathname);
+      redovi.forEach(function (red) { var v = vrednost(red); if (v) telo.append(ime(red) || 'Polje', v); });
+      if (izbor && izbor.value) {
+        var o = izbor.options[izbor.selectedIndex];
+        telo.append('_dogadjaj', o.value); telo.append('_naziv', o.text);
+        if (o.getAttribute('data-mesta')) telo.append('_mesta', o.getAttribute('data-mesta'));
+        if (o.getAttribute('data-rok')) telo.append('_rok', o.getAttribute('data-rok'));
+        var br = f.querySelector('[data-polje="broj"] input'); telo.append('_osoba', String(Math.min(20, Math.max(1, parseInt(br && br.value, 10) || 1))));
+      }
+      var z = orsTurnstileZeton(f); if (z) telo.append('_turnstile', z);
+      var b = f.querySelector('button[type="submit"]'); b.disabled = true;
+      fetch(OBRASCI, { method: 'POST', body: telo }).then(function (o) {
+        return o.json().catch(function () { return { ok: false }; });
+      }).then(function (o) {
+        if (o.greska === 'popunjeno' || o.greska === 'zatvoreno') {
+          b.disabled = false; orsTurnstileIznova(f);
+          if (o.greska === 'popunjeno' && izbor) { zauzeto[izbor.value] = +(izbor.options[izbor.selectedIndex].getAttribute('data-mesta') || 0); stanjeDogadjaja(); }
+          var p = f.querySelector(o.greska === 'popunjeno' ? '[data-popunjeno]' : '[data-zatvoreno]'); p.hidden = false; p.setAttribute('tabindex', '-1'); p.focus();
+          return;
+        }
+        if (!o.ok) throw new Error();
+        var gotovo = blok ? blok.querySelector('[data-uspeh]') : null;
+        f.hidden = true;
+        if (gotovo) { gotovo.hidden = false; gotovo.focus(); }
+      }).catch(function () { b.disabled = false; orsTurnstileIznova(f); mejlom(); });
+    });
+    var k = f.querySelector('[data-prijava-kopiraj]');
+    if (k) k.addEventListener('click', function () {
+      var t = f.querySelector('[data-prijava-tekst]'); t.select();
+      var gotovo = function () { var s = k.textContent; k.textContent = k.getAttribute('data-gotovo'); setTimeout(function () { k.textContent = s; }, 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(t.value).then(gotovo, function () { document.execCommand('copy'); gotovo(); });
+      else { document.execCommand('copy'); gotovo(); }
+    });
+  });
+})();
+
 /* dugme za štampu (lista za pregled, listići) */
 document.querySelectorAll('[data-stampaj]').forEach(function (b) {
   b.addEventListener('click', function () { window.print(); });

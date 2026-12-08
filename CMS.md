@@ -196,6 +196,12 @@ Actions; ključ se pravi kako piše na vrhu `alati/prevedi.py`). Prevodi se odma
 - **CSP izveštaji**: pregledači javljaju blokiran sadržaj na `CSP_IZVESTAJI_URL` (CMS, `/api/ors-csp`); vide se na istoj stranici u CMS-u.
   Nova spoljna usluga (skripta, slika, okvir) mora da se doda u `csp()` u build.py, inače je pregledač blokira.
 
+## Obrasci i prijave na događaje (7. 12. 2026)
+
+- Blok **Obrazac** (na bilo kojoj stranici): polja se biraju u CMS-u (kratak/duži tekst, e-pošta, telefon, broj, izbor, kućice, izbor događaja). Prijave stižu u ORS CMS › Prijave sa sajta i mejlom udruženju; bez veze sa CMS-om obrazac priprema mejl. Koristi se na stranicama `volontiranje`, `za-partnere` i `prijava-na-dogadjaj`.
+- Blok **Paketi saradnje**: dugme „Pitajte za ovaj paket“ bira isti po redu paket u prvom padajućem spisku obrasca.
+- **Događaji i dežurstva**: „Prima prijave preko sajta“, broj mesta i rok. Dugme „Prijavite se“ se pojavi ispod događaja; CMS odbija prijave posle roka ili kad se mesta popune i šalje potvrdu mejlom.
+
 ## Priče članova
 
 Stranica `price-clanova.html` (meni Podrška) prikazuje priče članova, a dok ih nema, prazno stanje sa pozivom da član
