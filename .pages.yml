@@ -1166,6 +1166,11 @@ content:
           - name: slika_opis
             label: 'Opis glavne fotografije za slepe i slabovide (šta se vidi, npr. „Članovi ORS-a na štandu u Knez Mihailovoj“)'
             type: string
+          - name: video_slika
+            label: 'Sličica za video (ako tekst ima YouTube link; 16:9, npr. 1600×900; prazno = obična pozadina)'
+            type: image
+            required: false
+            options: { media: slike }
           - name: izvod
             label: Kratak opis za kartice i pretragu (ako je prazno, uzima se početak teksta)
             type: text
