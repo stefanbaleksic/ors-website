@@ -3492,7 +3492,7 @@ def yt_plejeri(h, slika_videa=""):
     def poster(i):
         if i or not slika_videa:
             return ""
-        return '<img class="yt-slika" src="%s" alt="" width="1600" height="900" decoding="async">' % slika(slika_videa)
+        return '<img class="yt-slika" src="%s" alt="" width="1920" height="1080" decoding="async">' % slika(slika_videa)
     return '<div class="yt-plejeri%s">%s</div>' % (" vise" if len(ids) > 1 else "", "".join(
         '<div class="yt-plejer"><a class="yt-fasada%s" data-yt="%s" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener">%s'
         '<span class="yt-dugme" aria-hidden="true"></span><span class="yt-tekst">Pustite video</span>'
