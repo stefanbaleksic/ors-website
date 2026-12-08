@@ -390,6 +390,22 @@ function orsTurnstileIznova(forma) {
   /* --- Saglasnost za kolačiće (opt-in). Google Analytics se učitava tek kad posetilac uključi analitiku.
      Consent Mode v2: podrazumevano je sve „denied“. Izbor se čuva 12 meseci pod ključem ors-saglasnost. --- */
   var traka = document.getElementById('kolacici');
+  // Cloudflare Web Analytics (bez kolačića): učitava se tek posle učitavanja stranice, kad je pregledač slobodan,
+  // da ne usporava prikaz (Lighthouse LCP). Token dolazi iz build.py (CF_ANALITIKA_TOKEN) kao data-cf-analitika.
+  (function () {
+    var s = document.querySelector('script[data-cf-analitika]');
+    if (!s) return;
+    var ucitaj = function () {
+      var b = document.createElement('script');
+      b.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+      b.defer = true;
+      b.setAttribute('data-cf-beacon', JSON.stringify({ token: s.getAttribute('data-cf-analitika') }));
+      document.body.appendChild(b);
+    };
+    var kasnije = function () { ('requestIdleCallback' in window) ? requestIdleCallback(ucitaj, { timeout: 4000 }) : setTimeout(ucitaj, 2000); };
+    if (document.readyState === 'complete') kasnije(); else window.addEventListener('load', kasnije, { once: true });
+  })();
+
   var skripta = document.querySelector('script[data-ga]');
   var GA = skripta ? skripta.getAttribute('data-ga') : '';
   window.dataLayer = window.dataLayer || [];

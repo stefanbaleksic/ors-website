@@ -908,8 +908,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
   </div>
 </div></footer>
 {PRIJAVA_PROBLEMA}{KOL_TRAKA if (GA_ID or PRIKAZI_KOLACICE) else ''}<a class="poziv-helper" data-ors-poziv href="tel:+381603344692" aria-label="Pozovite helpera: 060 33 44 692">{OCTICONS["telefon24"]}</a>
-<script src="{root}static/js/site.js?v={VERZIJA['js']}" defer{(' data-ga="%s"' % GA_ID) if GA_ID else ''}{(' data-obrasci="%s"' % OBRASCI_URL) if OBRASCI_URL else ''}{(' data-turnstile="%s"' % TURNSTILE_SITEKEY) if TURNSTILE_SITEKEY else ''}></script>
-{('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "%s"}\' data-notr></script>' % CF_ANALITIKA_TOKEN) if CF_ANALITIKA_TOKEN else ''}
+<script src="{root}static/js/site.js?v={VERZIJA['js']}" defer{(' data-ga="%s"' % GA_ID) if GA_ID else ''}{(' data-obrasci="%s"' % OBRASCI_URL) if OBRASCI_URL else ''}{(' data-turnstile="%s"' % TURNSTILE_SITEKEY) if TURNSTILE_SITEKEY else ''}{(' data-cf-analitika="%s"' % CF_ANALITIKA_TOKEN) if CF_ANALITIKA_TOKEN else ''}></script>
 </body>
 </html>
 """
