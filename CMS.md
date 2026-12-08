@@ -184,7 +184,7 @@ Actions; ključ se pravi kako piše na vrhu `alati/prevedi.py`). Prevodi se odma
 ## Obaveštenje o objavi i nedeljna provera linkova
 
 - **Mejl posle objave**: u GitHub-u › Settings › Secrets and variables › Actions dodajte tajnu `RESEND_API_KEY` (isti Resend ključ kao u CMS-u) i promenljivu `OBAVESTI_ADRESE` (adrese odvojene zarezom). Dok jedno od toga nedostaje, mejl se ne šalje, a objava ide normalno. Pošiljalac je `OBAVESTI_OD` (podrazumevano `ORS CMS <cms@mail.stefanbaleksic.com>`).
-- **Nedeljna provera**: `nedeljna-provera.yml` ponedeljkom proverava spoljne linkove i otvara Issue „Spoljni linkovi sa sajta koji ne rade“ sa spiskom. Pokreće se i ručno (Actions › Nedeljna provera linkova › Run workflow).
+- **Nedeljna provera**: `nedeljna-provera.yml` ponedeljkom proverava spoljne linkove (`alati/spoljni-linkovi.py`) i da li se svaka stranica otvara na živom sajtu (`alati/zivi-sajt.py`; adresa u promenljivoj `ZIVI_SAJT`, inače probna adresa). Kad nešto ne radi, otvara Issue sa oznakom `linkovi`, a kad je opet sve u redu, sam ga zatvara. Sajtovi koji ne odgovaraju GitHub-u (istek vremena, prekid veze) se samo navode, ne računaju se kao greška. Pokreće se i ručno (Actions › Nedeljna provera linkova › Run workflow).
 
 ## Zaštita obrazaca (Turnstile), ocene stranica i bezbednosni izveštaji
 
