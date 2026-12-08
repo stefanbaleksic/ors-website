@@ -349,6 +349,12 @@ def paketi(b):
 # poruka su ovde u HTML-u (skriveni dok ne zatrebaju), pa ih build prevodi na ćirilicu i engleski.
 TIPOVI_POLJA = {"tekst": "text", "eposta": "email", "telefon": "tel", "broj": "number"}
 AUTOMATSKO = {"eposta": "email", "telefon": "tel"}
+# WebMCP (vidi build.py): obrazac je za AI agenta u pregledaču alat sa imenom i opisom; bez toolautosubmit, osoba šalje sama
+WEBMCP_OBRASCI = {
+    "dogadjaj": ("register_for_event", "Register for an ORS event (lecture, exercise, meeting). The person must review and submit."),
+    "volonter": ("apply_as_volunteer", "Apply to volunteer with ORS. The person must review and submit."),
+    "partner": ("partner_inquiry", "Send a partnership or sponsorship inquiry to ORS on behalf of a company. The person must review and submit."),
+}
 
 
 def _opcije(t):
@@ -381,8 +387,9 @@ def obrazac(b):
         if tip == "vise":
             kucice = "".join('<li><input type="checkbox" id="%s-%d" name="%s" value="%s"><label for="%s-%d">%s</label></li>'
                              % (fid, j, fid, esc(o), fid, j, o) for j, o in enumerate(_opcije(f.get("opcije")), 1))
-            redovi.append('<fieldset class="polje-red polje-grupa" data-polje="vise"%s%s><legend>%s%s</legend>%s<ul class="polje-izbori">%s</ul>%s</fieldset>'
-                          % (zajedno, _atr("aria-describedby", opis.strip()), oznaka, zvezda, pomoc, kucice, greska))
+            # toolparamdescription na fieldset-u: WebMCP opis cele grupe kućica (Chrome ga čita odatle, ne sa legend)
+            redovi.append('<fieldset class="polje-red polje-grupa" data-polje="vise" toolparamdescription="%s"%s%s><legend>%s%s</legend>%s<ul class="polje-izbori">%s</ul>%s</fieldset>'
+                          % (esc(re.sub(r"<[^>]+>", "", oznaka)), zajedno, _atr("aria-describedby", opis.strip()), oznaka, zvezda, pomoc, kucice, greska))
             continue
         atr = ' id="%s" name="%s"%s%s' % (fid, fid, _atr("aria-describedby", opis.strip()), " required" if obavezno else "")
         if f.get("autocomplete") or tip in AUTOMATSKO:
@@ -406,16 +413,18 @@ def obrazac(b):
         greske_kontakt = '<p class="greska" id="%s-kontakt-g" data-kontakt-greska hidden>Upišite e-poštu ili telefon, da bismo mogli da vam se javimo.</p>' % p
     saglasnost = ""
     if b.get("saglasnost"):
-        saglasnost = ('<div class="polje-red polje-potvrda" data-polje="saglasnost" data-polje-ime="Saglasnost" data-obavezno><input type="checkbox" id="%s-saglasnost" required aria-describedby="%s-saglasnost-g">'
+        saglasnost = ('<div class="polje-red polje-potvrda" data-polje="saglasnost" data-polje-ime="Saglasnost" data-obavezno><input type="checkbox" id="%s-saglasnost" name="saglasnost" value="da" required aria-describedby="%s-saglasnost-g">'
                       '<label for="%s-saglasnost">%s <span aria-hidden="true">*</span></label>'
                       '<p class="greska" id="%s-saglasnost-g" hidden>Za slanje je potrebna vaša saglasnost.</p></div>' % (p, p, p, b["saglasnost"].strip(), p))
     naslov_html = '<h2 id="%s">%s</h2>' % (p, b["naslov"]) if b.get("naslov") else ""
+    alat_ime, alat_opis = WEBMCP_OBRASCI.get(vrsta, ("contact_ors", "Send a message to ORS through the form \u201e%s\u201c. The person must review and submit." % naslov_mejla))
+    alat = ' toolname="%s" tooldescription="%s"' % (alat_ime, esc(alat_opis))
     uvod = (b.get("uvod") or "").strip()
     uspeh = (b.get("uspeh") or "<p><strong>Poslato.</strong> Hvala! Javićemo vam se uskoro.</p>").strip()
     return ('<div class="obrazac-blok" data-obrazac-blok>%s%s'
             '<form class="obrazac" id="%s-forma" action="mailto:%s?subject=%s" method="post" enctype="text/plain" novalidate data-obrazac="%s" data-mejl="%s" data-naslov-mejla="%s"%s>'
             '<div class="greske-sazetak" tabindex="-1" data-greske hidden><h3>Obrazac još nije spreman</h3><p>Ispravite sledeća polja:</p><ul></ul></div>'
-            '%s%s%s<div class="obrazac-zamka" aria-hidden="true"><label for="%s-web">Ne popunjavajte</label><input id="%s-web" name="_web" tabindex="-1" autocomplete="off"></div>'
+            '%s%s%s<div class="obrazac-zamka" aria-hidden="true"><label for="%s-web">Ne popunjavajte</label><input id="%s-web" name="_web" tabindex="-1" autocomplete="off" toolparamdescription="Spam trap. Always leave empty."></div>'
             '<div class="turnstile-mesto" data-turnstile-mesto></div>'
             '<p class="greska" data-zatvoreno hidden>Prijave za ovaj događaj su zatvorene.</p>'
             '<p><button type="submit" class="dugme dugme-roze">%s</button></p>'
@@ -424,7 +433,7 @@ def obrazac(b):
             '<p><button type="button" class="dugme dugme-obrub dugme-mali" data-prijava-kopiraj data-gotovo="Kopirano">Kopiraj tekst</button></p></div>'
             '</form><div class="obrazac-status obrazac-uspeh" role="status" tabindex="-1" data-uspeh hidden>%s</div></div>'
             % (naslov_html, uvod, p, mejl, esc(naslov_mejla).replace(" ", "%20"), esc(vrsta), esc(mejl), esc(naslov_mejla),
-               ' aria-labelledby="%s"' % p if naslov_html else "", "".join(redovi), greske_kontakt, saglasnost, p, p,
+               (' aria-labelledby="%s"' % p if naslov_html else "") + alat, "".join(redovi), greske_kontakt, saglasnost, p, p,
                b.get("dugme") or "Pošaljite", mejl, mejl, uspeh))
 
 

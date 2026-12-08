@@ -78,7 +78,7 @@ SLOVA.update({k.upper(): v.upper() for k, v in SLOVA.items()})
 # Reči koje ostaju latinicom (strani nazivi i skraćenice)
 ZADRZI = set("""TNF Apple Outlook WorldArthritisDay Arthritis Rheumatism International NAPSer IL JAK ALIMS EULAR PARE AGORA ENFA EPIS Time2Research Google Analytics GA4 Sandoz MSD WCAG AA DXA MTX T2T
 Tai Chi Europe Colnatur Aqualab Sani optik doo Beo Lab Konzilijum PDF PPT DOC PPTX JPG Making access happen
-Facebook Instagram YouTube Threads Stine Enbrel Humira Remicade Simponi Cimzia RoActemra Orencia MabThera Cosentyx Taltz Stelara Benlysta Xeljanz Olumiant Rinvoq Arava Plaquenil Salazopyrin EN Methotrexat Ebewe Metoject Benepali Erelzi Nepexto Amgevita Hyrimoz Imraldi Hulio Idacio Yuflyma Inflectra Remsima Flixabi Zessly Truxima Rixathon Wezenla Pyzchiva Uzpruvo PEG CD20 BLyS BAFF HOBP COPD PML MMR CRP IL-6 IL-17A Stine's PNG Voyager Nunito Lab AbbVie Hemofarm Medicalinea Pharm AstraZeneca EL Pharma Amicus Janssen Novartis""".split())
+Facebook Instagram YouTube Threads Unsplash Stine Enbrel Humira Remicade Simponi Cimzia RoActemra Orencia MabThera Cosentyx Taltz Stelara Benlysta Xeljanz Olumiant Rinvoq Arava Plaquenil Salazopyrin EN Methotrexat Ebewe Metoject Benepali Erelzi Nepexto Amgevita Hyrimoz Imraldi Hulio Idacio Yuflyma Inflectra Remsima Flixabi Zessly Truxima Rixathon Wezenla Pyzchiva Uzpruvo PEG CD20 BLyS BAFF HOBP COPD PML MMR CRP IL-6 IL-17A Stine's PNG Voyager Nunito Lab AbbVie Hemofarm Medicalinea Pharm AstraZeneca EL Pharma Amicus Janssen Novartis""".split())
 # Izuzeci gde lj/nj/dž ne čine jedno slovo
 IZUZECI = {"nadživ": "наджив", "Nadživ": "Наджив", "injekc": "инјекц", "Injekc": "Инјекц", "konjunkt": "конјункт",
            "podjednak": "подједнак", "Podjednak": "Подједнак", "odžal": "оджал", "nadžnj": "наджњ"}
@@ -222,6 +222,17 @@ def prevedi_html(s):
     return "".join(p.out)
 
 # ---------------------------------------------------------------- delovi izgleda
+# WebMCP (Chrome, probna faza): obrasci dobijaju toolname/tooldescription, pa ih AI agent u pregledaču vidi kao alate
+# („pretraži sajt“, „prijavi se na bilten“…). Pregledač koji to ne zna atribute zanemaruje. Opisi su na engleskom jer
+# ih čita model, ne čovek. Obrasci sa ličnim podacima nemaju toolautosubmit: osoba sama pregleda i klikne Pošaljite.
+# WEBMCP_OT: token za Chrome origin trial (developer.chrome.com/origintrials, „WebMCP“), važi za jedan domen (ors.rs);
+# prazno = nema <meta>, atributi i dalje stoje i rade čim Chrome uključi WebMCP za sve.
+WEBMCP_OT = ""
+WEBMCP_PRETRAGA = (' toolname="search_site" tooldescription="Search the ORS website (Serbian patient association for rheumatic '
+                   'diseases): diseases, medicines, guides, helpers, events and news. Opens the results page." toolautosubmit')
+WEBMCP_BILTEN = (' toolname="subscribe_newsletter" tooldescription="Subscribe an e-mail address to the monthly ORS newsletter. '
+                 'A confirmation e-mail is sent first; the person must review and submit."')
+
 ZNAK = """<svg viewBox="0 0 128 78" aria-hidden="true" focusable="false"><circle cx="86" cy="32" r="28" fill="#B8188A"/><circle cx="34" cy="32" r="33" style="fill:var(--bg-color-default)"/><circle cx="34" cy="32" r="29" fill="#3AB89A"/><path d="M8 60 L13 74 Q60 56 126 58" fill="none" stroke="#B8188A" stroke-width="3" stroke-linecap="round"/></svg>"""
 
 MENI = [("bolesti", "Bolesti", "bolesti.html", [
@@ -861,7 +872,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{('<base href="/' + PREFIKS[pismo] + '">' + chr(10) + '<meta name="robots" content="noindex">' + chr(10)) if ime_fajla == "404.html" or meta.get("greska") else ""}{('<meta name="robots" content="noindex">' + chr(10)) if (meta.get("noindex") or not INDEKSIRANJE or ime_fajla in BEZ_INDEKSA) and not (ime_fajla == "404.html" or meta.get("greska")) else ""}<title>{pun_naslov}</title>
+{('<meta http-equiv="origin-trial" content="' + WEBMCP_OT + '">' + chr(10)) if WEBMCP_OT else ""}{('<base href="/' + PREFIKS[pismo] + '">' + chr(10) + '<meta name="robots" content="noindex">' + chr(10)) if ime_fajla == "404.html" or meta.get("greska") else ""}{('<meta name="robots" content="noindex">' + chr(10)) if (meta.get("noindex") or not INDEKSIRANJE or ime_fajla in BEZ_INDEKSA) and not (ime_fajla == "404.html" or meta.get("greska")) else ""}<title>{pun_naslov}</title>
 <meta name="description" content="{html.escape(opis)}">
 <meta property="og:title" content="{naslov if ime_fajla != "index.html" else html.escape(pun_naslov)}">
 <meta property="og:description" content="{html.escape(opis)}">
@@ -913,9 +924,9 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 </div>
 </header>
 <dialog class="pretraga-prozor" id="zaglavlje-pretraga" aria-labelledby="pp-naslov">
-  <form role="search" action="pretraga.html">
+  <form role="search" action="pretraga.html"{WEBMCP_PRETRAGA}>
     <h2 id="pp-naslov" class="vidljivo-samo-citacu">Pretraga sajta</h2>
-    <div class="pp-polje">{OCTICONS["lupa"]}<label for="zaglavlje-trazi" class="vidljivo-samo-citacu">Pretražite sajt</label><input id="zaglavlje-trazi" name="q" type="search" autocomplete="off" spellcheck="false" data-indeks="pretraga.json" placeholder="Pretražite sajt, npr. lupus, metotreksat, helper" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="zaglavlje-rezultati" aria-describedby="zaglavlje-pomoc"><button type="button" class="pp-zatvori" data-zatvori aria-label="Zatvori pretragu"><span aria-hidden="true">Esc</span></button></div>
+    <div class="pp-polje">{OCTICONS["lupa"]}<label for="zaglavlje-trazi" class="vidljivo-samo-citacu">Pretražite sajt</label><input id="zaglavlje-trazi" name="q" type="search" toolparamdescription="Search terms in Serbian (Latin or Cyrillic) or English, e.g. lupus, metotreksat, helper" autocomplete="off" spellcheck="false" data-indeks="pretraga.json" placeholder="Pretražite sajt, npr. lupus, metotreksat, helper" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="zaglavlje-rezultati" aria-describedby="zaglavlje-pomoc"><button type="button" class="pp-zatvori" data-zatvori aria-label="Zatvori pretragu"><span aria-hidden="true">Esc</span></button></div>
     <p id="zaglavlje-status" class="vidljivo-samo-citacu" aria-live="polite"></p>
     <ul id="zaglavlje-rezultati" class="pp-rezultati" role="listbox" aria-label="Predlozi" hidden></ul>
     <div class="pp-dno"><p id="zaglavlje-pomoc" class="pp-pomoc">Radi i na ćirilici i na latinici. <span class="pp-tasteri"><kbd>↑</kbd><kbd>↓</kbd> kretanje, <kbd data-notr>Enter</kbd> otvara, <kbd data-notr>Esc</kbd> zatvara</span></p><a id="zaglavlje-svi" data-osnova="pretraga.html" href="pretraga.html" hidden>Svi rezultati</a></div>
@@ -1289,6 +1300,65 @@ def poslednja_izmena(ime, meta, izmene):
     return max(datumi) if datumi else None
 
 
+LLMS_GRUPE = [
+    # (naslov lat, naslov en, stranice; „*“ = sve stranice sa tim početkom, po abecedi)
+    ("Osnovno", "Start here", ["index.html", "nova-dijagnoza.html", "cesta-pitanja.html", "kontakt.html", "o-nama.html", "lako-za-citanje.html"]),
+    ("Reumatske bolesti", "Rheumatic diseases", ["bolesti.html", "bolest-*", "dijagnoza-*", "recnik.html"]),
+    ("Lekovi i terapije", "Medicines and treatment", ["lekovi.html", "lek-*"]),
+    ("Vodiči (brošure kao tekst)", "Guides (brochures as web pages)", ["tema-brosure.html", "vodic-*"]),
+    ("Podrška i članstvo", "Support and membership", ["podrska.html", "podrska-*", "clanstvo.html", "clanstvo-*", "dogadjaji.html", "price-clanova.html", "volontiranje.html"]),
+    ("Podržite udruženje", "Support the association", ["donacije.html", "za-partnere.html"]),
+    ("Vesti", "News", ["vesti.html", "arhiva.html", "projekti.html"]),
+    ("Optional", "Optional", ["o-nama-*", "za-medije.html", "galerija.html", "privatnost.html", "pristupacnost.html"]),
+]
+
+
+def napravi_llms_txt():
+    """llms.txt (llmstxt.org): kratak spisak najvažnijih stranica za AI asistente i agente, u Markdown-u.
+    /llms.txt je na latinici i vodi na /lat/ stranice, /en/llms.txt na engleskom. Naslovi i opisi se uzimaju iz
+    gotovih stranica (<title>, meta description), pa prate CMS. Odeljak „Optional“ agent sme da preskoči."""
+    def podaci(put):
+        try:
+            with open(put, encoding="utf-8") as f:
+                h = f.read(20000)
+        except OSError:
+            return None
+        if 'name="robots" content="noindex"' in h and INDEKSIRANJE:
+            return None
+        t = re.search(r"<title>(.*?)</title>", h, re.S)
+        o = re.search(r'<meta name="description" content="([^"]*)"', h)
+        naslov = html.unescape(t.group(1)).replace(" | ORS", "").strip() if t else ""
+        return naslov, html.unescape(o.group(1)).strip() if o else ""
+    tekst = {
+        "lat": ("# ORS – Udruženje obolelih od reumatskih bolesti Srbije",
+                "> Udruženje pacijenata sa reumatskim bolestima iz Srbije, osnovano 2007. Sajt objašnjava bolesti i lekove razumljivim jezikom, "
+                "povezuje ljude sa helperima (pacijentima koji pomažu drugim pacijentima) i najavljuje predavanja i vežbe.",
+                "Sadržaj je informativan i ne zamenjuje savet lekara. Helperi: telefon +381 60 33 44 692, e-pošta udruzenje@ors.rs. "
+                "Sajt postoji i na ćirilici (%s/) i na engleskom (%s/en/, spisak: %s/en/llms.txt). Nove vesti: %s/lat/rss.xml" % (SAJT_URL, SAJT_URL, SAJT_URL, SAJT_URL)),
+        "en": ("# ORS – Association of People with Rheumatic Diseases of Serbia",
+               "> A patient association for people with rheumatic diseases in Serbia, founded in 2007. The site explains diseases and medicines "
+               "in plain language, connects people with helpers (patients who support other patients) and lists lectures and exercise classes.",
+               "The content is for information and does not replace medical advice. Helpers: phone +381 60 33 44 692, e-mail udruzenje@ors.rs. "
+               "Most news articles are in Serbian only (%s/lat/). News feed: %s/en/rss.xml" % (SAJT_URL, SAJT_URL)),
+    }
+    for pismo, (naslov, sazetak, uvod) in tekst.items():
+        osnova = os.path.join(DIST, PREFIKS[pismo])
+        sve = sorted(f for f in os.listdir(osnova) if f.endswith(".html"))
+        redovi = [naslov, "", sazetak, "", uvod]
+        for g_lat, g_en, stranice in LLMS_GRUPE:
+            stavke = []
+            for st in stranice:
+                for ime in ([f for f in sve if f.startswith(st[:-1])] if st.endswith("*") else [st]):
+                    d = podaci(os.path.join(osnova, ime))
+                    if d and d[0]:
+                        url = "%s/%s%s" % (SAJT_URL, PREFIKS[pismo], "" if ime == "index.html" else ime)
+                        stavke.append("- [%s](%s)%s" % (d[0], url, ": " + d[1] if d[1] else ""))
+            if stavke:
+                redovi += ["", "## " + (g_en if pismo == "en" else g_lat), ""] + stavke
+        with open(os.path.join(osnova if pismo == "en" else DIST, "llms.txt"), "w", encoding="utf-8") as f:
+            f.write("\n".join(redovi) + "\n")
+
+
 def napravi_og_slike():
     try:
         from PIL import Image, ImageOps
@@ -1537,8 +1607,11 @@ def _istaknuto_slajd(d, i, ukupno):
         m, w, h = "{{ROOT}}static/img/galerija/%s.webp" % d["slug"], 960, 640
     alt = html.escape(SLIKE_ALT.get(_cms_put(put), _bez_html(d["naslov"])), quote=True)
     opis = '<p class="slajd-opis">%s</p>' % d["opis"] if d.get("opis") else ""
-    vest = '<a class="dugme dugme-roze dugme-mali" href="{{VEST:%d}}">Pročitajte vest</a>' % d["vest"] if d.get("vest") else ""
-    foto = "" if d.get("bez_galerije") else '<a class="dugme dugme-obrub dugme-mali" href="galerija-%s.html">Fotografije</a>' % d["slug"]
+    # Skriveni nastavak sa naslovom: inače bi na početnoj bilo više istih linkova („Pročitajte vest“, „Fotografije“),
+    # pa čitač ekrana i AI agenti ne bi znali koji link vodi kuda. Naslov je poseban tekst, pa ima isti prevod kao h3.
+    uz = '<span class="vidljivo-samo-citacu">–</span><span class="vidljivo-samo-citacu">%s</span>' % d["naslov"]
+    vest = ('<a class="dugme dugme-roze dugme-mali" href="{{VEST:%d}}">Pročitajte vest%s</a>' % (d["vest"], uz)) if d.get("vest") else ""
+    foto = "" if d.get("bez_galerije") else '<a class="dugme dugme-obrub dugme-mali" href="galerija-%s.html">Fotografije%s</a>' % (d["slug"], uz)
     o = _slajd_pomak(i, 0, ukupno)
     return ('<div class="slajd%s" id="slajd-%d" role="group" aria-labelledby="slajd-%d-naslov" style="--o:%d;--a:%d"%s>'
             '<figure class="slajd-slika"><img src="%s" alt="%s" width="%d" height="%d" %s></figure>'
@@ -3547,7 +3620,7 @@ def cipovi_tema(arhiva, aktivna=None):
 YT_RE = re.compile(r'(?:youtube\.com/(?:watch\?(?:[^"\s<]*&(?:amp;)?)?v=|embed/|shorts/|live/)|youtu\.be/)([\w-]{11})')
 
 
-def yt_plejeri(h, slika_videa=""):
+def yt_plejeri(h, slika_videa="", naslov=""):
     """YouTube plejeri za sve video linkove u tekstu (bez duplikata).
     Plejer se učitava tek na klik (bez kolačića i zahteva ka Google-u pre toga); bez JS-a link vodi na YouTube.
     slika_videa: naša sličica (static/...) za prvi video; bez nje fasada je gradijent. Sličica je lokalna, pa ni ona ne zove Google."""
@@ -3557,14 +3630,16 @@ def yt_plejeri(h, slika_videa=""):
             ids.append(v)
     if not ids:
         return ""
+    # naslov teksta samo za čitač ekrana i AI agente, da link nije samo „Pustite video“
+    uz = ('<span class="vidljivo-samo-citacu">–</span><span class="vidljivo-samo-citacu">%s</span>' % naslov) if naslov else ""
     def poster(i):
         if i or not slika_videa:
             return ""
         return '<img class="yt-slika" src="%s" alt="" width="1920" height="1080" decoding="async">' % slika(slika_videa)
     return '<div class="yt-plejeri%s">%s</div>' % (" vise" if len(ids) > 1 else "", "".join(
         '<div class="yt-plejer"><a class="yt-fasada%s" data-yt="%s" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener">%s'
-        '<span class="yt-dugme" aria-hidden="true"></span><span class="yt-tekst">Pustite video</span>'
-        '<span class="yt-izvor" aria-hidden="true" data-notr>YouTube</span></a></div>' % (" sa-slikom" if poster(i) else "", v, v, poster(i))
+        '<span class="yt-dugme" aria-hidden="true"></span><span class="yt-tekst">Pustite video</span>%s'
+        '<span class="yt-izvor" aria-hidden="true" data-notr>YouTube</span></a></div>' % (" sa-slikom" if poster(i) else "", v, v, poster(i), uz)
         for i, v in enumerate(ids)))
 
 
@@ -3624,7 +3699,7 @@ def telo_clanka(a):
     nap = ""
     if a.get("slike_na_starom_sajtu"):
         nap = '<p class="napomena">Fotografije iz ovog teksta još nisu prenete na novi sajt.</p>'
-    yt = yt_plejeri(a["html"], a.get("video_slika", ""))
+    yt = yt_plejeri(a["html"], a.get("video_slika", ""), a["naslov"])
     if yt:
         sl = ""
     dok = ""
@@ -3795,7 +3870,7 @@ def stranica_godine(g, clanci):
                       '<time datetime="%s">%s</time><h2>%s</h2><p data-en-izostavi>%s</p><div class="oznake">%s</div>'
                       '%s<details class="vk-ceo"><summary class="dugme dugme-obrub dugme-mali"><span class="vk-otvori">Pročitajte ceo tekst</span><span class="vk-zatvori">Zatvorite tekst</span></summary><div class="tekst clanak">%s</div></details></div></li>'
                       % (a["id"], g, " ".join(a["teme"]), sl, a["datum"], lep_datum(a["datum"]), html.escape(a["naslov"], quote=False),
-                         html.escape(a["izvod"], quote=False), oznake_tema(a["teme"]), yt_plejeri(a["html"], a.get("video_slika", "")), telo))
+                         html.escape(a["izvod"], quote=False), oznake_tema(a["teme"]), yt_plejeri(a["html"], a.get("video_slika", ""), a["naslov"]), telo))
     meta = {"naslov": "Vesti iz %s. godine" % g, "opis": "Svi tekstovi ORS-a objavljeni %s. godine." % g, "meni": "dogadjaji",
             "mrvice": [("Događaji i vesti", "dogadjaji.html"), ("Arhiva vesti", "arhiva.html")],
             "uvod": "%d tekstova, od najnovijeg ka najstarijem." % len(clanci)}
@@ -4124,7 +4199,7 @@ TEMA_SKRIPTA = "(function(){try{var d=document.documentElement,c=d.classList;c.a
 
 # Prijava problema sa pristupačnošću (link u podnožju i u panelu Prikaz). Bez JavaScript-a link otvara mejl.
 PRIJAVA_PROBLEMA = """<dialog class="prijava-prozor" id="prijava-prozor" aria-labelledby="pp-prijava-naslov">
-  <form class="obrazac" method="dialog" novalidate data-prijava-problem-forma>
+  <form class="obrazac" method="dialog" novalidate data-prijava-problem-forma toolname="report_accessibility_problem" tooldescription="Report to ORS that something on the current page cannot be read or used (accessibility problem). The page address is sent automatically. Never include a diagnosis or other health data. The person must review and submit.">
     <h2 id="pp-prijava-naslov">Nešto ne možete da pročitate ili koristite?</h2>
     <p class="pomoc" id="pp-prijava-opis">Opišite šta ne radi. Adresa ove stranice se šalje sama. Ne upisujte dijagnozu ni druge podatke o zdravlju.</p>
     <div class="polje-red"><label for="pp-opis">Šta ne radi <span aria-hidden="true">*</span></label>
@@ -4145,13 +4220,13 @@ PRIJAVA_PROBLEMA = """<dialog class="prijava-prozor" id="prijava-prozor" aria-la
 def bilten_forma(pref, naslov_nivo=None):
     """Prijava na mesečni bilten (e-pošta + dugme). Šalje je site.js u CMS (ors-bilten, dvostruka potvrda mejlom);
     bez JavaScript-a ili bez OBRASCI_URL obrazac priprema mejl udruženju. pref razlikuje više obrazaca na istoj stranici."""
-    return ('<form class="bilten-prijava" data-bilten action="mailto:udruzenje@ors.rs?subject=Prijava%20na%20bilten" method="post" enctype="text/plain" novalidate>'
+    return ('<form class="bilten-prijava" data-bilten action="mailto:udruzenje@ors.rs?subject=Prijava%20na%20bilten" method="post" enctype="text/plain" novalidate' + WEBMCP_BILTEN + '>'
             '<label class="bilten-oznaka" for="{p}-eposta">Vaša e-pošta</label>'
             '<div class="bilten-red"><input class="polje" id="{p}-eposta" name="eposta" type="email" autocomplete="email" inputmode="email" spellcheck="false" required aria-describedby="{p}-opis {p}-greska">'
             '<button type="submit" class="dugme dugme-roze">Prijavite se</button></div>'
             '<p class="greska" id="{p}-greska" hidden>Upišite ispravnu adresu e-pošte, na primer ime@primer.rs.</p>'
             '<p class="bilten-opis" id="{p}-opis">Jednom mesečno, bez reklama. Poslaćemo vam mejl za potvrdu, a odjava je jednim klikom u svakom biltenu. <a href="privatnost.html#bilten">Kako čuvamo adresu</a></p>'
-            '<div class="bilten-zamka" aria-hidden="true"><label for="{p}-web">Ne popunjavajte</label><input id="{p}-web" name="_web" tabindex="-1" autocomplete="off"></div>'
+            '<div class="bilten-zamka" aria-hidden="true"><label for="{p}-web">Ne popunjavajte</label><input id="{p}-web" name="_web" tabindex="-1" autocomplete="off" toolparamdescription="Spam trap. Always leave empty."></div>'
             '<div class="turnstile-mesto" data-turnstile-mesto></div>'
             '<div class="bilten-status" role="status" tabindex="-1" hidden></div>'
             '<p hidden data-bilten-poruka="poslato"><strong>Proverite e-poštu.</strong> Poslali smo vam link za potvrdu. Bilten počinje da stiže tek kada kliknete na njega. Ako mejl ne stigne za nekoliko minuta, pogledajte i folder za neželjenu poštu.</p>'
@@ -4496,7 +4571,7 @@ def price_obrazac():
     opcije = "".join("<option>%s</option>" % o for o in PRICE_POTPIS)
     for sr, en_ in zip(PRICE_POTPIS, _PRICE_POTPIS_EN):
         _par(sr, en_)
-    return """<form class="obrazac price-obrazac" id="prica-forma" action="mailto:udruzenje@ors.rs?subject=Pri%C4%8Da%20za%20sajt" method="post" enctype="text/plain" novalidate data-prica>
+    return """<form class="obrazac price-obrazac" id="prica-forma" action="mailto:udruzenje@ors.rs?subject=Pri%C4%8Da%20za%20sajt" method="post" enctype="text/plain" novalidate data-prica toolname="submit_member_story" tooldescription="Send ORS a personal story about living with a rheumatic disease, for possible publication on the website with explicit consent. Only the person themselves may write and submit it.">
   <div class="greske-sazetak" id="pc-greske" tabindex="-1" hidden>
     <h3>Priča još nije spremna za slanje</h3>
     <p>Ispravite sledeća polja:</p>
@@ -4504,43 +4579,43 @@ def price_obrazac():
   </div>
   <fieldset class="price-grupa"><legend>Vaša priča</legend>
   <div class="polje-red"><label for="pc-naslov">Naslov (nije obavezno)</label>
-    <input class="polje" id="pc-naslov" maxlength="120" aria-describedby="pc-o-naslov">
+    <input class="polje" id="pc-naslov" name="naslov" maxlength="120" aria-describedby="pc-o-naslov">
     <p class="pomoc" id="pc-o-naslov">Ako ga ne upišete, predložićemo ga mi.</p></div>
   <div class="polje-red"><label for="pc-tekst">Priča <span aria-hidden="true">*</span></label>
-    <textarea class="polje" id="pc-tekst" rows="12" maxlength="8000" required aria-describedby="pc-o-tekst pc-g-tekst"></textarea>
+    <textarea class="polje" id="pc-tekst" name="prica" rows="12" maxlength="8000" required aria-describedby="pc-o-tekst pc-g-tekst"></textarea>
     <p class="pomoc" id="pc-o-tekst">Pišite kako vam je prirodno. Ne upisujte imena lekara, drugih pacijenata ni članova porodice bez njihove dozvole. Najviše oko 1.200 reči.</p>
     <p class="greska" id="pc-g-tekst" hidden>Napišite svoju priču.</p></div>
   <div class="polje-red"><label for="pc-bolest">Bolest (nije obavezno)</label>
-    <input class="polje" id="pc-bolest" aria-describedby="pc-o-bolest">
+    <input class="polje" id="pc-bolest" name="bolest" aria-describedby="pc-o-bolest">
     <p class="pomoc" id="pc-o-bolest">Objavljuje se uz priču, da je lakše nađu ljudi sa istom dijagnozom.</p></div>
   </fieldset>
   <fieldset class="price-grupa"><legend>Kako da potpišemo priču</legend>
   <div class="polje-red"><label for="pc-potpis">Potpis uz priču</label>
-    <select class="polje" id="pc-potpis">{OPCIJE}</select></div>
+    <select class="polje" id="pc-potpis" name="potpis">{OPCIJE}</select></div>
   <div class="polje-red"><label for="pc-grad">Grad (nije obavezno)</label>
-    <input class="polje" id="pc-grad" autocomplete="address-level2" aria-describedby="pc-o-grad">
+    <input class="polje" id="pc-grad" name="grad" autocomplete="address-level2" aria-describedby="pc-o-grad">
     <p class="pomoc" id="pc-o-grad">Objavljuje se uz potpis, ako ga upišete.</p></div>
   </fieldset>
   <fieldset class="price-grupa"><legend>Kako da vas kontaktiramo</legend>
   <p class="pomoc" id="pc-o-kontakt">Ovo ne objavljujemo. Treba nam da vam pošaljemo priču na proveru pre objave.</p>
   <div class="polje-red"><label for="pc-ime">Ime i prezime <span aria-hidden="true">*</span></label>
-    <input class="polje" id="pc-ime" autocomplete="name" required aria-describedby="pc-o-kontakt pc-g-ime">
+    <input class="polje" id="pc-ime" name="ime" autocomplete="name" required aria-describedby="pc-o-kontakt pc-g-ime">
     <p class="greska" id="pc-g-ime" hidden>Upišite ime i prezime.</p></div>
   <div class="polje-dva">
     <div class="polje-red"><label for="pc-mejl">E-pošta</label>
-      <input class="polje" id="pc-mejl" type="email" autocomplete="email" aria-describedby="pc-g-kontakt pc-g-mejl">
+      <input class="polje" id="pc-mejl" name="eposta" type="email" autocomplete="email" aria-describedby="pc-g-kontakt pc-g-mejl">
       <p class="greska" id="pc-g-mejl" hidden>Adresa e-pošte nije ispravna.</p></div>
     <div class="polje-red"><label for="pc-tel">Telefon</label>
-      <input class="polje" id="pc-tel" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="pc-g-kontakt"></div>
+      <input class="polje" id="pc-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="pc-g-kontakt"></div>
   </div>
   <p class="greska" id="pc-g-kontakt" hidden>Upišite e-poštu ili telefon, da bismo mogli da vam pošaljemo priču na proveru.</p>
   </fieldset>
-  <div class="polje-red polje-potvrda"><input type="checkbox" id="pc-saglasnost" required aria-describedby="pc-g-saglasnost">
+  <div class="polje-red polje-potvrda"><input type="checkbox" id="pc-saglasnost" name="saglasnost" required aria-describedby="pc-g-saglasnost">
     <label for="pc-saglasnost">Saglasan sam, odnosno saglasna sam, da ORS objavi ovu priču na svom sajtu, latinicom, ćirilicom i u prevodu na engleski, potpisanu kako sam izabrao ili izabrala, zajedno sa podacima o mom zdravlju koje sam u njoj naveo ili navela. Ako priču skrati ili uredi, ORS će mi pre objave poslati konačnu verziju. Saglasnost mogu da povučem u svakom trenutku porukom na udruzenje@ors.rs, i tada se priča uklanja sa sajta. Imam najmanje 15 godina, ili priču šaljem kao roditelj ili staratelj. Pročitao sam, odnosno pročitala sam <a href="privatnost.html#price">obaveštenje o privatnosti</a>. <span aria-hidden="true">*</span></label>
     <p class="greska" id="pc-g-saglasnost" hidden>Bez vaše saglasnosti ne možemo da objavimo priču.</p></div>
-  <div class="polje-red polje-potvrda"><input type="checkbox" id="pc-deljenje">
+  <div class="polje-red polje-potvrda"><input type="checkbox" id="pc-deljenje" name="deljenje">
     <label for="pc-deljenje">Priča može da se podeli i u mesečnom biltenu i na društvenim mrežama ORS-a (nije obavezno).</label></div>
-  <div class="bilten-zamka" aria-hidden="true"><label for="pc-web">Ne popunjavajte</label><input id="pc-web" name="_web" tabindex="-1" autocomplete="off"></div>
+  <div class="bilten-zamka" aria-hidden="true"><label for="pc-web">Ne popunjavajte</label><input id="pc-web" name="_web" tabindex="-1" autocomplete="off" toolparamdescription="Spam trap. Always leave empty."></div>
   <div class="turnstile-mesto" data-turnstile-mesto></div>
   <p><button type="submit" class="dugme dugme-roze">Pošaljite priču</button></p>
   <div class="obrazac-status" role="status" tabindex="-1" hidden></div>
@@ -5179,10 +5254,15 @@ def napravi():
     napravi_mesecne_biltene(arhiva)
     with open(os.path.join(DIST, "robots.txt"), "w") as f:
         # Botovi koji kopiraju sadržaj za trening AI modela su isključeni; pretraga i običan pristup su dozvoljeni.
-        ai = ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Bytespider", "PerplexityBot", "Applebot-Extended", "Meta-ExternalAgent", "cohere-ai", "Omgilibot", "Diffbot"]
+        # PerplexityBot nije na spisku (8.12.2026): to je pretraga sa navođenjem izvora, ne trening, a ORS želi da bude izvor.
+        # Agenti koje pokreće čovek (ChatGPT-User, Claude-User, Perplexity-User) i botovi za pretragu (OAI-SearchBot,
+        # Claude-SearchBot) nisu blokirani.
+        ai = ["GPTBot", "ClaudeBot", "anthropic-ai", "CCBot", "Google-Extended", "Bytespider", "Applebot-Extended", "Meta-ExternalAgent", "cohere-ai", "Omgilibot", "Diffbot"]
         f.write("".join("User-agent: %s\nDisallow: /\n\n" % b for b in ai))
         # Dok je INDEKSIRANJE isključeno, botovi smeju da čitaju stranice (da bi videli noindex), ali ih ne pamte.
-        f.write("User-agent: *\nAllow: /\nDisallow: /bilten/\nSitemap: %s/sitemap.xml\n" % SAJT_URL)
+        # Content-Signal (contentsignals.org): pretraga i odgovori AI asistenata sa linkom da, trening modela ne.
+        f.write("User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\nDisallow: /bilten/\nSitemap: %s/sitemap.xml\n" % SAJT_URL)
+    napravi_llms_txt()
     os.makedirs(os.path.join(DIST, ".well-known"), exist_ok=True)
     istek = (date.today() + timedelta(days=365)).strftime("%Y-%m-%dT00:00:00.000Z")
     with open(os.path.join(DIST, ".well-known", "security.txt"), "w") as f:
