@@ -3326,19 +3326,25 @@ def cipovi_tema(arhiva, aktivna=None):
 YT_RE = re.compile(r'(?:youtube\.com/(?:watch\?(?:[^"\s<]*&(?:amp;)?)?v=|embed/|shorts/|live/)|youtu\.be/)([\w-]{11})')
 
 
-def yt_plejeri(h):
+def yt_plejeri(h, slika_videa=""):
     """YouTube plejeri za sve video linkove u tekstu (bez duplikata).
-    Plejer se učitava tek na klik (bez kolačića i zahteva ka Google-u pre toga); bez JS-a link vodi na YouTube."""
+    Plejer se učitava tek na klik (bez kolačića i zahteva ka Google-u pre toga); bez JS-a link vodi na YouTube.
+    slika_videa: naša sličica (static/...) za prvi video; bez nje fasada je gradijent. Sličica je lokalna, pa ni ona ne zove Google."""
     ids = []
     for v in YT_RE.findall(h or ""):
         if v not in ids:
             ids.append(v)
     if not ids:
         return ""
+    def poster(i):
+        if i or not slika_videa:
+            return ""
+        return '<img class="yt-slika" src="%s" alt="" width="1600" height="900" decoding="async">' % slika(slika_videa)
     return '<div class="yt-plejeri%s">%s</div>' % (" vise" if len(ids) > 1 else "", "".join(
-        '<div class="yt-plejer"><a class="yt-fasada" data-yt="%s" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener">'
+        '<div class="yt-plejer"><a class="yt-fasada%s" data-yt="%s" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener">%s'
         '<span class="yt-dugme" aria-hidden="true"></span><span class="yt-tekst">Pustite video</span>'
-        '<span class="yt-izvor" aria-hidden="true" data-notr>YouTube</span></a></div>' % (v, v) for v in ids))
+        '<span class="yt-izvor" aria-hidden="true" data-notr>YouTube</span></a></div>' % (" sa-slikom" if poster(i) else "", v, v, poster(i))
+        for i, v in enumerate(ids)))
 
 
 _DIMENZIJE = {}
@@ -3397,7 +3403,7 @@ def telo_clanka(a):
     nap = ""
     if a.get("slike_na_starom_sajtu"):
         nap = '<p class="napomena">Fotografije iz ovog teksta još nisu prenete na novi sajt.</p>'
-    yt = yt_plejeri(a["html"])
+    yt = yt_plejeri(a["html"], a.get("video_slika", ""))
     if yt:
         sl = ""
     dok = ""
@@ -3568,7 +3574,7 @@ def stranica_godine(g, clanci):
                       '<time datetime="%s">%s</time><h2>%s</h2><p data-en-izostavi>%s</p><div class="oznake">%s</div>'
                       '%s<details class="vk-ceo"><summary class="dugme dugme-obrub dugme-mali"><span class="vk-otvori">Pročitajte ceo tekst</span><span class="vk-zatvori">Zatvorite tekst</span></summary><div class="tekst clanak">%s</div></details></div></li>'
                       % (a["id"], g, " ".join(a["teme"]), sl, a["datum"], lep_datum(a["datum"]), html.escape(a["naslov"], quote=False),
-                         html.escape(a["izvod"], quote=False), oznake_tema(a["teme"]), yt_plejeri(a["html"]), telo))
+                         html.escape(a["izvod"], quote=False), oznake_tema(a["teme"]), yt_plejeri(a["html"], a.get("video_slika", "")), telo))
     meta = {"naslov": "Vesti iz %s. godine" % g, "opis": "Svi tekstovi ORS-a objavljeni %s. godine." % g, "meni": "dogadjaji",
             "mrvice": [("Događaji i vesti", "dogadjaji.html"), ("Arhiva vesti", "arhiva.html")],
             "uvod": "%d tekstova, od najnovijeg ka najstarijem." % len(clanci)}
