@@ -127,12 +127,13 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          if [ "${{ vars.R2_DOKUMENTI }}" = "da" ]; then
-            # Dokumenti idu u R2 (samo novi i promenjeni), a Worker ih odatle služi; objava je manja i brža.
-            python3 alati/r2-dokumenti.py
+          # Dokumenti idu u R2 (samo novi i promenjeni), a Worker ih odatle služi; objava je manja i brža.
+          # Ako slanje u R2 ne uspe (npr. token bez dozvole Workers R2 Storage: Edit), objava ide po starom.
+          if [ "${{ vars.R2_DOKUMENTI }}" = "da" ] && python3 alati/r2-dokumenti.py; then
             rm -rf dist/static/ors-fajlovi
             npx --yes wrangler@4 deploy --config objava/wrangler-r2.jsonc
           else
+            [ "${{ vars.R2_DOKUMENTI }}" = "da" ] && echo "::warning::Slanje dokumenata u R2 nije uspelo, objava ide bez R2 (vidi cloudflare/SELIDBA.md)."
             npx --yes wrangler@4 deploy --config objava/wrangler.jsonc
           fi
 

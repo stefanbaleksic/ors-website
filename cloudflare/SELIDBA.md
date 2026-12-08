@@ -12,7 +12,7 @@ Sve Cloudflare usluge ORS-a su besplatne i opisane kao kod u ovom folderu:
 | Usluga | Stanje |
 |---|---|
 | Web Analytics (bez kolačića) | Uključeno za ors-sajt.stefan-b-aleksi.workers.dev, token je u `build.py` (`CF_ANALITIKA_TOKEN`). Nacrt se ne meri. U Privatnosti je već navedeno. |
-| R2 (dokumenti) | Kod je spreman; uključuje se promenljivom `R2_DOKUMENTI=da` u GitHub-u, kad R2 postoji na nalogu. |
+| R2 (dokumenti) | R2 uključen 8. 12. (besplatno do 10 GB), bucket `ors-fajlovi` napravljen, promenljiva `R2_DOKUMENTI=da` u GitHub-u. Prva objava posle spajanja šalje dokumente u R2. Ako slanje ne uspe, objava ide po starom uz upozorenje. |
 | WAF, Bot Fight Mode, DNSSEC, preusmerenje ors.rs → www | Pripremljeno za zonu ors.rs. workers.dev adresa nema zonu, pa ovde nema šta da se primeni. |
 | Email Routing | Pripremljeno, isključeno (`"ukljuci": false`). Vidi upozorenje dole. |
 | Turnstile | Već postoji (PR 43); na novom nalogu treba novi ključ (korak 5). |
