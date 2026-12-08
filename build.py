@@ -1631,10 +1631,12 @@ _AVIF_URL = re.compile(r"^((?:\.\./)*)static/((?:ors-slike|img)/[^\s?#]+)$")
 # što je isto ponašanje kao bez srcset-a, pa nijedna slika ne postaje mutnija.
 # Kopije su u static/img/_sirine/ (nije u gitu; GitHub Actions ga pamti zajedno sa avif-kes), ime sadrži heš izvora.
 SIRINE = (480, 800, 1200, 1600)
-SIRINE_OD = 600            # uže slike ostaju kakve jesu
+SIRINE_OD = 700            # uže slike (npr. *-640 kopije za kartice) ostaju kakve jesu
 SIRINE_NAJMANJE = 30000    # fajl manji od ~30 KB se ne isplati deliti
 SIRINE_KVALITET = 76
 SIRINE_DIR = "img/_sirine"
+# Slike čija širina u CSS-u zavisi od prirodne veličine (width: auto): srcset bi im promenio prikazanu veličinu.
+SIRINE_BEZ_OKVIRA = ("brosura-slika", "uspravna", "prica-slika-cela", "mk-slika", "okvir-naslovna", "mediji-logo")
 _SIRINE = {}               # rel -> [(url-rel, širina), ...] ili None
 _SIRINE_NOVIH = [0]
 
@@ -1695,6 +1697,13 @@ def odgovorne_svuda(s):
         src = re.search(r'\ssrc="([^"]+)"', tag)
         u = _AVIF_URL.match(src.group(1)) if src else None
         if not u:
+            return tag
+        pre = s[max(0, m.start() - 600):m.start()]
+        for okvir in SIRINE_BEZ_OKVIRA:
+            k = pre.rfind(okvir)
+            if k >= 0 and not re.search(r"</(figure|div|a|li|p)>", pre[k:]):
+                return tag
+        if re.search(r'class="[^"]*\b(%s)\b' % "|".join(SIRINE_BEZ_OKVIRA), tag):
             return tag
         sir = _sirine_za(u.group(2))
         if not sir:
