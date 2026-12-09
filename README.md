@@ -23,6 +23,7 @@ Posle svake izmene pokrenite `python3 build.py` i postavite novi `dist/` na host
 Pravila:
 - Pišite samo latinicom. Ćirilica se pravi sama.
 - Ako nešto ne sme da se prebaci u ćirilicu (strani naziv, broj računa), dodajte elementu atribut `data-notr`, ili dodajte reč u listu `ZADRZI` u `build.py`.
+- Rečenice na engleskom (pismo, poziv, naslov rada) same ostaju latinicom. Strani naziv od više reči (bolnica, časopis, nagrada, ime), npr. „Southmead Hospital“, dodajte u listu `ZADRZI_FRAZE` u `build.py`.
 - Telefone pišite kao `<a class="tel" href="tel:+3816..." data-notr>060 ...</a>`, da se pozivaju jednim dodirom.
 
 ## Merenje poseta (Cloudflare Web Analytics, bez kolačića)
