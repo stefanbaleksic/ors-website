@@ -66,3 +66,13 @@ Na vestima je naslov (h1) najveći element, pa je 6. 12. animacija „zavesa u b
 - JSON-LD je samo na latinici (glavna verzija); ćirilica i engleski imaju canonical i hreflang, što je dovoljno.
 - Oko 470 starih vesti ima naslov duži od 65 znakova (naslovi sa starog sajta); Google ih skraćuje u rezultatu, ali ih ne kažnjava.
 - Oko 100 vesti ima opis kraći od 70 znakova (kratak izvod na starom sajtu); polje „Ukratko“ u CMS-u ih popravlja.
+
+## AI agenti i asistenti (8. 12. 2026)
+
+Provera: Lighthouse 13.7, kategorija „Agentic Browsing“ (`npx lighthouse URL --only-categories=agentic-browsing`). WebMCP provere rade samo uz Chrome zastavice `--enable-experimental-web-platform-features --enable-features=WebMCP,WebMCPTesting,DeclarativeWebMCP`. Lokalno 8. 12: 1/1 na početnoj, vesti, bolesti, članstvu, volontiranju, pričama, partnerima, kontaktu, događajima i EN početnoj.
+
+- **llms.txt** (llmstxt.org): `/llms.txt` na latinici (vodi na `/lat/`) i `/en/llms.txt`. Pravi ih `napravi_llms_txt()`; grupe stranica su u `LLMS_GRUPE`, naslovi i opisi se uzimaju iz `<title>` i meta opisa, pa prate CMS. Kad se INDEKSIRANJE uključi, stranice sa noindex ispadaju iz spiska.
+- **robots.txt**: botovi za trening modela su i dalje blokirani. PerplexityBot je pušten (pretraga sa navođenjem izvora). Red `Content-Signal: search=yes, ai-input=yes, ai-train=no` kaže isto mašinski. Na novom Cloudflare nalogu proverite da opcija „Manage robots.txt“ / AI Crawl Control ne prepiše ovaj fajl.
+- **WebMCP** (Chrome, probna faza): obrasci imaju `toolname` i `tooldescription` (opisi na engleskom, jer ih čita model). Alati: `search_site` (sam šalje), `open_medicine_page`, `find_local_helper`, `subscribe_newsletter`, `report_accessibility_problem`, `apply_for_membership`, `submit_member_story`, `register_for_event`, `apply_as_volunteer`, `partner_inquiry`. Obrasci sa ličnim podacima nemaju `toolautosubmit`: agent popuni, osoba pregleda i pošalje. Za stvarne korisnike pre nego što Chrome uključi WebMCP za sve treba token sa developer.chrome.com/origintrials za ors.rs, upisan u `WEBMCP_OT`. Novi obrazac: dodajte oba atributa (u CMS bloku „Obrazac“ to ide samo), a grupi kućica `toolparamdescription` na fieldset.
+- **ard.json** (Agentic Resource Discovery): namerno ga nema. On opisuje alate koje agenti pozivaju preko API-ja ili MCP-a, a ORS ih nema. Ima smisla ako asistent dobije javni MCP server.
+- **Stablo pristupačnosti**: linkovi „Pročitajte vest“ i „Fotografije“ u slajderu i „Pustite video“ imaju skriven nastavak sa naslovom, pa agent i čitač ekrana razlikuju linkove. Skriveni tekst počinje crticom jer Chrome dodaje razmak oko skrivenog teksta.
