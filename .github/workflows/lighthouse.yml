@@ -1,4 +1,4 @@
-# Lighthouse budžet pri svakom pull request-u: meri 10 glavnih stranica na (simuliranom) telefonu,
+# Lighthouse budžet na pull request-u sa oznakom „provera“ (štedi GitHub minute): meri 10 glavnih stranica na (simuliranom) telefonu,
 # svaku 3 puta, i obara proveru ako sajt uspori. Granice su u lighthouserc.json; sajt ih danas prolazi
 # sa rezervom (ocena brzine 98–100), pa pad ispod njih znači da je izmena nešto usporila.
 # Sajt se služi kompresovan brotlijem (alati/server-brotli.js), kao na Cloudflare-u.
@@ -6,6 +6,7 @@ name: Lighthouse budžet
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, labeled]
     paths-ignore:
       - "**.md"
   workflow_dispatch:
@@ -20,6 +21,8 @@ permissions:
 
 jobs:
   lighthouse:
+    # Štedi GitHub minute: na PR-u radi samo kad PR ima oznaku „provera“ (ili ručno, workflow_dispatch).
+    if: ${{ github.event_name != 'pull_request' || (contains(github.event.pull_request.labels.*.name, 'provera') && (github.event.action != 'labeled' || github.event.label.name == 'provera')) }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
