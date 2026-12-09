@@ -977,12 +977,14 @@ def prvi_ekran(s):
 
 
 def predlozi_pretrage():
-    """Panel u prozoru pretrage dok je polje prazno: skorije pretrage ovog uređaja (puni site.js iz lokalnog skladišta)
+    """Panel u prozoru pretrage dok je polje prazno: skorije pretrage ovog uređaja (samo ako ih osoba uključi prekidačem; puni site.js)
     i „Često traženo“ iz src/podaci/pretraga-predlozi.json (CMS). Pojam sa linkom vodi pravo na stranicu, ostali se pretražuju."""
     global _PREDLOZI_HTML
     if _PREDLOZI_HTML is None:
         for t in (("Skorije pretrage", "Recent searches"), ("Često traženo", "Popular searches"), ("Predlozi pretrage", "Search suggestions"),
-                  ("Obriši skorije pretrage", "Clear recent searches")):
+                  ("Obriši skorije pretrage", "Clear recent searches"),
+                  ("Pamti moje pretrage", "Remember my searches"),
+                  ("Samo na ovom uređaju, nikome se ne šalju. Kad isključite, brišu se.", "Only on this device, never sent anywhere. Turning it off deletes them.")):
             _par(*t)
         opcije = ""
         for i, x in enumerate(ucitaj("pretraga-predlozi.json")):
@@ -997,7 +999,9 @@ def predlozi_pretrage():
             '<div id="zaglavlje-predlozi" class="pp-rezultati pp-predlozi" role="listbox" aria-label="Predlozi pretrage" hidden>'
             '<ul role="group" class="pp-skorije" aria-labelledby="pp-g-skorije" hidden><li role="presentation" id="pp-g-skorije" class="pp-grupa">Skorije pretrage</li></ul>'
             + ('<ul role="group" class="pp-cesto" aria-labelledby="pp-g-cesto"><li role="presentation" id="pp-g-cesto" class="pp-grupa">Često traženo</li>%s</ul>' % opcije if opcije else "")
-            + '</div>')
+            + '</div>'
+            '<div class="pp-pamti-red" id="zaglavlje-pamti-red" hidden><button type="button" class="pr-prekidac pp-pamti" id="zaglavlje-pamti" aria-pressed="false">'
+            '<span class="pr-ime">Pamti moje pretrage</span><span class="pr-opis">Samo na ovom uređaju, nikome se ne šalju. Kad isključite, brišu se.</span></button></div>')
     return _PREDLOZI_HTML
 
 

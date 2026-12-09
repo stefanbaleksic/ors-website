@@ -119,6 +119,12 @@ html[data-tema="tamna"] .pretraga select{
   .pp-skora[aria-selected="true"], .pp-cip[aria-selected="true"]{ outline: 2px solid Highlight; }
 }
 
+.pp-pamti-red{ padding: 0 8px 8px; }
+
+.pp-pamti-red[hidden]{ display: none; }
+
+.pretraga-prozor .pp-pamti{ min-height: 48px; padding: 8px 12px; }
+
 .pp-obrisi{ font-size: .85rem; color: var(--fg-color-muted); }
 
 .pp-dno{ display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 10px 16px; border-top: 1px solid var(--border-color-default); font-size: .85rem; color: var(--fg-color-muted); }

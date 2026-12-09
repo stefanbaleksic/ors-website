@@ -705,12 +705,15 @@ var orsPretraga = (function () {
   };
 })();
 
-/* Skorije pretrage ovog uređaja: čuvaju se samo u lokalnom skladištu pregledača (ključ ors-pretrage), nikome se ne šalju.
-   Najviše 5, najduže 90 dana; briše ih dugme „Obriši skorije pretrage“ u prozoru pretrage. Pamti se upit tek kad osoba
-   otvori rezultat ili pošalje pretragu, ne dok kuca. */
+/* Skorije pretrage ovog uređaja: pamte se SAMO ako ih osoba uključi prekidačem „Pamti moje pretrage“ u prozoru pretrage
+   (podrazumevano isključeno; pretrage mogu da otkriju bolest, a računar može biti deljen). Čuvaju se samo u lokalnom skladištu
+   pregledača (ors-pretrage-pamti, ors-pretrage), nikome se ne šalju. Najviše 5, najduže 90 dana. Isključivanje briše sve.
+   Upit se pamti tek kad osoba otvori rezultat ili pošalje pretragu, ne dok kuca. */
 var orsSkorije = (function () {
-  var KLJUC = 'ors-pretrage', MAX = 5, ROK = 90 * 864e5;
+  var KLJUC = 'ors-pretrage', PAMTI = 'ors-pretrage-pamti', MAX = 5, ROK = 90 * 864e5;
+  function ukljuceno() { try { return localStorage.getItem(PAMTI) === '1'; } catch (e) { return false; } }
   function citaj() {
+    if (!ukljuceno()) return [];
     try {
       var l = JSON.parse(localStorage.getItem(KLJUC) || '[]');
       return Array.isArray(l) ? l.filter(function (x) { return x && typeof x.q === 'string' && Date.now() - x.d < ROK; }) : [];
@@ -718,9 +721,14 @@ var orsSkorije = (function () {
   }
   function upisi(l) { try { if (l.length) localStorage.setItem(KLJUC, JSON.stringify(l)); else localStorage.removeItem(KLJUC); } catch (e) {} }
   function kljuc(q) { return q.toLowerCase().replace(/\s+/g, ' ').trim(); }
+  /* stari zapisi (pre prekidača) se brišu ako pamćenje nije uključeno */
+  if (!ukljuceno()) upisi([]);
   return {
+    ukljuceno: ukljuceno,
+    ukljuci: function (da) { try { if (da) localStorage.setItem(PAMTI, '1'); else { localStorage.removeItem(PAMTI); upisi([]); } } catch (e) {} },
     lista: function () { return citaj().map(function (x) { return x.q; }); },
     dodaj: function (q) {
+      if (!ukljuceno()) return;
       q = (q || '').replace(/\s+/g, ' ').trim().slice(0, 80);
       if (q.length < 2) return;
       var k = kljuc(q);
@@ -757,6 +765,7 @@ var orsSkorije = (function () {
   var polje = document.getElementById('zaglavlje-trazi'), lista = document.getElementById('zaglavlje-rezultati'), aktivna = -1, izvor = null;
   var predlozi = document.getElementById('zaglavlje-predlozi'), skorije = predlozi && predlozi.querySelector('.pp-skorije');
   var obrisi = document.getElementById('zaglavlje-obrisi'), status = document.getElementById('zaglavlje-status');
+  var pamti = document.getElementById('zaglavlje-pamti'), pamtiRed = document.getElementById('zaglavlje-pamti-red');
   var lang = document.documentElement.lang, en = lang === 'en', cir = lang === 'sr-Cyrl';
   var IKONA = '<svg aria-hidden="true" focusable="false" fill="currentColor" viewBox="0 0 16 16" width="16" height="16"><path d="m.427 1.927 1.215 1.215a8.002 8.002 0 1 1-1.6 5.685.75.75 0 1 1 1.493-.154 6.5 6.5 0 1 0 1.18-4.458l1.358 1.358A.25.25 0 0 1 3.896 6H.25A.25.25 0 0 1 0 5.75V2.104a.25.25 0 0 1 .427-.177ZM7.75 4a.75.75 0 0 1 .75.75v2.992l2.028.812a.75.75 0 0 1-.557 1.392l-2.5-1A.751.751 0 0 1 7 8.25v-3.5A.75.75 0 0 1 7.75 4Z"/></svg>';
   function uPredlozima() { return predlozi && !predlozi.hidden; }
@@ -780,13 +789,14 @@ var orsSkorije = (function () {
         skorije.appendChild(li);
       });
       skorije.hidden = !l.length; if (obrisi) obrisi.hidden = !l.length;
+      if (pamti) { pamtiRed.hidden = false; pamti.setAttribute('aria-pressed', orsSkorije.ukljuceno() ? 'true' : 'false'); }
       var ima = !!predlozi.querySelector('[role="option"]');
       predlozi.hidden = !ima; lista.hidden = true;
       polje.setAttribute('aria-controls', ima ? predlozi.id : lista.id);
       polje.setAttribute('aria-expanded', ima ? 'true' : 'false');
       oznaci(-1);
     } else {
-      predlozi.hidden = true; if (obrisi) obrisi.hidden = true;
+      predlozi.hidden = true; if (obrisi) obrisi.hidden = true; if (pamtiRed) pamtiRed.hidden = true;
       polje.setAttribute('aria-controls', lista.id);
     }
   }
@@ -843,6 +853,11 @@ var orsSkorije = (function () {
     predlozi.addEventListener('mousedown', function (e) { if (e.target.closest('[role="option"]')) e.preventDefault(); }); /* fokus ostaje u polju */
     predlozi.addEventListener('click', function (e) { var li = e.target.closest('[role="option"]'); if (li) izaberi(li); });
   }
+  if (pamti) pamti.addEventListener('click', function () {
+    var da = !orsSkorije.ukljuceno(); orsSkorije.ukljuci(da); prikaziPredloge(true);
+    status.textContent = da ? (en ? 'Your searches will be remembered on this device.' : cir ? 'Ваше претраге ће се памтити на овом уређају.' : 'Vaše pretrage će se pamtiti na ovom uređaju.')
+      : (en ? 'Searches are no longer remembered and have been deleted.' : cir ? 'Претраге се више не памте и обрисане су.' : 'Pretrage se više ne pamte i obrisane su.');
+  });
   if (obrisi) obrisi.addEventListener('click', function () {
     orsSkorije.obrisi(); prikaziPredloge(true); polje.focus();
     status.textContent = en ? 'Recent searches cleared.' : cir ? 'Скорије претраге су обрисане.' : 'Skorije pretrage su obrisane.';
