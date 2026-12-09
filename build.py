@@ -129,15 +129,148 @@ def _engleske_reci():
     return _ENG
 
 
+# Strani nazivi od više reči koji ostaju latinicom u celini (ustanove, časopisi, nazivi projekata…).
+# Dodajte ovde naziv ako se na ćirilici pojavi iskvaren (npr. „Соутхмеад Хоспитал“).
+ZADRZI_FRAZE = """
+Southmead Hospital
+North Bristol NHS
+Lupus Europe
+LUPUS EUROPE
+Edgar Stene Prize
+Stene Prize
+EULAR Congress Dinner
+EULAR Family Dinner
+Opening Plenary
+EULAR Patient Research Partners
+Patient Research Partner
+European Patient Innovation Summit
+European League Against Rheumatism
+American College of Rheumatology
+American College
+Arthritis Foundation
+Arthritis New South Wales
+British Society for Rheumatology
+British Society
+Juvenile Arthritis Month
+Juvenile Arthritis Research
+Juvenile Idiopathic Arthritis
+Rheumatoid Arthritis
+Psoriatic Arthritis
+Rheumatic Diseases
+Musculoskeletal Diseases
+Global Remission Coalition
+Stronger Together
+Don't Delay, Connect Today
+Don’t Delay, Connect Today
+Don’t Delay Connect Today
+Association Remisija
+Swedish Reumatism Association
+Paediatric Rheumatology European Society
+Spondyloarthritis Research Consortium
+National Psoriasis Foundation
+Patient Focused Medicines Development
+Karen Van Rassel Leadership Award
+Innovation Cluster Bulgaria
+Pan American Network
+Simplified Disease Activity Index
+Dougados Functional Index
+Visual Analogue Scale
+Body Mass Index
+Low Back Pain
+Ann Rheum Dis
+Arthritis Care Res
+Arthritis Res Ther
+Best Pract Res Clin Rheumatol
+Clin Rheumatol
+Curr Opin Rheumatol
+Curr Rheumatol Rep
+Curr Rheumatol Rev
+Rheum Dis Clin North Am
+Rheumatol Int
+Semin Arthritis Rheum
+Semin Arth Rheum
+Lupus Sci Med
+Joint Bone Spine
+Expert Rev Clin Immunol
+Evid Based Complement Altern Med
+Res Nurs Health
+NICE Clin Guidel
+Clin Med
+Bone Res
+Neurol Clin
+Pain Res
+Nursing Standard
+StatPearls Publishing
+Published Online First
+Karen Schreiber
+Elena Nikiphorou
+Simon Stones
+Osman Shabir
+Sophie Staniszewska
+Lauren Scholl
+Michael Putman
+Michael Galea
+Diederik De Cock
+Christina Opava
+Bastian Hauck
+Raquel Peck
+Hilde Koning
+Stephan Maier
+Joseph Weizenbaum
+Jennifer Logan
+Prof Dirk Elewaut
+Marco Matucci-Cerinic
+Merck Sharp & Dohme
+Microsoft Teams
+MS Teams
+Google Calendar
+Google Fit
+Samsung Health
+Apple Health
+Cloudflare Turnstile
+GitHub Primer
+SharePoint
+Meeting ID
+Media Report
+Social Media
+Public Relations
+Chief Executive Officer
+Treasure Island
+The Psoriatic Arthritis Club
+The Future In Your Hands
+Remission Is More Than
+The Introduction of Biosimilars
+""".strip().splitlines()
+_FRAZE = re.compile("|".join(r"(?<![\w])" + re.escape(f) + r"(?![\w])" for f in sorted(set(ZADRZI_FRAZE), key=len, reverse=True)))
+# Rečenica na engleskom (npr. preneto pismo ili poziv) ostaje cela latinicom: prepoznaje se po engleskim
+# službenim rečima kojih u srpskom nema.
+ENG_SLUZBENE = set("""the and of is are was were we you your our with for that this from which have has had will would
+been be it its these those their they there here an at by not can could should about into than who what""".split())
+SRP_SLUZBENE = set("""je i u na za od sa se da su koji koja koje kao ili iz do po će kako ali bio bila bilo biti nije ovo
+ove ovaj tome sve više gde kada kod ga mu ih smo ste sam pa te ni već još samo""".split())
+ENG_SKUP = re.compile(r"th|ph|ck|ee|oo|[wxyq]", re.I)   # slovni sklopovi kojih u srpskoj latinici nema
+RECENICA = re.compile(r"[^.!?;:\n]+[.!?;:]*")
 STRANO_SLOVO = re.compile(r"[wxyqWXYQ]")
 SAMO_ASCII = re.compile(r"[A-Za-z0-9]+")
 
 
 def u_cirilicu(t):
-    """Latinica -> ćirilica. Strane reči ostaju latinicom: reč sa slovima w, x, y, q (npr. Webinar, AxSpA)
-    i engleske reči koje stoje uz nju (npr. „Pregnancy and Family Planning“)."""
+    """Latinica -> ćirilica. Strane reči ostaju latinicom: rečenice na engleskom, nazivi iz ZADRZI_FRAZE, reč sa slovima w, x, y, q
+    (npr. Webinar, AxSpA) i engleske reči koje stoje uz njih (npr. „Pregnancy and Family Planning“)."""
     delovi = list(TOKEN.finditer(t))
     zadrzi = set()
+    eng = _engleske_reci()
+    for r in RECENICA.finditer(t):
+        reci = re.findall(r"[A-Za-zČčĆćŽžŠšĐđ]+", r.group(0))
+        sluz = sum(w.lower() in ENG_SLUZBENE for w in reci)
+        nase = sum(bool(re.search("[ČčĆćŽžŠšĐđ]", w)) for w in reci)
+        # srpski tragovi: službene reči i reči sa srpskim nastavkom koje nisu poznate engleske reči
+        srp = sum(w.lower() in SRP_SLUZBENE or (len(w) > 3 and w[-1] in "aeiou" and w.lower() not in eng
+                                              and w.lower() not in ENG_SLUZBENE and not ENG_SKUP.search(w)) for w in reci)
+        if sluz >= 2 and sluz >= 0.15 * len(reci) and sluz > srp and nase <= 0.1 * len(reci):
+            zadrzi.update(i for i, m in enumerate(delovi) if m.start() >= r.start() and m.end() <= r.end())
+    for f in _FRAZE.finditer(t):
+        zadrzi.update(i for i, m in enumerate(delovi) if m.start() >= f.start() and m.end() <= f.end())
     for i, m in enumerate(delovi):
         s = m.group(0)
         if SAMO_ASCII.fullmatch(s) and STRANO_SLOVO.search(s):
@@ -155,6 +288,9 @@ def u_cirilicu(t):
                     continue
                 if (i - 1 in zadrzi and susedni(i - 1, i)) or (i + 1 in zadrzi and susedni(i, i + 1)):
                     zadrzi.add(i); promena = True
+    for i, m in enumerate(delovi):   # engleski nastavak posle apostrofa: Schreiber's, can't
+        if i - 1 in zadrzi and m.group(0) in ("s", "t", "ll", "re", "ve", "d") and t[delovi[i - 1].end():m.start()] in ("'", "’"):
+            zadrzi.add(i)
     out, poz = [], 0
     for i, m in enumerate(delovi):
         out.append(t[poz:m.start()])
