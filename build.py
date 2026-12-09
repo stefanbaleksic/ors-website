@@ -840,6 +840,34 @@ def prvi_ekran(s):
     return "".join(delovi)
 
 
+def predlozi_pretrage():
+    """Panel u prozoru pretrage dok je polje prazno: skorije pretrage ovog uređaja (puni site.js iz lokalnog skladišta)
+    i „Često traženo“ iz src/podaci/pretraga-predlozi.json (CMS). Pojam sa linkom vodi pravo na stranicu, ostali se pretražuju."""
+    global _PREDLOZI_HTML
+    if _PREDLOZI_HTML is None:
+        for t in (("Skorije pretrage", "Recent searches"), ("Često traženo", "Popular searches"), ("Predlozi pretrage", "Search suggestions"),
+                  ("Obriši skorije pretrage", "Clear recent searches")):
+            _par(*t)
+        opcije = ""
+        for i, x in enumerate(ucitaj("pretraga-predlozi.json")):
+            pojam = (x.get("pojam") or "").strip()
+            if not pojam:
+                continue
+            _par(pojam, (x.get("pojam_en") or "").strip() or pojam)  # bez prevoda ostaje isti pojam (inače bi engleske stranice bile „nepotpune“)
+            link = (x.get("link") or "").strip()
+            opcije += '<li role="option" id="pp-cesto-%d" class="pp-cip" aria-selected="false"%s>%s</li>' % (
+                i, (' data-link="%s"' % html.escape(link, quote=True)) if link else "", html.escape(pojam, quote=False))
+        _PREDLOZI_HTML = (
+            '<div id="zaglavlje-predlozi" class="pp-rezultati pp-predlozi" role="listbox" aria-label="Predlozi pretrage" hidden>'
+            '<ul role="group" class="pp-skorije" aria-labelledby="pp-g-skorije" hidden><li role="presentation" id="pp-g-skorije" class="pp-grupa">Skorije pretrage</li></ul>'
+            + ('<ul role="group" class="pp-cesto" aria-labelledby="pp-g-cesto"><li role="presentation" id="pp-g-cesto" class="pp-grupa">Često traženo</li>%s</ul>' % opcije if opcije else "")
+            + '</div>')
+    return _PREDLOZI_HTML
+
+
+_PREDLOZI_HTML = None
+
+
 def stranica_html(meta, telo, ime_fajla, pismo):
     cir = pismo == "cir"
     en = pismo == "en"
@@ -926,10 +954,11 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <dialog class="pretraga-prozor" id="zaglavlje-pretraga" aria-labelledby="pp-naslov">
   <form role="search" action="pretraga.html"{WEBMCP_PRETRAGA}>
     <h2 id="pp-naslov" class="vidljivo-samo-citacu">Pretraga sajta</h2>
-    <div class="pp-polje">{OCTICONS["lupa"]}<label for="zaglavlje-trazi" class="vidljivo-samo-citacu">Pretražite sajt</label><input id="zaglavlje-trazi" name="q" type="search" toolparamdescription="Search terms in Serbian (Latin or Cyrillic) or English, e.g. lupus, metotreksat, helper" autocomplete="off" spellcheck="false" data-indeks="pretraga.json" placeholder="Pretražite sajt, npr. lupus, metotreksat, helper" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="zaglavlje-rezultati" aria-describedby="zaglavlje-pomoc"><button type="button" class="pp-zatvori" data-zatvori aria-label="Zatvori pretragu"><span aria-hidden="true">Esc</span></button></div>
+    <div class="pp-polje">{OCTICONS["lupa"]}<label for="zaglavlje-trazi" class="vidljivo-samo-citacu">Pretražite sajt</label><input id="zaglavlje-trazi" name="q" type="search" toolparamdescription="Search terms in Serbian (Latin or Cyrillic) or English, e.g. lupus, metotreksat, helper" autocomplete="off" spellcheck="false" data-indeks="pretraga.json" placeholder="Pretražite sajt, npr. lupus, metotreksat, helper" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="zaglavlje-rezultati" aria-describedby="zaglavlje-pomoc"><button type="button" class="pp-zatvori" data-zatvori aria-label="Zatvori pretragu"><span aria-hidden="true" data-notr>Esc</span></button></div>
     <p id="zaglavlje-status" class="vidljivo-samo-citacu" aria-live="polite"></p>
     <ul id="zaglavlje-rezultati" class="pp-rezultati" role="listbox" aria-label="Predlozi" hidden></ul>
-    <div class="pp-dno"><p id="zaglavlje-pomoc" class="pp-pomoc">Radi i na ćirilici i na latinici. <span class="pp-tasteri"><kbd>↑</kbd><kbd>↓</kbd> kretanje, <kbd data-notr>Enter</kbd> otvara, <kbd data-notr>Esc</kbd> zatvara</span></p><a id="zaglavlje-svi" data-osnova="pretraga.html" href="pretraga.html" hidden>Svi rezultati</a></div>
+    {predlozi_pretrage()}
+    <div class="pp-dno"><p id="zaglavlje-pomoc" class="pp-pomoc">Radi i na ćirilici i na latinici. <span class="pp-tasteri"><kbd>↑</kbd><kbd>↓</kbd> kretanje, <kbd data-notr>Enter</kbd> otvara, <kbd data-notr>Esc</kbd> zatvara</span></p><button type="button" class="link-dugme pp-obrisi" id="zaglavlje-obrisi" hidden>Obriši skorije pretrage</button><a id="zaglavlje-svi" data-osnova="pretraga.html" href="pretraga.html" hidden>Svi rezultati</a></div>
   </form>
 </dialog>
 <main id="sadrzaj">
@@ -5132,7 +5161,7 @@ def napravi():
     strane.extend(stranice_galerije())
     en = PrevodilacEn(os.path.join(SRC, "prevodi", "en.json"), os.path.join(SRC, "prevodi", "en-nedostaje.json"))
     _par(MED_NAPOMENA, MED_NAPOMENA_EN)
-    meni_html(""), mreze_html(), deli_html("vest-0.html"), deli_html("vodic-0.html")  # registruju engleske parove pre učitavanja rečnika
+    meni_html(""), mreze_html(), deli_html("vest-0.html"), deli_html("vodic-0.html"), predlozi_pretrage()  # registruju engleske parove pre učitavanja rečnika
     _par(IKONA_PRISTUPACNOST + "<span>Prikaz i pristupačnost</span>", IKONA_PRISTUPACNOST + "<span>Display and accessibility</span>")
     for p_ in PREFIKS:
         jezik_meni(p_, {q: PREFIKS[q] for q in PREFIKS})
