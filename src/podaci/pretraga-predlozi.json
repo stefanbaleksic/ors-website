@@ -1,0 +1,10 @@
+[
+  {"pojam": "lupus"},
+  {"pojam": "reumatoidni artritis", "pojam_en": "rheumatoid arthritis"},
+  {"pojam": "metotreksat", "pojam_en": "methotrexate"},
+  {"pojam": "biološka terapija", "pojam_en": "biologic therapy"},
+  {"pojam": "ankilozirajući spondilitis", "pojam_en": "ankylosing spondylitis"},
+  {"pojam": "fibromijalgija", "pojam_en": "fibromyalgia"},
+  {"pojam": "helper", "pojam_en": "helper"},
+  {"pojam": "članstvo", "pojam_en": "membership", "link": "clanstvo.html"}
+]

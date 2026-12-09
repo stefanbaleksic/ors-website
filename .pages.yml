@@ -1264,6 +1264,18 @@ content:
           - { name: istaknuta, type: string, hidden: true }
           - { name: dubina, type: number, hidden: true }
 
+      # Često traženo: predlozi u prozoru pretrage (zaglavlje) dok je polje prazno. Redosled ovde je redosled na sajtu.
+      - name: pretraga-predlozi
+        label: Pretraga – često traženo
+        type: file
+        path: src/podaci/pretraga-predlozi.json
+        format: json
+        list: true
+        fields:
+          - { name: pojam, label: 'Pojam (kako ga ljudi kucaju, npr. metotreksat)', type: string, required: true }
+          - { name: link, label: 'Stranica na koju vodi pravo (npr. clanstvo.html); prazno = pretraži pojam', type: string }
+          - { name: pojam_en, label: Pojam na engleskom (ako je prazno, ostaje isti), type: string }
+
       # Novo na sajtu (novo-na-sajtu.html): kratke beleške o novim stranicama i mogućnostima. Nove vesti se dodaju same.
       - name: novo-na-sajtu
         label: Novo na sajtu (izmene na sajtu)
