@@ -89,6 +89,47 @@ html[data-tema="tamna"] .pretraga select{
 
 .pp-rezultati li[aria-selected="true"] a, .pp-rezultati a:hover{ background: var(--brand-color-primary-muted); box-shadow: inset 3px 0 0 var(--brand-color-primary); }
 
+/* Panel predloga dok je polje prazno: skorije pretrage (redovi) i „Često traženo“ (čipovi) */
+.pp-predlozi{ display: grid; gap: 8px; align-content: start; }
+
+.pp-predlozi[hidden], .pp-predlozi ul[hidden]{ display: none; }
+
+.pp-predlozi ul{ list-style: none; margin: 0; padding: 0; }
+
+.pp-predlozi li::before{ display: none; }
+
+.pp-grupa{ font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--fg-color-muted); padding: 6px 12px 4px; }
+
+.pp-skora{ display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--border-radius-medium); cursor: pointer; }
+
+.pp-skora svg{ flex: none; color: var(--fg-color-muted); }
+
+.pp-skora span{ overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.pp-skora[aria-selected="true"], .pp-skora:hover{ background: var(--brand-color-primary-muted); box-shadow: inset 3px 0 0 var(--brand-color-primary); }
+
+.pp-predlozi .pp-cesto{ display: flex; flex-wrap: wrap; gap: 8px; padding: 0 12px 8px; }
+
+.pp-cesto .pp-grupa{ flex-basis: 100%; padding-inline: 0; }
+
+.pp-cip{ display: inline-flex; align-items: center; min-height: 36px; padding: 4px 14px; border: 1px solid var(--border-color-default); border-radius: 999px; background: var(--bg-color-default); color: var(--fg-color-default); cursor: pointer; font-size: .95rem; }
+
+.pp-cip[aria-selected="true"], .pp-cip:hover{ background: var(--brand-color-primary-muted); border-color: var(--brand-color-primary); }
+
+.pp-cip[aria-selected="true"]{ outline: 2px solid var(--brand-color-primary); outline-offset: 1px; }
+
+@media (forced-colors: active) {
+  .pp-skora[aria-selected="true"], .pp-cip[aria-selected="true"]{ outline: 2px solid Highlight; }
+}
+
+.pp-pamti-red{ padding: 0 8px 8px; }
+
+.pp-pamti-red[hidden]{ display: none; }
+
+.pretraga-prozor .pp-pamti{ min-height: 48px; padding: 8px 12px; }
+
+.pp-obrisi{ font-size: .85rem; color: var(--fg-color-muted); }
+
 .pp-dno{ display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 10px 16px; border-top: 1px solid var(--border-color-default); font-size: .85rem; color: var(--fg-color-muted); }
 
 .pp-pomoc{ margin: 0; }

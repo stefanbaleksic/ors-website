@@ -5935,5 +5935,11 @@
 "Ceo razgovor pogledajte u videu na vrhu stranice. Snimak je objavljen ⟦0⟧. decembra ⟦1⟧. na YouTube kanalu portala Žena.rs.": "Watch the full interview in the video at the top of the page (in Serbian). It was published on ⟦0⟧ December ⟦1⟧ on the YouTube channel of the Žena.rs portal.",
 "Pogledajte video na YouTube-u": "Watch the video on YouTube",
 "Više o prvim simptomima i lečenju pročitajte na stranici <a href=\"⟦0⟧\">Reumatoidni artritis</a>, a ako vam treba podrška, javite se <a href=\"⟦1⟧\">udruženju</a>.": "Read more about the first symptoms and treatment on the <a href=\"⟦0⟧\">Rheumatoid arthritis</a> page, and if you need support, <a href=\"⟦1⟧\">contact the association</a>.",
-"Predsednica ORS-a na Blic TV objašnjava zašto bolovi u zglobovima mogu biti prvi znak reumatske bolesti i zašto je važno reagovati na vreme.": "On Blic TV, the President of ORS explains why joint pain can be the first sign of a rheumatic disease and why it is important to act in time."
+"Predsednica ORS-a na Blic TV objašnjava zašto bolovi u zglobovima mogu biti prvi znak reumatske bolesti i zašto je važno reagovati na vreme.": "On Blic TV, the President of ORS explains why joint pain can be the first sign of a rheumatic disease and why it is important to act in time.",
+"Pamti do pet vaših poslednjih pretraga na ovom uređaju, da biste ih brže ponovili. Ne šalje se nikome.": "Remembers up to five of your latest searches on this device so you can repeat them quickly. It is never sent anywhere.",
+"<span aria-hidden=\"⟦0⟧\" data-notr>Esc</span>": "<span aria-hidden=\"⟦0⟧\" data-notr>Esc</span>",
+"ors-pretrage, ors-pretrage-pamti": "ors-pretrage, ors-pretrage-pamti",
+"⟦0⟧ dana ili dok ih ne obrišete dugmetom „Obriši skorije pretrage“": "⟦0⟧ days or until you clear them with the “Clear recent searches” button",
+"Funkcionalan, samo ako u pretrazi uključite „Pamti moje pretrage“ (lokalno skladište pregledača)": "Functional, only if you turn on “Remember my searches” in the search (browser local storage)",
+"<span class=\"⟦0⟧\">Pamti moje pretrage</span><span class=\"⟦1⟧\">Samo na ovom uređaju, nikome se ne šalju. Kad isključite, brišu se.</span>": "<span class=\"⟦0⟧\">Remember my searches</span><span class=\"⟦1⟧\">Only on this device, never sent anywhere. Turning it off deletes them.</span>"
 }
