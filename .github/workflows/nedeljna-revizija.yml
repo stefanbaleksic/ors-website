@@ -37,7 +37,7 @@ jobs:
 
       # AVIF kopije fotografija (build.py, uz_avif) se čuvaju između objava; prvi put se prave ~5 minuta.
       - name: AVIF keš
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: avif-kes
           key: avif-${{ github.run_id }}
@@ -45,7 +45,7 @@ jobs:
 
       # Umanjene širine fotografija za srcset (build.py, odgovorne_svuda); poseban keš, da AVIF keš ostane isti.
       - name: Keš širina slika
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: static/img/_sirine
           key: sirine-${{ github.run_id }}
