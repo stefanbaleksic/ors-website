@@ -32,7 +32,7 @@
 }
 
 /* ---------- Prijava problema sa pristupačnošću ---------- */
-.pr-prijava{ display: block; margin-top: 10px; text-align: center; font-size: .9rem; font-weight: 600; }
+.pr-prijava{ display: block; width: 100%; margin-top: 10px; text-align: center; font-size: .9rem; font-weight: 600; }
 
 .prikaz-dugme{ display: inline-flex; align-items: center; gap: 6px; font: inherit; font-weight: var(--font-weight-semibold); color: var(--fg-color-on-emphasis); white-space: nowrap;
   border: 1px solid var(--border-color-on-emphasis-muted); background: var(--bg-color-on-emphasis); border-radius: var(--border-radius-medium); padding: 4px 12px 4px 8px; min-height: 34px; min-width: 34px; cursor: pointer; transition: background .15s, border-color .15s; }

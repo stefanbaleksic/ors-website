@@ -415,7 +415,7 @@ PRIKAZ_PROZOR = f"""<dialog class="prikaz-prozor" id="prikaz-prozor" aria-labell
     </div>
     <div class="pr-podnozje">
       <button type="button" class="dugme pr-vrati">Vrati podrazumevano</button>
-      <a class="pr-prijava" data-prijava-problem aria-haspopup="dialog" href="mailto:udruzenje@ors.rs?subject=Problem%20sa%20pristupa%C4%8Dno%C5%A1%C4%87u%20sajta">Nešto ne mogu da pročitam ili koristim</a>
+      <a class="pr-prijava" data-prijava-problem href="mailto:udruzenje@ors.rs?subject=Problem%20sa%20pristupa%C4%8Dno%C5%A1%C4%87u%20sajta">Nešto ne mogu da pročitam ili koristim</a>
       <p class="pr-status vidljivo-samo-citacu" role="status"></p>
       <p class="pr-poruka" hidden>Prikaz je vraćen na podrazumevani.</p>
     </div>
@@ -926,7 +926,8 @@ def stranica_html(meta, telo, ime_fajla, pismo):
 <dialog class="pretraga-prozor" id="zaglavlje-pretraga" aria-labelledby="pp-naslov">
   <form role="search" action="pretraga.html"{WEBMCP_PRETRAGA}>
     <h2 id="pp-naslov" class="vidljivo-samo-citacu">Pretraga sajta</h2>
-    <div class="pp-polje">{OCTICONS["lupa"]}<label for="zaglavlje-trazi" class="vidljivo-samo-citacu">Pretražite sajt</label><input id="zaglavlje-trazi" name="q" type="search" toolparamdescription="Search terms in Serbian (Latin or Cyrillic) or English, e.g. lupus, metotreksat, helper" autocomplete="off" spellcheck="false" data-indeks="pretraga.json" placeholder="Pretražite sajt, npr. lupus, metotreksat, helper" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="zaglavlje-rezultati" aria-describedby="zaglavlje-pomoc"><button type="button" class="pp-zatvori" data-zatvori aria-label="Zatvori pretragu"><span aria-hidden="true">Esc</span></button></div>
+    <label for="zaglavlje-trazi" class="pp-oznaka">Pretražite sajt</label>
+    <div class="pp-polje">{OCTICONS["lupa"]}<input id="zaglavlje-trazi" name="q" type="search" toolparamdescription="Search terms in Serbian (Latin or Cyrillic) or English, e.g. lupus, metotreksat, helper" autocomplete="off" spellcheck="false" data-indeks="pretraga.json" placeholder="npr. lupus, metotreksat, helper" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="zaglavlje-rezultati" aria-describedby="zaglavlje-pomoc"><button type="button" class="pp-zatvori" data-zatvori aria-label="Zatvori pretragu"><span aria-hidden="true">Esc</span></button></div>
     <p id="zaglavlje-status" class="vidljivo-samo-citacu" aria-live="polite"></p>
     <ul id="zaglavlje-rezultati" class="pp-rezultati" role="listbox" aria-label="Predlozi" hidden></ul>
     <div class="pp-dno"><p id="zaglavlje-pomoc" class="pp-pomoc">Radi i na ćirilici i na latinici. <span class="pp-tasteri"><kbd>↑</kbd><kbd>↓</kbd> kretanje, <kbd data-notr>Enter</kbd> otvara, <kbd data-notr>Esc</kbd> zatvara</span></p><a id="zaglavlje-svi" data-osnova="pretraga.html" href="pretraga.html" hidden>Svi rezultati</a></div>
@@ -995,7 +996,7 @@ def stranica_html(meta, telo, ime_fajla, pismo):
       <li class="hitno">Hitna pomoć: <a href="tel:194" data-notr>194</a></li></ul></div>
   </div>
   <div class="dno">
-    <div class="podnozje-alati"><button type="button" class="prikaz-dugme" aria-haspopup="dialog" aria-controls="prikaz-prozor" aria-expanded="false">{IKONA_PRISTUPACNOST}<span>Prikaz i pristupačnost</span></button>{jezik_meni(pismo, linkovi).replace('<details class="jezik">', '<details class="jezik jezik-gore">', 1)}<span class="podnozje-pomoc"><button type="button" class="link-dugme instaliraj-dugme" data-instaliraj hidden>Instalirajte ORS na telefon</button><a class="prijava-problema" data-prijava-problem aria-haspopup="dialog" href="mailto:udruzenje@ors.rs?subject=Problem%20sa%20pristupa%C4%8Dno%C5%A1%C4%87u%20sajta">Nešto ne mogu da pročitam</a></span></div>
+    <div class="podnozje-alati"><button type="button" class="prikaz-dugme" aria-haspopup="dialog" aria-controls="prikaz-prozor" aria-expanded="false">{IKONA_PRISTUPACNOST}<span>Prikaz i pristupačnost</span></button>{jezik_meni(pismo, linkovi).replace('<details class="jezik">', '<details class="jezik jezik-gore">', 1)}<span class="podnozje-pomoc"><button type="button" class="link-dugme instaliraj-dugme" data-instaliraj hidden>Instalirajte ORS na telefon</button><a class="prijava-problema" data-prijava-problem href="mailto:udruzenje@ors.rs?subject=Problem%20sa%20pristupa%C4%8Dno%C5%A1%C4%87u%20sajta">Nešto ne mogu da pročitam</a></span></div>
     <span>© {godina} Udruženje obolelih od reumatskih bolesti Srbije</span>{'<span data-notr>English pages are machine translated from Serbian. The Serbian version is authoritative.</span>' if en else ''}
     <span><a href="privatnost.html">Privatnost</a> · <a href="pristupacnost.html">Pristupačnost</a>{' · <button type="button" class="link-dugme" data-kol="otvori">Kolačići</button>' if (GA_ID or PRIKAZI_KOLACICE) else ''}</span>
   </div>
@@ -1654,6 +1655,112 @@ def istaknuto_html():
 
 _MRTVI = None
 
+
+
+# ---------- Pristupačnost: dorada gotovog HTML-a (A11y Project / Gestalt, 10.12.2026) ----------
+NOVA_KARTICA = {"lat": " (otvara se u novoj kartici)", "cir": " (отвара се у новој картици)", "en": " (opens in a new tab)"}
+_NOVA_KARTICA_IMA = re.compile(r"novoj kartici|новој картици|new tab", re.I)
+_OPSTI_TEKST_LINKA = re.compile(r"^(saznajte više|сазнајте више|learn more|pročitajte više|прочитајте више|read more|više|више|more|"
+                                r"ovde|овде|here|opširnije|опширније|detaljnije|детаљније)\W*$", re.I)
+
+
+def _bez_oznaka(t):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
+
+
+def _najava_nove_kartice(s, pismo):
+    """Linkovi sa target=_blank dobijaju najavu za čitač ekrana (A11y Project: „Identify links that open in a new tab“)."""
+    dodatak = '<span class="vidljivo-samo-citacu">%s</span>' % NOVA_KARTICA[pismo]
+    def zameni(m):
+        atr, unutra = m.group(1), m.group(2)
+        if "yt-fasada" in atr or _NOVA_KARTICA_IMA.search(unutra) or _NOVA_KARTICA_IMA.search(atr):
+            return m.group(0)   # YouTube fasada se pušta na mestu; najava već postoji
+        return "<a%s>%s%s</a>" % (atr, unutra, dodatak)
+    return re.sub(r'<a(\s[^>]*\btarget="_blank"[^>]*)>(.*?)</a>', zameni, s, flags=re.S)
+
+
+def _opisni_linkovi(s):
+    """„Saznajte više“, „ovde“… bez dopune: ako je link deo rečenice, rečenica postaje opis linka (aria-describedby);
+    ako stoji sam, dobija naslov svoje kartice/sekcije za čitač ekrana (WCAG 2.4.4, Gestalt „descriptive link text“)."""
+    main = s.find("<main")
+    if main < 0:
+        return s
+    izmene, n, novi_id = [], 0, {}
+    for m in re.finditer(r"<a(\s[^>]*)?>(.*?)</a>", s[main:], flags=re.S):
+        atr, unutra = m.group(1) or "", m.group(2)
+        if not _OPSTI_TEKST_LINKA.match(_bez_oznaka(unutra)) or "vidljivo-samo-citacu" in unutra or "aria-label" in atr or "aria-describedby" in atr or "href=" not in atr:
+            continue
+        poc = main + m.start()
+        pre = s[:poc]
+        blok = max((x for x in (pre.rfind("<p"), pre.rfind("<li")) if x >= 0), default=-1)
+        while blok >= 0 and s[blok + (2 if s[blok + 1] == "p" else 3)] not in " >":   # <path, <picture, <link… nisu blok
+            blok = max((x for x in (pre.rfind("<p", 0, blok), pre.rfind("<li", 0, blok)) if x >= 0), default=-1)
+        tag = ("p" if s[blok + 1] == "p" else "li") if blok >= 0 else ""
+        zatvoren = blok < 0 or ("</%s>" % tag) in s[blok:poc]
+        if not zatvoren:
+            kraj = s.find("</%s>" % tag, poc)
+            ceo = _bez_oznaka(s[blok:kraj])
+            if len(ceo) > len(_bez_oznaka(unutra)) + 3:
+                otvaranje = s[blok:s.find(">", blok) + 1]
+                idm = re.search(r'\sid="([^"]+)"', otvaranje)
+                if idm:
+                    bid = idm.group(1)
+                elif blok in novi_id:
+                    bid = novi_id[blok]
+                else:
+                    n += 1
+                    novi_id[blok] = "kontekst-linka-%d" % n
+                    bid = "kontekst-linka-%d" % n
+                    izmene.append((blok + len(tag) + 1, blok + len(tag) + 1, ' id="%s"' % bid))
+                izmene.append((poc + 2, poc + 2, ' aria-describedby="%s"' % bid))
+                continue
+        nas = list(re.finditer(r"<h([2-4])\b[^>]*>(.*?)</h\1>", s[main:poc], flags=re.S))
+        if nas:
+            t = _bez_oznaka(nas[-1].group(2))
+            kraj_a = main + m.end() - len("</a>")
+            izmene.append((kraj_a, kraj_a, '<span class="vidljivo-samo-citacu">: %s</span>' % html.escape(t, quote=False)))
+    for a, b, t in sorted(izmene, reverse=True):
+        s = s[:a] + t + s[b:]
+    return s
+
+
+def _tabele(s):
+    """Tabela bez naslova dobija aria-labelledby ka naslovu iznad nje (kao caption); stara tabela bez <th>,
+    čiji je prvi red ceo podebljan, dobija prvi red kao zaglavlje (<th scope="col">)."""
+    main = s.find("<main")
+    if main < 0 or "<table" not in s:
+        return s
+    izmene = []
+    for m in re.finditer(r"<table\b([^>]*)>(.*?)</table>", s[main:], flags=re.S):
+        atr, telo = m.group(1), m.group(2)
+        poc = main + m.start()
+        if "<caption" not in telo and "aria-label" not in atr:
+            nas = list(re.finditer(r"<h([2-4])\b([^>]*)>(.*?)</h\1>", s[main:poc], flags=re.S))
+            if nas and poc - (main + nas[-1].end()) < 4000 and "<table" not in s[main + nas[-1].end():poc]:
+                h = nas[-1]
+                idm = re.search(r'\sid="([^"]+)"', h.group(2))
+                if idm:
+                    hid = idm.group(1)
+                else:
+                    hid = "tabela-naslov-%d" % (len(izmene) + 1)
+                    izmene.append((main + h.start() + 3, main + h.start() + 3, ' id="%s"' % hid))
+                izmene.append((poc + 6, poc + 6, ' aria-labelledby="%s"' % hid))
+        if not re.search(r"<th[\s>]", telo):
+            r = re.search(r"<tr\b[^>]*>(.*?)</tr>", telo, flags=re.S)
+            if r:
+                celije = re.findall(r"<td\b[^>]*>(.*?)</td>", r.group(1), flags=re.S)
+                if celije and all(not _bez_oznaka(c) or re.match(r"^\s*(<p>\s*)?<(strong|b|h[1-6])\b", c) for c in celije):
+                    red = r.group(0)
+                    novi = re.sub(r"<td\b", '<th scope="col"', red).replace("</td>", "</th>")
+                    a = poc + len("<table") + len(atr) + 1 + r.start()
+                    izmene.append((a, a + len(red), novi))
+    for a, b, t in sorted(izmene, key=lambda x: (x[0], x[1]), reverse=True):
+        s = s[:a] + t + s[b:]
+    return s
+
+
+def pristupacnost_dorada(s, pismo):
+    return _tabele(_opisni_linkovi(_najava_nove_kartice(s, pismo)))
 
 def bez_mrtvih_linkova(s):
     """Spoljni linkovi koji više ne rade (src/podaci/mrtvi-linkovi.json): ostaje tekst, bez linka."""
@@ -4045,7 +4152,7 @@ def lista_fajlova(fajlovi):
         ext = (os.path.splitext(unquote(f["put"]))[1][1:] or "fajl").upper()
         gid = grupa_fajla(n, ext)
         if gid == "udruzenje":   # dokumenti o udruženju ostaju lista linkova, bez naslovnica
-            li = '<li><a href="%s" title="%s"><span class="tip">%s</span><span class="fajl-naslov">%s</span></a></li>' % (fajl(f["put"]), html.escape(n), html.escape(ext), html.escape(n))
+            li = '<li><a href="%s"><span class="tip">%s</span><span class="fajl-naslov">%s</span></a></li>' % (fajl(f["put"]), html.escape(ext), html.escape(n))
         else:   # kartica sa sličicom prve strane (alati/dokumenti-naslovne.py)
             li = kartica_materijala(html.escape(n), pdf=fajl(f["put"]), strana=strane.get(unquote(f["put"])), tip=html.escape(ext))
         grupe.setdefault(gid, []).append(li)
@@ -5191,7 +5298,7 @@ def napravi():
                 indeks_pretrage[pismo].append(stavka_pretrage(s, ime))
                 if ime not in ("privatnost.html", "index.html"):
                     tekst_pretrage[pismo][ime] = reci_za_pretragu(s)
-            s = prvi_ekran(dodaj_image_reveal(verzija_slika(uz_avif(odgovorne_svuda(bez_mrtvih_linkova(s))))))
+            s = prvi_ekran(dodaj_image_reveal(verzija_slika(uz_avif(odgovorne_svuda(pristupacnost_dorada(bez_mrtvih_linkova(s), pismo))))))
             cilj = os.path.join(DIST, PREFIKS[pismo], ime)
             with open(cilj, "w", encoding="utf-8") as f:
                 f.write(s)
