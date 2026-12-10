@@ -1,10 +1,43 @@
-/* Kratko obaveštenje (Primer Toast): potvrda radnje („Link je kopiran“). Zona je role="status" aria-live="polite",
-   pa čitač ekrana pročita poruku. Obaveštenje ne sadrži jedino mesto za važnu radnju (WCAG 2.2.1). */
-.tost-zona{ position: fixed; z-index: 1000; inset-inline: var(--space-4); bottom: var(--space-4); display: flex; flex-direction: column; align-items: center; gap: var(--space-2); pointer-events: none; }
-.tost{ border: 1px solid var(--border-color-emphasis); display: flex; align-items: center; gap: var(--space-3); max-width: 28rem; padding: var(--space-3) var(--space-4); border-radius: var(--border-radius-medium); background: var(--bg-color-emphasis); color: var(--fg-color-on-emphasis); box-shadow: var(--shadow-floating-small); font-size: var(--font-size-body-medium); line-height: var(--line-height-body-medium); pointer-events: auto; animation: tost-ulaz .2s ease-out; }
-.tost .ikonica{ color: inherit; }
-.tost-uspeh{ border-inline-start: 4px solid var(--bg-color-success-emphasis); }
-.tost-greska{ border-inline-start: 4px solid var(--border-color-danger-emphasis); }
-.tost-zatvori{ margin-inline-start: auto; padding: var(--space-1); border: 0; border-radius: var(--border-radius-small); background: none; color: inherit; cursor: pointer; }
-@keyframes tost-ulaz{ from{ opacity: 0; transform: translateY(8px); } to{ opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce){ .tost{ animation: none; } }
+/* Plutajuće obaveštenje (Primer Toast/Banner): ishod radnje u obrascu („Proverite e-poštu“, „Prijava nije uspela“,
+   „Link je kopiran“). Pravi ga site.js funkcijom orsBaner({ vrsta, naslov, tekst }), zajedničkom za sve obrasce.
+   - Stoji 24 px ispod glavnog menija (--tost-vrh računa site.js iz donje ivice zaglavlja), na sredini, iznad sadržaja.
+   - Nestaje sam posle nekoliko sekundi; vreme stoji dok je miš ili fokus na obaveštenju i dok je kartica u pozadini
+     (WCAG 2.2.1). X ga zatvara odmah, kao i Esc kad je fokus u njemu. Fokus se nikad ne pomera sam.
+   - Uspeh je u zoni role="status" (čita se kad čitač završi), greška u zoni role="alert" (čita se odmah).
+   - Boje samo iz semantic tokena; pozadina je neprovidna (muted boja preko podloge), pa se tekst ispod ne vidi. */
+.tost-zona{ --tost-vrh: var(--space-6); position: fixed; z-index: 1000; top: var(--tost-vrh); inset-inline: var(--space-4); display: flex; flex-direction: column; align-items: center; pointer-events: none; }
+.tost-zona > [role]{ width: 100%; display: flex; flex-direction: column; align-items: center; gap: var(--space-2); }
+/* prazna zona ne pravi razmak, da prvo obaveštenje bude tačno 24 px ispod menija */
+.tost-zona > [role]:not(:empty) ~ [role]:not(:empty){ margin-top: var(--space-2); }
+
+.tost{ --tost-boja: var(--fg-color-accent); --tost-pozadina: var(--brand-color-primary-muted); --tost-ivica: var(--border-color-default);
+  pointer-events: auto; box-sizing: border-box; width: min(100%, 36rem); display: grid; grid-template-columns: auto 1fr auto; align-items: start; gap: var(--space-3);
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-4); border: 1px solid var(--tost-ivica); border-radius: var(--border-radius-large);
+  background: linear-gradient(var(--tost-pozadina), var(--tost-pozadina)), var(--bg-color-default); color: var(--fg-color-default);
+  box-shadow: var(--shadow-floating-small); font: var(--font-body-medium); animation: tost-ulaz var(--tost-trajanje-ulaza, .2s) ease-out; }
+.tost-uspeh{ --tost-boja: var(--fg-color-success); --tost-pozadina: var(--bg-color-success-muted); --tost-ivica: var(--border-color-success-muted); }
+.tost-greska{ --tost-boja: var(--fg-color-danger); --tost-pozadina: var(--bg-color-danger-muted); --tost-ivica: var(--border-color-danger-muted); }
+.tost-upozorenje{ --tost-boja: var(--fg-color-attention); --tost-pozadina: var(--bg-color-attention-muted); --tost-ivica: var(--border-color-attention-muted); }
+
+.tost-ikonica{ display: flex; color: var(--tost-boja); padding-block: 2px; }
+.tost-ikonica svg{ width: 1rem; height: 1rem; }
+.tost-tekst{ min-width: 0; overflow-wrap: anywhere; }
+.tost-tekst p{ margin: 0; }
+.tost-tekst a{ color: inherit; }
+.tost-zatvori{ display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; margin: -0.25rem -0.125rem -0.25rem 0; padding: 0; border: 0; border-radius: var(--border-radius-medium);
+  background: none; color: var(--fg-color-muted); cursor: pointer; }
+.tost-zatvori:hover{ background: var(--control-transparent-bg-color-hover); color: var(--fg-color-default); }
+.tost-zatvori:focus-visible{ outline: 2px solid var(--focus-outline-color); outline-offset: 0; }
+.tost-zatvori svg{ width: 1rem; height: 1rem; }
+
+.tost.tost-izlazi{ animation: tost-izlaz .15s ease-in forwards; }
+@keyframes tost-ulaz{ from{ opacity: 0; transform: translateY(-8px); } to{ opacity: 1; transform: none; } }
+@keyframes tost-izlaz{ to{ opacity: 0; transform: translateY(-8px); } }
+/* Smanji pokrete (sistem ili panel Prikaz): bez klizanja, obaveštenje se samo pojavi i nestane */
+@media (prefers-reduced-motion: reduce){ html:not(.pokreti) :is(.tost, .tost.tost-izlazi){ animation: none; } }
+html.mirno :is(.tost, .tost.tost-izlazi){ animation: none; }
+
+/* Primer stranice komponente.html: obaveštenje u toku teksta, ne pluta */
+.tost-primer{ position: static; inset: auto; pointer-events: auto; gap: var(--space-2); }
+
+@media print{ .tost-zona{ display: none; } }

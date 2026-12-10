@@ -1,0 +1,45 @@
+{
+ "stranica": "prijava na bilten (podnožje i bilten.html): poruke i stanja, 10. 12. 2026",
+ "segmenti": [
+  {
+   "sr": "<span class=\"⟦0⟧\" data-stanje=\"⟦1⟧\">Prijavite se</span><span class=\"⟦2⟧\" data-stanje=\"⟦3⟧\"><span class=\"⟦4⟧\" aria-hidden=\"⟦5⟧\"></span>Šaljemo…</span>",
+   "en": "<span class=\"⟦0⟧\" data-stanje=\"⟦1⟧\">Subscribe</span><span class=\"⟦2⟧\" data-stanje=\"⟦3⟧\"><span class=\"⟦4⟧\" aria-hidden=\"⟦5⟧\"></span>Sending…</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<span data-greska=\"⟦0⟧\" hidden>Upišite adresu e-pošte.</span><span data-greska=\"⟦1⟧\" hidden>Upišite ispravnu adresu e-pošte, na primer ime@primer.rs.</span>",
+   "en": "<span data-greska=\"⟦0⟧\" hidden>Enter your email address.</span><span data-greska=\"⟦1⟧\" hidden>Enter a valid email address, for example name@example.com.</span>",
+   "proveren": false
+  },
+  {
+   "sr": "Ispravite adresu",
+   "en": "Fix the address",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Nema veze sa internetom.</strong> Proverite vezu i pokušajte ponovo. Adresa je ostala upisana.",
+   "en": "<strong>No internet connection.</strong> Check your connection and try again. Your address is still filled in.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Trenutno stiže previše prijava.</strong> Pokušajte ponovo za sat vremena ili nam pišite na <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "en": "<strong>We are receiving too many sign-ups right now.</strong> Please try again in an hour or write to us at <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Mejl za potvrdu nije poslat.</strong> Pokušajte ponovo za nekoliko minuta ili nam pišite na <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "en": "<strong>The confirmation email was not sent.</strong> Please try again in a few minutes or write to us at <a href=\"⟦0⟧\">udruzenje@ors.rs</a>.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>Provera zaštite od robota nije uspela.</strong> Sačekajte trenutak i pokušajte ponovo.",
+   "en": "<strong>The spam protection check failed.</strong> Wait a moment and try again.",
+   "proveren": false
+  },
+  {
+   "sr": "Da li ste mislili",
+   "en": "Did you mean",
+   "proveren": false
+  }
+ ]
+}

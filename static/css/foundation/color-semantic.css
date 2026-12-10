@@ -54,6 +54,7 @@
   --fg-color-default: var(--color-gray-11);
   --fg-color-muted: var(--color-gray-8);
   --fg-color-on-emphasis: var(--color-gray-0);
+  --fg-color-success: var(--color-green-7);
   --fg-color-warning: var(--color-yellow-5);
   --fg-color-white: var(--color-gray-0);
   --focus-outline-color: var(--color-pink-7);

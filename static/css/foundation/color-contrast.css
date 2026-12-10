@@ -39,6 +39,7 @@ html.visok-kontrast {
   --fg-color-accent: var(--color-pink-8);
   --fg-color-attention: var(--color-orange-6);
   --fg-color-danger: var(--color-red-11);
+  --fg-color-success: var(--color-green-8);
   --fg-color-default: var(--color-gray-12);
   --fg-color-muted: var(--color-gray-9);
   --fg-color-warning: var(--color-orange-6);
@@ -87,6 +88,7 @@ html.visok-kontrast[data-tema="tamna"] {
   --fg-color-accent: var(--color-pink-1);
   --fg-color-attention: var(--color-yellow-2);
   --fg-color-danger: var(--color-red-2);
+  --fg-color-success: var(--color-green-2);
   --fg-color-default: var(--color-plum-1);
   --fg-color-muted: var(--color-plum-3);
   --fg-color-warning: var(--color-orange-0);
