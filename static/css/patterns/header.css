@@ -9,6 +9,9 @@
 
 .topbar .helper-tel{ display: inline-flex; gap: 6px; align-items: center; }
 
+/* WCAG 2.5.8: mesto za dodir najmanje 24 px visine */
+.topbar .helper-tel a{ display: inline-block; min-height: 24px; padding-block: 2px; }
+
 .topbar .alati{ display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
 
 .topbar button{ white-space: nowrap;

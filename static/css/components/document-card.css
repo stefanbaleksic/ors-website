@@ -113,3 +113,6 @@ html[data-tema="tamna"] .okvir-pdf .okvir-naslovna{ background: var(--document-c
 .fajlovi-grupa > .fajlovi-kartice{ padding: 18px 16px !important; margin: 0 !important; }
 
 .fajlovi-kartice > li[hidden]{ display: none; }
+
+/* lista linkova (bez naslovnica) prikazuje ceo naziv: nema više title oblačića */
+.fajlovi-svi li > a > .fajl-naslov{ display: block; -webkit-line-clamp: unset; line-clamp: none; overflow: visible; }

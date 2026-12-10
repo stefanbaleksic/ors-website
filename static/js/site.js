@@ -1588,6 +1588,13 @@ document.querySelectorAll('[data-stampaj]').forEach(function (b) {
   var lang = document.documentElement.lang, en = lang === 'en', cir = lang === 'sr-Cyrl';
   var skr = document.querySelector('script[data-obrasci]'), OBRASCI = skr ? skr.getAttribute('data-obrasci') : '';
   var otvoreno = 0, vratiNa = null, link = null;
+  /* bez JavaScript-a ovo je mejl-link; kad dijalog radi, postaje pravo dugme (Gestalt/ARIA: nativni <button>, ne link koji otvara prozor) */
+  document.querySelectorAll('a[data-prijava-problem]').forEach(function (a) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = a.className + ' link-dugme'; b.innerHTML = a.innerHTML;
+    b.setAttribute('data-prijava-problem', ''); b.setAttribute('aria-haspopup', 'dialog');
+    a.parentNode.replaceChild(b, a);
+  });
   document.querySelectorAll('[data-prijava-problem]').forEach(function (a) {
     a.addEventListener('click', function (e) {
       e.preventDefault(); link = a; vratiNa = document.activeElement;
