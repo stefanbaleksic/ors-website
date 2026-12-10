@@ -14,10 +14,31 @@
 
 .bilten-prijava .greska{ display: flex; gap: 6px; align-items: center; margin: 0; color: var(--fg-color-danger); font: var(--font-body-medium); font-weight: var(--font-weight-semibold); }
 
+/* prazan red za grešku ne zauzima mesto (aria-live ostaje u stranici, da se poruka pročita kad se pojavi) */
+.bilten-prijava .greska:not(:has(> :not([hidden]))){ display: none; }
+
+/* Dugme: tokom slanja „Šaljemo…“ i mali krug; obe oznake stoje na istom mestu, pa se širina dugmeta ne menja */
+.bilten-prijava .bilten-dugme{ display: inline-grid; place-items: center; justify-content: center; }
+.bilten-dugme-tekst{ grid-area: 1 / 1; display: inline-flex; align-items: center; gap: var(--space-2); }
+.bilten-dugme .ucitavanje{ --ucitavanje-velicina: 1rem; border-color: currentColor; border-top-color: transparent; }
+.bilten-dugme-tekst[data-stanje="salje"]{ visibility: hidden; }
+.bilten-dugme[aria-busy="true"]{ cursor: progress; }
+.bilten-dugme[aria-busy="true"] .bilten-dugme-tekst[data-stanje="mirno"]{ visibility: hidden; }
+.bilten-dugme[aria-busy="true"] .bilten-dugme-tekst[data-stanje="salje"]{ visibility: visible; }
+
+/* „Da li ste mislili ime@gmail.com?“ (česte greške u domenu) */
+.bilten-predlog{ margin: 0; font: var(--font-body-medium); }
+.bilten-predlog bdi{ font-weight: var(--font-weight-semibold); }
+.bilten-predlog-dugme{ padding: 0; border: 0; background: none; color: inherit; font: inherit; font-weight: var(--font-weight-semibold); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.bilten-predlog-dugme:focus-visible{ outline: 2px solid var(--focus-outline-color); outline-offset: 2px; border-radius: var(--border-radius-small); }
+
 /* zamka za robote: polje koje ljudi ne vide i ne mogu da dosegnu tastaturom */
 .bilten-zamka{ position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-.bilten-status{ background: var(--bg-color-success-muted); border: 1px solid var(--border-color-success-muted); border-radius: var(--border-radius-medium); color: var(--fg-color-default); padding: var(--space-3) var(--space-4); font: var(--font-body-medium); }
+/* Ishod na stranicama potvrde i odjave (glavni sadržaj stranice, pa ostaje na mestu): zeleno uspeh, crveno greška, neutralno uputstvo */
+.bilten-status{ background: var(--bg-color-muted); border: 1px solid var(--border-color-default); border-radius: var(--border-radius-medium); color: var(--fg-color-default); padding: var(--space-3) var(--space-4); font: var(--font-body-medium); }
+.bilten-status[data-vrsta="uspeh"]{ background: var(--bg-color-success-muted); border-color: var(--border-color-success-muted); }
+.bilten-status[data-vrsta="greska"]{ background: var(--bg-color-danger-muted); border-color: var(--border-color-danger-muted); }
 
 .bilten-status p{ margin: 0; }
 

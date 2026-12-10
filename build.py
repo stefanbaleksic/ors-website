@@ -430,7 +430,7 @@ def meni_html(aktivan):
     return "".join(out)
 
 
-IKONE = {k: OCTICONS[k] for k in ("knjiga", "razgovor", "kalendar", "porodica", "srce")}   # Primer Octicons
+IKONE = {k: OCTICONS[k] for k in ("knjiga", "razgovor", "kalendar", "porodica", "srce", "kvacica", "upozorenje")}   # Primer Octicons
 
 
 KOL_TRAKA = """<div class="kolacici" id="kolacici" role="region" aria-labelledby="kol-naslov" hidden>
@@ -4498,15 +4498,21 @@ def bilten_forma(pref, naslov_nivo=None):
     bez JavaScript-a ili bez OBRASCI_URL obrazac priprema mejl udruženju. pref razlikuje više obrazaca na istoj stranici."""
     return ('<form class="bilten-prijava" data-bilten action="mailto:udruzenje@ors.rs?subject=Prijava%20na%20bilten" method="post" enctype="text/plain" novalidate' + WEBMCP_BILTEN + '>'
             '<label class="bilten-oznaka" for="{p}-eposta">Vaša e-pošta</label>'
-            '<div class="bilten-red"><input class="polje" id="{p}-eposta" name="eposta" type="email" autocomplete="email" inputmode="email" spellcheck="false" required aria-describedby="{p}-opis {p}-greska">'
-            '<button type="submit" class="dugme dugme-roze">Prijavite se</button></div>'
-            '<p class="greska" id="{p}-greska" hidden>Upišite ispravnu adresu e-pošte, na primer ime@primer.rs.</p>'
+            '<div class="bilten-red"><input class="polje" id="{p}-eposta" name="eposta" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="254" required aria-describedby="{p}-opis">'
+            '<button type="submit" class="dugme dugme-roze bilten-dugme"><span class="bilten-dugme-tekst" data-stanje="mirno">Prijavite se</span>'
+            '<span class="bilten-dugme-tekst" data-stanje="salje"><span class="ucitavanje ucitavanje-malo" aria-hidden="true"></span>Šaljemo…</span></button></div>'
+            '<p class="greska" id="{p}-greska" aria-live="polite"><span data-greska="prazno" hidden>Upišite adresu e-pošte.</span><span data-greska="neispravno" hidden>Upišite ispravnu adresu e-pošte, na primer ime@primer.rs.</span></p>'
+            '<p class="bilten-predlog" id="{p}-predlog" hidden><span id="{p}-predlog-tekst"><span>Da li ste mislili</span> <bdi data-predlog-adresa></bdi>?</span> <button type="button" class="bilten-predlog-dugme" aria-describedby="{p}-predlog-tekst" data-predlog-primeni>Ispravite adresu</button></p>'
             '<p class="bilten-opis" id="{p}-opis">Jednom mesečno, bez reklama. Poslaćemo vam mejl za potvrdu, a odjava je jednim klikom u svakom biltenu. <a href="privatnost.html#bilten">Kako čuvamo adresu</a></p>'
             '<div class="bilten-zamka" aria-hidden="true"><label for="{p}-web">Ne popunjavajte</label><input id="{p}-web" name="_web" tabindex="-1" autocomplete="off" toolparamdescription="Spam trap. Always leave empty."></div>'
             '<div class="turnstile-mesto" data-turnstile-mesto></div>'
-            '<div class="bilten-status" role="status" tabindex="-1" hidden></div>'
+            # poruke za plutajuće obaveštenje (site.js orsBaner); ovde su da bi ih build preveo na ćirilicu i engleski
             '<p hidden data-bilten-poruka="poslato"><strong>Proverite e-poštu.</strong> Poslali smo vam link za potvrdu. Bilten počinje da stiže tek kada kliknete na njega. Ako mejl ne stigne za nekoliko minuta, pogledajte i folder za neželjenu poštu.</p>'
             '<p hidden data-bilten-poruka="greska"><strong>Prijava nije uspela.</strong> Pokušajte ponovo za nekoliko minuta ili nam pišite na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>.</p>'
+            '<p hidden data-bilten-poruka="mreza"><strong>Nema veze sa internetom.</strong> Proverite vezu i pokušajte ponovo. Adresa je ostala upisana.</p>'
+            '<p hidden data-bilten-poruka="previse"><strong>Trenutno stiže previše prijava.</strong> Pokušajte ponovo za sat vremena ili nam pišite na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>.</p>'
+            '<p hidden data-bilten-poruka="mejl-nije-poslat"><strong>Mejl za potvrdu nije poslat.</strong> Pokušajte ponovo za nekoliko minuta ili nam pišite na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>.</p>'
+            '<p hidden data-bilten-poruka="zastita"><strong>Provera zaštite od robota nije uspela.</strong> Sačekajte trenutak i pokušajte ponovo.</p>'
             '<p hidden data-bilten-poruka="mejl">Trebalo bi da se otvori program za e-poštu sa porukom za prijavu. Ako se ne otvori, pišite na <a href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a>.</p>'
             '</form>').replace("{p}", pref)
 

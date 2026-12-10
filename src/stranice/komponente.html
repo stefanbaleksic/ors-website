@@ -74,12 +74,13 @@
       <p class="prazno-akcija"><a class="dugme" href="#prazno">Pretplatite se</a></p>
     </div>
 
-    <h2 id="tost">Kratko obaveštenje (toast)</h2>
-    <p>Potvrda radnje koja sama nestane. Zona ima <code>role="status"</code>, pa je čitač ekrana pročita. Ovde je prikazana u tekstu, na sajtu stoji pri dnu ekrana.</p>
-    <div class="stek stek-gusto stek-pocetak">
-      <div class="tost tost-uspeh"><span class="ikonica">{{IKONA:srce}}</span>Link je kopiran.</div>
-      <div class="tost tost-greska">Poruka nije poslata. Pokušajte ponovo.</div>
+    <h2 id="tost">Plutajuće obaveštenje (toast)</h2>
+    <p>Ishod radnje u obrascu: uspeh je zelen, greška crvena. Na sajtu pluta 24 px ispod glavnog menija, nestaje sam posle nekoliko sekundi i ima X za zatvaranje. Vreme stoji dok je miš ili fokus na obaveštenju. Uspeh čita zona <code>role="status"</code>, grešku zona <code>role="alert"</code>; fokus se ne pomera. Pravi ga <code>orsBaner()</code> u site.js, isti za sve obrasce.</p>
+    <div class="tost-zona tost-primer">
+      <div class="tost tost-uspeh"><span class="tost-ikonica">{{IKONA:kvacica}}</span><div class="tost-tekst"><p><strong>Proverite e-poštu.</strong> Poslali smo vam link za potvrdu.</p></div></div>
+      <div class="tost tost-greska"><span class="tost-ikonica">{{IKONA:upozorenje}}</span><div class="tost-tekst"><p><strong>Prijava nije uspela.</strong> Pokušajte ponovo za nekoliko minuta.</p></div></div>
     </div>
+    <p class="stek stek-red"><button type="button" class="dugme dugme-obrub" data-tost-primer="uspeh">Prikaži uspeh</button><button type="button" class="dugme dugme-obrub" data-tost-primer="greska">Prikaži grešku</button></p>
 
     <h2 id="ucitavanje">Učitavanje (spinner)</h2>
     <p class="stek stek-red"><span class="ucitavanje ucitavanje-malo" role="img" aria-label="Učitava se"></span><span class="ucitavanje" role="img" aria-label="Učitava se"></span></p>
