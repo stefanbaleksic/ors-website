@@ -1,5 +1,13 @@
 [
   {
+    "datum": "2026-12-18",
+    "naslov": "Meni za označeni tekst",
+    "opis": "Označite deo teksta mišem ili prstom. Pojavi se meni sa četiri dugmeta: Čitaj naglas, Kopiraj, Podeli i Pretraži. Podeli daje link koji otvara stranicu baš na tom delu teksta.",
+    "link": "vodic-10-koraka.html",
+    "naslov_en": "Menu for selected text",
+    "opis_en": "Select part of a text with your mouse or finger. A menu with four buttons appears: Read aloud, Copy, Share and Search. Share gives a link that opens the page right at that part of the text."
+  },
+  {
     "datum": "2026-12-07",
     "naslov": "Volontiranje, saradnja sa kompanijama i prijava na događaje",
     "opis": "Nove stranice Postanite volonter i Za kompanije i partnere, sa obrascima za prijavu i upit. Na događaje koji primaju prijave sada možete da se prijavite preko sajta i dobijete potvrdu mejlom.",
