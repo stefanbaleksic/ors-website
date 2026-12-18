@@ -1,0 +1,40 @@
+/* Meni za označeni tekst (site.js „Meni za označeni tekst“): kad posetilac označi tekst u sadržaju stranice,
+   iznad oznake (na telefonu ispod, da ne pokrije meni telefona) pojavi se traka sa radnjama:
+   Čitaj naglas, Kopiraj, Podeli (link do označenog dela) i Pretraži (sajt).
+   - Tamna traka (emphasis), kao meni pregledača; boje samo iz semantic tokena.
+   - Tasterom Tab fokus ulazi u traku, strelice idu po dugmadima, Esc je zatvara i vraća fokus.
+   - Nema senke na hover, ništa se ne pomera (pravila mikrointerakcija); uz „Smanji pokrete“ nema ni utapanja. */
+.izbor-meni{ position: absolute; z-index: 900; top: 0; left: 0; display: flex; align-items: stretch; padding: var(--space-1);
+  background: var(--bg-color-emphasis); color: var(--fg-color-on-emphasis); border: 1px solid var(--border-color-on-emphasis-muted);
+  border-radius: var(--border-radius-large); box-shadow: var(--shadow-floating-large); font: var(--font-body-medium);
+  animation: izbor-meni-ulaz .14s ease-out; max-width: calc(100vw - 16px); box-sizing: border-box; }
+.izbor-meni[hidden]{ display: none; }
+
+.izbor-meni button{ display: inline-flex; align-items: center; gap: var(--space-2); min-height: 40px; padding: 0 var(--space-3);
+  font: inherit; font-weight: var(--font-weight-semibold); white-space: nowrap; color: inherit; background: transparent; border: 0;
+  border-radius: var(--border-radius-medium); cursor: pointer; }
+.izbor-meni button + button{ position: relative; margin-left: 1px; }
+/* tanka crta između dugmadi, kao na slici koju je Stefan poslao */
+.izbor-meni button + button::before{ content: ""; position: absolute; left: -1px; top: 10px; bottom: 10px; width: 1px; background: var(--border-color-on-emphasis-muted); }
+.izbor-meni button:hover{ background: var(--bg-color-on-emphasis-hover); }
+.izbor-meni button:hover::before, .izbor-meni button:hover + button::before{ opacity: 0; }
+.izbor-meni button:focus-visible{ outline: 2px solid var(--fg-color-on-emphasis); outline-offset: -2px; }
+.izbor-meni button:active{ transform: scale(.97); }
+.izbor-meni svg{ width: 16px; height: 16px; flex: none; }
+.izbor-meni [aria-pressed="true"]{ background: var(--bg-color-on-emphasis-muted); }
+
+/* Uski telefoni: ikonica iznad natpisa, da sva četiri dugmeta stanu u jedan red */
+@media (max-width: 543.98px) {
+  .izbor-meni button{ flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; min-width: 64px; padding: 4px var(--space-2); font-size: .8125rem; }
+  .izbor-meni button + button::before{ top: 12px; bottom: 12px; }
+}
+
+@keyframes izbor-meni-ulaz { from { opacity: 0; } to { opacity: 1; } }
+html.mirno .izbor-meni{ animation: none; }
+html.mirno .izbor-meni button:active{ transform: none; }
+
+@media (forced-colors: active) {
+  .izbor-meni{ border: 2px solid CanvasText; }
+  .izbor-meni button:focus-visible{ outline-color: Highlight; }
+}
+@media print { .izbor-meni{ display: none !important; } }
