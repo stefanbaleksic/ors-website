@@ -1,0 +1,86 @@
+{
+  "naslov": "Bol u leđima",
+  "meni": "bolesti",
+  "opis": "Zašto bole leđa, šta pomaže i koji znaci traže hitan pregled, uz video sa vežbama.",
+  "uvod": "Bol u donjem delu leđa je čest i najčešće nije opasan.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Bol u zglobu",
+      "link": "bol-u-zglobu.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "28. 12. 2026: tekst sa sajta reumatologija.rs (dozvola dr Ivice Jeremića), skraćen i pojednostavljen; čeka njegovu potvrdu (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Tekst je preuzet sa sajta <a href=\"https://www.reumatologija.rs/simptomi/bol-u-ledjima/\" rel=\"noopener\">reumatologija.rs</a>, uz dozvolu dr Ivice Jeremića, reumatologa. ORS ga je skratio i pojednostavio. Tekst ne zamenjuje pregled kod lekara.</p></div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>U svakom trenutku leđa bole oko 15 od 100 ljudi. Bol je najčešći kod ljudi koji rade, mnogo sede i malo se kreću.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada da odmah tražite pomoć",
+      "nivo": "2",
+      "id": "hitno",
+      "u_sadrzaju": "Kada da odmah tražite pomoć"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Noga vam slabi ili je utrnuo deo oko međice.</li>\n<li>Ne možete da zadržite mokraću ili stolicu, ili ne možete da mokrite.</li>\n<li>Imate temperaturu ili naglo mršavite bez razloga.</li>\n<li>Bol je počeo posle pada ili povrede.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Tri najčešće vrste bola",
+      "nivo": "2",
+      "id": "vrste",
+      "u_sadrzaju": "Tri najčešće vrste bola"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong>Običan bol u leđima:</strong> umeren je i ne širi se niz nogu. Ujutru ste ukočeni samo kratko. Stres i sedenje ga pogoršavaju. Najviše pomažu vežbe za mišiće leđa.</li>\n<li><strong>Pritisnut nerv:</strong> bol je jak i ide od krsta niz zadnju stranu noge. Često počne kad podignete teret u lošem položaju. Prvo se leči bol, a zatim se postepeno uvode vežbe.</li>\n<li><strong>Prelom pršljena:</strong> bol je veoma jak. Najčešći je kod starijih žena sa <a href=\"bolest-osteoporoza.html\">osteoporozom</a>. Vidi se na rendgenu. Uz bol se leči i osteoporoza, da se prelom ne ponovi.</li>\n</ul>\n<p>Ako su leđa jače ukočena ujutru i bol popušta kad se krećete, recite to lekaru. Tako može da počne <a href=\"bolest-aksijalni-spondiloartritis.html\">aksijalni spondiloartritis</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe za leđa",
+      "nivo": "2",
+      "id": "vezbe",
+      "u_sadrzaju": "Vežbe za leđa"
+    },
+    {
+      "_block": "video",
+      "youtube": "ywYhhUr8Wu4",
+      "naslov": "Vežbe za bol u leđima"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pre vežbanja pročitajte <a href=\"vezbe-uz-video.html#pre-pocetka\">kratka pravila</a>.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vezbe-uz-video.html\">Vežbe uz video za koleno, kuk, leđa, rame i vrat</a></p>\n<p><a href=\"bol-u-zglobu.html\">Bol u zglobu</a></p>\n<p><a href=\"jutro-i-san.html\">Lakše jutro i bolji san sa artritisom</a></p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}

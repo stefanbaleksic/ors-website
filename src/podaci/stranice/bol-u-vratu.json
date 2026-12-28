@@ -1,0 +1,97 @@
+{
+  "naslov": "Bol u vratu",
+  "meni": "bolesti",
+  "opis": "Običan bol u vratu i bol zbog pritisnutog nerva: kako da ih razlikujete i šta pomaže, uz video sa vežbama.",
+  "uvod": "Bol u vratu je čest i najčešće nije opasan. Vežbe pomažu da se ne vraća.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Bol u zglobu",
+      "link": "bol-u-zglobu.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "28. 12. 2026: tekst sa sajta reumatologija.rs (dozvola dr Ivice Jeremića), skraćen i pojednostavljen; čeka njegovu potvrdu (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Tekst je preuzet sa sajta <a href=\"https://www.reumatologija.rs/simptomi/bol-u-vratu/\" rel=\"noopener\">reumatologija.rs</a>, uz dozvolu dr Ivice Jeremića, reumatologa. ORS ga je skratio i pojednostavio. Tekst ne zamenjuje pregled kod lekara.</p></div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Oko dve trećine odraslih bar jednom u životu ima dug bol u vratu. Češći je kod žena.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Običan bol u vratu",
+      "nivo": "2",
+      "id": "obican",
+      "u_sadrzaju": "Običan bol u vratu"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Bol je umeren, a mišići vrata su zategnuti. Nekad boli i glava. U početku pomažu lekovi protiv bolova, a često i fizikalna terapija. Najvažnije su vežbe za vrat, jer dugoročno smanjuju bol i vraćaju pokretljivost.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Bol zbog pritisnutog nerva",
+      "nivo": "2",
+      "id": "nerv",
+      "u_sadrzaju": "Bol zbog pritisnutog nerva"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Disk u vratu može da pritisne nerv. Tada se bol širi u jednu ili obe ruke. Ruka može da trne, da slabije oseća ili da izgubi snagu. Lekar vas tada šalje na magnetnu rezonancu ili pregled nerava (EMG).</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada da se javite lekaru",
+      "nivo": "2",
+      "id": "lekar",
+      "u_sadrzaju": "Kada da se javite lekaru"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Odmah, ako ruka ili noga slabi ili trne.</li>\n<li>Odmah, ako uz bol imate temperaturu i ne možete da savijete vrat.</li>\n<li>Odmah, ako je bol počeo posle pada ili udarca.</li>\n<li>Ako bol ne prolazi, zakažite pregled.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe za vrat",
+      "nivo": "2",
+      "id": "vezbe",
+      "u_sadrzaju": "Vežbe za vrat"
+    },
+    {
+      "_block": "video",
+      "youtube": "kUev_VMjZ70",
+      "naslov": "Vežbe za bol u vratu"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pre vežbanja pročitajte <a href=\"vezbe-uz-video.html#pre-pocetka\">kratka pravila</a>.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vezbe-uz-video.html\">Vežbe uz video za koleno, kuk, leđa, rame i vrat</a></p>\n<p><a href=\"bol-u-zglobu.html\">Bol u zglobu</a></p>\n<p><a href=\"jutro-i-san.html\">Lakše jutro i bolji san sa artritisom</a></p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}

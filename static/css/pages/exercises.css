@@ -26,3 +26,6 @@
 .vezbe-pdf h2{ margin-top: 0; }
 
 .vezbe-pdf .pomoc{ font-size: .85rem; color: var(--fg-color-muted); margin-top: 12px; }
+
+/* Opisane vežbe jedna ispod druge (Vežbe uz video) */
+.tekst .koraci.vezbe-lista{ grid-template-columns: minmax(0, 1fr); margin: var(--space-4) 0; }

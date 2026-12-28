@@ -1,0 +1,21 @@
+/* Baner zahvalnosti sajtu koji nam je ustupio sadržaj (naslovna strana). Tekst levo, dugmad desno;
+   na telefonu jedno ispod drugog. Klase: .zahvalnost, .zahvalnost-znak, .zahvalnost-tekst. */
+.zahvalnost{
+  display: grid; gap: var(--space-5); align-items: center;
+  padding: var(--space-6) var(--space-5);
+  border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large);
+  background: var(--brand-color-secondary-muted);
+}
+.zahvalnost-znak{ display: grid; place-items: center; width: 64px; height: 64px; border-radius: var(--border-radius-large); background: var(--bg-color-default); color: var(--brand-color-primary); }
+.zahvalnost-znak svg{ width: 32px; height: 32px; }
+.zahvalnost-tekst h2{ margin: 0 0 var(--space-1); }
+.zahvalnost-tekst p{ margin: 0; max-width: 60ch; }
+.zahvalnost .dugmad{ display: flex; flex-wrap: wrap; gap: var(--space-3); margin: 0; }
+
+@media (max-width: 543.98px){
+  .zahvalnost .dugme{ width: 100%; }
+}
+@media (min-width: 1012px){
+  .zahvalnost{ grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--space-8); padding: var(--space-8); }
+  .zahvalnost .dugmad{ flex-direction: column; }
+}

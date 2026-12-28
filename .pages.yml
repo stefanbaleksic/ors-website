@@ -86,6 +86,7 @@ components:
           values:
             - { value: koraci, label: Veliki brojevi }
             - { value: tacke-lista, label: Lista sa tačkama na liniji }
+            - { value: koraci vezbe-lista, label: Vežbe jedna ispod druge }
       - name: stavke
         label: Koraci
         type: object
@@ -352,6 +353,12 @@ components:
           - { name: link, label: Link, type: string, required: true }
           - { name: rezeda, label: 'Rezeda (zelena) boja umesto roze', type: boolean }
 
+  b-video:
+    label: YouTube video
+    fields:
+      - { name: youtube, label: 'Link ka YouTube snimku', type: string, required: true }
+      - { name: naslov, label: 'Naziv snimka (piše ispod)', type: string, required: true }
+
   b-raspodela:
     label: 'Raspodela novca (odakle dolazi, na šta se troši)'
     fields:
@@ -476,6 +483,7 @@ content:
           - { name: kontakti, component: b-kontakti }
           - { name: prica, component: b-prica }
           - { name: veze, component: b-veze }
+          - { name: video, component: b-video }
           - { name: raspodela, component: b-raspodela }
           - { name: paketi, component: b-paketi }
           - { name: obrazac, component: b-obrazac }
@@ -797,6 +805,13 @@ content:
         format: json
         operations: { create: false, delete: false }
         fields: *polja-stranice
+      - name: stranica-vezbe-uz-video
+        label: 'Podrška › Vežbe uz video'
+        type: file
+        path: src/podaci/stranice/vezbe-uz-video.json
+        format: json
+        operations: { create: false, delete: false }
+        fields: *polja-stranice
       - name: stranica-podrska-kurs-samopomoci
         label: 'Podrška › Kurs samopomoći'
         type: file
@@ -887,6 +902,62 @@ content:
           label: "Svakodnevni život sa reumatskom bolešću"
           type: file
           path: src/podaci/stranice/svakodnevni-zivot.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-bol-u-zglobu
+          label: 'Bol u zglobu'
+          type: file
+          path: src/podaci/stranice/bol-u-zglobu.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-bol-u-kolenu
+          label: 'Bol u kolenu'
+          type: file
+          path: src/podaci/stranice/bol-u-kolenu.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-bol-u-kuku
+          label: 'Bol u kuku'
+          type: file
+          path: src/podaci/stranice/bol-u-kuku.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-bol-u-ledjima
+          label: 'Bol u leđima'
+          type: file
+          path: src/podaci/stranice/bol-u-ledjima.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-bol-u-vratu
+          label: 'Bol u vratu'
+          type: file
+          path: src/podaci/stranice/bol-u-vratu.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-bol-u-ramenu
+          label: 'Bol u ramenu'
+          type: file
+          path: src/podaci/stranice/bol-u-ramenu.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-sindrom-karpalnog-tunela
+          label: 'Sindrom karpalnog tunela'
+          type: file
+          path: src/podaci/stranice/sindrom-karpalnog-tunela.json
+          format: json
+          operations: { create: false, delete: false }
+          fields: *polja-stranice
+        - name: stranica-jutro-i-san
+          label: 'Lakše jutro i bolji san sa artritisom'
+          type: file
+          path: src/podaci/stranice/jutro-i-san.json
           format: json
           operations: { create: false, delete: false }
           fields: *polja-stranice

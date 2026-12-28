@@ -1,0 +1,119 @@
+{
+  "naslov": "Bol u ramenu",
+  "meni": "bolesti",
+  "opis": "Zašto boli rame, šta je PAHS, šta je zamrznuto rame i kako da sebi pomognete, uz video sa vežbama.",
+  "uvod": "Rame najčešće boli zbog tetiva oko zgloba, a ne zbog samog zgloba.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Bol u zglobu",
+      "link": "bol-u-zglobu.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "28. 12. 2026: tekst sa sajta reumatologija.rs (dozvola dr Ivice Jeremića), skraćen i pojednostavljen; čeka njegovu potvrdu (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Tekst je preuzet sa sajta <a href=\"https://www.reumatologija.rs/simptomi/bol-u-ramenu/\" rel=\"noopener\">reumatologija.rs</a>, uz dozvolu dr Ivice Jeremića, reumatologa. ORS ga je skratio i pojednostavio. Tekst ne zamenjuje pregled kod lekara.</p></div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Rame je najpokretljiviji zglob, ali i najmanje stabilan. Drže ga četiri mala mišića, kao manžetna oko glave kosti. Njihove tetive prolaze kroz uzak prostor, pa se lako oštete ili zapale.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada da odmah tražite pomoć",
+      "nivo": "2",
+      "id": "hitno",
+      "u_sadrzaju": "Kada da odmah tražite pomoć"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Bol u ramenu ide uz bol u grudima, gušenje ili hladan znoj. Pozovite 194, jer to može da bude infarkt.</li>\n<li>Bol je počeo posle pada ili ne možete da podignete ruku.</li>\n<li>Rame je crveno, toplo i otečeno ili imate temperaturu.</li>\n</ul>\n<p>Obratite pažnju i ako bol nije jači kad pokrećete rame. Tada bol može da dolazi iz vrata, grudi ili stomaka, pa zakažite pregled.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Najčešći uzroci",
+      "nivo": "2",
+      "id": "uzroci",
+      "u_sadrzaju": "Najčešći uzroci"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong>Tetive:</strong> tetiva može da se zapali, istroši ili pukne. Boli kad podižete ruku iznad glave. Ako je ruka i slaba, tetiva je možda pukla.</li>\n<li><strong>Sluzna kesica (burzitis):</strong> boli prednja ili bočna strana ramena. Često nastaje kad dugo radite sa podignutim rukama.</li>\n<li><strong>Kalcijum u tetivi:</strong> naslage kalcijuma mogu da izazovu nagao i jak bol. Vide se na rendgenu i obično se leče bez operacije.</li>\n<li><strong>Zamrznuto rame:</strong> rame boli i sve se teže pokreće. Češće je kod žena srednjih godina, kod dijabetesa i kod slabog rada štitne žlezde. Rano lečenje pomaže.</li>\n<li><strong>Artroza ramena:</strong> rame je ukočeno, slabije se pokreće i ponekad „škripi“.</li>\n<li><strong>Artritis:</strong> rame je otečeno, toplo i bolno. Najčešći uzrok je <a href=\"bolest-reumatoidni-artritis.html\">reumatoidni artritis</a>.</li>\n<li><strong>Nestabilno rame:</strong> glava kosti delom ili sasvim isklizne iz zgloba. Često se događa posle povrede.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta znači PAHS?",
+      "nivo": "2",
+      "id": "pahs",
+      "u_sadrzaju": "Šta znači PAHS?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>PAHS je skraćenica za latinski naziv periarthritis humeroscapularis. Lekar tako opisuje bolno rame kod kog je zapaljeno tkivo oko zgloba.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta možete sami",
+      "nivo": "2",
+      "id": "sami",
+      "u_sadrzaju": "Šta možete sami"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Primetite koji pokreti pojačavaju bol i izbegavajte ih neko vreme.</li>\n<li>Kratko odmorite rame. Zatim ga postepeno pokrećite, da se ne ukoči.</li>\n<li>Stavite hladnu ili toplu oblogu, šta vam više prija. Ako je rame toplo i otečeno, stavite hladnu.</li>\n<li>Nanesite gel protiv bolova.</li>\n<li>Pazite kako sedite i namestite radni sto prema sebi.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se leči",
+      "nivo": "2",
+      "id": "lecenje",
+      "u_sadrzaju": "Kako se leči"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Većina ljudi ozdravi uz lekove protiv bolova i fizikalnu terapiju. Ako je bol jak, lekar može da da injekciju kortikosteroida. Operacija je poslednji izbor.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe za rame",
+      "nivo": "2",
+      "id": "vezbe",
+      "u_sadrzaju": "Vežbe za rame"
+    },
+    {
+      "_block": "video",
+      "youtube": "41xEWkuJV7k",
+      "naslov": "Vežbe za bol u ramenu"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pre vežbanja pročitajte <a href=\"vezbe-uz-video.html#pre-pocetka\">kratka pravila</a>.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vezbe-uz-video.html\">Vežbe uz video za koleno, kuk, leđa, rame i vrat</a></p>\n<p><a href=\"bol-u-zglobu.html\">Bol u zglobu</a></p>\n<p><a href=\"jutro-i-san.html\">Lakše jutro i bolji san sa artritisom</a></p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}
