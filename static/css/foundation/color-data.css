@@ -33,6 +33,11 @@
   --category-8-fg-color: #4A4031;
   --category-8-accent-color: #B59B6A;
 
+  /* baner zahvalnosti: ORS plava (ista kao kategorija 1), ista i u tamnoj temi */
+  --thanks-bg-color: #1D4E89;
+  --thanks-shape-color: #4A90D9;
+  --thanks-hover-color: #E6F0FA;
+
   /* mapa podružnica */
   --map-sea-color: #eef4f8;
   --map-neighbor-color: #f6f7f8;
