@@ -18,7 +18,7 @@
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Sarađujemo sa Institutom za reumatologiju u Beogradu, Specijalnom bolnicom za reumatske bolesti u Novom Sadu, <a href=\"https://www.ures.org.rs/\">Udruženjem reumatologa Srbije (UReS)</a> i evropskim mrežama pacijenata. Pogledajte <a href=\"projekti.html#medjunarodna-saradnja\">međunarodnu saradnju</a>.</p>"
+      "sadrzaj": "<p>Sarađujemo sa Institutom za reumatologiju u Beogradu, Specijalnom bolnicom za reumatske bolesti u Novom Sadu, <a href=\"https://www.ures.org.rs/\">Udruženjem reumatologa Srbije (UReS)</a>, <a href=\"https://sgl.rs/\">Srpskom grupom za lupus (SGL)</a> i evropskim mrežama pacijenata. Pogledajte <a href=\"projekti.html#medjunarodna-saradnja\">međunarodnu saradnju</a>.</p>"
     },
     {
       "_block": "partneri",
@@ -32,7 +32,18 @@
           "visina": 450,
           "link": "https://www.ures.org.rs/",
           "logo": true,
-          "izvor": "Logo: <a href=\"https://www.ures.org.rs/\">ures.org.rs</a>"
+          "izvor": "Logo: <a href=\"https://www.ures.org.rs/\" data-notr>ures.org.rs</a>"
+        },
+        {
+          "naziv": "Srpska grupa za lupus (SGL)",
+          "opis": "lekari koji se bave lupusom, sarađuju sa grupom za lupus ORS-a",
+          "slika": "/static/ors-slike/partneri/srpska-grupa-za-lupus.webp",
+          "alt": "Logo Srpske grupe za lupus",
+          "sirina": 800,
+          "visina": 450,
+          "link": "https://sgl.rs/",
+          "logo": true,
+          "izvor": "Logo: <a href=\"https://sgl.rs/\" data-notr>sgl.rs</a>"
         },
         {
           "naziv": "Institut za reumatologiju, Beograd",
@@ -42,7 +53,7 @@
           "sirina": 800,
           "visina": 450,
           "link": "https://www.reumatologija.org.rs/",
-          "izvor": "Foto: <a href=\"https://www.reumatologija.org.rs/\">reumatologija.org.rs</a>"
+          "izvor": "Foto: <a href=\"https://www.reumatologija.org.rs/\" data-notr>reumatologija.org.rs</a>"
         },
         {
           "naziv": "Specijalna bolnica za reumatske bolesti Novi Sad",
