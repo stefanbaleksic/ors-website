@@ -91,6 +91,9 @@
 
 .mediji-logo img{ display: block; max-width: 100%; height: 120px; width: auto; margin: 0 auto 12px; object-fit: contain; }
 
+/* tamna tema: logo ostaje u izvornim bojama, na svetloj podlozi */
+html[data-tema="tamna"] .mediji-logo img{ padding: 10px 14px; background: var(--logo-plate-bg-color); border-radius: var(--border-radius-medium); }
+
 .mediji-logo p{ margin: 0; text-align: center; }
 
 .pocetna-pretraga input{

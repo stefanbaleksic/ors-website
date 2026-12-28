@@ -48,11 +48,11 @@
     },
     {
       "_block": "html",
-      "kod": "<ul class=\"mediji-logo\">\n  <li><img src=\"{{ROOT}}static/img/za-medije/ors-logo.png\" width=\"200\" height=\"120\" alt=\"Logo ORS-a\" loading=\"lazy\"><p><a href=\"{{ROOT}}static/img/za-medije/ors-logo.png\" download>Logo sa nazivom (PNG)</a></p></li>\n  <li><img src=\"{{ROOT}}static/img/za-medije/ors-znak.svg\" width=\"120\" height=\"120\" alt=\"Znak ORS-a: roze i rezeda krug\" loading=\"lazy\"><p><a href=\"{{ROOT}}static/img/za-medije/ors-znak.svg\" download>Znak (SVG, vektor)</a> · <a href=\"{{ROOT}}static/img/za-medije/ors-znak-512.png\" download>PNG</a></p></li>\n</ul>"
+      "kod": "<ul class=\"mediji-logo\">\n  <li><img src=\"{{ROOT}}static/img/za-medije/ors-logo.svg\" width=\"307\" height=\"120\" alt=\"Logo ORS-a sa punim nazivom udruženja\" loading=\"lazy\"><p><a href=\"{{ROOT}}static/img/za-medije/ors-logo.svg\" download>Logo sa nazivom (SVG, vektor)</a> · <a href=\"{{ROOT}}static/img/za-medije/ors-logo.png\" download>PNG</a></p></li>\n  <li><img src=\"{{ROOT}}static/img/za-medije/ors-znak.svg\" width=\"120\" height=\"120\" alt=\"Znak ORS-a: roze i rezeda krug\" loading=\"lazy\"><p><a href=\"{{ROOT}}static/img/za-medije/ors-znak.svg\" download>Znak (SVG, vektor)</a> · <a href=\"{{ROOT}}static/img/za-medije/ors-znak-512.png\" download>PNG</a></p></li>\n</ul>"
     },
     {
       "_block": "tekst",
-      "sadrzaj": "<p>Logo koristite u izvornim bojama, bez menjanja oblika, i ostavite oko njega malo praznog prostora. Za štampu u većoj rezoluciji ili originalni vektorski logo sa nazivom pišite nam na <a href=\"mailto:udruzenje@ors.rs?subject=Za%20medije%3A%20logo\">udruzenje@ors.rs</a>.</p>"
+      "sadrzaj": "<p>Logo koristite u izvornim bojama, bez menjanja oblika, i ostavite oko njega malo praznog prostora. Za štampu i velike formate koristite SVG. Ako vam treba drugi format, pišite nam na <a href=\"mailto:udruzenje@ors.rs?subject=Za%20medije%3A%20logo\">udruzenje@ors.rs</a>.</p>"
     },
     {
       "_block": "naslov",
