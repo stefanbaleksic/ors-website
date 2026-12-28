@@ -1,0 +1,197 @@
+{
+  "naslov": "Vežbe uz video za koleno, kuk, leđa, rame i vrat",
+  "meni": "podrska",
+  "opis": "Pet video snimaka sa vežbama i 13 opisanih vežbi za koleno, sa sajta reumatologija.rs. Radite ih kod kuće, svojim tempom.",
+  "uvod": "Pet snimaka i 13 opisanih vežbi za koleno. Možete da ih radite kod kuće.",
+  "mrvice": [
+    {
+      "tekst": "Podrška",
+      "link": "podrska.html"
+    },
+    {
+      "tekst": "Vežbe za članove",
+      "link": "podrska-vezbe.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "28. 12. 2026: tekst sa sajta reumatologija.rs (dozvola dr Ivice Jeremića), skraćen i pojednostavljen; čeka njegovu potvrdu (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Tekst je preuzet sa sajta <a href=\"https://www.reumatologija.rs/fizikalna-medicina/vezbe/\" rel=\"noopener\">reumatologija.rs</a>, uz dozvolu dr Ivice Jeremića, reumatologa. ORS ga je skratio i pojednostavio. Tekst ne zamenjuje pregled kod lekara.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pre nego što počnete",
+      "nivo": "2",
+      "id": "pre-pocetka",
+      "u_sadrzaju": "Pre nego što počnete"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Ove vežbe su bezbedne za većinu ljudi. Ako ste skoro imali operaciju, prelom ili povredu, prvo pitajte lekara.</li>\n<li>Prestanite ako osetite jači bol ili neprijatnost. Zatim se javite lekaru.</li>\n<li>Ne vežbajte zglob koji je otečen, topao ili crven dok ne razgovarate sa lekarom.</li>\n<li>Radite polako. Pokret ne sme da bude nagao.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe za koleno",
+      "nivo": "2",
+      "id": "koleno",
+      "u_sadrzaju": "Vežbe za koleno"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Jaki mišići oko kolena smanjuju bol i olakšavaju hod. Zato su vežbe važan deo lečenja artroze kolena.</p>"
+    },
+    {
+      "_block": "video",
+      "youtube": "Umi2DGIztaU",
+      "naslov": "Vežbe za bol u kolenu"
+    },
+    {
+      "_block": "koraci",
+      "stil": "koraci vezbe-lista",
+      "stavke": [
+        {
+          "naslov": "Ispravljanje kolena",
+          "tekst": "<p>Sedite na ravnu podlogu i ispružite noge. Kolenom „gurajte“ podlogu i zategnite prednji deo buta. Zadržite 5 sekundi. Ponovite 10 puta. Vežba je teža ako stopalo povučete ka sebi.</p>"
+        },
+        {
+          "naslov": "Podizanje ispružene noge",
+          "tekst": "<p>Sedite i oslonite se na laktove. Trup je pod uglom od 45 stepeni. Zategnite stopalo i list, pa podignite nogu do 45 stepeni. Zadržite 2 do 3 sekunde i spustite. Ponovite 10 puta.</p>"
+        },
+        {
+          "naslov": "Podizanje noge okrenute ka spolja",
+          "tekst": "<p>Ostanite u istom položaju. Celu nogu i stopalo okrenite ka spolja, pa podignite do 45 stepeni. Zadržite 2 do 3 sekunde i spustite. Ponovite 10 puta.</p>"
+        },
+        {
+          "naslov": "Podizanje noge okrenute ka unutra",
+          "tekst": "<p>Ostanite u istom položaju. Celu nogu okrenite ka unutra, pa podignite do 45 stepeni. Zadržite 2 do 3 sekunde i spustite. Ponovite 10 puta.</p>"
+        },
+        {
+          "naslov": "Podizanje karlice",
+          "tekst": "<p>Lezite na leđa, sa rukama pored tela. Savijte kolena. Stopala su u širini ramena. Polako podignite karlicu dok trup ne bude ravan. Zadržite 3 sekunde i spustite se. Karlica ne sme da se krivi u stranu. Ponovite 10 puta.</p>"
+        },
+        {
+          "naslov": "Podizanje karlice sa peškirom",
+          "tekst": "<p>Ovo je teža verzija prethodne vežbe. Pod stopala stavite urolan peškir ili valjak. Uradite isti pokret.</p>"
+        },
+        {
+          "naslov": "Ispravljanje noge na stolici",
+          "tekst": "<p>Sedite na stolicu ili ivicu kreveta, tako da noge vise. Leđa su prava. Polako ispravite jednu nogu i zategnite but i list. Zadržite 3 sekunde i spustite. Zatim uradite isto drugom nogom. Ponovite 10 puta svakom nogom.</p>"
+        },
+        {
+          "naslov": "Polučučanj",
+          "tekst": "<p>Vežbajte ispred stolice ili kreveta. Ako vas zaboli, možete odmah da sednete. Stolica treba da bude dovoljno visoka. Ruke ispružite ispred sebe, a leđa držite pravo. Polako se spustite, ali ne duboko. Dubok čučanj boli ako je koleno oštećeno.</p>"
+        },
+        {
+          "naslov": "Stiskanje lopte kolenima",
+          "tekst": "<p>Sedite na pod i oslonite se rukama. Između kolena stavite malu pilates loptu. Stisnite je, zadržite 3 sekunde i pustite. Ponovite 10 puta.</p>"
+        },
+        {
+          "naslov": "Širenje nogu sa trakom",
+          "tekst": "<p>Lezite na pod i provucite noge kroz elastičnu traku. Savijte noge pod uglom od 90 stepeni. Raširite kolena, zadržite 3 sekunde i vratite se. Ponovite 10 puta.</p>"
+        },
+        {
+          "naslov": "Istezanje lista",
+          "tekst": "<p>Sedite na pod i ispravite nogu. Oko stopala stavite traku ili kaiš. Povucite stopalo ka sebi i zadržite 30 sekundi. Treba da osetite blago zatezanje.</p>"
+        },
+        {
+          "naslov": "Istezanje zadnjeg dela noge",
+          "tekst": "<p>Lezite na pod i prebacite traku preko stopala. Traka je sve vreme zategnuta. Podignite nogu do 90 stepeni. Zatim još malo povucite stopalo i zadržite 30 sekundi.</p>"
+        },
+        {
+          "naslov": "Pritisak lopte uz zid",
+          "tekst": "<p>Naslonite pilates loptu na zid. Koleno malo savijte i njime pritisnite loptu. Polako gurajte loptu ka zidu, koliko možete bez bola. Vežba jača više mišića koji drže koleno stabilnim.</p>"
+        }
+      ]
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>O uzrocima bola pročitajte na stranici <a href=\"bol-u-kolenu.html\">Bol u kolenu</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe za kuk",
+      "nivo": "2",
+      "id": "kuk",
+      "u_sadrzaju": "Vežbe za kuk"
+    },
+    {
+      "_block": "video",
+      "youtube": "eq89Rvu0XhQ",
+      "naslov": "Vežbe za bol u kuku"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>O uzrocima bola pročitajte na stranici <a href=\"bol-u-kuku.html\">Bol u kuku</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe za leđa",
+      "nivo": "2",
+      "id": "ledja",
+      "u_sadrzaju": "Vežbe za leđa"
+    },
+    {
+      "_block": "video",
+      "youtube": "ywYhhUr8Wu4",
+      "naslov": "Vežbe za bol u leđima"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>O uzrocima bola pročitajte na stranici <a href=\"bol-u-ledjima.html\">Bol u leđima</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe za rame",
+      "nivo": "2",
+      "id": "rame",
+      "u_sadrzaju": "Vežbe za rame"
+    },
+    {
+      "_block": "video",
+      "youtube": "41xEWkuJV7k",
+      "naslov": "Vežbe za bol u ramenu"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>O uzrocima bola pročitajte na stranici <a href=\"bol-u-ramenu.html\">Bol u ramenu</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe za vrat",
+      "nivo": "2",
+      "id": "vrat",
+      "u_sadrzaju": "Vežbe za vrat"
+    },
+    {
+      "_block": "video",
+      "youtube": "kUev_VMjZ70",
+      "naslov": "Vežbe za bol u vratu"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>O uzrocima bola pročitajte na stranici <a href=\"bol-u-vratu.html\">Bol u vratu</a>.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"bol-u-zglobu.html\">Bol u zglobu</a></p>\n<p><a href=\"jutro-i-san.html\">Lakše jutro i bolji san sa artritisom</a></p>\n<p><a href=\"vezbe-za-zglobove.html\">Artritis traži vežbanje</a></p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}

@@ -292,6 +292,17 @@ def _broj(v):
         return None
 
 
+def video(b):
+    """YouTube video: plejer se učitava tek na klik (fasada iz yt_plejeri u build.py), a natpis je ispod snimka."""
+    m = re.search(r"(?:v=|youtu\.be/|embed/|shorts/|live/|^)([\w-]{11})(?![\w-])", (b.get("youtube") or "").strip())
+    if not m:
+        return ""
+    v = m.group(1)
+    return ('<figure class="video-blok"><div class="yt-plejer"><a class="yt-fasada" data-yt="%s" href="https://www.youtube.com/watch?v=%s" target="_blank" rel="noopener">'
+            '<span class="yt-dugme" aria-hidden="true"></span><span class="yt-tekst">Pustite video</span><span class="vidljivo-samo-citacu">–</span><span class="vidljivo-samo-citacu">%s</span>'
+            '<span class="yt-izvor" aria-hidden="true" data-notr>YouTube</span></a></div><figcaption>%s</figcaption></figure>' % (v, v, b["naslov"], b["naslov"]))
+
+
 def raspodela(b):
     """Odakle dolazi novac / na šta se troši (stranica „Kako se troši novac“).
     Iznose upisuje udruženje u CMS-u; dok su prazni, stavke stoje bez brojeva uz napomenu da se podaci pripremaju.
@@ -445,7 +456,7 @@ BLOKOVI = {"naslov": naslov, "tekst": tekst, "ukratko": ukratko, "napomena": nap
            "koraci": koraci, "kartice": kartice, "kartice_sa_slikom": kartice_sa_slikom, "brojke": brojke,
            "ljudi": ljudi, "fajlovi": fajlovi, "portret": portret, "partneri": partneri, "donatori": donatori,
            "uplata": uplata, "tekstovi_teme": tekstovi_teme, "osobe": osobe, "kontakti": kontakti, "html": html_blok,
-           "prica": prica, "veze": veze, "raspodela": raspodela,
+           "prica": prica, "veze": veze, "video": video, "raspodela": raspodela,
            "paketi": paketi, "obrazac": obrazac}
 
 

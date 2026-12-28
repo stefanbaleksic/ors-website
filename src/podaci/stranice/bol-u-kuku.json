@@ -1,0 +1,93 @@
+{
+  "naslov": "Bol u kuku",
+  "meni": "bolesti",
+  "opis": "Gde boli kuk i šta to znači: artroza kuka, zapaljenje, burzitis i bol iz kičme, uz vežbe.",
+  "uvod": "Mesto bola pomaže da se nađe uzrok.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Bol u zglobu",
+      "link": "bol-u-zglobu.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "28. 12. 2026: tekst sa sajta reumatologija.rs (dozvola dr Ivice Jeremića), skraćen i pojednostavljen; čeka njegovu potvrdu (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Tekst je preuzet sa sajta <a href=\"https://www.reumatologija.rs/simptomi/bol-u-kuku/\" rel=\"noopener\">reumatologija.rs</a>, uz dozvolu dr Ivice Jeremića, reumatologa. ORS ga je skratio i pojednostavio. Tekst ne zamenjuje pregled kod lekara.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Gde vas boli?",
+      "nivo": "2",
+      "id": "mesto",
+      "u_sadrzaju": "Gde vas boli?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong>Prepona i prednja strana:</strong> najčešće artroza ili zapaljenje kuka. Nekad je uzrok kila ili uvećana limfna žlezda.</li>\n<li><strong>Spoljašnja strana:</strong> najčešće zapaljenje sluzne kesice ili tetive. Bol može da dolazi i iz kičme.</li>\n<li><strong>Zadnja strana:</strong> bol najčešće dolazi iz kičme ili iz zgloba između kičme i karlice.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Najčešći uzroci",
+      "nivo": "2",
+      "id": "uzroci",
+      "u_sadrzaju": "Najčešći uzroci"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong><a href=\"bolest-osteoartroza.html\">Artroza kuka</a> (koksartroza):</strong> prepona boli dok hodate, a kuk se teže pokreće. Česti su i grčevi na unutrašnjoj strani buta.</li>\n<li><strong>Zapaljenje kuka (koksitis):</strong> treba ga isključiti kad kuk boli mladu osobu. Lekar ultrazvukom traži tečnost u zglobu.</li>\n<li><strong>Zapaljenje sluzne kesice (trohanterični burzitis):</strong> boli spoljašnja strana i teško je ležati na njoj. Češće se javlja kod starijih ljudi sa viškom kilograma.</li>\n<li><strong>Sakroiliitis:</strong> bol je jači noću i pred jutro, uz dugu jutarnju ukočenost. Čest je kod <a href=\"bolest-aksijalni-spondiloartritis.html\">ankilozirajućeg spondilitisa</a>.</li>\n<li><strong>Bol iz kičme:</strong> bol ide od krsta niz nogu, nekad do prstiju. Najčešći uzrok je disk koji pritiska nerv.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada da se javite lekaru",
+      "nivo": "2",
+      "id": "lekar",
+      "u_sadrzaju": "Kada da se javite lekaru"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Javite se lekaru ako bol traje, budi vas noću ili teže hodate. Javite se odmah ako ste pali i ne možete da stanete na nogu. Uradite isto ako uz bol imate temperaturu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe za kuk",
+      "nivo": "2",
+      "id": "vezbe",
+      "u_sadrzaju": "Vežbe za kuk"
+    },
+    {
+      "_block": "video",
+      "youtube": "eq89Rvu0XhQ",
+      "naslov": "Vežbe za bol u kuku"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Pre vežbanja pročitajte <a href=\"vezbe-uz-video.html#pre-pocetka\">kratka pravila</a>.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vezbe-uz-video.html\">Vežbe uz video za koleno, kuk, leđa, rame i vrat</a></p>\n<p><a href=\"bol-u-zglobu.html\">Bol u zglobu</a></p>\n<p><a href=\"jutro-i-san.html\">Lakše jutro i bolji san sa artritisom</a></p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}

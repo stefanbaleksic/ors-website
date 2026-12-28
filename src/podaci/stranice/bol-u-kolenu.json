@@ -1,0 +1,119 @@
+{
+  "naslov": "Bol u kolenu",
+  "meni": "bolesti",
+  "opis": "Najčešći uzroci bola u kolenu, voda u kolenu, pet načina da sebi pomognete i vežbe.",
+  "uvod": "Zašto koleno boli i otiče, šta možete sami i kada da se javite lekaru.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Bol u zglobu",
+      "link": "bol-u-zglobu.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "28. 12. 2026: tekst sa sajta reumatologija.rs (dozvola dr Ivice Jeremića), skraćen i pojednostavljen; čeka njegovu potvrdu (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Tekst je preuzet sa sajta <a href=\"https://www.reumatologija.rs/simptomi/bol-u-kolenu/\" rel=\"noopener\">reumatologija.rs</a>, uz dozvolu dr Ivice Jeremića, reumatologa. ORS ga je skratio i pojednostavio. Tekst ne zamenjuje pregled kod lekara.</p></div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Bol može da potiče iz samog kolena. Može da potiče i iz tetiva, mišića ili sluznih kesica oko njega. Većinu ljudi koleno boli kad hodaju. Bol u mirovanju je ozbiljniji znak i skoro uvek traži pregled.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada da se javite lekaru",
+      "nivo": "2",
+      "id": "lekar",
+      "u_sadrzaju": "Kada da se javite lekaru"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Ne možete da se oslonite na nogu ili koleno „beži“.</li>\n<li>Koleno je otečeno ili ne možete do kraja da ga ispravite.</li>\n<li>Koleno je crveno i toplo ili imate temperaturu. Tada se javite odmah.</li>\n<li>Bol je jak ili je počeo posle povrede.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pet načina da sebi pomognete",
+      "nivo": "2",
+      "id": "sami",
+      "u_sadrzaju": "Pet načina da sebi pomognete"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong>Kratko odmorite nogu.</strong> Ne držite peškir pod kolenom. Koleno koje je dugo savijeno može tako i da ostane.</li>\n<li><strong>Hladite koleno</strong> 10 do 15 minuta, više puta dnevno. Led umotajte u tanku krpu, jer može da ošteti kožu.</li>\n<li><strong>Nosite elastični steznik.</strong> On olakšava bol dok hodate.</li>\n<li><strong>Nanesite gel protiv bolova</strong> 2 do 3 puta dnevno, u tankom sloju. Takvi su gelovi sa diklofenakom ili etofenamatom.</li>\n<li><strong>Ibuprofen</strong> možete da kupite bez recepta. Uobičajena doza je 400 mg do tri puta dnevno, najduže 3 dana. Ako bol traje, javite se lekaru.</li>\n</ul>\n<p>Pre leka protiv bolova pitajte lekara ili farmaceuta. To je posebno važno ako imate čir, bolest bubrega ili srca, ako ste trudni ili ako pijete druge lekove.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Najčešći uzroci",
+      "nivo": "2",
+      "id": "uzroci",
+      "u_sadrzaju": "Najčešći uzroci"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong><a href=\"bolest-osteoartroza.html\">Artroza kolena</a> (gonartroza):</strong> koleno prvo zaboli kad silazite niz stepenice. Kasnije boli i dok hodate, a nekad i noću.</li>\n<li><strong>Artritis kolena:</strong> bol i otok nastaju brzo, a u kolenu ima mnogo tečnosti. Lekar potvrđuje artritis analizom te tečnosti.</li>\n<li><strong>Povreda meniskusa ili ligamenata:</strong> često nastaje u sportu, kad se koleno uvrne. Veće povrede se obično operišu.</li>\n<li><strong>Zapaljenje sluzne kesice (burzitis):</strong> boli prednja strana kolena, često kod ljudi koji mnogo kleče. Može da boli i unutrašnja strana, malo ispod kolena.</li>\n<li><strong>Skakačko koleno:</strong> tetiva ispod čašice je preopterećena. Boli kad trčite ili skačete.</li>\n<li><strong>Nestabilna čašica:</strong> čašica se pomera iz svog mesta. Pomažu mirovanje i fizikalna terapija, a retko je potrebna operacija.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Voda u kolenu",
+      "nivo": "2",
+      "id": "voda",
+      "u_sadrzaju": "Voda u kolenu"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>„Voda u kolenu“ znači da se u zglobu skupilo previše tečnosti. Koleno je zategnuto i teško se savija. To nije posebna bolest, nego znak artroze, povrede, artritisa, gihta ili infekcije.</p>\n<p>Lekar ultrazvukom vidi gde je tečnost. Ako je ima mnogo, može da je izvuče iglom. Mali izliv često ne mora da se vadi. Gelovi smanjuju bol, ali ne izvlače vodu.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Bekerova cista",
+      "nivo": "2",
+      "id": "bekerova-cista",
+      "u_sadrzaju": "Bekerova cista"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Bekerova cista je mehur sa tečnošću iza kolena. Kod odraslih najčešće ide uz artrozu. Osećate zatezanje ili „lopticu“ u pregibu kolena.</p>\n<p>Cista može da pukne. Tada list naglo zaboli i otekne, isto kao kod tromba u veni. Zato odmah idite na pregled.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Vežbe za koleno",
+      "nivo": "2",
+      "id": "vezbe",
+      "u_sadrzaju": "Vežbe za koleno"
+    },
+    {
+      "_block": "video",
+      "youtube": "Umi2DGIztaU",
+      "naslov": "Vežbe za bol u kolenu"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Opis svih 13 vežbi je na stranici <a href=\"vezbe-uz-video.html#koleno\">Vežbe uz video</a>.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vezbe-uz-video.html\">Vežbe uz video za koleno, kuk, leđa, rame i vrat</a></p>\n<p><a href=\"bol-u-zglobu.html\">Bol u zglobu</a></p>\n<p><a href=\"jutro-i-san.html\">Lakše jutro i bolji san sa artritisom</a></p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}

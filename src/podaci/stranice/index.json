@@ -31,6 +31,10 @@
     },
     {
       "_block": "html",
+      "kod": "<section class=\"sekcija\" aria-labelledby=\"zahvalnost-naslov\">\n  <div class=\"wrap\">\n    <div class=\"zahvalnost\">\n      <span class=\"zahvalnost-znak\" aria-hidden=\"true\">{{IKONA:srce}}</span>\n      <div class=\"zahvalnost-tekst\">\n        <h2 id=\"zahvalnost-naslov\">Hvala dr Ivici Jeremiću i sajtu <span data-notr>reumatologija.rs</span></h2>\n        <p>Dr Jeremić je reumatolog i član Upravnog odbora ORS-a. Ustupio nam je vežbe i tekstove za pacijente sa svog sajta. Zato ih sada možete naći i ovde.</p>\n      </div>\n      <div class=\"dugmad\">\n        <a class=\"dugme dugme-roze\" href=\"vezbe-uz-video.html\">Pogledajte vežbe</a>\n        <a class=\"dugme dugme-obrub\" href=\"https://www.reumatologija.rs/\" rel=\"noopener\"><span>Posetite <span data-notr>reumatologija.rs</span></span></a>\n      </div>\n    </div>\n  </div>\n</section>"
+    },
+    {
+      "_block": "html",
       "kod": "<section class=\"sekcija app-baner\" aria-labelledby=\"aplikacija-naslov\">\n  <div class=\"wrap app-baner-red\">\n    <div class=\"app-baner-tekst\">\n      <p class=\"app-nadnaslov\"><img src=\"{{ROOT}}static/img/aplikacija/ikonica.webp\" alt=\"\" width=\"40\" height=\"40\"> Nova aplikacija ORS-a · u pripremi</p>\n      <h2 id=\"aplikacija-naslov\">Dnevnik simptoma u vašem džepu</h2>\n      <p>Kako vam je bilo zapišite za manje od minuta, jednim dodirom. Pre pregleda lekaru pokažite ili pošaljite izveštaj u PDF-u. Podaci ostaju na vašem telefonu.</p>\n      <p><a class=\"dugme dugme-roze\" href=\"mobilna-aplikacija.html\">Pogledajte aplikaciju</a></p>\n    </div>\n    <a class=\"app-baner-slika\" href=\"mobilna-aplikacija.html\" tabindex=\"-1\" aria-hidden=\"true\">\n      <img class=\"tel-svetla\" src=\"{{ROOT}}static/img/aplikacija/mokap-telefoni.webp\" alt=\"\" width=\"1200\" height=\"1018\" loading=\"lazy\">\n      <img class=\"tel-tamna\" src=\"{{ROOT}}static/img/aplikacija/mokap-telefoni-tamno.webp\" alt=\"\" width=\"1200\" height=\"1018\" loading=\"lazy\">\n    </a>\n  </div>\n</section>"
     },
     {

@@ -88,6 +88,12 @@
       "dugme_link": "{{ORS-FAJL:files/Letak_Artritis_trazi_vezbanje.pdf}}",
       "dugme_tekst": "Preuzmite PDF",
       "tekst": "<p>Original sa slikama svake vežbe.</p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vezbe-uz-video.html\">Vežbe uz video za koleno, kuk, leđa, rame i vrat</a></p>"
     }
   ]
 }

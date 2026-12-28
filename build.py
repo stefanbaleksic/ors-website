@@ -1156,7 +1156,8 @@ def stranica_html(meta, telo, ime_fajla, pismo):
       <li><a href="https://www.alims.gov.rs/">Agencija za lekove i medicinska sredstva</a></li>
       <li><a href="https://www.eular.org/" data-notr>EULAR</a></li>
       <li><a href="http://www.agora-platform.eu/" data-notr>AGORA</a></li>
-      <li><a href="https://www.lupus-europe.org/" data-notr>Lupus Europe</a></li></ul></div>
+      <li><a href="https://www.lupus-europe.org/" data-notr>Lupus Europe</a></li>
+      <li><a href="https://www.reumatologija.rs/" rel="noopener" data-notr>reumatologija.rs</a></li></ul></div>
     <div><h2>Kontakt</h2><ul>
       <li><a class="mejl" href="mailto:udruzenje@ors.rs">udruzenje@ors.rs</a></li>
       <li>Helper Beograd: <a href="tel:+381603344692" data-notr>060 33 44 692</a></li>
@@ -1473,10 +1474,10 @@ def poslednja_izmena(ime, meta, izmene):
 LLMS_GRUPE = [
     # (naslov lat, naslov en, stranice; „*“ = sve stranice sa tim početkom, po abecedi)
     ("Osnovno", "Start here", ["index.html", "nova-dijagnoza.html", "cesta-pitanja.html", "kontakt.html", "o-nama.html", "lako-za-citanje.html"]),
-    ("Reumatske bolesti", "Rheumatic diseases", ["bolesti.html", "bolest-*", "dijagnoza-*", "recnik.html"]),
+    ("Reumatske bolesti", "Rheumatic diseases", ["bolesti.html", "bolest-*", "bol-u-*", "sindrom-karpalnog-tunela.html", "dijagnoza-*", "recnik.html"]),
     ("Lekovi i terapije", "Medicines and treatment", ["lekovi.html", "lek-*"]),
     ("Vodiči (brošure kao tekst)", "Guides (brochures as web pages)", ["tema-brosure.html", "vodic-*"]),
-    ("Podrška i članstvo", "Support and membership", ["podrska.html", "podrska-*", "clanstvo.html", "clanstvo-*", "dogadjaji.html", "price-clanova.html", "volontiranje.html"]),
+    ("Podrška i članstvo", "Support and membership", ["podrska.html", "podrska-*", "vezbe-uz-video.html", "clanstvo.html", "clanstvo-*", "dogadjaji.html", "price-clanova.html", "volontiranje.html"]),
     ("Podržite udruženje", "Support the association", ["donacije.html", "za-partnere.html"]),
     ("Vesti", "News", ["vesti.html", "arhiva.html", "projekti.html"]),
     ("Optional", "Optional", ["o-nama-*", "za-medije.html", "galerija.html", "privatnost.html", "pristupacnost.html"]),

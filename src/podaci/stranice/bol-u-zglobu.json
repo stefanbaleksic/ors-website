@@ -1,0 +1,160 @@
+{
+  "naslov": "Bol u zglobu",
+  "meni": "bolesti",
+  "opis": "Zašto boli zglob, kako da sebi pomognete i kada da se javite lekaru. Tekst sa sajta reumatologija.rs.",
+  "uvod": "Kako da prepoznate vrstu bola, šta možete sami i kada treba da odete lekaru.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "28. 12. 2026: tekst sa sajta reumatologija.rs (dozvola dr Ivice Jeremića), skraćen i pojednostavljen; čeka njegovu potvrdu (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Tekst je preuzet sa sajta <a href=\"https://www.reumatologija.rs/simptomi/bol-u-zglobu/\" rel=\"noopener\">reumatologija.rs</a>, uz dozvolu dr Ivice Jeremića, reumatologa. ORS ga je skratio i pojednostavio. Tekst ne zamenjuje pregled kod lekara.</p></div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Bol u zglobu je jedna od najčešćih tegoba posle 40. godine. U istraživanjima oko trećine odraslih kaže da ih je zglob boleo u poslednjih mesec dana.</p>\n<p>Kod mlađih ljudi uzrok je najčešće povreda. Posle 40. godine uzrok je najčešće artroza, odnosno oštećenje hrskavice. Ređi uzroci su giht, autoimune bolesti, infekcije i tumori. Ponekad ne boli zglob, nego tetiva ili mišić pored njega.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada da se javite lekaru",
+      "nivo": "2",
+      "id": "hitno",
+      "u_sadrzaju": "Kada da se javite lekaru"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Odmah, ako uz bol imate temperaturu, promene na koži ili se osećate loše.</li>\n<li>Odmah, ako je jedan zglob otečen, topao i jako boli. To može da bude infekcija.</li>\n<li>Ako je zglob otečen ili tegobe ne prođu posle 7 dana kućnog lečenja, tražite pregled reumatologa.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako izgleda bol kod različitih bolesti",
+      "nivo": "2",
+      "id": "vrste",
+      "u_sadrzaju": "Kako izgleda bol kod različitih bolesti"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong>Povreda:</strong> bol je jak i znate kada je počeo. Zglob često otekne, a mirovanje pomaže.</li>\n<li><strong><a href=\"bolest-osteoartroza.html\">Artroza</a>:</strong> bol nastaje polako i javlja se kad opteretite zglob. Koleno prvo zaboli niz stepenice. Kod kuka bol počinje u preponi. Na šakama se jave bolni čvorići na prstima.</li>\n<li><strong><a href=\"bolest-reumatoidni-artritis.html\">Reumatoidni artritis</a> i druge autoimune bolesti:</strong> bol je jači noću i ujutru. Zglob je ukočen duže od 30 minuta i često je otečen. Obično boli više zglobova, uz umor i slabost.</li>\n<li><strong><a href=\"bolest-giht.html\">Giht</a>:</strong> bol počne naglo, najčešće u palcu na nozi. Zglob pocrveni i otekne. Napad obično prođe za nekoliko dana.</li>\n<li><strong><a href=\"bolest-fibromijalgija.html\">Fibromijalgija</a>:</strong> bole i mišići i zglobovi, pa ljudi često kažu da ih „sve boli“. Bol je jači uz stres. Zglobovi ne otiču.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Koliko zglobova vas boli?",
+      "nivo": "2",
+      "id": "broj",
+      "u_sadrzaju": "Koliko zglobova vas boli?"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong>Jedan zglob:</strong> najčešće je to artroza kolena. Ako je zglob otečen i topao, lekar proverava infekciju i giht.</li>\n<li><strong>Dva do četiri zgloba:</strong> tako mogu da počnu reaktivni artritis, psorijazni artritis i ankilozirajući spondilitis.</li>\n<li><strong>Pet i više zglobova:</strong> najčešće bole šake. Tako obično izgledaju reumatoidni artritis i lupus.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Šta možete sami",
+      "nivo": "2",
+      "id": "sami",
+      "u_sadrzaju": "Šta možete sami"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong>Kratko mirujte.</strong> To pomaže kod povrede i jakog zapaljenja. Ne mirujte dugo, jer zglob može da se ukoči.</li>\n<li><strong>Hladna obloga</strong> pomaže kada je zglob topao i otečen. Led uvek umotajte u tkaninu.</li>\n<li><strong>Topla obloga</strong> opušta mišiće kod dugotrajnog bola. Ne stavljajte je na topao i otečen zglob, jer može da pogorša stanje.</li>\n<li><strong>Gel ili krema protiv bolova</strong> može da pomogne kod više uzroka bola.</li>\n<li><strong>Paracetamol ili ibuprofen</strong> tokom nekoliko dana mogu da smanje bol.</li>\n</ul>\n<p>Pre leka protiv bolova pitajte lekara ili farmaceuta. To je posebno važno ako imate čir, bolest bubrega ili srca, ako ste trudni ili ako pijete druge lekove.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako lekar nalazi uzrok",
+      "nivo": "2",
+      "id": "dijagnoza",
+      "u_sadrzaju": "Kako lekar nalazi uzrok"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Prvi korak je pregled. Zatim slede analize krvi i urina. Ultrazvuk pokazuje tečnost u zglobu i rane znake artritisa. Nekada su potrebni i rendgen ili magnetna rezonanca.</p>\n<p>Punkcija znači da lekar iglom izvuče tečnost iz zgloba. Tečnost ide na analizu, a bol često brzo popusti.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako da čuvate zglobove",
+      "nivo": "2",
+      "id": "sprecavanje",
+      "u_sadrzaju": "Kako da čuvate zglobove"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Najviše pomažu normalna telesna težina i redovno kretanje. Velika težina opterećuje kuk i koleno, a povećava i rizik za artrozu šaka.</p>"
+    },
+    {
+      "_block": "veze",
+      "naslov": "Šta vas boli?",
+      "id": "delovi",
+      "stavke": [
+        {
+          "naslov": "Bol u kolenu",
+          "link": "bol-u-kolenu.html"
+        },
+        {
+          "naslov": "Bol u kuku",
+          "link": "bol-u-kuku.html"
+        },
+        {
+          "naslov": "Bol u leđima",
+          "link": "bol-u-ledjima.html"
+        },
+        {
+          "naslov": "Bol u ramenu",
+          "link": "bol-u-ramenu.html"
+        },
+        {
+          "naslov": "Bol u vratu",
+          "link": "bol-u-vratu.html"
+        },
+        {
+          "naslov": "Sindrom karpalnog tunela",
+          "link": "sindrom-karpalnog-tunela.html"
+        },
+        {
+          "naslov": "Lakše jutro i bolji san",
+          "link": "jutro-i-san.html"
+        },
+        {
+          "naslov": "Vežbe uz video",
+          "link": "vezbe-uz-video.html"
+        }
+      ]
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Još tekstova na sajtu reumatologija.rs",
+      "nivo": "2",
+      "id": "jos",
+      "u_sadrzaju": "Još tekstova na sajtu reumatologija.rs"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Ovi tekstovi su duži i stručniji. Otvaraju se na sajtu dr Ivice Jeremića, na srpskom.</p>\n<ul>\n<li><a href=\"https://www.reumatologija.rs/nsail-lekovi/\" rel=\"noopener\">Lekovi protiv bolova i zapaljenja (NSAIL)</a></li>\n<li><a href=\"https://www.reumatologija.rs/vitamin-d/\" rel=\"noopener\">Vitamin D</a></li>\n<li><a href=\"https://www.reumatologija.rs/kalcijum/\" rel=\"noopener\">Kalcijum u hrani i tabletama</a></li>\n<li><a href=\"https://www.reumatologija.rs/kortikosteroidi/\" rel=\"noopener\">Kortikosteroidi</a></li>\n<li><a href=\"https://www.reumatologija.rs/lekovi-za-giht/\" rel=\"noopener\">Lekovi za giht</a></li>\n<li><a href=\"https://www.reumatologija.rs/bolesti/raynaudov-rejnoov-sindrom/\" rel=\"noopener\">Rejnoov sindrom</a></li>\n</ul>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vezbe-uz-video.html\">Vežbe uz video za koleno, kuk, leđa, rame i vrat</a></p>\n<p><a href=\"jutro-i-san.html\">Lakše jutro i bolji san sa artritisom</a></p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}

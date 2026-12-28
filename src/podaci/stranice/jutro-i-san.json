@@ -1,0 +1,77 @@
+{
+  "naslov": "Lakše jutro i bolji san sa artritisom",
+  "meni": "bolesti",
+  "opis": "Kako da ublažite jutarnju ukočenost i bolje spavate sa artritisom. Saveti sa sajta reumatologija.rs.",
+  "uvod": "Mali koraci uveče i ujutru mogu da olakšaju ceo dan.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Svakodnevni život",
+      "link": "svakodnevni-zivot.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "28. 12. 2026: tekst sa sajta reumatologija.rs (dozvola dr Ivice Jeremića), skraćen i pojednostavljen; čeka njegovu potvrdu (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Saveti su preuzeti iz dva teksta sa sajta reumatologija.rs: <a href=\"https://www.reumatologija.rs/kako-ublaziti-jutarnje-simptome-kod-artritisa/\" rel=\"noopener\">jutarnji simptomi</a> i <a href=\"https://www.reumatologija.rs/saveti-za-bolji-san-kod-stanja-artritisa/\" rel=\"noopener\">bolji san</a>. Dozvolu je dao dr Ivica Jeremić, reumatolog. ORS je tekstove skratio i pojednostavio.</p></div>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Lakše jutro",
+      "nivo": "2",
+      "id": "jutro",
+      "u_sadrzaju": "Lakše jutro"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong>Razgibajte se u krevetu.</strong> Pre ustajanja polako pravite krugove šakama i stopalima.</li>\n<li><strong>Istuširajte se toplom vodom.</strong> Toplota opušta ukočene zglobove.</li>\n<li><strong>Uzmite lek u isto vreme.</strong> Lek koji pijete ujutru držite na vidnom mestu, ali van domašaja dece.</li>\n<li><strong>Pripremite se uveče.</strong> Spremite odeću i doručak, pa ujutru ne morate da žurite.</li>\n<li><strong>Izađite na vazduh.</strong> Kratka šetnja popravlja raspoloženje i pokreće zglobove.</li>\n<li><strong>Imajte plan za loš dan.</strong> Dogovorite ko može da pomogne oko dece, kuvanja ili posla.</li>\n</ul>\n<p>Ako ukočenost traje duže od 30 minuta skoro svakog jutra, recite to lekaru. Trajanje možete da beležite u <a href=\"dnevnik-simptoma.html\">dnevnik simptoma</a>.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Bolji san",
+      "nivo": "2",
+      "id": "san",
+      "u_sadrzaju": "Bolji san"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Bol otežava san, a loš san pojačava bol. Zato je dobar san deo lečenja.</p>\n<ul>\n<li><strong>Idite na spavanje u isto vreme.</strong> Odraslima treba oko 8 sati sna.</li>\n<li><strong>Kafu pijte najkasnije 8 sati pre spavanja.</strong> Isto važi za energetska pića i jak čaj.</li>\n<li><strong>Uveče ne pijte alkohol.</strong> Zbog njega se češće budite.</li>\n<li><strong>Izaberite dobar dušek i jastuk.</strong> Vrat i kičma treba da budu u ravni.</li>\n<li><strong>Neka soba bude tamna, tiha i prijatno topla.</strong> Nekim ljudima pomažu i čarape.</li>\n<li><strong>Odložite telefon pre spavanja.</strong> Umesto toga se lagano istegnite ili polako dišite.</li>\n<li><strong>Ako dugo ne možete da zaspite, ustanite.</strong> Prošetajte po stanu, pa se vratite u krevet.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada da razgovarate sa lekarom",
+      "nivo": "2",
+      "id": "lekar",
+      "u_sadrzaju": "Kada da razgovarate sa lekarom"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Javite se lekaru ako vas bol često budi. Možda treba promeniti terapiju. Tablete za spavanje ne uzimajte na svoju ruku.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vezbe-uz-video.html\">Vežbe uz video za koleno, kuk, leđa, rame i vrat</a></p>\n<p><a href=\"bol-u-zglobu.html\">Bol u zglobu</a></p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}

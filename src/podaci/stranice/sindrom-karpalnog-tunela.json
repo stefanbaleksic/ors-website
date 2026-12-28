@@ -1,0 +1,114 @@
+{
+  "naslov": "Sindrom karpalnog tunela",
+  "meni": "bolesti",
+  "opis": "Zašto šaka trne noću, kako se sindrom karpalnog tunela leči i pet načina da sebi pomognete.",
+  "uvod": "Šaka trne i boli jer je nerv u ručju pritisnut.",
+  "mrvice": [
+    {
+      "tekst": "Reumatske bolesti",
+      "link": "bolesti.html"
+    },
+    {
+      "tekst": "Bol u zglobu",
+      "link": "bol-u-zglobu.html"
+    }
+  ],
+  "bocno_sidebar": true,
+  "beleska": "28. 12. 2026: tekst sa sajta reumatologija.rs (dozvola dr Ivice Jeremića), skraćen i pojednostavljen; čeka njegovu potvrdu (vidi za-strucnu-proveru.md)",
+  "blokovi": [
+    {
+      "_block": "html",
+      "kod": "<div class=\"napomena\"><p>Tekst je preuzet sa sajta <a href=\"https://www.reumatologija.rs/bolesti/sindrom-karpalnog-tunela/\" rel=\"noopener\">reumatologija.rs</a>, uz dozvolu dr Ivice Jeremića, reumatologa. ORS ga je skratio i pojednostavio. Tekst ne zamenjuje pregled kod lekara.</p></div>"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Karpalni tunel je uzak prolaz u ručju. Kroz njega prolazi nerv koji daje osećaj i snagu šaci. Kad je nerv pritisnut, on otekne i šaka trne.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako da ga prepoznate",
+      "nivo": "2",
+      "id": "simptomi",
+      "u_sadrzaju": "Kako da ga prepoznate"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li>Šaka trne i boli, najviše noću i rano ujutru.</li>\n<li>Budite se i protresate šaku da bi vam bilo lakše.</li>\n<li>Bol nekad ide do lakta ili ramena.</li>\n<li>Kasnije šaka slabi, a predmeti vam ispadaju iz ruke.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Zašto nastaje",
+      "nivo": "2",
+      "id": "uzroci",
+      "u_sadrzaju": "Zašto nastaje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Češći je kod žena, jer im je prolaz uži. Rizik povećavaju višak kilograma, dijabetes, težak fizički rad i pokreti koji se stalno ponavljaju, kao rad na računaru.</p>\n<p>Sindrom može da bude i prvi znak <a href=\"bolest-reumatoidni-artritis.html\">reumatoidnog artritisa</a> ili druge reumatske bolesti. Zato pitajte lekara da li vam treba pregled reumatologa.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se potvrđuje",
+      "nivo": "2",
+      "id": "dijagnoza",
+      "u_sadrzaju": "Kako se potvrđuje"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Lekar vas pregleda i pita kada šaka trne. Ultrazvuk pokazuje da li je nerv otečen. Pregled nerava (EMG) potvrđuje sindrom i pokazuje koliko je nerv oštećen.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kako se leči",
+      "nivo": "2",
+      "id": "lecenje",
+      "u_sadrzaju": "Kako se leči"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Lečenje počinje fizikalnom terapijom i lekovima protiv zapaljenja. Ako to nije dovoljno, lekar može da da injekciju kortikosteroida. Ako je nerv teško oštećen ili ništa ne pomaže, radi se operacija.</p>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Pet načina da sebi pomognete",
+      "nivo": "2",
+      "id": "sami",
+      "u_sadrzaju": "Pet načina da sebi pomognete"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<ul>\n<li><strong>Pravite česte pauze</strong> kad radite na računaru. Pomaže i ergonomski miš.</li>\n<li><strong>Ne nosite teške kese.</strong> U nabavku idite sa kolicima.</li>\n<li><strong>Nosite udlagu za ručje dok spavate.</strong> Ona drži ručje mirno i smanjuje pritisak.</li>\n<li><strong>Nanesite gel protiv bolova</strong> na unutrašnju stranu ručja.</li>\n<li><strong>Smanjite težinu</strong> ako imate višak kilograma. Efekat dolazi polako, ali traje.</li>\n</ul>"
+    },
+    {
+      "_block": "naslov",
+      "tekst": "Kada da se javite lekaru",
+      "nivo": "2",
+      "id": "lekar",
+      "u_sadrzaju": "Kada da se javite lekaru"
+    },
+    {
+      "_block": "tekst",
+      "sadrzaj": "<p>Zakažite pregled ako vas trnjenje često budi ili traje. Ne čekajte ako šaka slabi, jer oštećen nerv može da se ne oporavi do kraja.</p>"
+    }
+  ],
+  "bocno": [
+    {
+      "_block": "sadrzaj",
+      "naslov": "Na ovoj stranici"
+    },
+    {
+      "_block": "okvir",
+      "boja": "obican",
+      "naslov": "Pročitajte i",
+      "tekst": "<p><a href=\"vezbe-uz-video.html\">Vežbe uz video za koleno, kuk, leđa, rame i vrat</a></p>\n<p><a href=\"bol-u-zglobu.html\">Bol u zglobu</a></p>\n<p><a href=\"jutro-i-san.html\">Lakše jutro i bolji san sa artritisom</a></p>"
+    },
+    {
+      "_block": "okvir",
+      "boja": "rezeda",
+      "naslov": "Imate pitanje?",
+      "telefon": "060 33 44 692",
+      "mejl": "helper.bg@ors.rs",
+      "tekst": "<p>Pozovite helpera radnim danima od 8 do 12 h.</p>"
+    }
+  ]
+}
