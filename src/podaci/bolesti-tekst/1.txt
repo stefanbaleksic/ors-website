@@ -581,6 +581,7 @@ q: Smem li da idem na more?
 a: Možete, uz doslednu zaštitu od sunca, boravak u hladu i izbegavanje sunca usred dana. Ako ste ranije imali pogoršanje posle sunčanja, posavetujte se sa lekarom.
 = Yes, with consistent sun protection, staying in the shade and avoiding the midday sun. If you have had a flare after sun exposure before, talk to your doctor.
 
+link: https://sgl.rs/za-pacijente/ | Srpska grupa za lupus (SGL) | Serbian Lupus Society (SGL) | Lekari iz Srbije o lupusu, lečenju i životu sa bolešću | Doctors from Serbia on lupus, its treatment and living with the disease
 link: https://www.nhs.uk/conditions/lupus/ | NHS: Lupus | NHS: Lupus | Simptomi, dijagnoza i lečenje (na engleskom) | Symptoms, diagnosis and treatment
 link: https://medlineplus.gov/lupus.html | MedlinePlus: Lupus | MedlinePlus: Lupus | Pouzdane informacije Nacionalne medicinske biblioteke SAD (na engleskom) | Trusted information from the US National Library of Medicine
 link: https://www.lupus-europe.org/ | Lupus Europe | Lupus Europe | Evropska mreža udruženja obolelih od lupusa, čiji je član i ORS (na engleskom) | European network of lupus patient groups, which ORS belongs to
