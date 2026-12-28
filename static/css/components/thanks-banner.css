@@ -1,21 +1,37 @@
-/* Baner zahvalnosti sajtu koji nam je ustupio sadržaj (naslovna strana). Tekst levo, dugmad desno;
-   na telefonu jedno ispod drugog. Klase: .zahvalnost, .zahvalnost-znak, .zahvalnost-tekst. */
+/* Baner zahvalnosti sajtu koji nam je ustupio sadržaj (naslovna strana). Plava podloga, ista u obe teme.
+   Računar: fotografija levo (glava viri iznad banera), tekst desno. Telefon: tekst, pa fotografija uz donju ivicu.
+   Klase: .zahvalnost, .zahvalnost-tekst, .zahvalnost-logo, .zahvalnost-glavno, .zahvalnost-drugo, .zahvalnost-slika, .zahvalnost-srce. */
 .zahvalnost{
-  display: grid; gap: var(--space-5); align-items: center;
-  padding: var(--space-6) var(--space-5);
-  border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large);
-  background: var(--brand-color-secondary-muted);
+  display: grid; gap: var(--space-6);
+  padding: var(--space-8) var(--space-5) 0;
+  border-radius: var(--border-radius-large);
+  background: var(--thanks-bg-color); color: var(--fg-color-white);
 }
-.zahvalnost-znak{ display: grid; place-items: center; width: 64px; height: 64px; border-radius: var(--border-radius-large); background: var(--bg-color-default); color: var(--brand-color-primary); }
-.zahvalnost-znak svg{ width: 32px; height: 32px; }
-.zahvalnost-tekst h2{ margin: 0 0 var(--space-1); }
-.zahvalnost-tekst p{ margin: 0; max-width: 60ch; }
-.zahvalnost .dugmad{ display: flex; flex-wrap: wrap; gap: var(--space-3); margin: 0; }
+.zahvalnost-logo{ display: block; width: min(100%, 300px); height: auto; margin: 0 0 var(--space-6); }
+.zahvalnost-tekst h2{ margin: 0 0 var(--space-3); color: inherit; text-wrap: balance; }
+.zahvalnost-tekst p{ margin: 0; max-width: 56ch; font-size: 1.125rem; color: inherit; text-wrap: pretty; }
+.zahvalnost .dugmad{ display: flex; flex-wrap: wrap; gap: var(--space-3); margin: var(--space-6) 0 0; }
+.zahvalnost a.dugme{ border: 2px solid var(--fg-color-white); box-shadow: none; }
+.zahvalnost a.zahvalnost-glavno{ background: var(--fg-color-white); color: var(--thanks-bg-color); }
+.zahvalnost a.zahvalnost-glavno:hover{ background: var(--thanks-hover-color); color: var(--thanks-bg-color); }
+.zahvalnost a.zahvalnost-drugo{ background: transparent; color: var(--fg-color-white); }
+.zahvalnost a.zahvalnost-drugo:hover{ background: var(--thanks-hover-color); color: var(--thanks-bg-color); }
+.zahvalnost a:focus-visible{ outline-color: var(--fg-color-white); }
+
+.zahvalnost-slika{ position: relative; justify-self: center; align-self: end; width: min(100%, 260px); }
+.zahvalnost-slika img{ position: relative; display: block; width: 100%; height: auto; }
+html[data-tema="tamna"] .zahvalnost img{ filter: none; opacity: 1; }
+.zahvalnost-srce{ position: absolute; left: -5%; bottom: 20%; width: 110%; height: auto; overflow: visible; fill: var(--thanks-shape-color); }
 
 @media (max-width: 543.98px){
   .zahvalnost .dugme{ width: 100%; }
 }
+@media (min-width: 768px){
+  .zahvalnost{ grid-template-columns: 250px minmax(0, 1fr); gap: var(--space-10); padding: 0 var(--space-8); margin-top: var(--space-8); }
+  .zahvalnost-slika{ grid-area: 1 / 1; width: 100%; margin-top: calc(-1 * var(--space-8)); }
+  .zahvalnost-tekst{ grid-area: 1 / 2; align-self: center; padding: var(--space-8) 0; }
+}
 @media (min-width: 1012px){
-  .zahvalnost{ grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--space-8); padding: var(--space-8); }
-  .zahvalnost .dugmad{ flex-direction: column; }
+  .zahvalnost{ grid-template-columns: 340px minmax(0, 1fr); gap: 72px; padding: 0 72px; }
+  .zahvalnost-logo{ width: 360px; }
 }
