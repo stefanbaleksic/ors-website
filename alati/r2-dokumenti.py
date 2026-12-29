@@ -9,6 +9,9 @@ Potrebno: CLOUDFLARE_API_TOKEN (dozvola Workers R2 Storage: Edit) i CLOUDFLARE_A
 Koristi ga objava.yml kad je promenljiva R2_DOKUMENTI=da; vidi cloudflare/SELIDBA.md."""
 import hashlib, json, mimetypes, os, sys, urllib.error, urllib.parse, urllib.request
 
+# Tipovi koje pregledač izvršava (HTML, SVG, XML, JS) ne idu u R2: tamo ih ne štiti CSP iz _headers.
+IZVRSNI = {".html", ".htm", ".xhtml", ".svg", ".svgz", ".xml", ".js", ".mjs"}
+
 BUCKET = os.environ.get("R2_BUCKET", "ors-fajlovi")
 IZVOR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "static", "ors-fajlovi")
 API = "https://api.cloudflare.com/client/v4/accounts/%s/r2/buckets/%s/objects" % (
@@ -59,6 +62,10 @@ def main():
             if ima.get(kljuc) == hashlib.md5(podaci).hexdigest():
                 isti += 1
                 u_r2.append(rel)
+                continue
+            if os.path.splitext(ime)[1].lower() in IZVRSNI:
+                print("preskačem (pregledač bi ovaj tip izvršio na adresi sajta; ostaje u statičkim fajlovima, pod zaglavljima iz _headers): " + kljuc)
+                preskoceno += 1
                 continue
             if ".." in kljuc:
                 print("preskačem (ime sa „..“ API ne prima, ostaje u statičkim fajlovima): " + kljuc)

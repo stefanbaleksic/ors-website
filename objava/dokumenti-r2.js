@@ -9,7 +9,13 @@ const ZAGLAVLJA = {
   "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
   "Referrer-Policy": "strict-origin-when-cross-origin",
   "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800",
+  // pravila iz _headers ne važe za odgovore ovog Worker-a, pa zaštitu od uokviravanja dodajemo ovde
+  "X-Frame-Options": "DENY",
+  "Content-Security-Policy": "frame-ancestors 'none'",
 };
+// Tipovi koje pregledač izvršava. Ako takav fajl ikad dospe u R2, ne prikazuje se na adresi sajta nego se preuzima,
+// u izolovanom okruženju (sandbox), da ne bi mogao da pokrene skriptu kao da je deo sajta.
+const IZVRSNI = /^(text\/html|application\/xhtml|image\/svg|text\/xml|application\/xml|text\/javascript|application\/javascript)/i;
 
 export default {
   async fetch(request, env) {
@@ -27,6 +33,10 @@ export default {
 
     const zaglavlja = new Headers(ZAGLAVLJA);
     objekat.writeHttpMetadata(zaglavlja);
+    if (IZVRSNI.test(zaglavlja.get("Content-Type") || "")) {
+      zaglavlja.set("Content-Disposition", "attachment");
+      zaglavlja.set("Content-Security-Policy", "default-src 'none'; frame-ancestors 'none'; sandbox");
+    }
     zaglavlja.set("ETag", objekat.httpEtag);
     zaglavlja.set("Accept-Ranges", "bytes");
     if (!("body" in objekat)) return new Response(null, { status: 304, headers: zaglavlja });  // onlyIf: nije menjan
