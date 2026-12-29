@@ -11,7 +11,7 @@
 
 .sekcija-roze{ background: var(--brand-color-primary-muted); }
 
-.sekcija-rezeda{ background: var(--brand-color-secondary-muted); }
+.sekcija-rezeda, .sekcija-rezeda:nth-of-type(even){ background: var(--brand-color-secondary-muted); }
 
 @media (min-width: 768px) {
   .sekcija{ padding: 72px 0; }

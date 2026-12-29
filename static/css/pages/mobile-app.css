@@ -180,7 +180,7 @@ html[data-tema="tamna"] .app-privatnost{background:var(--brand-color-secondary-m
 .app-red{margin-bottom:56px}
 
 /* Početna: baner za mobilnu aplikaciju */
-.app-baner{background:linear-gradient(120deg,var(--brand-color-primary-muted) 0%,var(--bg-color-default) 50%,var(--brand-color-secondary-muted) 100%)}
+.sekcija.app-baner:nth-of-type(n){background:linear-gradient(120deg,var(--brand-color-primary-muted) 0%,var(--bg-color-default) 50%,var(--brand-color-secondary-muted) 100%)}
 
 .app-baner-red{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center}
 
