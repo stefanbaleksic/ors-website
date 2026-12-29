@@ -147,10 +147,12 @@ html[data-tema="tamna"] .mediji-logo img{ padding: 10px 14px; background: var(--
 .brzo-mreza{ display: grid; gap: 16px; }
 
 @media (min-width: 768px) {
-  .brzo-mreza{ grid-template-columns: 1fr 1fr; gap: 20px; }
+  .brzo-mreza{ grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
 }
 
-.brzo-izbor{ margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.brzo-izbor[hidden]{ display: none; }
+
+.brzo-izbor:not([hidden]){ margin: 0; display: flex; flex-direction: column; gap: 8px; }
 
 .brzo-izbor h3, .brzo-izbor p{ margin: 0; }
 
@@ -196,4 +198,67 @@ main:has(> .hero) > .sekcija:nth-of-type(n+4):not(:has(.dodaj-kal, input, select
 }
 @media print {
   main:has(> .hero) > .sekcija{ content-visibility: visible; }
+}
+
+/* ---------- Traka poverenja ispod uvoda ---------- */
+.poverenje{ background: var(--bg-color-default); padding-bottom: var(--space-8); }
+
+.poverenje-lista{ list-style: none; margin: 0; padding: var(--space-5) 0 0; border-top: 1px solid var(--border-color-default); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4) var(--space-5); }
+
+.poverenje-lista li{ margin: 0; display: flex; flex-direction: column; gap: 2px; }
+
+.poverenje-lista li::before{ display: none; }
+
+.poverenje-lista strong{ font-size: 1.5rem; line-height: 1.2; font-weight: var(--font-weight-semibold); color: var(--brand-color-primary-strong); }
+
+.poverenje-lista li:nth-child(even) strong{ color: var(--brand-color-secondary-strong); }
+
+.poverenje-lista span{ font-size: .95rem; color: var(--fg-color-muted); }
+
+@media (min-width: 768px) {
+  .poverenje-lista{ grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* ---------- Moja bolest (izbor iz „Brzo do odgovora“) ---------- */
+.moja-bolest{ margin: 0 0 var(--space-5); }
+
+.moja-bolest h3, .moja-bolest h4, .moja-bolest p{ margin: 0; }
+
+.moja-bolest h3{ font-size: 1.5rem; }
+
+.moja-bolest h3:focus{ outline: none; }
+
+.mb-zaglavlje{ display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-3); }
+
+.moja-bolest .mb-zaglavlje .dugme{ width: auto; }
+
+.mb-oznaka{ font-size: .9rem; color: var(--fg-color-muted); }
+
+.mb-kolone{ display: grid; gap: var(--space-5); margin-top: var(--space-5); }
+
+.mb-kolone h4{ font-size: 1rem; margin-bottom: var(--space-2); }
+
+.moja-bolest .mb-kolone ul{ list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+
+.mb-kolone li{ margin: 0; }
+
+.mb-kolone li::before{ display: none; }
+
+.moja-bolest .mb-kolone .mb-lekovi{ display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); }
+
+.mb-kolone .pomoc{ margin-top: var(--space-2); font-size: .9rem; color: var(--fg-color-muted); }
+
+@media (min-width: 768px) {
+  .mb-kolone{ grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-8); }
+}
+
+/* ---------- Podnaslov unutar sekcije i kratke vesti ispod slajdera ---------- */
+.sekcija-podnaslov{ display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-2) var(--space-4); margin: var(--space-8) 0 var(--space-4); }
+
+.sekcija-podnaslov h3{ margin: 0; }
+
+.vesti-kratko{ margin-top: var(--space-8); }
+
+@media (min-width: 768px) {
+  .vesti-kratko{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }

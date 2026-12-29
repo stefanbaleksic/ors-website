@@ -10,8 +10,6 @@
    Bez JavaScript-a niz stoji, kontrole ostaju skrivene. */
 .istaknuto-dogadjaj{ overflow-x: clip; }
 
-.istaknuto-zaglavlje{ text-align: center; margin: 0 0 32px; }
-
 .slajder{ --slajd-sirina: min(78vw, 400px); --slajd-korak: 42vw; display: grid; gap: 28px; }
 
 .slajdovi{ display: grid; }

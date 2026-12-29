@@ -1,0 +1,105 @@
+{
+ "stranica": "Naslovna: traka poverenja, Moja bolest, kraće sekcije (29.12.2026)",
+ "segmenti": [
+  {
+   "sr": "Uz vaš pristanak koristimo kolačiće za merenje poseta (Google Analytics) i za marketing. <a href=\"⟦0⟧\">Više o kolačićima</a>",
+   "en": "With your consent, we use cookies to measure visits (Google Analytics) and for marketing. <a href=\"⟦0⟧\">More about cookies</a>",
+   "proveren": false
+  },
+  {
+   "sr": "Pomažemo vam da razumete bolest. Povezujemo vas sa ljudima koji znaju kako vam je. Zajedno se borimo za bolje lečenje.",
+   "en": "We help you understand your condition. We connect you with people who know how you feel. Together we work for better treatment.",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>⟦0⟧+</strong> <span>članova širom Srbije</span>",
+   "en": "<strong>⟦0⟧+</strong> <span>members across Serbia</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>⟦0⟧</strong> <span>gradova sa helperima</span>",
+   "en": "<strong>⟦0⟧</strong> <span>cities with helpers</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>⟦0⟧.</strong> <span>postali smo član EULAR-a</span>",
+   "en": "<strong>⟦0⟧</strong> <span>we joined EULAR</span>",
+   "proveren": false
+  },
+  {
+   "sr": "<strong>⟦1⟧. mesto</strong> <span><a href=\"⟦0⟧\">za ORS asistenta, AGORA ⟦2⟧</a></span>",
+   "en": "<strong>⟦1⟧st place</strong> <span><a href=\"⟦0⟧\">for the ORS assistant, AGORA ⟦2⟧</a></span>",
+   "proveren": false
+  },
+  {
+   "sr": "Izaberite bolest, lek ili grad.",
+   "en": "Choose a condition, a medicine or a city.",
+   "proveren": false
+  },
+  {
+   "sr": "Moja bolest",
+   "en": "My condition",
+   "proveren": false
+  },
+  {
+   "sr": "Izdvojićemo vodič, lekove i vesti o njoj.",
+   "en": "We will bring its guide, medicines and news together here.",
+   "proveren": false
+  },
+  {
+   "sr": "Izdvoji",
+   "en": "Show",
+   "proveren": false
+  },
+  {
+   "sr": "Izbor se pamti samo na ovom uređaju.",
+   "en": "Your choice is remembered only on this device.",
+   "proveren": false
+  },
+  {
+   "sr": "Najnovije iz udruženja",
+   "en": "Latest from the association",
+   "proveren": false
+  },
+  {
+   "sr": "Sledeći važni datumi",
+   "en": "Next important dates",
+   "proveren": false
+  },
+  {
+   "sr": "Iza nas je ⟦0⟧ godišnjih kongresa UReS/ORS.",
+   "en": "We have held ⟦0⟧ annual UReS/ORS congresses so far.",
+   "proveren": false
+  },
+  {
+   "sr": "Svi važni datumi",
+   "en": "All important dates",
+   "proveren": false
+  },
+  {
+   "sr": "ORS u brojkama",
+   "en": "ORS in numbers",
+   "proveren": false
+  },
+  {
+   "sr": "ors-bolest",
+   "en": "ors-bolest",
+   "proveren": false
+  },
+  {
+   "sr": "Funkcionalan, samo ako na naslovnoj strani izaberete „Moja bolest“ (lokalno skladište pregledača)",
+   "en": "Functional, only if you choose “My condition” on the home page (browser local storage)",
+   "proveren": false
+  },
+  {
+   "sr": "Pamti bolest koju ste izabrali, da bi naslovna strana izdvojila sadržaj o njoj. Ne šalje se nikome.",
+   "en": "Remembers the condition you chose, so the home page can bring its content together. It is never sent anywhere.",
+   "proveren": false
+  },
+  {
+   "sr": "Dok ne kliknete „Promenite izbor“ ili ne obrišete podatke pregledača",
+   "en": "Until you click “Change your choice” or clear your browser data",
+   "proveren": false
+  }
+ ]
+}

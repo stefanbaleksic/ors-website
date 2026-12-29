@@ -19,7 +19,7 @@ Nije potreban nijedan dodatni paket, samo Python 3.8+.
                                  prototipa, gde je broj fajlova ograničen)
 """
 import json
-import glob, shutil, os, re, shutil, html, sys
+import difflib, glob, shutil, os, re, shutil, html, sys
 from urllib.parse import unquote
 from html.parser import HTMLParser
 from datetime import date, timedelta
@@ -435,7 +435,7 @@ IKONE = {k: OCTICONS[k] for k in ("knjiga", "razgovor", "kalendar", "porodica", 
 
 KOL_TRAKA = """<div class="kolacici" id="kolacici" role="region" aria-labelledby="kol-naslov" hidden>
   <h2 id="kol-naslov">Kolačići</h2>
-  <p>Neophodne kolačiće koristimo da bi sajt radio. Uz vaš pristanak koristili bismo i kolačiće za merenje poseta (Google Analytics) i za marketing. Izbor možete promeniti bilo kada preko linka „Kolačići“ na dnu stranice. <a href="privatnost.html#kolacici">Više o kolačićima</a></p>
+  <p>Uz vaš pristanak koristimo kolačiće za merenje poseta (Google Analytics) i za marketing. <a href="privatnost.html#kolacici">Više o kolačićima</a></p>
   <form class="kol-podesavanja" id="kol-podesavanja" hidden>
     <fieldset><legend class="vidljivo-samo-citacu">Vrste kolačića</legend>
       <label class="kol-izbor"><input type="checkbox" checked disabled> <span><strong>Neophodni</strong> Podešavanja prikaza i vaš izbor o kolačićima. Uvek uključeni.</span></label>
@@ -1793,11 +1793,12 @@ def _istaknuto_slajd(d, i, ukupno):
                          d["datum"], i + 1, d["naslov"], opis, vest, foto)
 
 
-def istaknuto_html():
-    """Početna: slajder sa do SLAJDER_BROJ najnovijih događaja (prve stavke u galerija.json), niz kartica:
+def istaknuto_html(vesti=()):
+    """Početna, „Najnovije iz udruženja“: slajder sa do SLAJDER_BROJ najnovijih događaja (prve stavke u galerija.json), niz kartica:
     istaknuta u sredini, susedne manje i zatamnjene sa strane. Menja se sam na SLAJDER_SEKUNDE; tačkice i
     strelice levo/desno kruže (bez kraja). Staje na miš/fokus i dugmetom Zaustavi (WCAG 2.2.2);
-    uz „Smanji pokrete“ ne kreće sam. Bez JavaScript-a niz stoji, najnoviji je u sredini."""
+    uz „Smanji pokrete“ ne kreće sam. Bez JavaScript-a niz stoji, najnoviji je u sredini.
+    Ispod su tri najnovije vesti kojih nema u slajderu, da se isti događaj ne ponavlja."""
     G = [d for d in ucitaj("galerija.json") if d.get("slike")][:SLAJDER_BROJ]
     slajdovi = "".join(_istaknuto_slajd(d, i, len(G)) for i, d in enumerate(G))
     if len(G) < 2:
@@ -1817,10 +1818,20 @@ def istaknuto_html():
                     '</div>'
                     '<p class="vidljivo-samo-citacu" data-slajder="najava" aria-live="polite" aria-atomic="true"></p>') % (
             OCTICONS["pauza"], OCTICONS["pusti"], OCTICONS["chevron-levo"], tacke, OCTICONS["chevron-desno"])
+    u_slajderu = {d.get("vest") for d in G}
+    ostale = [v for v in vesti if _broj_vesti(v["link"]) not in u_slajderu][:3]
     return ('<section class="sekcija sekcija-bela istaknuto-dogadjaj" aria-labelledby="istaknuto-naslov"><div class="wrap">'
-            '<h2 class="istaknuto-zaglavlje" id="istaknuto-naslov">Najnoviji događaji</h2>'
-            '<div class="slajder" data-slajder-sekunde="%d"><div class="slajdovi">%s</div>%s</div>'
-            '</div></section>') % (SLAJDER_SEKUNDE, slajdovi, kontrole)
+            '<div class="sekcija-zaglavlje"><h2 id="istaknuto-naslov">Najnovije iz udruženja</h2>'
+            '<div class="dugmad-zaglavlje"><a class="dugme dugme-obrub dugme-mali" href="bilten.html">Mesečni bilten</a>'
+            '<a class="dugme dugme-obrub dugme-mali" href="vesti.html">Sve vesti</a></div></div>'
+            '<div class="slajder" data-slajder-sekunde="%d"><div class="slajdovi">%s</div>%s</div>%s'
+            '</div></section>') % (SLAJDER_SEKUNDE, slajdovi, kontrole,
+                                   '<div class="mreza mreza-3 vesti-kratko">%s</div>' % kartice_vesti(ostale, kratko=True) if ostale else "")
+
+
+def _broj_vesti(link):
+    m = re.search(r"vest(?:i/|-)(\d+)", link or "")
+    return int(m.group(1)) if m else None
 
 
 _MRTVI = None
@@ -2361,9 +2372,14 @@ def istaknuti_clanci(arhiva, najvise=9):
     return out[:najvise]
 
 
-def kartice_vesti(vesti):
+def kartice_vesti(vesti, kratko=False):
     out = []
     for v in vesti:
+        if kratko:   # samo tekst, bez fotografije (naslovna, ispod slajdera)
+            out.append('<article class="kartica"><div class="kartica-telo"><span class="oznaka%s">%s</span>'
+                       '<h3><a href="%s">%s</a></h3><span class="datum">%s</span></div></article>'
+                       % (" oznaka-roze" if v.get("boja") == "roze" else "", v["tema"], interni_link(v["link"]), v["naslov"], v["datum"]))
+            continue
         img = ('<img%s src="%s" alt="" loading="lazy" width="640" height="400">' % (' class="slika-znak"' if je_znak(v["slika"]) else "", slika(v["slika"]))) if v.get("slika") else \
             '<div class="kartica-bez-slike" aria-hidden="true"><span></span><span></span></div>'
         out.append('<article class="kartica">%s<div class="kartica-telo"><span class="oznaka%s">%s</span>'
@@ -2466,24 +2482,56 @@ def izbor_dogadjaja(dog):
     return "".join(out)
 
 
-def _stavka_dogadjaja(d, i):
+def _stavka_dogadjaja(d, i, kratko=False):
     dn, mes, god = datum_dogadjaja(d)
     nedeljno = (' data-dani="%s"' % d["dani"]) if d.get("dani") else ""
     kocka = ('<div class="kal"%s aria-hidden="true"><span class="d">%s</span><span class="m">%s</span><span class="g">%s</span></div>'
              % (nedeljno, dn if dn else "–", mes if mes else "uskoro", god))
     kada = ('<p class="kada">%s</p>' % d["kada"]) if d.get("kada") else ""
+    if kratko:   # naslovna: samo datum, naslov i vreme; opis, prijava i kalendar su na stranici Događaji
+        return ('<li class="dogadjaj%s">%s<div><h3><a href="dogadjaji.html#d-%s">%s</a></h3>%s</div></li>'
+                % (" rezeda" if i % 2 else "", kocka, id_dogadjaja(d), d["naslov"], kada))
     naslov = ('<a href="%s">%s</a>' % (d["link"], d["naslov"])) if d.get("link") else d["naslov"]
     return ('<li class="dogadjaj%s"%s>%s<div><h3>%s</h3>%s<p>%s</p>%s%s</div></li>'
-            % (" rezeda" if i % 2 else "", (' id="d-%s"' % id_dogadjaja(d)) if d.get("prijava") else "", kocka, naslov, kada,
+            % (" rezeda" if i % 2 else "", ' id="d-%s"' % id_dogadjaja(d), kocka, naslov, kada,
                d.get("opis", ""), _prijava_dogadjaja(d), _dodaj_u_kalendar(d)))
 
 
-def lista_dogadjaja(dog):
+def lista_dogadjaja(dog, kratko=False):
     _par("uskoro", "TBA")
     for sr, en_ in zip(MESECI_KRATKO, ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]):
         _par(sr, en_)
     dog = sorted(dog, key=_red_dogadjaja)
+    if kratko:
+        return '<ul class="dogadjaji dogadjaji-kratko">%s</ul>' % "".join(_stavka_dogadjaja(d, i, True) for i, d in enumerate(dog))
     return '<ul class="dogadjaji">%s</ul>' % "".join(_stavka_dogadjaja(d, i) for i, d in enumerate(dog))
+
+
+# Važni datumi: (mesec-dan za redosled, pločica, naslov, ispis datuma, stranica). Svi su na stranici Događaji,
+# a naslovna prikazuje sledeća tri: build ih poređa od današnjeg dana, a site.js to ponovi pri poseti.
+VAZNI_DATUMI = [
+    ("02-28", "28", "feb", "Dan retkih bolesti", "Poslednji dan februara", "bolest-sistemska-skleroza.html"),
+    ("05-10", "10", "maj", "Svetski dan lupusa", "10. maj", "bolest-lupus.html"),
+    ("05-12", "12", "maj", "Svetski dan fibromijalgije", "12. maj", "bolest-fibromijalgija.html"),
+    ("05-15", "15", "maj", "Svetski dan vaskulitisa", "15. maj", "bolest-vaskulitisi.html"),
+    ("06-29", "29", "jun", "Svetski dan sklerodermije", "29. jun", "bolest-sistemska-skleroza.html"),
+    ("07-23", "23", "jul", "Svetski dan Šegrenovog sindroma", "23. jul", "bolest-sjogrenov-sindrom.html"),
+    ("10-12", "12", "okt", "Svetski dan borbe protiv artritisa", "12. oktobar", "svetski-dan-artritisa.html"),
+    ("10-14", None, "jesen", "Godišnji kongres UReS/ORS", "Jesen", "tema-kongres.html"),
+    ("10-20", "20", "okt", "Svetski dan osteoporoze", "20. oktobar", "bolest-osteoporoza.html"),
+]
+
+
+def vazni_datumi(sledeca=0):
+    danas = danas_beograd()[5:]
+    L = sorted(VAZNI_DATUMI, key=lambda x: (x[0] < danas, x[0])) if sledeca else VAZNI_DATUMI
+    out = ""
+    for i, (md, dan, mes, naslov, ispis, link) in enumerate(L):
+        broj = '<span class="dan-broj">%s</span>' % dan if dan else '<span class="dan-broj dan-ikona">{{IKONA:kalendar}}</span>'
+        out += ('<li data-md="%s"%s><a href="%s"><span class="dan-plocica" aria-hidden="true">%s<span class="dan-mesec">%s</span></span>'
+                '<span class="dan-tekst"><strong>%s</strong><span class="datum-dan">%s</span></span></a></li>'
+                % (md, " hidden" if sledeca and i >= sledeca else "", link, broj, mes, naslov, ispis))
+    return '<ul class="dani%s"%s>%s</ul>' % (" dani-sledeci" if sledeca else "", ' data-sledeci="%d"' % sledeca if sledeca else "", out)
 
 
 def kalendar_dogadjaja(dog):
@@ -4375,6 +4423,76 @@ def izbor_leka(lekovi):
     return '<option value="">Izaberite lek</option>' + opcije
 
 
+# „Moja bolest“ na naslovnoj: posetilac izabere bolest, a site.js otkrije njen okvir (izbor ostaje u pregledaču, ključ
+# ors-bolest). Lekovi se čitaju iz odeljka „Kod kojih bolesti se koristi“ na stranici leka, pa spisak uvek prati te tekstove.
+BOLEST_U_LEKU = {
+    "reumatoidni-artritis": r"reumatoidnog artritisa",
+    "lupus": r"lupus",
+    "sistemska-skleroza": r"sistemske skleroze",
+    "aksijalni-spondiloartritis": r"spondil",
+    "psorijazni-artritis": r"(?<!juvenilnog )psorijaznog artritisa",
+    "juvenilni-artritis": r"juvenilnog",
+    "sjogrenov-sindrom": r"Šegrenov",
+    "polimijalgija-reumatika": r"polimijalgij",
+    "vaskulitisi": r"vaskulitis|arteritis",
+    "dermatomiozitis-polimiozitis": r"bolesti mišića",
+}
+
+
+def lekovi_za_bolest(slug, lekovi):
+    izraz = BOLEST_U_LEKU.get(slug)
+    if not izraz:
+        return []
+    return sorted((l for l in lekovi if any(vrsta == "li" and re.search(izraz, sr) for sek in l["sekcije"] if sek["id"] == "bolesti"
+                                            for vrsta, sr, _ in sek["blokovi"])), key=lambda l: l["naziv"])
+
+
+def izbor_bolesti(bolesti):
+    _par("Izaberite bolest", "Choose a condition")
+    out = '<option value="">Izaberite bolest</option>'
+    for b in bolesti:
+        ime = b.get("kratko_ime", b["naziv"])
+        _par(ime, b.get("kratko_en", b["naziv"]))
+        out += '<option value="%s">%s</option>' % (b["slug"], ime)
+    return out
+
+
+def moja_bolest(ctx):
+    for t in (("Vaš izbor", "Your choice"), ("Vodiči i saveti", "Guides and advice"), ("Lekovi", "Medicines"), ("Vesti o ovoj bolesti", "News on this condition"),
+              ("Sve o ovoj bolesti", "All about this condition"), ("Sve vesti o bolesti", "All news on this condition"), ("Prvi koraci posle dijagnoze", "First steps after diagnosis"),
+              ("Promenite izbor", "Change your choice"), ("Lek propisuje lekar. Ovo je spisak lekova o kojima pišemo.", "Medicines are prescribed by your doctor. This is a list of the ones we write about.")):
+        _par(*t)
+    out = ""
+    dijagnoze = {b["slug"] for b in ucitaj_dijagnoze()}
+    for b in ctx["bolesti"]:
+        slug, ime = b["slug"], b.get("kratko_ime", b["naziv"])
+        vodici = '<li><a href="bolest-%s.html">Sve o ovoj bolesti</a></li>' % slug
+        if slug in dijagnoze:
+            vodici += '<li><a href="dijagnoza-%s.html">Prvi koraci posle dijagnoze</a></li>' % slug
+        for tekst, link in [(t, l) for t, l in b.get("materijali") or [] if re.fullmatch(r"(vodic|vezbe)-[\w-]+\.html", l)][:3]:
+            vodici += '<li><a href="%s">%s</a></li>' % (link, tekst.replace(" (čitajte na sajtu)", ""))
+        kolone = '<div><h4>Vodiči i saveti</h4><ul>%s</ul></div>' % vodici
+        lekovi = lekovi_za_bolest(slug, ctx["lekovi"])
+        for l in lekovi:
+            _par(l["naziv"], l["naziv_en"])
+        if lekovi:
+            kolone += ('<div><h4>Lekovi</h4><ul class="mb-lekovi">%s</ul><p class="pomoc">Lek propisuje lekar. Ovo je spisak lekova o kojima pišemo.</p></div>'
+                       % "".join('<li><a href="lek-%s.html">%s</a></li>' % (l["slug"], l["naziv"]) for l in lekovi))
+        # samo tekstovi koji bolest imaju u naslovu (tema obuhvata i one koji je samo pominju), bez skoro istih naslova
+        vesti = []
+        for a in ctx["arhiva"]:
+            if len(vesti) < 2 and slug in TEME_BOLESTI and re.search(TEME_BOLESTI[slug][2], a["naslov"], re.I) \
+                    and not any(difflib.SequenceMatcher(None, a["naslov"].lower(), v["naslov"].lower()).ratio() > .85 for v in vesti):
+                vesti.append(a)
+        if any(slug in a.get("teme", []) for a in ctx["arhiva"]):
+            kolone += '<div><h4>Vesti o ovoj bolesti</h4><ul>%s<li><a href="tema-%s.html">Sve vesti o bolesti</a></li></ul></div>' % (
+                "".join('<li data-vest="%d"><a href="%s">%s</a></li>' % (a["id"], VEST_LINK.get(a["id"], "arhiva.html"), html.escape(a["naslov"], quote=False)) for a in vesti), slug)
+        out += ('<section class="okvir moja-bolest" data-bolest="%s" aria-labelledby="mb-%s" hidden><div class="mb-zaglavlje"><div><p class="mb-oznaka">Vaš izbor</p>'
+                '<h3 id="mb-%s" tabindex="-1">%s</h3></div><button type="button" class="dugme dugme-obrub dugme-mali" data-mb-promeni>Promenite izbor</button></div>'
+                '<div class="mb-kolone">%s</div></section>') % (slug, slug, slug, ime, kolone)
+    return out
+
+
 def pocetna_pitanja(n=3):
     d = ucitaj("pitanja.json")
     pitanja = [(b, b2) for sk in d["sekcije"] for b, b2 in zip(sk["blokovi"], sk["blokovi"][1:]) if b[0] == "q" and b2[0] == "a"][:n]
@@ -4410,13 +4528,16 @@ def preporuka_meseca(arhiva):
 def zameni_oznake(s, ctx):
     if "{{LEKOVI:IZBOR}}" in s:
         s = s.replace("{{LEKOVI:IZBOR}}", izbor_leka(ctx["lekovi"]))
+    if "{{MOJA-BOLEST}}" in s:
+        s = s.replace("{{MOJA-BOLEST}}", moja_bolest(ctx)).replace("{{BOLESTI:IZBOR}}", izbor_bolesti(ctx["bolesti"]))
     if "{{PITANJA:3}}" in s:
         s = s.replace("{{PITANJA:3}}", pocetna_pitanja(3))
     if "{{PREPORUKA}}" in s:
         s = s.replace("{{PREPORUKA}}", preporuka_meseca(ctx["arhiva"]))
     s = s.replace("{{VESTI:3}}", kartice_vesti(ctx["vesti"][:3]))
     s = s.replace("{{VESTI:SVE}}", kartice_vesti(ctx["vesti"]))
-    s = s.replace("{{DOGADJAJI:3}}", lista_dogadjaja(ctx["dogadjaji"][:3]))
+    s = s.replace("{{DOGADJAJI:3}}", lista_dogadjaja(sorted(ctx["dogadjaji"], key=_red_dogadjaja)[:3], kratko=True))
+    s = s.replace("{{DANI:3}}", vazni_datumi(3)).replace("{{DANI:SVE}}", vazni_datumi())
     if "{{DOGADJAJI:IZBOR}}" in s:
         s = s.replace("{{DOGADJAJI:IZBOR}}", izbor_dogadjaja(ctx["dogadjaji"]))
     s = s.replace("{{DOGADJAJI:SVE}}", kalendar_dogadjaja(ctx["dogadjaji"]) + pretplata_kalendar())
@@ -4437,7 +4558,7 @@ def zameni_oznake(s, ctx):
     s = s.replace("{{MREZE}}", mreze_html("mreze mreze-velike"))
     s = s.replace("{{ORS-ZNAK}}", ZNAK)
     if "{{ISTAKNUTO}}" in s:
-        s = s.replace("{{ISTAKNUTO}}", istaknuto_html())
+        s = s.replace("{{ISTAKNUTO}}", istaknuto_html(ctx["vesti"]))
     if "{{PRICE_CLANOVA}}" in s:
         s = s.replace("{{PRICE_CLANOVA}}", price_lista_html(ctx["price"]))
     if "{{PRICE_CLANOVA:OBRAZAC}}" in s:
