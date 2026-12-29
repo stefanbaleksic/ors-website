@@ -81,3 +81,12 @@ div.dodaj-kal .dugme-mali{ min-height: 36px; padding: 0 12px; font-size: .88rem;
 
 /* Dugme „Prijavite se“ uz događaj koji prima prijave sa sajta (polje prijava u CMS-u) */
 .dogadjaj-prijava{ display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); margin: var(--space-3) 0 0 !important; }
+
+/* Naslovna: kratak spisak (datum, naslov, vreme), tri u redu na računaru */
+.dogadjaji-kratko .dogadjaj{ align-items: center; }
+
+.dogadjaji-kratko .dogadjaj .kada{ margin: 0; font-weight: 400; color: var(--fg-color-muted); }
+
+@media (min-width: 1012px) {
+  .dogadjaji-kratko{ grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+}

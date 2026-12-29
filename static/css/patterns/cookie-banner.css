@@ -30,3 +30,12 @@ body:has(.kolacici:not([hidden])) .podnozje, .kol-ceka .podnozje{ padding-bottom
 html[data-tema="tamna"] .kolacici{ box-shadow: 0 12px 40px var(--cookie-banner-shadow-color); }
 
 .kolacici{ border: 1px solid var(--border-color-default); border-radius: var(--border-radius-large); box-shadow: var(--shadow-floating-large); background: var(--overlay-bg-color); }
+
+/* Telefon: niža traka, sva tri dugmeta u jednom redu, da se vide dugmad u uvodu naslovne */
+@media (max-width: 543.98px) {
+  .kolacici{ padding: 14px 16px; }
+  .kolacici h2{ font-size: 1rem; margin-bottom: 2px; }
+  .kolacici p{ font-size: .88rem; line-height: 1.4; margin-bottom: 10px; }
+  .kolacici .dugmad{ gap: 8px; }
+  .kolacici .dugmad .dugme{ flex: 1 1 auto; min-height: 44px; padding: 0 8px; font-size: .9rem; }
+}

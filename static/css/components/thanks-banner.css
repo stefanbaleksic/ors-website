@@ -23,6 +23,10 @@
 html[data-tema="tamna"] .zahvalnost img{ filter: none; opacity: 1; }
 .zahvalnost-srce{ position: absolute; left: -5%; bottom: 20%; width: 110%; height: auto; overflow: visible; fill: var(--thanks-shape-color); }
 
+@media (max-width: 767.98px){   /* telefon: fotografija do pojasa, da baner bude niži */
+  .zahvalnost-slika img{ height: 250px; object-fit: cover; object-position: top; }
+  .zahvalnost-srce{ bottom: 4%; }
+}
 @media (max-width: 543.98px){
   .zahvalnost .dugme{ width: 100%; }
 }

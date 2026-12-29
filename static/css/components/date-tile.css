@@ -40,3 +40,10 @@
 @media (prefers-reduced-motion: reduce) {
   .dani a{ transition: none; }
 }
+
+/* Naslovna: samo sledeća tri datuma */
+.dani li[hidden]{ display: none; }
+
+@media (min-width: 768px) {
+  .dani-sledeci{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

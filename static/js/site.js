@@ -1764,6 +1764,41 @@ var orsGovor = (function () {
       if (v) { e.preventDefault(); location.href = v; }
     });
   });
+
+  /* Važni datumi: sledeća tri od današnjeg dana (build ih je poređao po danu objave) */
+  document.querySelectorAll('[data-sledeci]').forEach(function (ul) {
+    var t = new Date(), danas = ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2), n = +ul.getAttribute('data-sledeci');
+    var stavke = Array.prototype.slice.call(ul.children);
+    var kljuc = function (li) { var m = li.getAttribute('data-md'); return (m < danas ? '1' : '0') + m; };
+    var red = stavke.slice().sort(function (a, b) { return kljuc(a) < kljuc(b) ? -1 : 1; });
+    if (red[0] === stavke[0]) return;
+    red.forEach(function (li, i) { li.hidden = i >= n; ul.appendChild(li); });
+  });
+
+  /* „Moja bolest“: izbor ostaje u pregledaču (ors-bolest), nikome se ne šalje. „Promenite izbor“ ga briše. */
+  var forma = document.querySelector('[data-moja-bolest]');
+  if (!forma) return;
+  var KLJUC = 'ors-bolest', izbor = forma.querySelector('select');
+  function okvir(v) { return /^[a-z-]+$/.test(v || '') ? document.querySelector('.moja-bolest[data-bolest="' + v + '"]') : null; }
+  function prikazi(v) {
+    document.querySelectorAll('.moja-bolest').forEach(function (o) { o.hidden = o.getAttribute('data-bolest') !== v; });
+    forma.hidden = !!v;
+  }
+  var ranije = null; try { ranije = localStorage.getItem(KLJUC); } catch (e) {}
+  if (okvir(ranije)) prikazi(ranije);
+  forma.addEventListener('submit', function (e) {
+    var o = okvir(izbor.value);
+    e.preventDefault();
+    if (!o) { izbor.focus(); return; }
+    try { localStorage.setItem(KLJUC, izbor.value); } catch (x) {}
+    prikazi(izbor.value); o.querySelector('h3').focus();
+  });
+  document.querySelectorAll('[data-mb-promeni]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      try { localStorage.removeItem(KLJUC); } catch (x) {}
+      prikazi(''); izbor.value = ''; izbor.focus();
+    });
+  });
 })();
 
 /* Galerija: fotografija u punoj veličini u prozoru (dialog), strelice levo/desno, Esc zatvara. Bez JS-a link otvara sliku. */
